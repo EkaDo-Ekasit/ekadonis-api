@@ -3,7 +3,7 @@ import { SECTION_6_GOVERNANCE, SECTION11_RESPONSE_FORMAT } from "./governance.js
 
 export const MODEL_ALLOWLIST = new Set(["gemini-4-hydrogen", "gemini-3.8-flash"]);
 export const MAX_INPUT_CHARS = 8000;
-const SECRET_PATTERN = /(?:\\bAIza[0-9A-Za-z_-]{20,}\\b|\\bAQ\\.[A-Za-z0-9._-]{10,}\\b|\\bsk-[A-Za-z0-9_-]{12,}\\b|\\bBearer\\s+\\S+)/i;
+const SECRET_PATTERN = /(?:\bAIza[0-9A-Za-z_-]{20,}\b|\bAQ\.[A-Za-z0-9._-]{10,}\b|\bsk-[A-Za-z0-9_-]{12,}\b|\bBearer\s+\S+)/i;
 
 export function validateLabInput(body = {}) {
   const model = body.model;
@@ -21,6 +21,19 @@ export function validateLabInput(body = {}) {
     return { ok: false, status: 400, error: "SECRET_LIKE_TEXT_BLOCKED" };
   }
   return { ok: true, model, input: input.trim() };
+}
+
+export function validateStructuredResult(value) {
+  if (!value || typeof value !== "object" || Array.isArray(value)) return false;
+  if (!["SIMULATION_READY", "HOLD", "NEEDS_REVIEW"].includes(value.decision)) return false;
+  if (typeof value.summary !== "string" || !Array.isArray(value.checks) || !Array.isArray(value.evidence_labels)) return false;
+  if (typeof value.side_effects_authorized !== "boolean" || value.side_effects_authorized !== false) return false;
+  if (typeof value.next_safe_step !== "string") return false;
+  const gates = new Set(["SOURCE", "PERMISSION", "KNOWLEDGE", "EXCHANGE", "INTEGRITY", "HOLD"]);
+  const statuses = new Set(["PASS", "HOLD", "UNKNOWN"]);
+  if (!value.checks.every(item => item && gates.has(item.gate) && statuses.has(item.status) && typeof item.reason === "string")) return false;
+  if (!value.evidence_labels.every(label => ["VERIFIED", "USER_PROVIDED", "DISPUTED", "UNKNOWN"].includes(label))) return false;
+  return true;
 }
 
 export function createApp({ interactionCreate, apiKey = process.env.GEMINI_API_KEY, now = () => Date.now() } = {}) {
@@ -79,6 +92,7 @@ export function createApp({ interactionCreate, apiKey = process.env.GEMINI_API_K
       let structured;
       try { structured = JSON.parse(outputText); }
       catch { return res.status(502).json({ error: "MODEL_RESPONSE_NOT_JSON" }); }
+      if (!validateStructuredResult(structured)) return res.status(502).json({ error: "MODEL_OUTPUT_FAILED_GOVERNANCE_VALIDATION" });
       res.json({ ok: true, model: checked.model, store: false, result: structured });
     } catch {
       // Never expose SDK exceptions, request headers, stack traces, or environment values.
