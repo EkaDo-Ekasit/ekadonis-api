@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#17152b">
+<title>ARAYA — TC-HOME</title>
+<style>
+:root{--bg:#10101d;--panel:#1b1a2e;--panel2:#24223b;--ink:#f4f1ff;--muted:#b8b2cf;--pink:#ff8fc7;--cyan:#8fe8e2;--line:#393650;--ok:#9be3b1;--warn:#ffd18a}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(160deg,#17152b,#10101d 55%);color:var(--ink);font:15px system-ui,-apple-system,"Segoe UI",sans-serif}
+header{padding:22px 18px 16px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#17152bf2;backdrop-filter:blur(10px);z-index:3}
+h1{font-size:22px;margin:0 0 4px;letter-spacing:.08em}header p{margin:0;color:var(--muted);font-size:12px}
+main{max-width:760px;margin:auto;padding:16px 14px 40px}.notice{background:#30233a;border:1px solid #65415f;border-radius:14px;padding:12px 14px;color:#ffe4f3;font-size:13px;line-height:1.55;margin-bottom:14px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-bottom:14px}.stat,.panel{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:13px}.stat b{display:block;font-size:22px;color:var(--cyan)}.stat span{font-size:11px;color:var(--muted)}
+nav{display:flex;gap:7px;overflow:auto;padding:4px 0 12px}nav button{white-space:nowrap;background:var(--panel2);color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:9px 13px}nav button.active{background:#51334f;color:white;border-color:#a75f91}
+h2{font-size:17px;margin:0 0 12px}h3{font-size:14px;margin:0 0 7px}label{display:block;color:var(--muted);font-size:12px;margin:10px 0 5px}
+input,select,textarea{width:100%;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:#111120;color:var(--ink);font:inherit}textarea{min-height:76px;resize:vertical}
+button{cursor:pointer;font:inherit}.primary{background:var(--pink);color:#241526;border:0;border-radius:10px;padding:11px 14px;font-weight:700}.secondary{background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 13px}.danger{background:#4a252d;color:#ffdce1;border:1px solid #79404c;border-radius:10px;padding:10px 13px}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.item{padding:12px;border:1px solid var(--line);border-radius:12px;background:#171629;margin:8px 0}.item small{color:var(--muted)}.pill{display:inline-block;border:1px solid #615276;border-radius:999px;padding:2px 8px;font-size:11px;color:var(--cyan);margin-left:5px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:9px}.hidden{display:none!important}.muted{color:var(--muted)}.good{color:var(--ok)}.warn{color:var(--warn)}.tiny{font-size:11px;color:var(--muted);line-height:1.5}
+footer{text-align:center;color:var(--muted);font-size:11px;padding:18px}
+</style>
+</head>
+<body>
+<header><h1>ARAYA <span style="color:var(--pink)">✦</span> TC-HOME</h1><p>BIOLOGICAL TIME CELL · MOBILE LOCAL EDITION · DESIGN + SIMULATION</p></header>
+<main>
+<div class="notice"><b>LOCAL MODE — ข้อมูลอยู่ในเบราว์เซอร์เครื่องนี้</b><br>รุ่นนี้เป็นแอปจัดการต้นแบบที่ใช้งานได้ในเครื่อง ยังไม่ใช่ระบบออนไลน์หรือธนาคารชีวภาพจริง ห้ามใส่ข้อมูลพันธุกรรม ข้อมูลผู้ป่วย หรือข้อมูลส่วนบุคคลจริง</div>
+<div class="stats">
+ <div class="stat"><b id="cellCount">0</b><span>CELLS</span></div>
+ <div class="stat"><b id="obsCount">0</b><span>OBSERVATIONS</span></div>
+ <div class="stat"><b id="ledgerCount">0</b><span>LEDGER</span></div>
+</div>
+<nav>
+<button class="active" data-tab="home">หน้าหลัก</button><button data-tab="cells">ทะเบียนเซลล์</button><button data-tab="observe">บันทึกข้อมูล</button><button data-tab="lineage">สายสืบทอด</button><button data-tab="audit">ประวัติระบบ</button><button data-tab="backup">สำรองข้อมูล</button>
+</nav>
+<section id="home" class="tab">
+ <div class="panel"><h2>TC-HOME CONTROL</h2><p class="muted">ศูนย์ทะเบียนและประสานงานของ ARAYA</p>
+ <div class="item"><b>TC-HOME</b> <span class="pill">ROOT</span><br><small>รากหลักของเครือข่ายเซลล์</small></div>
+ <div class="row"><div class="item"><b>TC-SENSOR</b><br><small>รับข้อมูลที่ได้รับอนุญาต</small></div><div class="item"><b>TC-MINER</b><br><small>วิเคราะห์ข้อมูลที่บันทึก</small></div></div>
+ <p id="health" class="good">สถานะ: LOCAL DATABASE READY</p>
+ <div class="actions"><button class="primary" id="seedBtn">สร้างเซลล์ตัวอย่าง</button><button class="secondary" id="verifyBtn">ตรวจสอบ Ledger</button></div>
+ <p class="tiny">การสร้างเซลล์เป็นการเพิ่มระเบียนในฐานข้อมูลภายในเครื่อง ไม่ได้สร้างโปรเซสอัตโนมัติหรือเชื่อมต่อเซ็นเซอร์จริง</p></div>
+</section>
+<section id="cells" class="tab hidden">
+ <div class="panel"><h2>ทะเบียนเซลล์</h2>
+ <label>ชื่อ / Cell ID</label><input id="newCellName" placeholder="เช่น TC-SENSOR-001">
+ <div class="row"><div><label>บทบาท</label><select id="newCellRole"><option>TC-HOME</option><option>TC-SENSOR</option><option>TC-MINER</option><option>GENERAL</option></select></div><div><label>เซลล์แม่</label><select id="parentCell"></select></div></div>
+ <label>หมายเหตุ</label><input id="newCellNote" placeholder="รายละเอียดเพิ่มเติม (ไม่ใส่ข้อมูลอ่อนไหว)">
+ <div class="actions"><button class="primary" id="addCell">เพิ่มเซลล์</button></div></div>
+ <div class="panel" style="margin-top:12px"><h2>รายการเซลล์</h2><div id="cellList"></div></div>
+</section>
+<section id="observe" class="tab hidden">
+ <div class="panel"><h2>Observation Intake</h2>
+ <label>เซลล์ผู้บันทึก</label><select id="obsCell"></select>
+ <label>แหล่งข้อมูล (Source ID)</label><input id="obsSource" placeholder="เช่น MANUAL-TEST-01">
+ <label>ข้อมูลสังเกตการณ์</label><textarea id="obsText" placeholder="บันทึกเฉพาะข้อมูลทดสอบที่ไม่อ่อนไหว"></textarea>
+ <div class="row"><div><label>หน่วย (ถ้ามี)</label><input id="obsUnit" placeholder="เช่น °C / sec"></div><div><label>คุณภาพข้อมูล</label><select id="obsQuality"><option>UNASSESSED</option><option>GOOD</option><option>LIMITED</option><option>UNKNOWN</option></select></div></div>
+ <label><input type="checkbox" id="obsConsent" style="width:auto"> ยืนยันว่ามีสิทธิ์บันทึกข้อมูลทดสอบนี้</label>
+ <div class="actions"><button class="primary" id="addObs">บันทึก Observation</button></div></div>
+ <div class="panel" style="margin-top:12px"><h2>ข้อมูลล่าสุด</h2><div id="obsList"></div></div>
+</section>
+<section id="lineage" class="tab hidden"><div class="panel"><h2>Lineage Explorer</h2><p class="tiny">แสดงความสัมพันธ์จากระเบียนเซลล์ที่บันทึกไว้</p><div id="lineageList"></div></div></section>
+<section id="audit" class="tab hidden"><div class="panel"><h2>Append-only Ledger (ภายในแอป)</h2><p class="tiny">มี hash chain สำหรับตรวจจับการเปลี่ยนแปลงทั่วไป แต่ยังไม่ใช่หลักฐานที่แก้ไขไม่ได้ เพราะข้อมูลอยู่ในเบราว์เซอร์เครื่องเดียว</p><div id="ledgerList"></div></div></section>
+<section id="backup" class="tab hidden"><div class="panel"><h2>สำรอง / กู้คืน</h2><p class="muted">ส่งออกข้อมูลทั้งหมดเป็นไฟล์ JSON เพื่อเก็บสำรองไว้ในอุปกรณ์ของคุณ</p><div class="actions"><button class="primary" id="exportBtn">ส่งออก Backup</button><label class="secondary" style="display:inline-block">นำเข้า Backup<input type="file" id="importFile" accept=".json,application/json" hidden></label></div><div class="actions"><button class="danger" id="clearBtn">ล้างข้อมูลในเครื่อง</button></div><p class="tiny warn">การล้างข้อมูลไม่สามารถย้อนกลับได้ ควรส่งออก Backup ก่อนทุกครั้ง</p></div></section>
+<footer>ARAYA · ADD MORE, NEVER ERASE · USER-PROVIDED ≠ VERIFIED · UNKNOWN SOURCE = HOLD</footer>
+</main>
+<script>
+const KEY='araya_tc_home_local_a';
+const $=id=>document.getElementById(id);
+const now=()=>new Date().toISOString();
+const hash=async s=>{const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');};
+let db={schema:'ARAYA_LOCAL_A',cells:[],observations:[],ledger:[]};
+function load(){try{const x=JSON.parse(localStorage.getItem(KEY));if(x&&x.schema==='ARAYA_LOCAL_A')db=x;}catch(e){}}
+function save(){localStorage.setItem(KEY,JSON.stringify(db));render();}
+async function log(type,ref,summary){const prev=db.ledger.length?db.ledger[db.ledger.length-1].entry_hash:'GENESIS';const payload={seq:db.ledger.length+1,type,ref,summary,timestamp:now(),parent_hash:prev};payload.entry_hash=await hash(JSON.stringify(payload));db.ledger.push(payload);localStorage.setItem(KEY,JSON.stringify(db));}
+function uid(prefix){return prefix+'-'+Date.now().toString(36).toUpperCase()+'-'+Math.random().toString(36).slice(2,7).toUpperCase();}
+async function addCell(name,role,parent,note){if(!name.trim())return alert('กรุณาใส่ชื่อเซลล์');if(db.cells.some(c=>c.cell_id===name.trim()))return alert('Cell ID นี้มีแล้ว');if(parent&&!db.cells.some(c=>c.cell_id===parent))return alert('ไม่พบเซลล์แม่');const c={cell_id:name.trim(),role,parent_cell_id:parent||null,home_cell_id:'TC-HOME',depth:parent?(db.cells.find(x=>x.cell_id===parent).depth+1):0,generation:parent?(db.cells.find(x=>x.cell_id===parent).generation+1):0,created_at:now(),note,fingerprint:await hash([name.trim(),role,parent||'',now()].join('|')),status:'REGISTERED'};db.cells.push(c);await log('CELL_REGISTERED',c.cell_id,'New local cell record');save();}
+function render(){ $('cellCount').textContent=db.cells.length;$('obsCount').textContent=db.observations.length;$('ledgerCount').textContent=db.ledger.length;
+ const opts=db.cells.map(c=>`<option value="${esc(c.cell_id)}">${esc(c.cell_id)}</option>`).join('');
+ $('parentCell').innerHTML='<option value="">ไม่มี / ROOT</option>'+opts;$('obsCell').innerHTML=opts||'<option value="">ยังไม่มีเซลล์</option>';
+ $('cellList').innerHTML=db.cells.length?db.cells.map(c=>`<div class="item"><b>${esc(c.cell_id)}</b><span class="pill">${esc(c.role)}</span><br><small>Parent: ${esc(c.parent_cell_id||'NONE')} · Depth ${c.depth} · Gen ${c.generation}</small><br><small>Fingerprint: ${c.fingerprint.slice(0,20)}…</small></div>`).join(''):'<p class="muted">ยังไม่มีเซลล์ กดสร้างเซลล์ตัวอย่างหรือเพิ่มเซลล์ได้เลย</p>';
+ $('obsList').innerHTML=db.observations.slice().reverse().slice(0,12).map(o=>`<div class="item"><b>${esc(o.source_id)}</b><br>${esc(o.text)}<br><small>${esc(o.cell_id)} · ${esc(o.timestamp)} · ${esc(o.quality)}</small></div>`).join('')||'<p class="muted">ยังไม่มีข้อมูล</p>';
+ $('lineageList').innerHTML=db.cells.map(c=>`<div class="item"><b>${esc(c.cell_id)}</b> ← ${esc(c.parent_cell_id||'ROOT')}<br><small>Generation ${c.generation} · Depth ${c.depth}</small></div>`).join('')||'<p class="muted">ไม่มีข้อมูล lineage</p>';
+ $('ledgerList').innerHTML=db.ledger.slice().reverse().slice(0,30).map(e=>`<div class="item"><b>#${e.seq} ${esc(e.type)}</b><br><small>${esc(e.ref)} · ${esc(e.timestamp)}</small><br><small>Hash: ${e.entry_hash.slice(0,28)}…</small></div>`).join('')||'<p class="muted">Ledger ว่าง</p>';
+}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('nav button').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.querySelectorAll('.tab').forEach(x=>x.classList.add('hidden'));$(b.dataset.tab).classList.remove('hidden');});
+$('addCell').onclick=()=>addCell($('newCellName').value,$('newCellRole').value,$('parentCell').value,$('newCellNote').value).then(()=>{$('newCellName').value='';$('newCellNote').value='';});
+$('addObs').onclick=async()=>{const cell=$('obsCell').value,source=$('obsSource').value.trim(),text=$('obsText').value.trim();if(!cell||!source||!text)return alert('กรุณากรอกเซลล์ แหล่งข้อมูล และรายละเอียด');if(!$('obsConsent').checked)return alert('ต้องยืนยันสิทธิ์ก่อนบันทึก');const o={observation_id:uid('OBS'),cell_id:cell,source_id:source,text,unit:$('obsUnit').value,quality:$('obsQuality').value,consent_status:'USER_CONFIRMED_FOR_TEST',timestamp:now()};db.observations.push(o);await log('OBSERVATION_ADDED',o.observation_id,'Local test observation');save();$('obsSource').value='';$('obsText').value='';$('obsUnit').value='';$('obsConsent').checked=false;};
+$('seedBtn').onclick=async()=>{if(db.cells.length)return alert('มีข้อมูลเซลล์อยู่แล้ว');await addCell('TC-HOME','TC-HOME','', 'Root registry');await addCell('TC-SENSOR-001','TC-SENSOR','TC-HOME','Sensor role placeholder');await addCell('TC-MINER-001','TC-MINER','TC-HOME','Mining role placeholder');alert('สร้างระเบียนตัวอย่าง 3 เซลล์แล้ว');};
+$('verifyBtn').onclick=async()=>{let prev='GENESIS',ok=true;for(const e of db.ledger){const copy={...e};delete copy.entry_hash;if(e.parent_hash!==prev||await hash(JSON.stringify(copy))!==e.entry_hash){ok=false;break;}prev=e.entry_hash;}$('health').textContent=ok?'สถานะ: LEDGER CHECK PASSED':'สถานะ: LEDGER CHECK FAILED';$('health').className=ok?'good':'warn';alert(ok?'Ledger ตรวจสอบผ่าน':'พบความไม่ตรงกันใน Ledger');};
+$('exportBtn').onclick=()=>{const blob=new Blob([JSON.stringify(db,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='ARAYA_LOCAL_BACKUP.json';a.click();URL.revokeObjectURL(a.href);};
+$('importFile').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const x=JSON.parse(await f.text());if(x.schema!=='ARAYA_LOCAL_A'||!Array.isArray(x.cells)||!Array.isArray(x.ledger))throw Error();if(!confirm('นำเข้าข้อมูลจะแทนที่ข้อมูลปัจจุบันในเครื่อง ดำเนินการหรือไม่?'))return;db=x;save();alert('นำเข้าข้อมูลแล้ว');}catch(err){alert('ไฟล์ไม่ถูกต้อง');}e.target.value='';};
+$('clearBtn').onclick=()=>{if(confirm('ยืนยันล้างข้อมูลทั้งหมดในเครื่อง? การกระทำนี้ย้อนกลับไม่ได้')){db={schema:'ARAYA_LOCAL_A',cells:[],observations:[],ledger:[]};save();}};
+load();render();
+</script>
+</body></html>
