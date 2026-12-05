@@ -1,12 +1,13 @@
 {
   "room_protocol": "ARAYA-ECHO-ROOM-A",
   "room_id": "NEBULA-N001-GITHUB-ECHO",
-  "sequence": 1,
-  "canonical_body": "{\"protocol\":\"ARAYA-ECHO-ROOM-A\",\"sequence\":1,\"event_id\":\"ECHO-DEMO-0001\",\"source\":\"TC-HOME-SIM\",\"destination\":\"ROOM-ALL\",\"event_time\":\"2026-12-06T00:00:00Z\",\"payload\":\"ARAYA echo-room bootstrap event; demonstration data only.\",\"execution_authorized\":false}",
-  "sha256": "036e50616e4f8a12cc8ea2cacd2c0251ad1e0b386fbe5929dfc8cc40572399d2",
-  "status": "DEMO_ONLY",
-  "note": "Public read-only bootstrap event. Never put secrets or personal data here.",
-  "event_id": "ECHO-DEMO-0001",
-  "event_path": "echo/events/ECHO-DEMO-0001.json",
-  "execution_authorized": false
+  "sequence": 2,
+  "canonical_body": "{\"destination\":\"NEBULA-N001-GITHUB-ECHO\",\"event_id\":\"ECHO-ACCOUNT-CONSOLIDATION-0002\",\"event_time\":\"2026-12-05T23:14:41Z\",\"execution_authorized\":false,\"lineage_previous_sha256\":\"036e50616e4f8a12cc8ea2cacd2c0251ad1e0b386fbe5929dfc8cc40572399d2\",\"payload\":\"Account-wide conversation-context consolidation report added; coverage is limited to retrievable prior context and is not an exhaustive raw-chat export.\",\"protocol\":\"ARAYA-ECHO-ROOM-A\",\"sequence\":2,\"source\":\"CHATGPT_ACCOUNT_CONTEXT_RETRIEVAL\"}",
+  "sha256": "0aacc8651fb7b587fa9164424205f3fb6bf81cdb8a815a12dfae6e71055aa177",
+  "previous_sha256": "036e50616e4f8a12cc8ea2cacd2c0251ad1e0b386fbe5929dfc8cc40572399d2",
+  "status": "ACCOUNT_CONSOLIDATION_APPENDED_PARTIAL_COVERAGE",
+  "event_id": "ECHO-ACCOUNT-CONSOLIDATION-0002",
+  "event_path": "echo/events/ECHO-ACCOUNT-CONSOLIDATION-0002.json",
+  "execution_authorized": false,
+  "note": "Append-only room pointer. Event is documentation metadata only; not an execution or heartbeat proof."
 }
