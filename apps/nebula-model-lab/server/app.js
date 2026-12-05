@@ -110,6 +110,6 @@ export function createApp({ interactionCreate, apiKey = process.env.GEMINI_API_K
 
 async function getGeminiInteractionCreate(key) {
   const { GoogleGenAI } = await import("@google/genai");
-  const ai = new GoogleGenAI({ apiKey: key });
+  const ai = new GoogleGenAI({ enterprise: true, apiKey: key });
   return (request) => ai.interactions.create(request);
 }
