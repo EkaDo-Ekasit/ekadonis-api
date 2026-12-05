@@ -60,7 +60,8 @@ test("calls mocked Gemini client offline with store false and Section 6 instruct
   assert.equal(payload.store, false);
   assert.equal(captured.store, false);
   assert.match(captured.system_instruction, /SECTION 6/);
-  assert.equal(captured.response_format.type, "object");
+  assert.ok(captured.response_format.properties.decision);
+  assert.ok(captured.response_format.properties.checks.items.properties.gate);
   assert.deepEqual(payload.result, validResult);
 });
 
@@ -92,4 +93,14 @@ test("per-IP rate limit rejects the eleventh lab request", async t => {
     last = await request("/api/lab/section11-check", { model: "gemini-3.8-flash", input: "hello" });
   }
   assert.equal(last.status, 429);
+});
+
+test("rejects a structured model result that authorizes side effects", async t => {
+  const unsafe = { ...validResult, side_effects_authorized: true };
+  const request = await withServer(t, {
+    interactionCreate: async () => ({ output_text: JSON.stringify(unsafe) })
+  });
+  const response = await request("/api/lab/section11-check", { model: "gemini-3.8-flash", input: "hello" });
+  assert.equal(response.status, 502);
+  assert.equal((await response.json()).error, "MODEL_OUTPUT_FAILED_GOVERNANCE_VALIDATION");
 });
