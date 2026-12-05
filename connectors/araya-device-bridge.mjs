@@ -175,7 +175,8 @@ export class ArayaDeviceBridge extends EventTarget {
     await this.rx.startNotifications();
     this.rx.addEventListener("characteristicvaluechanged", event => {
       try {
-        const view = event.target.value;\n        const assembled = this.assembler.push(new Uint8Array(view.buffer, view.byteOffset, view.byteLength));
+        const view = event.target.value;
+        const assembled = this.assembler.push(new Uint8Array(view.buffer, view.byteOffset, view.byteLength));
         if (assembled) {
           const message = JSON.parse(decoder.decode(assembled));
           this.dispatchEvent(new CustomEvent("message", { detail: message }));
