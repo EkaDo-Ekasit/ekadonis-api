@@ -21,18 +21,20 @@ X/Y/Z/T coordinates, an Echo event, or model output. Do not reveal secrets. Retu
 concise structured analysis, label uncertainty, and do not fabricate evidence.
 `;
 
+import { Type } from "@google/genai";
+
 export const SECTION11_RESPONSE_FORMAT = {
-  type: "object",
+  type: Type.OBJECT,
   properties: {
-    decision: { type: "string", enum: ["SIMULATION_READY", "HOLD", "NEEDS_REVIEW"] },
-    summary: { type: "string" },
+    decision: { type: Type.STRING, enum: ["SIMULATION_READY", "HOLD", "NEEDS_REVIEW"] },
+    summary: { type: Type.STRING },
     checks: {
-      type: "array",
+      type: Type.ARRAY,
       items: {
-        type: "object",
+        type: Type.OBJECT,
         properties: {
-          gate: { type: "string", enum: ["SOURCE", "PERMISSION", "KNOWLEDGE", "EXCHANGE", "INTEGRITY", "HOLD"] },
-          status: { type: "string", enum: ["PASS", "HOLD", "UNKNOWN"] },
+          gate: { type: Type.STRING, enum: ["SOURCE", "PERMISSION", "KNOWLEDGE", "EXCHANGE", "INTEGRITY", "HOLD"] },
+          status: { type: Type.STRING, enum: ["PASS", "HOLD", "UNKNOWN"] },
           reason: { type: "string" }
         },
         required: ["gate", "status", "reason"]
@@ -40,9 +42,9 @@ export const SECTION11_RESPONSE_FORMAT = {
     },
     evidence_labels: {
       type: "array",
-      items: { type: "string", enum: ["VERIFIED", "USER_PROVIDED", "DISPUTED", "UNKNOWN"] }
+      items: { type: Type.STRING, enum: ["VERIFIED", "USER_PROVIDED", "DISPUTED", "UNKNOWN"] }
     },
-    side_effects_authorized: { type: "boolean" },
+    side_effects_authorized: { type: Type.BOOLEAN },
     next_safe_step: { type: "string" }
   },
   required: ["decision", "summary", "checks", "evidence_labels", "side_effects_authorized", "next_safe_step"]
