@@ -1,0 +1,146 @@
+{
+  "protocol": "ARAYA-CAPABILITY-ROOM-A",
+  "registry_version": "0.1.0",
+  "project": "NEBULA N-001",
+  "system_label": "MINTRA_CAPABILITY_ECHO_ROOM",
+  "mode": "DOCUMENTATION_AND_SIMULATION_ONLY",
+  "policy": [
+    "ADD_MORE_NEVER_ERASE",
+    "VERIFY_BEFORE_INTEGRATION",
+    "USER_PROVIDED_IS_NOT_VERIFIED",
+    "UNKNOWN_SOURCE_IS_HOLD",
+    "NO_EXECUTION_CLAIM_WITHOUT_EVIDENCE"
+  ],
+  "runtime_boundary": {
+    "github_role": "VERSIONED_ARCHIVE_AND_COORDINATION",
+    "chatgpt_role": "HOSTED_ASSISTANT_RUNTIME",
+    "model_exportable": false,
+    "private_model_weights_in_repository": false,
+    "automatic_conversation_wakeup": false,
+    "live_status_requires_fresh_evidence": true
+  },
+  "status_legend": {
+    "DOCUMENTED": "Capability family described; no live adapter claim.",
+    "DISCOVER_AT_RUNTIME": "Availability and authorization must be checked in the active session.",
+    "ADAPTER_DESIGN_ONLY": "Protocol or scaffold exists; live operation is not established.",
+    "PERMISSION_PENDING": "User or account authorization is required.",
+    "VERIFIED": "A dated test record proves the stated scope only.",
+    "HOLD": "Unknown, unsupported, or insufficiently evidenced."
+  },
+  "capabilities": [
+    {
+      "id": "CAP-LANG-001",
+      "name": "Conversation and language",
+      "functions": ["explain", "translate", "summarize", "draft", "reason"],
+      "status": "DISCOVER_AT_RUNTIME",
+      "adapter": null,
+      "side_effects": false,
+      "notes": "Hosted assistant capability; not executable from GitHub."
+    },
+    {
+      "id": "CAP-RESEARCH-001",
+      "name": "Web research and source retrieval",
+      "functions": ["search", "open_source", "compare_sources", "cite"],
+      "status": "DISCOVER_AT_RUNTIME",
+      "adapter": null,
+      "side_effects": false,
+      "notes": "Requires an active supported search/retrieval tool."
+    },
+    {
+      "id": "CAP-FILES-001",
+      "name": "File and knowledge workflows",
+      "functions": ["search_files", "read_files", "create_artifacts", "validate_files"],
+      "status": "DISCOVER_AT_RUNTIME",
+      "adapter": null,
+      "side_effects": "MAY_WRITE_WITH_AUTHORIZATION",
+      "notes": "Access is limited to files and libraries authorized in the active session."
+    },
+    {
+      "id": "CAP-GITHUB-001",
+      "name": "GitHub repository and CI workflows",
+      "functions": ["read_repository", "create_branch_files", "inspect_commits", "inspect_workflows"],
+      "status": "DISCOVER_AT_RUNTIME",
+      "adapter": "GitHub connector",
+      "side_effects": "REPOSITORY_WRITES_REQUIRE_EXPLICIT_SCOPE",
+      "notes": "Repository access does not imply permission to change the default branch."
+    },
+    {
+      "id": "CAP-PRODUCTIVITY-001",
+      "name": "Email and calendar",
+      "functions": ["search_email", "read_email", "draft_email", "read_calendar", "manage_events"],
+      "status": "PERMISSION_PENDING",
+      "adapter": "Authorized email/calendar connectors",
+      "side_effects": "YES",
+      "notes": "Account connection and action-specific authorization are required."
+    },
+    {
+      "id": "CAP-DATA-001",
+      "name": "Data analysis and visualization",
+      "functions": ["calculate", "validate_data", "analyze", "chart", "report"],
+      "status": "DISCOVER_AT_RUNTIME",
+      "adapter": null,
+      "side_effects": false,
+      "notes": "A result must identify its source data and calculation scope."
+    },
+    {
+      "id": "CAP-CREATIVE-001",
+      "name": "Image and design production",
+      "functions": ["generate_image", "edit_image", "design_workflow"],
+      "status": "DISCOVER_AT_RUNTIME",
+      "adapter": null,
+      "side_effects": false,
+      "notes": "Image generation returns rendered images, not a portable copy of the model."
+    },
+    {
+      "id": "CAP-COMMERCE-001",
+      "name": "Shopping, travel and reservations",
+      "functions": ["search_products", "compare_options", "search_travel", "check_reservations"],
+      "status": "DISCOVER_AT_RUNTIME",
+      "adapter": "Provider-specific connectors",
+      "side_effects": "PURCHASE_OR_BOOKING_REQUIRES_CONFIRMATION",
+      "notes": "Availability and pricing must be checked live with the relevant provider."
+    },
+    {
+      "id": "CAP-DEVICE-001",
+      "name": "Device and edge connectivity",
+      "functions": ["ble_transport_design", "https_gateway_design", "esp32_echo_receiver"],
+      "status": "ADAPTER_DESIGN_ONLY",
+      "adapter": "ARAYA device bridge and ESP32 example",
+      "side_effects": "DEVICE_COMMANDS_DISABLED_BY_DEFAULT",
+      "notes": "No physical device pairing or end-to-end hardware verification is implied."
+    },
+    {
+      "id": "CAP-AUTOMATION-001",
+      "name": "Scheduled and event-driven automation",
+      "functions": ["scheduled_jobs", "workflow_dispatch", "append_echo_event"],
+      "status": "ADAPTER_DESIGN_ONLY",
+      "adapter": "GitHub Actions",
+      "side_effects": "REPOSITORY_WRITE",
+      "notes": "Scheduled workflow activation depends on GitHub default-branch rules."
+    }
+  ],
+  "adapter_contract": {
+    "required_fields": [
+      "adapter_id",
+      "capability_id",
+      "direction",
+      "data_classes",
+      "permissions",
+      "side_effects",
+      "timeout_policy",
+      "retry_policy",
+      "audit_event_schema",
+      "verification_evidence"
+    ],
+    "default_direction": "READ_ONLY",
+    "default_permission": "DENY_UNTIL_AUTHORIZED",
+    "unknown_source_action": "HOLD",
+    "failed_verification_action": "HOLD"
+  },
+  "echo": {
+    "event_schema": "schemas/echo-event.schema.json",
+    "append_only": true,
+    "public_room_sensitive_data_allowed": false,
+    "heartbeat_proves_only_workflow_execution": true
+  }
+}
