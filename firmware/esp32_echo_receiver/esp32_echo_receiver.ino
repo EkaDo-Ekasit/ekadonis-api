@@ -11,7 +11,11 @@
 #include <HTTPClient.h>
 #include <ArduinoJson.h>
 #include <mbedtls/sha256.h>
-#include "secrets.h"  // Copy secrets.example.h to secrets.h and fill local values.
+#if __has_include("secrets.h")
+  #include "secrets.h"
+#else
+  #include "secrets.example.h" // Demo placeholders; create local secrets.h for hardware.
+#endif
 
 static const char* ROOM_INDEX_URL =
   "https://raw.githubusercontent.com/EkaDo-Ekasit/ekadonis-api/n001-bridge-live/echo/room-index.json";
