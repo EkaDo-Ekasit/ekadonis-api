@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#17152b">
+<title>ARAYA :: EKG Echo Dashboard</title>
+<style>
+:root{color-scheme:dark;--bg:#100f1c;--panel:#1d1a2c;--line:#413a58;--pink:#ff91c9;--cyan:#8ce6df;--green:#8be0ad;--amber:#ffd27d;--red:#ff8c9c;--muted:#bdb5d0}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(155deg,#19162b,#0e101a);color:#f8f5ff;font:14px system-ui,sans-serif}
+main{max-width:1100px;margin:auto;padding:20px 14px 48px}h1{font-size:22px;margin:0}h2{font-size:16px;margin:0 0 12px}.sub,.muted{color:var(--muted)}.sub{font-size:12px;margin:5px 0 16px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:14px;margin:12px 0}
+.banner{border:1px solid #72516e;background:#32253a;border-radius:12px;padding:12px;line-height:1.5;font-size:12px}
+.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.metric{background:#151423;border:1px solid var(--line);border-radius:12px;padding:12px}.metric b{display:block;font-size:23px}.metric span{font-size:11px;color:var(--muted)}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}button,.filebtn{border:0;border-radius:10px;padding:10px 13px;font:inherit;font-weight:700;cursor:pointer;background:var(--pink);color:#231626}button.secondary{background:#39334f;color:#fff;border:1px solid #5b5277}button:focus-visible,input:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+input{min-width:0;max-width:100%;padding:10px;border:1px solid var(--line);border-radius:9px;background:#11101d;color:#fff;font:inherit}
+.nodegrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:10px}.node{background:#151423;border:1px solid var(--line);border-radius:12px;padding:12px;min-width:0}.nodehead{display:flex;justify-content:space-between;gap:8px;align-items:center}.nodehead strong{overflow-wrap:anywhere}.pill{font-size:10px;border-radius:99px;padding:4px 8px;background:#3c3650;color:#eee}.pill.sim{color:var(--cyan)}.pill.hold{color:var(--amber)}.pill.missed{color:var(--red)}
+canvas{display:block;width:100%;height:104px;margin:10px 0;background:#0d111a;border:1px solid #34334a;border-radius:8px}.phases{display:flex;gap:5px}.phase{flex:1;text-align:center;padding:6px 2px;border-radius:7px;background:#28243a;color:#c9c1d8;font-weight:700}.phase.active{background:#56364f;color:#ffd4eb;box-shadow:inset 0 0 0 1px var(--pink)}
+.small{font-size:11px;color:var(--muted);line-height:1.5}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:12px}th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);white-space:nowrap}th{color:var(--muted)}
+footer{font-size:11px;color:var(--muted);padding:8px}
+@media(max-width:560px){.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.controls>*{flex:1 1 130px}h1{font-size:19px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>ARAYA :: EKG ECHO DASHBOARD</h1>
+<div class="sub">NEBULA N-001 · Per-Node / Per-Room Pulse Monitor · Protocol ARAYA-EKG-ECHO-A</div>
+</header>
+<div class="banner"><b>SIMULATION ONLY</b> — กราฟ P-Q-R-S-T เป็นสัญลักษณ์จังหวะเหตุการณ์ของซอฟต์แวร์ ไม่ใช่คลื่นไฟฟ้าหัวใจทางการแพทย์ และไม่ใช่หลักฐานว่าอุปกรณ์หรือระบบภายนอกออนไลน์อยู่ ข้อมูลตัวอย่างทำงานภายในหน้านี้เท่านั้น</div>
+
+<section class="panel">
+<h2>สถานะภาพรวม</h2>
+<div class="metrics">
+<div class="metric"><b id="mNodes">0</b><span>Node pairs</span></div>
+<div class="metric"><b id="mCycles">0</b><span>Completed cycles</span></div>
+<div class="metric"><b id="mHeld">0</b><span>HOLD / Unknown</span></div>
+<div class="metric"><b id="mEvents">0</b><span>Simulated events</span></div>
+</div>
+</section>
+
+<section class="panel">
+<h2>ควบคุมการจำลอง</h2>
+<div class="controls">
+<button id="runBtn">เริ่ม / เล่นต่อ</button>
+<button id="pauseBtn" class="secondary">หยุดชั่วคราว</button>
+<button id="stepBtn" class="secondary">เดินหนึ่งเฟส</button>
+<button id="resetBtn" class="secondary">เริ่มรอบใหม่</button>
+</div>
+<div class="controls" style="margin-top:10px">
+<label class="small">Node IDs<br><input id="nodesInput" value="NODE-A,NODE-B" aria-label="Node IDs"></label>
+<label class="small">Room IDs<br><input id="roomsInput" value="GITHUB-ECHO,NOTEBOOKLM,AI-STUDIO" aria-label="Room IDs"></label>
+<label class="small">จังหวะ (ms)<br><input id="intervalInput" type="number" min="100" max="3000" step="100" value="700" aria-label="Interval milliseconds"></label>
+<button id="applyBtn" class="secondary">สร้างชุดจำลอง</button>
+</div>
+<div class="small" id="runStatus" role="status" aria-live="polite">หยุดอยู่ · ยังไม่มีข้อมูลจากระบบจริง</div>
+</section>
+
+<section class="panel">
+<h2>กราฟแยกตาม Node / Room</h2>
+<div id="nodeGrid" class="nodegrid"></div>
+</section>
+
+<section class="panel">
+<h2>บันทึกเหตุการณ์ล่าสุด</h2>
+<div class="tablewrap"><table><thead><tr><th>เวลา (UTC)</th><th>Node</th><th>Room</th><th>Cycle</th><th>Phase</th><th>Status</th></tr></thead><tbody id="eventRows"><tr><td colspan="6" class="muted">ยังไม่มีเหตุการณ์</td></tr></tbody></table></div>
+</section>
+
+<section class="panel">
+<h2>นำเข้าข้อมูล JSONL (ถ้ามี)</h2>
+<p class="small">นำเข้าได้เฉพาะข้อมูลสำหรับแสดงผล หน้านี้ไม่ส่งข้อมูลกลับ GitHub และไม่เรียก API ภายนอก</p>
+<div class="controls"><input type="file" id="fileInput" accept=".jsonl,.ndjson,.txt,application/json" aria-label="เลือกไฟล์ JSONL"><button id="importBtn" class="secondary">ตรวจและนำเข้า</button></div>
+<div class="small" id="importStatus" role="status" aria-live="polite">ยังไม่ได้นำเข้าไฟล์</div>
+</section>
+<footer>ADD MORE, NEVER ERASE · execution_authorized=false · No network / no device control / no auto-approval.</footer>
+</main>
+<script>
+(function(){
+"use strict";
+const PHASES=["P","Q","R","S","T"];
+const COLORS={P:"#ff91c9",Q:"#8ce6df",R:"#ff91c9",S:"#8ce6df",T:"#ffd27d"};
+let pairs=[],timer=null,events=[],totalCycles=0;
+const $=id=>document.getElementById(id);
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function makePairs(nodes,rooms){
+ const out=[];
+ nodes.forEach(n=>rooms.forEach(r=>out.push({node:n,room:r,sequence:0,phaseIndex:0,cycle:1,history:[],status:"simulated",held:false})));
+ return out;
+}
+function stop(){if(timer){clearInterval(timer);timer=null;}}
+function stamp(){return new Date().toISOString();}
+function record(pair,phase){
+ pair.sequence++;
+ const ev={protocol:"ARAYA-EKG-ECHO-A",event_id:"LOCAL-"+pair.node+"-"+pair.room+"-"+pair.sequence,
+ node_id:pair.node,room_id:pair.room,cycle_id:pair.node+":"+pair.room+":C"+String(pair.cycle).padStart(6,"0"),
+ sequence:pair.sequence,event_time_utc:stamp(),phase,status:pair.held?"held":"simulated",execution_authorized:false};
+ pair.history.push(ev);events.unshift(ev);if(events.length>80)events.pop();
+ if(phase==="T"){totalCycles++;pair.cycle++;}
+ pair.phaseIndex=(pair.phaseIndex+1)%5;
+}
+function drawWave(canvas,pair){
+ const dpr=window.devicePixelRatio||1,w=Math.max(240,canvas.clientWidth),h=104;
+ canvas.width=w*dpr;canvas.height=h*dpr;
+ const ctx=canvas.getContext("2d");ctx.scale(dpr,dpr);ctx.clearRect(0,0,w,h);
+ ctx.strokeStyle="#34334a";ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(0,h/2);ctx.lineTo(w,h/2);ctx.stroke();
+ const pts=[[0,.5],[.17,.5],[.22,.42],[.27,.5],[.37,.5],[.405,.66],[.45,.08],[.49,.77],[.54,.5],[.69,.5],[.76,.31],[.83,.5],[1,.5]];
+ ctx.beginPath();pts.forEach((p,i)=>{const x=p[0]*w,y=p[1]*h;i?ctx.lineTo(x,y):ctx.moveTo(x,y);});
+ ctx.strokeStyle="#8ce6df";ctx.lineWidth=2;ctx.stroke();
+ const idx=pair.history.length?pair.history[pair.history.length-1].phaseIndex:0;
+ const phase=pair.history.length?pair.history[pair.history.length-1].phase:"—";
+ const x=[.22,.405,.45,.49,.76][Math.max(0,PHASES.indexOf(phase))]*w;
+ if(phase!=="—"){ctx.beginPath();ctx.arc(x,h/2,5,0,Math.PI*2);ctx.fillStyle=COLORS[phase];ctx.fill();}
+}
+function render(){
+ $("mNodes").textContent=pairs.length;$("mCycles").textContent=totalCycles;
+ $("mHeld").textContent=pairs.filter(p=>p.held).length;$("mEvents").textContent=events.length;
+ const grid=$("nodeGrid");grid.innerHTML="";
+ pairs.forEach((p,i)=>{
+ const latest=p.history[p.history.length-1],phase=latest?latest.phase:"—";
+ const card=document.createElement("article");card.className="node";
+ card.innerHTML='<div class="nodehead"><strong>'+esc(p.node)+' / '+esc(p.room)+'</strong><span class="pill '+(p.held?"hold":"sim")+'">'+(p.held?"HOLD":"SIMULATED")+'</span></div>'+
+ '<canvas id="wave'+i+'" aria-label="Stylized PQRST software event waveform"></canvas>'+
+ '<div class="phases">'+PHASES.map(x=>'<span class="phase '+(x===phase?"active":"")+'">'+x+'</span>').join("")+'</div>'+
+ '<p class="small">Sequence '+p.sequence+' · Cycle '+p.cycle+' · Last phase '+phase+'</p>'+
+ '<button class="secondary holdBtn" data-index="'+i+'">'+(p.held?"ปลด HOLD (demo)":"ตั้ง HOLD (demo)")+'</button>';
+ grid.appendChild(card);drawWave(card.querySelector("canvas"),p);
+ });
+ grid.querySelectorAll(".holdBtn").forEach(btn=>btn.addEventListener("click",()=>{const p=pairs[Number(btn.dataset.index)];p.held=!p.held;render();}));
+ $("eventRows").innerHTML=events.length?events.slice(0,20).map(e=>'<tr><td>'+esc(e.event_time_utc)+'</td><td>'+esc(e.node_id)+'</td><td>'+esc(e.room_id)+'</td><td>'+esc(e.cycle_id)+'</td><td><b>'+esc(e.phase)+'</b></td><td>'+esc(e.status)+'</td></tr>').join(""):'<tr><td colspan="6" class="muted">ยังไม่มีเหตุการณ์</td></tr>';
+}
+function step(){pairs.forEach(p=>record(p,PHASES[p.phaseIndex]));render();}
+function apply(){
+ stop();events=[];totalCycles=0;
+ const nodes=$("nodesInput").value.split(",").map(x=>x.trim()).filter(Boolean);
+ const rooms=$("roomsInput").value.split(",").map(x=>x.trim()).filter(Boolean);
+ if(!nodes.length||!rooms.length){$("runStatus").textContent="กรุณาระบุ Node และ Room อย่างน้อยหนึ่งรายการ";return;}
+ if(new Set(nodes).size!==nodes.length||new Set(rooms).size!==rooms.length){$("runStatus").textContent="พบ ID ซ้ำ กรุณาแก้ไขก่อน";return;}
+ if(nodes.length*rooms.length>24){$("runStatus").textContent="จำกัด 24 คู่ต่อการแสดงผลหนึ่งครั้ง";return;}
+ pairs=makePairs(nodes,rooms);$("runStatus").textContent="สร้าง "+pairs.length+" คู่ Node / Room ในโหมดจำลอง";render();
+}
+$("runBtn").addEventListener("click",()=>{if(timer)return;let ms=Math.max(100,Math.min(3000,Number($("intervalInput").value)||700));timer=setInterval(step,ms);$("runStatus").textContent="กำลังจำลองในหน้านี้เท่านั้น · ไม่มีการเชื่อมต่อภายนอก";});
+$("pauseBtn").addEventListener("click",()=>{stop();$("runStatus").textContent="หยุดชั่วคราว · ข้อมูลจำลองยังคงอยู่";});
+$("stepBtn").addEventListener("click",()=>{stop();step();$("runStatus").textContent="เดินหน้า 1 เฟส · SIMULATION ONLY";});
+$("resetBtn").addEventListener("click",()=>{apply();$("runStatus").textContent="เริ่มรอบใหม่แล้ว · ยังเป็นข้อมูลจำลอง";});
+$("applyBtn").addEventListener("click",apply);
+$("importBtn").addEventListener("click",async()=>{
+ const file=$("fileInput").files[0];if(!file){$("importStatus").textContent="กรุณาเลือกไฟล์ก่อน";return;}
+ try{
+ const text=await file.text();let rows;
+ if(file.name.endsWith(".jsonl")||file.name.endsWith(".ndjson"))rows=text.split(/\r?\n/).filter(Boolean).map(x=>JSON.parse(x));
+ else {const parsed=JSON.parse(text);rows=Array.isArray(parsed)?parsed:(parsed.events||[]);}
+ if(!Array.isArray(rows)||rows.length>5000)throw new Error("รูปแบบไม่ถูกต้องหรือเกิน 5000 events");
+ const required=["protocol","event_id","node_id","room_id","cycle_id","sequence","event_time_utc","phase","status","execution_authorized"];
+ rows.forEach(e=>{if(!e||required.some(k=>!(k in e)))throw new Error("ข้อมูลไม่ครบ");if(e.protocol!=="ARAYA-EKG-ECHO-A"||!PHASES.includes(e.phase)||e.execution_authorized!==false)throw new Error("Protocol/phase/permission ไม่ผ่าน");});
+ stop();events=rows.slice().sort((a,b)=>String(b.event_time_utc).localeCompare(String(a.event_time_utc))).slice(0,80);
+ const keys=[...new Set(rows.map(e=>e.node_id+"||"+e.room_id))];
+ pairs=keys.map(key=>{const [node,room]=key.split("||");const list=rows.filter(e=>e.node_id===node&&e.room_id===room).sort((a,b)=>a.sequence-b.sequence);return {node,room,sequence:list.length?list[list.length-1].sequence:0,phaseIndex:0,cycle:Math.floor(list.length/5)+1,history:list,status:"imported",held:list.some(e=>e.status==="held"||e.status==="unknown"),};});
+ totalCycles=rows.filter(e=>e.phase==="T").length;render();$("importStatus").textContent="นำเข้าเพื่อแสดงผล "+rows.length+" events · ตรวจโครงสร้างเบื้องต้นแล้ว (ไม่ใช่การยืนยันตัวตนผู้ส่ง)";
+ }catch(err){$("importStatus").textContent="นำเข้าไม่สำเร็จ: "+err.message;}
+});
+apply();
+})();
+</script>
+</body>
+</html>
