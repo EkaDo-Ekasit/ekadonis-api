@@ -6,6 +6,7 @@ export const MAX_INPUT_CHARS = 8000;
 const SECRET_PATTERN = /(?:\bAIza[0-9A-Za-z_-]{20,}\b|\bAQ[0-9A-Za-z._-]{10,}\b|\bsk-[A-Za-z0-9_-]{12,}\b|\bBearer\s+\S+)/i;
 
 export function validateLabInput(body = {}) {
+  if (!body || typeof body !== "object" || Array.isArray(body)) body = {};
   const model = body.model;
   const input = body.input;
   if (typeof model !== "string" || !MODEL_ALLOWLIST.has(model)) {
@@ -29,10 +30,14 @@ export function validateStructuredResult(value) {
   if (typeof value.summary !== "string" || !Array.isArray(value.checks) || !Array.isArray(value.evidence_labels)) return false;
   if (typeof value.side_effects_authorized !== "boolean" || value.side_effects_authorized !== false) return false;
   if (typeof value.next_safe_step !== "string") return false;
-  const gates = new Set(["SOURCE", "PERMISSION", "KNOWLEDGE", "EXCHANGE", "INTEGRITY", "HOLD"]);
+  const requiredGates = ["SOURCE", "PERMISSION", "KNOWLEDGE", "EXCHANGE", "INTEGRITY", "HOLD"];
   const statuses = new Set(["PASS", "HOLD", "UNKNOWN"]);
-  if (!value.checks.every(item => item && gates.has(item.gate) && statuses.has(item.status) && typeof item.reason === "string")) return false;
+  if (value.checks.length !== requiredGates.length) return false;
+  if (!value.checks.every(item => item && requiredGates.includes(item.gate) && statuses.has(item.status) && typeof item.reason === "string")) return false;
+  if (new Set(value.checks.map(item => item.gate)).size !== requiredGates.length) return false;
   if (!value.evidence_labels.every(label => ["VERIFIED", "USER_PROVIDED", "DISPUTED", "UNKNOWN"].includes(label))) return false;
+  const containsUnknown = value.evidence_labels.includes("UNKNOWN") || value.checks.some(item => item.status === "UNKNOWN" || item.status === "HOLD");
+  if (containsUnknown && value.decision === "SIMULATION_READY") return false;
   return true;
 }
 
