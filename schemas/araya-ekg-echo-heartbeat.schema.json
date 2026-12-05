@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/EkaDo-Ekasit/ekadonis-api/blob/n001-bridge-live/schemas/araya-ekg-echo-heartbeat.schema.json",
+  "title": "ARAYA EKG Echo Heartbeat Event",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "protocol",
+    "event_id",
+    "node_id",
+    "room_id",
+    "cycle_id",
+    "sequence",
+    "event_time_utc",
+    "phase",
+    "status",
+    "execution_authorized"
+  ],
+  "properties": {
+    "protocol": {
+      "const": "ARAYA-EKG-ECHO-A"
+    },
+    "event_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "node_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "room_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "cycle_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sequence": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "event_time_utc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "phase": {
+      "enum": [
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T"
+      ]
+    },
+    "status": {
+      "enum": [
+        "observed",
+        "simulated",
+        "missed",
+        "held",
+        "unknown"
+      ]
+    },
+    "source": {
+      "type": "string"
+    },
+    "evidence_ref": {
+      "type": "string"
+    },
+    "permission_ref": {
+      "type": "string"
+    },
+    "payload_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "execution_authorized": {
+      "const": false
+    },
+    "note": {
+      "type": "string"
+    }
+  }
+}
