@@ -39,6 +39,13 @@ class EchoReceiverTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "SEQUENCE_MUST_INCREASE"):
             store.append(event(1, "ECHO-2"))
 
+
+    def test_committed_github_room_index_is_valid(self):
+        from pathlib import Path
+        index_path = Path(__file__).resolve().parents[1] / "echo" / "room-index.json"
+        index = __import__("json").loads(index_path.read_text(encoding="utf-8"))
+        self.assertEqual(verify_index(index)["event_id"], "ECHO-DEMO-0001")
+
     def test_verifies_room_index_checksum(self):
         import hashlib, json
         item = event()
