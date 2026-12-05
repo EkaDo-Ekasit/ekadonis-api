@@ -42,9 +42,14 @@ class EchoReceiverTests(unittest.TestCase):
 
     def test_committed_github_room_index_is_valid(self):
         from pathlib import Path
-        index_path = Path(__file__).resolve().parents[1] / "echo" / "room-index.json"
-        index = __import__("json").loads(index_path.read_text(encoding="utf-8"))
-        self.assertEqual(verify_index(index)["event_id"], "ECHO-DEMO-0001")
+        import json
+        root = Path(__file__).resolve().parents[1]
+        index = json.loads((root / "echo" / "room-index.json").read_text(encoding="utf-8"))
+        verified = verify_index(index)
+        self.assertEqual(verified["event_id"], index["event_id"])
+        self.assertEqual(verified["sequence"], index["sequence"])
+        event_path = root / index["event_path"]
+        self.assertEqual(event_path.read_text(encoding="utf-8").strip(), index["canonical_body"])
 
     def test_verifies_room_index_checksum(self):
         import hashlib, json
