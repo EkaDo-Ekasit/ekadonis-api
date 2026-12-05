@@ -6,7 +6,7 @@ Full-stack React + Node.js prototype. Target branch: `n001-bridge-live`.
 
 - `SIMULATION_ONLY` at all times.
 - Persistent UI banner: `MODE: SIMULATION_ONLY | GITHUB: NOT_CONNECTED | NOTEBOOKLM: NOT_CONNECTED | HARDWARE: NOT_CONNECTED`.
-- No GitHub, NotebookLM, Bluetooth, Wi-Fi, ESP32, phone, or browser-device connection is implemented.
+- The only permitted outbound request is a user-triggered Gemini model inference through Section 11. It may consume API quota and sends the prompt to Google. No GitHub, NotebookLM, Bluetooth, Wi-Fi, ESP32, phone, or browser-device connection is implemented.
 - Device schema exports permanently set `hardware_connected: false`, `simulation_only: true`, and `execution_authorized: false`.
 - P-Q-R-S-T and X/Y/Z/T are symbolic software simulation only, not medical measurements.
 - GP PASS requires six checked items and an explicit named Human GP Sign-off.
