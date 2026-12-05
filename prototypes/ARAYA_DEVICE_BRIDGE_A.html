@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#17152b"><title>ARAYA Device Bridge A</title>
+<style>
+:root{color-scheme:dark;--bg:#11101d;--panel:#201d32;--line:#46405f;--pink:#ff91c9;--cyan:#8ce6df;--muted:#bbb4d0}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(160deg,#17152b,#10101d);color:#f8f5ff;font:15px system-ui,sans-serif}
+main{max-width:720px;margin:auto;padding:18px 14px 42px}h1{font-size:22px;margin:0}h2{font-size:16px;margin:0 0 10px}.sub{color:var(--muted);font-size:12px;margin:5px 0 16px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:15px;margin:12px 0}
+.note{background:#39263a;border:1px solid #704b70;padding:12px;border-radius:12px;font-size:13px;line-height:1.5}
+label{display:block;color:var(--muted);font-size:12px;margin:10px 0 5px}input,textarea{width:100%;padding:11px;border-radius:10px;border:1px solid var(--line);background:#11101d;color:white;font:inherit}textarea{min-height:90px}
+button{border:0;border-radius:10px;padding:11px 14px;font-weight:700;cursor:pointer;background:var(--pink);color:#271525;margin:4px 4px 4px 0}button.secondary{background:#38334e;color:white;border:1px solid var(--line)}button:disabled{opacity:.4}
+.status{padding:10px;background:#141323;border:1px solid var(--line);border-radius:10px;color:var(--cyan);font-size:13px;overflow-wrap:anywhere}.small{font-size:11px;color:var(--muted);line-height:1.5}
+</style></head>
+<body><main>
+<h1>ARAYA <span style="color:var(--pink)">✦</span> DEVICE BRIDGE</h1>
+<p class="sub">Protocol A · Bluetooth LE + HTTPS Wi-Fi Gateway · user initiated</p>
+<div class="note"><b>Permission-first mode.</b> The browser only opens the Bluetooth chooser after you tap Connect. No background scan, auto-pairing, remote code execution, or automatic sending. Use test data only.</div>
+<section class="panel">
+<h2>1. Bluetooth LE</h2>
+<p class="small">Peripheral must implement the ARAYA GATT service UUID profile documented in ARAYA_DEVICE_BRIDGE_PROTOCOL_A.md. A normal speaker or printer will not automatically support this custom profile.</p>
+<button id="bleConnect">Choose & connect BLE device</button><button id="bleDisconnect" class="secondary">Disconnect</button>
+<div id="bleStatus" class="status">BLE: NOT CONNECTED</div>
+</section>
+<section class="panel">
+<h2>2. Wi-Fi Gateway</h2>
+<label>HTTPS gateway endpoint</label><input id="gatewayUrl" type="url" placeholder="https://gateway.example/v1/ripple">
+<label>Optional short-lived bearer token (not saved)</label><input id="gatewayToken" type="password" autocomplete="off">
+<button id="wifiSend" disabled>Send test envelope</button>
+<div id="wifiStatus" class="status">Gateway: NOT CONFIGURED</div>
+<p class="small">Requires a compatible HTTPS gateway, valid TLS certificate, CORS permission, and gateway authentication. This is not Wi-Fi device discovery.</p>
+</section>
+<section class="panel">
+<h2>3. Test envelope</h2>
+<label>Destination system ID</label><input id="destination" value="ARAYA-TEST-GATEWAY">
+<label>Payload reference (plain text only)</label><textarea id="payload">ARAYA connectivity test — data only; no execution.</textarea>
+<label><input id="sendConsent" type="checkbox" style="width:auto"> I authorize sending this test envelope to the selected destination.</label>
+<button id="makeEnvelope" class="secondary">Prepare envelope</button>
+<textarea id="packet" readonly placeholder="Prepared envelope appears here"></textarea>
+<button id="sendBle" disabled>Send over connected BLE</button>
+<button id="sendWifi" disabled>Send over HTTPS Gateway</button>
+<div id="result" class="status">Waiting for envelope.</div>
+</section>
+<p class="small">SHA-256 here is an integrity checksum, not sender authentication or a digital signature. Actual device interoperability is pending compatible firmware or gateway.</p>
+</main>
+<script type="module">
+import {ArayaDeviceBridge,createEnvelope,verifyEnvelope} from "../connectors/araya-device-bridge.mjs";
+const $=id=>document.getElementById(id);
+const bridge=new ArayaDeviceBridge();let envelope=null;let bleReady=false;
+function update(){const ok=!!envelope&&$("sendConsent").checked;$("sendBle").disabled=!(ok&&bleReady);$("sendWifi").disabled=!ok;$("wifiSend").disabled=!ok||!$("gatewayUrl").value.trim();}
+bridge.addEventListener("statechange",e=>{$("bleStatus").textContent="BLE: "+e.detail;bleReady=e.detail==="BLE_CONNECTED";update();});
+bridge.addEventListener("message",e=>{$("result").textContent="Device message received: "+JSON.stringify(e.detail);});
+bridge.addEventListener("bridgeerror",e=>{$("result").textContent="BLE receive error: "+e.detail.message;});
+$("bleConnect").onclick=async()=>{try{const d=await bridge.connectBluetooth();$("bleStatus").textContent="BLE: CONNECTED TO "+d.deviceName;bleReady=true;}catch(e){$("bleStatus").textContent="BLE ERROR: "+e.message;bleReady=false;}update();};
+$("bleDisconnect").onclick=async()=>{await bridge.disconnectBluetooth();bleReady=false;update();};
+$("makeEnvelope").onclick=async()=>{try{envelope=await createEnvelope({message_id:"ARAYA-"+crypto.randomUUID(),source_cell_id:"TC-HOME",source_fingerprint:"LOCAL-DEMO-ONLY",destination_system:$("destination").value.trim(),lineage_reference:"N001-ROOT-LINEAGE",payload_reference:$("payload").value});$("packet").value=JSON.stringify(envelope,null,2);await verifyEnvelope(envelope);$("result").textContent="Envelope prepared and checksum verified. Not sent."; }catch(e){$("result").textContent="PREPARE ERROR: "+e.message;envelope=null;}update();};
+$("sendConsent").onchange=update;
+$("gatewayUrl").oninput=update;
+$("sendBle").onclick=async()=>{if(!envelope||!$("sendConsent").checked)return;try{const r=await bridge.sendBluetooth(envelope);$("result").textContent="BLE frames written: "+r.frames+". Waiting for peripheral ACK; write completion is not delivery confirmation.";}catch(e){$("result").textContent="BLE SEND ERROR: "+e.message;}};
+async function sendWifi(){if(!envelope||!$("sendConsent").checked)return;try{const ack=await bridge.sendWifiGateway($("gatewayUrl").value,envelope,$("gatewayToken").value);$("result").textContent="Gateway acknowledged: "+JSON.stringify(ack);}catch(e){$("result").textContent="GATEWAY ERROR: "+e.message;}}
+$("sendWifi").onclick=sendWifi;$("wifiSend").onclick=sendWifi;
+</script></body></html>
