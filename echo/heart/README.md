@@ -1,0 +1,43 @@
+# ARAYA Echo Heart — GitHub Archive Room
+
+Status: HEARTBEAT WRITER IMPLEMENTED / SCHEDULE ACTIVATION HELD
+Target branch: n001-bridge-live
+Cadence design: every 5 minutes (GitHub Actions scheduled workflow)
+
+## Roles
+
+- GitHub Echo Room is the durable append-only archive.
+- The heartbeat writer creates one small data-only pulse record per successful run.
+- The room index points to the latest pulse and preserves the previous digest.
+- Receivers poll the index and accept only new, integrity-checked records.
+- The original simulator remains a test tool, not the archive's source of truth.
+
+## Important activation boundary
+
+GitHub Actions scheduled workflows run only from the repository's default branch.
+This project deliberately keeps all work on `n001-bridge-live` and does not merge to
+`main` without the owner's explicit instruction. Therefore the scheduled workflow
+stored on this branch is staged but dormant until the owner separately approves making
+the workflow available on the default branch. A manual run may also require the workflow
+to exist on the default branch.
+
+No heartbeat has been claimed to run continuously yet.
+
+## What a heartbeat means
+
+A pulse is an append-only timestamped event saying that the GitHub workflow executed.
+It is not proof that Mintra is conscious, that a physical device is online, or that every
+external system received the event. GitHub scheduling is best-effort and may be delayed.
+
+## Storage layout
+
+- `echo/events/ECHO-<UTC timestamp>-<run id>.json`: immutable event record.
+- `echo/room-index.json`: latest event pointer, exact canonical JSON body, SHA-256,
+  and previous event digest.
+- Corrections are new events. Never rewrite prior event records.
+
+## Privacy and permissions
+
+The current public room contains only non-sensitive system heartbeat metadata.
+Do not add personal data, health data, secrets, credentials, or private messages.
+The heartbeat has `execution_authorized: false` and cannot authorize device actions.
