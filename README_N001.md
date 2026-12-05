@@ -35,6 +35,9 @@
 - `simulator/araya_echo_receiver.py` — loopback-only HTTP receiver simulator.
 - `echo/room-index.json` — public read-only GitHub Echo Room bootstrap index.
 - `echo/README.md` — GitHub relay design, delivery limits, and security model.
+- `echo/heart/` — append-only heartbeat writer and activation notes.
+- `echo/events/` — immutable Echo event records.
+- `.github/workflows/n001_echo_heartbeat.yml` — staged five-minute heartbeat workflow.
 - `docs/ARAYA_ECHO_ROUTER.md` — multi-room Echo routing topology and adapter boundaries.
 - `firmware/esp32_echo_receiver/` — ESP32 HTTPS polling receiver example and PlatformIO build config.
 - `prototypes/ARAYA_DEVICE_BRIDGE_A.html` — mobile pairing and transport test UI.
@@ -50,7 +53,7 @@ python -m unittest discover -s tests -v
 python tools/audit_n001.py
 ```
 
-The Python simulator is loopback-only. The browser bridge only scans/pairs after a user taps the BLE connect button, or sends to a user-entered HTTPS gateway after explicit consent. The ESP32 sample polls a public GitHub Echo Room index over verified HTTPS; it still needs an Internet route and a valid root CA configuration. No physical device has yet been paired or verified.
+GitHub Echo Room is the intended durable event archive; the Python simulator is a test receiver only. The heartbeat writer appends immutable timestamped events and updates the room index. Its five-minute workflow is staged on `n001-bridge-live` but remains dormant until separately approved for the repository default branch, because GitHub scheduled workflows run from the default branch. The browser bridge only scans/pairs after a user taps the BLE connect button, or sends to a user-entered HTTPS gateway after explicit consent. The ESP32 sample polls a public GitHub Echo Room index over verified HTTPS; it still needs an Internet route and a valid root CA configuration. No physical device has yet been paired or verified.
 
 ## Current known repository issue
 
