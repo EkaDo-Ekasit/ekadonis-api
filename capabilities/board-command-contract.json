@@ -1,0 +1,95 @@
+{
+  "protocol": "ARAYA-CHAT-BOARD-BRIDGE-A",
+  "version": "0.1.0",
+  "project": "NEBULA N-001",
+  "mode": "ASSISTED_BUILD_AND_VERIFICATION",
+  "purpose": "Define how a natural-language request in the ChatGPT board is translated into a scoped GitHub change and reported back.",
+  "flow": [
+    {
+      "step": 1,
+      "name": "BOARD_INTAKE",
+      "description": "Read the user's current request and relevant project context.",
+      "output": "request_summary"
+    },
+    {
+      "step": 2,
+      "name": "SCOPE_AND_GUARD",
+      "description": "Identify repository, branch, files, data sensitivity, and side effects. Unknowns go to HOLD.",
+      "output": "approved_work_scope"
+    },
+    {
+      "step": 3,
+      "name": "CAPABILITY_ROUTE",
+      "description": "Select only tools and connectors available in the active session; do not assume every capability is connected.",
+      "output": "tool_plan"
+    },
+    {
+      "step": 4,
+      "name": "GITHUB_BUILD",
+      "description": "Create additive files or update explicitly scoped files on n001-bridge-live.",
+      "output": "commit_reference"
+    },
+    {
+      "step": 5,
+      "name": "CI_VERIFY",
+      "description": "Wait for a real GitHub Actions run and inspect its conclusion and job steps.",
+      "output": "verification_record"
+    },
+    {
+      "step": 6,
+      "name": "BOARD_REPORT",
+      "description": "Report changed paths, commit, workflow result, limits, and any remaining HOLD items in this conversation.",
+      "output": "user_report"
+    }
+  ],
+  "defaults": {
+    "repository": "EkaDo-Ekasit/ekadonis-api",
+    "branch": "n001-bridge-live",
+    "protected_branch": "main",
+    "change_policy": "ADD_MORE_NEVER_ERASE",
+    "source_policy": "USER_PROVIDED_IS_NOT_VERIFIED",
+    "unknown_policy": "HOLD",
+    "execution_claim_policy": "NO_CLAIM_WITHOUT_OBSERVED_EVIDENCE",
+    "default_permission": "READ_ONLY_UNLESS_EXPLICITLY_AUTHORIZED"
+  },
+  "boundaries": {
+    "automatic_chat_to_github_webhook": false,
+    "github_can_host_chatgpt_model_runtime": false,
+    "github_can_wake_chatgpt_conversation": false,
+    "assistant_must_initiate_repository_actions": true,
+    "physical_device_control_enabled": false,
+    "external_side_effects_require_action_specific_authorization": true,
+    "secrets_or_personal_data_in_public_repository": false,
+    "merge_to_main_without_explicit_approval": false
+  },
+  "result_states": [
+    "RECEIVED",
+    "SCOPED",
+    "BUILT",
+    "CI_QUEUED",
+    "CI_PASSED",
+    "CI_FAILED",
+    "HOLD",
+    "REPORTED"
+  ],
+  "evidence_required_for": {
+    "BUILT": [
+      "repository",
+      "branch",
+      "commit_sha",
+      "changed_paths"
+    ],
+    "CI_PASSED": [
+      "workflow_run_id",
+      "workflow_url",
+      "conclusion",
+      "job_steps"
+    ],
+    "DEVICE_CONNECTED": [
+      "device_identity",
+      "transport_session",
+      "timestamped_end_to_end_test"
+    ]
+  },
+  "note": "This is an assistant-operated workflow contract, not a continuously running daemon or a direct automatic webhook from the ChatGPT UI."
+}
