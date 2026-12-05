@@ -1,6 +1,10 @@
 # ARAYA local prototypes
 
-The original local HTML prototype `ARAYA_TC_HOME_LOCAL_A.html` is preserved here as a reference artifact.
-It is a browser-local prototype. Its localStorage data is not automatically uploaded, synchronized, or connected to GitHub or other devices.
+Both original HTML prototypes are preserved here as reference artifacts:
 
-The prototype includes a local data-clear control. Treat it as archival/demo code only; do not use it with important data. The separate ZIP starter package contains the other original prototype artifact.
+- `ARAYA_TC_HOME_LOCAL_A.html`
+- `ARAYA_TC_HOME_RIPPLE_A.html`
+
+They are browser-local prototypes. Their localStorage data is not automatically uploaded, synchronized, or connected to GitHub or other devices. The Ripple flow creates an envelope locally; it does not transmit it to a destination.
+
+The prototypes include a local data-clear control. Treat them as archival/demo code only; do not use them with important data. No prototype is installed on the user's phone by this repository update.
