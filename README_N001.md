@@ -35,6 +35,7 @@
 - `simulator/araya_echo_receiver.py` — loopback-only HTTP receiver simulator.
 - `echo/room-index.json` — public read-only GitHub Echo Room bootstrap index.
 - `echo/README.md` — GitHub relay design, delivery limits, and security model.
+- `docs/ARAYA_ECHO_ROUTER.md` — multi-room Echo routing topology and adapter boundaries.
 - `firmware/esp32_echo_receiver/` — ESP32 HTTPS polling receiver example and PlatformIO build config.
 - `prototypes/ARAYA_DEVICE_BRIDGE_A.html` — mobile pairing and transport test UI.
 - `prototypes/` — preserved HTML prototypes from the user's Library.
