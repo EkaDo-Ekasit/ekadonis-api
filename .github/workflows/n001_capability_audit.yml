@@ -1,0 +1,33 @@
+name: N001 Mintra Capability Registry Audit
+
+on:
+  push:
+    branches:
+      - n001-bridge-live
+    paths:
+      - "capabilities/**"
+      - "schemas/echo-event.schema.json"
+      - "tools/capability_audit.py"
+      - "tests/test_capability_audit.py"
+      - ".github/workflows/n001_capability_audit.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  capability-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout feature branch
+        uses: actions/checkout@v4
+        with:
+          ref: n001-bridge-live
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate capability registry
+        run: python tools/capability_audit.py
+      - name: Run capability audit tests
+        run: python -m unittest discover -s tests -p "test_capability_audit.py" -v
