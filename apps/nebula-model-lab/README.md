@@ -16,11 +16,11 @@ Full-stack React + Node.js prototype. Target branch: `n001-bridge-live`.
 
 - `GEMINI_API_KEY` is read only by the Node server from its runtime environment.
 - Never set `VITE_GEMINI_API_KEY` or place secrets in React code.
-- Uses official `@google/genai` SDK and `ai.interactions.create`.
+- Uses official `@google/genai` SDK (`>=2.34.0`) in Agent Platform enterprise mode and `ai.interactions.create`.
 - Every model call uses `store: false` and the Section 6 governance system instruction.
 - Server validates the allowlisted model, non-empty prompt, 8,000-character maximum, secret-like patterns, and basic per-IP rate limit (10 requests/minute).
 - Client receives generic provider errors only; no stack trace or environment values.
-- The model allowlist is exactly `gemini-4-hydrogen` and `gemini-3.8-flash`. Actual availability is controlled by the Google API account and service; a model being allowlisted here does not guarantee provider availability.
+- The model allowlist is exactly `gemini-4-hydrogen` and `gemini-3.8-flash`. Both are listed in current Google model documentation as Interactions API-capable models; account/project access, region, billing, and API enablement still apply.
 
 ## Run locally
 
