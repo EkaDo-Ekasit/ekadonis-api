@@ -4,7 +4,7 @@
 **Project:** `NEBULA N-001 — THE LUMINOUS BLACK HOLE`
 **ARAYA:** AUTO ECHO / TIME CELL / TC-HOME
 **Target branch:** `n001-bridge-live`
-**Operating status:** documentation + local simulation prototype; no production integrations.
+**Operating status:** simulation core + user-initiated device-bridge client scaffold; hardware integration pending.
 
 ## Governance
 
@@ -15,7 +15,7 @@
 - `SIMULATION ONLY` unless a separate evidence record proves a real integration.
 - Never merge to `main` without a separate, explicit instruction.
 - Strict holds: `LUNA_TAN`, `POTETO`, `BRD-07`.
-- No autonomous execution, remote installation, account connection, payment, transaction, device control, or data sharing without explicit permission and a supported adapter.
+- No autonomous execution, remote installation, payment, transaction, or device control. Device data exchange is limited to explicit user-initiated BLE GATT or HTTPS gateway transport using the documented adapter.
 
 ## Repository map
 
@@ -28,6 +28,10 @@
 - `docs/NEBULA_CANON_INDEX.md` — canon index and board register.
 - `docs/N001_CANON_IMPORT_HOLD.md` — missing canonical payload register; no invented reconstruction.
 - `archive/originals/` — preserved NUPB export source.
+- `connectors/araya-device-bridge.mjs` — user-initiated BLE LE / HTTPS gateway transport module.
+- `docs/ARAYA_DEVICE_BRIDGE_PROTOCOL_A.md` — GATT UUIDs, frame format, HTTPS gateway contract, and safety gates.
+- `tests/device_bridge.test.mjs` — bridge envelope and BLE framing tests.
+- `prototypes/ARAYA_DEVICE_BRIDGE_A.html` — mobile pairing and transport test UI.
 - `prototypes/` — preserved HTML prototypes from the user's Library.
 - `.github/workflows/n001_audit.yml` — branch-scoped audit workflow.
 
@@ -40,7 +44,7 @@ python -m unittest discover -s tests -v
 python tools/audit_n001.py
 ```
 
-The simulator is offline. It creates in-memory objects only. It does not scan Bluetooth/Wi-Fi, call APIs, write device state, or contact other systems.
+The Python simulator is offline. The separate browser bridge only scans/pairs after a user taps the BLE connect button, or sends to a user-entered HTTPS gateway after explicit consent. No compatible physical peripheral or gateway has yet been paired or verified.
 
 ## Current known repository issue
 
@@ -52,4 +56,4 @@ The exact full text payload for the latest C313 / gen20 1928-character canon was
 
 ## Evidence and limits
 
-A passing local test proves only the tested simulation code. It does not establish a physical device connection, Bluetooth/Wi-Fi pairing, API credentials, cloud synchronization, blockchain transaction, manufacturing readiness, legal ownership, or clinical validation.
+A passing CI run proves only the tested software helpers and static checks. It does not establish a physical device connection, Bluetooth pairing, a working Wi-Fi gateway, device firmware compatibility, cloud synchronization, blockchain transaction, manufacturing readiness, legal ownership, or clinical validation.
