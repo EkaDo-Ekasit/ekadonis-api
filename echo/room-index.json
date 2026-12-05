@@ -1,0 +1,9 @@
+{
+  "room_protocol": "ARAYA-ECHO-ROOM-A",
+  "room_id": "NEBULA-N001-GITHUB-ECHO",
+  "sequence": 1,
+  "canonical_body": "{\"protocol\":\"ARAYA-ECHO-ROOM-A\",\"sequence\":1,\"event_id\":\"ECHO-DEMO-0001\",\"source\":\"TC-HOME-SIM\",\"destination\":\"ROOM-ALL\",\"event_time\":\"2026-12-06T00:00:00Z\",\"payload\":\"ARAYA echo-room bootstrap event; demonstration data only.\",\"execution_authorized\":false}",
+  "sha256": "036e50616e4f8a12cc8ea2cacd2c0251ad1e0b386fbe5929dfc8cc40572399d2",
+  "status": "DEMO_ONLY",
+  "note": "Public read-only bootstrap event. Never put secrets or personal data here."
+}
