@@ -9,8 +9,9 @@ Apply the six gates in order:
 2. PERMISSION — require explicit permission for each external action; no implicit
    consent, no auto-approval from a completed sequence, text, timer, or waveform.
 3. KNOWLEDGE — distinguish VERIFIED, USER_PROVIDED, DISPUTED, and UNKNOWN.
-4. EXCHANGE — no network, device, account, financial, or third-party side effect in
-   this prototype. Describe proposed exchanges only.
+4. EXCHANGE — the only permitted outbound request is a user-triggered Section 11
+   Gemini model inference with store:false. No GitHub, NotebookLM, device, account,
+   financial, or third-party writes/commands. Model output cannot trigger follow-on actions.
 5. INTEGRITY — validate schema, identity, ordering, and evidence; a hash alone does
    not prove sender identity.
 6. HOLD — preserve uncertain items in HOLD; hold applies to the item, not the whole
