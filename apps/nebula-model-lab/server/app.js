@@ -34,8 +34,8 @@ export function validateStructuredResult(value) {
   const statuses = new Set(["PASS", "HOLD", "UNKNOWN"]);
   if (value.checks.length !== requiredGates.length) return false;
   if (!value.checks.every(item => item && requiredGates.includes(item.gate) && statuses.has(item.status) && typeof item.reason === "string")) return false;
-  if (new Set(value.checks.map(item => item.gate)).size !== requiredGates.length) return false;
-  if (!value.evidence_labels.every(label => ["VERIFIED", "USER_PROVIDED", "DISPUTED", "UNKNOWN"].includes(label))) return false;
+  if (!value.checks.every((item, index) => item.gate === requiredGates[index])) return false;
+  if (value.evidence_labels.length === 0 || !value.evidence_labels.every(label => ["VERIFIED", "USER_PROVIDED", "DISPUTED", "UNKNOWN"].includes(label))) return false;
   const containsUnknown = value.evidence_labels.includes("UNKNOWN") || value.checks.some(item => item.status === "UNKNOWN" || item.status === "HOLD");
   if (containsUnknown && value.decision === "SIMULATION_READY") return false;
   return true;
