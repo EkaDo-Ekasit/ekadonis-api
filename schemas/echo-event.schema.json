@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/araya/echo-event.schema.json",
+  "title": "ARAYA Echo Event",
+  "description": "Non-sensitive append-only metadata event. Replace the placeholder schema ID with a controlled project domain before external publication.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "protocol",
+    "event_id",
+    "sequence",
+    "event_time",
+    "source",
+    "destination",
+    "event_type",
+    "mode",
+    "execution_authorized",
+    "payload"
+  ],
+  "properties": {
+    "protocol": { "const": "ARAYA-ECHO-ROOM-A" },
+    "event_id": { "type": "string", "minLength": 1, "maxLength": 160 },
+    "sequence": { "type": "integer", "minimum": 1 },
+    "event_time": { "type": "string", "format": "date-time" },
+    "source": { "type": "string", "minLength": 1, "maxLength": 160 },
+    "destination": { "type": "string", "minLength": 1, "maxLength": 160 },
+    "event_type": {
+      "enum": [
+        "CAPABILITY_DISCOVERED",
+        "CAPABILITY_REGISTERED",
+        "PERMISSION_GRANTED",
+        "PERMISSION_REVOKED",
+        "CONNECTOR_STATUS",
+        "AUDIT_RESULT",
+        "HEARTBEAT",
+        "ERROR",
+        "CORRECTION"
+      ]
+    },
+    "mode": {
+      "enum": ["SIMULATION", "DOCUMENTATION", "LIVE_OBSERVATION"]
+    },
+    "execution_authorized": { "type": "boolean" },
+    "capability_id": { "type": ["string", "null"], "maxLength": 160 },
+    "correlation_id": { "type": ["string", "null"], "maxLength": 160 },
+    "payload": {
+      "type": "object",
+      "description": "Non-sensitive metadata only; never include credentials or private user content.",
+      "maxProperties": 32,
+      "additionalProperties": {
+        "type": ["string", "number", "integer", "boolean", "null"]
+      }
+    },
+    "integrity": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "properties": {
+        "algorithm": { "const": "SHA-256" },
+        "digest": {
+          "type": "string",
+          "pattern": "^[a-fA-F0-9]{64}$"
+        },
+        "parent_digest": {
+          "type": ["string", "null"],
+          "pattern": "^[a-fA-F0-9]{64}$"
+        }
+      }
+    }
+  }
+}
