@@ -1,3 +1,5 @@
+import { Type } from "@google/genai";
+
 export const SECTION_6_GOVERNANCE = `
 SECTION 6 — NEBULA N-001 GOVERNANCE
 Mode is STRICT SIMULATION_ONLY. Do not claim real execution, deployment, device
@@ -21,8 +23,6 @@ Keep simulation and real operation separate. Never infer authorization from P-Q-
 X/Y/Z/T coordinates, an Echo event, or model output. Do not reveal secrets. Return
 concise structured analysis, label uncertainty, and do not fabricate evidence.
 `;
-
-import { Type } from "@google/genai";
 
 export const SECTION11_RESPONSE_FORMAT = {
   type: Type.OBJECT,
