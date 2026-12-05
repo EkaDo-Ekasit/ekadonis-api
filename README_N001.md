@@ -31,6 +31,11 @@
 - `connectors/araya-device-bridge.mjs` — user-initiated BLE LE / HTTPS gateway transport module.
 - `docs/ARAYA_DEVICE_BRIDGE_PROTOCOL_A.md` — GATT UUIDs, frame format, HTTPS gateway contract, and safety gates.
 - `tests/device_bridge.test.mjs` — bridge envelope and BLE framing tests.
+- `tests/test_echo_receiver.py` — local Echo receiver and integrity tests.
+- `simulator/araya_echo_receiver.py` — loopback-only HTTP receiver simulator.
+- `echo/room-index.json` — public read-only GitHub Echo Room bootstrap index.
+- `echo/README.md` — GitHub relay design, delivery limits, and security model.
+- `firmware/esp32_echo_receiver/` — ESP32 HTTPS polling receiver example and PlatformIO build config.
 - `prototypes/ARAYA_DEVICE_BRIDGE_A.html` — mobile pairing and transport test UI.
 - `prototypes/` — preserved HTML prototypes from the user's Library.
 - `.github/workflows/n001_audit.yml` — branch-scoped audit workflow.
@@ -44,7 +49,7 @@ python -m unittest discover -s tests -v
 python tools/audit_n001.py
 ```
 
-The Python simulator is offline. The separate browser bridge only scans/pairs after a user taps the BLE connect button, or sends to a user-entered HTTPS gateway after explicit consent. No compatible physical peripheral or gateway has yet been paired or verified.
+The Python simulator is loopback-only. The browser bridge only scans/pairs after a user taps the BLE connect button, or sends to a user-entered HTTPS gateway after explicit consent. The ESP32 sample polls a public GitHub Echo Room index over verified HTTPS; it still needs an Internet route and a valid root CA configuration. No physical device has yet been paired or verified.
 
 ## Current known repository issue
 
