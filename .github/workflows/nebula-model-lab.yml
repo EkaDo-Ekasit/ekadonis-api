@@ -1,0 +1,35 @@
+name: NEBULA ARAYA Model Lab
+
+on:
+  push:
+    branches: [n001-bridge-live]
+    paths:
+      - "apps/nebula-model-lab/**"
+      - ".github/workflows/nebula-model-lab.yml"
+  pull_request:
+    branches: [n001-bridge-live]
+    paths:
+      - "apps/nebula-model-lab/**"
+      - ".github/workflows/nebula-model-lab.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  test-and-build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: apps/nebula-model-lab
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: apps/nebula-model-lab/package-lock.json
+      - run: npm install --no-audit --no-fund
+      - name: Run offline mocked API tests
+        run: npm test
+      - name: Build React production bundle
+        run: npm run build
