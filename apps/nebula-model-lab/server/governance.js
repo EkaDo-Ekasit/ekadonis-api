@@ -35,17 +35,17 @@ export const SECTION11_RESPONSE_FORMAT = {
         properties: {
           gate: { type: Type.STRING, enum: ["SOURCE", "PERMISSION", "KNOWLEDGE", "EXCHANGE", "INTEGRITY", "HOLD"] },
           status: { type: Type.STRING, enum: ["PASS", "HOLD", "UNKNOWN"] },
-          reason: { type: "string" }
+          reason: { type: Type.STRING }
         },
         required: ["gate", "status", "reason"]
       }
     },
     evidence_labels: {
-      type: "array",
+      type: Type.ARRAY,
       items: { type: Type.STRING, enum: ["VERIFIED", "USER_PROVIDED", "DISPUTED", "UNKNOWN"] }
     },
     side_effects_authorized: { type: Type.BOOLEAN },
-    next_safe_step: { type: "string" }
+    next_safe_step: { type: Type.STRING }
   },
   required: ["decision", "summary", "checks", "evidence_labels", "side_effects_authorized", "next_safe_step"]
 };
