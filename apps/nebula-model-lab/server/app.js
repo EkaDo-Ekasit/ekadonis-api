@@ -3,7 +3,7 @@ import { SECTION_6_GOVERNANCE, SECTION11_RESPONSE_FORMAT } from "./governance.js
 
 export const MODEL_ALLOWLIST = new Set(["gemini-4-hydrogen", "gemini-3.8-flash"]);
 export const MAX_INPUT_CHARS = 8000;
-const SECRET_PATTERN = /(?:\bAIza[0-9A-Za-z_-]{20,}\b|\bAQ\.[A-Za-z0-9._-]{10,}\b|\bsk-[A-Za-z0-9_-]{12,}\b|\bBearer\s+\S+)/i;
+const SECRET_PATTERN = /(?:\bAIza[0-9A-Za-z_-]{20,}\b|\bAQ[0-9A-Za-z._-]{10,}\b|\bsk-[A-Za-z0-9_-]{12,}\b|\bBearer\s+\S+)/i;
 
 export function validateLabInput(body = {}) {
   const model = body.model;
