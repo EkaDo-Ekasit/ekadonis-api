@@ -34,6 +34,8 @@ async function withServer(t, options = {}) {
 
 test("validates allowlisted model and non-empty input", () => {
   assert.equal(validateLabInput({ model: "gemini-3.8-flash", input: "Review this simulation." }).ok, true);
+  assert.equal(validateLabInput({ model: "gemini-4-hydrogen", input: "Review this simulation." }).ok, true);
+  assert.equal(validateLabInput(null).error, "MODEL_NOT_ALLOWED");
   assert.equal(validateLabInput({ model: "not-allowed", input: "hello" }).error, "MODEL_NOT_ALLOWED");
   assert.equal(validateLabInput({ model: "gemini-3.8-flash", input: "  " }).error, "INPUT_REQUIRED");
 });
@@ -101,6 +103,16 @@ test("rejects a structured model result that authorizes side effects", async t =
     interactionCreate: async () => ({ output_text: JSON.stringify(unsafe) })
   });
   const response = await request("/api/lab/section11-check", { model: "gemini-3.8-flash", input: "hello" });
+  assert.equal(response.status, 502);
+  assert.equal((await response.json()).error, "MODEL_OUTPUT_FAILED_GOVERNANCE_VALIDATION");
+});
+
+test("holds when UNKNOWN evidence is paired with SIMULATION_READY", async t => {
+  const unsafe = { ...validResult, evidence_labels: ["UNKNOWN"] };
+  const request = await withServer(t, {
+    interactionCreate: async () => ({ output_text: JSON.stringify(unsafe) })
+  });
+  const response = await request("/api/lab/section11-check", { model: "gemini-3.8-flash", input: "Check unknown evidence." });
   assert.equal(response.status, 502);
   assert.equal((await response.json()).error, "MODEL_OUTPUT_FAILED_GOVERNANCE_VALIDATION");
 });
