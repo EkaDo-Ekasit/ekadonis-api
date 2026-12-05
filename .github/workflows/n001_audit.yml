@@ -27,5 +27,9 @@ jobs:
         run: node --check connectors/araya-device-bridge.mjs
       - name: Run device bridge protocol tests
         run: node --test tests/device_bridge.test.mjs
+      - name: Build ESP32 firmware
+        run: |
+          python -m pip install --upgrade platformio
+          pio run -d firmware/esp32_echo_receiver
       - name: Run governance audit
         run: python tools/audit_n001.py
