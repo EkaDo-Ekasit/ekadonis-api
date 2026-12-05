@@ -39,7 +39,7 @@ Do not claim a live connection merely because the source code is stored in GitHu
 ## Security requirements
 - Keep `GEMINI_API_KEY` only in the Node server runtime. Never use a `VITE_*`
   variable or expose the key to React.
-- Use official `@google/genai` SDK and Gemini Interactions API:
+- Use official `@google/genai >=2.34.0` SDK in enterprise mode and Gemini Interactions API:
   `ai.interactions.create({ model, input, store: false, system_instruction,
   response_format })`.
 - Use exactly this model allowlist: `gemini-4-hydrogen`, `gemini-3.8-flash`.
