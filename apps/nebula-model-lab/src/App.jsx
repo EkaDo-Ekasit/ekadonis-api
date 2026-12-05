@@ -161,7 +161,7 @@ function App() {
     {tab === 1 && <main className="content">
       <div className="section-heading"><div><div className="eyebrow">SECTION 11</div><h2>Interactions API Tester</h2></div><span className="tag">SERVER-SIDE KEY ONLY</span></div>
       <div className="panel">
-        <p className="helper">Gemini API requests run through the Node server. The browser never receives GEMINI_API_KEY. Requests use store: false and the Section 6 governance instruction.</p>
+        <p className="helper">Gemini API requests run through the Node server and may consume Google API quota. The browser never receives GEMINI_API_KEY. Requests use store: false and the Section 6 governance instruction; no other external action is enabled.</p>
         <label>Model<select value={model} onChange={e => setModel(e.target.value)}>{MODELS.map(m => <option key={m}>{m}</option>)}</select></label>
         <label>Prompt<textarea maxLength={8000} value={prompt} onChange={e => setPrompt(e.target.value)} rows={5}/></label>
         <div className="button-row"><button className="primary" disabled={apiBusy || !prompt.trim()} onClick={runSection11}>{apiBusy ? "Checking…" : "Run Section 11 check"}</button><span className="helper">Max 8,000 characters · 10 requests/minute/IP</span></div>
