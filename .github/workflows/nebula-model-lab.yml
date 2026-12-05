@@ -1,6 +1,7 @@
 name: NEBULA ARAYA Model Lab
 
 on:
+  workflow_dispatch:
   push:
     branches: [n001-bridge-live]
     paths:
