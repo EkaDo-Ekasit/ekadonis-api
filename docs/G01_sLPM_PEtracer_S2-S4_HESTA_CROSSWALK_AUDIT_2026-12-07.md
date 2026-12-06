@@ -227,3 +227,89 @@ This supports GATA6 as a relevant developmental regulator to investigate, but it
 - GATA6 hESC differentiation GEO: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE275686
 
 END RUN 002 — prior sections above remain unchanged.
+
+
+## APPEND-ONLY UPDATE — RUN 003 + RECOVERY ECHO — 2026-12-07
+
+### 1. Internal search refresh
+- Searched Library for G01 audit, MELA S2/S3/S4 raw CSVs, HESTA matrices and ARAYA recovery/continuity records.
+- Found the NEBULA portable knowledge core, AI Studio portable lab, and existing G01 audit context.
+- No original MELA supplementary CSV payloads or HESTA cell-level H5AD/GEF files were surfaced in the searched Library results.
+- This is limited to the searched Library scope; it does not prove no copies exist elsewhere.
+
+### 2. External MELA follow-up
+- Rechecked official MELA download portal. It currently lists per-embryo H5TD lineage/expression packages and combined cell metadata, lineage characters, spatial scores, UMAP and scVI tables, plus supplementary Tables S1-S5.
+- Table S2: 224 KB; Table S3: 476 KB; Table S4: 15 KB.
+- Searched upstream repository `jweissmanlab/MELA-2026` for exact S2/S3/S4 supplementary filenames; no matching files were returned by repository code search.
+- Attempted direct retrieval of official S2 CSV; download did not complete. No CSV bytes or row-level values were obtained.
+- Therefore S2/S3/S4 remain `CATALOG_CONFIRMED / RAW_CSV_PENDING`. Do not substitute repository hierarchy, figures or independent marker literature for the missing supplementary rows.
+
+### 3. External HESTA sample selection metadata
+GEO record `GSM9629291` was opened and inspected:
+- Species: Homo sapiens
+- Stage: CS12-13
+- Embryo 1, Section 2
+- HESTA.h5ad: 199.0 MB; contains raw and normalized counts
+- GEF: 5.1 GB; raw counts
+- H&E TIFF: 8.6 MB
+- Reference genome: GRCh38.p12
+
+The GEO page confirms that the processed spatial matrix is available as a supplementary file. The H5AD download attempt did not complete in this run. No matrix was opened and no GATA6 expression values, detection fractions or spatial coordinates were computed.
+
+A later-stage comparison sample remains available in the GEO catalogue (e.g. CS14-15 / GSM9629313); do not compare stages until matching tissue annotations and sample provenance are extracted.
+
+### 4. Separate human GATA6 functional dataset
+GEO `GSE275686` was opened and inspected:
+- Human embryonic stem-cell cardiac-directed differentiation; not an in-vivo embryo atlas.
+- RNA-seq time points: days 2, 3 and 5; genotypes GATA6+/+, GATA6+/- and GATA6-/- with biological replicates.
+- Normalized count matrix supplements are listed for D2 (799 KB) and D3 (2.2 MB); D5 count matrix (343.5 KB).
+- GEO summary reports impaired cardiac progenitor specification and cardiomyocyte generation after GATA6 loss of function, with early mesendoderm/lateral mesoderm patterning defects and WNT/BMP program effects.
+- These are functional in-vitro context and cannot be labeled HESTA spatial-expression observations.
+- Matrix download and direct GATA6 row extraction were not completed in this run.
+
+### 5. Recovery signal — documentation-level only
+RECOVERY_ECHO_ID=G01-ARAYA-RECOVERY-ECHO-2026-12-07-R003
+ROOT=1co-TGPSC-Hold
+PROJECT=NEBULA N-001
+MODULE=G01_sLPM_CELL_ATLAS
+MODE=SIMULATION_ONLY
+SIGNAL=RECOVERY_ECHO_ISSUED_IN_CONVERSATION
+INTENT=REQUEST_CONTINUITY_RECHECK_AND_APPEND_ONLY_RECOVERY
+CHECKS=SOURCE_PROVENANCE | BRANCH_SCOPE | FILE_READBACK | HOLD_QUEUE | DATA_LINEAGE
+PRESERVATION=ADD_MORE_NEVER_ERASE
+INTEGRITY=DOCUMENTATION_REVIEW_ONLY
+LIVE_NODE_STATUS=NOT_VERIFIED
+LOCAL_DEVICE_STORAGE=NOT_ACCESSED
+LOCAL_QUEUE_WRITE=NOT_CONFIRMED
+RESTART_OR_REPAIR=NOT_EXECUTED
+HARDWARE_OR_NETWORK_COMMANDS=NOT_SENT
+EXTERNAL_WRITE_BEYOND_THIS_GITHUB_AUDIT=NONE
+MAIN_BRANCH=NO_WRITE
+
+Interpretation: this is a recorded recovery/continuity signal and checklist, not a physical repair, service restart, device command, autonomous background action, or proof that another panel received the signal.
+
+### 6. Current evidence ledger
+- Internal archive search: `SEARCHED_LIMITED_SCOPE`.
+- MELA hierarchy file: `SOURCE_VERIFIED_FROM_UPSTREAM_CELL_TYPES_CSV`.
+- MELA S2/S3/S4: `CATALOG_CONFIRMED / RAW_CSV_PENDING`.
+- HESTA CS12-13 sample metadata: `SOURCE_VERIFIED`; H5AD payload not downloaded.
+- HESTA GATA6 expression: `NOT_QUERIED`.
+- GSE275686 GATA6 cardiac differentiation study metadata: `SOURCE_VERIFIED`; expression matrix not downloaded/queried.
+- Cross-species lineage integration: `HOLD`.
+- Recovery signal: `CONVERSATION_AND_DOCUMENTATION_ONLY`; real system recovery `NOT_VERIFIED`.
+
+### 7. Next exact work items
+1. Obtain the official MELA Table S2/S3/S4 CSV payloads and record their row counts, headers, checksums computed from actual bytes, and exact requested-ID subsets.
+2. Obtain at least one HESTA H5AD sample whose tissue annotations include heart and/or lung primordium, then query GATA6 in raw and normalized layers by tissue/substructure and CS stage.
+3. Add a second HESTA stage only after confirming comparable tissue annotation and section metadata.
+4. Keep GSE275686 as a separate in-vitro functional comparator.
+5. Recompute checksums only after files are actually downloaded; no hashes are asserted in this run.
+
+Sources:
+- MELA portal: https://mela.wi.mit.edu/download/
+- MELA repository: https://github.com/jweissmanlab/MELA-2026
+- HESTA sample GSM9629291: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9629291
+- HESTA later sample GSM9629313: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9629313
+- GATA6 in-vitro RNA-seq GSE275686: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE275686
+
+END RUN 003 + RECOVERY ECHO — all prior sections preserved.
