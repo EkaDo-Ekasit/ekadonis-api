@@ -8,7 +8,7 @@ from typing import Iterable
 
 PREFIX = "TGPSC1"
 CHUNK_SIZE = 1800
-LINE_RE = re.compile(r"^TGPSC1\\|([^|]+)\\|(\\d+)/(\\d+)\\|([0-9a-f]{64})\\|([A-Za-z0-9_-]+)$")
+LINE_RE = re.compile(r"^TGPSC1\|([^|]+)\|(\d+)/(\d+)\|([0-9a-f]{64})\|([A-Za-z0-9_-]+)$")
 
 
 def encode_capsule(text: str, chunk_size: int = CHUNK_SIZE) -> list[str]:
