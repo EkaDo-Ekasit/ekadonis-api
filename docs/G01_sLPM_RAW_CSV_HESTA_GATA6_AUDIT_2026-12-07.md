@@ -146,3 +146,20 @@ HESTA=PROCESSED_MATRIX_CATALOG_CONFIRMED
 GATA6=NOT_YET_QUERIED
 MOUSE_HUMAN_MERGE=PROHIBITED_WITHOUT_EXPLICIT_CROSS_SPECIES_LAYER
 INTEGRATION=HOLD_UNTIL_RAW_DATA_RETRIEVED
+
+
+## Addendum — HESTA portal capabilities and GATA6 identity check
+
+Additional external source checks:
+- HESTA help documentation describes Spatial Explorer, organ/substructure clustering, an Organ Atlas, single-cell views, cross-dataset gene search, and downloads. These are portal capabilities, not a completed query result for GATA6.
+- NCBI Gene identifies human GATA6 as Gene ID 2627 (HGNC:4174; Ensembl ENSG00000141448), a protein-coding transcription factor involved in differentiation and organogenesis. NCBI's broad tissue summary is not HESTA embryo-stage spatial evidence.
+- No HESTA-specific GATA6 row, spatial count, normalized value, detection fraction, substructure enrichment or spatial coordinate was returned by the web search in this session.
+
+Sources:
+- HESTA help: https://db.cngb.org/hesta/help/
+- NCBI Gene GATA6: https://www.ncbi.nlm.nih.gov/gene/2627
+- HESTA dataset / download catalogue: https://db.cngb.org/hesta/download/
+- GEO GSE326326: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE326326
+
+Interpretation:
+GATA6 is a valid human gene target to query in HESTA, but no expression result is asserted here. NCBI's tissue expression summary must not be substituted for stage-resolved HESTA spatial measurements.
