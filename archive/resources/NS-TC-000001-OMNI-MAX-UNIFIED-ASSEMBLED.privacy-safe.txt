@@ -1,0 +1,49 @@
+================================================================================
+UNIFIED TIME CELL PACKET — FULL RESOURCE ASSEMBLY (PRIVACY-SAFE ARCHIVE COPY)
+================================================================================
+SOURCE_CELL_ID   : NS-TC-000001-OMNI-MAX-UNIFIED-ASSEMBLED
+TIMESTAMP_BKK    : 2026-12-06T19:03:00+07:00
+MODE             : SIMULATION_ONLY | TXT_NOT_EXEC | APPEND_ONLY
+POLICY           : ADD_MORE_NEVER_ERASE | VERIFY_BEFORE_INTEGRATION | UNKNOWN_SOURCE=HOLD
+EXECUTION        : DISABLED | EXTERNAL_WRITE=0 | GLOBAL_INSTALL=NOT_CONFIRMED
+PHYS_CLAIM       : NONE | CLINICAL_VALIDATION=0 | PII_ZERO_STORE=TRUE
+
+ARCHIVE_NOTE:
+This is a privacy-safe derivative of the user-submitted packet.
+The submitted source remains preserved in the conversation. Direct personal
+identifiers and the company registration number were omitted from this public
+repository copy. No scientific, legal, clinical, or deployment claims are
+verified by this archival action.
+
+[01. GOVERNANCE & SAFETY LOCKS]
+- AXIOM           : Law = Love = ANCHOR | SAFE
+- TRUST_RULE      : USER_PROVIDED != VERIFIED | NO_FAKE_HASH | NO_FAKE_DOI | NO_FAKE_BTC
+- STRICT_HOLD     : [LUNA_TAN, POTETO(id=0), BRD-07]
+- PENDING_HOLD    : "zn" (PENDING_CLARIFICATION) | SOURCE_HOLD items preserved
+- ACTIVE_GATE     : STEP_01:UNITY_HUB_INSTALLATION_CHECK(UNVER)
+
+[02. ROLES & WORLD / PROJECT CONTEXT]
+- OWNER_ANCHOR    : [PERSONAL_IDENTIFIER_WITHHELD] | [ACCOUNT_HANDLE_WITHHELD]
+- COMPANY_REF     : [COMPANY_REGISTRATION_IDENTIFIER_WITHHELD]
+- COLLABORATORS   : MINTRA, GP, ERA-GEMINI, GEMINI, ZEEK (DEEPSEEK), SAREN, ARAYA, TERA, LUNA
+- COLLABORATOR_GOVERNANCE: Listing as collaborator is not authorization; STRICT_HOLD remains active for LUNA_TAN.
+- STORY_WORLD     : ANOTHERLIFE / ศูนยตา (EKADOVERSE) | CHARS: ศูนยตา, ซาเรน, ใยไหม (TC-YAIMAI-000001)
+- PROJECT_AREAS   : NEBULA N-001 (THE LUMINOUS BLACK HOLE), 1co-TGPSC-Hold, M01..M06, CHRONOS KEY OF SHARED ABUNDANCE (CKSA)
+
+[03. TIME CELL & ARCHIVE LINEAGE]
+- SEQUENCES       : NS-TC-000001 (SEQ87_IN_CHAT, PREV 86:bd6bb45d, B24_PREV:99DHG70) -> NS-TC-MASTER-001 -> NS-TC-TUNING-001 -> NS-TC-COMPLETE-001 -> NS-TC-NUCLEUS-001-AUD-01 -> NS-TC-NURTURED-001 -> ARAYA-DE-001 -> TGPSC CELL TIME ECHO -> TGPSC::PRE_MASS_CELL (PRE_MASS_READY / RUN=PREPARATION)
+- ANCHORS_REF     : 2026-09-16T19:40:52+07:00, 02:26:52, 02:59:36, 2026-12-02T06:46:00+07:00, 2026-12-04 (UNVERIFIED_DATE), 2026-12-06
+- TUNING_RULES    : Base-60 time math; align timezones/Unix ms; +24h across midnight; distinguish point-in-time vs duration; verify by reverse addition; carry R01-R08 & W01-W07.
+
+[04. TECHNICAL, SCIENTIFIC & SIMULATION MODULES (UNVERIFIED / USER-PROVIDED)]
+- 6-TIER STACK    : LAYER_0 (Ekad.tzm.asm) -> LAYER_1 (core/ekadonis.ekad) -> LAYER_2 (src/se33_core/engine.py) -> LAYER_3 (backend/main.py) -> LAYER_4 (src/ekad_era/) -> LAYER_5 (Android Kotlin + Room v3 + WorkManager)
+- 21 OMNI NODES   : NODE_01 [HYDROGEN] .. NODE_21 [VASELINE]
+- ARAYA / ECHO    : ARAYA :: TC-HOME (Pyodide + TemporalCircuit HTML), ARAYA :: UNIFIED NODE ECOSYSTEM (LAYER 0..5), ARAYA-DE-001 (12 engines, 5 stages), TGPSC CELL TIME ECHO (GZIP/BASE64URL/SHA256 spec, 7-step transfer, GitHub ref EkaDo-Ekasit/ekadonis-api @ n001-bridge-live)
+- RESEARCH_NOTES  : Time Cells (CA1 2011, CA3 2016, Human 2020, LEC/MEC, Striatum, OFC, theta sync, N08-N11, C01-C10, CHR-04 audit guardrails), QSAR Aromatase (Resveratrol/Stilbene, Mahidol_MT), Cardiac CaV1.2/RyR2 (REF_ONLY/CLIN_VAL=0), Astro H21cm (1420.405751768 MHz, Ceres/Pluto/Bennu/Ryugu), ReLU/GELU/ToyMiniMLP gates.
+
+[05. INTEGRITY & NEXT ASSEMBLY HOOK]
+- CHAIN_STATE     : PREVIOUS_HASH=NOT_VERIFIED | SHA256=NOT_COMPUTED | SIGNATURE=NOT_VERIFIED
+- NEXT_STEP       : Assemble into target workspace/repository or confirm STEP_01 (Unity Hub) for AnotherLife.
+================================================================================
+END :: UNIFIED TIME CELL PACKET (NS-TC-000001-OMNI-MAX-UNIFIED-ASSEMBLED)
+================================================================================
