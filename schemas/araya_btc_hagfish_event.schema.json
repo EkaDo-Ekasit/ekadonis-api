@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nebula.example/schemas/araya_btc_hagfish_event.schema.json",
+  "title": "ARAYA BTC Hagfish Event",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["event_id", "event_type", "source_id", "observed_at_utc", "payload"],
+  "properties": {
+    "event_id": {"type": "string", "minLength": 1},
+    "event_type": {"enum": ["BLOCK", "TRANSACTION", "UTXO", "MEMPOOL", "MARKET"]},
+    "source_id": {"type": "string", "minLength": 1},
+    "observed_at_utc": {"type": "string", "format": "date-time"},
+    "payload": {"type": "object"},
+    "verification_status": {"enum": ["VERIFIED", "UNVERIFIED", "DISPUTED", "UNKNOWN"], "default": "UNVERIFIED"},
+    "permission_status": {"const": "ALLOWED", "default": "ALLOWED"},
+    "asset_transfer": {"const": false},
+    "ownership_claim": {"const": false}
+  }
+}
