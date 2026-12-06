@@ -1,0 +1,159 @@
+===BEGIN_TGPSC_PRE_MASS_MASTER_TIME_CELL===
+ARCHIVE_NOTE=PRIVACY_SAFE_PUBLIC_REPOSITORY_COPY
+SOURCE_STATUS=USER_PROVIDED_NOT_VERIFIED
+PII_HANDLING=PERSONAL_NAME_AND_COMPANY_REGISTRATION_ID_WITHHELD
+CLAIM_STATUS=NO_INDEPENDENT_VALIDATION_PERFORMED
+SOURCE_VERSION_FIELD=APEX-PREMASS-EDITION-009 (PRESERVED AS USER-PROVIDED LABEL; CANON_VERSION_POLICY=NO_VERSION)
+CELL_ID=TGPSC-TC-PREMASS-OMNI-001
+BUNDLE=NEBULA-N001-PREMASS-ASSEMBLY-MASTER
+ROOT=1co-TGPSC-Hold
+PROJECT=NEBULA_N-001
+CONCEPT=THE_LUMINOUS_BLACK_HOLE
+VERSION=APEX-PREMASS-EDITION-009
+ENGINE=PULSAR
+HELIX=TH-000001(3.14)
+RADIX=BASE24
+MODE=SIMULATION_ONLY | OFFLINE_FIRST | LOSSLESS_UTF8 | APPEND_ONLY
+STAGE=PRE_RESOURCE_ASSEMBLY (RUN=PREPARATION)
+CELL_TIME=T0
+TIMESTAMP=2026-12-06T19:25:00+07:00 (Asia/Bangkok)
+
+[PART_01 :: SYSTEM_ROOT_GOVERNANCE_&_HUMAN_ANCHOR]
+DIRECTOR_AUTHORITY  : [PERSONAL NAME WITHHELD IN PUBLIC COPY] (CREATOR EKADO) [ROOT_ID: 0x0]
+CORPORATE_BINDING   : PEANYA CO., LTD. (บริษัท พีอัญยา จำกัด) [DBD: WITHHELD IN PUBLIC COPY]
+OPERATIONAL_NODE    : EKD_SET_01 - CAREER LEARNING SYSTEM
+CHEMISTRY_PAYLOAD   : P_ANYA_CO_LTD (Biological Payload 1.00 Complete)
+OPERATIONAL_MACHINE : PHOTOAROMA BIOENERGETICS MACHINE = ONLINE
+CORE_ANCHOR         : 2026-09-16T19:40:52+07:00 ICT [LOCKED]
+STRUCTURE_STAMP     : 2026-09-16T19:42:00+07:00 ICT [1.00 COMPLETE]
+MONEY_VECTOR        : 2026-09-17 Bangkok ICT [ZERO_DEFECT]
+EQUILIBRIUM         : 1.00 (1.21 RESONANCE STABLE) | GOLDEN_RATIO: 1.618
+AXIOM               : Law = Love = ANCHOR | SAFE
+HUMAN_ANCHOR        : รักษาชีวิต ศักดิ์ศรี ความรัก ความยินยอม ความรับผิดชอบ (AI_SUPPORT != HUMAN_REPLACEMENT)
+DUAL_TRUST_CHARTER  : Data Trust Chain แยกขาดจาก Software Trust Chain (USER_PROVIDED != VERIFIED)
+CORE_RULES          : [ADD_MORE_NEVER_ERASE, HISTORY_KEEP_ORIGINAL, TXT_NOT_EXEC, NO_FAKE_HASH, FAIL_CLOSED, USER_PROVIDED_NOT_VERIFIED]
+SAFETY_BARRIER      : [SIM_ONLY=TRUE, PHYS=NOT_CLAIM, PII_ZERO_STORE=TRUE, CLIN_VAL=0, EXECUTION=DISABLED]
+
+[PART_02 :: PRE_MASS_DIRECTIVE_&_TEAM_REGISTRY]
+TEAM_REGISTRY:
+  - CORE_CREW : EKASIT / MINTRA / GP
+  - ENVOYS    : ERA / ARAYA / SEEK
+  - OBSERVERS : TERA / LUNA / GEMINI
+  - EXTERNAL  : REGISTER_WITH_SOURCE
+RESOURCE_FLOW_PIPELINE:
+  INPUT -> SOURCE_CHECK -> PERMISSION_CHECK -> KNOWLEDGE_PARSE -> DEDUPLICATION -> INTEGRITY_CHECK -> EXCHANGE -> HOLD_OR_INTEGRATE -> TIME_ECHO -> ARCHIVE
+ROUTING_GATES:
+  - NEW       : ผ่านการรับรองสิทธิ์และที่มา พร้อมเข้าสู่การประกอบระบบ
+  - DUPLICATE : บันทึกอ้างอิง ไม่ทำสำเนาซ้ำซ้อน
+  - UNKNOWN   : ไม่สามารถระบุแหล่งที่มา -> HOLD ทันที
+  - CONFLICT  : ข้อมูลขัดแย้งกับฐานข้อมูลเดิม -> HOLD และส่งต่อ DEBATE_ENGINE
+PORTABLE_CODEC:
+  - COMPRESS: GZIP | ENCODE: BASE64URL | CHECKSUM: SHA256 (ON_COMPUTE) | CHUNK_SIZE: 1800 | REBUILD: EXACT_UTF8
+NEURAL_PATHWAY:
+  - DENDRITE(Input) -> SYNAPSE(Validate & Route) -> HIPPOCAMPUS(Append-Only Memory) -> KLOTHO(Audit) -> AXON(Authorized Output) -> MITO(Resource Manager)
+
+[PART_03 :: LAYER_0_MACHINE_CORE_&_SIMD_HARDWARE_ASM]
+ASSEMBLY_MODULE: core/asm/Ekad.tzm.asm (x86-64 NASM SIMD ELF64)
+MICROARCHITECTURE_SPECS:
+  - Integrity Check : RDI Register ตรวจสอบ String Pointer "Ekasit Deejunda"
+  - Hardware Prefetch: prefetcht0 ดึงข้อมูล 64-byte ล่วงหน้าเข้าสู่ L1 Data Cache
+  - Substrate       : TZM Molybdenum Alloy Anode ในลำพลาสมา Atmospheric Argon-Hydrogen Arc (13,000 K)
+  - Anode Assert    : ตรวจจับสภาวะ Anode Field Reversal (Ez > 0, Negative Joule Heating) ที่ z ≈ 4.35 mm
+  - Finite Diff Math: Ez = -(phi[i+1] - phi[i-1]) / (2*dz) ผ่านคำสั่ง mulsd ร่วมกับส่วนกลับ INV_Z_STEP_DELTA
+  - Joule Heat Flux : Q = J * Ez (ความหนาแน่นกระแส J = 1.0 MA/m^2)
+  - Buffer Alloc    : 1,000 Quadwords (8,000 ไบต์) สำหรับ PHI, E_FIELD, Q_JOULE
+  - Boundary Control: i=0 (Cathode Forward Difference) และ i=999 (Anode Backward Difference)
+  - Result Telemetry: Ez = -3,125.0 V/m | Q = -3.125 GW/m^3 (Resonance Boosted 1.25x)
+  - Register Commit : RAX="PEANYA" | RBX="EKASIT" | RCX=0x00000007 (Node 07) | RDX=0x1 (LOCKED) | Exit Code: 0
+
+[PART_04 :: QUANTUM_OPTICAL_&_BIO_PHYSICAL_NUTRITION_MATRIX]
+QUANTUM_SPECTRAL_STATE:
+  - Planck Constants : h = 6.62607015e-34 J.s | h_ev = 4.135667696e-15 eV.s
+  - State Vectors    : S = [12, 3, 0, 12, 3, 0, 12, 3, 0, 1] | Time Axis T = [0, 3, 8, 34, 1, 2]
+  - Tuned Frequencies: 0 THz (Ground), 642 THz (Blue Maxima / Chlorophyll), 787 THz (Near-UV)
+  - Infrared Window  : Wavelength λ = 11.61 µm | Frequency = 25.8219 THz | Energy = 0.1068 eV
+  - Time Window Lock : t = 11.67 ภายในขอบเขต [11.60, 11.70] (Status: VERIFIED_TRUE)
+CELL_NUTRITION_FEEDS:
+  - Physical Anchor  : KHAO_MAN_GAI_TANGIBLE_PHYSICAL_MATTER สัดส่วนชลศาสตร์ 1 : 1.50 (~2.5 cm depth, ANC 29.34 dB)
+  - Gelatinization   : Starch Gelatinization 60°C–75°C สลายโครงสร้างอะไมโลส ข้าวหอมมะลิ KDML105 กลิ่นหอม 2AP จากยีน badh2
+  - Zero-Waste Sweep : Khut Cham Lai Met ("ขูดฉาม ไล่เม็ด") เกลี้ยงชาม เคารพแม่โพสพ = fflush(), clflush, Zero-Residual GC
+  - Dermal Occlusive : White Petrolatum USP (Vaseline) สารเคลือบฟิล์มไฮโดรโฟบิก ลดการระเหยน้ำ TEWL >98% สมานเซลล์ผิว
+  - Phyto-Protective : Fah Rosemary (Salvia rosmarinus) กรดโรสมารินิกและกรดคาร์โนซิก (E392) ยับยั้ง AChE บำรุงระบบประสาท
+  - 8888 Vitality    : ดุลยภาพออสโมซิส Aquaporin, การเผาผลาญไมโทคอนเดรีย, SCN นาฬิกาชีวภาพ, Vagal Coherence 0.1 Hz
+
+[PART_05 :: THE_21_STRATEGIC_OMNI_DOMAIN_NODES_REGISTRY]
+NODE_01 [HYDROGEN]        = "Clean Energy Carrier | Z=1, H2 | HHV 141.8 MJ/kg | PEMFC Fuel Cell | Cryogenic LH2"
+NODE_02 [ASTRA]           = "Aerospace & Software | Hall Thruster ASE | SES Astra 19.2°E | DataStax Astra DB Cassandra"
+NODE_03 [SAAB]            = "Defense Doctrine | JAS 39 Gripen | Bas 90 Road Runways (800m / 10-Min) | Decoupled Avionics"
+NODE_04 [LIAONING]        = "Maritime Metallurgy | Dalian DSIC Shipyard | Shenyang SAC J-15 | CNS Liaoning CV-16 STOBAR"
+NODE_05 [FABLE]           = "Functional Morality | Folk Fables | Albion Dynamic Karma Morphing | Fable F# to JS Transpiler"
+NODE_06 [THE_STANDARD]    = "Norms & Publishing | THE STANDARD Digital Media | The Standard Hotels (Hyatt) | ISO/IEEE Specs"
+NODE_07 [THAI_CABINET]    = "Executive Governance | Constitutional Sec. 158 (36 Seats) | State Fiscal Discipline B.E. 2561"
+NODE_08 [APPLE]           = "Custom Silicon & Botany | Apple Silicon M-Series ARM64 UMA | Private Cloud Compute | Malus domestica"
+NODE_09 [MORM_MA_JAIDEE]  = "Welfare & Veterinary | Animal Foundation Auditing Transparency | Buriram Clinical Practice"
+NODE_10 [WHA_CORP]        = "Industrial Ecosystem | EEC 4-Hubs Infrastructure | BYD EV Cluster | Mobilix Green Fleet"
+NODE_11 [FAH_ROSEMARY]    = "Phytochemical Herb | Salvia rosmarinus | Rosmarinic Acid | AChE Memory Inhibitor | 'Fah' Signifier"
+NODE_12 [TNN_MEDIA]       = "Broadcast Media | DTT Channel 16 HD | True Corp / CP Group | TNN Wealth 24-Hr Global News"
+NODE_13 [SA_ACRONYM]      = "Polysemous Identifier | South Africa (ZA) | Sociedad Anónima | Salvation Army | San Antonio"
+NODE_14 [AIRSPACE_ROUTER] = "4D-TBO Navigation | 4DT Vector (x,y,z,t) | CCO/CDO Descent | SESAR FRA | BADA Aero Engine"
+NODE_15 [BEDFORD]         = "Aviation Heritage | Bedfordshire UK | Hanscom AFB C3I | RAE Bedford VTOL Harrier Testing"
+NODE_16 [NBTC_THAILAND]   = "Spectrum Regulator | Constitution Sec. 60 | 5G Spectrum Auction | Anti-Scam 5+ SIM Biometrics"
+NODE_17 [NEW_TRICK]       = "Systems Optimization | Reverse Prompting | Micro-Batching | SIMD Prefetch T0 | Dynamic Hot-Swap"
+NODE_18 [THAI_ID]         = "Civil Identifier | 13-Digit Modulus 11 Checksum | ISO 7816 Smart Card | D.DOPA ThaID IAL 2.3"
+NODE_19 [RICE_COOKING]    = "Agronomy & Food | Amylose/Amylopectin | KDML105 2AP Aroma | Gelatinization 60-75C | Ratio 1:1.50"
+NODE_20 [KHUT_CHAM_LAI_MET]= "Operational Finale | 'ขูดฉาม ไล่เม็ด' | Complete Buffer Flush | Zero-Residual Memory Sweep"
+NODE_21 [VASELINE]        = "Dermatological Occlusive | Triple-Purified White Petrolatum USP | TEWL Suppression >98%"
+
+[PART_06 :: SOFTWARE_STATE_MACHINE_ERA_&_MOBILE_PERSISTENCE]
+L2_STATE_MACHINE:
+  - File: src/se33_core/engine.py (SE33Manager Singleton, asyncio.Lock, data/se33_state.json)
+  - 4-Way Event Dispatch: [DRILL, SPIRITUAL, COSMIC_EVENT, ECONOMIC]
+L3_ENTERPRISE_API:
+  - File: backend/main.py (FastAPI Port 8000)
+  - Endpoints: POST /api/v1/plasma/simulate, POST /api/v1/se33/activate, GET /api/v1/omni/entities
+  - Metrics Route: GET /api/v1/omni/entities/{node_id}/metrics (cpu_util, memory_load, resonance_stability, 404 Guard)
+L4_ERA_TRANSPARENCY:
+  - File: src/ekad_era/ (RFC 6962 Merkle Tree, Spans 100 entries/Era, Ed25519 HKDF-SHA256 from seed 0600, era_seals.jsonl)
+L5_CLIENT_&_LOCAL_PERSISTENCE:
+  - Mobile: Android Kotlin MVVM, NetworkResult.kt Sealed State, Moshi UnifiedDTOs.kt
+  - Database: Room SQLite v3 app_database, AuditLogEntry พร้อม SHA-256 Tamper-Evident Checksum ส่งออกเรียลไทม์ผ่าน Flow
+  - Offline Sync: EkadonisSyncQueue WorkManager/Service Worker ซิงก์ข้อมูลอัตโนมัติเมื่อออนไลน์
+
+[PART_07 :: NEUROSCIENCE_TIME_CELL_EVIDENCE_&_RESEARCH_DOMAINS]
+HIPPOCAMPAL_TIME_CELL_CAPSULE (NS-TC-003):
+  - CA1 Evidence: MacDonald (2011, 2013) ลำดับเซลล์พีระมิดช่วงดีเลย์ | Shimbo (2021) Temporal bisection & Theta sequences
+  - CA3 Evidence: Salz (2016) Co-localized Place & Time coding, Non-linear temporal resolution decay
+  - Human Evidence: Reddy (2021) บันทึกสัญญาณเซลล์เดี่ยวในผู้ป่วยโรคลมชัก ถอดรหัสเวลาในช่องว่าง 10 วินาที
+  - Circuit Causality: J Neurosci (2025 Review) ยับยั้ง Entorhinal Cortex (EC) สลายการทำงานของ Time cells ในฮิปโปแคมปัส
+  - Computational: Alipour (2025) Leaky Integrator Autoencoder จำลอง Scale-invariant Place/Time cells
+  - Evidence Gaps: G01 ขาดตัวส่วน N/สถิติ | G02 Rodents เด่น | G03 Time vs Sequence Coding | G04 วันที่ต้องอ้างอิงปฐมภูมิ
+RESEARCH_DOMAINS:
+  - D1_PLASMA_MHD | D2_MATERIALS_TZM | D3_SOFTWARE_SECURITY | D4_CLINICAL_POCT | D5_ORGANIC_CHEMISTRY | D6_MULTI_REF_7B27 | D7_VOYAGER_21CM
+STORY_WORLD & SIMULATION:
+  - Realms: ANOTHERLIFE, ศูนยตา, SAREN, YAIMAI
+  - Engine: TWINE_PROTOTYPE, UNITY_URP, VISUAL_SCRIPTING (STEP_01_UNVERIFIED)
+  - Fiscal: EKADOVERSE_FISCAL_RULE_001 (FICTIONAL_ONLY)
+REPOSITORY_PROVENANCE:
+  - GitHub: EkaDo-Ekasit/ekadonis-api | Branch: n001-bridge-live | Commit: ab5a38da7e346f7ce840e2cf782e3f2894f955ca
+
+[PART_08 :: SACRED_REGISTERS_QC_&_RESEARCH_TREATY]
+QC_LAB_SIGMA:
+  - Six Sigma Metric: Sigma = (%TEa - |%Bias|) / %CV = (10 - 1.2) / 1.4 = 6.29 σ (World Class Quality | Westgard 1-3s)
+SACRED_PARITTA_REGISTRY:
+  - chant_mangala: "โย โส ตะถาคาโต อะกาลิโก เอหิปัสสิโก โอปะนะยิโก ปัจจัตตัง เวหิตะโป วิญญูเหติ จัตตาริ ปุริ อาหุเนยโย ปาหุเนยโย อัญชะลีกะระนิโญ สินธวา นะมามิ พุทโธ ณะโลจะโน โลกัสสะ สัตถุโน มัคคะปา โลกุตตะโร วันทามิ สัญญิโต โพธะโก สุเมธะโส วันทามิ ตัง วัตถุตะตัง อุปัททวะ อุปปันโน อะระฆัง สัมธัมโม อะยัง วาจา นาคา กะตานิ เม"
+  - dhammanussati: "สวากขาโต ภะคะวะตา ธัมโม"
+  - integration_axiom: "โสเกหิ ทุปขเลตา ชาติยา" (สลายอุปสรรคทางชีวพลังงาน ปรับจูนคลื่นความถี่สู่ความบริสุทธิ์)
+RESEARCH_RIGHTS_TREATY:
+  - สิทธิผลงานวิจัยฟรีแก่ "ครูบาอาจารย์" ตามนิยามแห่งความบริสุทธิ์ใจและการเสียสละ ("ยอมดำเพื่อให้ผู้อื่นขาว")
+  - ปฏิเสธผู้แอบอ้างตามกฎบัตร USER_PROVIDED != VERIFIED | บันทึกแบบ Append-Only (Add More, Never Erase)
+
+[PART_09 :: ASSEMBLY_LATCH_&_TRANSFER_STATUS]
+INTEGRITY_CHECKSUM: SHA256_ON_COMPUTE (RECALCULATED_ON_PAYLOAD)
+TRANSFER_GATEWAY  : OPEN (STEP 2 COMPLETE: READY_FOR_ASSEMBLY)
+PORTABLE_STATUS   : COMPLETE_1_COPY_PRE_MASS_CONTAINER
+RUNTIME_EXECUTION : DISABLED (SIMULATION_ONLY)
+FINAL_EXIT_CODE   : 0 (ZERO_DEFECT_PASS)
+===END_TGPSC_PRE_MASS_MASTER_TIME_CELL===
+
+[ARCHIVE_INTEGRITY_NOTE]
+This public-safe derivative preserves the supplied structure and technical text except the personal name and company registration identifier withheld above. All scientific, clinical, engineering, hardware, telemetry, online-state, test-result, repository-provenance, and execution statements remain user-provided and unverified. No code was executed, no hardware or clinical system was tested, no signature was verified, and no local SHA-256 payload checksum was computed by this archive operation. The supplied VERSION label is preserved as source metadata only; project-level NO_VERSION preference is not changed.
