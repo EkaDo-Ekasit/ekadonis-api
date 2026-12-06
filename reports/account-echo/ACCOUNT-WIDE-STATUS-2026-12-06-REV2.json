@@ -1,0 +1,71 @@
+{
+  "record_id": "N001-MASTER-UPDATE-2026-12-06-REV2",
+  "root": "1co-TGPSC-Hold",
+  "project": "NEBULA N-001",
+  "system": "ARAYA",
+  "observed_at_utc": "2026-12-06T07:27:18Z",
+  "mode": "ADDITIVE_INVENTORY_VERIFIED_STATUS",
+  "branch": "n001-bridge-live",
+  "branch_head": "8a0be81926245c56666ccbbdca7447aa4224b907",
+  "github_tree_entries": 132,
+  "github_ci": {
+    "latest_run": 153,
+    "latest_run_id": 47622808904,
+    "conclusion": "success",
+    "job": "audit",
+    "failed_steps": [],
+    "artifact": "n001-build-and-governance-153",
+    "artifact_size_bytes": 12143727,
+    "artifact_expired": false,
+    "successful_runs": [
+      149,
+      150,
+      151,
+      152,
+      153
+    ],
+    "failed_runs": [
+      144,
+      145,
+      146,
+      147,
+      148
+    ]
+  },
+  "library": {
+    "listed_items": 54,
+    "folder_included": true,
+    "has_more": false,
+    "duplicates_observed": true,
+    "deleted": false
+  },
+  "destinations": {
+    "chatgpt_account_context": "ACCOUNT_CONTEXT_RETRIEVED_PARTIAL",
+    "other_conversation_rooms": "NOT_GLOBALLY_WRITABLE",
+    "chatgpt_library": "LIBRARY_OBSERVED",
+    "github": "GITHUB_OBSERVED_AND_CI_VERIFIED",
+    "mintra_separate_runtime": "NOT_CONNECTED",
+    "gp_separate_runtime": "NOT_CONNECTED",
+    "notebooklm": "USER_PROVIDED_LINKS_IMPORT_NOT_VERIFIED",
+    "google_ai_studio": "PORTABLE_LAB_IN_LIBRARY_EXTERNAL_WRITE_NOT_VERIFIED",
+    "bitcoin_core": "NOT_CONNECTED",
+    "visa_mastercard": "PLANNED_NO_LIVE_PAYMENT_CONNECTION"
+  },
+  "governance": {
+    "add_more_never_erase": true,
+    "verify_before_integration": true,
+    "unknown_source": "HOLD",
+    "main_branch_modified": false,
+    "execution_authorized": false,
+    "global_sync_claim": false
+  },
+  "next_steps": [
+    "portable master export",
+    "destination-side import verification",
+    "Mintra/GP handoff where supported",
+    "library cross-reference without deletion",
+    "read-only Bitcoin data connector after configuration",
+    "payment provider research and compliance"
+  ],
+  "status": "PARTIAL_CONSOLIDATION_UPDATED"
+}
