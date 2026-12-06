@@ -32,7 +32,7 @@ class CardiacCycleEchoTests(unittest.TestCase):
 
     def test_out_of_order_phase_rejected(self):
         events = build_cycles(["N1"], ["R1"], 1, self.start)
-        events[1], events[2] = events[2], events[1]
+        events[1]["phase"], events[2]["phase"] = events[2]["phase"], events[1]["phase"]
         self.assertTrue(validate_stream(events))
 
     def test_duplicate_ids_rejected(self):
