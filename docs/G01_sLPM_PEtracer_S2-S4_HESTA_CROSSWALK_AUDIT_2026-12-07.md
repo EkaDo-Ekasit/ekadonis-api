@@ -617,3 +617,74 @@ This is mouse marker-list evidence only. It is not a per-cell expression query, 
 https://github.com/jweissmanlab/MELA-2026/blob/v1/annotation/results/cell_subtypes_annotated.csv
 
 END RUN 008 — previous records preserved.
+
+
+## APPEND-ONLY UPDATE — RUN 009 — 2026-12-07
+
+### 1. MELA S3 official catalogue and code-derived schema
+Official MELA catalogue confirms Table S3 = E9.5 pairwise linkage values with annotation (476 KB):
+https://mela.wi.mit.edu/downloads/Table_S3_e9.5_linkage.csv
+
+Inspected MELA v1:
+- `fate/3_annotate_linkage.py`
+- `fate/ancestral_linkage.py`
+
+The annotation code expects fields `source,target,norm_value,z_score,p_value,source_n,target_n`, then appends `proposed_explanation,novelty`. The computation code specifies permutation testing (100 permutations), two-sided alternative and non_target permutation mode, writing per-embryo/grouped linkage CSVs.
+
+These fields are CODE_DERIVED_EXPECTED_SCHEMA only; the official S3 CSV itself was not retrieved. Direct download host resolution failed in the execution environment. No S3 bytes, headers, row count, checksum or values are claimed.
+
+### 2. MELA S4 official catalogue and notebook-derived analysis recipe
+Official MELA catalogue confirms Table S4 = E9.5 fate-restricted clade statistics (15 KB):
+https://mela.wi.mit.edu/downloads/Table_S4_e9.5_fate_restricted_clades.csv
+
+Inspected `fate/6_cell_type_dynamics.ipynb`. The source notebook snapshot has empty outputs and null execution counts for relevant cells; it was not executed. Code defines progenitor identification from lineage trees, filters `total_descendants > 1 & stage == 'E9.5'`, groups by embryo/stage/fate/lineage, and calculates mean_time, mean_size (mean fate_descendants) and n_progenitors (unique node count). It saves cell-type and cell-subtype progenitor statistics and descendant assignments. Separate fate restriction analysis uses commitment threshold 0.9 and half-stage bins.
+
+These are NOTEBOOK_DERIVED_ANALYSIS_DEFINITIONS, not actual S4 headers or values. Direct S4 download host resolution failed; no S4 bytes, headers, row count, checksum or values are claimed.
+
+### 3. HESTA primary pilot refined to a male-only Heart comparison
+GEO and HESTA catalogue metadata support this male-only primary Heart cohort:
+- CS12–13: GSM9629291 / CS12-13_E1S2, male, H5AD 199.0 MB.
+- CS14–15: GSM9629316 / CS14-15_E3S1, male, H5AD 785.3 MB.
+- CS17: GSM9629329 / CS17_E1S9, male, H5AD 1.7 GB.
+
+This reduces sex as a confound for cross-stage Heart analysis, but it is not a longitudinal series and embryos/sections differ. Preserve embryo and section identifiers.
+
+Secondary tissue-context sample:
+- CS12–13 GSM9629296 / CS12-13_E2S3, female, H5AD 706.2 MB; HESTA catalogue lists both Heart and Lung Primordium.
+Do not include this female sample in the male-only primary cohort. It can be used as a separate CS12–13 Heart/Lung context sample with explicit sex imbalance if compared with later male samples.
+
+The HESTA catalogue also lists bin50.substructure.h5ad candidates for CS12–13 E1S2, CS12–13 E2S3, CS14–15 E3S1 and CS17 E1S9. Sizes, exact layers and feature identifiers were not exposed. Treat these as potentially more manageable spatial-bin files, not confirmed raw-count matrices until inspected.
+
+### 4. HESTA GATA6 portal and measurement semantics
+HEST A Help describes Gene Overview search across dataset sections and Organ Atlas / Organs-Gene as m bin50 × n genes spatial expression matrices. The static Gene Overview page exposes species and gene selectors but displayed a default gene, not a GATA6 result. No GATA6 search or expression extraction occurred.
+
+GEO sample metadata confirms HESTA.h5ad contains raw and normalized counts, and GEF contains raw counts. The exact feature identifier for human GATA6 must be verified in each H5AD `.var`; candidate Ensembl mapping is not enough. Inspect `.obs`, `.var`, `.layers`, `.raw`, `X` semantics and spatial coordinate fields before querying. Report bins/spots, not cells.
+
+### 5. Retrieval status
+- S3/S4 catalogue entries and official download URLs: SOURCE_CONFIRMED.
+- S3/S4 direct payload retrieval: FAILED / NOT_RETRIEVED (download host could not resolve).
+- S3 expected annotation fields: CODE_DERIVED.
+- S4 analysis recipe: NOTEBOOK_INSPECTED / NOT_EXECUTED.
+- HESTA primary male sample metadata: SOURCE_VERIFIED.
+- HESTA secondary female CS12–13 Heart/Lung sample: SOURCE_VERIFIED.
+- HESTA bin50 substructure files: CATALOG_LISTED / size and layers unknown.
+- HESTA H5AD payloads: NOT_RETRIEVED.
+- Human GATA6 feature mapping: NOT_VERIFIED.
+- Human GATA6 expression: NOT_QUERIED.
+- Mouse lineage × human spatial expression: HOLD.
+
+### 6. Sources added
+- MELA S3/S4 catalogue: https://mela.wi.mit.edu/download/
+- MELA S3: https://mela.wi.mit.edu/downloads/Table_S3_e9.5_linkage.csv
+- MELA S4: https://mela.wi.mit.edu/downloads/Table_S4_e9.5_fate_restricted_clades.csv
+- MELA linkage code: https://github.com/jweissmanlab/MELA-2026/blob/v1/fate/3_annotate_linkage.py
+- MELA linkage computation: https://github.com/jweissmanlab/MELA-2026/blob/v1/fate/ancestral_linkage.py
+- MELA cell type dynamics notebook: https://github.com/jweissmanlab/MELA-2026/blob/v1/fate/6_cell_type_dynamics.ipynb
+- HESTA GEO series: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE326326
+- GSM9629291: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9629291
+- GSM9629316: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9629316
+- GSM9629329: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9629329
+- GSM9629296: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9629296
+- HESTA help/download/Gene Overview: https://db.cngb.org/hesta/help/ ; https://db.cngb.org/hesta/download/ ; https://db.cngb.org/hesta/gene.overview/
+
+END RUN 009 — previous records preserved.
