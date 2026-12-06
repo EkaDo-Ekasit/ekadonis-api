@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ARAYA MO-MEMORY Knowledge Record",
+  "type": "object",
+  "required": [
+    "record_id",
+    "source_id",
+    "source_url",
+    "source_type",
+    "retrieved_at_utc",
+    "claim_type",
+    "verification_status",
+    "status"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_title": {
+      "type": "string"
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "publisher_or_host": {
+      "type": "string"
+    },
+    "source_type": {
+      "enum": [
+        "OFFICIAL_SITE",
+        "OFFICIAL_DOCUMENT",
+        "THIRD_PARTY_COPY",
+        "PEER_REVIEWED",
+        "PUBLIC_STANDARD",
+        "USER_PROVIDED",
+        "SYSTEM_INTERPRETATION"
+      ]
+    },
+    "retrieved_at_utc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "content_hash": {
+      "type": "string",
+      "description": "Only include after computing an actual hash of the exact captured bytes."
+    },
+    "excerpt_or_summary": {
+      "type": "string"
+    },
+    "claim_type": {
+      "enum": [
+        "SOURCE_STATEMENT",
+        "INDEPENDENT_EVIDENCE",
+        "SYSTEM_INTERPRETATION"
+      ]
+    },
+    "verification_status": {
+      "enum": [
+        "SOURCE_LOCATED",
+        "EXTRACTED_UNREVIEWED",
+        "INDEPENDENTLY_CORROBORATED",
+        "DISPUTED",
+        "UNKNOWN_SOURCE_HOLD"
+      ]
+    },
+    "rights_and_access_status": {
+      "enum": [
+        "PUBLIC_ACCESS",
+        "USER_AUTHORIZED",
+        "LICENSE_REVIEW_REQUIRED",
+        "UNKNOWN_HOLD"
+      ]
+    },
+    "destination_permissions": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "OFFLINE_USER_ARCHIVE",
+          "NEBULA_EXPORT",
+          "MINTRA_GP_HANDOFF",
+          "GITHUB_NON_SENSITIVE_METADATA"
+        ]
+      }
+    },
+    "lineage": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "status": {
+      "enum": [
+        "SIMULATED",
+        "HOLD",
+        "READY_FOR_REVIEW",
+        "AUTHORIZED_FOR_HANDOFF"
+      ]
+    },
+    "execution_authorized": {
+      "const": false
+    },
+    "clinical_use_authorized": {
+      "const": false
+    }
+  },
+  "additionalProperties": false
+}
