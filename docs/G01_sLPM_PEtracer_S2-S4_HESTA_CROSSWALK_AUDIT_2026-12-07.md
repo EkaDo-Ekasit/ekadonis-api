@@ -313,3 +313,59 @@ Sources:
 - GATA6 in-vitro RNA-seq GSE275686: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE275686
 
 END RUN 003 + RECOVERY ECHO — all prior sections preserved.
+
+
+## APPEND-ONLY UPDATE — RUN 004 — 2026-12-07
+
+### 1. GitHub Heart room inspection
+- Confirmed repository `EkaDo-Ekasit/ekadonis-api`, working branch `n001-bridge-live`.
+- Located the logical Heart archive room: `echo/heart/`.
+- Read `echo/heart/README.md`, `echo/room-index.json`, and the GitHub Heart authority/governance charter.
+- The room README defines an append-only archive and explicitly states that a conceptual GitHub room/heartbeat is not a live biological or physical runtime. No heartbeat activation, device action, or external synchronization was attempted.
+- The governance charter permits public-source research and additive documentation on `n001-bridge-live`; `main` remains untouched.
+
+### 2. MELA heart-specific source code retrieved
+- Retrieved and inspected upstream MELA v1 notebook: `vignettes/heart.ipynb`.
+- Upstream repository: https://github.com/jweissmanlab/MELA-2026/blob/v1/vignettes/heart.ipynb
+- Retrieved notebook blob SHA: `bc51dd95d9066257fd1ca621c27cc1d10c717cb0`.
+- Notebook purpose: determine how different heart cell types arise from mesoderm and heart fields.
+- The notebook groups annotated subtypes as follows:
+  - pSHF: Inflow tract, Atria, Second heart field (posterior).
+  - aSHF: Right ventricle, Outflow tract, Second heart field (anterior).
+  - JCF: Juxtacardiac field.
+  - FHF: Left ventricle, Atrioventricular canal, First heart field.
+  - Separate cardiac-associated groups: Epicardium and Endocardial cell.
+- It uses a 0.9 fate-commitment threshold, computes pairwise ancestral linkage across E8.0, E8.5 and E9.0-E10.0 groups, and defines analyses for heart-restricted progenitors, heart-field-restricted clades, clade number/size/restriction time, direct mesoderm-to-heart-field commitment, clade coherence and endocardial-containing clades.
+- Marker panel present in the notebook includes Nr2f2, Tbx5, Shox2, Tnnt2, Nkx2-5, Isl1, Rgs5, Tbx1, Hand1, Mab21l2, Tbx18, Wt1, Kdr, Nfatc1, Myl3, Myh7, Myh6 and Bmp2.
+- Important limitation: this was source-code inspection only. The notebook was not executed and its data-dependent outputs/plots/statistics were not retrieved. The notebook marker panel is not a substitute for the exact Table S2 rows.
+
+### 3. MELA supplementary Table retrieval attempt
+- Official MELA download catalogue reconfirmed: Table S2 (224 KB), Table S3 (476 KB), Table S4 (15 KB).
+- Attempted direct retrieval of the three published CSV endpoints:
+  - https://mela.wi.mit.edu/downloads/Table_S2_cell_subtypes.csv
+  - https://mela.wi.mit.edu/downloads/Table_S3_e9.5_linkage.csv
+  - https://mela.wi.mit.edu/downloads/Table_S4_e9.5_fate_restricted_clades.csv
+- All three direct downloads failed through the available retrieval route. No CSV bytes, headers, row counts, checksums or requested-ID rows were obtained.
+- Checked the MELA Zenodo dataset record 10.5281/zenodo.23088914. It lists the processed embryo H5TD files and combined metadata/character/spatial/UMAP/scVI tables; the three supplementary CSV payloads were not listed in the indexed record content inspected.
+- Thus S2/S3/S4 remain `CATALOG_CONFIRMED / RAW_CSV_NOT_RETRIEVED`. Do not substitute the heart notebook, cell_types.csv, figures, or other independent marker literature for the exact supplementary tables.
+
+### 4. Evidence interpretation
+- Heart-field grouping and analysis design: `SOURCE_CODE_RETRIEVED / NOT_EXECUTED`.
+- Exact S2 marker/rationale rows: `PENDING`.
+- Exact S3 pairwise linkage statistics, p-values and variance: `PENDING`.
+- Exact S4 fate-restricted clade counts, sizes and timing: `PENDING`.
+- MELA remains mouse lineage evidence; HESTA remains human spatial-expression evidence. Cross-species mapping must remain a separately labeled hypothesis and cannot infer human lineage from spatial overlap.
+
+### 5. Next actions
+1. Continue locating the exact supplementary CSV payloads from the publisher/official MELA download links or an authoritative mirror.
+2. If direct retrieval remains unavailable, request the user to provide the three CSV files for byte-level inspection.
+3. Once obtained, record exact headers, row counts, requested subtype ID filters, source bytes and checksums actually computed.
+4. Only after S2-S4 are extracted, connect the mouse evidence to selected HESTA human heart/lung sections through explicit orthology and anatomical-expression checks.
+
+Sources:
+- MELA download catalogue: https://mela.wi.mit.edu/download/
+- MELA Zenodo dataset: https://zenodo.org/records/23088914
+- MELA heart vignette: https://github.com/jweissmanlab/MELA-2026/blob/v1/vignettes/heart.ipynb
+- MELA repository: https://github.com/jweissmanlab/MELA-2026
+
+END RUN 004 — previous records preserved.
