@@ -58,3 +58,27 @@ The notebook was inspected but not executed; its plots and numeric results were 
 4. Then select comparable HESTA heart/lung sections and query GATA6 by stage, tissue and space.
 
 Status: OPEN / HOLD_FOR_RAW_SUPPLEMENTARY_TABLES
+
+
+## APPEND-ONLY UPDATE — RUN 005 — 2026-12-07
+
+### Published-paper / preprint cross-check: heart-lineage findings
+The MELA heart-specific article text was located in the authors' bioRxiv preprint (DOI 10.64898/2026.05.07.722278; the final Cell article is DOI 10.1016/j.cell.2026.09.050). The following are author-reported results from the preprint text, not values re-computed from the missing CSV files:
+- 12 cardiac cell subtypes were annotated across E8.0-E10.0.
+- Mean pairwise ancestral linkage resolves FHF, anterior SHF (aSHF) and posterior SHF (pSHF) as distinct heart-field domains.
+- Right ventricular and left ventricular populations are not closely related by lineage linkage despite shared cardiomyocyte transcriptional programs.
+- AV-canal cells show strong linkage to both FHF and pSHF.
+- Epicardial and endocardial populations are largely segregated; epicardium retains some linkage to inflow-tract-associated lineages.
+- The study reports 4,559 heart-restricted clades, with minimal overlap between clades contributing to aSHF and pSHF.
+- Heart-field restriction is sequential in the reported analysis: FHF earliest, then aSHF, then pSHF.
+- The preprint reports a median delay of 1.05 days between mesoderm fate restriction and heart fate restriction.
+- 38.7% of heart-restricted clades showed significantly higher within-clade transcriptional similarity than random same-cell-type comparisons; 68.7% of endocardial cells came from endocardial-biased clades.
+
+Interpretation guard: these are published/preprint narrative and figure-caption results, not a substitute for the exact MELA Table S2/S3/S4 CSV rows. The original supplementary files remain not retrieved; no row-level statistics were copied or inferred from the figures.
+
+Sources:
+- bioRxiv preprint full text: https://www.biorxiv.org/content/10.64898/2026.05.07.722278v1.full
+- Final Cell article DOI: https://doi.org/10.1016/j.cell.2026.09.050
+- Heart vignette code: https://github.com/jweissmanlab/MELA-2026/blob/v1/vignettes/heart.ipynb
+
+END RUN 005 — prior records preserved.
