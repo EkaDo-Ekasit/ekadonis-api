@@ -1,0 +1,58 @@
+{
+  "schema": "N001_PRODUCT_REFERENCE_REGISTER_V1",
+  "mode": "REFERENCE_ONLY",
+  "execution_authorized": false,
+  "clinical_use_authorized": false,
+  "source_policy": "USER-PROVIDED != VERIFIED; UNKNOWN SOURCE = HOLD; VERIFY BEFORE INTEGRATION",
+  "products": [
+    {
+      "id": "N001-MF-MO-LPPSIMKE-7IN1",
+      "brand": "MF Plus",
+      "product_family": "Mito Organelle (MO)",
+      "displayed_name": "LPPSIMKE 7 in 1",
+      "sequence": 1,
+      "composition_as_listed_in_sbi_mo_brochure": [
+        "Liver",
+        "Pancreas",
+        "Placenta (Unisex)",
+        "Stomach",
+        "Intestinal Mucosa",
+        "Kidney",
+        "Eye"
+      ],
+      "source_urls": [
+        "https://sbi-europe.com/downloads/",
+        "https://sbi-europe.com/wp-content/uploads/2018/07/MF-MO-BROCHURE-ENGLISH.pdf"
+      ],
+      "evidence_status": "DOCUMENTED_IN_MANUFACTURER_DISTRIBUTOR_BROCHURE",
+      "efficacy_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "safety_and_regulatory_status": "NOT_VERIFIED",
+      "notes": "Records the brochure's product name and listed composition only; does not validate efficacy, safety, quality, route, or clinical indication."
+    },
+    {
+      "id": "N001-MF-MO-ANTI-ALLERGY",
+      "brand": "MF Plus",
+      "product_family": "Mito Organelle (MO)",
+      "displayed_name": "MF Plus MO Anti Allergy",
+      "sequence": 2,
+      "source_urls": [
+        "https://sbi-europe.com/downloads/",
+        "https://ew.app.box.com/s/s940rjnkde8wo7xmxox2cry7jg56p5on"
+      ],
+      "evidence_status": "PRODUCT_LISTING_FOUND",
+      "composition_status": "NOT_EXTRACTED_OR_VERIFIED",
+      "efficacy_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "safety_and_regulatory_status": "NOT_VERIFIED",
+      "notes": "Official downloads page lists an English brochure. The linked Box document could not be read in this retrieval, so ingredients and claims are intentionally left unfilled."
+    }
+  ],
+  "invariants": {
+    "append_only": true,
+    "original_sources_preserved": true,
+    "no_automatic_evidence_promotion": true,
+    "no_medical_advice_or_treatment_instruction": true,
+    "no_injection_or_device_command": true,
+    "permission_granted": false,
+    "execution_authorized": false
+  }
+}
