@@ -1,13 +1,13 @@
 {
   "room_protocol": "ARAYA-ECHO-ROOM-A",
   "room_id": "NEBULA-N001-GITHUB-ECHO",
-  "sequence": 2,
-  "canonical_body": "{\"destination\":\"NEBULA-N001-GITHUB-ECHO\",\"event_id\":\"ECHO-ACCOUNT-CONSOLIDATION-0002\",\"event_time\":\"2026-12-05T23:14:41Z\",\"execution_authorized\":false,\"lineage_previous_sha256\":\"036e50616e4f8a12cc8ea2cacd2c0251ad1e0b386fbe5929dfc8cc40572399d2\",\"payload\":\"Account-wide conversation-context consolidation report added; coverage is limited to retrievable prior context and is not an exhaustive raw-chat export.\",\"protocol\":\"ARAYA-ECHO-ROOM-A\",\"sequence\":2,\"source\":\"CHATGPT_ACCOUNT_CONTEXT_RETRIEVAL\"}",
-  "sha256": "0aacc8651fb7b587fa9164424205f3fb6bf81cdb8a815a12dfae6e71055aa177",
-  "previous_sha256": "036e50616e4f8a12cc8ea2cacd2c0251ad1e0b386fbe5929dfc8cc40572399d2",
-  "status": "ACCOUNT_CONSOLIDATION_APPENDED_PARTIAL_COVERAGE",
-  "event_id": "ECHO-ACCOUNT-CONSOLIDATION-0002",
-  "event_path": "echo/events/ECHO-ACCOUNT-CONSOLIDATION-0002.json",
+  "sequence": 3,
+  "canonical_body": "{\"destination\":\"NEBULA-N001-GITHUB-ECHO\",\"event_id\":\"ECHO-ACCOUNT-CONSOLIDATION-0003\",\"event_time\":\"2026-12-06T07:30:00Z\",\"execution_authorized\":false,\"lineage_previous_sha256\":\"0aacc8651fb7b587fa9164424205f3fb6bf81cdb8a815a12dfae6e71055aa177\",\"payload\":\"Master account/project status revision 2 added to GitHub and ChatGPT Library; coverage remains partial; external rooms and workspaces not globally synchronized.\",\"protocol\":\"ARAYA-ECHO-ROOM-A\",\"sequence\":3,\"source\":\"CHATGPT_ACCOUNT_CONTEXT_AND_GITHUB_LIBRARY_INVENTORY\"}",
+  "sha256": "cc4857f23b184ea834b2348bf0a4f409511d5c48b0498a38dfbc1f056f67fd3d",
+  "previous_sha256": "0aacc8651fb7b587fa9164424205f3fb6bf81cdb8a815a12dfae6e71055aa177",
+  "status": "MASTER_UPDATE_APPENDED_PARTIAL_COVERAGE",
+  "event_id": "ECHO-ACCOUNT-CONSOLIDATION-0003",
+  "event_path": "echo/events/ECHO-ACCOUNT-CONSOLIDATION-0003.json",
   "execution_authorized": false,
-  "note": "Append-only room pointer. Event is documentation metadata only; not an execution or heartbeat proof."
+  "note": "Append-only room pointer. Event records documentation metadata only; not an execution, heartbeat, or external synchronization proof."
 }
