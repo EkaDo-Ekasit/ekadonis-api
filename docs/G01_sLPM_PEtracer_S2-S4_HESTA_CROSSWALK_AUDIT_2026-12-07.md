@@ -143,3 +143,87 @@ MELA GitHub v1 cell types: https://github.com/jweissmanlab/MELA-2026/blob/v1/dat
 HESTA: https://db.cngb.org/hesta/
 HESTA GEO: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE326326
 HESTA GSA-Human: https://ngdc.cncb.ac.cn/gsa-human/browse/HRA017263
+
+
+## APPEND-ONLY UPDATE — RUN 002 — 2026-12-07
+
+### A. Internal archive and repository recheck
+- Re-searched the available Library for the original MELA supplementary CSVs, HESTA expression matrices, and prior G01 records.
+- No original Table S2/S3/S4 CSV bytes and no HESTA H5AD/GEF matrix were found in the searched Library scope. This is not proof that no copy exists elsewhere.
+- Re-fetched this audit from repository `EkaDo-Ekasit/ekadonis-api`, branch `n001-bridge-live`, before appending. Existing content preserved.
+- No write to `main`.
+
+### B. MELA cell-type hierarchy — source file now directly inspected
+Source: `jweissmanlab/MELA-2026`, ref `v1`, `data/cell_types.csv`.
+Fetched content SHA/blob: `8d841e27000747f29255e174322000641a7fba2e`.
+Fields include `cell_subtype`, `cell_type`, `cluster`, `lineage`, `germ_layer`, `id`, and `subtype_id`.
+
+The requested 17 IDs were checked against this hierarchy:
+
+| subtype_id | cell_subtype | cluster | lineage | classification |
+|---|---|---|---|---|
+| 72 | Epicardium | Splanchnic mesoderm | Lateral plate mesoderm | LPM |
+| 73b | Left ventricle | Splanchnic mesoderm | Lateral plate mesoderm | LPM |
+| 73c | Atrioventricular canal | Splanchnic mesoderm | Lateral plate mesoderm | LPM |
+| 74 | Juxtacardiac field | Splanchnic mesoderm | Lateral plate mesoderm | LPM |
+| 75a | Second heart field (anterior) | Splanchnic mesoderm | Lateral plate mesoderm | LPM |
+| 75b | Outflow tract | Splanchnic mesoderm | Lateral plate mesoderm | LPM |
+| 75c | Right ventricle | Splanchnic mesoderm | Lateral plate mesoderm | LPM |
+| 75d | Second heart field (posterior) | Splanchnic mesoderm | Lateral plate mesoderm | LPM |
+| 75e | Atria | Splanchnic mesoderm | Lateral plate mesoderm | LPM |
+| 75f | Inflow tract | Splanchnic mesoderm | Lateral plate mesoderm | LPM |
+| 79 | Mesothelium | Splanchnic mesoderm | Lateral plate mesoderm | LPM |
+| 80a | Splanchnic mesoderm | Splanchnic mesoderm | Lateral plate mesoderm | LPM |
+| 80b | Splanchnic mesoderm (cardiopulmonary) | Splanchnic mesoderm | Lateral plate mesoderm | LPM |
+| 80c | Splanchnic mesoderm (gastric) | Splanchnic mesoderm | Lateral plate mesoderm | LPM |
+| 80d | Splanchnic mesoderm (intestinal) | Splanchnic mesoderm | Lateral plate mesoderm | LPM |
+| 80e | Splanchnic mesoderm (septum transversum) | Splanchnic mesoderm | Lateral plate mesoderm | LPM |
+| 88 | Pharyngeal mesoderm | Splanchnic mesoderm | Paraxial mesoderm | NOT LPM by lineage field |
+
+**Correction / classification gate:** 16 of the 17 requested IDs have `lineage=Lateral plate mesoderm`. ID `88` is located in the `Splanchnic mesoderm` cluster but its explicit `lineage` field is `Paraxial mesoderm`. Preserve both fields; do not silently recode ID 88 as sLPM. ID 73a (parent First heart field) is not among the requested IDs and is not substituted for 73b/73c.
+
+**Scope warning:** this fetched `data/cell_types.csv` is the curated cell-type hierarchy. It is not supplementary Table S2 and does not provide the exact marker/rationale rows requested from Table S2.
+
+### C. MELA supplementary files — catalog reconfirmed, bytes still pending
+Official MELA download catalogue was rechecked. It lists:
+- Table S2 cell subtypes with markers and rationale — CSV, 224 KB.
+- Table S3 E9.5 pairwise linkage values with annotation — CSV, 476 KB.
+- Table S4 E9.5 fate-restricted clade statistics — CSV, 15 KB.
+The three direct CSV endpoints could not be opened/downloaded by the available retrieval routes in this run. Therefore exact marker rows, pairwise linkage values/statistics, and per-subtype clade counts/sizes/timing remain `RAW_CSV_PENDING`. No values are inferred from figures or hierarchy labels.
+
+MELA paper summary: PEtracer reconstructed lineage trees for more than 1.4 million cells from 16 mouse embryos, resolving approximately 75% of cell divisions; it integrates lineage history with transcriptional profiling. This is mouse embryogenesis evidence and is not interchangeable with human HESTA spatial data.
+
+### D. HESTA / GEO — processed spatial data availability clarified
+External primary records reconfirm:
+- HESTA: 13 human embryos, 77 sagittal sections, CS12–CS23, with 50 organs and 198 substructures.
+- GEO series: `GSE326326`, organism `Homo sapiens`.
+- Processed section-level outputs include HESTA.h5ad (raw and normalized spatial counts), GEF (raw counts), and H&E TIFF; file sizes vary substantially by section (hundreds of MB to multi-GB).
+- GEO states raw sequencing data are not provided there for privacy reasons. This statement must not be misread as absence of processed spatial matrices; processed H5AD/GEF files are listed.
+- HESTA download catalogue includes stage/tissue records such as CS12–13 3D sections with Heart, Lung Primordium, Mesenchyme, Pharyngeal and Primitive Gut annotations.
+
+This run did not download any HESTA H5AD/GEF payload and did not run a GATA6 matrix query. Thus GATA6 counts, normalized expression, detection fractions and spatial coordinates remain `NOT_QUERIED`.
+
+### E. GATA6 independent functional context — not a HESTA result
+GEO `GSE275686` reports an in-vitro human embryonic stem-cell cardiac-directed differentiation study. GATA6 loss-of-function impaired cardiac progenitor specification and cardiomyocyte generation, with early mesendoderm/lateral-mesoderm patterning defects and WNT/BMP programme effects.
+This supports GATA6 as a relevant developmental regulator to investigate, but it is not an in-vivo human embryo spatial-expression result and must not be presented as a HESTA observation.
+
+### F. Evidence status after RUN 002
+- MELA hierarchy requested IDs: `SOURCE_VERIFIED_FROM_UPSTREAM_CELL_TYPES_CSV` (16 LPM lineage; ID 88 paraxial lineage conflict preserved).
+- MELA Table S2: `CATALOG_CONFIRMED / RAW_CSV_PENDING`.
+- MELA Table S3: `CATALOG_CONFIRMED / RAW_CSV_PENDING`.
+- MELA Table S4: `CATALOG_CONFIRMED / RAW_CSV_PENDING`.
+- HESTA processed spatial catalogue: `SOURCE_VERIFIED`.
+- HESTA GATA6 expression query: `NOT_YET_RUN`.
+- GATA6 independent hESC functional context: `SOURCE_VERIFIED / IN_VITRO_NOT_HESTA`.
+- Mouse-to-human lineage merge: `PROHIBITED`; only a separately labeled orthology/anatomical/expression hypothesis layer may be constructed.
+- Integration: `HOLD_FOR_RAW_SUPPLEMENTARY_TABLES_AND_HESTA_MATRIX_QUERY`.
+
+### G. Sources checked in RUN 002
+- MELA download catalogue and paper: https://mela.wi.mit.edu/download/ ; https://doi.org/10.1016/j.cell.2026.09.050
+- MELA hierarchy source: https://github.com/jweissmanlab/MELA-2026/blob/v1/data/cell_types.csv
+- HESTA portal/download: https://db.cngb.org/hesta/ ; https://db.cngb.org/hesta/download/
+- HESTA GEO: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE326326
+- HESTA paper: https://doi.org/10.1038/s41586-026-10545-0
+- GATA6 hESC differentiation GEO: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE275686
+
+END RUN 002 — prior sections above remain unchanged.
