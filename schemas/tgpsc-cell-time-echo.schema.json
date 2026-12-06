@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/EkaDo-Ekasit/ekadonis-api/blob/n001-bridge-live/schemas/tgpsc-cell-time-echo.schema.json",
+  "title": "TGPSC CELL TIME ECHO event",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["identity", "version", "event_id", "time_utc", "timezone",
+    "time_bkk", "sha256", "bytes", "mode", "execution_authorized"],
+  "properties": {
+    "identity": {"const": "TGPSC_CELL_TIME_ECHO"},
+    "version": {"const": "NO_VERSION"},
+    "event_id": {"type": "string", "minLength": 1},
+    "time_utc": {"type": "string", "format": "date-time"},
+    "timezone": {"const": "Asia/Bangkok"},
+    "time_bkk": {"type": "string", "minLength": 1},
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "bytes": {"type": "integer", "minimum": 0},
+    "mode": {"const": "LOCAL_SESSION_ONLY"},
+    "execution_authorized": {"const": false}
+  }
+}

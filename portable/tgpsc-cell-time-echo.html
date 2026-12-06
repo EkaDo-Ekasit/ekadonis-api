@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#171322">
+<title>TGPSC CELL TIME ECHO</title>
+<style>
+:root{color-scheme:dark;--bg:#100e18;--panel:#1b1725;--ink:#f6efff;--muted:#b8aabd;--pink:#ff8fc8;--line:#403449}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px system-ui,sans-serif}
+main{max-width:820px;margin:auto;padding:18px 14px 48px}
+h1{font-size:1.35rem;margin:.2rem 0}.sub{color:var(--muted);font-size:.9rem}
+section{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px;margin:14px 0}
+label{display:block;font-weight:650;margin:8px 0}
+textarea{width:100%;min-height:150px;background:#0d0b12;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:12px;font:14px ui-monospace,monospace;resize:vertical}
+button{border:0;border-radius:11px;padding:12px 15px;margin:6px 5px 4px 0;background:var(--pink);color:#271222;font-weight:750}
+button.secondary{background:#403449;color:var(--ink)}
+.status{color:var(--pink);font-size:.9rem;white-space:pre-wrap}
+small{color:var(--muted)}.row{display:flex;flex-wrap:wrap;gap:6px}
+code{overflow-wrap:anywhere;color:#ffd5eb}
+</style>
+</head>
+<body><main>
+<h1>✦ TGPSC CELL TIME ECHO</h1>
+<p class="sub">Offline-first • Mobile-first • NO_VERSION • LOSSLESS_UTF8</p>
+<section>
+<strong>กติกาเซลล์</strong>
+<p class="sub">ADD MORE, NEVER ERASE · VERIFY BEFORE INTEGRATION · UNKNOWN SOURCE = HOLD</p>
+<p class="sub">การทำงานเกิดเมื่อเปิดหน้านี้และผู้ใช้ป้อนข้อมูลเท่านั้น ไม่มีการทำงานเบื้องหลัง
+ไม่มีการส่งข้อมูลออกเครือข่าย และไม่มีการบันทึกถาวรโดยอัตโนมัติ</p>
+</section>
+<section>
+<h2>1. รับข้อมูลเข้าเซลล์</h2>
+<label for="source">วางข้อความต้นฉบับ (UTF-8)</label>
+<textarea id="source" placeholder="วางข้อความที่นี่… เมื่อวางครบ ระบบจะสร้าง ECHO event ในหน้านี้"></textarea>
+<div class="row">
+<button id="accept">รับเข้าเซลล์ + ECHO</button>
+<button class="secondary" id="clear">ล้างช่องรับข้อมูล</button>
+</div>
+<div class="status" id="echoStatus" aria-live="polite">รอข้อมูล</div>
+</section>
+<section>
+<h2>2. บีบอัดเพื่อพกพา</h2>
+<p class="sub">GZIP → Base64URL → SHA-256 → SAFE CHUNKS
+(หนึ่งชุดเมื่อพอดี; แบ่งชิ้นเมื่อเกิน 1,800 ตัวอักษรต่อชิ้น)</p>
+<button id="encode">สร้างชุดพกพา</button>
+<textarea id="capsule" readonly placeholder="ชุดข้อมูลพกพาจะปรากฏที่นี่"></textarea>
+<div class="row">
+<button id="copy">คัดลอกชุดพกพา</button>
+<button class="secondary" id="download">บันทึกไฟล์ .txt</button>
+</div>
+<div class="status" id="encodeStatus" aria-live="polite"></div>
+</section>
+<section>
+<h2>3. รับชุดพกพาและประกอบกลับ</h2>
+<label for="incoming">วาง capsule ทุกชิ้น (เรียงลำดับใดก็ได้)</label>
+<textarea id="incoming" placeholder="TGPSC1|ชุดข้อมูล|1/จำนวน|SHA256|ข้อมูล"></textarea>
+<button id="decode">ตรวจสอบ + ประกอบข้อความเดิม</button>
+<textarea id="restored" readonly placeholder="ข้อความที่ประกอบกลับได้ตรงต้นฉบับจะแสดงที่นี่"></textarea>
+<div class="status" id="decodeStatus" aria-live="polite"></div>
+</section>
+<section>
+<h2>4. ECHO ledger ในหน้านี้</h2>
+<p class="sub">บันทึกเหตุการณ์ในหน่วยความจำของแท็บนี้เท่านั้น
+กดส่งออกเพื่อเก็บสำเนาไว้เอง</p>
+<button id="exportLog">ส่งออก ECHO ledger</button>
+<pre id="ledger" class="sub">ยังไม่มีเหตุการณ์</pre>
+</section>
+<section>
+<strong>ขอบเขตความปลอดภัย</strong>
+<ul class="sub">
+<li>ไม่ตัดข้อความเงียบ ๆ; ข้อมูลไม่ครบหรือ checksum ไม่ตรง = HOLD</li>
+<li>ข้อความต้นฉบับไม่ถูกแก้ไข; dedupe เฉพาะ ECHO hash ซ้ำใน session</li>
+<li>ไม่มี auto-approval, external execution, cloud sync หรือ background runtime</li>
+<li>การกระจายไปอุปกรณ์อื่นต้องส่งออก capsule/ไฟล์ แล้วเปิดหน้านี้ในอุปกรณ์ปลายทาง</li>
+<li>ใช้ได้เมื่อเบราว์เซอร์รองรับ CompressionStream/DecompressionStream และ Web Crypto</li>
+</ul>
+</section>
+</main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const CHUNK=1800, ledger=[], seen=new Set();
+const enc=new TextEncoder(), dec=new TextDecoder("utf-8",{fatal:true});
+const b64u=b=>{let s="";for(let i=0;i<b.length;i+=0x8000)s+=String.fromCharCode(...b.subarray(i,i+0x8000));return btoa(s).replace(/=/g,"").replace(/\+/g,"-").replace(/\//g,"_")};
+const unb64u=s=>{if(!/^[A-Za-z0-9_-]*$/.test(s))throw Error("BASE64URL_INVALID");let t=s.replace(/-/g,"+").replace(/_/g,"/");t+="=".repeat((4-t.length%4)%4);let x=atob(t),b=new Uint8Array(x.length);for(let i=0;i<x.length;i++)b[i]=x.charCodeAt(i);return b};
+async function digest(bytes){if(!crypto.subtle)throw Error("WEB_CRYPTO_UNAVAILABLE: เปิดผ่าน HTTPS หรือเบราว์เซอร์ที่รองรับ");let h=await crypto.subtle.digest("SHA-256",bytes);return [...new Uint8Array(h)].map(x=>x.toString(16).padStart(2,"0")).join("")}
+async function gzip(bytes){if(!("CompressionStream"in window))throw Error("GZIP_NOT_SUPPORTED");let s=new Blob([bytes]).stream().pipeThrough(new CompressionStream("gzip"));return new Uint8Array(await new Response(s).arrayBuffer())}
+async function gunzip(bytes){if(!("DecompressionStream"in window))throw Error("GUNZIP_NOT_SUPPORTED");let s=new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"));return new Uint8Array(await new Response(s).arrayBuffer())}
+function localTime(){return new Intl.DateTimeFormat("sv-SE",{timeZone:"Asia/Bangkok",dateStyle:"short",timeStyle:"medium"}).format(new Date())}
+function drawLedger(){$("ledger").textContent=ledger.length?ledger.map(e=>e.event_id+" | "+e.time_bkk+" | "+e.sha256.slice(0,16)+"…").join("\n"):"ยังไม่มีเหตุการณ์"}
+async function echo(){let v=$("source").value;if(!v)return;try{let h=await digest(enc.encode(v));if(seen.has(h))return;seen.add(h);let e={event_id:"ECHO-"+String(ledger.length+1).padStart(6,"0"),time_utc:new Date().toISOString(),time_bkk:localTime(),timezone:"Asia/Bangkok",sha256:h,bytes:enc.encode(v).length,mode:"LOCAL_SESSION_ONLY",execution_authorized:false};ledger.push(e);drawLedger();$("echoStatus").textContent="ECHO ACCEPTED · "+e.event_id+" · "+e.time_bkk+" (Asia/Bangkok)"}catch(e){$("echoStatus").textContent="HOLD · "+e.message}}
+let echoTimer;
+$("source").addEventListener("input",()=>{clearTimeout(echoTimer);echoTimer=setTimeout(echo,700)});
+$("source").addEventListener("paste",()=>setTimeout(echo,0));
+$("accept").onclick=echo;
+$("clear").onclick=()=>{$("source").value="";$("echoStatus").textContent="ช่องรับข้อมูลว่างแล้ว; ledger เดิมยังอยู่"};
+$("encode").onclick=async()=>{try{let raw=enc.encode($("source").value);if(!raw.length)throw Error("EMPTY_INPUT");let hash=await digest(raw),packed=b64u(await gzip(raw));let parts=[];for(let i=0;i<packed.length;i+=CHUNK)parts.push(packed.slice(i,i+CHUNK));let id=hash.slice(0,12)+"-"+Date.now().toString(36);let lines=parts.map((p,i)=>["TGPSC1",id,(i+1)+"/"+parts.length,hash,p].join("|"));$("capsule").value=lines.join("\n");$("encodeStatus").textContent="READY · "+lines.length+" chunk(s) · "+raw.length+" UTF-8 bytes · SHA-256 "+hash}catch(e){$("encodeStatus").textContent="HOLD · "+e.message}};
+$("copy").onclick=async()=>{try{await navigator.clipboard.writeText($("capsule").value);$("encodeStatus").textContent="คัดลอกแล้ว"}catch(e){$("capsule").select();$("encodeStatus").textContent="เลือกข้อความแล้ว กรุณาคัดลอกด้วยตนเอง"}};
+function save(name,txt){let a=document.createElement("a"),u=URL.createObjectURL(new Blob([txt],{type:"text/plain;charset=utf-8"}));a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}
+$("download").onclick=()=>{if(!$("capsule").value)return;$("download").disabled=true;save("TGPSC_CELL_TIME_ECHO.txt",$("capsule").value);$("download").disabled=false};
+$("decode").onclick=async()=>{try{let lines=$("incoming").value.split(/\r?\n/).map(x=>x.trim()).filter(Boolean);if(!lines.length)throw Error("EMPTY_CAPSULE");let parsed=lines.map(line=>{let a=line.split("|");if(a.length!==5||a[0]!=="TGPSC1")throw Error("CAPSULE_FORMAT_INVALID");let m=a[2].match(/^(\d+)\/(\d+)$/);if(!m)throw Error("CHUNK_INDEX_INVALID");return{id:a[1],i:+m[1],n:+m[2],hash:a[3],data:a[4]}});let {id,n,hash}=parsed[0];if(parsed.some(p=>p.id!==id||p.n!==n||p.hash!==hash))throw Error("MIXED_CAPSULES");let map=new Map();for(let p of parsed){if(p.i<1||p.i>n)throw Error("CHUNK_INDEX_INVALID");if(map.has(p.i))throw Error("DUPLICATE_CHUNK_HOLD");map.set(p.i,p.data)}if(map.size!==n)throw Error("MISSING_CHUNK_HOLD");let packed="";for(let i=1;i<=n;i++)packed+=map.get(i);let raw=await gunzip(unb64u(packed));let actual=await digest(raw);if(actual!==hash)throw Error("CHECKSUM_MISMATCH_HOLD");let text=dec.decode(raw);$("restored").value=text;$("decodeStatus").textContent="VERIFIED · exact UTF-8 reconstruction · "+raw.length+" bytes · SHA-256 "+actual}catch(e){$("restored").value="";$("decodeStatus").textContent="HOLD · "+e.message}};
+$("exportLog").onclick=()=>save("TGPSC_CELL_TIME_ECHO_LEDGER.json",JSON.stringify({identity:"TGPSC_CELL_TIME_ECHO",version:"NO_VERSION",timezone:"Asia/Bangkok",events:ledger},null,2));
+</script></body></html>
