@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/schemas/araya-continuous-echo-event.schema.json",
+  "title": "ARAYA Continuous Echo Event",
+  "type": "object",
+  "required": [
+    "protocol",
+    "event_id",
+    "source_ref",
+    "node_id",
+    "event_type",
+    "summary",
+    "evidence_status",
+    "parent_event_ids",
+    "hop",
+    "timestamp_utc",
+    "record_hash_sha256",
+    "execution_authorized",
+    "external_transmission",
+    "status"
+  ],
+  "properties": {
+    "protocol": {
+      "const": "ARAYA-CONTINUOUS-ECHO-FIELD-A"
+    },
+    "event_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "node_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "event_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evidence_status": {
+      "enum": [
+        "USER_PROVIDED",
+        "UNVERIFIED",
+        "VERIFIED",
+        "UNKNOWN"
+      ]
+    },
+    "parent_event_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "echo_of": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "hop": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3
+    },
+    "timestamp_utc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "record_hash_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "execution_authorized": {
+      "const": false
+    },
+    "external_transmission": {
+      "const": false
+    },
+    "status": {
+      "const": "SIMULATED"
+    }
+  },
+  "additionalProperties": false
+}\n
