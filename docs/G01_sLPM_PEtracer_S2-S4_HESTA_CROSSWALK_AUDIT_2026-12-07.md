@@ -542,3 +542,78 @@ GEO records confirm HESTA.h5ad includes raw and normalized counts and GEF includ
 - NCBI Gene GATA6: https://www.ncbi.nlm.nih.gov/gene/2627
 
 END RUN 007 — previous records preserved.
+
+
+## APPEND-ONLY UPDATE — RUN 008 — 2026-12-07
+
+### 1. MELA S2-equivalent source file retrieved
+Retrieved upstream MELA v1 file:
+`annotation/results/cell_subtypes_annotated.csv`
+URL: https://raw.githubusercontent.com/jweissmanlab/MELA-2026/v1/annotation/results/cell_subtypes_annotated.csv
+
+Observed:
+- 228,522 bytes of UTF-8 CSV text.
+- 142 data rows, 12 columns.
+- Fields: subtype_id, cell_subtype, cell_type, cluster, lineage, germ_layer, stages, n_cells, global_markers, local_markers, description, rationale.
+- MELA download catalogue lists Table S2 at 224 KB and describes it as cell subtypes with markers and rationale. The upstream repository file matches the catalogue's scope, row count and schema, but byte identity with the separate official download endpoint has not been checksum-verified.
+- CSV parsing completed with quoted-field handling; source rows were not edited.
+
+### 2. Core S2 crosswalk extracted
+Additional cardiac/mesoderm IDs beyond the original 17-ID set:
+- 71 Lateral plate mesoderm: E8.0; n_cells=1,395; Gata6, Twist1, Foxf1, Aldh1a2 among global/local markers.
+- 73a First heart field: E8.0; n_cells=487; Myl7, Actc1, Ttn, Myl4, Tnnt2.
+- 84 Endocardial cell: E8.5-E10.0; n_cells=3,701; Tbx20, Gata4, Nfia, Ramp2, Calcrl.
+
+Original requested heart-associated subset includes:
+- 72 Epicardium: E9.0-E10.0; 2,516 cells; Tbx18, Wt1, Upk3b.
+- 73b Left ventricle: E8.5-E10.0; 3,462 cells; Actc1, Ttn, Tnnt2, Myl2, Myh7, Nppa.
+- 73c Atrioventricular canal: E8.5-E10.0; 1,356 cells; Bmp2, Rspo3, Tbx5, Wnt2, Rgs6.
+- 74 Juxtacardiac field: E8.0-E10.0; 4,225 cells; Twist1, Ccbe1, Mest, Dlk1, Tmsb4x.
+- 75a Anterior SHF: E8.0-E10.0; 4,005 cells; Isl1, Irx3, Myl7, Mecom, Runx1t1.
+- 75b Outflow tract: E9.0-E10.0; 2,074 cells; Isl1, Mef2c, Mecom, Rgs5, Tnni1.
+- 75c Right ventricle: E8.5-E10.0; 2,882 cells; Ttn, Actc1, Myl7, Dlk1, Mecom, Myh7.
+- 75d Posterior SHF: E8.0, E8.5, E9.0, E10.0; 3,136 cells; Gata6, Wnt2, Sfrp5, Nr2f2, Ryr2.
+- 75e Atria: E8.5-E10.0; 3,413 cells; Myh6, Nr2f2, Myl7, Myl4, Rgs6.
+- 75f Inflow tract: E9.0-E10.0; 5,318 cells; Shox2, Erbb4, Myl4, Ryr2, Zfpm2.
+- 79 Mesothelium: E9.5-E10.0; 506 cells; Aldh1a2, Upk3b, Dach2, Epha7.
+- 80a Splanchnic mesoderm: E8.5, E9.0, E10.0; 21,839 cells; Foxf1, Hand1, Cdx4, Hoxc8, Csrp2.
+- 80b Cardiopulmonary splanchnic mesoderm: E8.5-E10.0; 10,176 cells; Foxf1, Tbx5, Ryr2, Osr1, Slit3.
+- 80c Gastric splanchnic mesoderm: E9.5-E10.0; 6,254 cells; Barx1, Foxf1, Pdgfra.
+- 80d Intestinal splanchnic mesoderm: E8.5-E10.0; 15,739 cells; Foxf1, Hand1, Col3a1, Dlk1.
+- 80e Septum-transversum splanchnic mesoderm: E8.5-E10.0; 6,642 cells; Gata4, Gata6, Zfpm2, Dlk1, Ptn.
+- 88 Pharyngeal mesoderm: E8.5-E10.0; 17,528 cells; Tbx1, Eya1, Eya4, Tshz2, Cdh11; curated lineage label remains Paraxial mesoderm.
+
+All n_cells values are aggregate dataset cell counts, not clade sizes or stage-specific progenitor pool estimates. Stages are presence annotations, not proof of direct ancestry.
+
+### 3. Mouse Gata6 marker observation
+Gata6 appears in MELA S2 marker lists for:
+- 71 Lateral plate mesoderm (global and local marker lists).
+- 75d Posterior SHF (global marker list).
+- 80e Septum-transversum splanchnic mesoderm (global marker list).
+
+This is mouse marker-list evidence only. It is not a per-cell expression query, spatial expression map, or lineage proof. Keep it separate from the pending human HESTA GATA6 query.
+
+### 4. Interpretation and evidence boundaries
+- S2 supports curated identity, stage presence, aggregate cell counts and marker context; it does not establish ancestor-descendant edges. S3 and S4 remain required for exact ancestral linkage and fate-restricted clade statistics/timing.
+- The 17 requested IDs are heterogeneous: progenitor/field labels, anatomical cardiac populations, epicardium, mesothelium and visceral splanchnic subtypes. Do not model them as 17 equivalent progenitors or infer lineage order from numeric IDs.
+- 88 remains a cluster/lineage discordance: cluster=Splanchnic mesoderm, lineage=Paraxial mesoderm. Keep it HOLD from LPM-only grouping.
+- 80c/80d are gastric/intestinal splanchnic comparators, not automatically cardiac progenitors.
+- 72 Epicardium and 79 Mesothelium are not myocardial cardiomyocytes; 84 Endocardial cell is a distinct cardiac-associated population.
+- S2's n_cells are not progenitor pool sizes or clade sizes.
+- The actual lineage edges still require S3/S4 or reproducible re-analysis of lineage TreeData.
+
+### 5. Evidence ledger update
+- MELA upstream S2-equivalent CSV: SOURCE_RETRIEVED / 142 ROWS PARSED.
+- 17-ID marker/stage/count crosswalk: COMPLETED_FROM_SOURCE.
+- Additional LPM/FHF/endocardial IDs 71, 73a, 84: COMPLETED_FROM_SOURCE.
+- Mouse Gata6 marker-list appearances in 71, 75d, 80e: OBSERVED_IN_S2.
+- Exact official download byte identity: NOT_CHECKSUM_VERIFIED.
+- S3/S4 payloads and exact values: NOT_RETRIEVED.
+- Lineage recomputation: NOT_EXECUTED.
+- HESTA human GATA6: NOT_QUERIED.
+- Mouse lineage × human spatial expression merge: HOLD.
+
+### 6. New source
+https://github.com/jweissmanlab/MELA-2026/blob/v1/annotation/results/cell_subtypes_annotated.csv
+
+END RUN 008 — previous records preserved.
