@@ -13,10 +13,10 @@
   },
   "user_requested_context": {
     "routes_or_sites_as_written_by_user": [
-      "MI",
-      "บริเวณผิวหนัง"
+      "IM (intramuscular; user confirmed)",
+      "บริเวณผิวหนัง (user specified; exact application/injection method unspecified)"
     ],
-    "abbreviation_MI": "UNRESOLVED — do not assume IM or another route",
+    "abbreviation_MI": "USER CONFIRMED: intended meaning is IM (intramuscular injection). This records user intent only; it does not validate or authorize the route.",
     "route_validation": "NOT_ESTABLISHED",
     "authorization": false
   },
