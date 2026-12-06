@@ -469,3 +469,76 @@ Sources:
 - GSM9629329: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9629329
 
 END RUN 006 — all previous records preserved.
+
+
+## APPEND-ONLY UPDATE — RUN 007 — 2026-12-07 03:12 +07
+
+### 1. MELA curated hierarchy file retrieved and exact subtype filter completed
+Retrieved upstream MELA v1 `data/cell_types.csv` from:
+https://raw.githubusercontent.com/jweissmanlab/MELA-2026/v1/data/cell_types.csv
+
+Header:
+`cell_subtype,cell_type,cluster,lineage,germ_layer,type_color,id,subtype_id,subtype_color`
+
+The requested subtype IDs were filtered against the actual file. Results:
+- 72 Epicardium — parent Epicardium; cluster Splanchnic mesoderm; lineage Lateral plate mesoderm; germ layer Mesoderm.
+- 73b Left ventricle — parent First heart field; cluster Splanchnic mesoderm; lineage Lateral plate mesoderm; Mesoderm.
+- 73c Atrioventricular canal — parent First heart field; cluster Splanchnic mesoderm; lineage Lateral plate mesoderm; Mesoderm.
+- 74 Juxtacardiac field — parent Juxtacardiac field; cluster Splanchnic mesoderm; lineage Lateral plate mesoderm; Mesoderm.
+- 75a Second heart field (anterior) — parent Second heart field; cluster Splanchnic mesoderm; lineage Lateral plate mesoderm; Mesoderm.
+- 75b Outflow tract — parent Second heart field; cluster Splanchnic mesoderm; lineage Lateral plate mesoderm; Mesoderm.
+- 75c Right ventricle — parent Second heart field; cluster Splanchnic mesoderm; lineage Lateral plate mesoderm; Mesoderm.
+- 75d Second heart field (posterior) — parent Second heart field; cluster Splanchnic mesoderm; lineage Lateral plate mesoderm; Mesoderm.
+- 75e Atria — parent Second heart field; cluster Splanchnic mesoderm; lineage Lateral plate mesoderm; Mesoderm.
+- 75f Inflow tract — parent Second heart field; cluster Splanchnic mesoderm; lineage Lateral plate mesoderm; Mesoderm.
+- 79 Mesothelium — parent Mesothelium; cluster Splanchnic mesoderm; lineage Lateral plate mesoderm; Mesoderm.
+- 80a Splanchnic mesoderm — parent/cluster Splanchnic mesoderm; lineage Lateral plate mesoderm; Mesoderm.
+- 80b Splanchnic mesoderm (cardiopulmonary) — parent/cluster Splanchnic mesoderm; lineage Lateral plate mesoderm; Mesoderm.
+- 80c Splanchnic mesoderm (gastric) — parent/cluster Splanchnic mesoderm; lineage Lateral plate mesoderm; Mesoderm.
+- 80d Splanchnic mesoderm (intestinal) — parent/cluster Splanchnic mesoderm; lineage Lateral plate mesoderm; Mesoderm.
+- 80e Splanchnic mesoderm (septum transversum) — parent/cluster Splanchnic mesoderm; lineage Lateral plate mesoderm; Mesoderm.
+- 88 Pharyngeal mesoderm — parent Pharyngeal mesoderm; cluster Splanchnic mesoderm; lineage Paraxial mesoderm; Mesoderm.
+
+### 2. Scope interpretation refinement
+- 16/17 rows have lineage=Lateral plate mesoderm. ID 88 has lineage=Paraxial mesoderm despite cluster=Splanchnic mesoderm; keep it HOLD from sLPM lineage grouping pending original S2 context.
+- The 17 IDs are not a homogeneous upstream progenitor pool. They include epicardium, FHF and SHF-associated cardiac/anatomical populations, JCF, mesothelium and broad/visceral splanchnic mesoderm. Preserve their subtype/state labels; do not infer developmental sequence from numeric IDs.
+- The full lineage crosswalk must include all relevant cardiac and mesodermal subtypes from S2/S3/S4, not only the 17-ID screening subset.
+
+### 3. S2 annotation pipeline source inspected
+Retrieved `annotation/5_final_claude_annotation.py`. It reads `annotation/results/cell_types_annotated.csv` and adds description/rationale using lineage, germ layer, stages present, cell counts, global markers and local markers. This confirms the annotation pipeline design but does not provide S2 marker/rationale rows. Script not executed; no marker values inferred.
+
+The heart dynamics notebook source was inspected for its clade/progenitor output schema but not executed; no S3/S4-derived values were recalculated.
+
+### 4. DOI/version identity clarification
+The MELA repository README and final paper cite processed-data DOI 10.5281/zenodo.19892784; the indexed Zenodo record 19892785 is the v1 version record, and 23088914 is v2. Preserve the paper/repository DOI reference and the versioned record identity together; do not mark 19892784 simply incorrect.
+
+The repository README cites software DOI 10.5281/zenodo.22833553; indexed record 22833554 is a v0 software archive, while 23111502 is separately indexed as final publication code v1. Preserve distinct source/version references. RUN 006's mention of 23111502 refers to the inspected v1 record, not a deletion of the repository's earlier citation.
+
+### 5. HESTA GATA6 identifiers and query status
+HEST A help page confirms Gene overview spatial maps across sections and Organ Atlas gene matrices; interface capability is confirmed, but no GATA6 values were extracted.
+NCBI Gene identifies human GATA6 as NCBI Gene 2627, HGNC:4174, Ensembl ENSG00000141448. The Ensembl ID is a candidate only; actual HESTA `.var` feature mapping must be checked per H5AD.
+GEO records confirm HESTA.h5ad includes raw and normalized counts and GEF includes raw counts. H5AD downloads were not retrieved through the current environment; GATA6 matrix query remains NOT_EXECUTED.
+
+### 6. Evidence ledger update
+- Exact 17-ID filter from MELA curated hierarchy: UPSTREAM_SOURCE_RETRIEVED / FILTER_COMPLETED.
+- ID 88 cluster/lineage discordance: SOURCE_FILE_OBSERVED / HOLD.
+- Subtype/state heterogeneity across 17 IDs: CURATED_HIERARCHY_OBSERVED.
+- S2/S3/S4 raw supplementary payloads: NOT_RETRIEVED.
+- S2 annotation code: SOURCE_CODE_RETRIEVED / NOT_EXECUTED.
+- HESTA gene overview: INTERFACE_CONFIRMED / NO_QUERY_RESULT.
+- Human GATA6 identifiers: SOURCE_VERIFIED / HESTA_FEATURE_MAPPING_PENDING.
+- HESTA H5AD payloads and GATA6 expression: NOT_RETRIEVED / NOT_QUERIED.
+- Mouse lineage × human spatial-expression integration: HOLD.
+
+### 7. Sources added
+- MELA curated hierarchy: https://raw.githubusercontent.com/jweissmanlab/MELA-2026/v1/data/cell_types.csv
+- MELA S2 annotation script: https://github.com/jweissmanlab/MELA-2026/blob/v1/annotation/5_final_claude_annotation.py
+- MELA heart dynamics notebook: https://github.com/jweissmanlab/MELA-2026/blob/v1/fate/6_cell_type_dynamics.ipynb
+- MELA repository: https://github.com/jweissmanlab/MELA-2026
+- MELA download catalogue: https://mela.wi.mit.edu/download/
+- MELA data v1/v2: https://zenodo.org/records/19892785 ; https://zenodo.org/records/23088914
+- MELA final publication code v1: https://zenodo.org/records/23111502
+- HESTA help and Gene overview: https://db.cngb.org/hesta/help/ ; https://db.cngb.org/hesta/gene.overview/
+- NCBI Gene GATA6: https://www.ncbi.nlm.nih.gov/gene/2627
+
+END RUN 007 — previous records preserved.
