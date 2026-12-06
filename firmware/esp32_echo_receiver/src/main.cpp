@@ -10,7 +10,7 @@
 #include <WiFiClientSecure.h>
 #include <HTTPClient.h>
 #include <ArduinoJson.h>
-#include <mbedtls/sha256.h>
+#include <SHA256.h>
 #if __has_include("secrets.h")
   #include "secrets.h"
 #else
@@ -29,8 +29,10 @@ uint32_t lastPoll = 0;
 
 String sha256Hex(const String& input) {
   uint8_t digest[32];
-  mbedtls_sha256(reinterpret_cast<const unsigned char*>(input.c_str()),
-                 input.length(), digest, 0);
+  SHA256 sha256;
+  sha256.reset();
+  sha256.update(reinterpret_cast<const uint8_t*>(input.c_str()), input.length());
+  sha256.finalize(digest, sizeof(digest));
   char output[65];
   for (size_t i = 0; i < 32; ++i) {
     snprintf(output + (i * 2), 3, "%02x", digest[i]);
