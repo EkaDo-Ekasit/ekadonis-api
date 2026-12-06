@@ -1,0 +1,97 @@
+{
+  "register_id": "MFPLUS-KNOWLEDGE-INTAKE-001",
+  "version": "1.0.0",
+  "module": "MO-MEMORY",
+  "module_type": "ARAYA_SOFTWARE_KNOWLEDGE_STORE",
+  "status": "SOURCE_REGISTERED_NOT_FULLY_INGESTED",
+  "mode": [
+    "OFFLINE_FIRST",
+    "ONLINE_WHEN_AUTHORIZED"
+  ],
+  "sources": [
+    {
+      "source_id": "SBI_EUROPE_ABOUT",
+      "title": "SBI Europe / Stellar Biomolecular Innovations - About",
+      "url": "https://sbi-europe.com/about/",
+      "source_type": "company_site",
+      "host_status": "public_site",
+      "verification_status": "SOURCE_LOCATED"
+    },
+    {
+      "source_id": "SBI_EUROPE_DOWNLOADS",
+      "title": "SBI Europe downloads",
+      "url": "https://sbi-europe.com/downloads/",
+      "source_type": "document_catalog",
+      "host_status": "public_site",
+      "verification_status": "SOURCE_LOCATED"
+    },
+    {
+      "source_id": "MFPLUS_MO_BROCHURE_COPY",
+      "title": "MF+ Mito Organelles brochure",
+      "url": "https://aestheticknowledge.com/wp-content/uploads/2023/10/MF-Plus-MO.pdf",
+      "source_type": "product_brochure_copy",
+      "host_status": "third_party_hosted_copy",
+      "verification_status": "DOCUMENT_LOCATED_PROVENANCE_LIMITED",
+      "notes": "Keep third-party hosting distinct from official publisher provenance; brochure itself states informational-only / not medical advice."
+    },
+    {
+      "source_id": "MFPLUS_OFFICIAL_PRODUCT_SITE",
+      "title": "MF+ product website",
+      "url": "https://en.mf-plus.com/",
+      "source_type": "product_site",
+      "host_status": "public_site",
+      "verification_status": "SOURCE_REGISTERED"
+    },
+    {
+      "source_id": "NCBI_PUBMED_CELL_MITO",
+      "title": "Peer-reviewed cell and mitochondrial biology literature",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/",
+      "source_type": "scientific_literature_index",
+      "host_status": "public_index",
+      "verification_status": "SOURCE_FAMILY_SELECTED"
+    },
+    {
+      "source_id": "NCBI_BOOKSHELF",
+      "title": "NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/books/",
+      "source_type": "scientific_educational_reference",
+      "host_status": "public_library",
+      "verification_status": "SOURCE_FAMILY_SELECTED"
+    },
+    {
+      "source_id": "MEMORY_NEUROSCIENCE_LITERATURE",
+      "title": "Peer-reviewed hippocampal and memory research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/",
+      "source_type": "scientific_literature_index",
+      "host_status": "public_index",
+      "verification_status": "SOURCE_FAMILY_SELECTED"
+    },
+    {
+      "source_id": "DATA_STANDARDS",
+      "title": "Public standards and protocol documentation",
+      "url": "https://www.rfc-editor.org/",
+      "source_type": "technical_standards",
+      "host_status": "public_standards",
+      "verification_status": "SOURCE_FAMILY_SELECTED"
+    }
+  ],
+  "policy": {
+    "user_provided_is_not_verified": true,
+    "unknown_source": "HOLD",
+    "preserve_originals": true,
+    "no_automatic_claim_promotion": true,
+    "public_or_authorized_access_only": true,
+    "no_auth_bypass_or_private_workspace_scraping": true,
+    "no_sensitive_data_to_github": true,
+    "no_medical_or_clinical_authorization": true,
+    "execution_authorized": false,
+    "clinical_use_authorized": false,
+    "external_sync_authorized": false
+  },
+  "destinations": {
+    "offline_archive": "USER_SELECTED_LOCAL_FOLDER_ONLY",
+    "nebula": "EXPORT_PACKAGE_PENDING_LOCAL_IMPORT",
+    "mintra_gp": "HANDOFF_PACKAGE_PENDING_CONNECTOR_AND_PERMISSION",
+    "github": "CODE_SCHEMA_SOURCE_METADATA_NON_SENSITIVE_REPORTS"
+  }
+}
