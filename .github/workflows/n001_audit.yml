@@ -31,5 +31,18 @@ jobs:
         run: |
           python -m pip install --upgrade platformio
           pio run -d firmware/esp32_echo_receiver
-      - name: Run governance audit
-        run: python tools/audit_n001.py
+      - name: Run governance audit and save report
+        if: always()
+        run: |
+          mkdir -p reports/governance
+          python tools/audit_n001.py 2>&1 | tee reports/governance/audit-${GITHUB_RUN_NUMBER}.txt
+      - name: Upload ESP32 build and governance report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: n001-build-and-governance-${{ github.run_number }}
+          path: |
+            firmware/esp32_echo_receiver/.pio/build/
+            reports/governance/
+          if-no-files-found: warn
+          retention-days: 30
