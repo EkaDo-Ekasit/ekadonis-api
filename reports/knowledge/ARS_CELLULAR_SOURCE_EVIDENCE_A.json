@@ -1,0 +1,43 @@
+{
+  "register_id": "ARS-CELLULAR-SOURCE-EVIDENCE-A",
+  "status": "SOURCE_LINKS_REGISTERED",
+  "sources": [
+    {
+      "id": "MFPLUS_MO_BROCHURE_OFFICIAL",
+      "title": "MF+ Mito Organelles brochure",
+      "url": "https://sbi-europe.com/wp-content/uploads/2018/07/MF-MO-BROCHURE-ENGLISH.pdf",
+      "type": "manufacturer_brochure",
+      "claim_type": "SOURCE_CATALOG_STATEMENT",
+      "notes": "Lists MO categories including Memory & Alertness 4 in 1; not independent efficacy evidence."
+    },
+    {
+      "id": "NCBI_MITOCHONDRION",
+      "title": "The Mitochondrion",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK26894/",
+      "type": "scientific_reference",
+      "claim_type": "SCIENTIFIC_BACKGROUND"
+    },
+    {
+      "id": "NATURE_MITO_DYNAMICS",
+      "title": "The cell biology of mitochondrial membrane dynamics",
+      "url": "https://www.nature.com/articles/s41580-020-0210-7",
+      "type": "peer_reviewed_review",
+      "claim_type": "SCIENTIFIC_BACKGROUND"
+    },
+    {
+      "id": "AZURE_EVENT_DRIVEN",
+      "title": "Event-Driven Architecture Style",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/event-driven",
+      "type": "technical_documentation",
+      "claim_type": "SOFTWARE_ARCHITECTURE_REFERENCE"
+    }
+  ],
+  "governance": {
+    "unknown_source": "HOLD",
+    "verify_before_integration": true,
+    "add_more_never_erase": true,
+    "clinical_claims_not_inferred": true,
+    "execution_authorized": false,
+    "external_transmission": false
+  }
+}\n
