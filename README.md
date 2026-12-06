@@ -1,0 +1,40 @@
+# NEBULA N-001 — GitHub Heart
+
+**Canonical project repository:** `EkaDo-Ekasit/ekadonis-api`  
+**Working branch:** `n001-bridge-live`  
+**Default branch:** `main` — do not modify or merge without explicit owner approval.  
+**Root:** `1co-TGPSC-Hold`  
+**Version policy:** `NO_VERSION`  
+**Change rule:** `ADD_MORE_NEVER_ERASE`
+
+This repository is the canonical, inspectable project record for NEBULA N-001: research provenance, room/module/node registers, permission governance, specifications, source artifacts, tests, CI evidence and append-only history.
+
+It is the project's architectural "heart"; it is not by itself an always-on runtime, an autonomous agent, a universal credential, or a bridge to every external service or physical device.
+
+## Start here
+
+1. [GitHub Heart & Delegated Authority Charter](docs/NEBULA_GITHUB_HEART_AUTHORITY_GOVERNANCE_2026-12-07.md) — owner authority, Mintra's standing delegated scope, action permissions, six gates, integration states and safety invariants.
+2. [G01 sLPM FOUND / NOT FOUND Research Update](docs/G01_sLPM_FOUND_NOT_FOUND_RESEARCH_UPDATE_2026-12-07.md) — internal/external search results and pending evidence.
+3. [G01 sLPM PEtracer / HESTA record](docs/G01_sLPM_PEtracer_HESTA_2026-12-07.md) — lineage/spatial research record.
+4. [G01 sLPM S2-S4 / HESTA crosswalk audit](docs/G01_sLPM_PEtracer_S2-S4_HESTA_CROSSWALK_AUDIT_2026-12-07.md) — crosswalk audit.
+5. [G01 sLPM GATA6 addendum](docs/G01_sLPM_GATA6_CROSSWALK_ADDENDUM_2026-12-07.md) — GATA6 evidence boundaries.
+
+## Operating model
+
+`SOURCE → PERMISSION → KNOWLEDGE → EXCHANGE → INTEGRITY → HOLD`
+
+- Read and research only within available public/connected scopes.
+- Routine additive documentation and reversible in-scope work may be committed to `n001-bridge-live` under the owner's standing delegation.
+- External side effects, third-party writes, publishing, deployments, financial actions, device control and destructive operations require their own scoped authorization.
+- Preserve original sources and lineage. Do not silently overwrite or delete.
+- Never put secrets, access tokens, credentials, or sensitive personal data in this public repository.
+- Label findings `SOURCE_VERIFIED`, `GITHUB_OBSERVED`, `USER_REPORTED`, `SIMULATION_ONLY`, `PENDING`, `NOT_FOUND_IN_SCOPE`, `NOT_QUERIED`, or `HOLD` as appropriate.
+
+## Current integration boundaries
+
+- GitHub branch access and CI are connected through the authorized GitHub integration.
+- CI tests/builds run in hosted runners; a successful firmware build does not mean a physical device is connected or controlled.
+- Gemini runtime, NotebookLM synchronization, Mintra archive synchronization and physical hardware operation must each be independently verified; do not infer them from source files or this repository.
+- Legacy root `index.js` has a Python/Node runtime mismatch with `package.json` and is under HOLD pending isolated review. Do not run `npm start` until reviewed.
+
+See the governance charter for the complete action matrix and current observed state.
