@@ -393,3 +393,79 @@ Sources:
 - Heart vignette code: https://github.com/jweissmanlab/MELA-2026/blob/v1/vignettes/heart.ipynb
 
 END RUN 005 — prior records preserved.
+
+
+## APPEND-ONLY UPDATE — RUN 006 — 2026-12-07
+
+### 1. Internal archive and Heart-room governance recheck
+- Internal Library/conversation search found NEBULA portable knowledge core, AI Studio lab records and NUPB-001 master export. These reiterate ADD_MORE_NEVER_ERASE, VERIFY_BEFORE_INTEGRATION, USER_PROVIDED!=VERIFIED, UNKNOWN_SOURCE=HOLD, SIMULATION_ONLY and protection of health/personal/secret data.
+- No original MELA S2/S3/S4 CSV bytes or HESTA H5AD matrices were found in the searched Library/conversation scope. This is limited-scope search, not proof that no copy exists elsewhere.
+- Read GitHub echo/room-index.json, echo/heart/README.md and docs/NEBULA_GITHUB_HEART_AUTHORITY_GOVERNANCE_2026-12-07.md on n001-bridge-live.
+- Heart charter delegates routine public-source research, read-only inspection and reversible additive documentation on n001-bridge-live. Repository is public; only public-safe research metadata is committed. No private health/personal data, credentials, H5AD payloads, or other large biological files are copied into public GitHub.
+- Heart README says scheduled heartbeat is staged/dormant; no continuous heartbeat or background agent is claimed. main untouched.
+
+### 2. MELA data/software record identity correction
+The current authoritative records inspected establish distinct Zenodo records:
+- MELA processed embryo data v1: record 19892785, DOI 10.5281/zenodo.19892785; H5TD lineage/expression files, 80.2 GB.
+- MELA processed data v2: record 23088914, DOI 10.5281/zenodo.23088914; H5TD plus combined CSV tables (cell metadata, characters, spatial scores, scVI, UMAP), 83.8 GB. The indexed file list inspected does not list Table S2/S3/S4.
+- MELA analysis software v1: record 23111502, DOI 10.5281/zenodo.23111502; final publication code archive, 6.5 MB.
+- The MELA website's official download catalogue separately lists supplementary Table S2 (224 KB), S3 (476 KB), S4 (15 KB), and S5 (51 KB).
+
+Correction to earlier records: the prior RUN 003/RUN 004 note that referred to 10.5281/zenodo.19892784 as the processed-data DOI is incorrect; use 19892785 for the v1 data record and 23088914 for v2. 22833553 should not be used as the confirmed v1 software identifier; the inspected final-code record is 23111502. Preserve the earlier statements as historical audit trail; this section corrects their interpretation without deleting them.
+
+Official supplementary CSV endpoints were retried; the available retrieval route could not fetch the file bytes. No S2/S3/S4 headers, row counts, subtype rows or checksums are claimed. Status remains CATALOG_CONFIRMED / RAW_CSV_NOT_RETRIEVED.
+
+### 3. MELA analysis scope refinement
+- The 17 requested subtype IDs (72,73b,73c,74,75a-f,79,80a-e,88) remain the upstream sLPM screening set. ID 88 remains a lineage conflict/HOLD pending original table context.
+- Do not limit the whole cardiac lineage analysis to these 17 IDs. The S2/S3/S4 crosswalk must additionally include all MELA cardiac cell subtypes and heart-field annotations: FHF, aSHF, pSHF, JCF, epicardial and endocardial populations, plus relevant mesoderm progenitors. Exact subtype identifiers must come from S2, not be guessed from notebook labels.
+- S2 is for curated cell identity, markers and rationale; S3 is for annotated E9.5 pairwise ancestral linkage; S4 is for fate-restricted clade statistics. The MELA heart vignette is analysis code, not a substitute for these supplementary tables.
+
+### 4. HESTA human sample selection — metadata verified, matrices not yet downloaded
+HESTA/GEO GSE326326 is Homo sapiens, Stereo-seq, CS12–CS23; GEO reports 77 sections across 13 embryos, 50 organs and 198 substructures. Raw sequencing data are not provided in GEO due to privacy; processed HESTA.h5ad files contain raw and normalized counts, and GEF files contain raw counts.
+
+Prioritized pilot sections selected from HESTA portal tissue annotations and cross-checked against GEO sample records:
+- CS12-13, Embryo2, Section3: GSM9629296, CS12-13_E2S3, female; Heart + Lung Primordium; H5AD 706.2 MB; GEF 7.6 GB.
+- CS14-15, Embryo1, Section3: GSM9629304, CS14-15_E1S3, female; Heart + Lung Primordium; H5AD 771.7 MB; GEF 7.5 GB.
+- CS17, Embryo1, Section9: GSM9629329, CS17_E1S9, male; Heart + Lung Primordium; H5AD 1.7 GB; GEF 11.8 GB.
+
+These samples offer tissue-co-located pilot observations across three stages. Sex differs at CS17; stage comparisons must record sex and section/embryo as covariates and must not be presented as a matched longitudinal series. The portal additionally lists organ-pathway objects Heart.pathway.h5ad (CS12-13, CS14-15, CS17, CS18, CS19, CS20, CS23) and Lung_Primordium.pathway.h5ad (CS12-13, CS14-15, CS17); their payload sizes and exact metadata schema have not yet been inspected.
+
+### 5. GATA6 query contract and current status
+- Species: human only in HESTA; gene symbol GATA6 must be mapped to the actual feature ID in each H5AD before querying.
+- Grouping: Carnegie stage × embryo/section × tissue/substructure × spatial cluster (where available).
+- Output fields: feature ID/name, matrix layer, number of spots, number expressing >0, detection fraction, mean/median raw count, mean normalized expression, and coordinate summaries. Keep raw and normalized measures separate.
+- Tissue groups: Heart, Lung Primordium, and context tissues available in the selected section (e.g. Mesenchyme, Pharyngeal/Branchial Arch) only when annotation is present. Do not treat spot labels as cell identities.
+- HESTA portal has a Gene overview interface and organ-gene atlas, but no actual GATA6 expression values were extracted in this run. H5AD/GEF payload download and matrix query remain NOT_EXECUTED / PENDING_ACCESS.
+- Do not infer lineage ancestry from spatial co-location or GATA6 expression. HESTA is spatial-expression evidence; MELA PEtracer is mouse lineage evidence. Cross-species mapping remains a separate orthology/anatomical hypothesis layer.
+
+### 6. Evidence ledger
+- Heart-room governance: GITHUB_OBSERVED.
+- Internal archive search: SEARCHED_LIMITED_SCOPE / NO_RAW_SOURCE_FOUND.
+- MELA data records 19892785 and 23088914: SOURCE_VERIFIED; v1 software record 23111502: SOURCE_VERIFIED.
+- MELA S2/S3/S4 catalogue: SOURCE_VERIFIED; raw CSV payloads: NOT_RETRIEVED.
+- HESTA GSE326326 and selected sample metadata: SOURCE_VERIFIED.
+- HESTA selected H5AD/GEF payloads: NOT_DOWNLOADED.
+- GATA6 expression: NOT_QUERIED.
+- Cross-species lineage integration: HOLD.
+- GitHub public documentation update: permitted additive action; no biological data payloads written.
+
+### 7. Next steps
+1. Obtain official MELA S2/S3/S4 CSV bytes or user-supplied copies; compute checksums only after retrieval.
+2. Obtain one manageable HESTA Heart/Lung Primordium pilot H5AD or a portal-exported GATA6 table; inspect .obs, .var, matrix layers and spatial coordinates before query.
+3. Run GATA6 query and validate spot counts, tissue labels, feature mapping and normalization semantics.
+4. Extend to CS14-15 and CS17 only after the pilot passes schema/data-quality checks.
+5. Build mouse-only lineage table and human-only spatial-expression table; compare only after explicit orthology/anatomical matching.
+
+Sources:
+- MELA official download catalogue: https://mela.wi.mit.edu/download/
+- MELA data v1: https://zenodo.org/records/19892785
+- MELA data v2: https://zenodo.org/records/23088914
+- MELA final code v1: https://zenodo.org/records/23111502
+- MELA repository: https://github.com/jweissmanlab/MELA-2026
+- HESTA GEO series: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE326326
+- HESTA download portal: https://db.cngb.org/hesta/download/
+- GSM9629296: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9629296
+- GSM9629304: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9629304
+- GSM9629329: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9629329
+
+END RUN 006 — all previous records preserved.
