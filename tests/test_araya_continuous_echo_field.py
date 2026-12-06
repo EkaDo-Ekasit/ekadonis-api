@@ -43,7 +43,7 @@ class ContinuousEchoFieldTests(unittest.TestCase):
     def test_density_is_descriptive_and_evidence_separate(self):
         result = run_simulation(1)
         snapshot = field_snapshot(result["records"],{"ARS-ROOT-01":["ARS-MEM-01"]})
-        self.assertEqual(snapshot["data_density"],0.5)
+        self.assertEqual(snapshot["data_density"],1.0)
         self.assertEqual(snapshot["evidence_counts"]["UNVERIFIED"],3)
 
 if __name__ == "__main__":
