@@ -52,6 +52,13 @@ jobs:
             --ledger reports/hippocampus/memory-ledger-${GITHUB_RUN_NUMBER}.jsonl \
             --query "synapse validation" > reports/hippocampus/retrieval-${GITHUB_RUN_NUMBER}.json
           test "$(wc -l < reports/hippocampus/memory-ledger-${GITHUB_RUN_NUMBER}.jsonl)" -eq 1
+      - name: Run KLOTHO homeostasis audit
+        run: |
+          mkdir -p reports/klotho
+          python simulator/araya_klotho.py \
+            --ledger reports/hippocampus/memory-ledger-${GITHUB_RUN_NUMBER}.jsonl \
+            --output reports/klotho/homeostasis-${GITHUB_RUN_NUMBER}.json
+          python -c "import json; d=json.load(open('reports/klotho/homeostasis-${GITHUB_RUN_NUMBER}.json')); assert d['execution_authorized'] is False and d['source_records_mutated'] is False"
       - name: Build ESP32 firmware
         run: |
           python -m pip install --upgrade platformio
@@ -71,5 +78,6 @@ jobs:
             reports/governance/
             reports/echo/
             reports/hippocampus/
+            reports/klotho/
           if-no-files-found: warn
           retention-days: 30
