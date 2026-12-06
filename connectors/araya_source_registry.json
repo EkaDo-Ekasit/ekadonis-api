@@ -1,0 +1,70 @@
+{
+  "registry_id": "ARS-001-SOURCE-REGISTRY",
+  "version": "0.1.0",
+  "mode": "CONFIGURATION_REQUIRED",
+  "policy": "SEARCH_BROADLY_WRITE_BY_PERMISSION",
+  "sources": [
+    {
+      "source_id": "LOCAL_USER_ARCHIVE",
+      "type": "local_filesystem",
+      "status": "READY_FOR_USER_SELECTED_FOLDERS",
+      "access": "explicit_folder_selection",
+      "adapter": "simulator/araya_respiratory_bridge.py"
+    },
+    {
+      "source_id": "GITHUB_N001",
+      "type": "connected_repository",
+      "status": "CONNECTED_FOR_REPOSITORY_OPERATIONS",
+      "access": "authenticated_github_connector",
+      "scope": "EkaDo-Ekasit/ekadonis-api",
+      "branch": "n001-bridge-live"
+    },
+    {
+      "source_id": "PUBLIC_WEB",
+      "type": "public_web_search",
+      "status": "AVAILABLE_PER_CHAT_SESSION",
+      "access": "public_search_only",
+      "adapter": "authorized_web_search"
+    },
+    {
+      "source_id": "NOTEBOOKLM",
+      "type": "external_knowledge_workspace",
+      "status": "MANUAL_EXPORT_OR_EXPLICIT_CONNECTOR_REQUIRED",
+      "access": "not_assumed"
+    },
+    {
+      "source_id": "GOOGLE_AI_STUDIO",
+      "type": "external_development_workspace",
+      "status": "MANUAL_EXPORT_OR_EXPLICIT_CONNECTOR_REQUIRED",
+      "access": "not_assumed"
+    },
+    {
+      "source_id": "CHATGPT_MINTRA_CONTEXT",
+      "type": "assistant_session_context",
+      "status": "SESSION_CONTEXT_ONLY",
+      "access": "available_context_and_connected_tools",
+      "write_target": "not_a_user_writable_filesystem"
+    },
+    {
+      "source_id": "GP_WORKSPACE",
+      "type": "external_review_destination",
+      "status": "CONNECTOR_AND_DESTINATION_PERMISSION_REQUIRED",
+      "access": "not_assumed"
+    }
+  ],
+  "routing": {
+    "canonical_project_records": "NEBULA_LOCAL_ARCHIVE",
+    "code_schema_tests_ci": "GITHUB_N001",
+    "review_and_governance": "MINTRA_GP_HANDOFF",
+    "portable_recovery_copy": "USER_SELECTED_OFFLINE_FOLDER"
+  },
+  "governance": {
+    "unknown_source": "HOLD",
+    "unknown_permission": "HOLD",
+    "search_result_is_verified_evidence": false,
+    "automatic_execution": false,
+    "automatic_external_transmission": false,
+    "automatic_merge_to_main": false,
+    "append_only": true
+  }
+}
