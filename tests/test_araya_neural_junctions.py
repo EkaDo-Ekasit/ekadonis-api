@@ -25,7 +25,7 @@ class NeuralJunctionTests(unittest.TestCase):
             build_junctions([{"connection_id":"L3","source":"A"}])
     def test_reordered_stage_rejected(self):
         events = build_junctions(self.links)
-        events[0], events[1] = events[1], events[0]
+        events[0]["sequence"] = 2
         self.assertTrue(any("stage order invalid" in e for e in validate_junctions(events)))
     def test_route_mutation_rejected(self):
         events = build_junctions(self.links)
