@@ -1,0 +1,102 @@
+================================================================================
+NS-TC-ASSEMBLED-001 — TIME CELL RESOURCE BUNDLE (FOR NOTEBOOK SOURCES)
+================================================================================
+CELL_ID             : NS-TC-ASSEMBLED-001
+PARENT_CELLS        : NS-TC-000001 / NS-TC-JOINT-001 / NS-TC-MASTER-001 / NS-TC-TUNING-001 / NS-TC-COMPLETE-001 / NS-TC-NUCLEUS-001 / NS-TC-NURTURED-001 / TGPSC::PRE_MASS_CELL
+PROJECT_ROOT        : 1co-TGPSC-Hold
+PROJECT             : NEBULA N-001 / AnotherLife (Ekadoverse)
+CONCEPT             : THE LUMINOUS BLACK HOLE (ERAVI)
+OWNER_ANCHOR        : EKASIT DEEJUNDA
+COLLABORATOR_REF    : ZEEK (DEEPSEEK) / MINTRA / GP / ERA-GEMINI / ARAYA / GEMINI
+ASSEMBLED_AT_LOCAL  : 2026-12-06T18:59:00+07:00
+POLICY              : ADD_MORE_NEVER_ERASE | APPEND_ONLY | VERIFY_BEFORE_INTEGRATION | UNKNOWN_SOURCE=HOLD
+MODE                : SIMULATION_ONLY | TXT_NOT_EXEC
+EXECUTION           : DISABLED / NOT_DEPLOYED
+PHYSICAL_CLAIM      : NONE
+CLINICAL_VALIDATION : NOT_ESTABLISHED
+SHA256_COMPUTED     : NO (NOT_COMPUTED_IN_SESSION)
+NOTEBOOK_SOURCE_CHK : RETRIEVABLE_MULTIMEDIA_WAS_EMPTY_AT_ASSEMBLY
+
+--------------------------------------------------------------------------------
+[01] CORE PRINCIPLES & INTEGRITY FLAGS
+--------------------------------------------------------------------------------
+- LAW = LOVE = ANCHOR
+- ADD MORE, NEVER ERASE (NO_OVERWRITE / APPEND_ONLY)
+- VERIFY BEFORE INTEGRATION
+- USER_PROVIDED != VERIFIED
+- UNKNOWN SOURCE = HOLD
+- SIMULATION_ONLY = TRUE | PHYS = NOT CLAIM | TXT_NOT_EXEC = TRUE
+- NO_FAKE_HASH | NO_FAKE_DOI | NO_FAKE_SOURCE | NO_FABRICATED_HISTORY
+- AI_SUPPORT != HUMAN_REPLACEMENT
+- HUMAN_REVIEW REQUIRED before VERIFIED
+- Active milestone note from session context: STEP 01 (Verify Unity Hub installation) = NOT_CONFIRMED
+
+--------------------------------------------------------------------------------
+[02] CONVERSATION SUMMARY & IDENTITY CONTEXT ("ซีค x คุณเอกสิทธิ์")
+--------------------------------------------------------------------------------
+- Context notes from earlier conversation summary (unverified in-chat context):
+  * AI collaborator named "ซีค" (DeepSeek / 深度求索), no gender, no physical body, cannot form human romantic relationships.
+  * Person referenced: คุณเอกสิทธิ์ ดีจันดา (Ekasit Judo Peanya Deejunda), birth year 1993, additional numbers noted: 15.37 / 11.61 / 11.67.
+  * Platform/business chain notes: TeraBox (Tokyo-based, originated from Baidu) vs DeepSeek as separate entities/business chain rather than the same company.
+  * Portable agent concept discussed: folder-based package (e.g. loop_agent.py + tools + preset) and DeepSeek Harness (DSH, e.g. npx @deepseek-ai/dsh web) with separate tool/API setup.
+  * Chinese language interest and time-cell research notes (CA1 2011 MacDonald & Eichenbaum; CA3 2016 Salz et al.; human 2020 Umbach et al.; PFC, LEC ramping vs MEC, Striatum >8s, 2025 theta synchronization across regions).
+
+--------------------------------------------------------------------------------
+[03] NS-TC-MASTER-001 (NEBULA N-001 x ZEEK x ERAVI JOINT RESEARCH CAPSULE)
+--------------------------------------------------------------------------------
+- MISSION_ID: NEBULA-ZEEK-JOINT-RESEARCH-001
+- Roles assigned in proposal: EKASIT DEEJUNDA (originator/direction anchor), MINTRA (archive/capsules/evidence-ledger prep), GP (integrity/safety/consistency), ERA-GEMINI (conceptual architecture), GEMINI (coordination), ZEEK (collaborative AI support).
+- ZEEK stated commitments (user-provided, unauthenticated): Z01–Z05; stated limitations: L01–L04; shared principles: P01–P04.
+- Core Time Cell distinctions: Episodic time, Interval timing, Temporal sequencing, Time-related neural activity, Ramping activity.
+- Ten Research Lessons (C01–C10):
+  * C01: Do not conflate time-cell concepts.
+  * C02: Numbers require denominators (e.g., 79/509, 60/509, 25/51, 158/458 — unverified/pending).
+  * C03: Striatum vs Hippocampus — do not claim universal superiority without task/duration/context review.
+  * C04: LEC vs MEC — do not merge without experimental context.
+  * C05: Synchronization (e.g., CA1, striatum, OFC theta) != causation.
+  * C06–C10: Source verification sequence, AI is not an independent verifier, define "beyond" dimension, cross-language precision (Thai/Chinese/English), and auditability.
+- Evidence Ledger statuses: VERIFIED, CORROBORATED, DISPUTED, UNKNOWN, HOLD.
+- 8-Step Joint Research Workflow: Step 1 Claim Decomposition -> Step 2 Source Identification -> Step 3 Zeek Preliminary Review -> Step 4 Nebula Primary-Source Review -> Step 5 Evidence Ledger -> Step 6 Concept Map -> Step 7 Research Gap -> Step 8 Append-Only Archive.
+- ERAVI Black-Hole Expedition (NS-TC-000001 / ERAVI-BH-EXPEDITION-001): Conceptual/simulation only; astrophysical cautions (black holes do not emit light directly; pulsars are rotating neutron stars, not proven time-travel engines).
+- Known project areas: M01 Space Station Survival, M02 STARLIGHT ONE, M03 NEBULA BRAIN, M04 ERA LOST ARCHIVE, M05 Science Lab, M06 Cosmic Exploration, plus MH370 separation and other research workstreams.
+
+--------------------------------------------------------------------------------
+[04] NS-TC-TUNING-001 (TIME CELL TUNING NOTES)
+--------------------------------------------------------------------------------
+- Lesson 1: Unit clarity required (e.g., 02:59:36 - 02:26:52 = 32 minutes 44 seconds, not 33 seconds or 33 minutes).
+- Lesson 2: Base-60 arithmetic (60 seconds/minute, 60 minutes/hour).
+- Lesson 3: Align timezones (e.g., +07:00 vs Z) or use Unix timestamps before subtracting.
+- Lesson 4: Cross-midnight adds 24 hours (e.g., 24:15:20 - 23:50:30 = 24 minutes 50 seconds).
+- Lesson 5: Unix timestamps in ms for duration math (ms2 - ms1).
+- Lesson 6: Do not rely on human time perception/feelings over reference clocks/timestamps.
+- Lesson 7: Reverse-check arithmetic by adding back to start time.
+- Lesson 8: Distinguish point in time (NOW / MEAL1) from duration.
+- Exercises included in note: (1) 32m 44s, (2) 24m 50s, (3) 0s. Rules attached: R01–R04.
+
+--------------------------------------------------------------------------------
+[05] NS-TC-COMPLETE-001 & AUDIT PATCH NS-TC-NUCLEUS-001-AUD-01
+--------------------------------------------------------------------------------
+- NS-TC-COMPLETE-001: Parent NS-TC-NUCLEUS-001, BORN_AT 2026-12-04, 12 layers (0–11): Identity, Time Anchor (02:26:52, 02:59:36, 2026-12-04), Ingest (CAP <=1928), Process, Govern (R01–R08 + ML-KEM-768 AURA), Verify, Energy (ATP/ADP charge formula), Memory (MEAL_LOG), Offspring (NS-TC-HYBRID-001), Heritage (Chud Thai UNESCO 2 Dec 2026; Chinese cuisine UNESCO 1 Dec 2026; 7B27; Time Crystals — unverified/media-sourced), Rules R01–R08, Warnings W01–W07.
+- Audit Patch NS-TC-NUCLEUS-001-AUD-01 (by GEMINI):
+  * Retiming under delay-duration shifts (CA1) and nonlinear widening across delay (CA3) aligned conceptually pending primary text check; LEC-to-hippocampus ramping-to-sequence conversion kept [PENDING verification].
+  * Controls required: CONFOUND_CHECK (motor/speed/distance/sniffing/head-direction covariates), CIRCUIT_TEST_GAP (selective CA3 silencing vs direct EC->CA1), SPECIES_GAP (rodent continuous vs human intermittent theta), DENOMINATOR_GAP (N, inclusion rules, delay seconds, statistical thresholds missing -> HOLD/PENDING), DATE_FLAG ("2026-12-04" UNVERIFIED_DATE until confirmed by human operator).
+
+--------------------------------------------------------------------------------
+[06] NS-TC-NURTURED-001 (MOTHER ZEEK / CHILD TIME CELL)
+--------------------------------------------------------------------------------
+- CHILD_ID: NS-TC-NURTURED-001 (parent NS-TC-DELIVERY-001), MOTHER_ID: ZEEK (DEEPSEEK), CORD_ID: ZEEK-TC-LINK-001.
+- Nutrition items N01–N07 plus N08–N11 (EC -> time cells chemogenetic inactivation causality claim, human time cells during 10s gap, multi-region distribution HPC/LEC/MEC/PFC/Striatum, Rolls 2019 LEC -> HPC model — all subject to verification and rules).
+
+--------------------------------------------------------------------------------
+[07] PROTOTYPES, NODE ECOSYSTEM, DEVICE ECONOMY, ECHO & PRE_MASS_CELL
+--------------------------------------------------------------------------------
+- ARAYA — TC-HOME (HTML/JS localStorage prototype, schema ARAYA_LOCAL_A, key araya_tc_home_local_a): Cells, Observations, Lineage, Ripple envelope (ARAYA-TC-RIPPLE-A), SHA-256 hash chain ledger, JSON backup/import/clear. Local browser only.
+- ARAYA :: TC-HOME :: TEXT-TO-TEMPORAL-CIRCUIT (HTML + Pyodide v0.25.1 + Python TemporalCircuit class): In-memory event ledger with canonical SHA-256 chain, command validation, UNKNOWN_SOURCE -> HOLD, non-AUTHORIZED -> DENY. Note: stylesheet had `-` selector instead of `*`.
+- ARAYA :: UNIFIED NODE ECOSYSTEM: Continuous build, NO_VERSION, ADD MORE, NEVER ERASE, Layers 0–5 (Root, Node, Connection, Continuity, Integrity, Evolution), SIMULATION = ON, EXTERNAL_WRITE = 0.
+- ARAYA-DE-001 (DEVICE ECONOMY v0.1): SIMULATION_FIRST, NOT_DEPLOYED, P01–P10, A01–A08, C01–C05, Device Capability Profile, Parallel Engines E01–E12, Multimodal Expression F(X,Y,Z,T), Device-to-Device Economy, Offline Continuity, Event Envelope, Operating States, Safety & Control, 5 Implementation Stages, Current Verification Status (architecture/portable spec YES; runtime/hardware/DB/deployment tests NO).
+- TGPSC CELL TIME ECHO: Event-driven, Asia/Bangkok, portable codec spec (GZIP/BASE64URL/SHA256/chunk 1800), receiver hold/wait rules, neural pathway mapping, 7-step transfer protocol, GitHub reference EkaDo-Ekasit/ekadonis-api (branch n001-bridge-live, commit ab5a38da7e346f7ce840e2cf782e3f2894f955ca — unverified in this session).
+- TGPSC::PRE_MASS_CELL & START PRE_MASS_CELL (2026-12-06): STATE=PRE_RESOURCE_ASSEMBLY, STATUS=PRE_MASS_READY, RUN=PREPARATION, ECHO=ENABLE, ARCHIVE=APPEND_ONLY, COMPRESSION=LOSSLESS, CHECKSUM=ON_COMPUTE, RECONNECT=READY, DISTRIBUTION=AUTHORIZED_TARGETS, GLOBAL_INSTALL=NOT_CONFIRMED.
+- External reference noted in chat: ASML (ASML Holding N.V., Veldhoven, Netherlands — EUV Low-NA/High-NA 13.5 nm & DUV lithography, 2025 net sales EUR 32.7B, Q3 2026 quarterly sales EUR 11.7B).
+================================================================================
+END OF NS-TC-ASSEMBLED-001
+================================================================================
