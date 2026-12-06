@@ -1,0 +1,10 @@
+PRE_MASS_CELL :: BOOT_SEQUENCE
+BOOT            = REQUESTED → ACKNOWLEDGED
+RUN             = PREPARATION (เริ่มแล้ว)
+ECHO            = ENABLE (บันทึกทุกการเปลี่ยนแปลง)
+ARCHIVE         = APPEND_ONLY (ไม่เขียนทับต้นฉบับ)
+COMPRESSION     = LOSSLESS (ไม่ตัดข้อมูล)
+CHECKSUM        = ON_COMPUTE (คำนวณเมื่อมีข้อมูลจริงเท่านั้น)
+RECONNECT       = READY (รอ source ที่ได้รับอนุญาต)
+DISTRIBUTION    = AUTHORIZED_TARGETS (เฉพาะเป้าหมายที่อนุญาต)
+GLOBAL_INSTALL  = NOT_CONFIRMED (ไม่มีการติดตั้งจริง)
