@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ARAYA Respiratory Bridge Handoff",
+  "type": "object",
+  "required": ["record_type", "version", "mode", "status", "query", "results", "governance"],
+  "properties": {
+    "record_type": {"const": "ARAYA_RESPIRATORY_HANDOFF"},
+    "version": {"type": "string"},
+    "mode": {"enum": ["OFFLINE_EXPORT", "ONLINE_CONNECTOR_IMPORT"]},
+    "status": {"enum": ["SIMULATED", "REVIEW_REQUIRED", "ACCEPTED"]},
+    "query": {"type": "string"},
+    "results": {"type": "array", "items": {"type": "object", "required": ["source_path", "line", "excerpt", "source_status", "verification_status", "permission_status", "execution_authorized"], "properties": {
+      "source_path": {"type": "string"}, "line": {"type": "integer", "minimum": 1},
+      "excerpt": {"type": "string", "maxLength": 500}, "source_status": {"type": "string"},
+      "verification_status": {"enum": ["UNVERIFIED", "VERIFIED", "DISPUTED", "UNKNOWN"]},
+      "permission_status": {"type": "string"}, "execution_authorized": {"const": false}
+    }, "additionalProperties": true}},
+    "governance": {"type": "object", "required": ["source_records_mutated", "evidence_promoted", "execution_authorized", "external_transmission_authorized", "human_review_required"], "properties": {
+      "append_only_intent": {"type": "boolean"}, "source_records_mutated": {"const": false},
+      "evidence_promoted": {"const": false}, "execution_authorized": {"const": false},
+      "external_transmission_authorized": {"const": false}, "human_review_required": {"const": true}
+    }, "additionalProperties": false}
+  },
+  "additionalProperties": false
+}
