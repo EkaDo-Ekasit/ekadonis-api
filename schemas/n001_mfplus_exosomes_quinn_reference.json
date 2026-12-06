@@ -1,0 +1,47 @@
+{
+  "schema": "N001_PRODUCT_REFERENCE_ENTRY_V1",
+  "id": "N001-MFPLUS-EXOSOMES-QUINN",
+  "brand_as_provided": "MF+",
+  "product_name_as_provided": "Exosomes Quinn",
+  "product_family": "Exosomes",
+  "integration_order": 3,
+  "source_status": "UNKNOWN_SOURCE_HOLD",
+  "source_urls": [],
+  "external_search": {
+    "exact_name_search": "No authoritative MF Plus / SBI product page or brochure confirming this exact product name was located in the searches performed.",
+    "status": "NOT_VERIFIED"
+  },
+  "user_requested_context": {
+    "routes_or_sites_as_written_by_user": [
+      "MI",
+      "บริเวณผิวหนัง"
+    ],
+    "abbreviation_MI": "UNRESOLVED — do not assume IM or another route",
+    "route_validation": "NOT_ESTABLISHED",
+    "authorization": false
+  },
+  "evidence_status": {
+    "identity": "NOT_VERIFIED",
+    "composition_and_source_material": "UNKNOWN",
+    "manufacturing_and_quality_controls": "UNKNOWN",
+    "sterility_and_endotoxin_testing": "UNKNOWN",
+    "efficacy": "NOT_INDEPENDENTLY_VERIFIED",
+    "safety": "NOT_VERIFIED",
+    "Thailand_FDA_registration_or_authorization": "NOT_VERIFIED"
+  },
+  "governance": {
+    "mode": "REFERENCE_ONLY",
+    "simulation_only": true,
+    "execution_authorized": false,
+    "clinical_use_authorized": false,
+    "injection_or_application_authorized": false,
+    "no_dosing_or_procedure_instructions": true,
+    "append_only": true,
+    "source_policy": "USER-PROVIDED != VERIFIED; UNKNOWN SOURCE = HOLD; VERIFY BEFORE INTEGRATION"
+  },
+  "safety_note": "Do not infer that any injection route or skin application is safe or approved. Exosome products intended for human treatment require regulatory review; check the exact product and authorization with Thai FDA and a qualified physician before any use.",
+  "references": [
+    "https://www.fda.gov/vaccines-blood-biologics/consumers-biologics/consumer-alert-regenerative-medicine-products-including-stem-cells-and-exosomes",
+    "https://pr.moph.go.th//online/index/news/194848"
+  ]
+}
