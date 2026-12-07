@@ -1,0 +1,36 @@
+name: ISL1 coordinate diagnostics and Day5 CPC peak-ATAC-RNA links RUN027
+on:
+  push:
+    branches: [n001-bridge-live]
+    paths:
+      - ".github/workflows/isl1-cross-context-run027.yml"
+      - "echo/heart/isl1-epigenetic-regulatory-mechanism/cross-context-atlas-run027/**"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: isl1-cross-context-run027
+  cancel-in-progress: true
+jobs:
+  coordinate-and-link:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: n001-bridge-live
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Import GEO sources and audit coordinates
+        run: python echo/heart/isl1-epigenetic-regulatory-mechanism/cross-context-atlas-run027/coordinate_link_run027.py
+      - name: Upload RUN027 evidence tables and audit
+        uses: actions/upload-artifact@v4
+        with:
+          name: isl1-cross-context-run027
+          path: |
+            results/isl1_run027/*.tsv
+            results/isl1_run027/*.json
+            results/isl1_run027/*.txt
+          if-no-files-found: error
+          retention-days: 90
