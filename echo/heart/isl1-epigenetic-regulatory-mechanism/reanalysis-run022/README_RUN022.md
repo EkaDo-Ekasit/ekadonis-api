@@ -4,7 +4,7 @@
 **Branch:** `n001-bridge-live` (never writes to `main`)  
 **Spec:** `NO_VERSION`  
 **Mode:** reproducible computational research; no wet-lab or clinical claim  
-**Reference:** GRCm39 / GENCODE mouse M36 for ATAC, ChIP, RNA quantification and annotation.
+**Reference:** GRCm39 / GENCODE mouse M36 for ATAC, ChIP and splice-aware RNA genomic alignment plus gene annotation.
 
 ## Scope
 
@@ -20,7 +20,7 @@ It also attempts to retain GEO processed supplementary tracks/tables for compari
 1. Resolve each GEO GSM to SRA SRR run accessions through NCBI Entrez; fail closed if no run can be resolved.
 2. Download raw reads with SRA Toolkit, trim/QC with fastp.
 3. Align ATAC and ChIP reads with Bowtie2 and splice-aware RNA reads with HISAT2, all against the same GRCm39 primary assembly; sort/filter with SAMtools.
-4. Call ATAC peaks with MACS3, merge a common peak universe, and count reads over the same intervals.
+4. Call ATAC peaks with MACS3, merge a common peak universe, and count paired fragments over the same intervals with featureCounts.
 5. Count RNA exon fragments at gene level with featureCounts using the GENCODE M36 GRCm39 annotation.
 6. Run DESeq2 separately for ATAC (WT vs Isl1-KO; WT vs Brg1-KO) and RNA (WT vs Isl1-KO).
 7. Intersect embryonic ISL1 ChIP peaks with FDR-significant ATAC intervals, then assign nearest gene TSS as a *candidate* link and join the independent RNA result.
@@ -37,13 +37,13 @@ It also attempts to retain GEO processed supplementary tracks/tables for compari
 
 ## Run
 
-Open the repository's Actions tab, select **ISL1 E8.75 raw-read reanalysis RUN022**, and choose **Run workflow** on branch `n001-bridge-live`. This is a manual, resource-intensive workflow; it is not triggered automatically by ordinary commits.
+The dedicated workflow runs on scoped changes to RUN022 pipeline files on `n001-bridge-live` and also defines a manual dispatch entry. It is resource-intensive; raw FASTQs are temporary runner inputs and are not committed to the repository.
 
 The workflow writes to `results/isl1_run022/` and uploads an artifact named `isl1-e875-run022-results`. Check `run_manifest.json`, fastp reports, BAM/peak outputs, DESeq2 CSVs and candidate-link tables before interpreting any finding.
 
 ## Current execution status
 
-This commit adds the pipeline and manifest only. No raw reads have yet been downloaded or processed by this commit. Differential accessibility, differential expression and candidate gene links become *computed results* only after the Actions run completes successfully and its artifacts are inspected.
+Latest GitHub Actions run: `47926854046` (queued at the time of this update). No raw reads have yet been processed and no differential results are available at this point. Promote DA, DE or target-gene tables to findings only after a successful run and artifact inspection.
 
 ## Public sources
 
@@ -57,6 +57,6 @@ This commit adds the pipeline and manifest only. No raw reads have yet been down
 
 ## Data Symphony / Time-Cell
 
-`T0_SOURCE_RESOLUTION -> T1_RAW_READ_QC -> T2_GRCm39_ALIGNMENT -> T3_ATAC_PEAK_UNIVERSE -> T4_DESEQ2_DA -> T5_SALMON_DESEQ2_DE -> T6_ISL1_CHIP_OVERLAP -> T7_NEAREST_TSS_CANDIDATES -> T8_ARTIFACT_QA`
+`T0_SOURCE_RESOLUTION -> T1_RAW_READ_QC -> T2_GRCm39_ALIGNMENT -> T3_ATAC_PEAK_UNIVERSE -> T4_DESEQ2_DA -> T5_HISAT2_FEATURECOUNTS_DESEQ2_DE -> T6_ISL1_CHIP_OVERLAP -> T7_NEAREST_TSS_CANDIDATES -> T8_ARTIFACT_QA`
 
 This is a static provenance sequence. It does not imply an autonomous live data stream or biological signalling.
