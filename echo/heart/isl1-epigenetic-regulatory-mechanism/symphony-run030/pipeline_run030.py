@@ -133,11 +133,11 @@ def main():
                 symbol = (row.get("SYMBOL") or "").strip().upper()
                 if symbol in wanted:
                     day5_rna_targets.append({
-                        "gene": symbol, "context": "DAY5_CPC", "dataset": "GSE126401",
+                        "gene": symbol, "refseq": row.get("Refseq", ""), "context": "DAY5_CPC", "dataset": "GSE126401",
                         "contrast": "AS_DEPOSITED; direction not independently interpreted",
                         "baseMean": row.get("baseMean", ""), "log2FoldChange": row.get("log2FoldChange", ""),
                         "pvalue": row.get("pvalue", ""), "padj": row.get("padj", ""),
-                        "join_status": "GENE_LEVEL_ONLY; NOT_LINKED_TO_PEAKS_WHILE_GSE126400_COORDINATES_HOLD"
+                        "join_status": "TRANSCRIPT_LEVEL_ONLY; NOT_LINKED_TO_PEAKS_WHILE_GSE126400_COORDINATES_HOLD"
                     })
     target_evidence = [
         {"gene": gene, "context": "DAY7_EB", "evidence": "WANG_2016_LOCUS_SPECIFIC_CHIP_QPCR_RECHIP_PERTURBATION",
@@ -151,7 +151,7 @@ def main():
         "sources": manifest, "coordinate_audit": coordinate_audit,
         "day7_isl1_jmjd3_interval_overlaps": len(day7_hits),
         "day5_cpc_chip_atac_overlap": "HOLD_GSE126400_COORDINATE_SCHEMA",
-        "day5_cpc_rna": "SOURCE_DOWNLOADED_GENE_LEVEL_TARGETS_EXTRACTED; PEAK_JOIN_HOLD",
+        "day5_cpc_rna": "SOURCE_DOWNLOADED_TRANSCRIPT_LEVEL_TARGETS_EXTRACTED; PEAK_JOIN_HOLD",
         "day5_cpc_target_rna_rows": len(day5_rna_targets),
         "day7_eb_rna": "HOLD_SAMPLE_GROUP_MAPPING", "day7_rna_runs": DAY7_RNA_RUNS,
         "target_evidence": target_evidence,
@@ -172,7 +172,7 @@ def main():
     with OUT.joinpath("DAY7_RNA_RUN_REGISTER_RUN030.tsv").open("w", newline="", encoding="utf-8") as f:
         fields = list(rna_register[0]); w = csv.DictWriter(f, fieldnames=fields, delimiter="\t"); w.writeheader(); w.writerows(rna_register)
     with OUT.joinpath("DAY5_CPC_TARGET_RNA_RUN030.tsv").open("w", newline="", encoding="utf-8") as f:
-        fields = ["gene", "context", "dataset", "contrast", "baseMean", "log2FoldChange", "pvalue", "padj", "join_status"]
+        fields = ["gene", "refseq", "context", "dataset", "contrast", "baseMean", "log2FoldChange", "pvalue", "padj", "join_status"]
         w = csv.DictWriter(f, fieldnames=fields, delimiter="\t"); w.writeheader(); w.writerows(day5_rna_targets)
     with OUT.joinpath("WANG2016_TARGET_EVIDENCE_RUN030.tsv").open("w", newline="", encoding="utf-8") as f:
         fields = list(target_evidence[0]); w = csv.DictWriter(f, fieldnames=fields, delimiter="\t"); w.writeheader(); w.writerows(target_evidence)
@@ -180,7 +180,7 @@ def main():
         "RUN030=COMPLETED_WITH_HOLDS",
         "CONTEXTS=DAY5_CPC_AND_DAY7_EB_SEPARATE",
         "DAY5_CPC_CHIP_ATAC=HOLD_COORDINATE_SCHEMA",
-        "DAY5_CPC_RNA=GENE_LEVEL_TARGET_ROWS_EXTRACTED; PEAK_JOIN_HOLD",
+        "DAY5_CPC_RNA=TRANSCRIPT_LEVEL_TARGET_ROWS_EXTRACTED; PEAK_JOIN_HOLD",
         "DAY7_EB_CHIP=MM9_BED_VALIDATION",
         "DAY7_EB_RNA=HOLD_SAMPLE_MAPPING",
         "WANG2016_MYOCD_MEF2C=LOCUS_SPECIFIC_LITERATURE_EVIDENCE",
