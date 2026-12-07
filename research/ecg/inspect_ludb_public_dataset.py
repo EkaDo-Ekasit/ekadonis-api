@@ -96,7 +96,7 @@ def inspect_with_wfdb(root: Path) -> dict:
     annotation_files_found = 0
 
     for record_name in records:
-        record_path = root / "data" / record_name
+        record_path = root / record_name
         record = wfdb.rdrecord(str(record_path))
         lead_results = {}
         for lead in LEADS:
