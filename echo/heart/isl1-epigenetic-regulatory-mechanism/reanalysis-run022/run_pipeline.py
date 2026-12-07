@@ -222,7 +222,7 @@ for series,folder,filenames in [
 
 # Run DESeq2 and build conservative ISL1-peak / differential-ATAC / RNA candidate table.
 run(["Rscript",str(BASE/"deseq2_analysis.R"),str(ROOT),str(multicov),str(tx2gene)])
-run([sys.executable,str(BASE/"integrate_targets.py"),str(ROOT)])
+if run_chip:\n    run([sys.executable,str(BASE/"integrate_targets.py"),str(ROOT)])\nelse:\n    print("ChIP disabled: peak-to-gene integration intentionally skipped.", flush=True)
 summary = {
  "reference":"GRCm39 / GENCODE M36",
  "raw_read_samples":len(manifest),
