@@ -1,4 +1,4 @@
-name: ISL1 temporal data symphony RUN030
+name: ISL1 temporal data symphony RUN030 (coordinate audit rerun)
 on:
   push:
     branches: [n001-bridge-live]
