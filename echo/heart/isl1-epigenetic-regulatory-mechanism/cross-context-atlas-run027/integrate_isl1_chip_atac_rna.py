@@ -14,6 +14,7 @@ URLS={
  "GSE126400_peaks":"https://www.ncbi.nlm.nih.gov/geo/download/?acc=GSE126400&file=GSE126400_Day5_CPC_Isl1_peaks.txt.gz&format=file",
  "GSE79699_ISL1_BED":"https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2101nnn/GSM2101276/suppl/GSM2101276_isl-7d_peaks.tss.bed.gz",
  "GSE81815_CPC_ATAC_BED":"https://ftp.ncbi.nlm.nih.gov/geo/series/GSE81nnn/GSE81815/suppl/GSE81815_Day5_CPC_control_ATAC_seq_peaks_annot.bed.gz",
+ "GSE110436_EMBRYO_ATAC":"https://ftp.ncbi.nlm.nih.gov/geo/series/GSE110nnn/GSE110436/suppl/GSE110436_E8_75_control_ATAC-seq_peaks_annot.txt.gz",
  "GSE126401_CPC_RNA":"https://ftp.ncbi.nlm.nih.gov/geo/series/GSE126nnn/GSE126401/suppl/GSE126401_Day5_CPC_Isl1_quanty_transcripts_diff_expr.txt.gz",
  "GSE126406_EMBRYO_RNA":"https://ftp.ncbi.nlm.nih.gov/geo/series/GSE126nnn/GSE126406/suppl/GSE126406_E8_75_Isl1_KO_quanty_transcripts_diff_expr.txt.gz",
  "GSE80383_RAW":"https://ftp.ncbi.nlm.nih.gov/geo/series/GSE80nnn/GSE80383/suppl/GSE80383_RAW.tar",
@@ -175,7 +176,7 @@ for archive,name,txt in members:
   chip_annotated.extend(parsed)
   coordinate_audit.append({"source":name,"rows":len(parsed),"build":"mm9","convention":"UNVERIFIED_ANNOTATED_TABLE","status":"PARSED_HOLD_SINGLE_IP_AND_COORDINATE_CONVENTION"})
 # Identify published ATAC BED peak tables and RNA differential-expression tables in GEO archives.
-atac=[]; rna=[]
+atac=[]; atac_annotated=[]; rna=[]
 for archive,name,txt in members:
  low=name.lower()
  if ("atac" in low and "peak" in low and low.endswith((".bed",".bed.gz",".txt",".txt.gz",".tsv",".tsv.gz"))):
@@ -187,18 +188,35 @@ for archive,name,txt in members:
  if ("diff_expr" in low or "quanty_transcripts" in low or "differential" in low) and low.endswith((".txt",".txt.gz",".tsv",".tsv.gz")):
   rr=parse_rna_table(name,txt)
   if rr: rna.extend(rr)
-# Direct published CPC ATAC BED and RNA differential-expression tables.
+# Direct published CPC BED and embryonic annotated ATAC peak table.
 if "GSE81815_CPC_ATAC_BED" in downloaded:
  raw=read_gz(downloaded["GSE81815_CPC_ATAC_BED"]).decode("utf-8",errors="replace")
  vals=parse_bed("GSE81815_Day5_CPC_control_ATAC_seq_peaks_annot.bed.gz",raw,"GSE81815","Day5_mouse_CPC")
  atac.extend(vals)
  coordinate_audit.append({"source":"GSE81815 CPC ATAC BED","rows":len(vals),"build":"mm9","convention":"BED_0_BASED_HALF_OPEN","status":"ACCEPTED_BED"})
+if "GSE110436_EMBRYO_ATAC" in downloaded:
+ raw=read_gz(downloaded["GSE110436_EMBRYO_ATAC"]).decode("utf-8",errors="replace")
+ vals=parse_annotated_peak_table("GSE110436_E8_75_control_ATAC-seq_peaks_annot.txt.gz",raw,"GSE110436","E8.75_mouse_embryo")
+ atac_annotated.extend(vals)
+ coordinate_audit.append({"source":"GSE110436 E8.75 ATAC annotated TXT","rows":len(vals),"build":"mm9","convention":"UNVERIFIED_ANNOTATED_TABLE","status":"PARSED_HOLD_COORDINATE_CONVENTION"})
 for key,ctx in (("GSE126401_CPC_RNA","Day5_mouse_CPC"),("GSE126406_EMBRYO_RNA","E8.75_mouse_embryo")):
  if key in downloaded:
   raw=read_gz(downloaded[key]).decode("utf-8",errors="replace")
   rr=parse_rna_table(key+".txt.gz",raw)
   for x in rr: x["context"]=ctx
   rna.extend(rr)
+# De-duplicate the same GEO sample file when it appears in both the SuperSeries and SubSeries archives.
+def dedupe(rows,keys):
+ seen=set(); out=[]
+ for row in rows:
+  k=tuple(row.get(x,"") for x in keys)
+  if k in seen: continue
+  seen.add(k); out.append(row)
+ return out
+chip_annotated=dedupe(chip_annotated,["dataset","source_file","chrom","start","end"])
+atac=dedupe(atac,["dataset","source_file","chrom","start","end"])
+atac_annotated=dedupe(atac_annotated,["dataset","source_file","chrom","start","end"])
+rna=dedupe(rna,["context","gene","source_file"])
 # Nearest TSS using UCSC mm9 refGene is explicitly associative only.
 genes=[]
 if "mm9_refGene" in downloaded:
@@ -222,7 +240,7 @@ for p in chip_annotated:
  gene=p.get("source_gene","").upper()
  r=rna_by.get((p["context"],gene))
  mismatch=bool(gene and gene in rna_genes_by_context and p["context"] not in rna_genes_by_context[gene])
- peak_rna.append({"chip_dataset":p["dataset"],"chip_context":p["context"],"chrom":p["chrom"],"start":p["start"],"end":p["end"],"nearest_gene":p.get("source_gene",""),"tss_distance_bp":p.get("source_tss_distance",""),"rna_context":r.get("context","") if r else "","rna_source":r.get("source_file","") if r else "","rna_log2fc":r.get("log2fc","") if r else "","rna_pvalue_or_padj":r.get("pvalue_or_padj","") if r else "","link_status":"SOURCE_ANNOTATED_GENE_PLUS_SAME_CONTEXT_RNA_MATCH_NOT_CAUSAL" if r else ("CONTEXT_MISMATCH_NO_JOIN" if mismatch else "NO_MATCH_OR_RNA_FILE_UNAVAILABLE")})
+ peak_rna.append({"chip_dataset":p["dataset"],"chip_context":p["context"],"chrom":p["chrom"],"start":p["start"],"end":p["end"],"nearest_gene":p.get("source_gene",""),"tss_distance_bp":p.get("source_tss_distance",""),"rna_context":r.get("context","") if r else "","rna_source":r.get("source_file","") if r else "","rna_log2fc":r.get("log2fc","") if r else "","rna_pvalue_or_padj":r.get("pvalue_or_padj","") if r else "","link_status":("SAME_MODEL_CONTEXT_CROSS_COHORT_RNA_JOIN_NOT_CAUSAL" if p["dataset"]=="GSE126400" else "SIMILAR_DEVELOPMENTAL_WINDOW_CROSS_COHORT_RNA_JOIN_NOT_CAUSAL") if r else ("CONTEXT_MISMATCH_NO_JOIN" if mismatch else "NO_MATCH_OR_RNA_FILE_UNAVAILABLE")})
 # Coordinate overlap is computed only for same-context mm9 BED sets.
 chip_atac=[]
 for c in chip:
@@ -243,14 +261,21 @@ for c in chip_annotated:
  if c["context"]!="Day5_mouse_CPC": continue
  for conv,st,en in (("AS_REPORTED_AS_0_BASED_HALF_OPEN",c["start"],c["end"]),("AS_1_BASED_CLOSED_TO_0_BASED_HALF_OPEN",max(0,c["start"]-1),c["end"])):
   probe={"chrom":c["chrom"],"start":st,"end":en}
-  for a in atac:
-   if c["context"]==a["context"] and overlap(probe,a):
-    sensitivity.append({"chip_dataset":c["dataset"],"context":c["context"],"candidate_convention":conv,"chrom":c["chrom"],"candidate_start":st,"candidate_end":en,"atac_source":a["source_file"],"atac_start":a["start"],"atac_end":a["end"],"overlap_bp":min(en,a["end"])-max(st,a["start"]),"status":"SENSITIVITY_ONLY_COORDINATE_CONVENTION_UNVERIFIED"})
+  for a in atac+atac_annotated:
+   if c["context"]!=a["context"]: continue
+   ast=a["start"]
+   aen=a["end"]
+   if a in atac_annotated and conv=="AS_1_BASED_CLOSED_TO_0_BASED_HALF_OPEN": ast=max(0,ast-1)
+   aprob={"chrom":a["chrom"],"start":ast,"end":aen}
+   if overlap(probe,aprob):
+    sensitivity.append({"chip_dataset":c["dataset"],"context":c["context"],"candidate_convention":conv,"chrom":c["chrom"],"candidate_start":st,"candidate_end":en,"atac_source":a["source_file"],"atac_start":ast,"atac_end":aen,"overlap_bp":min(en,aen)-max(st,ast),"status":"SENSITIVITY_ONLY_COORDINATE_CONVENTION_UNVERIFIED"})
 write_tsv(ROOT/"CHIP_ATAC_OVERLAP_SENSITIVITY_RUN027.tsv",["chip_dataset","context","candidate_convention","chrom","candidate_start","candidate_end","atac_source","atac_start","atac_end","overlap_bp","status"],sensitivity)
 write_tsv(ROOT/"PEAK_RNA_NEAREST_TSS_RUN027.tsv",["chip_dataset","chip_context","chrom","start","end","nearest_gene","tss_distance_bp","rna_context","rna_source","rna_log2fc","rna_pvalue_or_padj","link_status"],peak_rna)
 status={
  "run":"RUN027","genome_build":"mm9","chip_bed_rows":len(chip),"atac_bed_rows":len(atac),
- "chip_annotated_table_rows":len(chip_annotated),"chip_atac_overlap_pairs":len(chip_atac),"chip_atac_sensitivity_pairs":len(sensitivity),"rna_rows_parsed":len(rna),"peak_rna_rows":len(peak_rna),
+ "chip_annotated_table_rows":len(chip_annotated),"atac_annotated_table_rows":len(atac_annotated),"chip_atac_overlap_pairs":len(chip_atac),"chip_atac_sensitivity_pairs":len(sensitivity),"rna_rows_parsed":len(rna),"peak_rna_rows":len(peak_rna),
+ "rna_link_status_counts":{k:sum(1 for x in peak_rna if x["link_status"]==k) for k in sorted(set(x["link_status"] for x in peak_rna))},
+ "atac_sensitivity_pairs_by_context":{k:sum(1 for x in sensitivity if x["context"]==k) for k in sorted(set(x["context"] for x in sensitivity))},
  "archive_text_members":len(members),"archive_members_total":len(archive_manifest),
  "nearest_gene_method":"UCSC mm9 refGene nearest TSS; association only",
  "coordinate_rule":"Only explicit BED inputs accepted as 0-based half-open; other schemas held",
