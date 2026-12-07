@@ -49,3 +49,13 @@ The heartbeat has `execution_authorized: false` and cannot authorize device acti
 - **G01-TC-015 / RUN015:** [ISL1_CHROMATIN_REMODELING_CARDIAC_FATE_RUN015_2026-12-08.md](https://github.com/EkaDo-Ekasit/ekadonis-api/blob/n001-bridge-live/echo/heart/ISL1_CHROMATIN_REMODELING_CARDIAC_FATE_RUN015_2026-12-08.md)
 - Status: RESEARCH_ONLY; append-only; source-level evidence and caveats recorded.
 - The new record is an archive entry, not a running analysis or clinical validation.
+
+
+## Echo Symphony append — G01-TC-016 / RUN016
+
+- Research reconciliation: [ISL1_CHROMATIN_EVIDENCE_RECONCILIATION_RUN016_2026-12-08.md](https://github.com/EkaDo-Ekasit/ekadonis-api/blob/n001-bridge-live/echo/heart/ISL1_CHROMATIN_EVIDENCE_RECONCILIATION_RUN016_2026-12-08.md)
+- Scope: external primary literature/PubMed/PMC/NCBI GEO review plus internal repository tree and heart-room records.
+- 18 source records/endpoints reviewed (not 18 independent papers); 36 remains user-reported and the full bibliography is still outstanding.
+- Critical correction: GSE126398 = embryo Isl1 ChIP-seq; GSE126400 = CPC Isl1 ChIP-seq; CPC ATAC = GSE81815; embryo ATAC = GSE110436.
+- Mechanism correction: Baf60c is not required for the Isl1–Brg1 association in the reported co-IP experiment.
+- Evidence state: RESEARCH_ONLY; no raw data reanalysis, code execution, clinical validation, workflow activation, or live synchronization claimed.
