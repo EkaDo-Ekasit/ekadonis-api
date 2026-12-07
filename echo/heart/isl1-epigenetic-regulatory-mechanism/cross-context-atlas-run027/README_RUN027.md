@@ -13,16 +13,17 @@
 - UCSC mm9 chromosome sizes and refGene used for bounds and RefSeq/TSS diagnostics.
 
 ## RUN027 execution result
-- GitHub Actions run: 47939165874 — SUCCESS.
-- Artifact: isl1-cross-context-run027; artifact ID 16112523720; 1,154,030 bytes.
-- Artifact SHA-256: eaa3bc35063834cf4f936dde0c910276540b9ca422c9141e48ddca4d8c17a598.
+- Final GitHub Actions run: 47939317510 — SUCCESS.
+- Final artifact: isl1-cross-context-run027; artifact ID 16114425354; 1,154,030 bytes.
+- Artifact SHA-256: b687f446ae1489105a48aec961035d7b19c4af8682c241359852498235fffcbb.
+- A previous successful run was 47939165874 (artifact 16112523720); final run repeated the pipeline after narrowing workflow triggers.
 - GSE126400 ISL1 ChIP: 14,165 peaks.
 - GSE81815 Day-5 CPC ATAC: 26,429 peaks.
 - GSE126401 RNA DE: 20,698 unique gene symbols.
 - GSE79699 Day-7 EB BED: 2,499 peaks.
 - GSE126400 coordinate convention remains HOLD: the best tested model (1-based inclusive + strand-oriented distance) matched only 2,698 / 13,635 RefSeq-linked records (19.79%), far below the 80% acceptance rule.
 - All 14,165 ChIP intervals fit mm9 chromosome bounds under both tested coordinate hypotheses, but bounds validity does not establish coordinate convention.
-- ATAC sensitivity: 5,904 of 14,165 ChIP peaks overlap at least one Day-5 CPC ATAC interval under each coordinate hypothesis; 6,011 interval-overlap pairs in total. The overlap counts are identical under the two hypotheses, but remain PROVISIONAL because the ChIP coordinate convention is unresolved.
+- ATAC sensitivity: 5,904 of 14,165 ChIP peaks overlap at least one Day-5 CPC ATAC interval under each coordinate hypothesis; 6,011 interval-overlap pairs in total. Counts are identical under the two hypotheses, but remain PROVISIONAL because the ChIP coordinate convention is unresolved.
 - RNA association: 12,317 peak rows match the source-annotated SYMBOL to the Day-5 CPC RNA table. Among these, 639 peak rows map to symbols with padj < 0.05 (373 unique symbols). This is a candidate association only; multiple peaks can map to one gene and no peak-to-gene causality is established.
 
 ## Coordinate and cross-assay policy
