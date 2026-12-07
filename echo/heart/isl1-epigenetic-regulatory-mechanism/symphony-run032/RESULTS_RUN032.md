@@ -44,3 +44,8 @@ Exact replication remains HOLD until the four raw runs are reprocessed independe
 
 ## Causal boundary
 A ChIP/ATAC interval overlap indicates co-occurrence of ISL1 occupancy and accessible chromatin. It does not by itself establish that ISL1 caused chromatin opening. Causal support requires perturbation comparisons and appropriate signal analyses. This Day-5 CPC analysis is separate from Wang et al. (2016) Day-7 EB ISL1–JMJD3/H3K27me3/MYOCD/MEF2C enhancer evidence.
+
+
+## RUN033 continuation (2026-12-08)
+
+RUN033 adds a raw-read, replicate-resolved workflow for GSM3597784/SRR8558630, GSM3597785/SRR8558631, GSM2176273/SRR3583295 and GSM2176274/SRR3583296. It verifies ENA FASTQ MD5 and byte sizes, aligns each replicate separately to mm9, calls MACS14 peaks with the published assay-specific parameters, removes the mm9 ENCODE blacklist, intersects replicates within assay, then intersects high-confidence ChIP with ATAC. The run status and numerical/coordinate outputs are not asserted here; consult the RUN033 GitHub Actions artifact. Figure 6c's exact replicate-consensus BED coordinate set has not been identified as a separate public file; GEO series-level peak files are explicitly treated as coordinate proxies only. No threshold tuning to force 42%.
