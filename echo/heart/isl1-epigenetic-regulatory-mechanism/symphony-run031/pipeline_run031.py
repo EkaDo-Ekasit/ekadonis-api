@@ -190,7 +190,7 @@ def main():
  tsv(OUT/"DAY7_GSE79700_SRA_MAPPING_RUN031.tsv",
   ["run","experiment","sample_accession","GSM","GEO_title","GEO_source","GEO_characteristics","ENA_experiment_title","ENA_sample_title"],[list(x.values()) for x in mapping])
  map_complete=len(mapping)==len(RUNS) and all(x["GSM"] for x in mapping)
- mapping_status="RUN_TO_GSM_MAPPED_CONDITION_REVIEW" if map_complete else "HOLD_INCOMPLETE_RUN_TO_GSM_MAPPING"
+ mapping_status="RUN_TO_GSM_AND_TREATMENT_MAPPED; STAGE_AS_PUBLISHED" if map_complete and all(x["GEO_characteristics"] for x in mapping) else "HOLD_INCOMPLETE_RUN_TO_GSM_MAPPING"
  # Gene-body peak links under both coordinate models; not regulatory causality.
  genes={}
  if "mm9_refgene" in files:
@@ -233,7 +233,7 @@ def main():
   "day7_sra_runs_returned":len(sra),"day7_sra_gsm_mappings":len([x for x in mapping if x["GSM"]]),
   "day7_sra_mapping_status":mapping_status,"ena_error":ena_error,"geo_soft_error":geo_error,"day7_run_ids_returned":[x.get("run_accession","") for x in sra],
   "day5_peak_gene_body_links_bed_model":len(gl0),"day5_peak_gene_body_links_macs_model":len(gl1),
-  "day5_peak_gene_body_links_robust":len(robust_genes),"day5_peak_gene_rna_symbols_robust":len(linked),
+  "day5_peak_gene_body_links_robust":len(robust_genes),"day5_peak_gene_body_unique_symbols_robust":len({g for i,g in robust_genes}),\n  "day5_peak_gene_rna_symbols_robust":len(linked),
   "peak_to_gene_rule":"mm9 RefSeq gene-body overlap, coordinate-model sensitivity; RNA symbol intersection; descriptive only",
   "nearest_tss_used_as_causal_evidence":False,
   "wang2016_scope":"DAY7_EB_LOCUS_SPECIFIC_ISL1_JMJD3_H3K27me3_MYOCD_MEF2C_ENHANCERS",
