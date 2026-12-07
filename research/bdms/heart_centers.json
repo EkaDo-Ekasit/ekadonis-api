@@ -1,7 +1,7 @@
 {
   "project": "NEBULA_N-001",
   "module": "BDMS_HEART_NETWORK_OBSERVATORY",
-  "status": "INITIAL_PUBLIC_SOURCE_BASELINE",
+  "status": "NETWORK_WIDE_PARALLEL_PUBLIC_SOURCE_BASELINE",
   "branch": "n001-bridge-live",
   "policy": [
     "ADD_MORE_NEVER_ERASE",
@@ -26,48 +26,645 @@
       "inferred physical whereabouts"
     ],
     "realtime_claim": false,
-    "polling": "daily_public_page_review_only"
+    "polling": "daily_parallel_public_page_review"
   },
   "facilities": [
     {
-      "facility_id": "BDMS-BKK-HEART-001",
-      "facility_name": "Bangkok Heart Hospital",
-      "network_brand": "Bangkok Hospital",
-      "department": "Cardiac Center / Cardiology Clinic",
-      "services_publicly_described": [
+      "id": "BDMS-BKK-HEART-001",
+      "name": "Bangkok Heart Hospital",
+      "brand": "Bangkok Hospital",
+      "region": "Bangkok",
+      "heart_status": "CONFIRMED_PUBLIC_HEART_SERVICE",
+      "services": [
         "Cardiology Clinic",
         "Arrhythmia and AF Clinic",
         "Preventive Heart and Lipid Clinic",
         "Cardiothoracic Surgery Center",
-        "Vascular and Interventional Radiology",
+        "Vascular & Interventional Radiology",
         "Cardiac Rehabilitation Clinic"
       ],
-      "public_directory": {
-        "exists": true,
-        "listed_professional_count_observed": 13,
-        "names_persisted": false,
-        "note": "Directory page exposes professional names and specialties; this registry stores facility-level coverage only and does not track individual movements."
-      },
       "sources": [
-        {
-          "title": "Cardiology Clinic | Bangkok Heart Hospital",
-          "url": "https://www.bangkokhospital.com/en/bangkok-heart/center-clinic/bht-cardiac-center/cardiology-clinic/overview",
-          "source_published_at": null
-        },
-        {
-          "title": "Find a cardiologist to care for you - Cardiology Clinic",
-          "url": "https://www.bangkokhospital.com/en/bangkok-heart/doctor?centerSlug=cardiology-clinic",
-          "source_published_at": null
-        },
-        {
-          "title": "BDMS Network",
-          "url": "https://investor.bdms.co.th/en/general/bdms-network",
-          "source_published_at": "2026-08"
-        }
+        "https://www.bangkokhospital.com/en/bangkok-heart/center-clinic/bht-cardiac-center/cardiology-clinic/overview",
+        "https://www.bangkokhospital.com/en/bangkok-heart/doctor?centerSlug=cardiology-clinic"
       ],
-      "observed_at": "2026-12-07T18:52:31+07:00",
-      "verification_status": "PUBLIC_SOURCE_OBSERVED; individual work status not verified"
+      "note": "Initial baseline from prior repository record; current network-wide pass reconfirmed directory presence."
+    },
+    {
+      "id": "BDMS-BKK-HQ-HEART-001",
+      "name": "Bangkok Hospital Headquarter",
+      "brand": "Bangkok Hospital",
+      "region": "Bangkok",
+      "heart_status": "CONFIRMED_PUBLIC_HEART_SERVICE",
+      "services": [
+        "Cardiology Clinic",
+        "Arrhythmia and AF Clinic",
+        "Vascular Clinic",
+        "Heart Failure Clinic",
+        "Anticoagulation Clinic",
+        "Preventive Clinic",
+        "Cardiac Rehabilitation"
+      ],
+      "public_hours": "Everyday; page text time string appears corrupted ('0ถ.00 p.m.'); HOLD for exact closing time",
+      "sources": [
+        "https://www.bangkokhospital.com/en/bangkok/center-clinic/heart/cardiology-clinic/overview"
+      ],
+      "note": "Official page describes >=20 cardiovascular physicians seeing patients daily; not a real-time presence claim."
+    },
+    {
+      "id": "BDMS-BKK-HUAHIN-HEART-001",
+      "name": "Bangkok Hospital Hua Hin",
+      "brand": "Bangkok Hospital",
+      "region": "Western Thailand",
+      "heart_status": "CONFIRMED_PUBLIC_HEART_SERVICE",
+      "services": [
+        "Heart Center",
+        "Cardiac diagnostics",
+        "Coronary angiography",
+        "PCI",
+        "Cardiac rehabilitation"
+      ],
+      "public_contact": "032-616-829",
+      "sources": [
+        "https://www.bangkokhospital.com/en/huahin/center-clinic/center-group/heart-bhn/overview",
+        "https://www.bangkokhospital.com/en/huahin/center-clinic/center-group/heart-bhn/heart"
+      ],
+      "note": "Official page describes Bangkok Hua Hin Heart Center by Bangkok Heart Hospital."
+    },
+    {
+      "id": "BDMS-BKK-SANAMCHAN-HEART-001",
+      "name": "Bangkok Hospital Sanamchan",
+      "brand": "Bangkok Hospital",
+      "region": "Central Thailand / Nakhon Pathom",
+      "heart_status": "CONFIRMED_PUBLIC_HEART_SERVICE",
+      "services": [
+        "Heart Center",
+        "Cardiac CT angiogram",
+        "ABI vascular screening",
+        "Holter monitoring",
+        "Exercise stress test",
+        "Echo",
+        "TEE",
+        "EKG",
+        "Calcium score CT",
+        "Coronary angiography",
+        "PCI"
+      ],
+      "sources": [
+        "https://www.bangkokhospital.com/en/sanamchan/center-clinic/heart/heart-2-bsn/overview"
+      ],
+      "note": "Official hospital heart-center page found; exact hours/contact not captured in search excerpt."
+    },
+    {
+      "id": "BDMS-BKK-PATTAYA-HEART-001",
+      "name": "Bangkok Hospital Pattaya",
+      "brand": "Bangkok Hospital",
+      "region": "Eastern Thailand / Chonburi",
+      "heart_status": "CONFIRMED_PUBLIC_HEART_SERVICE",
+      "services": [
+        "Heart Center",
+        "Cardiac surgery",
+        "Minimally invasive cardiac surgery",
+        "Cath Lab",
+        "Cardiac rhythm treatment",
+        "CCU",
+        "Cardiac rehabilitation"
+      ],
+      "sources": [
+        "https://www.bangkokhospital.com/en/pattaya/about-us/our-story-bph",
+        "https://www.bangkokhospital.com/en/pattaya/page/heart-clinical-outcome-bph",
+        "https://www.bangkokhospital.com/en/pattaya/content/cardiac-care-unit-bph"
+      ],
+      "note": "Official page reports heart center and 2025 outcomes; no inference about live patient flow."
+    },
+    {
+      "id": "BDMS-PYT1-HEART-001",
+      "name": "Phyathai 1",
+      "brand": "Phyathai",
+      "region": "Bangkok",
+      "heart_status": "CONFIRMED_PUBLIC_HEART_SERVICE",
+      "services": [
+        "Heart Center",
+        "Catheterization",
+        "Bypass surgery",
+        "Cardiology"
+      ],
+      "sources": [
+        "https://www.phyathai.com/en/pyt1/center"
+      ],
+      "note": "Official Phyathai center page explicitly lists Heart Center."
+    },
+    {
+      "id": "BDMS-PYT2-HEART-001",
+      "name": "Phyathai 2",
+      "brand": "Phyathai",
+      "region": "Bangkok",
+      "heart_status": "CONFIRMED_PUBLIC_HEART_SERVICE",
+      "services": [
+        "Heart Center",
+        "Cardiac rehabilitation",
+        "Screening",
+        "Diagnosis",
+        "Treatment"
+      ],
+      "public_hours": "Mon/Sat/Sun 07:00-18:00; Tue-Fri 07:00-20:00",
+      "public_contact": "02-617-2444 ext. 4735-4736; 02-617-2469",
+      "sources": [
+        "https://www.phyathai.com/en/pyt2/center/pyt2-center-1"
+      ],
+      "note": "Official dedicated Heart Center page."
+    },
+    {
+      "id": "BDMS-PYT3-HEART-001",
+      "name": "Phyathai 3",
+      "brand": "Phyathai",
+      "region": "Bangkok",
+      "heart_status": "CONFIRMED_PUBLIC_HEART_SERVICE",
+      "services": [
+        "Heart Center",
+        "Cath Lab",
+        "Heart imaging",
+        "Cardiac rehabilitation",
+        "Emergency cardiac service"
+      ],
+      "sources": [
+        "https://www.phyathai.com/en/pyt3/center/pyt3-center-1",
+        "https://www.phyathai.com/en/pyt3/center"
+      ],
+      "note": "Official page describes Heart Center by Bangkok Heart Hospital and 24-hour emergency readiness."
+    },
+    {
+      "id": "BDMS-PYTN-HEART-001",
+      "name": "Phyathai Nawamin",
+      "brand": "Phyathai",
+      "region": "Bangkok",
+      "heart_status": "CONFIRMED_PUBLIC_HEART_SERVICE",
+      "services": [
+        "Heart Center",
+        "Coronary angiography",
+        "CABG",
+        "EST",
+        "Echocardiogram",
+        "Holter",
+        "Valve surgery",
+        "Pacemaker"
+      ],
+      "public_hours": "Daily 08:00-20:00",
+      "public_contact": "02-944-7111 ext. 4205",
+      "sources": [
+        "https://www.phyathai.com/en/ppg/center/pytn-center-1"
+      ],
+      "note": "Official dedicated Heart Center page."
+    },
+    {
+      "id": "BDMS-PYTS-HEART-001",
+      "name": "Phyathai Sriracha",
+      "brand": "Phyathai",
+      "region": "Eastern Thailand / Chonburi",
+      "heart_status": "CONFIRMED_PUBLIC_HEART_SERVICE",
+      "services": [
+        "Heart Center",
+        "Cardiac catheterization",
+        "Balloon angioplasty",
+        "Heart clinic"
+      ],
+      "public_hours": "Heart clinic 07:00-20:00; emergency services described 24 hours",
+      "sources": [
+        "https://www.phyathai.com/en/pyts/center/pyts-center-1",
+        "https://www.phyathai.com/en/pyts/center"
+      ],
+      "note": "Official dedicated Heart Center page."
+    },
+    {
+      "id": "BDMS-SAM-SUK-HEART-001",
+      "name": "Samitivej Sukhumvit",
+      "brand": "Samitivej",
+      "region": "Bangkok",
+      "heart_status": "CONFIRMED_PUBLIC_HEART_SERVICE",
+      "services": [
+        "Heart Center",
+        "Cardiac catheterization",
+        "Electrophysiology",
+        "Cardiac surgery",
+        "Cardiac ICU",
+        "Cardiac rehabilitation"
+      ],
+      "public_hours": "Daily 07:00-18:00",
+      "public_contact": "02-022-8110-2",
+      "sources": [
+        "https://www.samitivejhospitals.com/center/detail/Heart-Center"
+      ],
+      "note": "Official shared Heart Center page names Sukhumvit."
+    },
+    {
+      "id": "BDMS-SAM-SRI-HEART-001",
+      "name": "Samitivej Srinakarin",
+      "brand": "Samitivej",
+      "region": "Bangkok",
+      "heart_status": "CONFIRMED_PUBLIC_HEART_SERVICE",
+      "services": [
+        "Heart Center",
+        "Cardiac catheterization",
+        "Electrophysiology",
+        "Cardiac surgery",
+        "Cardiac ICU",
+        "Cardiac rehabilitation"
+      ],
+      "public_hours": "Daily 07:00-20:00",
+      "public_contact": "02-378-9114",
+      "sources": [
+        "https://www.samitivejhospitals.com/center/detail/Heart-Center"
+      ],
+      "note": "Official shared Heart Center page names Srinakarin."
     }
   ],
-  "next_facility_selection": "Continue with the next official BDMS facility publishing a distinct heart center page; verify affiliation and scope before adding."
+  "next_facility_selection": "Continue with the next official BDMS facility publishing a distinct heart center page; verify affiliation and scope before adding.",
+  "observed_at": "2026-12-07T18:57:58+07:00",
+  "network_summary": {
+    "total_hospitals": 60,
+    "total_beds": 9360,
+    "brands": [
+      {
+        "brand": "Bangkok Hospital",
+        "hospitals": 32
+      },
+      {
+        "brand": "Samitivej",
+        "hospitals": 7
+      },
+      {
+        "brand": "Phyathai",
+        "hospitals": 8
+      },
+      {
+        "brand": "Paolo",
+        "hospitals": 7
+      },
+      {
+        "brand": "BNH",
+        "hospitals": 1
+      },
+      {
+        "brand": "Royal International",
+        "hospitals": 2
+      },
+      {
+        "brand": "Local hospitals",
+        "hospitals": 3
+      }
+    ],
+    "source": "https://investor.bdms.co.th/en/general/bdms-network",
+    "note": "Counts are official network aggregate, not proof that all 60 individual facility pages have been inventoried."
+  },
+  "named_facility_candidates": [
+    {
+      "id": "BDMS-CANDIDATE-001",
+      "name": "Bangkok Hospital Phitsanulok",
+      "brand": "Bangkok Hospital / Royal (verify exact group)",
+      "heart_status": "NOT_QUERIED",
+      "services": [],
+      "sources": [
+        "https://www.bangkokhospital.com/en/directory",
+        "https://investor.bdms.co.th/en/general/bdms-network"
+      ],
+      "note": "Named in current official Bangkok Hospital directory; facility-level heart service page not yet verified in this research pass."
+    },
+    {
+      "id": "BDMS-CANDIDATE-002",
+      "name": "Bangkok Hospital Phetchaburi",
+      "brand": "Bangkok Hospital / Royal (verify exact group)",
+      "heart_status": "NOT_QUERIED",
+      "services": [],
+      "sources": [
+        "https://www.bangkokhospital.com/en/directory",
+        "https://investor.bdms.co.th/en/general/bdms-network"
+      ],
+      "note": "Named in current official Bangkok Hospital directory; facility-level heart service page not yet verified in this research pass."
+    },
+    {
+      "id": "BDMS-CANDIDATE-003",
+      "name": "Bangkok Hospital Muangraj",
+      "brand": "Bangkok Hospital / Royal (verify exact group)",
+      "heart_status": "NOT_QUERIED",
+      "services": [],
+      "sources": [
+        "https://www.bangkokhospital.com/en/directory",
+        "https://investor.bdms.co.th/en/general/bdms-network"
+      ],
+      "note": "Named in current official Bangkok Hospital directory; facility-level heart service page not yet verified in this research pass."
+    },
+    {
+      "id": "BDMS-CANDIDATE-004",
+      "name": "Jomtien Hospital",
+      "brand": "Bangkok Hospital / Royal (verify exact group)",
+      "heart_status": "NOT_QUERIED",
+      "services": [],
+      "sources": [
+        "https://www.bangkokhospital.com/en/directory",
+        "https://investor.bdms.co.th/en/general/bdms-network"
+      ],
+      "note": "Named in current official Bangkok Hospital directory; facility-level heart service page not yet verified in this research pass."
+    },
+    {
+      "id": "BDMS-CANDIDATE-005",
+      "name": "Bangkok Hospital Chanthaburi",
+      "brand": "Bangkok Hospital / Royal (verify exact group)",
+      "heart_status": "NOT_QUERIED",
+      "services": [],
+      "sources": [
+        "https://www.bangkokhospital.com/en/directory",
+        "https://investor.bdms.co.th/en/general/bdms-network"
+      ],
+      "note": "Named in current official Bangkok Hospital directory; facility-level heart service page not yet verified in this research pass."
+    },
+    {
+      "id": "BDMS-CANDIDATE-006",
+      "name": "Bangkok Hospital Rayong",
+      "brand": "Bangkok Hospital / Royal (verify exact group)",
+      "heart_status": "NOT_QUERIED",
+      "services": [],
+      "sources": [
+        "https://www.bangkokhospital.com/en/directory",
+        "https://investor.bdms.co.th/en/general/bdms-network"
+      ],
+      "note": "Named in current official Bangkok Hospital directory; facility-level heart service page not yet verified in this research pass."
+    },
+    {
+      "id": "BDMS-CANDIDATE-007",
+      "name": "Bangkok Rayong Cancer Hospital",
+      "brand": "Bangkok Hospital / Royal (verify exact group)",
+      "heart_status": "NOT_QUERIED",
+      "services": [],
+      "sources": [
+        "https://www.bangkokhospital.com/en/directory",
+        "https://investor.bdms.co.th/en/general/bdms-network"
+      ],
+      "note": "Named in current official Bangkok Hospital directory; facility-level heart service page not yet verified in this research pass."
+    },
+    {
+      "id": "BDMS-CANDIDATE-008",
+      "name": "Sri Rayong Hospital",
+      "brand": "Bangkok Hospital / Royal (verify exact group)",
+      "heart_status": "NOT_QUERIED",
+      "services": [],
+      "sources": [
+        "https://www.bangkokhospital.com/en/directory",
+        "https://investor.bdms.co.th/en/general/bdms-network"
+      ],
+      "note": "Named in current official Bangkok Hospital directory; facility-level heart service page not yet verified in this research pass."
+    },
+    {
+      "id": "BDMS-CANDIDATE-009",
+      "name": "Bangkok Hospital Maptaphut",
+      "brand": "Bangkok Hospital / Royal (verify exact group)",
+      "heart_status": "NOT_QUERIED",
+      "services": [],
+      "sources": [
+        "https://www.bangkokhospital.com/en/directory",
+        "https://investor.bdms.co.th/en/general/bdms-network"
+      ],
+      "note": "Named in current official Bangkok Hospital directory; facility-level heart service page not yet verified in this research pass."
+    },
+    {
+      "id": "BDMS-CANDIDATE-010",
+      "name": "Bangkok Hospital Trat",
+      "brand": "Bangkok Hospital / Royal (verify exact group)",
+      "heart_status": "NOT_QUERIED",
+      "services": [],
+      "sources": [
+        "https://www.bangkokhospital.com/en/directory",
+        "https://investor.bdms.co.th/en/general/bdms-network"
+      ],
+      "note": "Named in current official Bangkok Hospital directory; facility-level heart service page not yet verified in this research pass."
+    },
+    {
+      "id": "BDMS-CANDIDATE-011",
+      "name": "Bangkok Hospital Pluakdaeng",
+      "brand": "Bangkok Hospital / Royal (verify exact group)",
+      "heart_status": "NOT_QUERIED",
+      "services": [],
+      "sources": [
+        "https://www.bangkokhospital.com/en/directory",
+        "https://investor.bdms.co.th/en/general/bdms-network"
+      ],
+      "note": "Named in current official Bangkok Hospital directory; facility-level heart service page not yet verified in this research pass."
+    },
+    {
+      "id": "BDMS-CANDIDATE-012",
+      "name": "Koh Chang International Hospital",
+      "brand": "Bangkok Hospital / Royal (verify exact group)",
+      "heart_status": "NOT_QUERIED",
+      "services": [],
+      "sources": [
+        "https://www.bangkokhospital.com/en/directory",
+        "https://investor.bdms.co.th/en/general/bdms-network"
+      ],
+      "note": "Named in current official Bangkok Hospital directory; facility-level heart service page not yet verified in this research pass."
+    },
+    {
+      "id": "BDMS-CANDIDATE-013",
+      "name": "Bangkok Hospital Chiang Mai",
+      "brand": "Bangkok Hospital / Royal (verify exact group)",
+      "heart_status": "NOT_QUERIED",
+      "services": [],
+      "sources": [
+        "https://www.bangkokhospital.com/en/directory",
+        "https://investor.bdms.co.th/en/general/bdms-network"
+      ],
+      "note": "Named in current official Bangkok Hospital directory; facility-level heart service page not yet verified in this research pass."
+    },
+    {
+      "id": "BDMS-CANDIDATE-014",
+      "name": "Bangkok Hospital Chiang Rai",
+      "brand": "Bangkok Hospital / Royal (verify exact group)",
+      "heart_status": "NOT_QUERIED",
+      "services": [],
+      "sources": [
+        "https://www.bangkokhospital.com/en/directory",
+        "https://investor.bdms.co.th/en/general/bdms-network"
+      ],
+      "note": "Named in current official Bangkok Hospital directory; facility-level heart service page not yet verified in this research pass."
+    },
+    {
+      "id": "BDMS-CANDIDATE-015",
+      "name": "Bangkok Hospital Khaoyai",
+      "brand": "Bangkok Hospital / Royal (verify exact group)",
+      "heart_status": "NOT_QUERIED",
+      "services": [],
+      "sources": [
+        "https://www.bangkokhospital.com/en/directory",
+        "https://investor.bdms.co.th/en/general/bdms-network"
+      ],
+      "note": "Named in current official Bangkok Hospital directory; facility-level heart service page not yet verified in this research pass."
+    },
+    {
+      "id": "BDMS-CANDIDATE-016",
+      "name": "Bangkok Hospital Pakchong",
+      "brand": "Bangkok Hospital / Royal (verify exact group)",
+      "heart_status": "NOT_QUERIED",
+      "services": [],
+      "sources": [
+        "https://www.bangkokhospital.com/en/directory",
+        "https://investor.bdms.co.th/en/general/bdms-network"
+      ],
+      "note": "Named in current official Bangkok Hospital directory; facility-level heart service page not yet verified in this research pass."
+    },
+    {
+      "id": "BDMS-CANDIDATE-017",
+      "name": "Bangkok Hospital Khon Kaen",
+      "brand": "Bangkok Hospital / Royal (verify exact group)",
+      "heart_status": "NOT_QUERIED",
+      "services": [],
+      "sources": [
+        "https://www.bangkokhospital.com/en/directory",
+        "https://investor.bdms.co.th/en/general/bdms-network"
+      ],
+      "note": "Named in current official Bangkok Hospital directory; facility-level heart service page not yet verified in this research pass."
+    },
+    {
+      "id": "BDMS-CANDIDATE-018",
+      "name": "Bangkok Hospital Ratchasima",
+      "brand": "Bangkok Hospital / Royal (verify exact group)",
+      "heart_status": "NOT_QUERIED",
+      "services": [],
+      "sources": [
+        "https://www.bangkokhospital.com/en/directory",
+        "https://investor.bdms.co.th/en/general/bdms-network"
+      ],
+      "note": "Named in current official Bangkok Hospital directory; facility-level heart service page not yet verified in this research pass."
+    },
+    {
+      "id": "BDMS-CANDIDATE-019",
+      "name": "Bangkok Hospital Udon",
+      "brand": "Bangkok Hospital / Royal (verify exact group)",
+      "heart_status": "NOT_QUERIED",
+      "services": [],
+      "sources": [
+        "https://www.bangkokhospital.com/en/directory",
+        "https://investor.bdms.co.th/en/general/bdms-network"
+      ],
+      "note": "Named in current official Bangkok Hospital directory; facility-level heart service page not yet verified in this research pass."
+    },
+    {
+      "id": "BDMS-CANDIDATE-020",
+      "name": "Bangkok Hospital Phuket",
+      "brand": "Bangkok Hospital / Royal (verify exact group)",
+      "heart_status": "NOT_QUERIED",
+      "services": [],
+      "sources": [
+        "https://www.bangkokhospital.com/en/directory",
+        "https://investor.bdms.co.th/en/general/bdms-network"
+      ],
+      "note": "Named in current official Bangkok Hospital directory; facility-level heart service page not yet verified in this research pass."
+    },
+    {
+      "id": "BDMS-CANDIDATE-021",
+      "name": "Bangkok Hospital Hat Yai",
+      "brand": "Bangkok Hospital / Royal (verify exact group)",
+      "heart_status": "NOT_QUERIED",
+      "services": [],
+      "sources": [
+        "https://www.bangkokhospital.com/en/directory",
+        "https://investor.bdms.co.th/en/general/bdms-network"
+      ],
+      "note": "Named in current official Bangkok Hospital directory; facility-level heart service page not yet verified in this research pass."
+    },
+    {
+      "id": "BDMS-CANDIDATE-022",
+      "name": "Bangkok Hospital Surat",
+      "brand": "Bangkok Hospital / Royal (verify exact group)",
+      "heart_status": "NOT_QUERIED",
+      "services": [],
+      "sources": [
+        "https://www.bangkokhospital.com/en/directory",
+        "https://investor.bdms.co.th/en/general/bdms-network"
+      ],
+      "note": "Named in current official Bangkok Hospital directory; facility-level heart service page not yet verified in this research pass."
+    },
+    {
+      "id": "BDMS-CANDIDATE-023",
+      "name": "Bangkok Hospital Samui",
+      "brand": "Bangkok Hospital / Royal (verify exact group)",
+      "heart_status": "NOT_QUERIED",
+      "services": [],
+      "sources": [
+        "https://www.bangkokhospital.com/en/directory",
+        "https://investor.bdms.co.th/en/general/bdms-network"
+      ],
+      "note": "Named in current official Bangkok Hospital directory; facility-level heart service page not yet verified in this research pass."
+    },
+    {
+      "id": "BDMS-CANDIDATE-024",
+      "name": "Bangkok Hospital Siriroj",
+      "brand": "Bangkok Hospital / Royal (verify exact group)",
+      "heart_status": "NOT_QUERIED",
+      "services": [],
+      "sources": [
+        "https://www.bangkokhospital.com/en/directory",
+        "https://investor.bdms.co.th/en/general/bdms-network"
+      ],
+      "note": "Named in current official Bangkok Hospital directory; facility-level heart service page not yet verified in this research pass."
+    },
+    {
+      "id": "BDMS-CANDIDATE-025",
+      "name": "Dibuk Hospital",
+      "brand": "Bangkok Hospital / Royal (verify exact group)",
+      "heart_status": "NOT_QUERIED",
+      "services": [],
+      "sources": [
+        "https://www.bangkokhospital.com/en/directory",
+        "https://investor.bdms.co.th/en/general/bdms-network"
+      ],
+      "note": "Named in current official Bangkok Hospital directory; facility-level heart service page not yet verified in this research pass."
+    },
+    {
+      "id": "BDMS-CANDIDATE-026",
+      "name": "Royal Phnom Penh Hospital",
+      "brand": "Bangkok Hospital / Royal (verify exact group)",
+      "heart_status": "NOT_QUERIED",
+      "services": [],
+      "sources": [
+        "https://www.bangkokhospital.com/en/directory",
+        "https://investor.bdms.co.th/en/general/bdms-network"
+      ],
+      "note": "Named in current official Bangkok Hospital directory; facility-level heart service page not yet verified in this research pass."
+    },
+    {
+      "id": "BDMS-CANDIDATE-027",
+      "name": "Royal Angkor International Hospital",
+      "brand": "Bangkok Hospital / Royal (verify exact group)",
+      "heart_status": "NOT_QUERIED",
+      "services": [],
+      "sources": [
+        "https://www.bangkokhospital.com/en/directory",
+        "https://investor.bdms.co.th/en/general/bdms-network"
+      ],
+      "note": "Named in current official Bangkok Hospital directory; facility-level heart service page not yet verified in this research pass."
+    }
+  ],
+  "research_summary": {
+    "confirmed_public_heart_service_facilities": 12,
+    "additional_named_facility_candidates_not_yet_checked": 27,
+    "full_network_denominator": 60,
+    "coverage_fraction_confirmed": 0.2,
+    "warning": "Do not interpret NOT_QUERIED or missing public pages as absence of cardiac services. Candidate list is partial and not a complete 60-facility roster."
+  },
+  "group_level_discrepancies": [
+    {
+      "topic": "Phyathai hospital count",
+      "bdms_investor_count": 8,
+      "phyathai_public_center_page_branch_count": 6,
+      "status": "HOLD_FOR_RECONCILIATION",
+      "sources": [
+        "https://investor.bdms.co.th/en/general/bdms-network",
+        "https://www.phyathai.com/en/ppg/center?hospital=pyt2"
+      ]
+    },
+    {
+      "topic": "Samitivej network count",
+      "bdms_investor_count": 7,
+      "heart_center_page_facilities_named": 2,
+      "status": "PARTIAL_PUBLIC_HEART_PAGE_COVERAGE",
+      "note": "Only Sukhumvit and Srinakarin named on reviewed Heart Center page; not evidence that other Samitivej facilities lack heart services."
+    }
+  ]
 }
