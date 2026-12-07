@@ -13,29 +13,28 @@ It is the project's architectural "heart"; it is not by itself an always-on runt
 
 ## Start here
 
-2. [NPC-ENGINE — versionless coordination and time provenance](docs/NPC_ENGINE_VERSIONLESS_TIME_PROVENANCE.md) — NO_VERSION policy, source/discovery/receipt timestamps, TTL, corroboration, supersession and retraction.
-3. [Versionless room/time registry](npc/rooms/versionless-room-time-registry.json) — stable room labels, time-zone policy and explicit connection state.
-4. [NPC Pheromone Communication Network — research and design specification](docs/N001_NEBULA_PHEROMONE_COMMUNICATION_NETWORK_2026-12-07.md) — ant-inspired stigmergy, local/global routing, security, feedback and lineage.
-5. [NPC signal envelope schema](npc/schema/npc-envelope-0.1.schema.json) — retained compatibility artifact.
-6. [NPC offline simulator](simulator/npc_pheromone_simulator.py) — deterministic, credential-free local processing.
-7. [NPC versionless engine](simulator/npc_versionless_engine.py) — offline timestamp-aware event processing.
-8. [NPC engine unit tests](tests/test_npc_versionless_engine.py) — time provenance, expiry, corroboration, relation lineage and HOLD checks.
-9. [BDMS Heart Network × NPC Pheromone Flow Research](docs/BDMS_HEART_NETWORK_NPC_PHEROMONE_RESEARCH.md) — aggregate service-flow graph and stigmergy-inspired simulation research.
-10. [BDMS Heart × NPC offline/online reconciliation](docs/BDMS_HEART_NPC_OFFLINE_ONLINE_RECONCILIATION.md) — offline capture, reconnect re-check, backfill, idempotency, provenance and HOLD rules.
-11. [BDMS Heart Network Observatory](docs/BDMS_HEART_NETWORK_OBSERVATORY.md) — network-wide parallel public heart-center research across all BDMS brands.
-12. [BDMS heart-center registry](research/bdms/heart_centers.json) — facility, department, public services and source provenance.
-13. [BDMS heart snapshot archive](research/bdms/heart_snapshots.jsonl) — append-only facility-level observations.
-14. [BDMS heart change ledger](research/bdms/heart_changes.jsonl) — append-only material facility-level changes.
-15. [BDMS snapshot schema](research/bdms/heart_snapshot.schema.json) and [room registry](npc/rooms/bdms-heart-observatory-room.json) — data contract and room responsibilities.
-16. [BDMS research data rules](research/bdms/README.md) — capture, evidence and privacy boundaries.
-17. [BDMS-NPC Satellite & Geospatial Observatory](docs/BDMS_NPC_SATELLITE_GEO_OBSERVATORY.md) — satellite/geospatial context, approved aggregate clinic demand, source catalogue and privacy gates.
-18. [Legacy physician-schedule research note](docs/BDMS_PHYSICIAN_SCHEDULE_RESEARCH.md) — retained historical scope note; superseded for the heart observatory by the facility-level policy.
-19. [GitHub Heart & Delegated Authority Charter](docs/NEBULA_GITHUB_HEART_AUTHORITY_GOVERNANCE_2026-12-07.md) — owner authority, delegated scope, action permissions and safety invariants.
-20. [G01 sLPM FOUND / NOT FOUND Research Update](docs/G01_sLPM_FOUND_NOT_FOUND_RESEARCH_UPDATE_2026-12-07.md) — internal/external search results and pending evidence.
-21. [G01 sLPM PEtracer / HESTA record](docs/G01_sLPM_PEtracer_HESTA_2026-12-07.md) — lineage/spatial research record.
-22. [G01 sLPM S2-S4 / HESTA crosswalk audit](docs/G01_sLPM_PEtracer_S2-S4_HESTA_CROSSWALK_AUDIT_2026-12-07.md) — crosswalk audit.
-17. [BDMS-NPC Satellite & Geospatial Observatory](docs/BDMS_NPC_SATELLITE_GEO_OBSERVATORY.md) — satellite/geospatial context, approved aggregate clinic demand, source catalogue and privacy gates.
-23. [G01 sLPM GATA6 addendum](docs/G01_sLPM_GATA6_CROSSWALK_ADDENDUM_2026-12-07.md) — GATA6 evidence boundaries.
+1. [NPC-ENGINE — versionless coordination and time provenance](docs/NPC_ENGINE_VERSIONLESS_TIME_PROVENANCE.md) — NO_VERSION policy, source/discovery/receipt timestamps, TTL, corroboration, supersession and retraction.
+2. [Versionless room/time registry](npc/rooms/versionless-room-time-registry.json) — stable room labels, time-zone policy and explicit connection state.
+3. [NPC Pheromone Communication Network — research and design specification](docs/N001_NEBULA_PHEROMONE_COMMUNICATION_NETWORK_2026-12-07.md) — ant-inspired stigmergy, local/global routing, security, feedback and lineage.
+4. [NPC signal envelope schema](npc/schema/npc-envelope-0.1.schema.json) — retained compatibility artifact.
+5. [NPC offline simulator](simulator/npc_pheromone_simulator.py) — deterministic, credential-free local processing.
+6. [NPC versionless engine](simulator/npc_versionless_engine.py) — offline timestamp-aware event processing.
+7. [NPC engine unit tests](tests/test_npc_versionless_engine.py) — time provenance, expiry, corroboration, relation lineage and HOLD checks.
+8. [BDMS Heart Network × NPC Pheromone Flow Research](docs/BDMS_HEART_NETWORK_NPC_PHEROMONE_RESEARCH.md) — aggregate service-flow graph and stigmergy-inspired simulation research.
+9. [BDMS Heart × NPC offline/online reconciliation](docs/BDMS_HEART_NPC_OFFLINE_ONLINE_RECONCILIATION.md) — offline capture, reconnect re-check, backfill, idempotency, provenance and HOLD rules.
+10. [BDMS Heart Network Observatory](docs/BDMS_HEART_NETWORK_OBSERVATORY.md) — network-wide parallel public heart-center research across all BDMS brands.
+11. [BDMS heart-center registry](research/bdms/heart_centers.json) — facility, department, public services and source provenance.
+12. [BDMS heart snapshot archive](research/bdms/heart_snapshots.jsonl) — append-only facility-level observations.
+13. [BDMS heart change ledger](research/bdms/heart_changes.jsonl) — append-only material facility-level changes.
+14. [BDMS snapshot schema](research/bdms/heart_snapshot.schema.json) — data contract and room responsibilities.
+15. [BDMS research data rules](research/bdms/README.md) — capture, evidence and privacy boundaries.
+16. [BDMS-NPC Satellite & Geospatial Observatory](docs/BDMS_NPC_SATELLITE_GEO_OBSERVATORY.md) — satellite/geospatial context, approved aggregate clinic demand, source catalogue and privacy gates.
+17. [Legacy physician-schedule research note](docs/BDMS_PHYSICIAN_SCHEDULE_RESEARCH.md) — retained historical scope note; superseded for the heart observatory by the facility-level policy.
+18. [GitHub Heart & Delegated Authority Charter](docs/NEBULA_GITHUB_HEART_AUTHORITY_GOVERNANCE_2026-12-07.md) — owner authority, delegated scope, action permissions and safety invariants.
+19. [G01 sLPM FOUND / NOT FOUND Research Update](docs/G01_sLPM_FOUND_NOT_FOUND_RESEARCH_UPDATE_2026-12-07.md) — internal/external search results and pending evidence.
+20. [G01 sLPM PEtracer / HESTA record](docs/G01_sLPM_PEtracer_HESTA_2026-12-07.md) — lineage/spatial research record.
+21. [G01 sLPM S2-S4 / HESTA crosswalk audit](docs/G01_sLPM_PEtracer_S2-S4_HESTA_CROSSWALK_AUDIT_2026-12-07.md) — crosswalk audit.
+22. [G01 sLPM GATA6 addendum](docs/G01_sLPM_GATA6_CROSSWALK_ADDENDUM_2026-12-07.md) — GATA6 evidence boundaries.
 
 ## Operating model
 
