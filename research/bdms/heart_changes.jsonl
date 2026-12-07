@@ -1,0 +1,3 @@
+# Append-only facility-level change ledger
+
+JSON Lines. One record per verified material facility-level change. Do not store individual staff location histories, private schedules, patient data, or member-only booking slots.
