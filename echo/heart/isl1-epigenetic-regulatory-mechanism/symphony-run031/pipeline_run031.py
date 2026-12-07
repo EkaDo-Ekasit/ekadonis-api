@@ -54,7 +54,7 @@ def parse_geo_table(p,bed=False):
 def parse_expression_table(p):
  lines=[x for x in readtxt(p).splitlines() if x.strip()]
  if not lines:return [],[]
- header=lines[0].lstrip("#").split("\\t")
+ header=lines[0].lstrip("#").split("\t")
  data=[]
  for line in lines[1:]:
   c=line.split("\\t")
