@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Aggregate RUN033 replicate peak intervals without threshold tuning."""
-import pathlib, subprocess, json, datetime, os
+import pathlib, subprocess, json, datetime, os, urllib.request, gzip, hashlib
 R=pathlib.Path("results"); O=R/"RUN033_AGGREGATE"; O.mkdir(parents=True,exist_ok=True)
 def run(cmd,out=None):
  with (open(out,"w") if out else open(os.devnull,"w")) as f:
@@ -41,4 +41,35 @@ report={"run_label":"RUN033","status":"RAW_REPROCESSING_COMPLETED","created_utc"
  "coordinate_files":{"chip_high_confidence":str(hc["chip"]),"atac_high_confidence":str(hc["atac"]),"shared_chIP_intervals":str(shared)}}
 (O/"AUDIT_RUN033.json").write_text(json.dumps(report,indent=2)+"\n")
 (O/"STATUS_RUN033.txt").write_text("RUN033 raw-read pipeline completed. See AUDIT_RUN033.json and BED coordinate outputs.\n")
+
+# Coordinate comparison against deposited GEO series-level peak tables.
+# These are useful coordinate proxies, NOT the unpublished Fig. 6c replicate-consensus BEDs.
+def fetch_bed(url, dest):
+    req=urllib.request.Request(url,headers={"User-Agent":"NEBULA-N001-ISL1-RUN033/1.0"})
+    with urllib.request.urlopen(req,timeout=180) as r: data=r.read()
+    pathlib.Path(str(dest)+".gz").write_bytes(data)
+    raw=gzip.decompress(data) if data[:2]==b"\\x1f\\x8b" else data
+    pathlib.Path(dest).write_bytes(raw)
+    rows=[]
+    for line in raw.decode("utf-8","replace").splitlines():
+        if not line.strip() or line.startswith(("#","track","browser")): continue
+        c=line.split("\\t")
+        if len(c)>=3:
+            try: rows.append((c[0],int(c[1]),int(c[2])))
+            except ValueError: continue
+    pathlib.Path(dest).write_text("".join("%s\\t%d\\t%d\\n"%x for x in rows))
+    return {"url":url,"download_sha256":hashlib.sha256(data).hexdigest(),"interval_count":len(rows),"bed":str(dest)}
+geo_chip=O/"GSE126400_Day5_CPC_Isl1_peaks.bed"
+geo_atac=O/"GSE81815_Day5_CPC_ATAC_peaks.bed"
+geo_chip_meta=fetch_bed("https://ftp.ncbi.nlm.nih.gov/geo/series/GSE126nnn/GSE126400/suppl/GSE126400_Day5_CPC_Isl1_peaks.txt.gz",geo_chip)
+geo_atac_meta=fetch_bed("https://ftp.ncbi.nlm.nih.gov/geo/series/GSE81nnn/GSE81815/suppl/GSE81815_Day5_CPC_control_ATAC_seq_peaks_annot.bed.gz",geo_atac)
+for name, ours, refbed in [("chip_vs_geo_series_peaks",hc["chip"],geo_chip),("atac_vs_geo_series_peaks",hc["atac"],geo_atac)]:
+    dest=O/(name+".bed")
+    intersect(ours,refbed,dest)
+    report.setdefault("geo_coordinate_proxy_comparisons",{})[name]={"our_intervals":count(ours),"geo_series_intervals":count(refbed),"our_intervals_overlapping_geo":count(dest),"overlap_fraction_of_our_intervals":(count(dest)/count(ours)) if count(ours) else None,"overlap_bed":str(dest)}
+report["geo_coordinate_proxy_sources"]={"chip":geo_chip_meta,"atac":geo_atac_meta}
+report["figure6c_exact_coordinate_reference"]="NOT_IDENTIFIED_AS_A_SEPARATE_PUBLIC_BED; GEO series-level peak tables are coordinate proxies, not confirmed Fig. 6c replicate-consensus coordinates."
+(O/"AUDIT_RUN033.json").write_text(json.dumps(report,indent=2)+"\\n")
+(O/"STATUS_RUN033.txt").write_text("RUN033 raw-read pipeline completed. GEO coordinate comparisons are series-level proxies; exact Fig. 6c consensus BED not identified. See AUDIT_RUN033.json and BED outputs.\\n")
+
 print(json.dumps(report,indent=2))
