@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """One-time, append-only Echo timestamp embedder for NEBULA N-001."""
+# Trigger note: workflow_dispatch or an explicit feature-branch push runs this once.
 from __future__ import annotations
 
 import ast
