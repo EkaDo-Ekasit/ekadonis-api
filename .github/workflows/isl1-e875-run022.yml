@@ -26,7 +26,7 @@ permissions:
 
 concurrency:
   group: isl1-e875-run022-${{ github.ref }}
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   reanalysis:
@@ -53,8 +53,8 @@ jobs:
       - name: Run raw-read reanalysis
         shell: bash -el {0}
         env:
-          RUN_CHIP: ${{ inputs.run_chipse }}
-          REFERENCE: ${{ inputs.reference }}
+          RUN_CHIP: "true"
+          REFERENCE: GRCm39
         run: |
           python echo/heart/isl1-epigenetic-regulatory-mechanism/reanalysis-run022/run_pipeline.py
 
