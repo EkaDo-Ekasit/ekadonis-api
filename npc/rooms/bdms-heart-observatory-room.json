@@ -7,7 +7,7 @@
   "rooms": [
     {
       "id": "BDMS-HEART-INTAKE",
-      "purpose": "Queue official public facility and department source URLs for review",
+      "purpose": "Queue official public sources for all BDMS hospital brands and facilities in parallel",
       "state": "ACTIVE_LABEL_ONLY",
       "write_policy": "append_only"
     },
@@ -21,7 +21,7 @@
     {
       "id": "BDMS-HEART-SNAPSHOT-ARCHIVE",
       "path": "research/bdms/heart_snapshots.jsonl",
-      "purpose": "Immutable facility-level public-page observations",
+      "purpose": "Immutable facility-level observations from network-wide parallel reviews",
       "state": "GITHUB_OBSERVED",
       "write_policy": "append_only"
     },
@@ -40,7 +40,7 @@
     },
     {
       "id": "BDMS-HEART-ANALYTICS",
-      "purpose": "Aggregate facility-level service coverage and dated public changes",
+      "purpose": "Aggregate facility-level service coverage and dated public changes across all BDMS brands",
       "state": "NOT_YET_POPULATED",
       "write_policy": "derived_from_verified_snapshots_only"
     }
@@ -63,5 +63,6 @@
     "INTEGRITY",
     "HOLD"
   ],
-  "next_step": "Add the next BDMS facility only after its official heart-center page and network affiliation are verified."
+  "next_step": "Add the next BDMS facility only after its official heart-center page and network affiliation are verified.",
+  "research_mode": "NETWORK_WIDE_PARALLEL"
 }
