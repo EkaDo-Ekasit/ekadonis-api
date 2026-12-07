@@ -1,0 +1,57 @@
+{
+  "project": "NEBULA_N-001",
+  "root": "1co-TGPSC-Hold",
+  "module": "N001-BDMS-PHEROMONE-FLOW",
+  "version_policy": "NO_VERSION",
+  "change_rule": "ADD_MORE_NEVER_ERASE",
+  "rooms": [
+    {
+      "id": "BDMS-NPC-FLOW-INTAKE",
+      "purpose": "Receive official public facility observations and approved de-identified aggregate flow evidence",
+      "state": "ACTIVE_LABEL_ONLY",
+      "write_policy": "append_only"
+    },
+    {
+      "id": "BDMS-NPC-FLOW-REGISTRY",
+      "path": "research/bdms/pheromone_flow.schema.json",
+      "purpose": "Validate facility-level and aggregate event envelope",
+      "state": "GITHUB_OBSERVED",
+      "write_policy": "schema_controlled"
+    },
+    {
+      "id": "BDMS-NPC-FLOW-LEDGER",
+      "path": "research/bdms/pheromone_flow_events.jsonl",
+      "purpose": "Append-only record of permitted observations and synthetic events",
+      "state": "INITIAL_EMPTY",
+      "write_policy": "append_only"
+    },
+    {
+      "id": "BDMS-NPC-FLOW-ANALYTICS",
+      "purpose": "Calculate graph metrics from validated aggregate or synthetic data, clearly labeling source class",
+      "state": "NOT_YET_POPULATED",
+      "write_policy": "derived_from_validated_events_only"
+    },
+    {
+      "id": "BDMS-NPC-FLOW-HOLD",
+      "purpose": "Quarantine unknown, private, unpermissioned or insufficiently aggregated inputs",
+      "state": "ACTIVE_LABEL_ONLY",
+      "write_policy": "no_inference"
+    }
+  ],
+  "boundaries": {
+    "patient_data": "EXCLUDED",
+    "individual_physician_movement": "EXCLUDED",
+    "private_staff_rosters": "EXCLUDED",
+    "live_bdms_api": "NOT_CONNECTED",
+    "live_agent_network": "NOT_IMPLEMENTED",
+    "simulation": "OFFLINE_ONLY"
+  },
+  "governing_flow": [
+    "SOURCE",
+    "PERMISSION",
+    "KNOWLEDGE",
+    "EXCHANGE",
+    "INTEGRITY",
+    "HOLD"
+  ]
+}
