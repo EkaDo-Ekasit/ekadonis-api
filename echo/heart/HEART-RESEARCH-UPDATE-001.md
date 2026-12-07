@@ -76,3 +76,13 @@ Keep species and evidence modalities separate:
 New append-only record: [ISL1_CHROMATIN_REMODELING_CARDIAC_FATE_RUN015_2026-12-08.md](https://github.com/EkaDo-Ekasit/ekadonis-api/blob/n001-bridge-live/echo/heart/ISL1_CHROMATIN_REMODELING_CARDIAC_FATE_RUN015_2026-12-08.md).
 
 Scope: Isl1 pioneer-factor evidence, nucleosomal Ttn EMSA, Brg1/Smarca4–Baf60c/Smarcd3 SWI/SNF cooperation, temporal chromatin priming, Isl1–Nkx2-5/Fgf10 enhancer regulation, and translational evidence boundaries. The record distinguishes independently reviewed public sources from user-provided synthesis; it does not claim a 36-source bibliography was verified.
+
+
+## Echo Symphony append — G01-TC-016 / RUN016
+
+- Research reconciliation: [ISL1_CHROMATIN_EVIDENCE_RECONCILIATION_RUN016_2026-12-08.md](https://github.com/EkaDo-Ekasit/ekadonis-api/blob/n001-bridge-live/echo/heart/ISL1_CHROMATIN_EVIDENCE_RECONCILIATION_RUN016_2026-12-08.md)
+- Scope: external primary literature/PubMed/PMC/NCBI GEO review plus internal repository tree and heart-room records.
+- 18 source records/endpoints reviewed (not 18 independent papers); 36 remains user-reported and the full bibliography is still outstanding.
+- Critical correction: GSE126398 = embryo Isl1 ChIP-seq; GSE126400 = CPC Isl1 ChIP-seq; CPC ATAC = GSE81815; embryo ATAC = GSE110436.
+- Mechanism correction: Baf60c is not required for the Isl1–Brg1 association in the reported co-IP experiment.
+- Evidence state: RESEARCH_ONLY; no raw data reanalysis, code execution, clinical validation, workflow activation, or live synchronization claimed.
