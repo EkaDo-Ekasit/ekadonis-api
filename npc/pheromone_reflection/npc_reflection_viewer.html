@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEBULA NPC Reflection Viewer</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,sans-serif;background:#101522;color:#e8edf7}
+body{max-width:900px;margin:2rem auto;padding:0 1rem}
+h1{color:#f2a9d8}p,.muted{color:#aebbd0}
+textarea{box-sizing:border-box;width:100%;min-height:340px;padding:1rem;background:#182235;color:#e8edf7;border:1px solid #52627d;border-radius:10px;font:14px/1.5 ui-monospace,monospace}
+button{padding:.7rem 1rem;border:0;border-radius:8px;background:#d78abf;color:#201426;font-weight:700}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#182235;padding:1rem;border-radius:10px}
+.status{font-weight:700}
+</style>
+</head>
+<body>
+<h1>NEBULA NPC — Reflection Viewer</h1>
+<p>Local-only viewer for the project-defined TGPSC .tzm text capsule.
+No network calls, credentials, or automatic actions.</p>
+<label for="capsule">Paste capsule text</label>
+<textarea id="capsule" spellcheck="false" placeholder="TGPSC::NPC_REFLECTION_CAPSULE&#10;ROOT=1co-TGPSC-Hold&#10;..."></textarea>
+<p><button id="check" type="button">Validate capsule</button></p>
+<p id="status" class="status" aria-live="polite">Waiting for local input.</p>
+<pre id="output">No data processed.</pre>
+<p class="muted">A successful structural check is not source verification, permission approval,
+or proof of live agent communication.</p>
+<script>
+"use strict";
+const required=["ROOT","PROJECT","MODULE","MODE","VERSION_POLICY","SIGNAL_SCOPE",
+"EVIDENCE_STATUS","PERMISSION_STATUS","ACTION_MODE","SOURCE_REF","PAYLOAD"];
+const allowed=new Set([...required,"TIMESTAMP","PARENT","STATUS","NOTES"]);
+document.getElementById("check").addEventListener("click",()=>{
+  const raw=document.getElementById("capsule").value;
+  const values={},errors=[];
+  raw.split(/\r?\n/).forEach((line,index)=>{
+    const s=line.trim();
+    if(!s||s.startsWith("#")||s.startsWith(";"))return;
+    const p=s.indexOf("=");
+    if(p<1){errors.push("Line "+(index+1)+": expected KEY=VALUE");return;}
+    const k=s.slice(0,p).trim(),v=s.slice(p+1).trim();
+    if(!allowed.has(k))errors.push("Unknown key: "+k);
+    else if(Object.hasOwn(values,k))errors.push("Duplicate key: "+k);
+    else values[k]=v;
+  });
+  required.forEach(k=>{if(!(k in values))errors.push("Missing: "+k)});
+  const checks={
+    ROOT:"1co-TGPSC-Hold",PROJECT:"NEBULA_N-001",MODULE:"N001-NPC-001",
+    MODE:"SIMULATION_ONLY",VERSION_POLICY:"NO_VERSION",
+    ACTION_MODE:"NEVER_EXECUTE_BY_DEFAULT"
+  };
+  Object.entries(checks).forEach(([k,v])=>{if(values[k]!==v)errors.push(k+" must equal "+v)});
+  if(!["LOCAL","GLOBAL_REQUEST"].includes(values.SIGNAL_SCOPE))errors.push("Invalid SIGNAL_SCOPE");
+  if(!["SOURCE_VERIFIED","GITHUB_OBSERVED","USER_REPORTED","SIMULATION_ONLY",
+      "PROPOSED","PENDING","NOT_FOUND_IN_SCOPE","UNKNOWN","HOLD"].includes(values.EVIDENCE_STATUS))
+    errors.push("Invalid EVIDENCE_STATUS");
+  if(!["CHECK_REQUIRED","ALLOWED_WITHIN_SCOPE","PERMISSION_PENDING","DENIED"].includes(values.PERMISSION_STATUS))
+    errors.push("Invalid PERMISSION_STATUS");
+  const ok=errors.length===0;
+  document.getElementById("status").textContent=ok?"STRUCTURE VALID — SIMULATION REVIEW ONLY":"HOLD — validation errors found";
+  document.getElementById("output").textContent=JSON.stringify({
+    status:ok?"VALID_FOR_SIMULATION_REVIEW":"HOLD",fields:values,errors,
+    network_transmission:false,credentials_accessed:false,execution_authorized:false
+  },null,2);
+});
+</script>
+</body>
+</html>
