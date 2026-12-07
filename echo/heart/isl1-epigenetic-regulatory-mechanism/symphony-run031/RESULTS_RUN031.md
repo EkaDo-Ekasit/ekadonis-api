@@ -52,3 +52,8 @@ The previous statement that RUN031's 41.7% was close to Gao et al.'s 42% must no
 RUN031 used the deposited series-level tables (14,165 ChIP and 26,429 ATAC) and found 5,904 unique ChIP peaks overlapping ATAC (41.6802%). The count differences are +83 ChIP, +197 ATAC and +44 overlapping ChIP peaks relative to Fig. 6c. The similar percentage is a numerical resemblance only. RUN031's 6,011 interval-pair count is not the same metric as the paper's 5,860 unique overlapping ChIP peaks.
 
 Exact replication requires the two individual ChIP replicates (GSM3597784, GSM3597785) and two individual ATAC replicates (GSM2176273, GSM2176274), per-replicate peak calling, ENCODE blacklist filtering and replicate intersections using the published parameters. This raw-read reprocessing remains HOLD until completed. No causal claim follows from overlap alone.
+
+
+## RUN033 continuation status — 2026-12-08
+
+The replicate-level raw-read reproduction has been staged in RUN033. At the latest GitHub Actions check, Run #1 (`47948043764`) had passed runner setup and was processing `chip_rep1`; the other replicates were queued. Run #8 (`47948336448`) was pending and had no artifact yet. See the RUN033 workflow and live status in the repository root README. RUN031's 41.68% deposited-series overlap remains a numerical resemblance, not an independent raw-read reproduction.
