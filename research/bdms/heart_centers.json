@@ -1,0 +1,73 @@
+{
+  "project": "NEBULA_N-001",
+  "module": "BDMS_HEART_NETWORK_OBSERVATORY",
+  "status": "INITIAL_PUBLIC_SOURCE_BASELINE",
+  "branch": "n001-bridge-live",
+  "policy": [
+    "ADD_MORE_NEVER_ERASE",
+    "VERIFY_BEFORE_INTEGRATION",
+    "USER_PROVIDED != VERIFIED",
+    "UNKNOWN_SOURCE = HOLD"
+  ],
+  "collection_scope": {
+    "allowed": [
+      "official facility-level heart center pages",
+      "publicly disclosed services and service hours",
+      "facility-level public directory coverage counts",
+      "official public contact channels",
+      "facility-level change snapshots"
+    ],
+    "excluded": [
+      "patient data",
+      "member-only booking availability",
+      "private staff schedules",
+      "personal contact details",
+      "cross-facility individual movement histories",
+      "inferred physical whereabouts"
+    ],
+    "realtime_claim": false,
+    "polling": "daily_public_page_review_only"
+  },
+  "facilities": [
+    {
+      "facility_id": "BDMS-BKK-HEART-001",
+      "facility_name": "Bangkok Heart Hospital",
+      "network_brand": "Bangkok Hospital",
+      "department": "Cardiac Center / Cardiology Clinic",
+      "services_publicly_described": [
+        "Cardiology Clinic",
+        "Arrhythmia and AF Clinic",
+        "Preventive Heart and Lipid Clinic",
+        "Cardiothoracic Surgery Center",
+        "Vascular and Interventional Radiology",
+        "Cardiac Rehabilitation Clinic"
+      ],
+      "public_directory": {
+        "exists": true,
+        "listed_professional_count_observed": 13,
+        "names_persisted": false,
+        "note": "Directory page exposes professional names and specialties; this registry stores facility-level coverage only and does not track individual movements."
+      },
+      "sources": [
+        {
+          "title": "Cardiology Clinic | Bangkok Heart Hospital",
+          "url": "https://www.bangkokhospital.com/en/bangkok-heart/center-clinic/bht-cardiac-center/cardiology-clinic/overview",
+          "source_published_at": null
+        },
+        {
+          "title": "Find a cardiologist to care for you - Cardiology Clinic",
+          "url": "https://www.bangkokhospital.com/en/bangkok-heart/doctor?centerSlug=cardiology-clinic",
+          "source_published_at": null
+        },
+        {
+          "title": "BDMS Network",
+          "url": "https://investor.bdms.co.th/en/general/bdms-network",
+          "source_published_at": "2026-08"
+        }
+      ],
+      "observed_at": "2026-12-07T18:52:31+07:00",
+      "verification_status": "PUBLIC_SOURCE_OBSERVED; individual work status not verified"
+    }
+  ],
+  "next_facility_selection": "Continue with the next official BDMS facility publishing a distinct heart center page; verify affiliation and scope before adding."
+}
