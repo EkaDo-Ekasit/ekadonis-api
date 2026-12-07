@@ -1,26 +1,35 @@
 # BDMS Research Data
 
-This folder stores only public professional directory and appointment-schedule observations.
+This archive is the facility-level public-source research layer for the BDMS Heart Network Observatory.
 
-## Files
-
-- source_registry.json — known official source entry points and connection/evidence states.
-- observations.csv — append-only dated snapshots. Add rows; do not overwrite previous observations.
-- change_log.csv — append-only differences between snapshots.
+## Files and rooms
+- `source_registry.json` — original source entry points for BDMS public research.
+- `heart_centers.json` — facility-level heart-center registry.
+- `heart_snapshots.jsonl` — append-only baseline and subsequent facility snapshots.
+- `heart_changes.jsonl` — append-only material facility-level changes.
+- `heart_snapshot.schema.json` — schema for new facility-level snapshots.
+- `../npc/rooms/bdms-heart-observatory-room.json` — room labels, responsibilities and connection boundaries.
+- `observations.csv` and `change_log.csv` — legacy physician-schedule research ledgers; do not confuse them with the facility-level heart observatory.
 
 ## Capture rules
+1. Use official BDMS or hospital pages and public corporate disclosures first.
+2. Record facility, department, exact source URL, observed_at, source_published_at only when explicitly shown, and verification state.
+3. Append a snapshot when a material facility-level public-page change is verified. Preserve all previous rows.
+4. A missing item on a page is NOT proof that a service or appointment was cancelled.
+5. Never infer physical staff presence, active shifts, or real-time individual availability from directory listings.
+6. Do not compile cross-facility individual movement/location histories, private schedules, patient data, personal contact details, or member-only appointment slots.
+7. Do not bypass authentication, CAPTCHAs, access controls, or rate limits.
+8. Use HOLD for ambiguous, inaccessible, private, or unverified information.
+9. Aggregate only facility-level indicators, such as public service categories, publicly stated hours, and directory coverage counts.
+10. Store timezone-aware ISO-8601 timestamps; display local time as Asia/Bangkok.
 
-1. One row per observed schedule slot and source snapshot.
-2. Record observed_at and recorded_at with explicit timezone offsets.
-3. Preserve the source's exact displayed schedule date/time and timezone.
-4. Leave unknown values blank; never fabricate a phone number, appointment time or source update timestamp.
-5. Use only official hospital switchboard / appointment channels, not personal staff numbers.
-6. A missing row in a later snapshot means NOT_FOUND_IN_SNAPSHOT, not confirmed cancellation.
-7. Store source URL and a stable observation identifier for every captured row.
-8. Keep previous rows permanently; append corrections and change events.
-9. Do not store patient data or private profile fields.
-10. Do not run crawlers or authenticated requests until access permission and source terms have been reviewed.
+## Current state
+- Initial facility baseline: Bangkok Heart Hospital, Cardiac Center / Cardiology Clinic.
+- Initial facility snapshot exists in heart_snapshots.jsonl.
+- The facility-level change ledger starts empty; this is not a claim that no changes exist.
+- A daily flexible public-source review task is active in ChatGPT, with an approximate 08:00 Asia/Bangkok target. It has not run yet. This is periodic review, not continuous or real-time monitoring.
+- No live BDMS API or authenticated EPMS integration is connected.
+- No individual physician schedule or member-only appointment slot has been collected in the facility-level observatory.
 
-## Initial state
-
-The repository currently contains source discovery metadata and empty ledgers. No individual doctor schedule has been captured or verified yet.
+## Governance
+`ADD_MORE_NEVER_ERASE` · `VERIFY_BEFORE_INTEGRATION` · `USER_PROVIDED != VERIFIED` · `UNKNOWN_SOURCE = HOLD` · `PUBLIC_INFORMATION_ONLY` · `NO_PATIENT_DATA` · `NO_VERSION`
