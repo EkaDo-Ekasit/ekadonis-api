@@ -73,3 +73,8 @@ This snapshot is historical for run 5. Later reruns must be recorded separately 
 - Day-7 EB GSE79699: 2,499 ISL1 and 12,135 JMJD3 mm9 BED intervals passed chromosome-bound checks; 24 interval overlaps were calculated.
 - Day-7 GSE79700 RNA sample mapping remains HOLD. No raw RNA-seq reprocessing was performed.
 - Wang et al. (2016) MYOCD/MEF2C enhancer evidence remains locus-specific ChIP-qPCR/re-ChIP/perturbation evidence; not genome-wide H3K27me3 peak calls or matched ATAC.
+
+
+## External source verification addendum
+
+See [EXTERNAL_SOURCE_AUDIT_RUN030.md](EXTERNAL_SOURCE_AUDIT_RUN030.md) for verified GEO sample metadata and the published Wang et al. (2016) evidence boundary. This confirms GSE79700/PRJNA316736 as the distinct Day-7 EB RNA-seq study, while GSE126400/GSE81815/GSE126401 are the separate Day-5 CPC ChIP/ATAC/RNA study series. GSE126400 coordinate convention and GSE79700 SRA run-to-condition mapping remain explicit HOLDs.
