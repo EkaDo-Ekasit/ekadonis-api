@@ -22,3 +22,7 @@ No gene is marked as causally controlled by a peak. Nearest-TSS association alon
 - ATAC overlap means interval overlap with a published accessibility peak, not chromatin remodeling causality.
 - Nearest-TSS + differential expression is a candidate association, not enhancer-to-gene assignment.
 - No raw SRA/FASTQ reprocessing or new peak calling has been performed by this published-coordinate import.
+
+
+## RUN028 Day-7 mESC cardiac EB evidence
+Wang et al. 2016 Day-7 evidence is separately archived under `day7-wang-2016-run028/`. GSE79699 ISL1/JMJD3 BED peaks: 2,499 and 12,135; 24 interval overlaps after mm9 bounds validation. GSE79700 RNA-seq SRA runs are registered but not yet quantified. No matched ATAC or genome-wide H3K27me3 ChIP-seq is available in this study. MYOCD/MEF2C enhancer ChIP-qPCR evidence is retained in a locus-level literature register and is not inferred from nearest TSS.
