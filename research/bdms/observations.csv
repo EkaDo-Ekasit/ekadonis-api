@@ -1,0 +1,1 @@
+observation_id,source_id,source_url,facility_id,facility_name,department_key,department_label,physician_public_id,physician_public_name,public_profile_url,clinic_name,schedule_date,weekday,start_time,end_time,timezone,official_contact_label,official_contact_value,source_published_at,observed_at,recorded_at,evidence_status,snapshot_status,notes
