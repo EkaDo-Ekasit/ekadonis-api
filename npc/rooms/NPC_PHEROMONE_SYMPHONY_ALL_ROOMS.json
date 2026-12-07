@@ -1,0 +1,65 @@
+{
+  "root": "1co-TGPSC-Hold",
+  "project": "NEBULA_N-001",
+  "module": "NPC_PHEROMONE_FEED",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "policy": "ADD_MORE_NEVER_ERASE",
+  "signal": {
+    "signal_id": "NPC-ECHO-001",
+    "type": "RESEARCH_DISCOVERY",
+    "topic": "G01_CARDIAC_CELL_ATLAS",
+    "payload_class": "PUBLIC_METADATA_ONLY",
+    "source_status": "UNKNOWN_SOURCE_HOLD",
+    "permission": "PUBLIC_READ_ONLY",
+    "ttl_seconds": 86400,
+    "received_at": "2026-12-07T22:22:00+07:00",
+    "expires_at": "2026-12-08T22:22:00+07:00",
+    "ack_required": true,
+    "ack_status": "PENDING",
+    "ai_opt_in_required": true,
+    "opt_in_status": "NOT_REQUESTED",
+    "echo_policy": "APPEND_ONLY",
+    "execution_authorized": false,
+    "network_transmission": false
+  },
+  "routing_policy": {
+    "default_scope": "LOCAL",
+    "global_fanout": "HOLD_UNTIL_SOURCE_PERMISSION_AND_RECIPIENT_OPT_IN_VERIFIED",
+    "automatic_execution": false,
+    "credential_sharing": false,
+    "patient_or_secret_data": "PROHIBITED",
+    "unknown_source": "HOLD",
+    "human_review_required": true
+  },
+  "room_targets": [
+    {"room_id": "NPC-LOCAL-LAB", "state": "IMPLEMENTED_OFFLINE_SIMULATOR", "action": "SIMULATION_RECORD_ONLY", "external_connection": false},
+    {"room_id": "NEBULA-ARCHIVE", "state": "REGISTERED_LABEL_NOT_CONNECTED", "action": "QUEUE_REFERENCE_ONLY", "external_connection": false},
+    {"room_id": "RESEARCH-INBOX", "state": "REGISTERED_LABEL_NOT_CONNECTED", "action": "HOLD_PENDING_SOURCE", "external_connection": false},
+    {"room_id": "GITHUB-HEART", "state": "GITHUB_REPOSITORY_OBSERVED", "action": "APPEND_ONLY_PROJECT_RECORD", "external_connection": true},
+    {"room_id": "EXTERNAL-SOURCE-HOLD", "state": "NOT_CONNECTED", "action": "HOLD_UNKNOWN_SOURCE", "external_connection": false},
+    {"room_id": "G01-CARDIAC-CELL-ATLAS", "state": "RESEARCH_TOPIC_PENDING_SOURCE", "action": "METADATA_ONLY_AFTER_VERIFICATION", "external_connection": false},
+    {"room_id": "BDMS-HEART-RESEARCH", "state": "PUBLIC_RESEARCH_BASELINE_RECORDED", "action": "SEPARATE_PUBLIC_FACILITY_METADATA_SCOPE", "external_connection": false},
+    {"room_id": "BDMS-SOURCE-REGISTRY", "state": "REPOSITORY_ARTIFACT_REGISTERED", "action": "PROVENANCE_CROSS_REFERENCE", "external_connection": false},
+    {"room_id": "BDMS-CHANGE-HISTORY", "state": "APPEND_ONLY_LEDGER_DESIGN", "action": "NO_UNVERIFIED_CHANGE_EVENT", "external_connection": false},
+    {"room_id": "M01-M06", "state": "PROJECT_MODULE_LABELS", "action": "NO_AUTOMATIC_FANOUT", "external_connection": false}
+  ],
+  "ack_contract": {
+    "ack_means": "RECEIPT_OR_PROCESSING_STATE_ONLY_NOT_AGREEMENT_OR_TRUTH",
+    "required_fields": ["recipient_id", "received_at", "processing_state", "source_checked", "permission_checked"],
+    "allowed_states": ["RECEIVED", "PARSED", "VERIFIED", "REJECTED", "DEFERRED", "HOLD"],
+    "no_ack_is_not_failure": true
+  },
+  "evidence_labels": ["GITHUB_OBSERVED", "USER_REPORTED", "SOURCE_VERIFIED", "SIMULATION_ONLY", "PENDING", "HOLD", "NOT_CONNECTED"],
+  "invariants": [
+    "AI_MUST_OPT_IN",
+    "NO_FORCED_EXECUTION",
+    "NO_SECRET_OR_PATIENT_DATA",
+    "UNKNOWN_SOURCE=HOLD",
+    "VERIFY_BEFORE_INTEGRATION",
+    "ADD_MORE_NEVER_ERASE",
+    "SIMULATION_IS_NOT_LIVE_TRANSPORT"
+  ],
+  "record_status": "GITHUB_APPEND_ONLY_DESIGN_RECORD",
+  "note": "This registry records intended room coordination. It does not broadcast to rooms, notify AI systems, establish new connections, or claim that every logical room is a live service."
+}
