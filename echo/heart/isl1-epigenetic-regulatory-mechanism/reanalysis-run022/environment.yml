@@ -10,13 +10,12 @@ dependencies:
   - sra-tools
   - fastp
   - bowtie2
+  - hisat2
   - samtools
   - bedtools
   - macs3
-  - salmon
   - r-base=4.3
   - bioconductor-deseq2
-  - bioconductor-tximport
   - bioconductor-rtracklayer
   - bioconductor-genomicranges
   - bioconductor-genomeinfodb
