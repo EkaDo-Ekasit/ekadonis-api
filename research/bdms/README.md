@@ -24,10 +24,10 @@ This archive is the facility-level public-source research layer for the BDMS Hea
 10. Store timezone-aware ISO-8601 timestamps; display local time as Asia/Bangkok.
 
 ## Current state
-- Initial facility baseline: Bangkok Heart Hospital, Cardiac Center / Cardiology Clinic.
+- Network-wide baseline: 11 facilities with official public heart/cardiology pages identified in this pass; additional named facility candidates remain NOT_QUERIED.
 - Initial facility snapshot exists in heart_snapshots.jsonl.
 - The facility-level change ledger starts empty; this is not a claim that no changes exist.
-- A daily flexible public-source review task is active in ChatGPT, with an approximate 08:00 Asia/Bangkok target. It has not run yet. This is periodic review, not continuous or real-time monitoring.
+- A daily flexible public-source review task is active in ChatGPT, with an approximate 08:00 Asia/Bangkok target. Its scope is all accessible BDMS facility heart pages in parallel. It has not run yet. This is periodic review, not continuous or real-time monitoring.
 - No live BDMS API or authenticated EPMS integration is connected.
 - No individual physician schedule or member-only appointment slot has been collected in the facility-level observatory.
 
