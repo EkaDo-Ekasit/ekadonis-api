@@ -76,3 +76,9 @@ See the governance charter for the complete action matrix and current observed s
 - [RUN030 time/data symphony](echo/heart/isl1-epigenetic-regulatory-mechanism/symphony-run030/TIME_DATA_SYMPHONY_RUN030.tzm) — portable lineage and evidence state.
 - [RUN030 pipeline](echo/heart/isl1-epigenetic-regulatory-mechanism/symphony-run030/pipeline_run030.py) and [GitHub Actions workflow](.github/workflows/isl1-symphony-run030.yml) — public GEO download provenance, mm9 BED coordinate checks, within-Day-7 ChIP interval overlap and artifact generation.
 - [RUN030 initial status](echo/heart/isl1-epigenetic-regulatory-mechanism/symphony-run030/STATUS_RUN030.txt) — execution and evidence holds; see Actions artifact for observed results.
+
+
+## ISL1 Gao 2019 reproducibility RUN032
+- Reconciliation and exact replicate reproduction gate: [RUN032 results](echo/heart/isl1-epigenetic-regulatory-mechanism/symphony-run032/RESULTS_RUN032.md)
+- Reproducibility workflow: [ISL1 Gao 2019 RUN032](.github/workflows/isl1-reproducibility-run032.yml)
+- Current status: published Fig. 6c benchmark reconciled; raw replicate reprocessing remains HOLD.
