@@ -78,7 +78,7 @@ def parse_table(txt,source):
  ci=col(["chr","chrom","chromosome"]); si=col(["start","chromstart"]); ei=col(["end","chromend"])
  if None in (ci,si,ei): return [],{"schema":"HEADER_FOUND_BUT_COORD_COLUMNS_MISSING_HOLD","header":fields,"preview":preview}
  scorei=col(["score","pileup","foldenrichment","foldenrich","logp","pvalue"])
- sumi=col(["summit","peak"]); dti=col(["distance_to_tss"]); rfi=col(["refseq"]); syi=col(["symbol","genesymbol"])
+ sumi=col(["summit","peak"]); dti=col(["distancetotss"]); rfi=col(["refseq"]); syi=col(["symbol","genesymbol"])
  rows=[]
  for line in candidates[header_i+1:]:
   a=splitline(line)
@@ -190,29 +190,6 @@ try:
  AUDIT.append({"dataset":"UCSC_mm9_refGene","status":"IMPORTED","sha256":gsha,"bytes":gsize,"transcripts":len(GENES),"url":"https://hgdownload.soe.ucsc.edu/goldenPath/mm9/database/refGene.txt.gz"})
 except Exception as e:
  AUDIT.append({"dataset":"UCSC_mm9_refGene","status":"HOLD","error":str(e)})
-# Infer GSE126400 coordinate convention empirically from its RefSeq and distance_to_TSS annotations.
-REFSEQ={re.sub(r"\.\d+$","",g["refseq"]):g for g in GENES}
-gse=[p for p in PEAKS if p["dataset"]=="GSE126400" and p.get("reported_tss_distance") is not None and p.get("refseq")]
-counts={"BED_0_BASED_HALF_OPEN":0,"HOMER_1_BASED_INCLUSIVE":0}; tested=0
-for p in gse:
- g=REFSEQ.get(re.sub(r"\.\d+$","",p["refseq"]))
- if not g: continue
- tested+=1; d=p["reported_tss_distance"]
- mids={"BED_0_BASED_HALF_OPEN":(p["raw_start"]+p["raw_end"])/2,"HOMER_1_BASED_INCLUSIVE":(p["raw_start"]-1+p["raw_end"])/2}
- for conv,mid in mids.items():
-  signed=(mid-g["tss"])*(1 if g["strand"]=="+" else -1)
-  if round(signed)==d: counts[conv]+=1
-rates={k:(v/tested if tested else 0) for k,v in counts.items()}
-best=max(rates,key=rates.get)
-chosen=best if tested>=500 and rates[best]>=0.80 and rates[best]-min(rates.values())>=0.05 else None
-if chosen:
- for p in PEAKS:
-  if p["dataset"]=="GSE126400":
-   if chosen=="HOMER_1_BASED_INCLUSIVE": p["start"]=p["raw_start"]-1; p["end"]=p["raw_end"]
-   else: p["start"]=p["raw_start"]; p["end"]=p["raw_end"]
-   p["coordinate_convention"]=chosen
-   p["summit"]=(p["start"]+p["end"])//2; p["summit_method"]="MIDPOINT_PROXY"
-AUDIT.append({"dataset":"GSE126400_coordinate_convention_crosscheck","tested_refseq_rows":tested,"matches":counts,"rates":rates,"selected_convention":chosen or "HOLD"})
 # Validate intervals, annotate ATAC overlap only within identical Day5 CPC/mm9 context.
 for p in PEAKS:
  size=CHRS.get(p["chrom"])
@@ -232,7 +209,7 @@ for p in gse:
  mids={"BED_0_BASED_HALF_OPEN":(p["raw_start"]+p["raw_end"])/2,"HOMER_1_BASED_INCLUSIVE":(p["raw_start"]-1+p["raw_end"])/2}
  for conv,mid in mids.items():
   signed=(mid-g["tss"])*(1 if g["strand"]=="+" else -1)
-  if abs(round(signed)-d)<=1: counts[conv]+=1
+  if round(signed)==d: counts[conv]+=1
 rates={k:(v/tested if tested else 0) for k,v in counts.items()}
 best=max(rates,key=rates.get)
 chosen=best if tested>=500 and rates[best]>=0.80 and rates[best]-min(rates.values())>=0.05 else None
