@@ -1,0 +1,59 @@
+{
+  "record_id": "SPECTER-PARLIAMENT-ECHO-2026-12-08",
+  "root": "1co-TGPSC-Hold",
+  "project": "NEBULA_N-001",
+  "module": "N001-THAI-PARLIAMENT-PH-001",
+  "event": "SPECTER-PARLIAMENT-001",
+  "snapshot_date": "2026-12-08",
+  "timezone": "Asia/Bangkok",
+  "mode": "RESEARCH_LOCAL_SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "policy": "ADD_MORE_NEVER_ERASE",
+  "event_class": "PUBLIC_PARLIAMENTARY_PROCEEDING",
+  "summary_status": "PRELIMINARY_SECONDARY_REPORT_SUMMARY",
+  "claims": [],
+  "reported_topics": [
+    "OPENING_DEBATE",
+    "POLITICAL_POWER_AND_APPOINTMENTS_ALLEGATIONS",
+    "SENATE_SELECTION",
+    "BUDGET_AND_ALLEGED_NETWORK_BENEFITS",
+    "PARLIAMENTARY_PROCEDURE_OBJECTIONS",
+    "GOVERNMENT_SIDE_LEGAL_RESPONSE",
+    "PARTY_SPOKESPERSON_RESPONSE"
+  ],
+  "evidence_status": "SECONDARY_SOURCE_PENDING_PRIMARY_CORROBORATION",
+  "verification_targets": [
+    "OFFICIAL_PARLIAMENT_AGENDA",
+    "OFFICIAL_VIDEO_OR_TRANSCRIPT",
+    "OFFICIAL_VOTING_RECORD",
+    "NAMED_SECONDARY_REPORTS_WITH_CANONICAL_URL_AND_RETRIEVAL_TIME"
+  ],
+  "routing": {
+    "local_nodes": [
+      "NEBULA_BRAIN",
+      "ERA_LOST_ARCHIVE",
+      "SCIENCE_LAB",
+      "GP_INTEGRITY",
+      "MINTRA_REGISTER",
+      "COSMIC_KNOWLEDGE"
+    ],
+    "local_simulation_only": true,
+    "global_fanout": "HOLD",
+    "external_notifications": "NOT_AUTHORIZED",
+    "live_monitoring": "NOT_PERFORMED",
+    "other_platform_writes": "NOT_PERFORMED"
+  },
+  "safeguards": {
+    "allegation_is_not_fact": true,
+    "response_is_not_proof": true,
+    "preserve_original_lineage": true,
+    "append_only_corrections": true,
+    "human_review_required": true,
+    "political_persuasion": false,
+    "microtargeting": false,
+    "automated_outreach": false,
+    "automatic_execution": false
+  },
+  "vote_result": "NOT_RECORDED",
+  "status": "APPENDED_RESEARCH_SNAPSHOT"
+}
