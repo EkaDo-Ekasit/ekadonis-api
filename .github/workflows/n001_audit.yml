@@ -27,6 +27,14 @@ jobs:
             --ledger reports/npc/npc-ledger-${GITHUB_RUN_NUMBER}.jsonl \
             --output reports/npc/npc-report-${GITHUB_RUN_NUMBER}.json
           python -c "import json; d=json.load(open('reports/npc/npc-report-${GITHUB_RUN_NUMBER}.json')); assert len(d['results']) == 3 and all(x['event'] == 'LOCAL_ACCEPTED' for x in d['results']); assert d['execution_authorized'] is False and d['network_transmission'] is False and d['credentials_accessed'] is False and d['source_records_mutated'] is False"
+      - name: Run NPC versionless engine simulation
+        run: |
+          mkdir -p reports/npc
+          python simulator/npc_versionless_engine.py \
+            --demo \
+            --ledger reports/npc/versionless-engine-${GITHUB_RUN_NUMBER}.jsonl \
+            --output reports/npc/versionless-engine-${GITHUB_RUN_NUMBER}.json
+          python -c "import json; d=json.load(open('reports/npc/versionless-engine-${GITHUB_RUN_NUMBER}.json')); assert d['policy'] == 'NO_VERSION'; assert all(x['status'] == 'ACCEPTED_LOCAL' for x in d['results']); assert d['execution_authorized'] is False and d['network_transmission'] is False and d['credentials_accessed'] is False and d['source_records_mutated'] is False"
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
