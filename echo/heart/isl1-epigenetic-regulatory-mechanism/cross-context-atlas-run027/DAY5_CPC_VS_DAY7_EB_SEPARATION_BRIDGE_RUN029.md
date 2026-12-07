@@ -99,3 +99,7 @@ Accept only an artifact that:
 
 RUN029 status at record creation: QUEUED_FOR_GITHUB_ACTIONS_VERIFICATION.
 No RUN029 result is claimed until the workflow and artifact are observed.
+
+
+## RUN030 additive follow-up
+RUN030 adds a reproducible public-source download and coordinate audit while preserving the context separation above. Day-5 CPC ChIP/ATAC/RNA and Day-7 mESC-derived cardiac EB ChIP/RNA remain separate evidence tracks. GSE126400 coordinate ambiguity and GSE79700 RNA sample mapping remain HOLD until resolved. No cross-context peak overlap is treated as matched-sample evidence. See ../../symphony-run030/README_RUN030.md.
