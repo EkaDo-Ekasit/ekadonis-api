@@ -68,3 +68,11 @@ See the governance charter for the complete action matrix and current observed s
 - [Clinic demand synthetic fixture](research/bdms/clinic_demand_synthetic_fixture.jsonl) — test data only, not actual patient or clinic volumes.
 - [Satellite layer catalogue](research/bdms/satellite_layer_catalog.json) — documented GISTDA disaster data and NASA EOSDIS/HLS entry points.
 - [BDMS network data audit](research/bdms/BDMS_NETWORK_DATA_AUDIT_2026-12-07.md) — internal/external evidence, unresolved count discrepancies and missing-data ledger.
+
+## ISL1 temporal-context symphony — RUN030
+
+- [RUN030 research and assay-context rules](echo/heart/isl1-epigenetic-regulatory-mechanism/symphony-run030/README_RUN030.md) — Day-5 CPC and Day-7 mESC cardiac EB separation, Wang 2016 evidence limits and coordinate rules.
+- [RUN030 dataset context manifest](echo/heart/isl1-epigenetic-regulatory-mechanism/symphony-run030/DATASET_CONTEXT_MANIFEST_RUN030.tsv) — assay, stage, build and join constraints.
+- [RUN030 time/data symphony](echo/heart/isl1-epigenetic-regulatory-mechanism/symphony-run030/TIME_DATA_SYMPHONY_RUN030.tzm) — portable lineage and evidence state.
+- [RUN030 pipeline](echo/heart/isl1-epigenetic-regulatory-mechanism/symphony-run030/pipeline_run030.py) and [GitHub Actions workflow](.github/workflows/isl1-symphony-run030.yml) — public GEO download provenance, mm9 BED coordinate checks, within-Day-7 ChIP interval overlap and artifact generation.
+- [RUN030 initial status](echo/heart/isl1-epigenetic-regulatory-mechanism/symphony-run030/STATUS_RUN030.txt) — execution and evidence holds; see Actions artifact for observed results.
