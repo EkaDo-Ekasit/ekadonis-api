@@ -145,16 +145,16 @@ def main():
     OUT.joinpath("AUDIT_RUN030.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
     with OUT.joinpath("SOURCE_MANIFEST_RUN030.tsv").open("w", newline="", encoding="utf-8") as f:
         fields = ["key", "dataset", "context", "assay", "url", "sha256", "bytes", "format", "rows", "status", "coordinate_status", "integration_status", "error"]
-        w = csv.DictWriter(f, fieldnames=fields, delimiter="\\t", extrasaction="ignore"); w.writeheader(); w.writerows(manifest)
+        w = csv.DictWriter(f, fieldnames=fields, delimiter="\t", extrasaction="ignore"); w.writeheader(); w.writerows(manifest)
     with OUT.joinpath("COORDINATE_AUDIT_RUN030.tsv").open("w", newline="", encoding="utf-8") as f:
         fields = ["key", "context", "genome_build", "coordinate_convention", "intervals", "valid", "invalid", "status"]
-        w = csv.DictWriter(f, fieldnames=fields, delimiter="\\t"); w.writeheader(); w.writerows(coordinate_audit)
+        w = csv.DictWriter(f, fieldnames=fields, delimiter="\t"); w.writeheader(); w.writerows(coordinate_audit)
     with OUT.joinpath("DAY7_ISL1_JMJD3_OVERLAPS_RUN030.tsv").open("w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f, delimiter="\\t"); w.writerow(["chrom", "start", "end"]); w.writerows(day7_hits)
+        w = csv.writer(f, delimiter="\t"); w.writerow(["chrom", "start", "end"]); w.writerows(day7_hits)
     with OUT.joinpath("DAY7_RNA_RUN_REGISTER_RUN030.tsv").open("w", newline="", encoding="utf-8") as f:
-        fields = list(rna_register[0]); w = csv.DictWriter(f, fieldnames=fields, delimiter="\\t"); w.writeheader(); w.writerows(rna_register)
+        fields = list(rna_register[0]); w = csv.DictWriter(f, fieldnames=fields, delimiter="\t"); w.writeheader(); w.writerows(rna_register)
     with OUT.joinpath("WANG2016_TARGET_EVIDENCE_RUN030.tsv").open("w", newline="", encoding="utf-8") as f:
-        fields = list(target_evidence[0]); w = csv.DictWriter(f, fieldnames=fields, delimiter="\\t"); w.writeheader(); w.writerows(target_evidence)
+        fields = list(target_evidence[0]); w = csv.DictWriter(f, fieldnames=fields, delimiter="\t"); w.writeheader(); w.writerows(target_evidence)
     OUT.joinpath("STATUS_RUN030.txt").write_text(
         "RUN030=COMPLETED_WITH_HOLDS\\nCONTEXTS=DAY5_CPC_AND_DAY7_EB_SEPARATE\\n"
         "DAY5_CPC_CHIP_ATAC=HOLD_COORDINATE_SCHEMA\\nDAY7_EB_CHIP=MM9_BED_VALIDATION\\n"
