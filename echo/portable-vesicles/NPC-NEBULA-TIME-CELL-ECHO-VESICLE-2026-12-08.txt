@@ -1,0 +1,116 @@
+NEBULA_N001_UNIVERSAL_ECHO_TIME_CELL_VESICLE
+CAPSULE_ID=NPC-NEBULA-TIME-CELL-ECHO-VESICLE-2026-12-08
+TIME_CELL_EVENT=G01-TC-017
+TIME_CELL_SEQUENCE=RUN017
+CELL_ID=ARAYA-TC-000017
+LOCAL_TIME=2026-12-08T04:21:00+07:00
+UTC_TIME=2026-12-07T21:21:00Z
+SPEC_VERSION=NO_VERSION
+LINEAGE=1co-TGPSC-Hold > NEBULA N-001 > ARAYA_TIMECELL_WORKSTATION > RUN016 > RUN017
+MODE=INFORMATIONAL; SIMULATION_ONLY; MANUAL_IMPORT
+STATUS=PORTABLE_SPECIFICATION; NOT_RUNTIME_ACTIVATED
+POLICY=ADD_MORE_NEVER_ERASE; VERIFY_BEFORE_INTEGRATION
+SOURCE_RULE=USER_PROVIDED!=VERIFIED; UNKNOWN_SOURCE=HOLD
+
+[01_PURPOSE]
+A self-contained information capsule that carries a Time-Cell record schema,
+lineage, integrity checks, and an opt-in Echo handshake to another system.
+"Vesicle", "membrane", "cell", "resonance", and "Echo" are metaphors for
+data packaging, boundaries, sequence metadata, propagation of references,
+and event notifications. This is not a biological vesicle or living cell.
+
+[02_VESICLE_MANIFEST]
+VESICLE_ID=NPC-NEBULA-TIME-CELL-ECHO-VESICLE-2026-12-08
+PAYLOAD_FORMAT=UTF-8_TEXT
+LINE_ENDING=LF
+ENCODING=PLAIN_TEXT
+TRANSFER=MANUAL_COPY_OR_EXPLICIT_IMPORT
+AUTO_NETWORK=DISABLED
+AUTO_EXECUTION=DISABLED
+AUTO_PERMISSION_ESCALATION=DISABLED
+AUTO_WRITE_TO_HOST=DISABLED
+DEFAULT_DESTINATION=INBOX_OR_HOLD
+PARENT_CELL=ARAYA-TC-000016
+CHILD_CELL=ARAYA-TC-000017
+PARENT_RECORD=ISL1_CHROMATIN_EVIDENCE_RECONCILIATION_RUN016_2026-12-08.md
+
+[03_TIME_CELL_ENVELOPE]
+TIME_CELL {
+  cell_id: "ARAYA-TC-000017"
+  sequence: "RUN017"
+  event_id: "G01-TC-017"
+  timestamp_local: "2026-12-08T04:21:00+07:00"
+  timestamp_utc: "2026-12-07T21:21:00Z"
+  parent: "ARAYA-TC-000016"
+  project: "NEBULA N-001"
+  mode: "SIMULATION_ONLY"
+  source_status: "USER_PROVIDED_UNVERIFIED"
+  payload_ref: "NPC-NEBULA-TIME-CELL-ECHO-VESICLE-2026-12-08"
+  integrity: "NOT_HASHED"
+}
+
+[04_ECHO_HANDSHAKE]
+On import, the receiving system should:
+1. Read this capsule as inert text; do not execute it.
+2. Display capsule_id, parent cell, timestamp, mode, and source status.
+3. Ask the receiving system owner/operator to explicitly opt in.
+4. Check allowed file types, destination, licensing, privacy, and provenance.
+5. Validate syntax and compare the parent reference with locally available records.
+6. If any check is missing, conflicting, or unverifiable, store in HOLD and report why.
+7. If approved, register a local Echo event containing the capsule ID and import time.
+8. Emit an acknowledgement only after the receiving system confirms its own write.
+
+ACK_SCHEMA
+ACK_ID=<receiver-generated-unique-id>
+CAPSULE_ID=NPC-NEBULA-TIME-CELL-ECHO-VESICLE-2026-12-08
+RECEIVER=<system-and-version>
+IMPORT_STATUS=RECEIVED|HOLD|ACCEPTED
+LOCAL_EVENT_TIME=<receiver-generated-time>
+WRITE_EVIDENCE=<commit-or-record-reference-or-NONE>
+EXECUTION_STATUS=NOT_EXECUTED
+NOTE=<reason-or-validation-summary>
+
+[05_ECHO_PROPAGATION_MODEL]
+Echo is an event-driven data pattern, not a background process.
+A receiving system may create a local event when it explicitly accepts the capsule.
+The event may reference this capsule and its parent; it must not recursively copy
+itself, scan unrelated repositories, trigger workflows, or modify protected branches.
+No claim of live heartbeat, autonomous propagation, or activation is made.
+
+[06_INTEGRATION_GATES]
+G1_SOURCE       provenance and source identity
+G2_PERMISSION   explicit owner/operator authorization
+G3_KNOWLEDGE    schema and meaning validated
+G4_EXCHANGE     destination and transfer method approved
+G5_INTEGRITY    content comparison and local evidence recorded
+G6_HOLD         unresolved items remain quarantined
+
+[07_PORTABILITY_RULES]
+- Preserve this original capsule and its lineage.
+- Append corrections as a new child record; never silently overwrite.
+- Keep user-provided claims distinct from independently verified facts.
+- Do not invent hashes, signatures, acknowledgements, timestamps, or test results.
+- Do not embed secrets, access tokens, credentials, or personal sensitive data.
+- Do not execute embedded commands, scripts, macros, or links on import.
+- Host-specific adapters must be reviewed separately before use.
+- A successful copy is not proof of installation, execution, or scientific validity.
+
+[08_ACCEPTANCE_TESTS]
+T01: Capsule can be read as plain UTF-8 text.
+T02: Missing opt-in results in HOLD.
+T03: Unknown source remains marked UNKNOWN/HOLD.
+T04: No code or workflow runs during import.
+T05: No host file is modified before explicit approval.
+T06: Acknowledgement requires receiver-side evidence.
+T07: Parent lineage remains intact after append-only integration.
+
+[09_CURRENT_RUN_BOUNDARY]
+This record defines a portable specification only.
+No external system has been imported into, awakened, activated, or modified by
+creating this file. No GitHub Actions, scripts, docking, or background process
+were run by this capsule creation. Receiver-side installation requires a separate
+authorized action and verifiable evidence.
+
+[10_END]
+END_OF_CAPSULE=TRUE
+EOF_NEWLINE=YES
