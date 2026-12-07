@@ -619,3 +619,40 @@ No workflow permission was expanded.
 No live AI agent network was connected.
 No external side effect or physical device action was performed.
 No hash is claimed in this document.
+
+
+## 18. Additive implementation update — 2026-12-07
+
+This section is appended after the original research record; prior content is retained.
+
+### 18.1 Files added on n001-bridge-live
+- npc/schema/npc-envelope-0.1.schema.json — JSON Schema Draft 2020-12 envelope contract; schema identifier is not a project version.
+- simulator/npc_pheromone_simulator.py — standard-library-only offline simulator; accepts synthetic fixture events, validates required fields and policy states, deduplicates signal/delivery IDs, applies TTL and hop limits, holds global requests for review, and appends JSONL event records.
+- tests/test_npc_pheromone_simulator.py — unit tests for local acceptance, duplicate signal/delivery, evidence HOLD, permission HOLD, global HOLD, expiry, hop limit, invalid action mode, source/evidence handling, and append-only ledger behavior.
+
+### 18.2 Existing CI integration
+The existing .github/workflows/n001_audit.yml already runs "python -m unittest discover -s tests -v". The new test file is therefore included by the existing test discovery convention. No workflow file or permission scope was changed for this update. A push-triggered hosted workflow run must be inspected before declaring the tests passed.
+
+### 18.3 Safety properties of this implementation
+- Offline only: no network requests, GitHub API calls, webhook receiver, or agent-to-agent transport.
+- No credentials: the simulator neither reads nor stores tokens or secrets.
+- No execution: every accepted event is recorded with execution_authorized=false; signal payloads are never interpreted as commands.
+- Local-first: GLOBAL_REQUEST is held for review; it is not broadcast.
+- Append-only: the JSONL ledger receives new event lines; prior lines are not rewritten or deleted.
+- Duplicate handling: signal_id and delivery_id are checked before a second accepted event is appended.
+- Expiry and hop limits affect routing status, not historical retention.
+
+### 18.4 Validation status
+- Files were created on n001-bridge-live and the README index was updated.
+- Unit test execution and hosted CI result: PENDING until a matching GitHub Actions run is observed.
+- JSON Schema validator execution: NOT RUN in this update.
+- Live transport, webhook, GitHub App, token, global routing and autonomous operation: NOT IMPLEMENTED / HOLD.
+
+### 18.5 Known implementation limitations
+- The Python simulator performs dependency-free validation of core fields; it is not a complete JSON Schema validator.
+- SUPERSESSION and RETRACTION are currently represented in the schema vocabulary and lineage fields, but downstream state propagation/recipient notification is not implemented yet.
+- The local simulator is a test harness, not a durable multi-process queue or authenticated service.
+- source_refs may be empty for synthetic simulation fixtures; production policy should require source evidence according to signal type.
+
+### 18.6 Change record
+This update adds implementation files and this status section only. It does not alter main, grant credentials, add secrets, broaden workflow permissions, connect agents, or authorize external side effects.
