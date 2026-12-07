@@ -12,7 +12,6 @@ SOURCES=[
  {"id":"GSE126400","context":"Day5_mouse_CPC","build":"mm9","kind":"CHIP","file":"GSE126400_Day5_CPC_Isl1_peaks.txt.gz","url":"https://ftp.ncbi.nlm.nih.gov/geo/series/GSE126nnn/GSE126400/suppl/GSE126400_Day5_CPC_Isl1_peaks.txt.gz","format":"table","convention":"UNKNOWN"},
  {"id":"GSE79699","context":"Day7_mESC_cardiac_EB","build":"mm9","kind":"CHIP","file":"GSM2101276_isl-7d_peaks.tss.bed.gz","url":"https://ftp.ncbi.nlm.nih.gov/geo/series/GSE79nnn/GSE79699/suppl/GSM2101276_isl-7d_peaks.tss.bed.gz","format":"bed","convention":"BED_0_BASED_HALF_OPEN"},
  {"id":"GSE79699","context":"Day7_mESC_cardiac_EB","build":"mm9","kind":"CHIP","file":"GSM2101276_isl1-7d_peaks.xls.gz","url":"https://ftp.ncbi.nlm.nih.gov/geo/series/GSE79nnn/GSE79699/suppl/GSM2101276_isl1-7d_peaks.xls.gz","format":"macs_xls","convention":"MACS_XLS_1_BASED_INCLUSIVE"},
- {"id":"GSE126401","context":"Day5_mouse_CPC","build":"mm9","kind":"RNA_DE","file":"GSE126401_Day5_CPC_Isl1_quanty_transcripts_diff_expr.txt.gz","url":"https://ftp.ncbi.nlm.nih.gov/geo/series/GSE126nnn/GSE126401/suppl/GSE126401_Day5_CPC_Isl1_quanty_transcripts_diff_expr.txt.gz","format":"rna_table","convention":"NOT_APPLICABLE"},
 ]
 def fetch(url,name):
  p=RAW/name
@@ -135,6 +134,7 @@ def parse_rna(txt):
   rows.append({"gene":g,"log2FC":val(lfi),"padj":val(pi),"pvalue":val(pvi)})
  return rows,{"schema":"RNA_DE_table","header":h,"gene_column":h[gi],"log2FC_column":h[lfi] if lfi is not None else None,"padj_column":h[pi] if pi is not None else None,"rows_parsed":len(rows)}
 def download_atac_tar():
+ rna_text=None
  url="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE80nnn/GSE80383/suppl/GSE80383_RAW.tar"
  p,sha,size=fetch(url,"GSE80383_RAW.tar")
  bed=None; member=None
@@ -146,11 +146,19 @@ def download_atac_tar():
   if candidates:
    member=candidates[0]; f=tf.extractfile(member)
    if f: bed=f.read().decode("utf-8",errors="replace")
+  rna_candidates=[n for n in names if "Day5_CPC_Isl1_quanty_transcripts_diff_expr.txt" in n]
+  if rna_candidates:
+   rf=tf.extractfile(rna_candidates[0])
+   if rf: rna_text=rf.read().decode("utf-8",errors="replace")
  if bed is None: raise ValueError("Day5 CPC ATAC peak BED member not found in GSE80383_RAW.tar")
  out=RAW/"GSE81815_Day5_CPC_ATAC_peaks.bed";out.write_text(bed)
  src={"id":"GSE81815","context":"Day5_mouse_CPC","build":"mm9","kind":"ATAC","format":"bed"}
  rows,meta=parse_bed(bed,src)
- return rows,{"archive":url,"archive_sha256":sha,"archive_bytes":size,"member":member,"rows":len(rows),"schema":meta}
+ rna_rows=[]; rna_meta={"schema":"RNA_MEMBER_NOT_FOUND_HOLD"}
+ if rna_text is not None:
+  rp=RAW/"Day5_CPC_Isl1_quanty_transcripts_diff_expr.txt";rp.write_text(rna_text)
+  rna_rows,rna_meta=parse_rna(rna_text)
+ return rows,{"archive":url,"archive_sha256":sha,"archive_bytes":size,"member":member,"rows":len(rows),"schema":meta},rna_rows,{"member":rna_candidates[0] if rna_candidates else None,"sha256":hashlib.sha256(rna_text.encode()).hexdigest() if rna_text is not None else None,"rows":len(rna_rows),"schema":rna_meta}
 # Import published ChIP and RNA sources independently; preserve diagnostics on failure.
 for s in SOURCES:
  try:
@@ -168,12 +176,16 @@ for s in SOURCES:
   STATUS.append(s["id"]+":HOLD:"+str(e))
 # ATAC matched Day5 CPC, from the GSE81815 series raw archive of processed tracks.
 try:
- ATAC,ameta=download_atac_tar()
+ ATAC,ameta,RNA,rmeta=download_atac_tar()
  AUDIT.append({"dataset":"GSE81815","context":"Day5_mouse_CPC","build":"mm9","kind":"ATAC","status":"IMPORTED","meta":ameta})
  STATUS.append("GSE81815:IMPORTED")
+ AUDIT.append({"dataset":"GSE126401","context":"Day5_mouse_CPC","build":"mm9","kind":"RNA_DE","status":"IMPORTED" if RNA else "SCHEMA_OR_MEMBER_HOLD","meta":rmeta})
+ STATUS.append("GSE126401:"+( "IMPORTED" if RNA else "HOLD"))
 except Exception as e:
  AUDIT.append({"dataset":"GSE81815","status":"DOWNLOAD_OR_PARSE_HOLD","error":str(e)})
+ AUDIT.append({"dataset":"GSE126401","status":"HOLD","error":"Shared GSE80383 archive unavailable"})
  STATUS.append("GSE81815:HOLD:"+str(e))
+ STATUS.append("GSE126401:HOLD")
 # Chromosome bounds for mm9 coordinate validation.
 try:
  cp,csha,csize=fetch("https://hgdownload.soe.ucsc.edu/goldenPath/mm9/bigZips/mm9.chrom.sizes","mm9.chrom.sizes")
