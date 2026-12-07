@@ -1,0 +1,108 @@
+{
+  "root": "1co-TGPSC-Hold",
+  "project": "NEBULA N-001",
+  "owner": "EKASIT DEEJUNDA",
+  "architect_role": "MINTRA",
+  "version": "NO_VERSION",
+  "mode": "SIMULATION / RESEARCH / HUMAN-APPROVED OPERATIONS",
+  "policy": [
+    "ADD MORE, NEVER ERASE",
+    "VERIFY BEFORE INTEGRATION"
+  ],
+  "platforms": {
+    "github": {
+      "role": "canonical_source_code_audit_export",
+      "repository": "EkaDo-Ekasit/ekadonis-api",
+      "default_branch": "main",
+      "working_branch": "n001-bridge-live",
+      "permissions_reported": [
+        "admin",
+        "maintain",
+        "pull",
+        "push"
+      ],
+      "write_policy": "working branch only; no main writes by default"
+    },
+    "outlook_email": {
+      "role": "authorized_correspondence_discovery",
+      "capabilities": [
+        "mail_search"
+      ],
+      "data_policy": "minimum necessary; user-authorized mailbox scope"
+    },
+    "spotify": {
+      "role": "audio_podcast_discovery_and_authorized_library_context",
+      "capabilities": [
+        "search",
+        "collection_inspection",
+        "playlist_workflows"
+      ],
+      "data_policy": "preserve provider provenance"
+    },
+    "binance": {
+      "role": "market_research",
+      "capabilities": [
+        "read_only_market_data"
+      ],
+      "execution_policy": "no trading or account actions"
+    },
+    "openai_platform": {
+      "role": "AI_API_platform_integration",
+      "capabilities": [
+        "platform_connector",
+        "secure_api_key_setup_flow"
+      ],
+      "secret_policy": "never store keys or secrets in repository"
+    },
+    "supabase": {
+      "role": "structured_research_storage",
+      "capabilities": [
+        "project_listing",
+        "project_details",
+        "documentation",
+        "database_tools"
+      ],
+      "observed_projects": [],
+      "status": "NOT_CONFIGURED"
+    }
+  },
+  "pipeline": [
+    "DISCOVER",
+    "PERMISSION",
+    "CAPTURE",
+    "PRESERVE",
+    "NORMALIZE",
+    "VALIDATE",
+    "ANALYZE",
+    "EXPORT",
+    "AUDIT"
+  ],
+  "states": [
+    "DISCOVERED",
+    "PERMISSION_VERIFIED",
+    "CAPTURED",
+    "PRESERVED",
+    "VALIDATED",
+    "ANALYZED",
+    "EXPORT_READY",
+    "EXPORTED",
+    "HOLD",
+    "FAILED",
+    "NOT_CONNECTED",
+    "NOT_CONFIGURED"
+  ],
+  "rules": [
+    "USER-PROVIDED != VERIFIED",
+    "UNKNOWN SOURCE = HOLD",
+    "ADD MORE, NEVER ERASE",
+    "VERIFY BEFORE INTEGRATION",
+    "NO CREDENTIALS IN REPOSITORY",
+    "NO CLAIM OF AUTOMATIC SYNC WITHOUT EVIDENCE"
+  ],
+  "inspected": {
+    "repository": "EkaDo-Ekasit/ekadonis-api",
+    "branch": "n001-bridge-live",
+    "workflow": ".github/workflows/n001_audit.yml",
+    "supabase_project_count": 0
+  }
+}
