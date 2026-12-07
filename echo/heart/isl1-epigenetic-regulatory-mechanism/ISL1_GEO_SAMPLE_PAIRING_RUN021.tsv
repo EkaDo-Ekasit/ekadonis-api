@@ -1,0 +1,11 @@
+layer	GEO_series	sample_accessions	condition	stage_model	replicates	assay	build_or_scope	pairing_status	caveat
+ChIP_embryo	GSE126398	GSM3597759;GSM3597760	Isl1_IP;Input	E8.25-E9.0 anterior embryo	1 IP + 1 input	ChIP-seq	Mus musculus	CONTEXTUAL_OCCUPANCY_MAP	Limited biological replication
+ChIP_CPC	GSE126400	GSM3597783;GSM3597784;GSM3597785	Input;Isl1_IP	Day5 ESC-derived CPC	2 IP + 1 input	ChIP-seq	Mus musculus	SEPARATE_MODEL_LAYER	Not embryo specimen matched
+ATAC_embryo	GSE110436	GSM2991263;GSM2991264;GSM2991265	WT	E8.75 6-somite pharyngeal mesoderm + hearts	n=3	ATAC-seq	mm9	CROSS_STUDY_COMPARABLE	Different specimen set from RNA
+ATAC_embryo	GSE110436	GSM2991266;GSM2991267;GSM2991268	Isl1_KO	E8.75 6-somite pharyngeal mesoderm + hearts	n=3	ATAC-seq	mm9	CROSS_STUDY_COMPARABLE	Different specimen set from RNA
+ATAC_embryo	GSE110436	GSM2991260;GSM2991261;GSM2991262	Brg1_conditional_KO	E8.75 6-somite pharyngeal mesoderm + hearts	n=3	ATAC-seq	mm9	MECHANISM_CONTROL	Not a direct ISL1 perturbation
+RNA_embryo	GSE126406	GSM3597838;GSM3597839;GSM3597840;GSM3597841	WT	E8.75 embryo	n=4	RNA-seq	Mus musculus	CROSS_STUDY_COMPARABLE	Not same specimens as ATAC
+RNA_embryo	GSE126406	GSM3597834;GSM3597835;GSM3597836;GSM3597837	Isl1_KO	E8.75 embryo	n=4	RNA-seq	Mus musculus	CROSS_STUDY_COMPARABLE	Not same specimens as ATAC
+ATAC_CPC	GSE81815	GSM2176273;GSM2176274	Day5_CPC_ATAC	Day5 ESC-derived CPC	n=2	ATAC-seq	Processed control track label	HOLD_METADATA_REVIEW	Series design mentions control and knockdown but visible sample list/track label does not resolve KD samples
+RNA_CPC	GSE126401	GSM3597786;GSM3597787	Control	Day5 ESC-derived CPC	n=2	RNA-seq	Mus musculus	SEPARATE_MODEL_LAYER	Do not treat as paired ATAC samples
+RNA_CPC	GSE126401	GSM3597788;GSM3597789	Isl1_KD	Day5 ESC-derived CPC	n=2	RNA-seq	Mus musculus	SEPARATE_MODEL_LAYER	Do not treat as paired ATAC samples
