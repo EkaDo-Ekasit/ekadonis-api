@@ -1,0 +1,51 @@
+NEBULA N-001 | ISL1 GEO INTEGRATION | RUN021
+TIME_CELL_EVENT=G01-TC-021
+CELL_ID=ARAYA-TC-000021
+PARENT_CELL=ARAYA-TC-000020
+SPEC_VERSION=NO_VERSION
+DATE=2026-12-08
+BRANCH=n001-bridge-live
+STATUS=DATASET_MAP_RECONCILED;PUBLISHED_RESULTS_SYNTHESIZED;TEMPORAL_LIMIT_IDENTIFIED
+
+BEST EMBRYO COMPARISON:
+GSE110436 ATAC E8.75:
+WT GSM2991263-1265 n=3
+Isl1-KO GSM2991266-1268 n=3
+Brg1 conditional KO GSM2991260-1262 n=3
+mm9
+
+GSE126406 RNA E8.75:
+WT GSM3597838-7841 n=4
+Isl1-KO GSM3597834-7837 n=4
+
+ISL1 OCCUPANCY:
+GSE126398 E8.25-E9.0 embryo Isl1 IP + input.
+GSE126400 Day5 CPC Isl1 ChIP, two IP replicates.
+
+CPC DATA CAVEAT:
+GSE81815 visible sample list two Day5 ATAC samples; processed track labelled control.
+Series design mentions control and knockdown; KD sample identity unresolved.
+Do not use as confirmed KD ATAC contrast until metadata is resolved.
+GSE126401 Day5 CPC RNA control n=2, Isl1-KD n=2; separate sample set.
+
+PUBLISHED FINDINGS:
+Cordero 2019 reports significant accessibility reduction at Isl1-associated ATAC peaks after Isl1 or Brg1 loss; ATAC-only sites not similarly affected. E8.75 RNA-seq reports 569 DEGs in Isl1-KO embryos under the paper criteria.
+Jia 2018 reports accessibility-expression association across CPC lineage states; 126 elements more accessible after Isl1 inactivation and 636 elements more accessible in Isl1+/CD31+ EC-trajectory CPCs. Promoter accessibility and nearby gene expression correlated (p<0.001).
+
+TEMPORAL QUESTION:
+Current public datasets are cross-sectional and from separate sample sets. They support association and mechanistic plausibility, but DO NOT establish that accessibility changes precede gene-expression changes.
+
+NEXT TEST:
+Acute inducible ISL1 depletion; collect matched ATAC and nascent RNA at 0,2,6,12,24h; replicate-aware onset comparison; include rescue and BRG1 controls.
+
+EXECUTION:
+No raw GEO data downloaded or computationally reanalysed in RUN021.
+No alignment, peak calling, differential accessibility or differential expression recomputation.
+No enhancer-gene inference or GitHub Actions execution.
+Static dataset audit and published-result synthesis only.
+
+GOVERNANCE:
+ADD_MORE_NEVER_ERASE
+VERIFY_BEFORE_INTEGRATION
+USER_PROVIDED != VERIFIED
+UNKNOWN_SOURCE = HOLD
