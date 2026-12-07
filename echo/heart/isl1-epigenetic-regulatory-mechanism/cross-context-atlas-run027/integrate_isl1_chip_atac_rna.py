@@ -165,8 +165,8 @@ if "GSE126400_peaks" in downloaded:
  raw=read_gz(downloaded["GSE126400_peaks"]).decode("utf-8",errors="replace")
  first=[x for x in raw.splitlines() if x.strip()][:8]
  parsed=parse_annotated_peak_table("GSE126400_Day5_CPC_Isl1_peaks.txt.gz",raw,"GSE126400","Day5_mouse_CPC")
-  chip_annotated.extend(parsed)
-  coordinate_audit.append({"source":"GSE126400 Day5 CPC peaks TXT","rows":len(parsed),"build":"mm9","convention":"UNVERIFIED_ANNOTATED_TABLE","status":"PARSED_HOLD_COORDINATE_CONVENTION","header_preview":" | ".join(first)[:1000]})
+ chip_annotated.extend(parsed)
+ coordinate_audit.append({"source":"GSE126400 Day5 CPC peaks TXT","rows":len(parsed),"build":"mm9","convention":"UNVERIFIED_ANNOTATED_TABLE","status":"PARSED_HOLD_COORDINATE_CONVENTION","header_preview":" | ".join(first)[:1000]})
 # Parse the embryo ChIP peak table from the published GEO archive; one IP only.
 for archive,name,txt in members:
  low=name.lower()
