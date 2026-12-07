@@ -1,0 +1,1 @@
+RUN031 refinement 2: use BioProject PRJNA316736 for Day-7 RNA SRA runinfo (not ChIP study SRP072523) and parse GSE126401 transcript table independently from coordinate tables.
