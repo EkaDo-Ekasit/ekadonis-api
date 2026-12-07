@@ -1,0 +1,50 @@
+name: Time-Cell Echo Vesicle
+
+on:
+  push:
+    branches: [n001-bridge-live]
+    paths:
+      - "vesicle/time-cell-echo/**"
+      - ".github/workflows/time-cell-echo-vesicle.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: time-cell-echo-vesicle
+  cancel-in-progress: false
+
+jobs:
+  test-and-package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout authorized branch
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run offline integrity tests
+        run: python -m unittest discover -s vesicle/time-cell-echo/tests -v
+      - name: Build portable capsule archive
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from zipfile import ZIP_DEFLATED, ZipFile
+          root = Path("vesicle/time-cell-echo")
+          output = Path("time-cell-echo-vesicle.zip")
+          with ZipFile(output, "w", ZIP_DEFLATED) as archive:
+              for path in sorted(root.rglob("*")):
+                  if path.is_file() and "__pycache__" not in path.parts:
+                      archive.write(path, path.relative_to(root.parent))
+          print(f"created {output} ({output.stat().st_size} bytes)")
+          PY
+      - name: Upload portable capsule artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: time-cell-echo-vesicle
+          path: time-cell-echo-vesicle.zip
+          if-no-files-found: error
+          retention-days: 30
