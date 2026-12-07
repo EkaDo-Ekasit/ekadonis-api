@@ -10,9 +10,9 @@
 
 ## Purpose
 
-Create a provenance-first research archive for publicly available BDMS hospital physician profiles, specialty departments and outpatient appointment schedules. Cardiology is the first priority; the data model is designed to expand to other departments and BDMS facilities without changing or deleting earlier observations.
+Preserve the original physician-schedule research proposal as historical project lineage. The active BDMS Heart Network Observatory now uses a narrower facility-level public-source scope, beginning with heart centers and later expanding to other departments. This document is retained, not erased, but its person-centric collection proposal is superseded for current implementation by docs/BDMS_HEART_NETWORK_OBSERVATORY.md and research/bdms/README.md.
 
-This module is a research index, not a clinical decision system, appointment service, hospital directory guarantee or live BDMS integration.
+This is not a clinical decision system, appointment service, hospital directory guarantee or live BDMS integration.
 
 ## Initial source discovery
 
@@ -25,15 +25,9 @@ Source state at module creation: SOURCE_LOCATED / LIVE_SCHEDULE_CAPTURE_NOT_YET_
 
 ## Scope and privacy boundary
 
-Collect only information intentionally made public for professional discovery or appointment booking:
-- hospital/facility name and public location;
-- department, clinic and specialty labels;
-- physician public professional name, public specialty and public profile URL;
-- publicly displayed appointment date, weekday, start/end time and facility/clinic;
-- official hospital switchboard or appointment contact channel;
-- source URL, retrieval time, source update time when explicitly displayed, and evidence status.
+Current active collection is facility-level only: hospital/facility name, official public location, heart-center or department names, publicly described services, publicly stated service hours, official public contact channels, aggregate public-directory coverage counts, source URL, observed time and evidence status.
 
-Do not collect or publish patient information, medical records, appointment identities, private staff contact details, personal phone numbers, private profile fields, credentials, access tokens, or information behind non-public access controls. Do not infer a doctor's availability from an old schedule.
+Do not create person-centric cross-facility histories, staff movement/location timelines, inferred physical whereabouts, private schedules, patient information, appointment identities, personal contact details, credentials, access tokens, or records behind non-public access controls. A public professional directory may be used to understand that a facility publishes a directory, but individual names are not collected into the observatory.
 
 ## Data provenance and time
 
@@ -47,9 +41,7 @@ Use ISO-8601 timestamps with timezone offsets. Preserve the source's original di
 
 ## Change detection
 
-Each retrieval creates a new immutable observation. Compare it with the previous observation using stable facility, department, physician-public-profile, clinic and schedule-date identifiers. Record additions, changes, cancellations, removals from the public page, and unknown differences in a separate append-only change log.
-
-A missing item on a later page is NOT proof of cancellation. Use NOT_FOUND_IN_SNAPSHOT until an authoritative source confirms cancellation. A change is not considered real-time unless the source explicitly provides a real-time status and the capture time is recorded.
+Each facility-level review records a dated observation. Compare it with the previous facility snapshot and append a change only when a material public facility-level difference is verified. A missing service label or page item is NOT proof of cancellation. Use NOT_FOUND_IN_SNAPSHOT until an authoritative source confirms the change. A periodic page review is not real-time monitoring.
 
 ## Evidence states
 
@@ -64,24 +56,25 @@ A missing item on a later page is NOT proof of cancellation. Use NOT_FOUND_IN_SN
 
 Do not promote a record to SOURCE_VERIFIED merely because a URL exists in the registry.
 
-## Suggested research sequence
+## Current research sequence
 
-1. Inventory official BDMS hospitals and their official public appointment/profile entry points.
-2. Capture Cardiology / Heart Center pages first.
-3. Capture only publicly visible physician and schedule fields.
-4. Record the source URL and actual observed_at timestamp for every capture.
-5. Compare dated snapshots and append changes without overwriting prior records.
-6. Expand to other departments after the cardiology capture workflow is validated.
-7. Review source terms, robots/access constraints and any applicable permission before automating repeated retrieval.
+1. Verify BDMS network affiliation and official facility heart-center pages.
+2. Complete the Bangkok Heart Hospital baseline first.
+3. Add one additional BDMS facility at a time, only after its public source is verified.
+4. Record observed_at and source_published_at separately.
+5. Append facility-level snapshots and material changes without overwriting earlier evidence.
+6. Expand to other departments after the heart-center workflow is validated.
+7. Review source terms and access constraints before any automated retrieval.
 
 ## Current automation and integration state
 
 - GitHub repository write: connected and used for this documentation update.
 - Offline archive/data contracts: defined by the files in research/bdms/.
 - Live BDMS API or EPMS authenticated integration: NOT_CONNECTED / NOT_VERIFIED.
-- Scheduled crawling or background polling: NOT_CONFIGURED.
-- Automatic updates in a separate offline system: NOT_CONNECTED.
-- Actual current physician schedules: NOT_QUERIED in this commit.
+- A daily flexible public-source review task is active in ChatGPT, with an approximate 08:00 Asia/Bangkok target; no run has completed yet.
+- The scheduled task is not a continuous crawler and does not establish a live BDMS feed or guarantee that a GitHub write will occur on every run.
+- Facility-level baseline and room/archive contracts are stored in docs/BDMS_HEART_NETWORK_OBSERVATORY.md, research/bdms/heart_centers.json, research/bdms/heart_snapshots.jsonl, research/bdms/heart_changes.jsonl and npc/rooms/bdms-heart-observatory-room.json.
+- Actual individual physician schedules are outside the active observatory scope.
 
 No claim is made that BDMS has granted API access or that external pages are being monitored continuously.
 
