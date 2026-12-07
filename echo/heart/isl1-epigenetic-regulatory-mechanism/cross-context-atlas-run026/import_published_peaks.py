@@ -1,70 +1,204 @@
 #!/usr/bin/env python3
-"""Download and schema-audit published ISL1 peak files; never label these as raw-read recalculations."""
+"""RUN026: published-coordinate import, provenance/schema audit and context-aware ATAC/RNA links.
+No raw-read reprocessing; no causal claims. Unknown schemas/conventions remain HOLD.
+"""
 from pathlib import Path
-import csv, gzip, hashlib, io, json, re, sys, urllib.request
+import csv, gzip, hashlib, io, json, re, tarfile, urllib.request
 
 OUT=Path("results/isl1_run026"); RAW=OUT/"published_raw"; RAW.mkdir(parents=True,exist_ok=True)
+STATUS=[]; AUDIT=[]; PEAKS=[]; ATAC=[]
+UA="NEBULA-ISL1-RUN026/1.1 (public GEO research)"
 SOURCES=[
- {"dataset":"GSE126400","context":"Day5_mouse_CPC","build":"mm9","url":"https://www.ncbi.nlm.nih.gov/geo/download/?acc=GSE126400&file=GSE126400_Day5_CPC_Isl1_peaks.txt.gz&format=file","format":"table"},
- {"dataset":"GSE79699","context":"Day7_mESC_cardiac_EB","build":"mm9","url":"https://www.ncbi.nlm.nih.gov/geo/download/?acc=GSE79699&file=GSM2101276_isl-7d_peaks.tss.bed.gz&format=file","format":"bed"},
- {"dataset":"GSE79699","context":"Day7_mESC_cardiac_EB","build":"mm9","url":"https://www.ncbi.nlm.nih.gov/geo/download/?acc=GSE79699&file=GSM2101276_isl1-7d_peaks.xls.gz&format=file","format":"macs_xls"},
+ {"id":"GSE126400","context":"Day5_mouse_CPC","build":"mm9","kind":"CHIP","file":"GSE126400_Day5_CPC_Isl1_peaks.txt.gz","url":"https://ftp.ncbi.nlm.nih.gov/geo/series/GSE126nnn/GSE126400/suppl/GSE126400_Day5_CPC_Isl1_peaks.txt.gz","format":"table","convention":"UNKNOWN"},
+ {"id":"GSE79699","context":"Day7_mESC_cardiac_EB","build":"mm9","kind":"CHIP","file":"GSM2101276_isl-7d_peaks.tss.bed.gz","url":"https://ftp.ncbi.nlm.nih.gov/geo/series/GSE79nnn/GSE79699/suppl/GSM2101276_isl-7d_peaks.tss.bed.gz","format":"bed","convention":"BED_0_BASED_HALF_OPEN"},
+ {"id":"GSE79699","context":"Day7_mESC_cardiac_EB","build":"mm9","kind":"CHIP","file":"GSM2101276_isl1-7d_peaks.xls.gz","url":"https://ftp.ncbi.nlm.nih.gov/geo/series/GSE79nnn/GSE79699/suppl/GSM2101276_isl1-7d_peaks.xls.gz","format":"macs_xls","convention":"MACS_XLS_1_BASED_INCLUSIVE"},
+ {"id":"GSE126401","context":"Day5_mouse_CPC","build":"mm9","kind":"RNA_DE","file":"GSE126401_Day5_CPC_Isl1_quanty_transcripts_diff_expr.txt.gz","url":"https://ftp.ncbi.nlm.nih.gov/geo/series/GSE126nnn/GSE126401/suppl/GSE126401_Day5_CPC_Isl1_quanty_transcripts_diff_expr.txt.gz","format":"rna_table","convention":"NOT_APPLICABLE"},
 ]
-def fetch(s):
- p=RAW/(s["dataset"]+"_"+s["format"]+(".gz"))
- req=urllib.request.Request(s["url"],headers={"User-Agent":"NEBULA-ISL1-research/1.0 contact: public-GEO"})
- with urllib.request.urlopen(req,timeout=180) as r: data=r.read()
+def fetch(url,name):
+ p=RAW/name
+ req=urllib.request.Request(url,headers={"User-Agent":UA})
+ with urllib.request.urlopen(req,timeout=240) as r: data=r.read()
  p.write_bytes(data)
- return p,hashlib.sha256(data).hexdigest()
-def text_open(p):
+ return p,hashlib.sha256(data).hexdigest(),len(data)
+def read_text(p):
  b=p.read_bytes()
  try: return gzip.decompress(b).decode("utf-8",errors="replace")
- except OSError: return b.decode("utf-8",errors="replace")
-def norm_header(x): return re.sub(r"[^a-z0-9]","",x.lower())
-def parse(s,p):
- txt=text_open(p); lines=[x for x in txt.splitlines() if x.strip() and not x.startswith("#")]
- if not lines: raise ValueError("empty source file "+str(p))
- if s["format"]=="bed":
-  rows=[]
-  for ln in lines:
-   a=ln.split("\t")
-   if len(a)>=3 and a[1].isdigit() and a[2].isdigit():
-    st,en=int(a[1]),int(a[2]); rows.append((a[0],st,en,(st+en)//2,float(a[4]) if len(a)>4 and re.match(r"^-?\\d+(\\.\\d+)?$",a[4]) else None))
-  return rows,{"schema":"BED_no_header","columns_observed":len(lines[0].split("\t"))}
- # Parse tabular files; detect header with chrom/start/end tokens.
- sample=lines[:30]; header_idx=None
- for i,ln in enumerate(sample):
-  h=[norm_header(v) for v in ln.split("\t")]
-  if any(v in ("chrom","chr","chromosome") for v in h) and any(v in ("start","chromstart") for v in h) and any(v in ("end","chromend") for v in h):
-   header_idx=i; break
- if header_idx is None:
-  # MACS XLS commonly begins with comment lines then a tabular header; do not guess a schema.
-  raise ValueError("Could not identify chromosome/start/end header in "+str(p)+"; inspect raw file manually")
- reader=csv.DictReader(io.StringIO("\n".join(lines[header_idx:])),delimiter="\t")
- fields=reader.fieldnames or []; m={norm_header(k):k for k in fields}
- ck=next(m[k] for k in ("chrom","chr","chromosome") if k in m)
- sk=next(m[k] for k in ("start","chromstart") if k in m)
- ek=next(m[k] for k in ("end","chromend") if k in m)
- scorek=next((m[k] for k in ("score","pileup","foldenrichment","foldenrich","-log10pvalue","pvalue") if k in m),None)
- summk=next((m[k] for k in ("summit","peak") if k in m),None)
+ except (OSError,EOFError): return b.decode("utf-8",errors="replace")
+def splitline(line):
+ return line.rstrip("\r\n").split("\t") if "\t" in line else re.split(r"\s+",line.strip())
+def norm(s): return re.sub(r"[^a-z0-9]","",s.lower().lstrip("#"))
+def chrom_ok(s): return bool(re.match(r"^(chr)?([0-9]+|X|Y|M|MT)$",str(s),re.I))
+def parse_bed(txt,source):
  rows=[]
- for r in reader:
+ for line in txt.splitlines():
+  if not line.strip() or line.startswith("#"): continue
+  a=splitline(line)
+  if len(a)<3 or not chrom_ok(a[0]): continue
   try:
-   st,en=int(float(r[sk])),int(float(r[ek]))
-   if en<=st: continue
-   su=st+(int(float(r[summk])) if summk and str(r.get(summk,"")).strip() not in ("",".","-1") else (en-st)//2)
-   sc=float(r[scorek]) if scorek and str(r.get(scorek,"")).strip() not in ("",".") else None
-   rows.append((r[ck],st,en,su,sc))
-  except (ValueError,TypeError,KeyError): continue
- return rows,{"schema":"tabular","header":fields,"chrom_column":ck,"start_column":sk,"end_column":ek,"score_column":scorek,"summit_column":summk}
-allrows=[]; audit=[]
+   st,en=int(a[1]),int(a[2])
+   if st<0 or en<=st: continue
+   summit=None; method="NOT_PROVIDED"
+   if len(a)>=10:
+    try:
+     off=int(a[9])
+     if off>=0: summit=st+off; method="PUBLISHED_NARROWPEAK_OFFSET"
+    except ValueError: pass
+   if summit is None: summit=(st+en)//2; method="MIDPOINT_PROXY"
+   score=None
+   if len(a)>4:
+    try: score=float(a[4])
+    except ValueError: pass
+   rows.append({"dataset":source["id"],"context":source["context"],"build":source["build"],"kind":source["kind"],"chrom":a[0],"start":st,"end":en,"summit":summit,"summit_method":method,"score":score,"coordinate_convention":"BED_0_BASED_HALF_OPEN","origin":"PUBLISHED_PROCESSED"})
+  except (ValueError,IndexError): continue
+ return rows,{"schema":"BED_like","first_data_fields":len(splitline(next((x for x in txt.splitlines() if x.strip() and not x.startswith("#")),"")))}
+def parse_table(txt,source):
+ lines=txt.splitlines(); preview=[x for x in lines if x.strip()][:25]
+ # Keep #PeakID headers; discard other comment lines.
+ candidates=[x for x in lines if x.strip() and (not x.startswith("#") or re.search(r"chr|chrom|start|end",x,re.I))]
+ header_i=None; fields=[]
+ for i,line in enumerate(candidates[:40]):
+  vals=splitline(line); ns=[norm(x) for x in vals]
+  if any(x in ("chr","chrom","chromosome") for x in ns) and any(x in ("start","chromstart") for x in ns) and any(x in ("end","chromend") for x in ns):
+   header_i=i; fields=vals; break
+ if header_i is None:
+  # Strict headerless BED-like fallback only if the first three fields validate in several rows.
+  valid=[]
+  for line in candidates[:12]:
+   a=splitline(line)
+   if len(a)>=3 and chrom_ok(a[0]) and a[1].isdigit() and a[2].isdigit() and int(a[2])>int(a[1]): valid.append(a)
+  if len(valid)>=3:
+   rows,meta=parse_bed("\n".join("\t".join(x) for x in valid),source)
+   for r in rows: r["coordinate_convention"]="BED_LIKE_ASSUMPTION_HOLD"
+   return rows,{"schema":"HEADERLESS_BED_LIKE_ASSUMPTION_HOLD","validated_preview_rows":len(valid),"header":None}
+  return [],{"schema":"UNRECOGNIZED_HOLD","header":None,"preview":preview}
+ normfields={norm(x):i for i,x in enumerate(fields)}
+ def col(keys):
+  for k in keys:
+   if k in normfields:return normfields[k]
+  return None
+ ci=col(["chr","chrom","chromosome"]); si=col(["start","chromstart"]); ei=col(["end","chromend"])
+ if None in (ci,si,ei): return [],{"schema":"HEADER_FOUND_BUT_COORD_COLUMNS_MISSING_HOLD","header":fields,"preview":preview}
+ scorei=col(["score","pileup","foldenrichment","foldenrich","logp","pvalue"])
+ sumi=col(["summit","peak"])
+ rows=[]
+ for line in candidates[header_i+1:]:
+  a=splitline(line)
+  if len(a)<=max(ci,si,ei) or not chrom_ok(a[ci]):continue
+  try:
+   rawst,rawen=int(float(a[si])),int(float(a[ei]))
+   if source["format"]=="macs_xls":
+    st,en=rawst-1,rawen
+   else:
+    st,en=rawst,rawen
+   if st<0 or en<=st:continue
+   summit=None; method="NOT_PROVIDED"
+   if sumi is not None and len(a)>sumi:
+    try:
+     sv=int(float(a[sumi]))
+     if source["format"]=="macs_xls":
+      summit=(st+sv-1) if 0<=sv<=(en-st+1) else sv-1
+      method="MACS_XLS_SUMMIT_INTERPRETATION_REQUIRES_SOURCE_CHECK"
+     else:
+      summit=sv; method="PUBLISHED_SUMMIT_FIELD"
+    except ValueError:pass
+   if summit is None:
+    summit=(st+en)//2; method="MIDPOINT_PROXY"
+   score=None
+   if scorei is not None and len(a)>scorei:
+    try:score=float(a[scorei])
+    except ValueError:pass
+   rows.append({"dataset":source["id"],"context":source["context"],"build":source["build"],"kind":source["kind"],"chrom":a[ci],"start":st,"end":en,"summit":summit,"summit_method":method,"score":score,"coordinate_convention":source["convention"],"origin":"PUBLISHED_PROCESSED"})
+  except (ValueError,IndexError):continue
+ return rows,{"schema":"tabular","header":fields,"coordinate_columns":{"chrom":fields[ci],"start":fields[si],"end":fields[ei]},"rows_parsed":len(rows)}
+def parse_rna(txt):
+ lines=[x for x in txt.splitlines() if x.strip() and not x.startswith("#")]
+ if not lines:return [],{"schema":"EMPTY"}
+ h=splitline(lines[0]); nh=[norm(x) for x in h]
+ def find(opts):
+  for o in opts:
+   if o in nh:return nh.index(o)
+  return None
+ gi=find(["gene","genesymbol","symbol","geneid","gene_name","external_gene_name","transcript"])
+ lfi=find(["log2foldchange","logfc","log2fc","logfoldchange"])
+ pi=find(["padj","fdr","adjpval","adjustedpvalue","qvalue"])
+ pvi=find(["pvalue","pval"])
+ if gi is None:return [],{"schema":"RNA_HEADER_UNRECOGNIZED_HOLD","header":h,"preview":lines[:5]}
+ rows=[]
+ for line in lines[1:]:
+  a=splitline(line)
+  if len(a)<=gi:continue
+  g=a[gi].strip()
+  if not g:continue
+  def val(i):
+   try:return float(a[i]) if i is not None and len(a)>i and a[i] not in ("","NA","NaN") else None
+   except ValueError:return None
+  rows.append({"gene":g,"log2FC":val(lfi),"padj":val(pi),"pvalue":val(pvi)})
+ return rows,{"schema":"RNA_DE_table","header":h,"gene_column":h[gi],"log2FC_column":h[lfi] if lfi is not None else None,"padj_column":h[pi] if pi is not None else None,"rows_parsed":len(rows)}
+def download_atac_tar():
+ url="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE80nnn/GSE80383/suppl/GSE80383_RAW.tar"
+ p,sha,size=fetch(url,"GSE80383_RAW.tar")
+ bed=None; member=None
+ with tarfile.open(p,"r:") as tf:
+  names=tf.getnames()
+  candidates=[n for n in names if "Day5_CPC" in n and "peaks_annot" in n.lower() and n.lower().endswith((".bed",".txt"))]
+  if not candidates:
+   candidates=[n for n in names if "Day5_CPC" in n and "peak" in n.lower() and n.lower().endswith((".bed",".txt"))]
+  if candidates:
+   member=candidates[0]; f=tf.extractfile(member)
+   if f: bed=f.read().decode("utf-8",errors="replace")
+ if bed is None: raise ValueError("Day5 CPC ATAC peak BED member not found in GSE80383_RAW.tar")
+ out=RAW/"GSE81815_Day5_CPC_ATAC_peaks.bed";out.write_text(bed)
+ src={"id":"GSE81815","context":"Day5_mouse_CPC","build":"mm9","kind":"ATAC","format":"bed"}
+ rows,meta=parse_bed(bed,src)
+ return rows,{"archive":url,"archive_sha256":sha,"archive_bytes":size,"member":member,"rows":len(rows),"schema":meta}
+# Import published ChIP and RNA sources independently; preserve diagnostics on failure.
 for s in SOURCES:
- p,sha=fetch(s); rows,meta=parse(s,p)
- for chrom,st,en,summit,score in rows:
-  allrows.append([s["dataset"],s["context"],s["build"],s["format"],chrom,st,en,summit,score,"PUBLISHED_COORDINATE","NOT_RAW_READ_RECOMPUTED","NEAREST_GENE_NOT_ASSIGNED"])
- audit.append({"dataset":s["dataset"],"context":s["context"],"build":s["build"],"source_url":s["url"],"downloaded_file":str(p),"sha256":sha,"rows_parsed":len(rows),"schema":meta})
-out=OUT/"PUBLISHED_PEAKS_NORMALIZED_RUN026.tsv"
-with out.open("w",newline="") as f:
- w=csv.writer(f,delimiter="\t"); w.writerow(["dataset","cell_context","genome_build","source_format","chromosome","start_0based","end_exclusive","summit_0based","score","coordinate_origin","raw_read_status","gene_link_status"]); w.writerows(allrows)
-(OUT/"SCHEMA_AUDIT_RUN026.json").write_text(json.dumps(audit,indent=2))
-(OUT/"RUN026_STATUS.txt").write_text("PUBLISHED_FILES_DOWNLOADED_AND_SCHEMA_AUDITED\nRAW_READS_RECOMPUTED=NO\nGSE126398_PROCESSED_ARCHIVE_NOT_YET_NORMALIZED\nGENE_LINK=NOT_ASSIGNED\nCAUSALITY=NOT_ESTABLISHED\n")
-print(json.dumps({"normalized_rows":len(allrows),"audits":audit},indent=2))
+ try:
+  p,sha,size=fetch(s["url"],s["file"])
+  txt=read_text(p)
+  if s["format"]=="bed": rows,meta=parse_bed(txt,s)
+  elif s["format"]=="rna_table": rows,meta=parse_rna(txt)
+  else: rows,meta=parse_table(txt,s)
+  if s["kind"]=="CHIP": PEAKS.extend(rows)
+  AUDIT.append({"dataset":s["id"],"context":s["context"],"build":s["build"],"kind":s["kind"],"file":s["file"],"sha256":sha,"bytes":size,"rows":len(rows),"meta":meta,"url":s["url"]})
+  STATUS.append(s["id"]+":"+("IMPORTED" if rows else "SCHEMA_HOLD"))
+  if s["kind"]=="RNA_DE": RNA=rows
+ except Exception as e:
+  AUDIT.append({"dataset":s["id"],"context":s["context"],"file":s["file"],"status":"DOWNLOAD_OR_PARSE_HOLD","error":str(e),"url":s["url"]})
+  STATUS.append(s["id"]+":HOLD:"+str(e))
+# ATAC matched Day5 CPC, from the GSE81815 series raw archive of processed tracks.
+try:
+ ATAC,ameta=download_atac_tar()
+ AUDIT.append({"dataset":"GSE81815","context":"Day5_mouse_CPC","build":"mm9","kind":"ATAC","status":"IMPORTED","meta":ameta})
+ STATUS.append("GSE81815:IMPORTED")
+except Exception as e:
+ AUDIT.append({"dataset":"GSE81815","status":"DOWNLOAD_OR_PARSE_HOLD","error":str(e)})
+ STATUS.append("GSE81815:HOLD:"+str(e))
+# Chromosome bounds for mm9 coordinate validation.
+try:
+ cp,csha,csize=fetch("https://hgdownload.soe.ucsc.edu/goldenPath/mm9/bigZips/mm9.chrom.sizes","mm9.chrom.sizes")
+ CHRS={a[0]:int(a[1]) for a in (x.split() for x in cp.read_text().splitlines()) if len(a)>=2}
+except Exception as e:
+ CHRS={}; AUDIT.append({"dataset":"UCSC_mm9_chrom_sizes","status":"HOLD","error":str(e)})
+# Validate intervals, annotate ATAC overlap only within identical Day5 CPC/mm9 context.
+for p in PEAKS:
+ size=CHRS.get(p["chrom"])
+ p["coordinate_valid"]=bool(p["start"]>=0 and p["end"]>p["start"] and (size is None or p["end"]<=size))
+ overlaps=[a for a in ATAC if a["chrom"]==p["chrom"] and a["start"]<p["end"] and a["end"]>p["start"]] if p["context"]=="Day5_mouse_CPC" else []
+ p["atac_overlap_count"]=len(overlaps)
+ p["atac_link"]="OVERLAP" if overlaps else ("NO_OVERLAP_IN_IMPORTED_ATAC" if p["context"]=="Day5_mouse_CPC" and ATAC else "NOT_TESTED_CONTEXT_OR_ATAC_UNAVAILABLE")
+ p["rna_link_status"]="GENE_LINK_PENDING"
+# Export data and diagnostics.
+fields=["dataset","cell_context","genome_build","kind","chromosome","start_0based","end_exclusive","summit_0based","summit_method","score","coordinate_convention","coordinate_valid","atac_overlap_count","atac_link","rna_link_status","coordinate_origin"]
+with (OUT/"PUBLISHED_PEAKS_NORMALIZED_RUN026.tsv").open("w",newline="") as f:
+ w=csv.writer(f,delimiter="\t");w.writerow(fields)
+ for p in PEAKS:w.writerow([p["dataset"],p["context"],p["build"],p["kind"],p["chrom"],p["start"],p["end"],p["summit"],p["summit_method"],p["score"],p["coordinate_convention"],p.get("coordinate_valid"),p.get("atac_overlap_count"),p.get("atac_link"),p.get("rna_link_status"),p["origin"]])
+with (OUT/"ATAC_PEAKS_GSE81815_RUN026.tsv").open("w",newline="") as f:
+ w=csv.writer(f,delimiter="\t");w.writerow(["chromosome","start_0based","end_exclusive","summit_0based","summit_method","score","cell_context","genome_build"])
+ for a in ATAC:w.writerow([a["chrom"],a["start"],a["end"],a["summit"],a["summit_method"],a["score"],a["context"],a["build"]])
+with (OUT/"RNA_DIFFERENTIAL_GSE126401_RUN026.tsv").open("w",newline="") as f:
+ w=csv.writer(f,delimiter="\t");w.writerow(["gene_or_transcript_id","log2FC","padj","pvalue"])
+ for r in globals().get("RNA",[]):w.writerow([r["gene"],r["log2FC"],r["padj"],r["pvalue"]])
+(OUT/"SCHEMA_AUDIT_RUN026.json").write_text(json.dumps(AUDIT,indent=2))
+(OUT/"RUN026_STATUS.txt").write_text("STATUS="+("|".join(STATUS))+"\nCHIP_ROWS="+str(len(PEAKS))+"\nATAC_ROWS="+str(len(ATAC))+"\nRNA_ROWS="+str(len(globals().get("RNA",[])))+"\nRAW_READS_RECOMPUTED=NO\nGSE126398_EMBRYO_CHIP=NOT_IMPORTED_SINGLE_IP_EXPLORATORY_ONLY\nGENE_LINK=NOT_CAUSAL; NEAREST_TSS_LINK_NOT_IMPLEMENTED\nUNKNOWN_COORDINATE_CONVENTION=HOLD\n")
+print(json.dumps({"status":STATUS,"chip_rows":len(PEAKS),"atac_rows":len(ATAC),"rna_rows":len(globals().get("RNA",[])),"audit":AUDIT},indent=2))
