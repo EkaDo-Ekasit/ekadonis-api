@@ -1,0 +1,73 @@
+{
+  "root": "1co-TGPSC-Hold",
+  "project": "NEBULA N-001",
+  "date": "2026-12-07",
+  "version": "NO_VERSION",
+  "policy": [
+    "ADD MORE, NEVER ERASE",
+    "VERIFY BEFORE INTEGRATION"
+  ],
+  "repository": {
+    "full_name": "EkaDo-Ekasit/ekadonis-api",
+    "branch": "n001-bridge-live",
+    "default_branch": "main",
+    "directories_inspected": 41,
+    "existing_files_inspected": 201,
+    "main_modified": false
+  },
+  "connectors": [
+    {
+      "platform": "GitHub",
+      "status": "CONNECTED",
+      "scope": "Repository read/write; this update confined to n001-bridge-live"
+    },
+    {
+      "platform": "Outlook Email",
+      "status": "TOOL_AVAILABLE",
+      "scope": "Mailbox operations exposed; mailbox not queried in this update"
+    },
+    {
+      "platform": "Spotify",
+      "status": "NOT_CONNECTED",
+      "scope": "No Spotify connector found in current session"
+    },
+    {
+      "platform": "Binance",
+      "status": "TOOL_AVAILABLE",
+      "scope": "Read-only public market data; no trading"
+    },
+    {
+      "platform": "OpenAI Platform",
+      "status": "CONNECTION_PENDING",
+      "scope": "No dedicated platform namespace; OpenAI Developers connection option surfaced; user action required"
+    },
+    {
+      "platform": "Supabase",
+      "status": "TOOL_AVAILABLE_NOT_CONFIGURED",
+      "scope": "Tools exposed; latest linked project list empty"
+    },
+    {
+      "platform": "Apple Music",
+      "status": "TOOL_AVAILABLE_ADJACENT",
+      "scope": "Separate service; not a Spotify substitute"
+    }
+  ],
+  "workflow": [
+    "DISCOVER",
+    "PERMISSION",
+    "CAPTURE",
+    "PRESERVE",
+    "NORMALIZE",
+    "VALIDATE",
+    "ANALYZE",
+    "EXPORT",
+    "AUDIT"
+  ],
+  "governance": [
+    "USER-PROVIDED != VERIFIED",
+    "UNKNOWN SOURCE = HOLD",
+    "NO SECRETS IN REPOSITORY",
+    "NO CLAIM OF AUTOMATIC SYNC WITHOUT EVIDENCE"
+  ],
+  "directory_map_file": "archive/account-echo/ACCOUNT-WIDE-PLUGIN-SYMPHONY-ECHO-2026-12-07.md"
+}
