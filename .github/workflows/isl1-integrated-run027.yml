@@ -22,6 +22,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Validate Python syntax
+        run: python -m py_compile echo/heart/isl1-epigenetic-regulatory-mechanism/cross-context-atlas-run027/integrate_isl1_chip_atac_rna.py
       - name: Download public GEO processed datasets and mm9 annotation; audit and integrate
         run: python echo/heart/isl1-epigenetic-regulatory-mechanism/cross-context-atlas-run027/integrate_isl1_chip_atac_rna.py
       - name: Upload coordinate, overlap, RNA-link, and provenance reports
@@ -31,5 +33,6 @@ jobs:
           path: |
             results/isl1_run027/*.tsv
             results/isl1_run027/*.json
+            results/isl1_run027/*.txt
           if-no-files-found: error
           retention-days: 90
