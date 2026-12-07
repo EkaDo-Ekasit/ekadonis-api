@@ -1,0 +1,83 @@
+{
+  "project": "NEBULA_N-001",
+  "module": "BDMS-NPC-SATELLITE-GEO-OBSERVATORY",
+  "version_policy": "NO_VERSION",
+  "change_rule": "ADD_MORE_NEVER_ERASE",
+  "catalog_status": "DOCUMENTED_SOURCE_PRODUCTS_NOT_INGESTED",
+  "sources": [
+    {
+      "source_id": "GISTDA-DISASTER-OPEN-API",
+      "layer_id": "GISTDA-FLOOD-EXTENT",
+      "layer_type": "FLOOD_EXTENT",
+      "description": "Flood extent recent 1, 3, 7 and 30 day products; recurrent flood layer.",
+      "documentation_url": "https://disaster.gistda.or.th/v2/services/open-api",
+      "documented_routes": [
+        "/features/flood/1day",
+        "/features/flood/3days",
+        "/features/flood/7days",
+        "/features/flood/30days",
+        "/features/flood-freq"
+      ],
+      "map_services": [
+        "WMS",
+        "WMTS",
+        "TMS"
+      ],
+      "access_status": "API_KEY_OR_ACCOUNT_REQUIREMENT_TO_VERIFY",
+      "connector_status": "NOT_CONNECTED",
+      "temporal_coverage": "Rolling recent windows; exact publication cadence to validate"
+    },
+    {
+      "source_id": "GISTDA-DISASTER-OPEN-API",
+      "layer_id": "GISTDA-FIRE-VIIRS",
+      "layer_type": "FIRE_HOTSPOT",
+      "description": "VIIRS fire hotspot products for 1, 3, 7 and 30 day windows.",
+      "documentation_url": "https://disaster.gistda.or.th/services/open-api?type=fire",
+      "documented_routes": [
+        "/features/viirs/1day",
+        "/features/viirs/3days",
+        "/features/viirs/7days",
+        "/features/viirs/30days",
+        "/features/burn-freq",
+        "/features/burn-scar"
+      ],
+      "map_services": [
+        "WMS",
+        "WMTS",
+        "TMS"
+      ],
+      "access_status": "API_KEY_OR_ACCOUNT_REQUIREMENT_TO_VERIFY",
+      "connector_status": "NOT_CONNECTED",
+      "temporal_coverage": "Rolling recent windows; burn scar weekly per portal documentation"
+    },
+    {
+      "source_id": "GISTDA-DISASTER-OPEN-API",
+      "layer_id": "GISTDA-DROUGHT",
+      "layer_type": "DROUGHT",
+      "description": "Drought status and mapped areas in GISTDA Disaster Platform.",
+      "documentation_url": "https://disaster.gistda.or.th/drought",
+      "documented_routes": [],
+      "access_status": "PORTAL_VISIBLE; API ROUTES NOT VERIFIED",
+      "connector_status": "NOT_CONNECTED",
+      "temporal_coverage": "To be inspected"
+    },
+    {
+      "source_id": "NASA-EOSDIS-CMR-STAC",
+      "layer_id": "NASA-LANDSAT-HLS",
+      "layer_type": "SATELLITE_IMAGERY",
+      "description": "Harmonized Landsat/Sentinel-2 surface reflectance products for land and environmental context.",
+      "documentation_url": "https://hls.gsfc.nasa.gov/data-access-and-tools/",
+      "catalog_api": "https://cmr.earthdata.nasa.gov/stac",
+      "access_status": "COLLECTION_AND_EARTHDATA_LOGIN_REQUIREMENTS_TO_VERIFY",
+      "connector_status": "NOT_CONNECTED",
+      "spatial_resolution_m": 30,
+      "temporal_coverage": "Product-dependent; inspect collection metadata"
+    }
+  ],
+  "use_constraints": [
+    "Satellite layers provide environmental context, not actual clinic visits, diagnoses or physician presence.",
+    "Join only to coarse facility catchments and time buckets after geospatial privacy review.",
+    "Record acquisition time, publication time, processing version, CRS, spatial resolution and cloud/coverage quality.",
+    "Do not infer disease incidence from flood, fire, drought, night-light or land-cover imagery alone."
+  ]
+}
