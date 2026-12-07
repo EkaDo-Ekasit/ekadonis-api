@@ -19,6 +19,14 @@ jobs:
           python-version: "3.12"
       - name: Run unit tests
         run: python -m unittest discover -s tests -v
+      - name: Run NPC offline pheromone simulation
+        run: |
+          mkdir -p reports/npc
+          python simulator/npc_pheromone_simulator.py \
+            --demo \
+            --ledger reports/npc/npc-ledger-${GITHUB_RUN_NUMBER}.jsonl \
+            --output reports/npc/npc-report-${GITHUB_RUN_NUMBER}.json
+          python -c "import json; d=json.load(open('reports/npc/npc-report-${GITHUB_RUN_NUMBER}.json')); assert len(d['results']) == 3 and all(x['event'] == 'LOCAL_ACCEPTED' for x in d['results']); assert d['execution_authorized'] is False and d['network_transmission'] is False and d['credentials_accessed'] is False and d['source_records_mutated'] is False"
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
@@ -87,5 +95,6 @@ jobs:
             reports/echo/
             reports/hippocampus/
             reports/klotho/
+            reports/npc/
           if-no-files-found: warn
           retention-days: 30
