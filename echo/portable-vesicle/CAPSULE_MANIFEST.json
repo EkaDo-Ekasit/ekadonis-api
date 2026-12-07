@@ -11,12 +11,27 @@
   "policy": "ADD_MORE_NEVER_ERASE",
   "workstreams": {
     "embedded_timestamps": {
-      "status": "PENDING_NOT_VERIFIED",
+      "status": "WORKFLOW_READY_MANUAL_DISPATCH_REQUIRED",
       "workflow_file": ".github/workflows/n001_embed_echo_timestamps.yml",
       "script": "tools/echo_embed_timestamps.py",
       "trigger_commit": "31c3ccee23420982dea1392bdc63760d9b20125c",
       "observed_runs": 0,
-      "report_path": ".echo/EMBEDDED_TIMESTAMP_REPORT.json"
+      "report_path": ".echo/EMBEDDED_TIMESTAMP_REPORT.json",
+      "first_attempt": {
+        "run_id": 47903325657,
+        "conclusion": "failure",
+        "runner_processed_files": 961,
+        "extension_counts": {
+          ".html": 148,
+          ".md": 325,
+          ".py": 180,
+          ".txt": 166,
+          ".tzm": 142
+        },
+        "failure": "GitHub rejected push because staged .github/workflows/ECHO-ACCOUNT-UPDATE-2026-12-08.md required workflows permission.",
+        "report_committed": false
+      },
+      "permission_fix_commit": "c86ecc2bd8a73308013a282996da1c5cc4162028"
     },
     "molecular_docking": {
       "status": "WAITING_FOR_RECEPTOR_AND_LIGAND_INPUTS",
