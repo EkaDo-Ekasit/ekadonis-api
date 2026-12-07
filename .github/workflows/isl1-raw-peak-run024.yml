@@ -1,0 +1,52 @@
+name: ISL1 raw-read peak recomputation RUN024
+
+on:
+  push:
+    branches: [n001-bridge-live]
+    paths:
+      - ".github/workflows/isl1-raw-peak-run024.yml"
+      - "echo/heart/isl1-epigenetic-regulatory-mechanism/reanalysis-run024/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: isl1-raw-peak-run024
+  cancel-in-progress: false
+
+jobs:
+  raw-peak-recompute:
+    runs-on: ubuntu-latest
+    timeout-minutes: 480
+    steps:
+      - name: Checkout analysis branch
+        uses: actions/checkout@v4
+        with:
+          ref: n001-bridge-live
+
+      - name: Free runner disk
+        run: |
+          sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc
+          df -h
+
+      - name: Install micromamba
+        uses: mamba-org/setup-micromamba@v2
+        with:
+          environment-file: echo/heart/isl1-epigenetic-regulatory-mechanism/reanalysis-run024/environment.yml
+          environment-name: isl1-run024
+          cache-environment: true
+
+      - name: Recompute peaks from raw SRA reads
+        shell: bash -el {0}
+        run: |
+          python echo/heart/isl1-epigenetic-regulatory-mechanism/reanalysis-run024/recompute_peaks.py
+
+      - name: Upload raw-read provenance and peak coordinates
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: isl1-raw-peak-run024-results
+          path: results/isl1_run024/
+          if-no-files-found: warn
+          retention-days: 30
