@@ -48,6 +48,9 @@ Required safety fields: `signal_type`, `created_at`, `discovered_at`, `source_re
 
 ## Rooms and internal/external discovery
 
+The room/time register is stored at `npc/rooms/versionless-room-time-registry.json`. It declares UTC as the canonical storage timezone and Asia/Bangkok (+07:00) as the local display timezone. It distinguishes observed GitHub repository access from unconnected archive, inbox and external-source labels.
+
+
 The engine can represent room identities and source references supplied to it. The current implementation is offline and does not crawl internal services, inspect private systems, connect other AI providers, or transmit messages externally. External sources must be explicitly supplied or separately connected through an approved integration; a source URL in a record is not proof that it was fetched.
 
 Suggested room identifiers are stable labels, not claims that separate services are connected:
