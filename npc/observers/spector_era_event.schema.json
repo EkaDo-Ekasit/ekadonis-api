@@ -1,0 +1,111 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SPECTOR ERA NPC Observation Event",
+  "description": "Observer event schema. Project remains NO_VERSION; schema identifier is not a project version. No secrets or private payloads.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "event_id",
+    "event_type",
+    "occurred_at",
+    "observed_at",
+    "signal_id",
+    "trace_id",
+    "span_id",
+    "evidence_status",
+    "permission_status",
+    "integrity_status",
+    "observer_mode"
+  ],
+  "properties": {
+    "event_id": { "type": "string", "minLength": 8, "maxLength": 160 },
+    "event_type": {
+      "enum": [
+        "SIGNAL_PUBLISHED",
+        "DISCOVERED",
+        "CONTACTED",
+        "RELAYED",
+        "ACKNOWLEDGED",
+        "CORROBORATED",
+        "CONFLICT",
+        "SUPERSEDED",
+        "RETRACTED",
+        "EXPIRED",
+        "REJECTED",
+        "HOLD"
+      ]
+    },
+    "occurred_at": { "type": "string", "format": "date-time" },
+    "observed_at": { "type": "string", "format": "date-time" },
+    "signal_id": { "type": "string", "minLength": 8, "maxLength": 160 },
+    "trace_id": { "type": "string", "minLength": 8, "maxLength": 128 },
+    "span_id": { "type": "string", "minLength": 4, "maxLength": 128 },
+    "parent_span_id": { "type": ["string", "null"], "maxLength": 128 },
+    "actor_ref": { "type": ["string", "null"], "maxLength": 256 },
+    "source_ref": { "type": ["string", "null"], "maxLength": 2048 },
+    "destination_ref": { "type": ["string", "null"], "maxLength": 2048 },
+    "delivery_id": { "type": ["string", "null"], "maxLength": 256 },
+    "claim_ref": { "type": ["string", "null"], "maxLength": 512 },
+    "independent_source_ref": { "type": ["string", "null"], "maxLength": 512 },
+    "evidence_status": {
+      "enum": [
+        "SOURCE_VERIFIED",
+        "GITHUB_OBSERVED",
+        "USER_REPORTED",
+        "SIMULATION_ONLY",
+        "PROPOSED",
+        "PENDING",
+        "UNKNOWN",
+        "HOLD"
+      ]
+    },
+    "permission_status": {
+      "enum": [
+        "ALLOWED_WITHIN_SCOPE",
+        "CHECK_REQUIRED",
+        "PERMISSION_PENDING",
+        "DENIED"
+      ]
+    },
+    "integrity_status": {
+      "enum": ["VERIFIED", "UNCHECKED", "FAILED", "HOLD"]
+    },
+    "observer_mode": { "const": "OBSERVER_ONLY" },
+    "notes": { "type": "string", "maxLength": 1000 },
+    "supersedes_event_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "maxItems": 64,
+      "items": { "type": "string", "maxLength": 160 }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": { "event_type": { "const": "RELAYED" } },
+        "required": ["event_type"]
+      },
+      "then": {
+        "required": ["actor_ref", "destination_ref", "parent_span_id"]
+      }
+    },
+    {
+      "if": {
+        "properties": { "event_type": { "const": "ACKNOWLEDGED" } },
+        "required": ["event_type"]
+      },
+      "then": {
+        "required": ["actor_ref", "delivery_id"]
+      }
+    },
+    {
+      "if": {
+        "properties": { "event_type": { "const": "CORROBORATED" } },
+        "required": ["event_type"]
+      },
+      "then": {
+        "required": ["claim_ref", "independent_source_ref"]
+      }
+    }
+  ]
+}
