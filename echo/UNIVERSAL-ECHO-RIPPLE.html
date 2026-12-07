@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NEBULA ECHO Ripple Simulator</title>
+<style>
+body{margin:0;background:#07111d;color:#e8f4ff;font:16px system-ui;padding:2rem}
+main{max-width:760px;margin:auto}textarea{width:100%;min-height:100px;background:#102238;color:#fff;border:1px solid #54708d;border-radius:10px;padding:12px}
+button{margin:12px 0;padding:10px 16px;border:0;border-radius:8px;background:#8bdcff;color:#061321;font-weight:700}
+#pond{height:260px;display:grid;place-items:center;overflow:hidden;background:radial-gradient(#183d57,#07111d);border-radius:16px}
+.ring{position:absolute;border:2px solid #8bdcff;border-radius:50%;animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{from{width:20px;height:20px;opacity:.9}to{width:230px;height:230px;opacity:0}}
+small{color:#a9c4d8}
+</style>
+<main><h1>UNIVERSAL ECHO RIPPLE</h1><p>Local visual simulation. No network transmission.</p>
+<textarea id="payload" maxlength="500" placeholder="Place characters, symbols, text, or numbers"></textarea>
+<br><button id="emit">Create ripple</button><div id="pond" aria-live="polite">Awaiting input</div>
+<p id="status"><small>External delivery: DISABLED · Layers: 6 · Source trace: local</small></p></main>
+<script>
+const input=document.getElementById('payload'), pond=document.getElementById('pond');
+document.getElementById('emit').addEventListener('click',()=>{
+ const value=input.value; pond.replaceChildren();
+ if(!value){pond.textContent='Awaiting input';return;}
+ const fragment=document.createDocumentFragment();
+ [...value].slice(0,500).forEach((ch,i)=>{
+  const ring=document.createElement('span'); ring.className='ring';
+  ring.style.animationDelay=(i*35)+'ms'; fragment.appendChild(ring);
+ });
+ pond.appendChild(fragment);
+ const label=document.createElement('strong');
+ label.textContent='Local ripple events: '+([...value].length*6);
+ pond.appendChild(label);
+});
+</script></html>
