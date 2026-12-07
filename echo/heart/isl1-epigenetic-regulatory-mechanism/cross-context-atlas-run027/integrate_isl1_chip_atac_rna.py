@@ -31,10 +31,12 @@ def read_gz(p):
  b=p.read_bytes()
  try: return gzip.decompress(b)
  except OSError: return b
-def tar_text_members(p):
+archive_manifest=[]
+def tar_text_members(p,archive):
  out=[]
  with tarfile.open(p,"r:*") as tf:
   for m in tf.getmembers():
+   archive_manifest.append({"archive":archive,"member":m.name,"size_bytes":m.size,"is_file":m.isfile()})
    if not m.isfile(): continue
    n=m.name.lower()
    if n.endswith((".bed",".bed.gz",".txt",".txt.gz",".tsv",".tsv.gz")) and m.size<80_000_000:
@@ -49,7 +51,7 @@ def parse_bed(name,txt,dataset,context):
  rows=[]
  for ln in txt.splitlines():
   if not ln.strip() or ln.startswith(("#","track","browser")): continue
-  a=ln.rstrip().split("\t")
+  a=re.split(r"\s+",ln.strip())
   if len(a)<3 or not a[1].isdigit() or not a[2].isdigit(): continue
   st,en=int(a[1]),int(a[2])
   if en<=st or not re.match(r"^(chr)?([0-9]+|X|Y|M|MT)$",a[0]): continue
@@ -110,15 +112,15 @@ manifest=[]; downloaded={}
 for k,u in URLS.items():
  try:
   p,sha=download(k,u); downloaded[k]=p
-  manifest.append({"source":k,"url":u,"file":str(p),"sha256":sha,"status":"DOWNLOADED"})
+  manifest.append({"source":k,"url":u,"file":str(p),"sha256":sha,"size_bytes":p.stat().st_size,"status":"DOWNLOADED"})
  except Exception as e:
-  manifest.append({"source":k,"url":u,"file":"","sha256":"","status":"DOWNLOAD_FAILED:"+str(e)[:300]})
+  manifest.append({"source":k,"url":u,"file":"","sha256":"","size_bytes":"","status":"DOWNLOAD_FAILED:"+str(e)[:300]})
 # Inspect the two GEO archives without extracting bigWig payloads to disk.
 members=[]
 for k in ("GSE80383_RAW","GSE126398_RAW"):
  if k in downloaded:
   try:
-   vals=tar_text_members(downloaded[k])
+   vals=tar_text_members(downloaded[k],k)
    for n,t in vals: members.append((k,n,t))
    with tarfile.open(downloaded[k],"r:*") as tf:
     for m in tf.getmembers():
@@ -174,13 +176,20 @@ for c in chip:
  for a in atac:
   if c["context"]==a["context"] and overlap(c,a):
    chip_atac.append({"chip_dataset":c["dataset"],"atac_dataset":a["dataset"],"context":c["context"],"chip_chrom":c["chrom"],"chip_start":c["start"],"chip_end":c["end"],"atac_source":a["source_file"],"atac_start":a["start"],"atac_end":a["end"],"overlap_bp":min(c["end"],a["end"])-max(c["start"],a["start"]),"status":"BED_INTERVAL_OVERLAP_ONLY"})
-write_tsv(ROOT/"SOURCE_MANIFEST_RUN027.tsv",["source","url","file","sha256","status"],manifest)
+write_tsv(ROOT/"SOURCE_MANIFEST_RUN027.tsv",["source","url","file","sha256","size_bytes","status"],manifest)
+write_tsv(ROOT/"ARCHIVE_MEMBER_MANIFEST_RUN027.tsv",["archive","member","size_bytes","is_file"],archive_manifest)
+preview=[]
+for archive,name,txt in members:
+ if any(x in name.lower() for x in ("atac","diff_expr","quanty_transcripts","peak")):
+  preview.append("### "+archive+" :: "+name+"\n"+"\n".join(txt.splitlines()[:6]))
+(ROOT/"SOURCE_PREVIEWS_RUN027.txt").write_text("\n\n".join(preview)[:50000],encoding="utf-8")
 write_tsv(ROOT/"COORDINATE_AUDIT_RUN027.tsv",["source","rows","build","convention","status","header_preview"],coordinate_audit)
 write_tsv(ROOT/"CHIP_ATAC_OVERLAP_RUN027.tsv",["chip_dataset","atac_dataset","context","chip_chrom","chip_start","chip_end","atac_source","atac_start","atac_end","overlap_bp","status"],chip_atac)
 write_tsv(ROOT/"PEAK_RNA_NEAREST_TSS_RUN027.tsv",["chip_dataset","chip_context","chrom","start","end","nearest_gene","tss_distance_bp","rna_context","rna_source","rna_log2fc","rna_pvalue_or_padj","link_status"],peak_rna)
 status={
  "run":"RUN027","genome_build":"mm9","chip_bed_rows":len(chip),"atac_bed_rows":len(atac),
  "chip_atac_overlap_pairs":len(chip_atac),"rna_rows_parsed":len(rna),"peak_rna_rows":len(peak_rna),
+ "archive_text_members":len(members),"archive_members_total":len(archive_manifest),
  "nearest_gene_method":"UCSC mm9 refGene nearest TSS; association only",
  "coordinate_rule":"Only explicit BED inputs accepted as 0-based half-open; other schemas held",
  "causal_status":"NOT_ESTABLISHED","raw_read_recomputation":"NOT_PERFORMED",
