@@ -1,0 +1,67 @@
+{
+  "project": "NEBULA_N-001",
+  "root": "1co-TGPSC-Hold",
+  "module": "BDMS_HEART_NETWORK_OBSERVATORY",
+  "version_policy": "NO_VERSION",
+  "change_rule": "ADD_MORE_NEVER_ERASE",
+  "rooms": [
+    {
+      "id": "BDMS-HEART-INTAKE",
+      "purpose": "Queue official public facility and department source URLs for review",
+      "state": "ACTIVE_LABEL_ONLY",
+      "write_policy": "append_only"
+    },
+    {
+      "id": "BDMS-HEART-SOURCE-REGISTRY",
+      "path": "research/bdms/heart_centers.json",
+      "purpose": "Facility-level source and service registry",
+      "state": "GITHUB_OBSERVED",
+      "write_policy": "additive_updates"
+    },
+    {
+      "id": "BDMS-HEART-SNAPSHOT-ARCHIVE",
+      "path": "research/bdms/heart_snapshots.jsonl",
+      "purpose": "Immutable facility-level public-page observations",
+      "state": "GITHUB_OBSERVED",
+      "write_policy": "append_only"
+    },
+    {
+      "id": "BDMS-HEART-CHANGE-LEDGER",
+      "path": "research/bdms/heart_changes.jsonl",
+      "purpose": "Verified facility-level differences between snapshots",
+      "state": "INITIAL_EMPTY",
+      "write_policy": "append_only"
+    },
+    {
+      "id": "BDMS-HEART-HOLD",
+      "purpose": "Hold inaccessible, ambiguous, private, or unverified items",
+      "state": "ACTIVE_LABEL_ONLY",
+      "write_policy": "no_inference"
+    },
+    {
+      "id": "BDMS-HEART-ANALYTICS",
+      "purpose": "Aggregate facility-level service coverage and dated public changes",
+      "state": "NOT_YET_POPULATED",
+      "write_policy": "derived_from_verified_snapshots_only"
+    }
+  ],
+  "boundaries": {
+    "connected": "GitHub repository branch n001-bridge-live",
+    "scheduled_review": "ChatGPT task automation BDMS Heart Monitor; daily flexible schedule at approximately 08:00 Asia/Bangkok",
+    "live_bdms_api": "NOT_CONNECTED",
+    "authenticated_epms": "NOT_CONNECTED",
+    "continuous_monitoring": false,
+    "realtime_individual_location_tracking": false,
+    "physical_staff_presence_inference": false,
+    "patient_data_collection": false
+  },
+  "governing_flow": [
+    "SOURCE",
+    "PERMISSION",
+    "KNOWLEDGE",
+    "EXCHANGE",
+    "INTEGRITY",
+    "HOLD"
+  ],
+  "next_step": "Add the next BDMS facility only after its official heart-center page and network affiliation are verified."
+}
