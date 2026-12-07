@@ -17,8 +17,7 @@ URLS={
  "GSE110436_EMBRYO_ATAC":"https://ftp.ncbi.nlm.nih.gov/geo/series/GSE110nnn/GSE110436/suppl/GSE110436_E8_75_control_ATAC-seq_peaks_annot.txt.gz",
  "GSE126401_CPC_RNA":"https://ftp.ncbi.nlm.nih.gov/geo/series/GSE126nnn/GSE126401/suppl/GSE126401_Day5_CPC_Isl1_quanty_transcripts_diff_expr.txt.gz",
  "GSE126406_EMBRYO_RNA":"https://ftp.ncbi.nlm.nih.gov/geo/series/GSE126nnn/GSE126406/suppl/GSE126406_E8_75_Isl1_KO_quanty_transcripts_diff_expr.txt.gz",
- "GSE80383_RAW":"https://ftp.ncbi.nlm.nih.gov/geo/series/GSE80nnn/GSE80383/suppl/GSE80383_RAW.tar",
- "GSE126398_RAW":"https://ftp.ncbi.nlm.nih.gov/geo/series/GSE126nnn/GSE126398/suppl/GSE126398_RAW.tar",
+ "GSE126398_EMBRYO_CHIP":"https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3597nnn/GSM3597759/suppl/GSM3597759_E8_75_Isl1_ChIP_seq_peaks.txt.gz",
  "mm9_refGene":"https://hgdownload.soe.ucsc.edu/goldenPath/mm9/database/refGene.txt.gz",
 }
 def download(key,url):
@@ -168,13 +167,12 @@ if "GSE126400_peaks" in downloaded:
  parsed=parse_annotated_peak_table("GSE126400_Day5_CPC_Isl1_peaks.txt.gz",raw,"GSE126400","Day5_mouse_CPC")
  chip_annotated.extend(parsed)
  coordinate_audit.append({"source":"GSE126400 Day5 CPC peaks TXT","rows":len(parsed),"build":"mm9","convention":"UNVERIFIED_ANNOTATED_TABLE","status":"PARSED_HOLD_COORDINATE_CONVENTION","header_preview":" | ".join(first)[:1000]})
-# Parse the embryo ChIP peak table from the published GEO archive; one IP only.
-for archive,name,txt in members:
- low=name.lower()
- if "isl1" in low and "chip" in low and "peaks" in low:
-  parsed=parse_annotated_peak_table(name,txt,"GSE126398","E8.75_mouse_embryo")
-  chip_annotated.extend(parsed)
-  coordinate_audit.append({"source":name,"rows":len(parsed),"build":"mm9","convention":"UNVERIFIED_ANNOTATED_TABLE","status":"PARSED_HOLD_SINGLE_IP_AND_COORDINATE_CONVENTION"})
+# Direct published embryonic ISL1 ChIP peak table; one IP only.
+if "GSE126398_EMBRYO_CHIP" in downloaded:
+ raw=read_gz(downloaded["GSE126398_EMBRYO_CHIP"]).decode("utf-8",errors="replace")
+ parsed=parse_annotated_peak_table("GSM3597759_E8_75_Isl1_ChIP_seq_peaks.txt.gz",raw,"GSE126398","E8.75_mouse_embryo")
+ chip_annotated.extend(parsed)
+ coordinate_audit.append({"source":"GSE126398 GSM3597759 embryo ChIP peaks","rows":len(parsed),"build":"mm9","convention":"UNVERIFIED_ANNOTATED_TABLE","status":"PARSED_HOLD_SINGLE_IP_AND_COORDINATE_CONVENTION"})
 # Identify published ATAC BED peak tables and RNA differential-expression tables in GEO archives.
 atac=[]; atac_annotated=[]; rna=[]
 for archive,name,txt in members:
