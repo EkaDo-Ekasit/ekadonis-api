@@ -6,7 +6,7 @@ from pathlib import Path
 import csv, gzip, hashlib, io, json, re, tarfile, urllib.request
 
 OUT=Path("results/isl1_run026"); RAW=OUT/"published_raw"; RAW.mkdir(parents=True,exist_ok=True)
-STATUS=[]; AUDIT=[]; PEAKS=[]; ATAC=[]
+STATUS=[]; AUDIT=[]; PEAKS=[]; ATAC=[]; RNA=[]
 UA="NEBULA-ISL1-RUN026/1.1 (public GEO research)"
 SOURCES=[
  {"id":"GSE126400","context":"Day5_mouse_CPC","build":"mm9","kind":"CHIP","file":"GSE126400_Day5_CPC_Isl1_peaks.txt.gz","url":"https://ftp.ncbi.nlm.nih.gov/geo/series/GSE126nnn/GSE126400/suppl/GSE126400_Day5_CPC_Isl1_peaks.txt.gz","format":"table","convention":"UNKNOWN"},
@@ -188,11 +188,45 @@ for p in PEAKS:
  p["atac_overlap_count"]=len(overlaps)
  p["atac_link"]="OVERLAP" if overlaps else ("NO_OVERLAP_IN_IMPORTED_ATAC" if p["context"]=="Day5_mouse_CPC" and ATAC else "NOT_TESTED_CONTEXT_OR_ATAC_UNAVAILABLE")
  p["rna_link_status"]="GENE_LINK_PENDING"
+# Conservative nearest-TSS association using UCSC mm9 refGene; this is proximity, not enhancer-target proof.
+GENES=[]
+try:
+ gp,gsha,gsize=fetch("https://hgdownload.soe.ucsc.edu/goldenPath/mm9/database/refGene.txt.gz","mm9.refGene.txt.gz")
+ for line in read_text(gp).splitlines():
+  a=line.split("\\t")
+  if len(a)<13 or not chrom_ok(a[2]): continue
+  try:
+   txs,txe=int(a[4]),int(a[5]); strand=a[3]; tss=txs if strand=="+" else txe-1
+   GENES.append({"chrom":a[2],"tss":tss,"symbol":a[12],"strand":strand})
+  except (ValueError,IndexError): continue
+ AUDIT.append({"dataset":"UCSC_mm9_refGene","status":"IMPORTED","sha256":gsha,"bytes":gsize,"transcripts":len(GENES),"url":"https://hgdownload.soe.ucsc.edu/goldenPath/mm9/database/refGene.txt.gz"})
+except Exception as e:
+ AUDIT.append({"dataset":"UCSC_mm9_refGene","status":"HOLD","error":str(e)})
+RNA_BY_GENE={re.sub(r"[^a-z0-9]","",r["gene"].lower()):r for r in RNA}
+for p in PEAKS:
+ if p["context"]!="Day5_mouse_CPC": 
+  p["nearest_gene"]=""; p["nearest_tss_distance_bp"]=""; p["rna_gene_match"]="NOT_TESTED_CONTEXT"; continue
+ mid=(p["start"]+p["end"])//2
+ candidates=[g for g in GENES if g["chrom"]==p["chrom"]]
+ if candidates:
+  nearest=min(candidates,key=lambda g:abs(g["tss"]-mid))
+  dist=0 if p["start"]<=nearest["tss"]<p["end"] else abs(nearest["tss"]-mid)
+  p["nearest_gene"]=nearest["symbol"]; p["nearest_tss_distance_bp"]=dist
+  rr=RNA_BY_GENE.get(re.sub(r"[^a-z0-9]","",nearest["symbol"].lower()))
+  if rr:
+   p["rna_gene_match"]="MATCH_BY_NEAREST_TSS_SYMBOL"
+   p["rna_log2FC"]=rr["log2FC"]; p["rna_padj"]=rr["padj"]; p["rna_pvalue"]=rr["pvalue"]
+   p["gene_link_evidence"]="NEAREST_TSS_PLUS_DAY5_CPC_RNA_DE; CANDIDATE_ONLY"
+  else:
+   p["rna_gene_match"]="NO_SYMBOL_MATCH_IN_RNA_TABLE"
+   p["rna_log2FC"]=""; p["rna_padj"]=""; p["rna_pvalue"]=""; p["gene_link_evidence"]="NEAREST_TSS_ONLY"
+ else:
+  p["nearest_gene"]=""; p["nearest_tss_distance_bp"]=""; p["rna_gene_match"]="NO_REFGENE_ON_CHROM"; p["gene_link_evidence"]="UNAVAILABLE"
 # Export data and diagnostics.
-fields=["dataset","cell_context","genome_build","kind","chromosome","start_0based","end_exclusive","summit_0based","summit_method","score","coordinate_convention","coordinate_valid","atac_overlap_count","atac_link","rna_link_status","coordinate_origin"]
+fields=["dataset","cell_context","genome_build","kind","chromosome","start_0based","end_exclusive","summit_0based","summit_method","score","coordinate_convention","coordinate_valid","atac_overlap_count","atac_link","nearest_gene","nearest_tss_distance_bp","rna_gene_match","rna_log2FC","rna_padj","rna_pvalue","gene_link_evidence","coordinate_origin"]
 with (OUT/"PUBLISHED_PEAKS_NORMALIZED_RUN026.tsv").open("w",newline="") as f:
  w=csv.writer(f,delimiter="\t");w.writerow(fields)
- for p in PEAKS:w.writerow([p["dataset"],p["context"],p["build"],p["kind"],p["chrom"],p["start"],p["end"],p["summit"],p["summit_method"],p["score"],p["coordinate_convention"],p.get("coordinate_valid"),p.get("atac_overlap_count"),p.get("atac_link"),p.get("rna_link_status"),p["origin"]])
+ for p in PEAKS:w.writerow([p["dataset"],p["context"],p["build"],p["kind"],p["chrom"],p["start"],p["end"],p["summit"],p["summit_method"],p["score"],p["coordinate_convention"],p.get("coordinate_valid"),p.get("atac_overlap_count"),p.get("atac_link"),p.get("nearest_gene",""),p.get("nearest_tss_distance_bp",""),p.get("rna_gene_match",""),p.get("rna_log2FC",""),p.get("rna_padj",""),p.get("rna_pvalue",""),p.get("gene_link_evidence",""),p["origin"]])
 with (OUT/"ATAC_PEAKS_GSE81815_RUN026.tsv").open("w",newline="") as f:
  w=csv.writer(f,delimiter="\t");w.writerow(["chromosome","start_0based","end_exclusive","summit_0based","summit_method","score","cell_context","genome_build"])
  for a in ATAC:w.writerow([a["chrom"],a["start"],a["end"],a["summit"],a["summit_method"],a["score"],a["context"],a["build"]])
@@ -200,5 +234,5 @@ with (OUT/"RNA_DIFFERENTIAL_GSE126401_RUN026.tsv").open("w",newline="") as f:
  w=csv.writer(f,delimiter="\t");w.writerow(["gene_or_transcript_id","log2FC","padj","pvalue"])
  for r in globals().get("RNA",[]):w.writerow([r["gene"],r["log2FC"],r["padj"],r["pvalue"]])
 (OUT/"SCHEMA_AUDIT_RUN026.json").write_text(json.dumps(AUDIT,indent=2))
-(OUT/"RUN026_STATUS.txt").write_text("STATUS="+("|".join(STATUS))+"\nCHIP_ROWS="+str(len(PEAKS))+"\nATAC_ROWS="+str(len(ATAC))+"\nRNA_ROWS="+str(len(globals().get("RNA",[])))+"\nRAW_READS_RECOMPUTED=NO\nGSE126398_EMBRYO_CHIP=NOT_IMPORTED_SINGLE_IP_EXPLORATORY_ONLY\nGENE_LINK=NOT_CAUSAL; NEAREST_TSS_LINK_NOT_IMPLEMENTED\nUNKNOWN_COORDINATE_CONVENTION=HOLD\n")
+(OUT/"RUN026_STATUS.txt").write_text("STATUS="+("|".join(STATUS))+"\nCHIP_ROWS="+str(len(PEAKS))+"\nATAC_ROWS="+str(len(ATAC))+"\nRNA_ROWS="+str(len(globals().get("RNA",[])))+"\nRAW_READS_RECOMPUTED=NO\nGSE126398_EMBRYO_CHIP=NOT_IMPORTED_SINGLE_IP_EXPLORATORY_ONLY\nGENE_LINK=NEAREST_TSS_CANDIDATE_ONLY; NOT_CAUSAL; NO_ENHANCER_TARGET_CLAIM\nUNKNOWN_COORDINATE_CONVENTION=HOLD\n")
 print(json.dumps({"status":STATUS,"chip_rows":len(PEAKS),"atac_rows":len(ATAC),"rna_rows":len(globals().get("RNA",[])),"audit":AUDIT},indent=2))
