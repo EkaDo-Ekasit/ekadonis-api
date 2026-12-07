@@ -106,38 +106,3 @@ jobs:
             reports/npc/
           if-no-files-found: warn
           retention-days: 30
-
-  isl1_e875_reanalysis:
-    if: contains(github.event.head_commit.message, 'RUN022')
-    runs-on: ubuntu-latest
-    timeout-minutes: 480
-    steps:
-      - name: Check out analysis branch
-        uses: actions/checkout@v4
-        with:
-          ref: n001-bridge-live
-      - name: Free runner disk
-        run: |
-          sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc
-          df -h
-      - name: Install micromamba environment
-        uses: mamba-org/setup-micromamba@v2
-        with:
-          environment-file: echo/heart/isl1-epigenetic-regulatory-mechanism/reanalysis-run022/environment.yml
-          environment-name: isl1-run022
-          cache-environment: true
-      - name: Download public SRA raw reads and GEO processed references; align and analyze
-        shell: bash -el {0}
-        env:
-          RUN_CHIP: "true"
-          REFERENCE: GRCm39
-        run: |
-          python echo/heart/isl1-epigenetic-regulatory-mechanism/reanalysis-run022/run_pipeline.py
-      - name: Upload RUN022 analysis artifacts
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: isl1-e875-run022-results
-          path: results/isl1_run022/
-          if-no-files-found: warn
-          retention-days: 30
