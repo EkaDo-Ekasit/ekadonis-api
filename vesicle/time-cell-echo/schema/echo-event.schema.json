@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/nebula/time-cell-echo/echo-event.schema.json",
+  "title": "NEBULA Time-Cell Echo Event",
+  "description": "Portable, append-only event envelope. SIMULATION_ONLY; no self-propagation.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "capsule_id",
+    "event_id",
+    "sequence",
+    "source",
+    "source_time",
+    "observed_at",
+    "recorded_at",
+    "scope",
+    "permission",
+    "state",
+    "message",
+    "previous_hash",
+    "event_hash"
+  ],
+  "properties": {
+    "capsule_id": {"const": "TIME-CELL-ECHO-VESICLE"},
+    "event_id": {"type": "string", "minLength": 1},
+    "sequence": {"type": "integer", "minimum": 1},
+    "source": {"type": "string", "minLength": 1},
+    "source_time": {"type": ["string", "null"], "format": "date-time"},
+    "observed_at": {"type": "string", "format": "date-time"},
+    "recorded_at": {"type": "string", "format": "date-time"},
+    "scope": {"type": "string", "minLength": 1},
+    "permission": {"enum": ["HOLD", "APPROVED", "REJECTED"]},
+    "state": {"enum": ["SIMULATION_ONLY", "RECEIVED", "VALIDATED", "IMPORTED", "EXPIRED"]},
+    "message": {"type": "string", "maxLength": 4096},
+    "ttl_seconds": {"type": ["integer", "null"], "minimum": 0},
+    "previous_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "event_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  }
+}
