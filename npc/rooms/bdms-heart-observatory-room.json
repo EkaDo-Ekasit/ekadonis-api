@@ -43,6 +43,27 @@
       "purpose": "Aggregate facility-level service coverage and dated public changes across all BDMS brands",
       "state": "NOT_YET_POPULATED",
       "write_policy": "derived_from_verified_snapshots_only"
+    },
+    {
+      "id": "BDMS-HEART-PORTFOLIO-60",
+      "path": "research/bdms/bdms_network_facilities_3q2026.json",
+      "purpose": "Numbered 60-entry BDMS portfolio roster transcribed from 3Q26 analyst appendix with provenance and unresolved reconciliation",
+      "state": "GITHUB_OBSERVED",
+      "write_policy": "append_only_preserve_source_versions"
+    },
+    {
+      "id": "BDMS-HEART-COVERAGE-60",
+      "path": "research/bdms/heart_center_coverage_60.json",
+      "purpose": "Facility-by-facility public heart service verification queue; NOT_ASSESSED never means no service",
+      "state": "GITHUB_OBSERVED",
+      "write_policy": "evidence_gated_updates"
+    },
+    {
+      "id": "BDMS-GEO-FACILITY-QUEUE",
+      "path": "research/bdms/facility_geospatial_queue.json",
+      "purpose": "Verified facility address and coordinate enrichment queue; coordinates remain null until sourced",
+      "state": "GITHUB_OBSERVED",
+      "write_policy": "verified_geocodes_only"
     }
   ],
   "boundaries": {
@@ -63,6 +84,6 @@
     "INTEGRITY",
     "HOLD"
   ],
-  "next_step": "Add the next BDMS facility only after its official heart-center page and network affiliation are verified.",
+  "next_step": "Run the 60-facility heart-service and geospatial verification worklists in parallel; preserve source discrepancies as HOLD.",
   "research_mode": "NETWORK_WIDE_PARALLEL"
 }
