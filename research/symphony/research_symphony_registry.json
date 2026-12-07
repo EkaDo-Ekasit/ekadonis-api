@@ -1,0 +1,194 @@
+{
+  "root": "1co-TGPSC-Hold",
+  "project": "NEBULA N-001",
+  "concept": "THE LUMINOUS BLACK HOLE",
+  "date": "2026-12-07",
+  "version": "NO_VERSION",
+  "mode": "RESEARCH_DESIGN_SIMULATION_ONLY",
+  "branch": "n001-bridge-live",
+  "policy": [
+    "ADD MORE, NEVER ERASE",
+    "VERIFY BEFORE INTEGRATION"
+  ],
+  "workflow": [
+    "DISCOVER",
+    "PERMISSION",
+    "CAPTURE",
+    "PRESERVE",
+    "NORMALIZE",
+    "VALIDATE",
+    "ANALYZE",
+    "HUMAN_REVIEW",
+    "CLASSIFY",
+    "APPEND_ECHO",
+    "AUDIT_EXPORT"
+  ],
+  "evidence_states": [
+    "VERIFIED",
+    "DISPUTED",
+    "USER_PROVIDED",
+    "SIMULATION",
+    "UNKNOWN",
+    "HOLD",
+    "PENDING",
+    "NOT_FOUND_IN_SEARCH"
+  ],
+  "workstreams": [
+    {
+      "id": "RS-01",
+      "name": "AI Platform and Agent Interoperability",
+      "status": "PUBLIC_DOC_REVIEW_DESIGN_ONLY",
+      "record": "research/ai-interoperability/MINTRA_SYSTEM_UPDATE_2026-12-07.md",
+      "findings": [
+        "MCP candidate for host-to-tools/resources",
+        "A2A candidate for independent agent task exchange",
+        "REST/OpenAPI for deterministic APIs"
+      ],
+      "pending": [
+        "platform capability/auth matrix",
+        "synthetic adapter tests"
+      ],
+      "live_connection": false
+    },
+    {
+      "id": "RS-02",
+      "name": "NEBULA Pheromone Communication Network",
+      "status": "ARCHITECTURE_ONLY_NO_LIVE_BUS",
+      "record": "docs/N001_NEBULA_PHEROMONE_COMMUNICATION_NETWORK_2026-12-07.md",
+      "findings": [
+        "stigmergy-inspired typed event coordination",
+        "provenance and acknowledgement model"
+      ],
+      "pending": [
+        "mock transport and replay tests"
+      ],
+      "live_connection": false
+    },
+    {
+      "id": "RS-03",
+      "name": "G01 sLPM MELA/HESTA Cell Atlas",
+      "status": "PARTIAL_AUDIT_RAW_DATA_PENDING",
+      "records": [
+        "docs/G01_sLPM_FOUND_NOT_FOUND_RESEARCH_UPDATE_2026-12-07.md",
+        "docs/G01_sLPM_PEtracer_S2-S4_HESTA_CROSSWALK_AUDIT_2026-12-07.md"
+      ],
+      "findings": [
+        "MELA mouse heritable lineage evidence",
+        "Gata6 marker lists in mouse IDs 71,75d,80e",
+        "HESTA human spatial data, not lineage tracing"
+      ],
+      "pending": [
+        "raw S2/S3/S4 supplementary CSV",
+        "HESTA GATA6 feature-level query"
+      ],
+      "separation": [
+        "mouse_vs_human",
+        "stage",
+        "embryo",
+        "tissue_region",
+        "spatial_bin"
+      ]
+    },
+    {
+      "id": "RS-04",
+      "name": "G01 Cardiac Electrogenesis",
+      "status": "PUBLIC_SOURCE_REVIEW_CONCEPTUAL",
+      "record": "echo/heart/G01_SLM_TO_CARDIAC_ELECTROGENESIS_RESEARCH_RUN011_2026-12-07.md",
+      "findings": [
+        "BIO_TIME, PHYSIO_TIME and TGPSC_CELL_TIME are distinct",
+        "first twitch, propagating wave and coordinated beat are distinct"
+      ],
+      "pending": [
+        "evidence-linked developmental event timeline"
+      ]
+    },
+    {
+      "id": "RS-05",
+      "name": "G01 Real ECG Heart Signal Atlas",
+      "status": "ARCHITECTURE_SOURCE_AUDIT_WAVEFORMS_PENDING",
+      "records": [
+        "docs/G01_HEART_REAL_ECG_WAVEFORM_SOURCE_AUDIT_2026-12-07.md",
+        "docs/G01_RESEARCH_MONITORING_ECG_LIS_ARCHITECTURE_2026-12-07.md"
+      ],
+      "datasets": [
+        "LUDB",
+        "QTDB",
+        "MIT-BIH",
+        "PTB-XL",
+        "MIMIC-IV-ECG"
+      ],
+      "pending": [
+        "LUDB waveform retrieval/QC",
+        "real waveform payload analysis"
+      ],
+      "simulation_boundary": "ARAYA EKG Echo is not real ECG unless source waveform payload is present"
+    },
+    {
+      "id": "RS-06",
+      "name": "BDMS N Health Heart Network Observatory",
+      "status": "PUBLIC_SOURCE_REGISTERED_RECONCILIATION_HOLD",
+      "records": [
+        "docs/BDMS_NHEALTH_HEART_SIGNAL_PUBLIC_SOURCE_MAP_2026-12-07.md",
+        "research/bdms/BDMS_NETWORK_DATA_AUDIT_2026-12-07.md"
+      ],
+      "findings": [
+        "60 numbered hospital entries transcribed from 3Q26 issuer appendix",
+        "November appendix beds sum 9257",
+        "July investor summary reports 9297"
+      ],
+      "pending": [
+        "reconcile snapshots",
+        "audit 60 cardiac service entries and coordinates"
+      ],
+      "access_boundary": "No BDMS/N Health LIS or patient-level access performed"
+    },
+    {
+      "id": "RS-07",
+      "name": "ARAYA Time Cell Persistent Knowledge",
+      "status": "DESIGN_SIMULATION_ONLY",
+      "record": "docs/ARAYA_ARCHITECTURE.md",
+      "findings": [
+        "source/permission-gated local-first echo ledger",
+        "memory is not proof"
+      ],
+      "pending": [
+        "implementation and restore/reproducibility tests"
+      ]
+    },
+    {
+      "id": "RS-08",
+      "name": "Other NEBULA Canon Research Boards",
+      "status": "INDEXED_NOT_FULLY_REAUDITED",
+      "record": "docs/NEBULA_CANON_INDEX.md",
+      "domains": [
+        "MH370",
+        "astrophysics",
+        "orbital mechanics",
+        "COGOS-001/cellular",
+        "ATP/mitochondria",
+        "cytokines/vesicle transport",
+        "plasma/engineering",
+        "cryptography",
+        "NBTC 6 GHz",
+        "Riemann/Lean",
+        "Voyager 1",
+        "Dvaravati",
+        "DBD/company checks",
+        "Buddhism"
+      ],
+      "pending": [
+        "topic-specific source audit as each workstream resumes"
+      ]
+    }
+  ],
+  "controls": [
+    "USER-PROVIDED != VERIFIED",
+    "UNKNOWN SOURCE = HOLD",
+    "NOT_FOUND_IN_SEARCH != PROOF_OF_ABSENCE",
+    "NO_SECRETS_IN_GITHUB",
+    "NO_PRIVATE_PATIENT_OR_LIS_DATA",
+    "NO_AUTONOMOUS_WRITES",
+    "NO_LIVE_SYNC_CLAIM_WITHOUT_EVIDENCE",
+    "main untouched"
+  ]
+}
