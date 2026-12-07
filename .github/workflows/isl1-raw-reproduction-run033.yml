@@ -103,3 +103,5 @@ jobs:
           path: results/RUN033_AGGREGATE/
           if-no-files-found: error
           retention-days: 90
+
+# RUN033 pipeline revision includes pinned MACS 1.4.3 and GEO coordinate-proxy audit.
