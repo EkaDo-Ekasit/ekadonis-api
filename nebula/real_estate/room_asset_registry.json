@@ -1,0 +1,110 @@
+{
+  "policy": "NO_VERSION",
+  "change_rule": "ADD_MORE_NEVER_ERASE",
+  "project_root": "1co-TGPSC-Hold",
+  "project_id": "NEBULA_N-001",
+  "module_id": "N001-DREX-001",
+  "name": "NEBULA DIGITAL REAL ESTATE EXCHANGE",
+  "mode": "DESIGN_AND_SIMULATION_ONLY",
+  "status": "SPECIFICATION_RECORDED_NOT_LIVE",
+  "repository": "EkaDo-Ekasit/ekadonis-api",
+  "working_branch": "n001-bridge-live",
+  "protected_branch": "main",
+  "credential_policy": {
+    "github_token_is_currency": false,
+    "github_token_is_pheromone": false,
+    "share_owner_token_with_tenants": false,
+    "minimum_scope": true,
+    "default_access": "READ_ONLY",
+    "secret_values_may_be_committed": false
+  },
+  "lifecycle": [
+    "DRAFT",
+    "EVIDENCE_REVIEW",
+    "PERMISSION_REVIEW",
+    "LISTED",
+    "REQUESTED",
+    "APPROVED",
+    "ACTIVE",
+    "EXPIRED",
+    "REVOKED",
+    "REJECTED",
+    "CANCELLED",
+    "HOLD",
+    "DISPUTED"
+  ],
+  "resource_classes": [
+    "RESEARCH_ROOM",
+    "ARCHIVE_ROOM",
+    "SIMULATION_SLOT",
+    "COLLABORATION_SPACE",
+    "VIRTUAL_ASSET_RECORD"
+  ],
+  "resources": [
+    {
+      "resource_id": "ROOM-GITHUB-HEART",
+      "resource_class": "RESEARCH_ROOM",
+      "room_ref": "GITHUB-HEART",
+      "state": "GITHUB_REPOSITORY_OBSERVED",
+      "evidence_status": "GITHUB_OBSERVED",
+      "access_default": "READ_ONLY",
+      "external_tenant_connected": false
+    },
+    {
+      "resource_id": "ROOM-NEBULA-ARCHIVE",
+      "resource_class": "ARCHIVE_ROOM",
+      "room_ref": "NEBULA-ARCHIVE",
+      "state": "REGISTERED_LABEL_NOT_CONNECTED",
+      "evidence_status": "PENDING",
+      "access_default": "HOLD",
+      "external_tenant_connected": false
+    },
+    {
+      "resource_id": "ROOM-RESEARCH-INBOX",
+      "resource_class": "RESEARCH_ROOM",
+      "room_ref": "RESEARCH-INBOX",
+      "state": "REGISTERED_LABEL_NOT_CONNECTED",
+      "evidence_status": "PENDING",
+      "access_default": "HOLD",
+      "external_tenant_connected": false
+    },
+    {
+      "resource_id": "ASSET-STAR-UNSPECIFIED",
+      "resource_class": "VIRTUAL_ASSET_RECORD",
+      "display_name": "User-reported purchased star; platform and evidence not yet identified",
+      "state": "HOLD",
+      "evidence_status": "USER_REPORTED",
+      "ownership_verified": false,
+      "listing_enabled": false
+    },
+    {
+      "resource_id": "ASSET-NEBULA-LAND-UNSPECIFIED",
+      "resource_class": "VIRTUAL_ASSET_RECORD",
+      "display_name": "User-reported NEBULA land; platform and evidence not yet identified",
+      "state": "HOLD",
+      "evidence_status": "USER_REPORTED",
+      "ownership_verified": false,
+      "listing_enabled": false
+    }
+  ],
+  "exchange_policy": {
+    "initial_mode": "REQUEST_AND_MANUAL_REVIEW_ONLY",
+    "payment_enabled": false,
+    "github_token_exchange_enabled": false,
+    "autonomous_lease_enabled": false,
+    "automatic_global_routing": false,
+    "human_review_required": true
+  },
+  "evidence_policy": {
+    "unknown_source": "HOLD",
+    "user_reported_is_not_verified": true,
+    "logical_room_is_not_proof_of_deployed_service": true,
+    "virtual_asset_is_not_physical_land_title": true
+  },
+  "recorded_at": "2026-12-07T23:24:00+07:00",
+  "lineage_refs": [
+    "docs/N001_NEBULA_PHEROMONE_COMMUNICATION_NETWORK_2026-12-07.md",
+    "docs/NEBULA_GITHUB_HEART_AUTHORITY_GOVERNANCE_2026-12-07.md",
+    "npc/rooms/versionless-room-time-registry.json"
+  ]
+}
