@@ -1,0 +1,81 @@
+{
+  "capsule_id": "NPC-QUANTUM-HARDWARE-QEM-PORTABLE-2026-12-08",
+  "title": "NEBULA Quantum Hardware and Error Mitigation source register",
+  "as_of": "2026-12-08",
+  "status": "ADDITIVE_RESEARCH_REGISTER; CLAIMS_SCOPED; NO_HARDWARE_TEST",
+  "policy": {
+    "add_more_never_erase": true,
+    "preserve_user_source": true,
+    "local_simulation_only": true,
+    "global_fanout": "HOLD",
+    "external_delivery": false,
+    "automatic_execution": false,
+    "ack": "RECEIPT_ONLY"
+  },
+  "records": [
+    {
+      "id": "IBM-NIGHTHAWK-R2",
+      "topic": "superconducting",
+      "claim": "120 programmable qubits; 458 physical quantum elements including couplers and reset elements",
+      "evidence": "vendor documentation",
+      "url": "https://quantum.cloud.ibm.com/docs/en/ibm-quantum-compute/processor-types",
+      "status": "VERIFIED_VENDOR_SPEC; DO_NOT_LABEL_458_AS_PROGRAMMABLE"
+    },
+    {
+      "id": "GOOGLE-WILLOW",
+      "topic": "superconducting/QEC",
+      "claim": "105-qubit processor; below-threshold surface-code memory demonstrated in specified experiment",
+      "evidence": "Google research and Nature paper",
+      "url": "https://research.google/blog/making-quantum-error-correction-work/",
+      "status": "PUBLISHED_RESULT; NOT_GENERAL_FAULT_TOLERANCE"
+    },
+    {
+      "id": "QUANTINUUM-HELIOS",
+      "topic": "trapped-ion",
+      "claim": "98 fully connected physical qubits; 99.921% average 2Q fidelity; logical-qubit figures require error-detected/error-corrected distinction",
+      "evidence": "vendor product page and Nature paper",
+      "url": "https://www.quantinuum.com/products-solutions/quantinuum-systems/helios",
+      "status": "VERIFIED_WITH_SCOPE"
+    },
+    {
+      "id": "ATOM-AC1000",
+      "topic": "neutral-atom",
+      "claim": "vendor reports >1,200 physical qubits, all-to-all, >99.6% 2Q fidelity",
+      "evidence": "vendor specification",
+      "url": "https://atom-computing.com/ac1000/",
+      "status": "VENDOR_SPEC_PENDING_INDEPENDENT_BENCHMARK"
+    },
+    {
+      "id": "IBM-QEM",
+      "topic": "QEM",
+      "claim": "PEC, ZNE, TREX documented in IBM Quantum/Qiskit Mitigation",
+      "evidence": "official docs",
+      "url": "https://quantum.cloud.ibm.com/docs/en/guides/error-mitigation-and-suppression-techniques",
+      "status": "VERIFIED_METHOD_SUPPORT"
+    },
+    {
+      "id": "MITIQ-CDR",
+      "topic": "QEM",
+      "claim": "Mitiq documents ZNE, PEC, CDR and dynamical decoupling",
+      "evidence": "official docs",
+      "url": "https://mitiq.readthedocs.io/en/stable/",
+      "status": "VERIFIED_SOFTWARE_DOCUMENTATION"
+    },
+    {
+      "id": "PHOTONIC-PLATFORMS",
+      "topic": "photonic",
+      "claim": "PsiQuantum/Xanadu modality retained; room-temperature/manufacturability claims not verified to a comparable 2026 system spec in this pass",
+      "evidence": "not yet sufficient",
+      "url": "",
+      "status": "HOLD"
+    },
+    {
+      "id": "ROADMAP-2029",
+      "topic": "roadmap",
+      "claim": "2029 fault-tolerant target is company-specific (e.g. IBM Starling), not industry-wide consensus",
+      "evidence": "IBM roadmap",
+      "url": "https://www.ibm.com/roadmaps/quantum/2030/",
+      "status": "VENDOR_TARGET_NOT_GUARANTEE"
+    }
+  ]
+}
