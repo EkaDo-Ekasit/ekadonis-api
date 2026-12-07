@@ -1,0 +1,11 @@
+"""NEBULA nucleotide room metadata; project-local numeric ID only."""
+REGISTRY_ID = "NEBULA-NUCLEOTIDE-NUMERIC-V1"
+NUMERIC_ID = "05"
+NUCLEOTIDE_CODE = "dAMP"
+SYMBOL = "dA"
+NAME = "Deoxyadenosine 5′-monophosphate"
+NUCLEIC_ACID_CLASS = "DNA"
+SUGAR = "2′-deoxyribose"
+NITROGENOUS_BASE = "adenine"
+PHOSPHATE_COUNT = 1
+SCOPE = "PROJECT_LOCAL_NUMERIC_ID"

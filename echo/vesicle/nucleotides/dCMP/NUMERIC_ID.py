@@ -1,0 +1,11 @@
+"""NEBULA nucleotide room metadata; project-local numeric ID only."""
+REGISTRY_ID = "NEBULA-NUCLEOTIDE-NUMERIC-V1"
+NUMERIC_ID = "06"
+NUCLEOTIDE_CODE = "dCMP"
+SYMBOL = "dC"
+NAME = "Deoxycytidine 5′-monophosphate"
+NUCLEIC_ACID_CLASS = "DNA"
+SUGAR = "2′-deoxyribose"
+NITROGENOUS_BASE = "cytosine"
+PHOSPHATE_COUNT = 1
+SCOPE = "PROJECT_LOCAL_NUMERIC_ID"

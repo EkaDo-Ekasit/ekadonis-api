@@ -1,0 +1,11 @@
+"""NEBULA nucleotide room metadata; project-local numeric ID only."""
+REGISTRY_ID = "NEBULA-NUCLEOTIDE-NUMERIC-V1"
+NUMERIC_ID = "02"
+NUCLEOTIDE_CODE = "CMP"
+SYMBOL = "C"
+NAME = "Cytidine 5′-monophosphate"
+NUCLEIC_ACID_CLASS = "RNA"
+SUGAR = "ribose"
+NITROGENOUS_BASE = "cytosine"
+PHOSPHATE_COUNT = 1
+SCOPE = "PROJECT_LOCAL_NUMERIC_ID"

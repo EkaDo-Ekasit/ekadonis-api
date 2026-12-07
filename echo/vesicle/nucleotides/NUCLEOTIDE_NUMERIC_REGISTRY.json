@@ -1,0 +1,88 @@
+{
+  "registry_id": "NEBULA-NUCLEOTIDE-NUMERIC-V1",
+  "scope": "PROJECT_LOCAL_NUMERIC_ID",
+  "mapping_rule": "Stable two-digit IDs for canonical RNA and DNA nucleoside 5′-monophosphates; do not renumber.",
+  "selection": "Eight canonical monophosphate rooms: four ribonucleotides (AMP,CMP,GMP,UMP) and four deoxyribonucleotides (dAMP,dCMP,dGMP,dTMP). Diphosphate and triphosphate species are related compounds, not merged into these rooms.",
+  "entries": [
+    {
+      "numeric_id": "01",
+      "code": "AMP",
+      "symbol": "A",
+      "name": "Adenosine 5′-monophosphate",
+      "nucleic_acid_class": "RNA",
+      "sugar": "ribose",
+      "nitrogenous_base": "adenine",
+      "phosphate_count": 1
+    },
+    {
+      "numeric_id": "02",
+      "code": "CMP",
+      "symbol": "C",
+      "name": "Cytidine 5′-monophosphate",
+      "nucleic_acid_class": "RNA",
+      "sugar": "ribose",
+      "nitrogenous_base": "cytosine",
+      "phosphate_count": 1
+    },
+    {
+      "numeric_id": "03",
+      "code": "GMP",
+      "symbol": "G",
+      "name": "Guanosine 5′-monophosphate",
+      "nucleic_acid_class": "RNA",
+      "sugar": "ribose",
+      "nitrogenous_base": "guanine",
+      "phosphate_count": 1
+    },
+    {
+      "numeric_id": "04",
+      "code": "UMP",
+      "symbol": "U",
+      "name": "Uridine 5′-monophosphate",
+      "nucleic_acid_class": "RNA",
+      "sugar": "ribose",
+      "nitrogenous_base": "uracil",
+      "phosphate_count": 1
+    },
+    {
+      "numeric_id": "05",
+      "code": "dAMP",
+      "symbol": "dA",
+      "name": "Deoxyadenosine 5′-monophosphate",
+      "nucleic_acid_class": "DNA",
+      "sugar": "2′-deoxyribose",
+      "nitrogenous_base": "adenine",
+      "phosphate_count": 1
+    },
+    {
+      "numeric_id": "06",
+      "code": "dCMP",
+      "symbol": "dC",
+      "name": "Deoxycytidine 5′-monophosphate",
+      "nucleic_acid_class": "DNA",
+      "sugar": "2′-deoxyribose",
+      "nitrogenous_base": "cytosine",
+      "phosphate_count": 1
+    },
+    {
+      "numeric_id": "07",
+      "code": "dGMP",
+      "symbol": "dG",
+      "name": "Deoxyguanosine 5′-monophosphate",
+      "nucleic_acid_class": "DNA",
+      "sugar": "2′-deoxyribose",
+      "nitrogenous_base": "guanine",
+      "phosphate_count": 1
+    },
+    {
+      "numeric_id": "08",
+      "code": "dTMP",
+      "symbol": "dT",
+      "name": "Deoxythymidine 5′-monophosphate",
+      "nucleic_acid_class": "DNA",
+      "sugar": "2′-deoxyribose",
+      "nitrogenous_base": "thymine",
+      "phosphate_count": 1
+    }
+  ]
+}
