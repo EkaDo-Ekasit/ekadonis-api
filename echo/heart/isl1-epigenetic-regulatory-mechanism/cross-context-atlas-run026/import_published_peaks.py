@@ -5,7 +5,7 @@ No raw-read reprocessing; no causal claims. Unknown schemas/conventions remain H
 from pathlib import Path
 import csv, gzip, hashlib, io, json, re, tarfile, urllib.request
 
-OUT=Path("results/isl1_run026"); RAW=OUT/"published_raw"; RAW.mkdir(parents=True,exist_ok=True)
+OUT=Path("results/isl1_run026"); RAW=Path("work/isl1_run026_raw"); RAW.mkdir(parents=True,exist_ok=True)
 STATUS=[]; AUDIT=[]; PEAKS=[]; ATAC=[]; RNA=[]
 UA="NEBULA-ISL1-RUN026/1.1 (public GEO research)"
 SOURCES=[
