@@ -1,0 +1,99 @@
+{
+  "root": "1co-TGPSC-Hold",
+  "project": "NEBULA_N-001",
+  "module": "N001-THAI-PARLIAMENT-PH-001",
+  "name": "THAI_PARLIAMENT_PUBLIC_INFORMATION_PHEROMONE",
+  "mode": "RESEARCH_LOCAL_SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "policy": "ADD_MORE_NEVER_ERASE",
+  "default_scope": "LOCAL",
+  "signal_types": [
+    "P01_AGENDA_SCENT",
+    "P02_EVIDENCE_SCENT",
+    "P03_QUESTION_SCENT",
+    "P04_FOLLOW_UP_SCENT",
+    "P05_PUBLIC_IMPACT_SCENT",
+    "P06_INTEGRITY_SCENT"
+  ],
+  "record_types": [
+    "AGENDA",
+    "SPEECH_CLAIM",
+    "DOCUMENT",
+    "BILL",
+    "QUESTION",
+    "RESPONSE",
+    "VOTE",
+    "FOLLOW_UP",
+    "CORRECTION"
+  ],
+  "evidence_status": [
+    "VERIFIED_FROM_PRIMARY_SOURCE",
+    "SECONDARY_SOURCE",
+    "DISPUTED",
+    "UNKNOWN",
+    "HOLD"
+  ],
+  "claim_classes": [
+    "ALLEGATION",
+    "OFFICIAL_STATEMENT",
+    "PRIMARY_DOCUMENT",
+    "ANALYSIS",
+    "ADJUDICATED_FINDING"
+  ],
+  "source_policy": {
+    "priority_1": "OFFICIAL_PARLIAMENTARY_AND_GOVERNMENT_PRIMARY_SOURCES",
+    "priority_2": "REPUTABLE_SECONDARY_REPORTING_LABELLED_AS_SECONDARY",
+    "social_posts": "LEADS_ONLY_UNKNOWN_SOURCE_HOLD",
+    "required_fields": [
+      "source_url",
+      "source_title",
+      "publisher",
+      "retrieved_at",
+      "evidence_status"
+    ]
+  },
+  "safeguards": {
+    "public_information_only": true,
+    "political_persuasion": false,
+    "voter_or_representative_microtargeting": false,
+    "psychological_or_ideological_profiling": false,
+    "popularity_or_loyalty_scoring": false,
+    "automated_outreach": false,
+    "automatic_execution": false,
+    "human_review_for_analysis": true,
+    "append_only_corrections": true
+  },
+  "routing": {
+    "global_fanout": "HOLD",
+    "external_notifications": "NOT_AUTHORIZED",
+    "ack_means": "RECEIPT_OR_PROCESSING_ONLY_NOT_AGREEMENT_OR_TRUTH"
+  },
+  "integrations": {
+    "github": "DOCUMENTATION_AND_VERSIONED_TESTS_ONLY",
+    "data": "NO_DATASET_OR_WORKSPACE_VERIFIED",
+    "slack": "NO_DESTINATION_IDENTIFIED_NO_POST",
+    "supabase": "NO_CONNECTED_PROJECT_FOUND_NO_DATABASE_CHANGE",
+    "spotify": "OUT_OF_SCOPE",
+    "apple_music": "OUT_OF_SCOPE",
+    "binance": "OUT_OF_SCOPE"
+  },
+  "status": {
+    "specification": "RECORDED_ON_GITHUB",
+    "source_ingestion": "NOT_RUN",
+    "live_monitoring": "NOT_IMPLEMENTED",
+    "deployment": "NOT_PERFORMED"
+  },
+  "invariants": [
+    "SOURCE",
+    "PERMISSION",
+    "KNOWLEDGE",
+    "EXCHANGE",
+    "INTEGRITY",
+    "HOLD",
+    "ADD_MORE_NEVER_ERASE",
+    "VERIFY_BEFORE_INTEGRATION",
+    "USER_PROVIDED_NOT_EQUAL_VERIFIED",
+    "UNKNOWN_SOURCE_HOLD",
+    "SIMULATION_NOT_LIVE_OPERATION"
+  ]
+}
