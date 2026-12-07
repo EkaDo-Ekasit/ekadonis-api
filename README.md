@@ -13,7 +13,7 @@ It is the project's architectural "heart"; it is not by itself an always-on runt
 
 ## Start here
 
-1. [GitHub Heart & Delegated Authority Charter](docs/NEBULA_GITHUB_HEART_AUTHORITY_GOVERNANCE_2026-12-07.md) — owner authority, Mintra's standing delegated scope, action permissions, six gates, integration states and safety invariants.
+1. [NEBULA Pheromone Communication Network (NPC) — research and design specification](docs/N001_NEBULA_PHEROMONE_COMMUNICATION_NETWORK_2026-12-07.md) — ant-inspired stigmergy, local/global signal routing, envelope schema, GitHub credential boundaries, webhook security, feedback/decay/correction, threat model and simulation test plan.\n2. [GitHub Heart & Delegated Authority Charter](docs/NEBULA_GITHUB_HEART_AUTHORITY_GOVERNANCE_2026-12-07.md) — owner authority, Mintra's standing delegated scope, action permissions, six gates, integration states and safety invariants.
 2. [G01 sLPM FOUND / NOT FOUND Research Update](docs/G01_sLPM_FOUND_NOT_FOUND_RESEARCH_UPDATE_2026-12-07.md) — internal/external search results and pending evidence.
 3. [G01 sLPM PEtracer / HESTA record](docs/G01_sLPM_PEtracer_HESTA_2026-12-07.md) — lineage/spatial research record.
 4. [G01 sLPM S2-S4 / HESTA crosswalk audit](docs/G01_sLPM_PEtracer_S2-S4_HESTA_CROSSWALK_AUDIT_2026-12-07.md) — crosswalk audit.
