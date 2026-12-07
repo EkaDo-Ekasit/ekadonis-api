@@ -12,6 +12,12 @@ This repository is the canonical, inspectable project record for NEBULA N-001: r
 
 It is the project's architectural "heart"; it is not by itself an always-on runtime, an autonomous agent, a universal credential, or a bridge to every external service or physical device.
 
+## ISL1 Gao 2019 raw-read reproduction — RUN033
+
+- [RUN033 protocol and provenance](echo/heart/isl1-epigenetic-regulatory-mechanism/symphony-run033/README_RUN033.md) — four-replicate FASTQ checksum, mm9 alignment, MACS14 peak calling, blacklist filtering, replicate consensus and coordinate-level audit. Raw reprocessing status is determined only by the GitHub Actions run and its artifacts; no forced 42% threshold.
+- [RUN033 replicate manifest](echo/heart/isl1-epigenetic-regulatory-mechanism/symphony-run033/REPLICATE_MANIFEST_RUN033.json)
+- [RUN033 workflow](.github/workflows/isl1-raw-reproduction-run033.yml)
+
 ## Start here
 
 1. [NPC-ENGINE — versionless coordination and time provenance](docs/NPC_ENGINE_VERSIONLESS_TIME_PROVENANCE.md) — NO_VERSION policy, source/discovery/receipt timestamps, TTL, corroboration, supersession and retraction.
