@@ -106,7 +106,7 @@ def parse_table(txt,source):
    if scorei is not None and len(a)>scorei:
     try:score=float(a[scorei])
     except ValueError:pass
-   rows.append({"dataset":source["id"],"context":source["context"],"build":source["build"],"kind":source["kind"],"chrom":a[ci],"start":st,"end":en,"summit":summit,"summit_method":method,"score":score,"coordinate_convention":source["convention"],"reported_tss_distance":(int(float(a[dti])) if dti is not None and len(a)>dti and re.match(r"^-?\\d+$",a[dti]) else None),"refseq":(a[rfi] if rfi is not None and len(a)>rfi else ""),"gene_symbol":(a[syi] if syi is not None and len(a)>syi else ""),"raw_start":rawst,"raw_end":rawen,"origin":"PUBLISHED_PROCESSED"})
+   rows.append({"dataset":source["id"],"context":source["context"],"build":source["build"],"kind":source["kind"],"chrom":a[ci],"start":st,"end":en,"summit":summit,"summit_method":method,"score":score,"coordinate_convention":source["convention"],"reported_tss_distance":(int(float(a[dti])) if dti is not None and len(a)>dti and re.match(r"^-?\d+$",a[dti]) else None),"refseq":(a[rfi] if rfi is not None and len(a)>rfi else ""),"gene_symbol":(a[syi] if syi is not None and len(a)>syi else ""),"raw_start":rawst,"raw_end":rawen,"origin":"PUBLISHED_PROCESSED"})
   except (ValueError,IndexError):continue
  return rows,{"schema":"tabular","header":fields,"coordinate_columns":{"chrom":fields[ci],"start":fields[si],"end":fields[ei]},"rows_parsed":len(rows)}
 def parse_rna(txt):
@@ -196,11 +196,11 @@ try:
 except Exception as e:
  CHRS={}; AUDIT.append({"dataset":"UCSC_mm9_chrom_sizes","status":"HOLD","error":str(e)})
 # Infer GSE126400 coordinate convention empirically from its RefSeq and distance_to_TSS annotations.
-REFSEQ={re.sub(r"\\.\\d+$","",g["refseq"]):g for g in GENES}
+REFSEQ={re.sub(r"\.\d+$","",g["refseq"]):g for g in GENES}
 gse=[p for p in PEAKS if p["dataset"]=="GSE126400" and p.get("reported_tss_distance") is not None and p.get("refseq")]
 counts={"BED_0_BASED_HALF_OPEN":0,"HOMER_1_BASED_INCLUSIVE":0}; tested=0
 for p in gse:
- g=REFSEQ.get(re.sub(r"\\.\\d+$","",p["refseq"]))
+ g=REFSEQ.get(re.sub(r"\.\d+$","",p["refseq"]))
  if not g: continue
  tested+=1; d=p["reported_tss_distance"]
  mids={"BED_0_BASED_HALF_OPEN":(p["raw_start"]+p["raw_end"])/2,"HOMER_1_BASED_INCLUSIVE":(p["raw_start"]-1+p["raw_end"])/2}
@@ -241,11 +241,11 @@ try:
 except Exception as e:
  AUDIT.append({"dataset":"UCSC_mm9_refGene","status":"HOLD","error":str(e)})
 # Verify GSE126400 coordinate convention against published RefSeq and distance_to_TSS annotations.
-REFSEQ={re.sub(r"\\.\\d+$","",g["refseq"]):g for g in GENES}
+REFSEQ={re.sub(r"\.\d+$","",g["refseq"]):g for g in GENES}
 gse=[p for p in PEAKS if p["dataset"]=="GSE126400" and p.get("reported_tss_distance") is not None and p.get("refseq")]
 counts={"BED_0_BASED_HALF_OPEN":0,"HOMER_1_BASED_INCLUSIVE":0}; tested=0
 for p in gse:
- g=REFSEQ.get(re.sub(r"\\.\\d+$","",p["refseq"]))
+ g=REFSEQ.get(re.sub(r"\.\d+$","",p["refseq"]))
  if not g: continue
  tested+=1; d=p["reported_tss_distance"]
  mids={"BED_0_BASED_HALF_OPEN":(p["raw_start"]+p["raw_end"])/2,"HOMER_1_BASED_INCLUSIVE":(p["raw_start"]-1+p["raw_end"])/2}
