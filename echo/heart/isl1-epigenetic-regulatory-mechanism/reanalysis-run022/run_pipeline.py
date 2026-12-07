@@ -166,7 +166,8 @@ for sample in manifest:
     sam.unlink(missing_ok=True); (BAM/f"{sid}.bam").unlink(missing_ok=True)
     r1.unlink(missing_ok=True)
     if r2: r2.unlink(missing_ok=True)
-    bam_by_id[sid]=bam\n    layout_by_id[sid]=(r2 is not None)
+    bam_by_id[sid]=bam
+    layout_by_id[sid]=(r2 is not None)
     if assay=="ATAC":
         peakdir=PEAKS/sid; peakdir.mkdir(exist_ok=True)
         fmt="BAMPE" if r2 else "BAM"
