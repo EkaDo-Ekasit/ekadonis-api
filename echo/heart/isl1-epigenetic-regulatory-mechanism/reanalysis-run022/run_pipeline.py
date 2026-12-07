@@ -100,12 +100,10 @@ def fastq_for_sample(sample):
 ref = ROOT / "reference"; ref.mkdir(exist_ok=True)
 genome_gz = ref / "GRCm39.primary_assembly.genome.fa.gz"
 gtf_gz = ref / "gencode.vM36.primary_assembly.annotation.gtf.gz"
-tx_gz = ref / "gencode.vM36.transcripts.fa.gz"
 fetch("https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_mouse/release_M36/GRCm39.primary_assembly.genome.fa.gz", genome_gz)
 fetch("https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_mouse/release_M36/gencode.vM36.primary_assembly.annotation.gtf.gz", gtf_gz)
-fetch("https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_mouse/release_M36/gencode.vM36.transcripts.fa.gz", tx_gz)
-genome = ref / "GRCm39.fa"; gtf = ref / "annotation.gtf"; transcripts = ref / "transcripts.fa"
-for src,dst in ((genome_gz,genome),(gtf_gz,gtf),(tx_gz,transcripts)):
+genome = ref / "GRCm39.fa"; gtf = ref / "annotation.gtf"
+for src,dst in ((genome_gz,genome),(gtf_gz,gtf)):
     if not dst.exists():
         with gzip.open(src,"rb") as fi, dst.open("wb") as fo: shutil.copyfileobj(fi,fo)
 
@@ -113,49 +111,49 @@ bowtie_prefix = ref / "bt2" / "GRCm39"
 bowtie_prefix.parent.mkdir(exist_ok=True)
 if not Path(str(bowtie_prefix)+".1.bt2").exists() and not Path(str(bowtie_prefix)+".1.bt2l").exists():
     run(["bowtie2-build",genome,bowtie_prefix])
-salmon_index = ref / "salmon_index"
-if not salmon_index.exists():
-    run(["salmon","index","-t",transcripts,"-i",salmon_index,"--threads","6"])
-# The indexes are the reproducible reference inputs; release expanded FASTA copies to conserve runner disk.
+hisat_prefix = ref / "hisat2" / "GRCm39"
+hisat_prefix.parent.mkdir(exist_ok=True)
+if not Path(str(hisat_prefix)+".1.ht2").exists() and not Path(str(hisat_prefix)+".1.ht2l").exists():
+    run(["hisat2-build","-p","6",genome,hisat_prefix])
 genome.unlink(missing_ok=True)
-transcripts.unlink(missing_ok=True)
 
-# Transcript-to-gene map and gene TSS table, preserving Ensembl IDs.
-tx2gene = META / "tx2gene.tsv"
+# Gene TSS table from the same GENCODE M36 / GRCm39 annotation.
 tss = META / "gene_tss.bed"
-if not tx2gene.exists() or not tss.exists():
-    txmap, genes = {}, {}
+if not tss.exists():
+    genes = {}
     with gtf.open() as f:
         for line in f:
             if line.startswith("#"): continue
             z=line.rstrip("\n").split("\t")
-            if len(z)<9 or z[2] not in ("transcript","gene"): continue
+            if len(z)<9 or z[2]!="gene": continue
             attrs=dict(re.findall(r'([A-Za-z0-9_]+) "([^"]+)"',z[8]))
-            gid=attrs.get("gene_id"); tid=attrs.get("transcript_id")
+            gid=attrs.get("gene_id")
             if not gid: continue
-            if tid: txmap[tid]=gid
-            if z[2]=="gene":
-                start=int(z[3])-1; end=int(z[4]); pos=start if z[6]=="+" else end-1
-                genes[gid]=(z[0],pos,z[6],attrs.get("gene_name",gid))
-    with tx2gene.open("w") as f:
-        f.write("transcript_id\tgene_id\n")
-        for t,g in txmap.items(): f.write(f"{t}\t{g}\n")
+            start=int(z[3])-1; end=int(z[4]); pos=start if z[6]=="+" else end-1
+            genes[gid]=(z[0],pos,z[6],attrs.get("gene_name",gid))
     with tss.open("w") as f:
         for gid,(chrom,pos,strand,name) in genes.items():
             f.write(f"{chrom}\t{pos}\t{pos+1}\t{gid}\t{name}\t{strand}\n")
 
-bam_by_id, quant_by_id, layout_by_id = {}, {}, {}
+bam_by_id, layout_by_id = {}, {}
+
 for sample in manifest:
     assay, sid = sample["assay"], sample["sample_id"]
     if assay not in ("ATAC","ChIP","ChIPInput","RNA"): continue
     r1,r2 = fastq_for_sample(sample)
     if assay == "RNA":
-        qdir = QUANT / sid; qdir.mkdir(exist_ok=True)
-        cmd=["salmon","quant","-i",salmon_index,"-l","A","-o",qdir,"--threads","6"]
-        cmd += ["-1",r1,"-2",r2] if r2 else ["-r",r1]
-        run(cmd); quant_by_id[sid]=qdir/"quant.sf"
+        sam=BAM/f"{sid}.sam"; bam=BAM/f"{sid}.sorted.bam"
+        cmd=["hisat2","--very-sensitive","-x",hisat_prefix,"-p","6"]
+        cmd += ["-1",r1,"-2",r2] if r2 else ["-U",r1]
+        with sam.open("w") as out: run(cmd,stdout=out)
+        run(["samtools","view","-b","-q","30","-F","1804",sam,"-o",BAM/f"{sid}.bam"])
+        run(["samtools","sort","-@","4","-o",bam,BAM/f"{sid}.bam"])
+        run(["samtools","index",bam])
+        sam.unlink(missing_ok=True); (BAM/f"{sid}.bam").unlink(missing_ok=True)
         r1.unlink(missing_ok=True)
         if r2: r2.unlink(missing_ok=True)
+        bam_by_id[sid]=bam
+        layout_by_id[sid]=(r2 is not None)
         continue
     sam = BAM / f"{sid}.sam"
     bam = BAM / f"{sid}.sorted.bam"
@@ -227,6 +225,26 @@ with (META/"rna_samples.tsv").open("w") as f:
     for x in manifest:
         if x["assay"]=="RNA": f.write(f'{x["sample_id"]}\t{x["condition"]}\n')
 
+# Gene-level exon counts from HISAT2 spliced alignments on GRCm39.
+rna_samples=[x for x in manifest if x["assay"]=="RNA"]
+rna_layouts={layout_by_id[x["sample_id"]] for x in rna_samples}
+if len(rna_layouts)!=1:
+    raise RuntimeError("RNA samples have mixed single/paired-end layouts; do not mix count units.")
+rna_fc=ROOT/"featureCounts_rna.txt"
+rna_fc_cmd=["featureCounts","-T","6","-Q","30","-a",gtf,"-o",rna_fc,"-t","exon","-g","gene_id"]
+if True in rna_layouts:
+    rna_fc_cmd += ["-p","--countReadPairs","-B","-C"]
+rna_fc_cmd += [bam_by_id[x["sample_id"]] for x in rna_samples]
+run(rna_fc_cmd)
+rna_table=__import__("pandas").read_csv(rna_fc,sep="\t",comment="#")
+rna_count_cols=list(rna_table.columns[6:])
+if len(rna_count_cols)!=len(rna_samples): raise RuntimeError("RNA featureCounts sample-column count mismatch.")
+rna_counts_out=ROOT/"rna_gene_counts.tsv"
+with rna_counts_out.open("w") as f:
+    f.write("gene_id\t"+"\t".join(x["sample_id"] for x in rna_samples)+"\n")
+    for _,row in rna_table.iterrows():
+        f.write("\t".join([str(row["Geneid"]),*[str(int(row[c])) for c in rna_count_cols]])+"\n")
+
 # Published processed tracks/tables are retained as external comparison inputs, not substituted for raw-read results.
 processed = ROOT/"published_processed"; processed.mkdir(exist_ok=True)
 geo = "https://ftp.ncbi.nlm.nih.gov/geo/series"
@@ -239,7 +257,7 @@ for series,folder,filenames in [
         except Exception as e: print("WARN processed supplement unavailable:",fn,str(e),flush=True)
 
 # Run DESeq2 and build conservative ISL1-peak / differential-ATAC / RNA candidate table.
-run(["Rscript",str(BASE/"deseq2_analysis.R"),str(ROOT),str(multicov),str(tx2gene)])
+run(["Rscript",str(BASE/"deseq2_analysis.R"),str(ROOT),str(multicov),str(rna_counts_out)])
 if run_chip:\n    run([sys.executable,str(BASE/"integrate_targets.py"),str(ROOT)])\nelse:\n    print("ChIP disabled: peak-to-gene integration intentionally skipped.", flush=True)
 summary = {
  "reference":"GRCm39 / GENCODE M36",
