@@ -14,16 +14,17 @@ It is the project's architectural "heart"; it is not by itself an always-on runt
 ## Start here
 
 1. [NPC-ENGINE — versionless coordination and time provenance](docs/NPC_ENGINE_VERSIONLESS_TIME_PROVENANCE.md) — NO_VERSION policy, source/discovery/receipt timestamps, TTL, corroboration, supersession and retraction.
-2. [NPC Pheromone Communication Network — research and design specification](docs/N001_NEBULA_PHEROMONE_COMMUNICATION_NETWORK_2026-12-07.md) — ant-inspired stigmergy, local/global routing, security, feedback and lineage.
-3. [NPC signal envelope schema](npc/schema/npc-envelope-0.1.schema.json) — retained compatibility artifact.
-4. [NPC offline simulator](simulator/npc_pheromone_simulator.py) — deterministic, credential-free local processing.
-5. [NPC versionless engine](simulator/npc_versionless_engine.py) — offline timestamp-aware event processing.
-6. [NPC engine unit tests](tests/test_npc_versionless_engine.py) — time provenance, expiry, corroboration, relation lineage and HOLD checks.
-7. [GitHub Heart & Delegated Authority Charter](docs/NEBULA_GITHUB_HEART_AUTHORITY_GOVERNANCE_2026-12-07.md) — owner authority, delegated scope, action permissions and safety invariants.
-8. [G01 sLPM FOUND / NOT FOUND Research Update](docs/G01_sLPM_FOUND_NOT_FOUND_RESEARCH_UPDATE_2026-12-07.md) — internal/external search results and pending evidence.
-9. [G01 sLPM PEtracer / HESTA record](docs/G01_sLPM_PEtracer_HESTA_2026-12-07.md) — lineage/spatial research record.
-10. [G01 sLPM S2-S4 / HESTA crosswalk audit](docs/G01_sLPM_PEtracer_S2-S4_HESTA_CROSSWALK_AUDIT_2026-12-07.md) — crosswalk audit.
-11. [G01 sLPM GATA6 addendum](docs/G01_sLPM_GATA6_CROSSWALK_ADDENDUM_2026-12-07.md) — GATA6 evidence boundaries.
+2. [Versionless room/time registry](npc/rooms/versionless-room-time-registry.json) — stable room labels, time-zone policy and explicit connection state.
+3. [NPC Pheromone Communication Network — research and design specification](docs/N001_NEBULA_PHEROMONE_COMMUNICATION_NETWORK_2026-12-07.md) — ant-inspired stigmergy, local/global routing, security, feedback and lineage.
+4. [NPC signal envelope schema](npc/schema/npc-envelope-0.1.schema.json) — retained compatibility artifact.
+5. [NPC offline simulator](simulator/npc_pheromone_simulator.py) — deterministic, credential-free local processing.
+6. [NPC versionless engine](simulator/npc_versionless_engine.py) — offline timestamp-aware event processing.
+7. [NPC engine unit tests](tests/test_npc_versionless_engine.py) — time provenance, expiry, corroboration, relation lineage and HOLD checks.
+8. [GitHub Heart & Delegated Authority Charter](docs/NEBULA_GITHUB_HEART_AUTHORITY_GOVERNANCE_2026-12-07.md) — owner authority, delegated scope, action permissions and safety invariants.
+9. [G01 sLPM FOUND / NOT FOUND Research Update](docs/G01_sLPM_FOUND_NOT_FOUND_RESEARCH_UPDATE_2026-12-07.md) — internal/external search results and pending evidence.
+10. [G01 sLPM PEtracer / HESTA record](docs/G01_sLPM_PEtracer_HESTA_2026-12-07.md) — lineage/spatial research record.
+11. [G01 sLPM S2-S4 / HESTA crosswalk audit](docs/G01_sLPM_PEtracer_S2-S4_HESTA_CROSSWALK_AUDIT_2026-12-07.md) — crosswalk audit.
+12. [G01 sLPM GATA6 addendum](docs/G01_sLPM_GATA6_CROSSWALK_ADDENDUM_2026-12-07.md) — GATA6 evidence boundaries.
 
 ## Operating model
 
