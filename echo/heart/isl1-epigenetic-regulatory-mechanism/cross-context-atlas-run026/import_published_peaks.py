@@ -133,35 +133,34 @@ def parse_rna(txt):
    except ValueError:return None
   rows.append({"gene":g,"log2FC":val(lfi),"padj":val(pi),"pvalue":val(pvi)})
  return rows,{"schema":"RNA_DE_table","header":h,"gene_column":h[gi],"log2FC_column":h[lfi] if lfi is not None else None,"padj_column":h[pi] if pi is not None else None,"rows_parsed":len(rows)}
-def download_atac_tar():
- rna_text=None; bed=None; member=None
- url="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE80nnn/GSE80383/suppl/GSE80383_RAW.tar"
- p,sha,size=fetch(url,"GSE80383_RAW.tar")
+def extract_geo_archive(url,filename,kind,member_predicate):
+ p,sha,size=fetch(url,filename); found=None; payload=None; members=[]
  with tarfile.open(p,"r:") as tf:
   names=tf.getnames()
-  candidates=[n for n in names if "CPC" in n.upper() and "ATAC" in n.upper() and "PEAK" in n.upper() and n.lower().endswith((".bed",".txt",".bed.gz",".txt.gz"))]
-  if not candidates:
-   candidates=[n for n in names if "ATAC" in n.upper() and "PEAK" in n.upper() and n.lower().endswith((".bed",".txt",".bed.gz",".txt.gz"))]
-  if candidates:
-   member=candidates[0]; f=tf.extractfile(member)
+  members=[n for n in names if member_predicate(n)]
+  if members:
+   found=members[0]; f=tf.extractfile(found)
    if f:
-    raw=f.read(); bed=(gzip.decompress(raw).decode("utf-8",errors="replace") if member.lower().endswith(".gz") else raw.decode("utf-8",errors="replace"))
-  rna_candidates=[n for n in names if "quanty_transcripts_diff_expr.txt" in n.lower()]
-  if rna_candidates:
-   rf=tf.extractfile(rna_candidates[0])
-   if rf:
-    rawr=rf.read(); rna_text=(gzip.decompress(rawr).decode("utf-8",errors="replace") if rna_candidates[0].lower().endswith(".gz") else rawr.decode("utf-8",errors="replace"))
+    raw=f.read(); payload=(gzip.decompress(raw).decode("utf-8",errors="replace") if found.lower().endswith(".gz") else raw.decode("utf-8",errors="replace"))
+ return payload,{"archive":url,"archive_sha256":sha,"archive_bytes":size,"member":found,"member_candidates":members[:50]}
+def download_atac_tar():
+ atac_url="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE81nnn/GSE81815/suppl/GSE81815_RAW.tar"
+ bed,ameta=extract_geo_archive(atac_url,"GSE81815_RAW.tar","ATAC",lambda n: "CPC" in n.upper() and "ATAC" in n.upper() and "PEAK" in n.upper() and n.lower().endswith((".bed",".txt",".bed.gz",".txt.gz")))
  if bed is not None:
   out=RAW/"GSE81815_Day5_CPC_ATAC_peaks.bed";out.write_text(bed)
   src={"id":"GSE81815","context":"Day5_mouse_CPC","build":"mm9","kind":"ATAC","format":"bed"}
   rows,meta=parse_bed(bed,src)
  else:
-  rows=[]; meta={"schema":"ATAC_MEMBER_NOT_FOUND_HOLD","archive_peak_members":[n for n in names if "PEAK" in n.upper() and n.lower().endswith((".bed",".txt",".bed.gz",".txt.gz"))][:100]}
- rna_rows=[]; rna_meta={"schema":"RNA_MEMBER_NOT_FOUND_HOLD"}
+  rows=[];meta={"schema":"ATAC_PEAK_MEMBER_NOT_FOUND_HOLD"}
+ ameta["schema"]=meta;ameta["rows"]=len(rows)
+ rna_url="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE126nnn/GSE126401/suppl/GSE126401_RAW.tar"
+ rna_text,rmeta=extract_geo_archive(rna_url,"GSE126401_RAW.tar","RNA",lambda n: "quanty_transcripts_diff_expr" in n.lower() and n.lower().endswith((".txt",".tsv",".txt.gz",".tsv.gz")))
+ rna_rows=[];rmeta["schema"]={"status":"RNA_MEMBER_NOT_FOUND_HOLD"}
  if rna_text is not None:
   rp=RAW/"Day5_CPC_Isl1_quanty_transcripts_diff_expr.txt";rp.write_text(rna_text)
-  rna_rows,rna_meta=parse_rna(rna_text)
- return rows,{"archive":url,"archive_sha256":sha,"archive_bytes":size,"member":member,"rows":len(rows),"schema":meta},rna_rows,{"member":rna_candidates[0] if rna_candidates else None,"sha256":hashlib.sha256(rna_text.encode()).hexdigest() if rna_text is not None else None,"rows":len(rna_rows),"schema":rna_meta}
+  rna_rows,rmeta["schema"]=parse_rna(rna_text)
+ rmeta["rows"]=len(rna_rows)
+ return rows,ameta,rna_rows,rmeta
 # Import published ChIP and RNA sources independently; preserve diagnostics on failure.
 for s in SOURCES:
  try:
