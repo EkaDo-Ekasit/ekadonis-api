@@ -122,6 +122,23 @@ def main():
          "assay": "RNA-seq", "sample_group": "HOLD_UNVERIFIED", "quantification": "NOT_RECOMPUTED",
          "join_status": "HOLD"} for run in DAY7_RNA_RUNS
     ]
+    day5_rna_targets = []
+    rna_path = RAW / "day5_rna_table.gz"
+    if rna_path.exists():
+        rna_lines = [line for line in read_text(rna_path).splitlines() if line.strip()]
+        if rna_lines:
+            reader = csv.DictReader(rna_lines, delimiter="\\t")
+            wanted = {"MYOCD", "MEF2C", "BMP2", "FGF10", "GATA6", "SMARCD3", "TBX3", "TBX20"}
+            for row in reader:
+                symbol = (row.get("SYMBOL") or "").strip().upper()
+                if symbol in wanted:
+                    day5_rna_targets.append({
+                        "gene": symbol, "context": "DAY5_CPC", "dataset": "GSE126401",
+                        "contrast": "AS_DEPOSITED; direction not independently interpreted",
+                        "baseMean": row.get("baseMean", ""), "log2FoldChange": row.get("log2FoldChange", ""),
+                        "pvalue": row.get("pvalue", ""), "padj": row.get("padj", ""),
+                        "join_status": "GENE_LEVEL_ONLY; NOT_LINKED_TO_PEAKS_WHILE_GSE126400_COORDINATES_HOLD"
+                    })
     target_evidence = [
         {"gene": gene, "context": "DAY7_EB", "evidence": "WANG_2016_LOCUS_SPECIFIC_CHIP_QPCR_RECHIP_PERTURBATION",
          "enhancer_status": "LITERATURE_SUPPORTED", "genomewide_H3K27me3_peak": "NOT_AVAILABLE",
@@ -134,7 +151,8 @@ def main():
         "sources": manifest, "coordinate_audit": coordinate_audit,
         "day7_isl1_jmjd3_interval_overlaps": len(day7_hits),
         "day5_cpc_chip_atac_overlap": "HOLD_GSE126400_COORDINATE_SCHEMA",
-        "day5_cpc_rna": "SOURCE_DOWNLOADED_SCHEMA_AND_CONTRAST_REVIEW_REQUIRED",
+        "day5_cpc_rna": "SOURCE_DOWNLOADED_GENE_LEVEL_TARGETS_EXTRACTED; PEAK_JOIN_HOLD",
+        "day5_cpc_target_rna_rows": len(day5_rna_targets),
         "day7_eb_rna": "HOLD_SAMPLE_GROUP_MAPPING", "day7_rna_runs": DAY7_RNA_RUNS,
         "target_evidence": target_evidence,
         "matched_atac_in_wang_study": "NOT_AVAILABLE",
@@ -153,14 +171,24 @@ def main():
         w = csv.writer(f, delimiter="\t"); w.writerow(["chrom", "start", "end"]); w.writerows(day7_hits)
     with OUT.joinpath("DAY7_RNA_RUN_REGISTER_RUN030.tsv").open("w", newline="", encoding="utf-8") as f:
         fields = list(rna_register[0]); w = csv.DictWriter(f, fieldnames=fields, delimiter="\t"); w.writeheader(); w.writerows(rna_register)
+    with OUT.joinpath("DAY5_CPC_TARGET_RNA_RUN030.tsv").open("w", newline="", encoding="utf-8") as f:
+        fields = ["gene", "context", "dataset", "contrast", "baseMean", "log2FoldChange", "pvalue", "padj", "join_status"]
+        w = csv.DictWriter(f, fieldnames=fields, delimiter="\\t"); w.writeheader(); w.writerows(day5_rna_targets)
     with OUT.joinpath("WANG2016_TARGET_EVIDENCE_RUN030.tsv").open("w", newline="", encoding="utf-8") as f:
         fields = list(target_evidence[0]); w = csv.DictWriter(f, fieldnames=fields, delimiter="\t"); w.writeheader(); w.writerows(target_evidence)
-    OUT.joinpath("STATUS_RUN030.txt").write_text(
-        "RUN030=COMPLETED_WITH_HOLDS\\nCONTEXTS=DAY5_CPC_AND_DAY7_EB_SEPARATE\\n"
-        "DAY5_CPC_CHIP_ATAC=HOLD_COORDINATE_SCHEMA\\nDAY7_EB_CHIP=MM9_BED_VALIDATION\\n"
-        "DAY7_EB_RNA=HOLD_SAMPLE_MAPPING\\nWANG2016_MYOCD_MEF2C=LOCUS_SPECIFIC_LITERATURE_EVIDENCE\\n"
-        "MATCHED_WANG_ATAC=NOT_AVAILABLE\\nGENOMEWIDE_H3K27ME3=NOT_AVAILABLE\\n"
-        "CROSS_CONTEXT_JOIN=NO\\nCAUSALITY=NOT_ESTABLISHED\\n", encoding="utf-8")
+    OUT.joinpath("STATUS_RUN030.txt").write_text("\\n".join([
+        "RUN030=COMPLETED_WITH_HOLDS",
+        "CONTEXTS=DAY5_CPC_AND_DAY7_EB_SEPARATE",
+        "DAY5_CPC_CHIP_ATAC=HOLD_COORDINATE_SCHEMA",
+        "DAY5_CPC_RNA=GENE_LEVEL_TARGET_ROWS_EXTRACTED; PEAK_JOIN_HOLD",
+        "DAY7_EB_CHIP=MM9_BED_VALIDATION",
+        "DAY7_EB_RNA=HOLD_SAMPLE_MAPPING",
+        "WANG2016_MYOCD_MEF2C=LOCUS_SPECIFIC_LITERATURE_EVIDENCE",
+        "MATCHED_WANG_ATAC=NOT_AVAILABLE",
+        "GENOMEWIDE_H3K27ME3=NOT_AVAILABLE",
+        "CROSS_CONTEXT_JOIN=NO",
+        "CAUSALITY=NOT_ESTABLISHED",
+    ]) + "\\n", encoding="utf-8")
     print(json.dumps({"status": report["status"], "day7_overlaps": len(day7_hits),
                       "coordinate_audit": coordinate_audit, "source_count": len(manifest)}, indent=2))
 
