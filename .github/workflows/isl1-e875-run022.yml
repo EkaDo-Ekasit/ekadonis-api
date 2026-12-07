@@ -1,11 +1,13 @@
 name: ISL1 E8.75 raw-read reanalysis RUN022
 
 on:
-\n  push:
+  push:
     branches: [n001-bridge-live]
     paths:
       - ".github/workflows/isl1-e875-run022.yml"
-      - "echo/heart/isl1-epigenetic-regulatory-mechanism/reanalysis-run022/**"\n  workflow_dispatch:
+      - "echo/heart/isl1-epigenetic-regulatory-mechanism/reanalysis-run022/**"
+  workflow_dispatch:
+
     inputs:
       reference:
         description: "Single reference assembly used for all assays"
