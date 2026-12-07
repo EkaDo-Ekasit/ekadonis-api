@@ -48,3 +48,13 @@ using the dimensions `lineage x transcriptome x developmental time x tissue spac
 - Distinguish `USER_PROVIDED`, `INDEPENDENTLY_VERIFIED`, `DISPUTED`, and `UNKNOWN`.
 - No execution, synchronization, broadcast, or live-connection claims without evidence.
 - This file is an archive record, not evidence that analyses have run or that external systems received an ECHO.
+
+
+## Echo Symphony append — G01-TC-016 / RUN016
+
+- Research record: [ISL1_CHROMATIN_EVIDENCE_RECONCILIATION_RUN016_2026-12-08.md](https://github.com/EkaDo-Ekasit/ekadonis-api/blob/n001-bridge-live/echo/heart/ISL1_CHROMATIN_EVIDENCE_RECONCILIATION_RUN016_2026-12-08.md)
+- External literature/PubMed/PMC/NCBI GEO and internal GitHub heart-room review completed.
+- 18 source records/endpoints reviewed (not 18 independent papers); 36 remains user-reported and full bibliography is pending.
+- GEO correction: GSE126398=embryo Isl1 ChIP-seq; GSE126400=CPC Isl1 ChIP-seq; CPC ATAC=GSE81815; embryo ATAC=GSE110436.
+- Baf60c is not required for Isl1–Brg1 association in reported co-IP.
+- RESEARCH_ONLY; no raw-data reanalysis, code execution, clinical validation, workflow activation, or live sync claimed.
