@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Parse and validate a TGPSC NPC reflection capsule (offline, no network)."""
+"""Parse and validate a TGPSC NPC reflection capsule (offline, no network).\n\nResearch crosswalk: ant multimodal cues; SOCIAL_SIGNAL/PRIVATE_CONTEXT;\nA2A and MCP are future adapter candidates only, never live by implication.\n"""
 from __future__ import annotations
 import argparse
 import json
@@ -10,7 +10,7 @@ REQUIRED = {
     "SIGNAL_SCOPE", "EVIDENCE_STATUS", "PERMISSION_STATUS",
     "ACTION_MODE", "SOURCE_REF", "PAYLOAD"
 }
-ALLOWED = REQUIRED | {"TIMESTAMP", "PARENT", "STATUS", "NOTES"}
+ALLOWED = REQUIRED | {"TIMESTAMP", "PARENT", "STATUS", "NOTES", "RESEARCH_REF", "COMMUNICATION_MODEL", "INTEROPERABILITY", "END"}
 SAFE_MODES = {"SIMULATION_ONLY"}
 SAFE_ACTIONS = {"NEVER_EXECUTE_BY_DEFAULT"}
 SAFE_SCOPES = {"LOCAL", "GLOBAL_REQUEST"}
