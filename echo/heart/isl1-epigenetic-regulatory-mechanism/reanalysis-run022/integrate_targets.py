@@ -25,7 +25,7 @@ for contrast in ("Isl1KO","Brg1KO"):
     # ISL1 ChIP overlap with differential ATAC peaks.
     overlap=root/f"ISL1_ChIP_x_ATAC_{contrast}_FDR05.tsv"
     with overlap.open("w") as f:
-        subprocess.run(["bedtools","intersect","-wa","-wb","-a",str(chip)," -b",str(root/f"ATAC_{contrast}_FDR05.bed")],
+        subprocess.run(["bedtools","intersect","-wa","-wb","-a",str(chip),"-b",str(root/f"ATAC_{contrast}_FDR05.bed")],
                        check=False,stdout=f)
     # bedtools closest assigns nearest gene TSS; it is NOT enhancer validation.
     linkbed=root/f"ISL1_ATAC_{contrast}_nearest_TSS.tsv"
