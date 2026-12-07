@@ -14,7 +14,7 @@ class Run030OutputTests(unittest.TestCase):
     def test_day5_cpc_rna_is_transcript_level_and_context_scoped(self):
         p = Path("results/isl1_run030/DAY5_CPC_TARGET_RNA_RUN030.tsv")
         self.assertTrue(p.exists())
-        header = p.read_text(encoding="utf-8").splitlines()[0].split("\\t")
+        header = p.read_text(encoding="utf-8").splitlines()[0].split(chr(9))
         self.assertIn("refseq", header)
         d = json.loads(Path("results/isl1_run030/AUDIT_RUN030.json").read_text(encoding="utf-8"))
         self.assertIn("TRANSCRIPT_LEVEL", d["day5_cpc_rna"])
