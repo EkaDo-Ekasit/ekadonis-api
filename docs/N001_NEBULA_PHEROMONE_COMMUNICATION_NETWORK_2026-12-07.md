@@ -656,3 +656,15 @@ The existing .github/workflows/n001_audit.yml already runs "python -m unittest d
 
 ### 18.6 Change record
 This update adds implementation files and this status section only. It does not alter main, grant credentials, add secrets, broaden workflow permissions, connect agents, or authorize external side effects.
+
+
+### 18.7 Hosted CI observation — 2026-12-07
+GitHub Actions run #221 (run ID 47810963142), triggered by the workflow update commit, was inspected through its job-step status:
+- Run unit tests: completed SUCCESS.
+- Run NPC offline pheromone simulation: completed SUCCESS.
+- The NPC simulation step's assertions confirmed three synthetic LOCAL_ACCEPTED results and false values for execution_authorized, network_transmission, credentials_accessed and source_records_mutated.
+- Other pre-firmware audit steps: completed SUCCESS.
+- ESP32 firmware build: IN_PROGRESS at the time of inspection; later governance and artifact steps were still pending.
+- Overall workflow conclusion: not yet available at inspection time; do not label the full audit successful based only on the completed steps above.
+
+This CI observation is scoped to run #221 and is not evidence of live pheromone transport or connected AI agents.
