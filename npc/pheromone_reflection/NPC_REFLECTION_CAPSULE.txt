@@ -73,4 +73,25 @@ configure webhooks, grant permissions, read credentials, or operate devices.
 The .tzm extension is a project-defined plain-text transport capsule,
 not a recognized universal standard.
 
+RESEARCH_UPDATE=NPC_RESEARCH_UPDATE_2026-12-07.md
+
+RESEARCH_SYNTHESIS
+Ant navigation research supports context-dependent combination of social trail
+cues and private information; NPC models this as separate SOCIAL_SIGNAL and
+PRIVATE_CONTEXT streams followed by REVIEW_FUSION.
+A2A is a candidate standard for agent-to-agent exchange.
+MCP is a candidate standard for agent-to-tool/resource access.
+They are complementary concepts, not proof that any agent is connected.
+
+DESIGN_RULES_ADDED
+SOCIAL_SIGNAL != PRIVATE_CONTEXT
+ACK != AGREEMENT
+POPULARITY != TRUTH
+INDEPENDENT_SOURCE_REQUIRED_FOR_CORROBORATION
+CONFLICTS_REMAIN_VISIBLE
+GLOBAL_ROUTING_DISABLED_BY_DEFAULT
+A2A_MCP_ADAPTERS=PROPOSED_NOT_IMPLEMENTED
+WEBHOOK_SIGNATURE_CHECK_REQUIRED_BEFORE_PROCESSING
+SECRET_STORAGE=OUTSIDE_PUBLIC_REPOSITORY
+
 END=NPC_REFLECTION_CAPSULE
