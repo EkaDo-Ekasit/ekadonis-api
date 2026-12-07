@@ -37,7 +37,7 @@ The workflow records tool versions, source URLs, input MD5/bytes, reference/blac
 
 ## Important reproducibility boundary
 
-The published article's method describes Bowtie2, Picard 1.136, MACS14 and Bedtools v2.15. RUN033 pins the named historical Picard and MACS14 tools, but the workflow environment's Bowtie2, samtools and bedtools builds are version-pinned modern builds rather than the exact 2019 runtime. Any version or implementation difference is reported, not hidden. Exact numerical reproduction is not guaranteed.
+The published article's method describes Bowtie2, Picard 1.136, MACS14 and Bedtools v2.15. RUN033 pins Picard 1.136 and MACS14 1.4.3 (the available Bioconda MACS 1.x release), while Bowtie2, samtools and bedtools are version-pinned modern builds rather than the exact 2019 runtime. Any version or implementation difference is reported, not hidden. Exact numerical reproduction is not guaranteed.
 
 The article's GEO record also identifies a Day-5 CPC ChIP input sample GSM3597783. The paper's published processing description does not explicitly show a MACS control argument; RUN033 follows the published stated command parameters and records this unresolved detail.
 
@@ -58,3 +58,7 @@ GitHub Actions artifacts contain per-replicate FASTQ checksum manifests, alignme
 ## Scope guard
 
 Day-5 CPC only. Do not merge this result with Day-7 EB / Wang et al. (2016) ISL1–JMJD3–H3K27me3 evidence. Peak overlap is spatial co-occurrence, not proof of ISL1-caused chromatin opening. No changes to main branch and no claim of account-wide upgrade.
+
+
+## Coordinate-comparison qualification
+The aggregate step also downloads the GEO series-level ChIP and ATAC peak tables and reports interval-level overlaps against the RUN033 high-confidence sets. These are coordinate proxies only. The exact two-replicate consensus BED files underlying Figure 6c have not been identified as separately deposited public files; therefore exact coordinate identity to the figure's 14,082 / 26,232 / 5,860 sets cannot be asserted from counts alone.
