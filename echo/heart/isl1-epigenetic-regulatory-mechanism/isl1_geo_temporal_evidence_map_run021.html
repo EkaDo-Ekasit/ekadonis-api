@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ISL1 GEO Integration — RUN021</title>
+<style>
+body{font:16px/1.5 system-ui,sans-serif;margin:2rem;max-width:1000px;color:#17202a}
+main{display:grid;gap:1rem}.node{border:1px solid #9aa7b2;border-radius:12px;padding:1rem}
+h1{line-height:1.2}.tag{font-size:.8rem;letter-spacing:.04em;text-transform:uppercase;color:#445}
+.arrow{text-align:center;color:#52616b}a{overflow-wrap:anywhere}
+</style></head><body><main>
+<h1>ISL1 GEO integration & temporal test</h1>
+<p>RUN021 · G01-TC-021 · NO_VERSION · public metadata audit and published-result synthesis</p>
+<section class="node"><div class="tag">Occupancy map</div><h2>ISL1 ChIP-seq</h2><p>GSE126398: E8.25–E9.0 embryo IP/input. GSE126400: Day-5 ESC-derived CPC, two IP replicates. Different models; use as distinct occupancy layers.</p><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE126398">GSE126398</a> · <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE126400">GSE126400</a></section>
+<div class="arrow">↓ conceptual genomic intersection; not same specimens</div>
+<section class="node"><div class="tag">Perturbation accessibility</div><h2>ATAC-seq — GSE110436</h2><p>E8.75: WT n=3, Isl1-KO n=3, Brg1 conditional KO n=3; mm9. Published paper reports reduced accessibility at ISL1-associated ATAC peaks after Isl1 or Brg1 loss.</p><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE110436">GSE110436</a></section>
+<div class="arrow">↕ same developmental window, separate sample set</div>
+<section class="node"><div class="tag">Transcriptional response</div><h2>RNA-seq — GSE126406</h2><p>E8.75: WT n=4, Isl1-KO n=4. Published paper reports 569 differentially expressed genes using its stated criteria.</p><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE126406">GSE126406</a></section>
+<section class="node"><div class="tag">Independent developmental context</div><h2>Jia et al. 2018 — PRJEB23303</h2><p>CPC scRNA-seq and ATAC-seq across E7.5–E9.5; promoter accessibility was associated with nearby gene expression. The reported correlation does not prove temporal precedence.</p><a href="https://doi.org/10.1038/s41467-018-07307-6">Published paper</a> · <a href="https://www.ebi.ac.uk/ena/browser/view/PRJEB23303">PRJEB23303</a></section>
+<section class="node"><div class="tag">Metadata hold</div><h2>GSE81815 CPC ATAC</h2><p>Two Day-5 CPC samples are listed and the processed track is labelled control. The series design mentions control and knockdown, but sample-level knockdown identity is unresolved. Do not treat as a confirmed KD contrast.</p><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE81815">GSE81815</a></section>
+<section class="node"><div class="tag">Answer to timing question</div><h2>Temporal precedence is not identifiable</h2><p>Current public datasets are cross-sectional, separately sampled and not a same-cell longitudinal time course. They support ISL1-associated accessibility effects and transcriptional consequences, but cannot prove that accessibility changes occur first.</p><p>Required: acute inducible ISL1 depletion with matched ATAC and nascent RNA at 0, 2, 6, 12 and 24 hours, biological replicates and rescue controls.</p></section>
+<p><strong>Execution boundary:</strong> static evidence map; no raw GEO download, reprocessing, peak calling or GitHub Actions execution in RUN021.</p>
+</main></body></html>
