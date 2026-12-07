@@ -19,9 +19,9 @@ It also attempts to retain GEO processed supplementary tracks/tables for compari
 
 1. Resolve each GEO GSM to SRA SRR run accessions through NCBI Entrez; fail closed if no run can be resolved.
 2. Download raw reads with SRA Toolkit, trim/QC with fastp.
-3. Align ATAC and ChIP reads to GRCm39 with Bowtie2; sort/filter with SAMtools.
+3. Align ATAC and ChIP reads with Bowtie2 and splice-aware RNA reads with HISAT2, all against the same GRCm39 primary assembly; sort/filter with SAMtools.
 4. Call ATAC peaks with MACS3, merge a common peak universe, and count reads over the same intervals.
-5. Quantify RNA against GENCODE M36 transcripts with Salmon.
+5. Count RNA exon fragments at gene level with featureCounts using the GENCODE M36 GRCm39 annotation.
 6. Run DESeq2 separately for ATAC (WT vs Isl1-KO; WT vs Brg1-KO) and RNA (WT vs Isl1-KO).
 7. Intersect embryonic ISL1 ChIP peaks with FDR-significant ATAC intervals, then assign nearest gene TSS as a *candidate* link and join the independent RNA result.
 8. Preserve all outputs as a GitHub Actions artifact; do not commit large FASTQ/BAM/bigWig data to the repository.
