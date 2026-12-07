@@ -45,3 +45,20 @@ GitHub Actions creates a provenance manifest, coordinate audit, Day-7 ISL1/JMJD3
 - Publication: https://doi.org/10.1093/nar/gkw301
 
 RUN030 initial state: PROPOSED_UNTIL_GITHUB_ACTIONS_ARTIFACT_IS_OBSERVED.
+
+## RNA output granularity
+
+The Day-5 CPC GSE126401 target extract is retained at the RefSeq transcript-row level, with RefSeq identifiers preserved. Repeated gene symbols represent multiple transcript records, not independent biological replicates. The deposited contrast direction is not reinterpreted in this pipeline. These rows are gene-expression evidence only and are not linked to peaks while the GSE126400 coordinate convention remains HOLD. Day-7 GSE79700 SRA runs remain registered but are not quantified or joined until sample-group/contrast mapping is verified.
+
+## Verified execution snapshot (RUN030 run 5)
+
+- GitHub Actions run 47943156953: completed / success on n001-bridge-live.
+- Artifact isl1-temporal-symphony-run030, ID 16113379687.
+- Artifact SHA-256: d3dbbddde8cea7a7088763dbd8d6983844c4107602f69781117d00025a69c5a8.
+- Downloaded public GEO sources: 6; Day-7 ISL1/JMJD3 BED peaks: 2,499 / 12,135; Day-7 interval overlaps: 24.
+- mm9 coordinate bounds passed: Day-7 ISL1 2,499/2,499; Day-7 JMJD3 12,135/12,135; Day-5 CPC ATAC 26,429/26,429.
+- GSE126400 Day-5 CPC ChIP table downloaded (14,165 rows), but coordinate convention remains HOLD; no CPC ChIP-to-ATAC overlap was asserted.
+- GSE126401 Day-5 CPC RNA table downloaded (31,507 rows); selected cardiac target transcript rows extracted, not peak-linked.
+- GSE79700 Day-7 RNA sample mapping remains HOLD; no raw RNA-seq quantification.
+
+This snapshot is historical for run 5. Later reruns must be recorded separately and do not erase this lineage.
