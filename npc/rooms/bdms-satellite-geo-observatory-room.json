@@ -41,6 +41,20 @@
       "purpose": "Quarantine unclear license, missing provenance, small cells, personal data or unsupported inference",
       "state": "ACTIVE_LABEL_ONLY",
       "write_policy": "no_inference"
+    },
+    {
+      "id": "BDMS-GEO-LAYER-CATALOG",
+      "path": "research/bdms/satellite_layer_catalog.json",
+      "purpose": "Documented GISTDA flood/fire/drought and NASA HLS/STAC products with access and connection status",
+      "state": "GITHUB_OBSERVED",
+      "write_policy": "source_verified_catalog_additions"
+    },
+    {
+      "id": "BDMS-FACILITY-GEO-QUEUE",
+      "path": "research/bdms/facility_geospatial_queue.json",
+      "purpose": "Per-facility address and coordinate verification worklist; no fabricated coordinates",
+      "state": "GITHUB_OBSERVED",
+      "write_policy": "verified_geocodes_only"
     }
   ],
   "boundaries": {
@@ -62,5 +76,6 @@
     "EXCHANGE",
     "INTEGRITY",
     "HOLD"
-  ]
+  ],
+  "current_implementation": "Research specifications, source catalogues, facility roster and queues are archived in GitHub. No live satellite/BDMS connector or automated GIS pipeline is deployed."
 }
