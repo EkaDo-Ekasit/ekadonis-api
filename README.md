@@ -35,6 +35,8 @@ It is the project's architectural "heart"; it is not by itself an always-on runt
 20. [G01 sLPM S2-S4 / HESTA crosswalk audit](docs/G01_sLPM_PEtracer_S2-S4_HESTA_CROSSWALK_AUDIT_2026-12-07.md) — crosswalk audit.
 21. [G01 sLPM GATA6 addendum](docs/G01_sLPM_GATA6_CROSSWALK_ADDENDUM_2026-12-07.md) — GATA6 evidence boundaries.
 
+22. [BDMS-NPC Satellite & Geospatial Observatory](docs/BDMS_NPC_SATELLITE_GEO_OBSERVATORY.md) — satellite/geospatial context, approved aggregate clinic demand, source catalogue and privacy gates.
+
 ## Operating model
 
 `SOURCE → PERMISSION → KNOWLEDGE → EXCHANGE → INTEGRITY → HOLD`
