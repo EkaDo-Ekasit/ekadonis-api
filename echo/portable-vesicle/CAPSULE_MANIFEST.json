@@ -1,0 +1,45 @@
+{
+  "schema": "NEBULA_N001_PORTABLE_ECHO_VESICLE_V1",
+  "capsule_id": "NPC-NEBULA-ECHO-DOCKING-PORTABLE-2026-12-08",
+  "event": "PORTABLE-VESICLE-SYNTHESIS-001",
+  "created_date": "2026-12-08",
+  "timezone": "Asia/Bangkok",
+  "project": "NEBULA N-001",
+  "repository": "EkaDo-Ekasit/ekadonis-api",
+  "branch": "n001-bridge-live",
+  "mode": "SIMULATION_ONLY",
+  "policy": "ADD_MORE_NEVER_ERASE",
+  "workstreams": {
+    "embedded_timestamps": {
+      "status": "PENDING_NOT_VERIFIED",
+      "workflow_file": ".github/workflows/n001_embed_echo_timestamps.yml",
+      "script": "tools/echo_embed_timestamps.py",
+      "trigger_commit": "31c3ccee23420982dea1392bdc63760d9b20125c",
+      "observed_runs": 0,
+      "report_path": ".echo/EMBEDDED_TIMESTAMP_REPORT.json"
+    },
+    "molecular_docking": {
+      "status": "WAITING_FOR_RECEPTOR_AND_LIGAND_INPUTS",
+      "engine": "AutoDock Vina",
+      "execution": "NOT_RUN"
+    },
+    "external_archives": {
+      "status": "ACCESS_AND_PERMISSION_REVIEW_PENDING",
+      "register": "echo/portable-vesicle/external-archives/ACCESS_REGISTER.json"
+    }
+  },
+  "integrity_rules": [
+    "USER_PROVIDED != VERIFIED",
+    "UNKNOWN_SOURCE = HOLD",
+    "VERIFY BEFORE INTEGRATION",
+    "No execution claim without observable evidence",
+    "Preserve originals and lineage"
+  ],
+  "not_a_claim_of": [
+    "workflow_success",
+    "molecular_docking_results",
+    "external_service_access",
+    "cross_service_sync",
+    "scientific_or_clinical_validation"
+  ]
+}

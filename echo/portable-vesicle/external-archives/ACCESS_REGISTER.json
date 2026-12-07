@@ -1,0 +1,68 @@
+{
+  "schema": "NEBULA_N001_EXTERNAL_ARCHIVE_ACCESS_REGISTER_V1",
+  "status": "PENDING_VERIFICATION",
+  "policy": "Do not import or modify external content until source, access, owner and permission are verified.",
+  "destinations": [
+    {
+      "id": "A-01",
+      "service": "NotebookLM",
+      "url": "https://notebooklm.link.google/xh7Hap15rnyN",
+      "source_status": "USER_PROVIDED_LINK",
+      "access": "NOT_VERIFIED",
+      "owner": "UNKNOWN",
+      "import_permission": "NOT_VERIFIED",
+      "content_inventory": "NOT_CHECKED",
+      "action": "HOLD"
+    },
+    {
+      "id": "A-02",
+      "service": "NotebookLM",
+      "url": "https://notebooklm.link.google/HmcZ0EsUJAOC",
+      "source_status": "USER_PROVIDED_LINK",
+      "access": "NOT_VERIFIED",
+      "owner": "UNKNOWN",
+      "import_permission": "NOT_VERIFIED",
+      "content_inventory": "NOT_CHECKED",
+      "action": "HOLD"
+    },
+    {
+      "id": "A-03",
+      "service": "NotebookLM",
+      "url": "https://notebooklm.link.google/WcXffsgz7RzK",
+      "source_status": "USER_PROVIDED_LINK",
+      "access": "NOT_VERIFIED",
+      "owner": "UNKNOWN",
+      "import_permission": "NOT_VERIFIED",
+      "content_inventory": "NOT_CHECKED",
+      "action": "HOLD"
+    }
+  ],
+  "other_services": {
+    "gmail": "No message/folder selected; no import permission verified.",
+    "outlook": "No message/folder selected; no import permission verified.",
+    "slack": "No workspace/channel/canvas selected; no import permission verified.",
+    "spotify": "Not a general-purpose file archive; no playlist or target selected.",
+    "apple_music": "Not a general-purpose file archive; no target selected.",
+    "flight_network": "Travel search service, not a general-purpose file archive.",
+    "figma": "No file/project selected; no edit permission verified.",
+    "shop": "Commerce service, not a general-purpose file archive.",
+    "product_design": "No project/artifact selected; no edit permission verified.",
+    "booking_com": "Travel booking service, not a general-purpose file archive.",
+    "supabase": "No project/schema/table selected; no database permission or RLS review completed.",
+    "google_calendar": "No event/calendar selected; no edit permission verified."
+  },
+  "verification_checklist": [
+    "Resolve destination and confirm it is the intended workspace/notebook/file.",
+    "Confirm authenticated account and owner/admin permission.",
+    "Inventory source content and provenance without copying it.",
+    "Confirm license, privacy classification, and explicit import/edit permission.",
+    "Record verification evidence and timestamp.",
+    "Import only approved, scoped content; preserve source unchanged."
+  ],
+  "never_claim": [
+    "automatic synchronization",
+    "access to private content",
+    "permission from a link alone",
+    "successful import without read-back"
+  ]
+}

@@ -1,0 +1,20 @@
+ECHO PORTABLE VESICLE — RECEPTOR INTAKE
+Status: WAITING_FOR_USER_INPUT
+Purpose: prepare a real receptor only after its identity and source are verified.
+
+Required:
+- Original receptor structure file (preferably PDB or mmCIF) or an exact public structure accession.
+- Source database/provider and accession/version.
+- Target organism and protein name.
+- Chain ID(s) to retain and biological assembly choice.
+- Cofactors, metals, waters, alternate conformations and missing residues policy.
+- Whether the binding site is known; if yes, provide residues or center coordinates and box dimensions.
+
+Preparation checks:
+1. Preserve original bytes; record SHA-256 and source citation.
+2. Validate file format, atom/residue counts, chain IDs, alternate locations and missing atoms/residues.
+3. Record protonation method, pH assumption, hydrogens, charges and retained cofactors.
+4. Convert a derived copy to PDBQT using a documented preparation tool/version.
+5. Inspect output and record all warnings; uncertain items go to HOLD.
+
+Do not invent a receptor, accession, chain, binding site, or PDBQT. No receptor has been prepared in this capsule.

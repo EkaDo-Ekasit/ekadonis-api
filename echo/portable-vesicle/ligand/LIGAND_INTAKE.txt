@@ -1,0 +1,19 @@
+ECHO PORTABLE VESICLE — LIGAND INTAKE
+Status: WAITING_FOR_USER_INPUT
+Purpose: prepare a real ligand only after its identity and source are verified.
+
+Required:
+- Original ligand structure (SDF/MOL2/PDB) or canonical SMILES/InChI with source.
+- Compound name and stable identifier (for example, PubChem CID or ChEMBL ID) when available.
+- Stereochemistry, tautomer/protonation state and salt/solvate handling.
+- Expected assay pH or a declared modeling assumption.
+- Relevant source/license and permitted research use.
+
+Preparation checks:
+1. Preserve original representation; record source and SHA-256.
+2. Validate valence, formal charge, stereochemistry and atom mapping.
+3. Record protonation/tautomer decisions and conformer generation method.
+4. Generate a derived PDBQT with documented software/version and torsion settings.
+5. Inspect rotatable bonds, atom types, charges and output warnings.
+
+Do not fabricate a ligand, SMILES, identifier, stereochemistry or PDBQT. No ligand has been prepared in this capsule.
