@@ -1,4 +1,5 @@
 """Read-only metadata; no I/O or network on import."""
+# ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.570519+07:00; TIMEZONE=Asia/Bangkok
 ROOT="1co-TGPSC-Hold"
 PROJECT="NEBULA N-001"
 ROOM="docs/portable"

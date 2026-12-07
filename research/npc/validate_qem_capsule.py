@@ -1,6 +1,7 @@
 """Read-only structural checks for the NEBULA QEM portable capsule.
 This script validates archive text only; it does not connect to or control QPU hardware.
 """
+# ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.670695+07:00; TIMEZONE=Asia/Bangkok
 from pathlib import Path
 
 REQUIRED = (

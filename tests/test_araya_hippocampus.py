@@ -1,3 +1,4 @@
+# ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.705254+07:00; TIMEZONE=Asia/Bangkok
 import tempfile
 import unittest
 from pathlib import Path

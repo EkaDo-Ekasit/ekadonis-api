@@ -1,4 +1,5 @@
 """Bounded local ECHO ripple simulator; no network or external propagation."""
+# ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.573417+07:00; TIMEZONE=Asia/Bangkok
 from dataclasses import dataclass
 from typing import List
 

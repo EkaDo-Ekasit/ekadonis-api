@@ -3,6 +3,7 @@
 Software simulation only. It is not a biological hippocampus, autonomous agent,
 or authorization system. Original records are never overwritten or deleted.
 """
+# ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.684462+07:00; TIMEZONE=Asia/Bangkok
 from __future__ import annotations
 import argparse
 import hashlib

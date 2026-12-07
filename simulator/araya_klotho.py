@@ -2,6 +2,7 @@
 Software-only inspiration from alpha-Klotho biology; not a medical model.
 Observes records and emits recommendations only; never edits or deletes data.
 """
+# ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.686226+07:00; TIMEZONE=Asia/Bangkok
 from __future__ import annotations
 import argparse, json
 from pathlib import Path

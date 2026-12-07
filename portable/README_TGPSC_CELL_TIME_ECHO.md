@@ -1,3 +1,4 @@
+<!-- ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.647596+07:00; TIMEZONE=Asia/Bangkok -->
 # TGPSC CELL TIME ECHO
 
 Portable, offline-first, mobile-first UTF-8 text capsule and local Echo receiver.

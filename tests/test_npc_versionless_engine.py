@@ -1,4 +1,5 @@
 """Tests for the versionless NPC coordination engine."""
+# ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.710434+07:00; TIMEZONE=Asia/Bangkok
 import tempfile
 import unittest
 from datetime import datetime, timedelta, timezone

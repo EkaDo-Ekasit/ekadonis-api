@@ -1,4 +1,5 @@
 """Unit tests for the offline NPC signal simulator."""
+# ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.709007+07:00; TIMEZONE=Asia/Bangkok
 import json
 import tempfile
 import unittest

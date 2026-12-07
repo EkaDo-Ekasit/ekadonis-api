@@ -1,3 +1,4 @@
+<!-- ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.560721+07:00; TIMEZONE=Asia/Bangkok -->
 # BDMS Heart × NPC Pheromone — Offline/Online Reconciliation
 
 **Root:** 1co-TGPSC-Hold  

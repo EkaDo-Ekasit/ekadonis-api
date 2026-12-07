@@ -3,6 +3,7 @@
 SIMULATION ONLY. No hardware, network, biological tissue, or real commands.
 Every route is explicit, permission-gated, traceable, and data-only.
 """
+# ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.687158+07:00; TIMEZONE=Asia/Bangkok
 from __future__ import annotations
 import argparse
 import json

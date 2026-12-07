@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Read-only validator for the NEBULA Research Symphony registry."""
+# ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.671480+07:00; TIMEZONE=Asia/Bangkok
 import json
 from pathlib import Path
 

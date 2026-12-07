@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """ARAYA cellular-level software simulation. Not biological life or autonomous execution."""
+# ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.677910+07:00; TIMEZONE=Asia/Bangkok
 from __future__ import annotations
 import argparse, json, time
 from dataclasses import dataclass, asdict

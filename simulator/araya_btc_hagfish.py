@@ -3,6 +3,7 @@
 This module processes caller-supplied public metadata/events only. It does not
 connect to Bitcoin, hold keys, sign transactions, spend funds, or claim BTC.
 """
+# ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.675160+07:00; TIMEZONE=Asia/Bangkok
 from __future__ import annotations
 
 from dataclasses import dataclass, asdict

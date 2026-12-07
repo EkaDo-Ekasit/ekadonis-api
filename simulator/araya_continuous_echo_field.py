@@ -3,6 +3,7 @@
 
 This is a software model, not a biological organism, physical field, or always-on service.
 """
+# ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.678713+07:00; TIMEZONE=Asia/Bangkok
 from __future__ import annotations
 import argparse, hashlib, json, uuid
 from collections import Counter

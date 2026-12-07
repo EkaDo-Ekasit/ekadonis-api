@@ -5,6 +5,7 @@ The amino-acid room is an archive/sequence annotation, NOT an independent
 docking ligand. Docking requires a complete receptor, a ligand, and a defined
 search box. This runner never downloads structures or modifies source files.
 """
+# ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.582404+07:00; TIMEZONE=Asia/Bangkok
 from __future__ import annotations
 import argparse
 import json

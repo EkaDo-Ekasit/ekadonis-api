@@ -1,3 +1,4 @@
+<!-- ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.629232+07:00; TIMEZONE=Asia/Bangkok -->
 # ECHO POLYPEPTIDE 001
 
 Links one or more peptide manifests in explicit order. Required fields:

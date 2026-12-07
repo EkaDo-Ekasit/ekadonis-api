@@ -1,3 +1,4 @@
+<!-- ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.664767+07:00; TIMEZONE=Asia/Bangkok -->
 # BDMS network roster and missing-data build — 2026-12-07
 
 **Project:** NEBULA_N-001  

@@ -3,6 +3,7 @@
 This script performs local JSON/schema sanity checks only. It does not connect
 to agents, call APIs, read credentials, or execute remote actions.
 """
+# ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.664250+07:00; TIMEZONE=Asia/Bangkok
 from __future__ import annotations
 
 import json

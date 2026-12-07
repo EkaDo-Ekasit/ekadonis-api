@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Read-only governance audit for the NEBULA N-001 / ARAYA repository."""
+# ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.714039+07:00; TIMEZONE=Asia/Bangkok
 from pathlib import Path
 import sys
 ROOT=Path(__file__).resolve().parents[1]

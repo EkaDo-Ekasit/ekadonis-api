@@ -1,3 +1,4 @@
+<!-- ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.565450+07:00; TIMEZONE=Asia/Bangkok -->
 # N001 — MF Plus MO Product Reference Register
 
 **Branch:** `n001-bridge-live`  

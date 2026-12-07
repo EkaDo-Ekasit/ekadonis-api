@@ -3,6 +3,7 @@
 
 SIMULATION ONLY. No network, device access, medical measurements, or commands.
 """
+# ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.682771+07:00; TIMEZONE=Asia/Bangkok
 from __future__ import annotations
 
 import argparse

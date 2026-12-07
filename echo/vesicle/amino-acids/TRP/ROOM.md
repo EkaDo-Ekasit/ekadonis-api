@@ -1,3 +1,4 @@
+<!-- ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.612610+07:00; TIMEZONE=Asia/Bangkok -->
 # Echo Vesicle — Molecular Docking Room Template
 
 **Room identity:** derive the three-letter amino-acid code from this directory name.

@@ -3,6 +3,7 @@
 Searches only folders explicitly supplied by the operator. No network or execution.
 Python standard library only.
 """
+# ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.688616+07:00; TIMEZONE=Asia/Bangkok
 from __future__ import annotations
 import argparse
 import json

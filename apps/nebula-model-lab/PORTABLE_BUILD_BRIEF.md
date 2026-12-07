@@ -1,3 +1,4 @@
+<!-- ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.536343+07:00; TIMEZONE=Asia/Bangkok -->
 # PORTABLE BUILD BRIEF — NEBULA N-001 :: ARAYA MODEL LAB
 
 Use this brief when continuing the prototype in an external Build environment.

@@ -1,3 +1,4 @@
+<!-- ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.561266+07:00; TIMEZONE=Asia/Bangkok -->
 # BDMS Physician Schedule Research
 
 **Project root:** 1co-TGPSC-Hold  

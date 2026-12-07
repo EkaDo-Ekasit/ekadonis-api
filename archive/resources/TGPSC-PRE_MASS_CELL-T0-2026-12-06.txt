@@ -1,3 +1,4 @@
+ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.553509+07:00; TIMEZONE=Asia/Bangkok
 ====================================================================
 APPEND-ONLY RECORD — START PRE_MASS_CELL (PREPARATION MODE)
 ====================================================================

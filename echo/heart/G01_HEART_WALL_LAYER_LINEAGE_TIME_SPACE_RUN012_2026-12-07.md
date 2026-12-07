@@ -1,3 +1,4 @@
+<!-- ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.576410+07:00; TIMEZONE=Asia/Bangkok -->
 # G01 — Heart wall layers × lineage × developmental time × space / RUN 012
 
 DATE=2026-12-07

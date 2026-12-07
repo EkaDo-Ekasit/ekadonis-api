@@ -4,6 +4,7 @@
 Local, read-only repository audit. No network calls, credentials, or
 external actions are performed.
 """
+# ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.714582+07:00; TIMEZONE=Asia/Bangkok
 from __future__ import annotations
 
 import json

@@ -1,3 +1,4 @@
+<!-- ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.624403+07:00; TIMEZONE=Asia/Bangkok -->
 # Vesicle membrane / envelope contract
 
 Each capsule must carry capsule_id, source_id, source_status, created_at with timezone,

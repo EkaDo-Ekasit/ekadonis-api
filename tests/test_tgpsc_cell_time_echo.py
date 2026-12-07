@@ -1,3 +1,4 @@
+# ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.711829+07:00; TIMEZONE=Asia/Bangkok
 import unittest
 from tools.tgpsc_cell_time_echo import encode_capsule, decode_capsule
 

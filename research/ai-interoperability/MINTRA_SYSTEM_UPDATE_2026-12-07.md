@@ -1,3 +1,4 @@
+<!-- ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.662969+07:00; TIMEZONE=Asia/Bangkok -->
 # NEBULA N-001 — Mintra System Update / Interoperability Addendum
 
 **Record date:** 2026-12-07  

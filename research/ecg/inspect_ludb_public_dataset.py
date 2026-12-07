@@ -4,6 +4,7 @@
 This tool writes only dataset integrity and annotation metadata summaries.
 It does not diagnose, classify patients, or upload source data anywhere.
 """
+# ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.668358+07:00; TIMEZONE=Asia/Bangkok
 from __future__ import annotations
 
 import argparse

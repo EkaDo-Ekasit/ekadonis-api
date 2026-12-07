@@ -1,5 +1,6 @@
 # ECHO_TIMESTAMP: 2026-12-08 | ROOM: 01_INTAKE
 """INPUT INTAKE: safe scaffold; no work is performed on import."""
+# ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.618950+07:00; TIMEZONE=Asia/Bangkok
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Optional

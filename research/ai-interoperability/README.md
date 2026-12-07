@@ -1,3 +1,4 @@
+<!-- ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.663302+07:00; TIMEZONE=Asia/Bangkok -->
 # NEBULA N-001 — AI-to-AI / AI-to-Platform Interoperability Research
 
 **Root:** 1co-TGPSC-Hold  

@@ -1,3 +1,4 @@
+<!-- ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.532821+07:00; TIMEZONE=Asia/Bangkok -->
 # NEBULA N-001 — GitHub Heart
 
 **Canonical project repository:** `EkaDo-Ekasit/ekadonis-api`  

@@ -5,6 +5,7 @@ This simulator uses synthetic in-memory records only. It does not connect to
 GitHub, a database, agents, people, networks, or external resources. It stops
 at proposing matches; it never claims or dispatches a task.
 """
+# ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.637887+07:00; TIMEZONE=Asia/Bangkok
 from dataclasses import dataclass
 from typing import Tuple
 

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Append one data-only heartbeat to the ARAYA GitHub Echo Room."""
+# ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.580300+07:00; TIMEZONE=Asia/Bangkok
 from __future__ import annotations
 from datetime import datetime, timezone
 from pathlib import Path

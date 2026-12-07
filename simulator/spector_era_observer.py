@@ -3,6 +3,7 @@
 Reads an explicitly supplied event ledger and prints a summary.
 No network access, GitHub API calls, credentials, scraping, or source mutation.
 """
+# ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.694971+07:00; TIMEZONE=Asia/Bangkok
 from __future__ import annotations
 
 import argparse

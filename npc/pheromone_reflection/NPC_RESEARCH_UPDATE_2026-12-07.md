@@ -1,3 +1,4 @@
+<!-- ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.639909+07:00; TIMEZONE=Asia/Bangkok -->
 # NPC Research Update — Internal and External Evidence
 
 Date: 2026-12-07 (Asia/Bangkok)

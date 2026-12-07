@@ -1,6 +1,7 @@
 """Read-only metadata for the NEBULA N-001 room reflection pack.
 No network, filesystem, credential, or external-service actions occur on import.
 """
+# ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.528462+07:00; TIMEZONE=Asia/Bangkok
 ROOT = "1co-TGPSC-Hold"
 PROJECT = "NEBULA N-001"
 ROOM = ".github"

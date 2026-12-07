@@ -3,6 +3,7 @@
 This is a local simulation only. It does not call GitHub, transmit network traffic,
 read credentials, execute payload instructions, or mutate source records.
 """
+# ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.689766+07:00; TIMEZONE=Asia/Bangkok
 from __future__ import annotations
 
 import argparse

@@ -1,3 +1,4 @@
+<!-- ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.617589+07:00; TIMEZONE=Asia/Bangkok -->
 # Echo Vesicle Molecular Docking Research Layer
 
 This layer adds a real, reproducible molecular-docking workflow to the existing

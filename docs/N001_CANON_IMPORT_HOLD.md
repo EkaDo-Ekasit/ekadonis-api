@@ -1,3 +1,4 @@
+<!-- ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.565195+07:00; TIMEZONE=Asia/Bangkok -->
 # N001 Canon Import Register — SOURCE HOLD
 
 **Purpose:** prevent an invented master record from being mistaken for the user's exact canonical text.

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Parse and validate a TGPSC NPC reflection capsule (offline, no network).\n\nResearch crosswalk: ant multimodal cues; SOCIAL_SIGNAL/PRIVATE_CONTEXT;\nA2A and MCP are future adapter candidates only, never live by implication.\n"""
+# ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.641184+07:00; TIMEZONE=Asia/Bangkok
 from __future__ import annotations
 import argparse
 import json

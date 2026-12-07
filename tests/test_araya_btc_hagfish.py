@@ -1,3 +1,4 @@
+# ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.701826+07:00; TIMEZONE=Asia/Bangkok
 import unittest
 
 from simulator.araya_btc_hagfish import BtcHagfish, MAX_PROTOCOL_SUPPLY_BTC

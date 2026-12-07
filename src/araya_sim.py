@@ -3,6 +3,7 @@
 No network, Bluetooth, Wi-Fi, filesystem persistence, device control, or auto-execution.
 All objects are in-memory simulation records. Python 3.10+; standard library only.
 """
+# ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.697936+07:00; TIMEZONE=Asia/Bangkok
 from __future__ import annotations
 from dataclasses import asdict, dataclass
 from datetime import datetime, timezone

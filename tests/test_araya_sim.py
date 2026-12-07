@@ -1,3 +1,4 @@
+# ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.707423+07:00; TIMEZONE=Asia/Bangkok
 import unittest
 from dataclasses import replace
 from src.araya_sim import ArayaSimulation, Coordinates4D

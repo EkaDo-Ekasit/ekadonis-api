@@ -1,3 +1,4 @@
+<!-- ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.577947+07:00; TIMEZONE=Asia/Bangkok -->
 # HEART-RESEARCH-UPDATE-001
 
 Status: public-source reconnaissance; no expression matrix has been downloaded or queried in this update.

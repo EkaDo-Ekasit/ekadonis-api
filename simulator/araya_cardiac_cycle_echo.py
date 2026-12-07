@@ -4,6 +4,7 @@ SIMULATION ONLY. P/QRS/T are educational ECG-inspired lifecycle markers;
 EV is a software Event Verification marker, not a physiological ECG wave.
 No sensors, network, devices, or real-world actions are accessed.
 """
+# ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.676327+07:00; TIMEZONE=Asia/Bangkok
 from __future__ import annotations
 
 import argparse

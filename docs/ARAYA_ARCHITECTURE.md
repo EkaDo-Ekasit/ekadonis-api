@@ -1,3 +1,4 @@
+<!-- ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.558063+07:00; TIMEZONE=Asia/Bangkok -->
 # ARAYA — AUTO ECHO / TIME CELL Architecture
 
 **Record class:** user-derived design synthesis  

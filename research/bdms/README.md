@@ -1,3 +1,4 @@
+<!-- ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.665941+07:00; TIMEZONE=Asia/Bangkok -->
 # BDMS Research Data
 
 This archive is the facility-level public-source research layer for the BDMS Heart Network Observatory.
