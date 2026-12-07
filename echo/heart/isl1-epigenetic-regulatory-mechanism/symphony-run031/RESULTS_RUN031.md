@@ -4,7 +4,7 @@
 - Repository: `EkaDo-Ekasit/ekadonis-api`
 - Branch: `n001-bridge-live` (no merge to `main`)
 - Workflow: `ISL1 temporal data symphony RUN031`
-- Previous verified execution: run 11; artifact and final audit regenerated after the summary-field update.
+- Latest verified execution at this note: RUN031 run #14 (GitHub Actions run ID `47945782933`), completed successfully. Artifact ID `16116861750`; SHA-256 `4dc3d005a88b27f9f8424674563254e63a0b149207a0724a5ea692729c1c9a21`.
 - Data scope: public GEO, ENA/SRA and UCSC mm9 reference files; no raw reads quantified.
 
 ## Day-5 CPC coordinate audit
@@ -12,12 +12,12 @@
 - GSE81815 ATAC BED: 26,429 rows; SHA-256 `62eaeae01a0870ed52d6179d3192b2abbcbb91c83539a50273cc6b5cfba6df3f`.
 - mm9 bounds: all 14,165 ChIP rows valid under both candidate coordinate interpretations; all 26,429 ATAC BED rows valid as 0-based half-open.
 - GSE126400's deposited six-column annotation table does not itself declare BED or MACS-XLS coordinate semantics. Therefore retain `COORDINATE_MODEL=UNRESOLVED`; do not silently convert it.
-- Sensitivity: 6,011 ChIP–ATAC interval pairs overlap under both BED 0-based half-open and MACS 1-based closed interpretations. The overlap-pair set is identical under both interpretations. This is robust interval co-occurrence, not causal proof.
+- Sensitivity: 6,011 ChIP–ATAC interval pairs overlap under both BED 0-based half-open and MACS 1-based closed interpretations; these involve 5,904 unique ChIP peaks and 5,849 unique ATAC peaks. The overlap-pair set is identical under both interpretations. This is robust interval co-occurrence, not causal proof.
 
 ## Day-5 CPC peak-to-gene integration
 - UCSC mm9 RefSeq gene-body overlap: 9,846 peak–transcript/gene records robust under both coordinate models; 7,713 unique gene symbols.
 - Intersecting robust gene-body-linked symbols with GSE126401 transcript-level RNA symbols yields 6,728 symbols.
-- These are descriptive gene-body/identifier intersections. No nearest-TSS-only gene assignment is used as causal evidence; no enhancer causality is inferred from gene-body overlap.
+- These are descriptive gene-body/identifier intersections; 7,713 unique gene symbols have at least one overlapping ChIP peak. No nearest-TSS-only gene assignment is used as causal evidence; no enhancer causality is inferred from gene-body overlap.
 - GSE126401 rows remain transcript-level; repeated transcript rows are not independent biological replicates. The deposited contrast direction is not independently reinterpreted here.
 
 ## Day-7 GSE79700 SRA mapping
