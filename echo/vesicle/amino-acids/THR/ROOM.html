@@ -1,1 +1,14 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><title>THR Echo Room</title><body><h1>THR — Threonine</h1><p>SIMULATION_ONLY; metadata namespace only.</p><p>ADD_MORE_NEVER_ERASE. Unknown source or missing permission: HOLD. External sync: NOT_CONNECTED.</p></body></html>
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Echo Vesicle Docking Room</title>
+<style>body{font:16px system-ui;max-width:850px;margin:2rem auto;padding:0 1rem;line-height:1.5}code{background:#eee;padding:.15rem .35rem}dt{font-weight:700}</style>
+<h1>Echo Vesicle — Molecular Docking Room</h1>
+<p>Room code: <strong id="room">derived from folder</strong></p>
+<dl><dt>Archive role</dt><dd>Standard amino-acid residue / sequence annotation</dd>
+<dt>Docking engine</dt><dd>AutoDock Vina (external local installation required)</dd>
+<dt>Inputs</dt><dd>Prepared receptor PDBQT + prepared ligand PDBQT + justified search box</dd>
+<dt>Current state</dt><dd>Template only; no docking run or result recorded.</dd></dl>
+<p><strong>Scientific boundary:</strong> a residue folder is not a complete receptor or ligand.
+Protein–ligand docking needs actual 3D structures, preparation provenance and validation.</p>
+<p>See <code>ROOM.md</code> and <code>vina_runner.py</code>. External synchronization is not connected.</p>
+<script>const parts=location.pathname.split('/').filter(Boolean);const code=parts[parts.length-1];if(/^[A-Z]{3}$/.test(code))document.getElementById('room').textContent=code;</script>

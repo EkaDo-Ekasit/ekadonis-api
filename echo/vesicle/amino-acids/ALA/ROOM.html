@@ -1,7 +1,14 @@
 <!doctype html>
-<html lang="en"><meta charset="utf-8"><title>ALA Echo Room</title>
-<body><main><h1>ALA — Alanine</h1><p>NEBULA ECHO VESICLE amino-acid room.</p>
-<dl><dt>Status</dt><dd>SIMULATION_ONLY</dd><dt>Preservation</dt><dd>ADD_MORE_NEVER_ERASE</dd>
-<dt>External sync</dt><dd>NOT_CONNECTED</dd><dt>Payload</dt><dd>NONE_ATTACHED</dd></dl>
-<p>Metadata namespace only; not a biological structure. Unknown source or absent
-permission is HOLD. Preserve provenance and original payloads.</p></main></body></html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Echo Vesicle Docking Room</title>
+<style>body{font:16px system-ui;max-width:850px;margin:2rem auto;padding:0 1rem;line-height:1.5}code{background:#eee;padding:.15rem .35rem}dt{font-weight:700}</style>
+<h1>Echo Vesicle — Molecular Docking Room</h1>
+<p>Room code: <strong id="room">derived from folder</strong></p>
+<dl><dt>Archive role</dt><dd>Standard amino-acid residue / sequence annotation</dd>
+<dt>Docking engine</dt><dd>AutoDock Vina (external local installation required)</dd>
+<dt>Inputs</dt><dd>Prepared receptor PDBQT + prepared ligand PDBQT + justified search box</dd>
+<dt>Current state</dt><dd>Template only; no docking run or result recorded.</dd></dl>
+<p><strong>Scientific boundary:</strong> a residue folder is not a complete receptor or ligand.
+Protein–ligand docking needs actual 3D structures, preparation provenance and validation.</p>
+<p>See <code>ROOM.md</code> and <code>vina_runner.py</code>. External synchronization is not connected.</p>
+<script>const parts=location.pathname.split('/').filter(Boolean);const code=parts[parts.length-1];if(/^[A-Z]{3}$/.test(code))document.getElementById('room').textContent=code;</script>
