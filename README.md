@@ -21,18 +21,20 @@ It is the project's architectural "heart"; it is not by itself an always-on runt
 6. [NPC versionless engine](simulator/npc_versionless_engine.py) — offline timestamp-aware event processing.
 7. [NPC engine unit tests](tests/test_npc_versionless_engine.py) — time provenance, expiry, corroboration, relation lineage and HOLD checks.
 8. [BDMS Heart Network × NPC Pheromone Flow Research](docs/BDMS_HEART_NETWORK_NPC_PHEROMONE_RESEARCH.md) — aggregate service-flow graph and stigmergy-inspired simulation research.
-8. [BDMS Heart Network Observatory](docs/BDMS_HEART_NETWORK_OBSERVATORY.md) — network-wide parallel public heart-center research across all BDMS brands.
-9. [BDMS heart-center registry](research/bdms/heart_centers.json) — facility, department, public services and source provenance.
-10. [BDMS heart snapshot archive](research/bdms/heart_snapshots.jsonl) — append-only facility-level observations.
-11. [BDMS heart change ledger](research/bdms/heart_changes.jsonl) — append-only material facility-level changes.
-12. [BDMS snapshot schema](research/bdms/heart_snapshot.schema.json) and [room registry](npc/rooms/bdms-heart-observatory-room.json) — data contract and room responsibilities.
-13. [BDMS research data rules](research/bdms/README.md) — capture, evidence and privacy boundaries.
-14. [Legacy physician-schedule research note](docs/BDMS_PHYSICIAN_SCHEDULE_RESEARCH.md) — retained historical scope note; superseded for the heart observatory by the facility-level policy.
-15. [GitHub Heart & Delegated Authority Charter](docs/NEBULA_GITHUB_HEART_AUTHORITY_GOVERNANCE_2026-12-07.md) — owner authority, delegated scope, action permissions and safety invariants.
-16. [G01 sLPM FOUND / NOT FOUND Research Update](docs/G01_sLPM_FOUND_NOT_FOUND_RESEARCH_UPDATE_2026-12-07.md) — internal/external search results and pending evidence.
-17. [G01 sLPM PEtracer / HESTA record](docs/G01_sLPM_PEtracer_HESTA_2026-12-07.md) — lineage/spatial research record.
-18. [G01 sLPM S2-S4 / HESTA crosswalk audit](docs/G01_sLPM_PEtracer_S2-S4_HESTA_CROSSWALK_AUDIT_2026-12-07.md) — crosswalk audit.
-19. [G01 sLPM GATA6 addendum](docs/G01_sLPM_GATA6_CROSSWALK_ADDENDUM_2026-12-07.md) — GATA6 evidence boundaries.
+10. [BDMS Heart Network Observatory](docs/BDMS_HEART_NETWORK_OBSERVATORY.md) — network-wide parallel public heart-center research across all BDMS brands.
+11. [BDMS heart-center registry](research/bdms/heart_centers.json) — facility, department, public services and source provenance.
+12. [BDMS heart snapshot archive](research/bdms/heart_snapshots.jsonl) — append-only facility-level observations.
+13. [BDMS heart change ledger](research/bdms/heart_changes.jsonl) — append-only material facility-level changes.
+14. [BDMS snapshot schema](research/bdms/heart_snapshot.schema.json) and [room registry](npc/rooms/bdms-heart-observatory-room.json) — data contract and room responsibilities.
+15. [BDMS research data rules](research/bdms/README.md) — capture, evidence and privacy boundaries.
+16. [Legacy physician-schedule research note](docs/BDMS_PHYSICIAN_SCHEDULE_RESEARCH.md) — retained historical scope note; superseded for the heart observatory by the facility-level policy.
+17. [GitHub Heart & Delegated Authority Charter](docs/NEBULA_GITHUB_HEART_AUTHORITY_GOVERNANCE_2026-12-07.md) — owner authority, delegated scope, action permissions and safety invariants.
+18. [G01 sLPM FOUND / NOT FOUND Research Update](docs/G01_sLPM_FOUND_NOT_FOUND_RESEARCH_UPDATE_2026-12-07.md) — internal/external search results and pending evidence.
+19. [G01 sLPM PEtracer / HESTA record](docs/G01_sLPM_PEtracer_HESTA_2026-12-07.md) — lineage/spatial research record.
+20. [G01 sLPM S2-S4 / HESTA crosswalk audit](docs/G01_sLPM_PEtracer_S2-S4_HESTA_CROSSWALK_AUDIT_2026-12-07.md) — crosswalk audit.
+21. [G01 sLPM GATA6 addendum](docs/G01_sLPM_GATA6_CROSSWALK_ADDENDUM_2026-12-07.md) — GATA6 evidence boundaries.
+
+9. [BDMS Heart × NPC offline/online reconciliation](docs/BDMS_HEART_NPC_OFFLINE_ONLINE_RECONCILIATION.md) — offline capture, reconnect re-check, backfill, idempotency, provenance and HOLD rules.
 
 ## Operating model
 
