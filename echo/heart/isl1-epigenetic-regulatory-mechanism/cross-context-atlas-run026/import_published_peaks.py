@@ -193,7 +193,7 @@ GENES=[]
 try:
  gp,gsha,gsize=fetch("https://hgdownload.soe.ucsc.edu/goldenPath/mm9/database/refGene.txt.gz","mm9.refGene.txt.gz")
  for line in read_text(gp).splitlines():
-  a=line.split("\\t")
+  a=line.split("\t")
   if len(a)<13 or not chrom_ok(a[2]): continue
   try:
    txs,txe=int(a[4]),int(a[5]); strand=a[3]; tss=txs if strand=="+" else txe-1
