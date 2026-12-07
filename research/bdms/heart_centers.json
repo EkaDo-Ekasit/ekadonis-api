@@ -275,6 +275,64 @@
         "https://www.samitivejhospitals.com/center/detail/Heart-Center"
       ],
       "note": "Official shared Heart Center page names Srinakarin."
+    },
+    {
+      "facility_id": "BDMS-PAO-CHOKCHAI4-HEART-001",
+      "facility_name": "Paolo Chokchai 4",
+      "network_brand": "Paolo",
+      "region": "Bangkok",
+      "department": "Heart Center / Cardiology Department",
+      "heart_service_status": "CONFIRMED_PUBLIC_HEART_SERVICE",
+      "services_publicly_described": [
+        "Heart Center",
+        "Cardiology Department",
+        "ECG",
+        "Exercise Stress Test",
+        "Echocardiogram",
+        "CT Calcium Score",
+        "cardiovascular risk assessment"
+      ],
+      "public_hours": "Daily 08:00-20:00",
+      "public_contact": "02-514-4141 ext. 1100-1101; additional page lists ext. 5204",
+      "sources": [
+        {
+          "title": "Heart Center | Paolo Chokchai 4",
+          "url": "https://www.paolohospital.com/th-TH/chokchai4/Clinic/Details/%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88",
+          "source_published_at": null
+        },
+        {
+          "title": "Cardio Check-up | Paolo Chokchai 4",
+          "url": "https://www.paolohospital.com/th-TH/chokchai4/Package/Details/%E0%B9%82%E0%B8%9B%E0%B8%A3%E0%B9%81%E0%B8%81%E0%B8%A3%E0%B8%A1-Cardio-Check-up-",
+          "source_published_at": null
+        }
+      ],
+      "observed_at": "2026-12-07T18:57:58+07:00",
+      "verification_status": "PUBLIC_OFFICIAL_PAGE_OBSERVED",
+      "note": "Official Paolo page explicitly describes Heart Center at Chokchai 4."
+    },
+    {
+      "facility_id": "BDMS-BNH-CARDIAC-001",
+      "facility_name": "BNH Hospital",
+      "network_brand": "BNH",
+      "region": "Bangkok",
+      "department": "Cardiac diagnostic services",
+      "heart_service_status": "CONFIRMED_PUBLIC_CARDIAC_SERVICE; dedicated Heart Center page not located",
+      "services_publicly_described": [
+        "Cardiology imaging",
+        "Coronary CT angiography",
+        "64-slice CT scanner"
+      ],
+      "public_hours": "Diagnostic Imaging Centre available 24 hours",
+      "sources": [
+        {
+          "title": "Diagnostic Imaging Centre | BNH Hospital",
+          "url": "https://www.bnhhospital.com/diagnostic-imaging-centre/",
+          "source_published_at": null
+        }
+      ],
+      "observed_at": "2026-12-07T18:57:58+07:00",
+      "verification_status": "PUBLIC_OFFICIAL_PAGE_OBSERVED",
+      "note": "Evidence supports public cardiac diagnostic services, not a separately named heart center."
     }
   ],
   "next_facility_selection": "Continue with the next official BDMS facility publishing a distinct heart center page; verify affiliation and scope before adding.",
@@ -642,11 +700,12 @@
     }
   ],
   "research_summary": {
-    "confirmed_public_heart_service_facilities": 12,
-    "additional_named_facility_candidates_not_yet_checked": 27,
+    "confirmed_public_heart_service_facilities": 14,
+    "additional_named_facility_candidates_not_yet_checked": 26,
     "full_network_denominator": 60,
-    "coverage_fraction_confirmed": 0.2,
-    "warning": "Do not interpret NOT_QUERIED or missing public pages as absence of cardiac services. Candidate list is partial and not a complete 60-facility roster."
+    "coverage_fraction_confirmed": 0.23333333333333334,
+    "warning": "Do not interpret NOT_QUERIED or missing public pages as absence of cardiac services. Candidate list is partial and not a complete 60-facility roster.",
+    "note": "Count includes BNH cardiac diagnostic services; it is not counted as a dedicated Heart Center page."
   },
   "group_level_discrepancies": [
     {
