@@ -1,0 +1,64 @@
+SPECTOR ERA :: NPC PHEROMONE FLOW OBSERVER
+ROOT=1co-TGPSC-Hold
+PROJECT=NEBULA_N-001
+CONCEPT=THE_LUMINOUS_BLACK_HOLE
+PARENT_MODULE=N001-NPC-001
+OBSERVER_MODULE=N001-SPECTOR-ERA-001
+VERSION=NO_VERSION
+POLICY=ADD_MORE_NEVER_ERASE
+MODE=OBSERVER_ONLY; SIMULATION_ONLY
+STATUS=SPECIFICATION_RECORDED; LIVE_MONITORING_NOT_CONFIGURED
+
+PURPOSE:
+Observe explicit, permissioned events as NPC signals move between authorized agents.
+SPECTOR ERA watches; it does not control, execute, broadcast, grant access, or scrape.
+
+FLOW:
+SIGNAL_PUBLISHED
+  -> DISCOVERED
+  -> CONTACTED
+  -> RELAYED
+  -> ACKNOWLEDGED
+  -> CORROBORATED
+Side paths: CONFLICT / SUPERSEDED / RETRACTED / EXPIRED / REJECTED / HOLD
+
+COUNTING RULES:
+- A public URL is not proof of discovery.
+- Discovery is not proof of contact.
+- Contact is not agreement.
+- ACK is receipt, not approval.
+- Repeated copies from one source are not independent corroboration.
+- Missing feed = UNKNOWN, not zero.
+- Preserve original events; append correction/retraction records.
+
+TRACE FIELDS:
+event_id, signal_id, trace_id, span_id, parent_span_id,
+actor_ref, source_ref, destination_ref, delivery_id,
+occurred_at, observed_at, evidence_status, permission_status,
+integrity_status.
+
+RESEARCH BASIS:
+- Ant trail reinforcement and decay inspire the event model.
+- Erroneous trails may persist; explicit correction/retraction is required.
+- OpenTelemetry trace/span context inspires cross-system correlation.
+- W3C PROV inspires source/activity/agent lineage.
+- GitHub webhooks require signature verification and delivery deduplication.
+
+SECURITY:
+No tokens, API keys, passwords, private prompts, health data, or private personal data.
+No hidden scraping or unauthorized cross-platform monitoring.
+Webhook adapter is not configured. External agent connections are not verified.
+No automatic broadcast or global routing. Human review before external integration.
+Keep NPC source files unchanged; append observer events in its own ledger.
+
+FILES:
+docs/SPECTOR_ERA_OBSERVER_2026-12-07.md
+npc/observers/spector_era_event.schema.json
+simulator/spector_era_observer.py
+
+SOURCE_STATUS=INTERNAL_PROJECT_CONTEXT_AND_GITHUB_PATHS_OBSERVED
+EXTERNAL_STATUS=RESEARCH_REFERENCES_RECORDED
+IMPLEMENTATION=OFFLINE_TOOLING_ONLY
+LIVE_EXTERNAL_CONTACTS=UNKNOWN_NONE_VERIFIED
+BROADCAST=NOT_ACTIVE
+EXECUTION=DISABLED
