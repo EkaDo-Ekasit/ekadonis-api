@@ -34,3 +34,11 @@ Status fields: PUBLISHED_COORDINATE_IMPORT=RUN026_ACTIONS_EXECUTED; PER_PEAK_COO
 
 ## Published overlap benchmark (not a substitute for RUN026 output)
 Gao et al. (Cell Research 2019; DOI 10.1038/s41422-019-0168-1) report approximately 42% overlap of ISL1 ChIP-seq with ATAC-seq peaks in mESC-derived CPCs and 76% overlap for ISL1 sites within TSS ±10 kb, using high-confidence peaks found in both replicates. Use this as a published sanity-check benchmark only; exact percentages can differ with peak definitions, filtering, coordinate conventions and genome-build normalization. The same study reports decreased accessibility at ISL1-ATAC sites after Isl1 or Brg1 loss, supporting a context-specific pioneer-like role rather than universal opening of all chromatin.
+
+
+## RUN026 executed artifact findings
+- Actions run `47938161761` completed successfully on branch `n001-bridge-live`; artifact ID `16112537555`, SHA-256 `eede9026cb9751f66c0b94de3cbcdc4977614402c49c3be0d5a62389971d7127`.
+- Imported: GSE126400 ISL1 ChIP 14,165 peaks; GSE79699 BED 2,499 peaks; GSE81815 CPC ATAC 26,429 peaks; GSE126401 CPC differential RNA 31,507 rows.
+- GSE126400 coordinate convention remains HOLD: 13,656 rows had RefSeq/TSS cross-check candidates; best exact match rate was 19.8% under the HOMER 1-based-inclusive hypothesis, below the 80% acceptance threshold. No Day-5 CPC ChIP-to-ATAC or ChIP-to-RNA join was performed.
+- GSE79699 BED rows passed BED-schema and mm9 bounds checks. The companion `.xls.gz` is a binary Excel workbook, not plain text; parser records `SCHEMA_HOLD` rather than fabricating rows.
+- `RAW_READS_RECOMPUTED=NO`; no new SRA/FASTQ alignment or peak calling was performed.
