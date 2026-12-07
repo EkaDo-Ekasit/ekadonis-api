@@ -1,0 +1,70 @@
+# HEART-RESEARCH-UPDATE-001
+
+Status: public-source reconnaissance; no expression matrix has been downloaded or queried in this update.
+Project: NEBULA_N-001
+Room: echo/heart/
+Branch: n001-bridge-live
+Date: 2026-12-07
+
+## Research question
+Trace mesoderm -> LPM/sLPM -> FHF/aSHF/pSHF/JCF -> cardiac progenitors -> differentiated cardiac cells across lineage, transcriptome, developmental time, and tissue space.
+
+## Verified source inventory
+
+### MELA — Mouse Embryonic Lineage Atlas
+Official MELA download page states:
+- Per-embryo H5TD archives contain gene-expression counts, cell metadata, and lineage trees.
+- Embryos cover E7.5 to E10.0, with H5TD files for E7.5 (R1-R3), E8.0 (R1-R3), E8.5 (R1-R3), E9.0 (R1-R3), E9.5 (R1-R3), and E10.0 (R1).
+- Combined tables include per-cell metadata, lineage characters, per-cell spatial scores, UMAP, and scVI.
+- Supplementary Table S2 = cell subtypes with markers and rationale.
+- Supplementary Table S3 = E9.5 pairwise lineage-linkage values with annotation.
+- Supplementary Table S4 = E9.5 fate-restricted clade statistics.
+- Important interpretation correction: S2/S3/S4 are supplementary table labels, not three developmental timepoints. S3/S4 are specifically E9.5 analyses; do not treat them as a continuous E7.5-E10.0 time series.
+
+Source: https://mela.wi.mit.edu/download/
+Paper: Colgan et al., Cell (2026), doi:10.1016/j.cell.2026.09.050
+Paper/data landing page: https://mela.wi.mit.edu/
+
+### HESTA — human spatial transcriptomics
+The HESTA atlas paper reports 77 sagittal sections from 13 human embryos, Carnegie stages CS12-CS23, with Stereo-seq spatial transcriptomics integrated with single-nucleus RNA-seq; 50 organs and 198 substructures are described.
+Processed Stereo-seq data are deposited in GEO GSE326326 and CNGB/CNSA STT0000025. Processed snRNA-seq data are in GEO GSE325829.
+Source: https://www.nature.com/articles/s41586-026-10545-0
+GEO series: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE326326
+HESTA download portal: https://db.cngb.org/hesta/download/
+
+GEO sample metadata independently inspected:
+- GSM9629291: human male, CS12-13, Embryo1 Section2; HESTA.h5ad supplementary file listed as 199.0 MB.
+- GSM9629318: human, CS14-15, Embryo3 Section3; HESTA.h5ad listed as 959.6 MB.
+- GSM9629326: human male, CS17, Embryo1 Section6; HESTA.h5ad listed as 1.8 GB.
+These are example stage-specific samples, not a complete cohort. GEO sample pages state HESTA.h5ad includes raw and normalized counts, and GEF includes raw counts. The GSE series page notes raw data are not provided there due to privacy; processed data are available.
+
+Sample metadata sources:
+https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9629291
+https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9629318
+https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9629326
+
+## GATA6 analysis status
+- No HESTA H5AD file was downloaded in this update.
+- No GATA6 counts, normalized expression, spatial bins, or statistical summaries were queried.
+- Therefore no claim about GATA6 enrichment, cell-type specificity, or stage dynamics is made.
+- The first pilot remains CS12-13, followed by CS14-15 and CS17.
+- Analyze GATA6 gene symbol separately from GATA6-AS1; do not conflate the coding transcription factor with the antisense lncRNA.
+- Spatial expression/co-localization does not establish lineage ancestry.
+
+## Evidence architecture
+Keep species and evidence modalities separate:
+1. Mouse MELA: heritable lineage marks + cell identity/transcriptome + fate restriction/linkage.
+2. Human HESTA: spatially resolved transcriptome + sample/stage/tissue context.
+3. Cross-species comparison: only after separate species-specific summaries; describe conserved expression patterns as correspondence, not direct lineage equivalence.
+
+## Next executable analysis
+1. Download MELA Table S2, S3, S4 and relevant per-cell metadata/lineage/spatial tables; identify exact heart, mesoderm, LPM/sLPM, and cardiac progenitor subtype labels before filtering.
+2. Retrieve original S3/S4 files and document their E9.5 scope and limitations.
+3. For HESTA, choose the CS12-13, CS14-15, and CS17 H5AD samples and verify the exact sample/section list and spatial-bin annotation.
+4. Query GATA6 counts in cardiac, mesenchymal, splanchnic mesoderm, pharyngeal/arch, and neighboring tissues as supported by annotation; retain raw counts, normalized values, detection fraction, bin counts, and sample-level provenance.
+5. Compare stages descriptively first; do not infer lineage or causal regulation from spatial expression alone.
+
+## Integrity
+- Append-only; prior records unchanged.
+- Source metadata verified from public pages; actual matrices not yet analyzed.
+- Missing payloads and unresolved mappings remain HOLD.
