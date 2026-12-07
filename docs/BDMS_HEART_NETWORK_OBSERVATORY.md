@@ -31,7 +31,7 @@ Official public heart/cardiology pages were found for:
 - Phyathai 1, Phyathai 2, Phyathai 3, Phyathai Nawamin, Phyathai Sriracha
 - Samitivej Sukhumvit, Samitivej Srinakarin
 
-These records are facility-level only. No individual physician names or cross-facility staff histories are collected. Public service hours and official clinic contact channels are retained only when clearly displayed by the official page.
+These records are facility-level only. BNH is counted as cardiac diagnostic-service evidence, not as a separately verified dedicated Heart Center. No individual physician names or cross-facility staff histories are collected. Public service hours and official clinic contact channels are retained only when clearly displayed by the official page.
 
 ## Candidate directory coverage
 The current Bangkok Hospital official network directory names additional facilities. They are registered as candidates in `research/bdms/heart_centers.json` with `NOT_QUERIED` status until a facility-specific heart page is directly inspected. A missing public heart page is not evidence that the hospital lacks cardiology services.
