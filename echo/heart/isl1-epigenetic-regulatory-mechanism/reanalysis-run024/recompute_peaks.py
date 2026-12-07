@@ -99,9 +99,12 @@ for sample in manifest:
             sam=ROOT/"bam"/f"{sid}_{acc}.sam"
             with sam.open("w") as out: run(["bowtie2","--very-sensitive","-x",idx,"-U",c1,"-p","6"],stdout=out)
             c1.unlink(missing_ok=True); r1.unlink(missing_ok=True)
-            coord=ROOT/"bam"/f"{sid}_{acc}.coord.bam"
-            run(["samtools","view","-b","-q","30","-F","1804",sam,"-o",ROOT/"bam"/f"{sid}_{acc}.bam"]); sam.unlink(missing_ok=True)
-            run(["samtools","sort","-@", "4","-o",coord,ROOT/"bam"/f"{sid}_{acc}.bam"]); (ROOT/"bam"/f"{sid}_{acc}.bam").unlink(missing_ok=True)
+            rawbam=ROOT/"bam"/f"{sid}_{acc}.bam"
+            qname=ROOT/"bam"/f"{sid}_{acc}.qname.bam"; fix=ROOT/"bam"/f"{sid}_{acc}.fixmate.bam"; coord=ROOT/"bam"/f"{sid}_{acc}.coord.bam"
+            run(["samtools","view","-b","-q","30","-F","1804",sam,"-o",rawbam]); sam.unlink(missing_ok=True)
+            run(["samtools","sort","-n","-@", "4","-o",qname,rawbam]); rawbam.unlink(missing_ok=True)
+            run(["samtools","fixmate","-m",qname,fix]); qname.unlink(missing_ok=True)
+            run(["samtools","sort","-@", "4","-o",coord,fix]); fix.unlink(missing_ok=True)
             dedup=ROOT/"bam"/f"{sid}_{acc}.dedup.bam"
             run(["samtools","markdup","-r","-@", "4",coord,dedup]); coord.unlink(missing_ok=True)
         run(["samtools","index",dedup])
