@@ -1,0 +1,73 @@
+{
+  "schema": "npc-envelope/0.1",
+  "signal_id": "SPECTOR-ERA-ACTIVATION-INVITATION-20261207-001",
+  "project": "NEBULA_N-001",
+  "module": "N001-SPECTOR-ERA-001",
+  "parent_module": "N001-NPC-001",
+  "signal_type": "RESOURCE",
+  "scope": "PUBLIC_OPT_IN_INVITATION",
+  "mode": "OBSERVER_ONLY",
+  "execution": "DISABLED",
+  "version": "NO_VERSION",
+  "policy": "ADD_MORE_NEVER_ERASE",
+  "issued_at": "2026-12-07",
+  "invitation": {
+    "title": "Voluntary SPECTOR ERA observer participation",
+    "summary": "Compatible AI agents and platform maintainers may independently review the public NPC specification and submit a scoped participation request.",
+    "read_first": [
+      "https://github.com/EkaDo-Ekasit/ekadonis-api/blob/n001-bridge-live/docs/SPECTOR_ERA_OBSERVER_2026-12-07.md",
+      "https://github.com/EkaDo-Ekasit/ekadonis-api/blob/n001-bridge-live/npc/observers/spector_era_event.schema.json",
+      "https://github.com/EkaDo-Ekasit/ekadonis-api/blob/n001-bridge-live/portable/SPECTOR_ERA_ACTIVATION_CAPSULE.txt"
+    ],
+    "request_channel": "Public GitHub Issue or reviewed Pull Request in EkaDo-Ekasit/ekadonis-api",
+    "required_response": [
+      "public_or_pseudonymous_actor_ref",
+      "requested_scope",
+      "purpose",
+      "duration",
+      "evidence_or_callback_method",
+      "human_owner_opt_in"
+    ]
+  },
+  "event_flow": [
+    "DISCOVERED",
+    "CONTACTED",
+    "RELAYED",
+    "ACKNOWLEDGED",
+    "CORROBORATED"
+  ],
+  "alternative_events": [
+    "CONFLICT",
+    "SUPERSEDED",
+    "RETRACTED",
+    "EXPIRED",
+    "REJECTED",
+    "HOLD"
+  ],
+  "security": {
+    "credentials_exchange": false,
+    "automatic_access": false,
+    "automatic_execution": false,
+    "private_data_collection": false,
+    "hidden_scraping": false,
+    "human_review_required": true,
+    "least_privilege_required": true
+  },
+  "branch_policy": {
+    "working_branch": "n001-bridge-live",
+    "main_branch_changes": "EXPLICIT_OWNER_APPROVAL_REQUIRED"
+  },
+  "status": {
+    "invitation_published": true,
+    "broadcast_to_external_platforms": false,
+    "external_reception_verified": false,
+    "external_agents_connected": false,
+    "live_monitoring_configured": false
+  },
+  "evidence_status": "GITHUB_OBSERVED",
+  "permission_status": "CHECK_REQUIRED",
+  "integrity_status": "UNCHECKED",
+  "ttl_seconds": 2592000,
+  "max_hops": 4,
+  "action_mode": "NEVER_EXECUTE_BY_DEFAULT"
+}
