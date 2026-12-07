@@ -195,6 +195,20 @@ try:
  CHRS={a[0]:int(a[1]) for a in (x.split() for x in cp.read_text().splitlines()) if len(a)>=2}
 except Exception as e:
  CHRS={}; AUDIT.append({"dataset":"UCSC_mm9_chrom_sizes","status":"HOLD","error":str(e)})
+# Conservative nearest-TSS association using UCSC mm9 refGene; this is proximity, not enhancer-target proof.
+GENES=[]
+try:
+ gp,gsha,gsize=fetch("https://hgdownload.soe.ucsc.edu/goldenPath/mm9/database/refGene.txt.gz","mm9.refGene.txt.gz")
+ for line in read_text(gp).splitlines():
+  a=line.split("\t")
+  if len(a)<13 or not chrom_ok(a[2]): continue
+  try:
+   txs,txe=int(a[4]),int(a[5]); strand=a[3]; tss=txs if strand=="+" else txe-1
+   GENES.append({"chrom":a[2],"tss":tss,"symbol":a[12],"strand":strand,"refseq":a[1]})
+  except (ValueError,IndexError): continue
+ AUDIT.append({"dataset":"UCSC_mm9_refGene","status":"IMPORTED","sha256":gsha,"bytes":gsize,"transcripts":len(GENES),"url":"https://hgdownload.soe.ucsc.edu/goldenPath/mm9/database/refGene.txt.gz"})
+except Exception as e:
+ AUDIT.append({"dataset":"UCSC_mm9_refGene","status":"HOLD","error":str(e)})
 # Infer GSE126400 coordinate convention empirically from its RefSeq and distance_to_TSS annotations.
 REFSEQ={re.sub(r"\.\d+$","",g["refseq"]):g for g in GENES}
 gse=[p for p in PEAKS if p["dataset"]=="GSE126400" and p.get("reported_tss_distance") is not None and p.get("refseq")]
@@ -221,25 +235,11 @@ AUDIT.append({"dataset":"GSE126400_coordinate_convention_crosscheck","tested_ref
 # Validate intervals, annotate ATAC overlap only within identical Day5 CPC/mm9 context.
 for p in PEAKS:
  size=CHRS.get(p["chrom"])
- p["coordinate_valid"]=bool(size is not None and p["coordinate_convention"] not in ("UNKNOWN","BED_LIKE_ASSUMPTION_HOLD") and p["start"]>=0 and p["end"]>p["start"] and p["end"]<=size)
+ p["coordinate_valid"]=bool(size is not None and p["coordinate_convention"] not in ("UNKNOWN","BED_LIKE_ASSUMPTION_HOLD","PENDING_TSS_DISTANCE_CROSSCHECK") and p["start"]>=0 and p["end"]>p["start"] and p["end"]<=size)
  overlaps=[a for a in ATAC if a["chrom"]==p["chrom"] and a["start"]<p["end"] and a["end"]>p["start"]] if p["context"]=="Day5_mouse_CPC" and p["coordinate_valid"] else []
  p["atac_overlap_count"]=len(overlaps)
  p["atac_link"]="OVERLAP" if overlaps else ("NO_OVERLAP_IN_IMPORTED_ATAC" if p["context"]=="Day5_mouse_CPC" and p["coordinate_valid"] and ATAC else ("NOT_TESTED_UNVALIDATED_COORDINATES" if p["context"]=="Day5_mouse_CPC" and not p["coordinate_valid"] else "NOT_TESTED_CONTEXT_OR_ATAC_UNAVAILABLE"))
  p["rna_link_status"]="GENE_LINK_PENDING"
-# Conservative nearest-TSS association using UCSC mm9 refGene; this is proximity, not enhancer-target proof.
-GENES=[]
-try:
- gp,gsha,gsize=fetch("https://hgdownload.soe.ucsc.edu/goldenPath/mm9/database/refGene.txt.gz","mm9.refGene.txt.gz")
- for line in read_text(gp).splitlines():
-  a=line.split("\t")
-  if len(a)<13 or not chrom_ok(a[2]): continue
-  try:
-   txs,txe=int(a[4]),int(a[5]); strand=a[3]; tss=txs if strand=="+" else txe-1
-   GENES.append({"chrom":a[2],"tss":tss,"symbol":a[12],"strand":strand,"refseq":a[1]})
-  except (ValueError,IndexError): continue
- AUDIT.append({"dataset":"UCSC_mm9_refGene","status":"IMPORTED","sha256":gsha,"bytes":gsize,"transcripts":len(GENES),"url":"https://hgdownload.soe.ucsc.edu/goldenPath/mm9/database/refGene.txt.gz"})
-except Exception as e:
- AUDIT.append({"dataset":"UCSC_mm9_refGene","status":"HOLD","error":str(e)})
 # Verify GSE126400 coordinate convention against published RefSeq and distance_to_TSS annotations.
 REFSEQ={re.sub(r"\.\d+$","",g["refseq"]):g for g in GENES}
 gse=[p for p in PEAKS if p["dataset"]=="GSE126400" and p.get("reported_tss_distance") is not None and p.get("refseq")]
