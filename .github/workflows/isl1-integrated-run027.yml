@@ -28,6 +28,8 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: isl1-integrated-run027
-          path: results/isl1_run027/
+          path: |
+            results/isl1_run027/*.tsv
+            results/isl1_run027/*.json
           if-no-files-found: error
           retention-days: 90
