@@ -183,7 +183,7 @@ except Exception as e:
 # Validate intervals, annotate ATAC overlap only within identical Day5 CPC/mm9 context.
 for p in PEAKS:
  size=CHRS.get(p["chrom"])
- p["coordinate_valid"]=bool(p["start"]>=0 and p["end"]>p["start"] and (size is None or p["end"]<=size))
+ p["coordinate_valid"]=bool(size is not None and p["coordinate_convention"] not in ("UNKNOWN","BED_LIKE_ASSUMPTION_HOLD") and p["start"]>=0 and p["end"]>p["start"] and p["end"]<=size)
  overlaps=[a for a in ATAC if a["chrom"]==p["chrom"] and a["start"]<p["end"] and a["end"]>p["start"]] if p["context"]=="Day5_mouse_CPC" else []
  p["atac_overlap_count"]=len(overlaps)
  p["atac_link"]="OVERLAP" if overlaps else ("NO_OVERLAP_IN_IMPORTED_ATAC" if p["context"]=="Day5_mouse_CPC" and ATAC else "NOT_TESTED_CONTEXT_OR_ATAC_UNAVAILABLE")
