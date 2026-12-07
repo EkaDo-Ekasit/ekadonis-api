@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/nebula/npc-envelope-0.1.schema.json",
+  "title": "NEBULA NPC Signal Envelope",
+  "description": "Versionless project module; schema identifier is not a project version. Credential-free, append-only signal envelope.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "signal_id",
+    "created_at",
+    "producer_id",
+    "project_root",
+    "project_id",
+    "module_id",
+    "room_id",
+    "signal_type",
+    "scope",
+    "payload",
+    "source_refs",
+    "evidence_status",
+    "permission_status",
+    "integrity_status",
+    "action_mode"
+  ],
+  "properties": {
+    "schema_version": { "const": "npc-envelope/0.1" },
+    "signal_id": { "type": "string", "minLength": 8, "maxLength": 160, "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]+$" },
+    "created_at": { "type": "string", "format": "date-time" },
+    "producer_id": { "type": "string", "minLength": 1, "maxLength": 128 },
+    "project_root": { "const": "1co-TGPSC-Hold" },
+    "project_id": { "const": "NEBULA_N-001" },
+    "module_id": { "const": "N001-NPC-001" },
+    "room_id": { "type": "string", "minLength": 1, "maxLength": 128 },
+    "signal_type": {
+      "enum": ["DISCOVERY", "REQUEST", "RESPONSE", "ACK", "CORROBORATION", "CONFLICT", "WARNING", "RESOURCE", "ROUTE_HINT", "SUPERSESSION", "RETRACTION", "HEARTBEAT", "AUDIT"]
+    },
+    "scope": { "enum": ["LOCAL", "GLOBAL_REQUEST"] },
+    "payload": { "type": "object", "maxProperties": 32 },
+    "source_refs": {
+      "type": "array",
+      "maxItems": 32,
+      "items": { "type": "string", "minLength": 1, "maxLength": 2048 }
+    },
+    "evidence_status": {
+      "enum": ["SOURCE_VERIFIED", "GITHUB_OBSERVED", "USER_REPORTED", "SIMULATION_ONLY", "PROPOSED", "PENDING", "NOT_FOUND_IN_SCOPE", "UNKNOWN", "HOLD"]
+    },
+    "permission_status": {
+      "enum": ["CHECK_REQUIRED", "ALLOWED_WITHIN_SCOPE", "PERMISSION_PENDING", "DENIED"]
+    },
+    "integrity_status": { "enum": ["UNCHECKED", "VERIFIED", "FAILED", "HOLD"] },
+    "expires_at": { "type": ["string", "null"], "format": "date-time" },
+    "ttl_seconds": { "type": "integer", "minimum": 1, "maximum": 31536000 },
+    "parent_signal_ids": { "type": "array", "uniqueItems": true, "items": { "type": "string" }, "maxItems": 64 },
+    "supersedes_signal_ids": { "type": "array", "uniqueItems": true, "items": { "type": "string" }, "maxItems": 64 },
+    "delivery_id": { "type": ["string", "null"], "maxLength": 256 },
+    "requested_action": { "type": "string", "maxLength": 128 },
+    "action_mode": { "const": "NEVER_EXECUTE_BY_DEFAULT" },
+    "hop_count": { "type": "integer", "minimum": 0, "maximum": 32 },
+    "max_hops": { "type": "integer", "minimum": 0, "maximum": 32 },
+    "causation_id": { "type": ["string", "null"], "maxLength": 160 }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "scope": { "const": "GLOBAL_REQUEST" } }, "required": ["scope"] },
+      "then": { "properties": { "permission_status": { "const": "ALLOWED_WITHIN_SCOPE" } } }
+    }
+  ]
+}
