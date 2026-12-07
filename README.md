@@ -20,11 +20,13 @@ It is the project's architectural "heart"; it is not by itself an always-on runt
 5. [NPC offline simulator](simulator/npc_pheromone_simulator.py) — deterministic, credential-free local processing.
 6. [NPC versionless engine](simulator/npc_versionless_engine.py) — offline timestamp-aware event processing.
 7. [NPC engine unit tests](tests/test_npc_versionless_engine.py) — time provenance, expiry, corroboration, relation lineage and HOLD checks.
-8. [BDMS Physician Schedule Research](docs/BDMS_PHYSICIAN_SCHEDULE_RESEARCH.md) — public professional profiles and appointment schedules, Cardiology-first scope, privacy boundaries and time-aware change tracking.
-9. [BDMS source registry](research/bdms/source_registry.json) — official source entry points and explicit connection/evidence states.
-10. [BDMS observation ledger](research/bdms/observations.csv) — append-only dated public schedule snapshots; currently header-only.
-11. [BDMS change log](research/bdms/change_log.csv) — append-only differences between dated observations.
-12. [BDMS research data rules](research/bdms/README.md) — capture and privacy rules.
+8. [BDMS Heart Network Observatory](docs/BDMS_HEART_NETWORK_OBSERVATORY.md) — facility-level public heart-center research, beginning with Bangkok Heart Hospital.
+9. [BDMS heart-center registry](research/bdms/heart_centers.json) — facility, department, public services and source provenance.
+10. [BDMS heart snapshot archive](research/bdms/heart_snapshots.jsonl) — append-only facility-level observations.
+11. [BDMS heart change ledger](research/bdms/heart_changes.jsonl) — append-only material facility-level changes.
+12. [BDMS snapshot schema](research/bdms/heart_snapshot.schema.json) and [room registry](npc/rooms/bdms-heart-observatory-room.json) — data contract and room responsibilities.
+13. [BDMS research data rules](research/bdms/README.md) — capture, evidence and privacy boundaries.
+14. [Legacy physician-schedule research note](docs/BDMS_PHYSICIAN_SCHEDULE_RESEARCH.md) — retained historical scope note; superseded for the heart observatory by the facility-level policy.
 13. [GitHub Heart & Delegated Authority Charter](docs/NEBULA_GITHUB_HEART_AUTHORITY_GOVERNANCE_2026-12-07.md) — owner authority, delegated scope, action permissions and safety invariants.
 14. [G01 sLPM FOUND / NOT FOUND Research Update](docs/G01_sLPM_FOUND_NOT_FOUND_RESEARCH_UPDATE_2026-12-07.md) — internal/external search results and pending evidence.
 15. [G01 sLPM PEtracer / HESTA record](docs/G01_sLPM_PEtracer_HESTA_2026-12-07.md) — lineage/spatial research record.
@@ -47,7 +49,7 @@ It is the project's architectural "heart"; it is not by itself an always-on runt
 - GitHub branch access and CI are connected through the authorized GitHub integration.
 - CI tests/builds run in hosted runners; a successful firmware build does not mean a physical device is connected or controlled.
 - Gemini runtime, NotebookLM synchronization, Mintra archive synchronization and physical hardware operation must each be independently verified; do not infer them from source files or this repository.
-- BDMS module currently has source entry points and empty observation/change ledgers. No live schedule feed, authenticated EPMS connection or scheduled polling is configured.
+- BDMS Heart Network Observatory has a facility-level baseline for Bangkok Heart Hospital, a room registry, snapshot schema and append-only snapshot/change ledgers. A daily flexible public-source review task is active in ChatGPT (approx. 08:00 Asia/Bangkok); it has not run yet and is not continuous monitoring. No live BDMS API or authenticated EPMS connection is configured. Legacy physician-schedule CSV ledgers remain separate and are not used as the heart observatory's data store.
 - Legacy root `index.js` has a Python/Node runtime mismatch with `package.json` and is under HOLD pending isolated review. Do not run `npm start` until reviewed.
 
 See the governance charter for the complete action matrix and current observed state.
