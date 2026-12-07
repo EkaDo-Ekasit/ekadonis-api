@@ -1,0 +1,69 @@
+{
+  "project_root": "1co-TGPSC-Hold",
+  "project_id": "NEBULA_N-001",
+  "module_id": "N001-BDMS-PHYSICIAN-SCHEDULE-RESEARCH",
+  "version_policy": "NO_VERSION",
+  "mode": "RESEARCH_ONLY",
+  "scope": "PUBLIC_INFORMATION_ONLY",
+  "change_rule": "ADD_MORE_NEVER_ERASE",
+  "sources": [
+    {
+      "source_id": "BDMS-EPMS-USER-MANUAL",
+      "label": "BDMS EPMS User Manual",
+      "url": "https://epms.bdms.co.th/media/manuals/BDMS_EPMS_UserManual.pdf",
+      "source_type": "OFFICIAL_PLATFORM_DOCUMENTATION",
+      "topics": ["public_doctor_profile", "schedule_search"],
+      "evidence_status": "SOURCE_LOCATED",
+      "capture_status": "LIVE_SCHEDULE_CAPTURE_NOT_YET_PERFORMED",
+      "notes": "Documentation describes public profile and schedule-search features; it does not establish any specific current physician schedule."
+    },
+    {
+      "source_id": "BDMS-CORPORATE",
+      "label": "BDMS corporate website",
+      "url": "https://www.bdms.co.th/",
+      "source_type": "OFFICIAL_CORPORATE_WEBSITE",
+      "topics": ["hospital_network", "facility_discovery"],
+      "evidence_status": "SOURCE_LOCATED",
+      "capture_status": "FACILITY_INVENTORY_PENDING"
+    },
+    {
+      "source_id": "BDMS-INVESTOR",
+      "label": "BDMS investor information",
+      "url": "https://investor.bdms.co.th/",
+      "source_type": "OFFICIAL_CORPORATE_INFORMATION",
+      "topics": ["corporate_research", "specialty_context"],
+      "evidence_status": "SOURCE_LOCATED",
+      "capture_status": "DEPARTMENT_SOURCE_MAPPING_PENDING"
+    }
+  ],
+  "priority_departments": [
+    {
+      "department_key": "CARDIOLOGY",
+      "display_names": ["Cardiology", "Heart Center", "ศูนย์หัวใจ", "แผนกหัวใจ"],
+      "priority": 1,
+      "capture_status": "NOT_QUERIED"
+    }
+  ],
+  "time_policy": {
+    "timestamp_format": "ISO-8601_WITH_EXPLICIT_OFFSET",
+    "canonical_storage_timezone": "UTC",
+    "local_display_timezone": "Asia/Bangkok",
+    "source_published_at_required": false,
+    "observed_at_required": true,
+    "recorded_at_required": true,
+    "never_infer_missing_time": true
+  },
+  "connection_state": {
+    "github_repository": "CONNECTED_WRITE_CONFIRMED",
+    "bdms_live_api": "NOT_CONNECTED",
+    "epms_authenticated_access": "NOT_CONNECTED",
+    "scheduled_polling": "NOT_CONFIGURED",
+    "offline_external_sync": "NOT_CONNECTED"
+  },
+  "privacy": {
+    "patient_data": "PROHIBITED",
+    "private_staff_contact": "PROHIBITED",
+    "public_professional_profile_fields_only": true,
+    "official_hospital_contact_only": true
+  }
+}
