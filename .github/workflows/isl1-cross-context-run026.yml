@@ -10,7 +10,7 @@ permissions:
   contents: read
 concurrency:
   group: isl1-cross-context-run026
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   import-and-audit:
     runs-on: ubuntu-latest
