@@ -1,0 +1,13 @@
+name: isl1-run024
+channels:
+  - bioconda
+  - conda-forge
+dependencies:
+  - python=3.11
+  - sra-tools
+  - fastp
+  - bowtie2
+  - samtools
+  - macs3
+  - bedtools
+  - pandas
