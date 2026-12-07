@@ -28,11 +28,8 @@ def parse_bed(s,assay,sample):
   try:
    st,en=int(a[1]),int(a[2])
    if st<0 or en<=st: continue
-   score=None
-   if len(a)>4:
-    try: score=float(a[4])
-    except: pass
-   out.append({"assay":assay,"sample":sample,"chrom":a[0],"start":st,"end":en,"score":score,"summit_method":"NOT_PROVIDED_IN_BED"})
+   bed_field5_raw=a[4] if len(a)>4 else ""
+   out.append({"assay":assay,"sample":sample,"chrom":a[0],"start":st,"end":en,"bed_field5_raw":bed_field5_raw,"summit_method":"NOT_PROVIDED_IN_BED"})
   except: continue
  return out
 def write_tsv(path,records,fields):
@@ -80,11 +77,18 @@ def main():
   g=p.get("nearest_gene","")
   if g:bygene.setdefault(g,{"ISL1":0,"JMJD3":0})[p["assay"]]+=1
  gene_rows=[{"gene":g,"ISL1_nearest_peak_count":v["ISL1"],"JMJD3_nearest_peak_count":v["JMJD3"],"published_target_status":TARGETS.get(g,"NOT_IN_CURATED_TARGET_LIST"),"RNAseq_status":"PENDING_RAW_READ_REPROCESSING","ATAC_status":"NOT_AVAILABLE_IN_GSE79699_STUDY","causal_status":"NOT_ESTABLISHED"} for g,v in sorted(bygene.items())]
- write_tsv(OUT/"DAY7_ISL1_JMJD3_PEAKS_RUN028.tsv",peaks,["assay","sample","chrom","start","end","score","summit_method","coordinate_valid","coordinate_convention","genome_build","context","nearest_gene","nearest_tss","distance_to_tss"])
+ write_tsv(OUT/"DAY7_ISL1_JMJD3_PEAKS_RUN028.tsv",peaks,["assay","sample","chrom","start","end","bed_field5_raw","summit_method","coordinate_valid","coordinate_convention","genome_build","context","nearest_gene","nearest_tss","distance_to_tss"])
  write_tsv(OUT/"DAY7_ISL1_JMJD3_OVERLAPS_RUN028.tsv",overlaps,["chrom","start","end","isl1_start","isl1_end","jmjd3_start","jmjd3_end","overlap_bp","evidence"])
  write_tsv(OUT/"DAY7_GENE_EVIDENCE_MATRIX_RUN028.tsv",gene_rows,["gene","ISL1_nearest_peak_count","JMJD3_nearest_peak_count","published_target_status","RNAseq_status","ATAC_status","causal_status"])
  write_tsv(OUT/"GSE79700_RNA_SRA_RUN_REGISTER_RUN028.tsv",rr,["bioproject","geo_series","sra_run","assay","context","sample_group","quantification","use"])
- (OUT/"AUDIT_RUN028.json").write_text(json.dumps({"run":"RUN028","status":"COMPLETED_WITH_HOLDS","context":"Day7_mESC_derived_cardiac_EB","genome_build":"mm9","sources":audit,"chrom_sizes_sha256":csha,"refgene_sha256":gsha,"ISL1_JMJD3_overlapping_intervals":len(overlaps),"valid_peak_rows":sum(x["coordinate_valid"] for x in peaks),"total_peak_rows":len(peaks),"RNA_runs":RUNS,"RNA_sample_contrast_mapping":"HOLD","ATAC_in_this_study":"NOT_AVAILABLE","H3K27me3_genomewide_ChIPseq":"NOT_AVAILABLE; published locus-specific ChIP-qPCR evidence only","raw_RNA_recomputed":False,"causal_peak_to_gene_claims":False},indent=2))
+ literature=[
+  {"gene":"MYOCD","published_evidence":"ISL1 enhancer occupancy; Day3-Day7 H3K27me3 decrease with active enhancer marks; ISL1 depletion increases H3K27me3; JMJD3 depletion increases H3K27me3 at tested enhancers","assay_scope":"LOCUS_SPECIFIC_CHIP_QPCR_AND_PERTURBATION","nearest_tss_link":"NOT_ESTABLISHED","rnaseq_link":"PUBLISHED_TARGET; GSE79700 RAW RNA-SEQ NOT QUANTIFIED","status":"LITERATURE_SUPPORTED_TARGET"},
+  {"gene":"MEF2C","published_evidence":"ISL1 enhancer occupancy; Day3-Day7 H3K27me3 decrease with active enhancer marks; ISL1 depletion increases H3K27me3; JMJD3 depletion increases H3K27me3 at tested enhancers","assay_scope":"LOCUS_SPECIFIC_CHIP_QPCR_AND_PERTURBATION","nearest_tss_link":"NOT_ESTABLISHED","rnaseq_link":"PUBLISHED_TARGET; GSE79700 RAW RNA-SEQ NOT QUANTIFIED","status":"LITERATURE_SUPPORTED_TARGET"},
+ ]
+ for g in ["BMP2","FGF10","GATA6","SMARCD3","TBX3","TBX20"]:
+  literature.append({"gene":g,"published_evidence":"Reported ISL1 downstream target; included in enhancer H3K27me3 ChIP-qPCR panel in Wang et al. 2016","assay_scope":"LOCUS_SPECIFIC_CHIP_QPCR_AND_PERTURBATION","nearest_tss_link":"NOT_ESTABLISHED","rnaseq_link":"PUBLISHED_TARGET; GSE79700 RAW RNA-SEQ NOT QUANTIFIED","status":"LITERATURE_SUPPORTED_TARGET"})
+ write_tsv(OUT/"PUBLISHED_TARGET_EVIDENCE_RUN028.tsv",literature,["gene","published_evidence","assay_scope","nearest_tss_link","rnaseq_link","status"])
+ (OUT/"AUDIT_RUN028.json").write_text(json.dumps({"run":"RUN028","status":"COMPLETED_WITH_HOLDS","context":"Day7_mESC_derived_cardiac_EB","genome_build":"mm9","sources":audit,"chrom_sizes_sha256":csha,"refgene_sha256":gsha,"ISL1_JMJD3_overlapping_intervals":len(overlaps),"valid_peak_rows":sum(x["coordinate_valid"] for x in peaks),"total_peak_rows":len(peaks),"RNA_runs":RUNS,"RNA_sample_contrast_mapping":"HOLD","ATAC_in_this_study":"NOT_AVAILABLE","H3K27me3_genomewide_ChIPseq":"NOT_AVAILABLE; published locus-specific ChIP-qPCR evidence only","raw_RNA_recomputed":False,"bed_field5":"PRESERVED_RAW_UNINTERPRETED","summit":"NOT_PROVIDED_IN_BED","curated_literature_target_rows":len(literature),"causal_peak_to_gene_claims":False},indent=2))
  (OUT/"STATUS_RUN028.txt").write_text("RUN028=COMPLETED_WITH_HOLDS\nCONTEXT=Day7_mESC_derived_cardiac_EB\nBUILD=mm9\nCHIP=GSE79699_GSM2101276_ISL1;GSM2101277_JMJD3\nRNA=GSE79700_PRJNA316736;SRR3309944-47_REGISTERED_NOT_QUANTIFIED\nATAC=NOT_AVAILABLE_IN_THIS_STUDY\nH3K27me3=LOCUS_SPECIFIC_CHIP_QPCR_IN_PUBLICATION;NO_GENOMEWIDE_PEAK_TRACK\nDAY5_CPC_JOIN=PROHIBITED\nCAUSALITY=NOT_ESTABLISHED\n")
  print(json.dumps({"audit":audit,"peaks":len(peaks),"valid":sum(x["coordinate_valid"] for x in peaks),"isl1_jmjd3_overlaps":len(overlaps),"genes":len(gene_rows),"rna_runs":len(rr)},indent=2))
 if __name__=="__main__":main()
