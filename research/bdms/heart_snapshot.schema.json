@@ -76,7 +76,8 @@
         "OFFICIAL_CONTACT_CHANGED",
         "DIRECTORY_COVERAGE_CHANGED",
         "NO_MATERIAL_CHANGE",
-        "HOLD"
+        "HOLD",
+        "NETWORK_WIDE_BASELINE"
       ]
     },
     "previous_snapshot_id": {
@@ -104,6 +105,24 @@
     },
     "note": {
       "type": "string"
+    },
+    "brand": {
+      "type": "string"
+    },
+    "region": {
+      "type": "string"
+    },
+    "public_hours": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "public_contact": {
+      "type": [
+        "string",
+        "null"
+      ]
     }
   },
   "additionalProperties": false
