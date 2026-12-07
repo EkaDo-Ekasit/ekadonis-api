@@ -33,3 +33,9 @@ Downloads published ISL1 and JMJD3 BED files; validates mm9 BED 0-based half-ope
 - Nearest-TSS annotation did not assign MYOCD or MEF2C as nearest genes in this output. Their published enhancer-level ChIP-qPCR evidence is separately preserved in `PUBLISHED_TARGET_EVIDENCE_RUN028.tsv`; do not force a nearest-TSS link.
 - GSE79700 RNA runs SRR3309944–SRR3309947 are registered but not quantified; GSM/SRR group mapping is still HOLD. No peak-to-RNA differential-expression join was made.
 - ATAC is not available in the Wang GSE79699/GSE79700 study. Day-5 CPC GSE81815 ATAC remains excluded. Genome-wide H3K27me3 ChIP-seq is also unavailable; the paper supplies locus-specific ChIP-qPCR evidence.
+
+
+## Corrected artifact rerun
+- Final corrected Actions run `47940463080` completed successfully; artifact `16114346902`, 336,395 bytes, SHA-256 `7fcc64a4d32538910cabb975b02727efb875fdd5f470bc98ee84abedda934068`.
+- The artifact now preserves BED column 5 as `bed_field5_raw` without assigning an unsupported score/summit meaning, and includes the separate `PUBLISHED_TARGET_EVIDENCE_RUN028.tsv` for eight literature-supported target genes.
+- Earlier artifact `16114675135` remains in GitHub Actions history; use corrected artifact `16114346902` as the RUN028 reference artifact.
