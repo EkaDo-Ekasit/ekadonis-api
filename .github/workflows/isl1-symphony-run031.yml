@@ -1,0 +1,47 @@
+name: ISL1 temporal data symphony RUN031
+on:
+  push:
+    branches: [n001-bridge-live]
+    paths:
+      - ".github/workflows/isl1-symphony-run031.yml"
+      - "echo/heart/isl1-epigenetic-regulatory-mechanism/symphony-run031/**"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: isl1-symphony-run031
+  cancel-in-progress: false
+jobs:
+  audit-and-artifact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout working branch
+        uses: actions/checkout@v4
+        with:
+          ref: n001-bridge-live
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run public GEO, ENA and mm9 integration audit
+        run: python echo/heart/isl1-epigenetic-regulatory-mechanism/symphony-run031/pipeline_run031.py
+      - name: Validate scope and inference boundaries
+        run: |
+          python - <<'PY'
+          import json
+          d=json.load(open("results/isl1_run031/AUDIT_RUN031.json"))
+          assert d["contexts_kept_separate"] is True
+          assert d["nearest_tss_used_as_causal_evidence"] is False
+          assert d["wang2016_genomewide_h3k27me3_peak_dataset"] == "NOT_AVAILABLE"
+          assert d["cross_context_join"] is False
+          print("RUN031 evidence-boundary checks passed")
+          PY
+      - name: Upload RUN031 evidence artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: isl1-temporal-symphony-run031
+          path: results/isl1_run031/
+          if-no-files-found: warn
+          retention-days: 90
