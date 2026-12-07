@@ -39,7 +39,8 @@ class VersionlessEngineTests(unittest.TestCase):
 
     def test_future_clock_skew_is_held(self):
         future = self.now + timedelta(hours=1)
-        signal = fixture("NPC-FUTURE-0001", "https://alpha.example.org/x", future)
+        signal = fixture("NPC-FUTURE-0001", "https://alpha.example.org/x", self.now)
+        signal["created_at"] = future.isoformat()
         result = process(signal, self.ledger, self.now)
         self.assertEqual(result["status"], "HOLD_TIME")
 
