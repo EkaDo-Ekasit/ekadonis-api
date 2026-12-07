@@ -1,0 +1,11 @@
+evidence_id	publication_year	mechanism_or_resource	model_or_scope	evidence_class	status	limitation	source
+E1	2019	ISL1 nucleosome binding; BRG1/BAF60C-SWI/SNF; ATAC accessibility	Mouse embryos and ESC-derived CPCs; in-vitro nucleosome assay	Primary mechanistic study	SUPPORTED_IN_DEFINED_MODELS	Not universal locus opening; nucleosome assay uses tested probes	https://doi.org/10.1038/s41422-019-0168-1
+E2	2016	ISL1-JMJD3/KDM6B; H3K27me3 reduction	ESC-derived cardiac differentiation; selected enhancers	Primary mechanistic study	SUPPORTED_IN_DEFINED_MODELS	Selected loci; not direct nucleosome recognition	https://doi.org/10.1093/nar/gkw301
+E3	2023	ISL1 occupancy with NKX2.5/GATA4	Human iPSC-derived cardiac vs motor-neuron progenitors	Primary mechanistic study	SUPPORTED_IN_HUMAN_IPSC_MODEL	Does not independently prove nucleosome opening	https://doi.org/10.1016/j.stemcr.2023.09.014
+E4	2022	Cardiovascular pioneer-factor synthesis	Review	Secondary synthesis	CONTEXTUAL	Review, not new primary experiment	https://pmc.ncbi.nlm.nih.gov/articles/PMC9445115/
+E5	2024	iPSC-derived cardiomyocyte single-cell trajectory	Differentiation trajectory and precursor-state context	Transcriptomic context	CONTEXTUAL_ONLY	Does not establish new ISL1 chromatin mechanism or permanent memory	https://pmc.ncbi.nlm.nih.gov/articles/PMC11589621/
+C1	NA	ISL1 opens every genomic locus	Universal claim	Overgeneralization check	NOT_SUPPORTED	No universal evidence	
+C2	NA	Permanent epigenetic memory at every ISL1 locus	Long-term persistence/inheritance	Overgeneralization check	NOT_ESTABLISHED	Requires longitudinal locus-resolved assays	
+C3	NA	Clinical efficacy/regenerative therapy	Clinical translation	Translation check	NOT_ESTABLISHED	Developmental mechanism is not clinical validation	
+D1	NA	GSE126398; GSE126400; GSE81815; GSE110436	Public GEO pointers	Dataset inventory	POINTERS_ONLY	No RUN020 raw-data reanalysis	https://www.ncbi.nlm.nih.gov/geo/
+D2	NA	GSE126401; GSE126403; GSE126406; GSE80382	Public GEO pointers	Dataset inventory	POINTERS_ONLY	GSE80383 is SuperSeries; avoid double count	https://www.ncbi.nlm.nih.gov/geo/
