@@ -62,3 +62,19 @@ Day-5 CPC only. Do not merge this result with Day-7 EB / Wang et al. (2016) ISL1
 
 ## Coordinate-comparison qualification
 The aggregate step also downloads the GEO series-level ChIP and ATAC peak tables and reports interval-level overlaps against the RUN033 high-confidence sets. These are coordinate proxies only. The exact two-replicate consensus BED files underlying Figure 6c have not been identified as separately deposited public files; therefore exact coordinate identity to the figure's 14,082 / 26,232 / 5,860 sets cannot be asserted from counts alone.
+
+## Live execution addendum — 2026-12-08
+
+RUN033 workflow run #1 (`47948043764`) did not complete. The first ChIP replicate
+job (`chip_rep1`, job `147078561432`) failed during the ENA FASTQ download:
+`curl: (56) OpenSSL SSL_read ... unexpected eof while reading` for
+`SRR8558630.fastq.gz`. The failure occurred before checksum verification,
+alignment, duplicate removal, or peak calling could be confirmed. No replicate
+artifact was uploaded. A second replicate job was observed starting, while the
+remaining jobs were queued at the last status check.
+
+Workflow run #8 (`47948336448`) had no jobs or artifacts visible at the same
+check. Do not treat either run as a completed raw-read reproduction. The failure
+is a transport/download failure, not a biological result and not evidence that
+the published peak counts are wrong. Retry with resilient resumable downloads
+and explicit post-download MD5/byte verification before processing.
