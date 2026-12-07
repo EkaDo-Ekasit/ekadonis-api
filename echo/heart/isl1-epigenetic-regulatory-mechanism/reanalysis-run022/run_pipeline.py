@@ -144,7 +144,7 @@ if not tx2gene.exists() or not tss.exists():
         for gid,(chrom,pos,strand,name) in genes.items():
             f.write(f"{chrom}\t{pos}\t{pos+1}\t{gid}\t{name}\t{strand}\n")
 
-bam_by_id, quant_by_id = {}, {}
+bam_by_id, quant_by_id, layout_by_id = {}, {}, {}
 for sample in manifest:
     assay, sid = sample["assay"], sample["sample_id"]
     if assay not in ("ATAC","ChIP","ChIPInput","RNA"): continue
@@ -168,7 +168,7 @@ for sample in manifest:
     sam.unlink(missing_ok=True); (BAM/f"{sid}.bam").unlink(missing_ok=True)
     r1.unlink(missing_ok=True)
     if r2: r2.unlink(missing_ok=True)
-    bam_by_id[sid]=bam
+    bam_by_id[sid]=bam\n    layout_by_id[sid]=(r2 is not None)
     if assay=="ATAC":
         peakdir=PEAKS/sid; peakdir.mkdir(exist_ok=True)
         fmt="BAMPE" if r2 else "BAM"
@@ -184,11 +184,8 @@ for sample in manifest:
         extra=[] if r2 else ["--nomodel"]
         run(["macs3","callpeak","-t",bam,"-c",input_bam,"-f",fmt,"-g","mm","-n","ISL1_embryo","--outdir",peakdir,"-q","0.01",*extra])
 
-# Unified ATAC peak universe; count alignments in every replicate on the same coordinates.
-peak_files=sorted(PEAKS.glob("ATAC_*/ *"))
-narrow=sorted(PEAKS.glob("ATAC_*/**_peaks.narrowPeak"))
-if not narrow:
-    narrow=sorted(PEAKS.glob("ATAC_*/*_peaks.narrowPeak"))
+# Unified ATAC peak universe; count fragments/read pairs on the same intervals.
+narrow=sorted(PEAKS.glob("ATAC_*/*_peaks.narrowPeak"))
 if not narrow: raise RuntimeError("No ATAC narrowPeak files were produced.")
 merged=ROOT/"atac_consensus_peaks.bed"
 with subprocess.Popen(["bash","-lc","cat "+ " ".join("'" + str(p) + "'" for p in narrow) + " | sort -k1,1 -k2,2n | bedtools merge -i -"],stdout=subprocess.PIPE) as proc:
@@ -197,21 +194,31 @@ with subprocess.Popen(["bash","-lc","cat "+ " ".join("'" + str(p) + "'" for p in
 with merged.open("w") as f:
     for i,line in enumerate(data.decode().splitlines(),1):
         a=line.split("\t"); f.write("\t".join(a[:3]+[f"peak_{i:07d}"])+"\n")
+saf=ROOT/"atac_consensus_peaks.saf"
+with merged.open() as src, saf.open("w") as dst:
+    dst.write("GeneID\tChr\tStart\tEnd\tStrand\n")
+    for line in src:
+        chrom,start0,end,peak_id=line.rstrip("\n").split("\t")
+        dst.write(f"{peak_id}\t{chrom}\t{int(start0)+1}\t{end}\t.\n")
 bam_samples=[x for x in manifest if x["assay"]=="ATAC"]
-bam_paths=[bam_by_id[x["sample_id"]] for x in bam_samples]
-multicov=ROOT/"atac_peak_counts.tsv"
-with multicov.open("w") as f:
-    run(["bedtools","multicov","-bed",merged,"-bams",*bam_paths],stdout=f)
-# Replace BAM paths in header with stable sample IDs; multicov emits only 4+count columns.
-rows=[]
-with multicov.open() as f:
-    for line in f:
-        z=line.rstrip("\n").split("\t")
-        if len(z)<4+len(bam_samples): raise RuntimeError("Unexpected bedtools multicov output shape")
-        rows.append(z[:3]+[z[3]]+[str(int(float(v))) for v in z[4:4+len(bam_samples)]])
-with multicov.open("w") as f:
+layouts={layout_by_id[x["sample_id"]] for x in bam_samples}
+if len(layouts)!=1:
+    raise RuntimeError("ATAC samples have mixed single/paired-end layouts; split the count model rather than mix incompatible count units.")
+fc=ROOT/"featureCounts_atac.txt"
+fc_cmd=["featureCounts","-T","6","-Q","30","-F","SAF","-a",saf,"-o",fc]
+if True in layouts:
+    fc_cmd += ["-p","--countReadPairs","-B","-C"]
+fc_cmd += [bam_by_id[x["sample_id"]] for x in bam_samples]
+run(fc_cmd)
+fc_table=__import__("pandas").read_csv(fc,sep="\t",comment="#")
+count_cols=list(fc_table.columns[6:])
+if len(count_cols)!=len(bam_samples): raise RuntimeError("featureCounts sample-column count mismatch.")
+counts_out=ROOT/"atac_peak_counts.tsv"
+with counts_out.open("w") as f:
     f.write("chrom\tstart\tend\tpeak_id\t"+"\t".join(x["sample_id"] for x in bam_samples)+"\n")
-    for z in rows: f.write("\t".join(z)+"\n")
+    for _,row in fc_table.iterrows():
+        values=[str(int(row[c])) for c in count_cols]
+        f.write("\t".join([str(row["Chr"]),str(int(row["Start"])-1),str(int(row["End"])),str(row["Geneid"]),*values])+"\n")
 with (META/"atac_samples.tsv").open("w") as f:
     f.write("sample_id\tcondition\n")
     for x in bam_samples: f.write(f'{x["sample_id"]}\t{x["condition"]}\n')
