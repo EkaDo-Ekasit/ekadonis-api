@@ -1,0 +1,120 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/EkaDo-Ekasit/ekadonis-api/blob/n001-bridge-live/schemas/g01-monitoring-event.schema.json",
+  "title": "G01 Monitoring Event Envelope",
+  "description": "Privacy-minimized event metadata for research prototypes. Not a clinical alarm or authorization to ingest patient data.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "event_id",
+    "source_id",
+    "source_type",
+    "modality",
+    "observed_at",
+    "received_at",
+    "evidence_class",
+    "status"
+  ],
+  "properties": {
+    "event_id": {"type": "string", "minLength": 1},
+    "source_id": {"type": "string", "minLength": 1},
+    "source_type": {
+      "type": "string",
+      "enum": ["PUBLIC_DATASET", "AUTHORIZED_DEVICE", "AUTHORIZED_LIS", "SIMULATOR"]
+    },
+    "modality": {
+      "type": "string",
+      "enum": ["ECG_WAVEFORM", "ECG_METRIC", "LAB_RESULT", "DEVICE_STATUS"]
+    },
+    "observed_at": {"type": "string", "format": "date-time"},
+    "received_at": {"type": "string", "format": "date-time"},
+    "sequence_number": {"type": ["integer", "null"], "minimum": 0},
+    "record_id": {"type": ["string", "null"]},
+    "device": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "properties": {
+        "device_id": {"type": "string"},
+        "model": {"type": "string"},
+        "firmware": {"type": "string"}
+      }
+    },
+    "waveform": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "properties": {
+        "lead": {"type": "string"},
+        "sampling_rate_hz": {"type": "number", "exclusiveMinimum": 0},
+        "units": {"type": "string"},
+        "gain": {"type": ["number", "null"]},
+        "sample_count": {"type": "integer", "minimum": 0},
+        "storage_uri": {"type": "string"},
+        "sha256": {"type": "string", "pattern": "^[A-Fa-f0-9]{64}$"}
+      }
+    },
+    "metric": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "properties": {
+        "code": {"type": "string"},
+        "display": {"type": "string"},
+        "value": {"type": "number"},
+        "unit": {"type": "string"},
+        "window_seconds": {"type": ["number", "null"], "exclusiveMinimum": 0},
+        "algorithm_version": {"type": "string"}
+      }
+    },
+    "laboratory": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "properties": {
+        "local_test_code": {"type": "string"},
+        "loinc_code": {"type": ["string", "null"]},
+        "analyte": {"type": "string"},
+        "value": {"type": ["number", "string"]},
+        "unit": {"type": "string"},
+        "specimen_type": {"type": "string"},
+        "collected_at": {"type": "string", "format": "date-time"},
+        "resulted_at": {"type": "string", "format": "date-time"},
+        "reference_range_text": {"type": "string"},
+        "method": {"type": "string"}
+      }
+    },
+    "quality": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "properties": {
+        "signal_quality": {"type": "string", "enum": ["GOOD", "DEGRADED", "UNUSABLE", "UNKNOWN"]},
+        "lead_off": {"type": ["boolean", "null"]},
+        "missing_samples": {"type": ["integer", "null"], "minimum": 0},
+        "gap_detected": {"type": ["boolean", "null"]},
+        "notes_code": {"type": "string"}
+      }
+    },
+    "evidence_class": {
+      "type": "string",
+      "enum": ["SOURCE_VERIFIED", "GITHUB_OBSERVED", "USER_REPORTED", "SIMULATION_ONLY", "PROPOSED", "PERMISSION_PENDING", "HOLD"]
+    },
+    "permission_ref": {"type": ["string", "null"]},
+    "provenance_uri": {"type": ["string", "null"], "format": "uri"},
+    "processing_version": {"type": ["string", "null"]},
+    "status": {
+      "type": "string",
+      "enum": ["RECEIVED", "VALIDATED", "QUARANTINED", "STALE", "GAP", "REJECTED"]
+    }
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"modality": {"const": "ECG_WAVEFORM"}}},
+      "then": {"required": ["waveform"]}
+    },
+    {
+      "if": {"properties": {"modality": {"const": "ECG_METRIC"}}},
+      "then": {"required": ["metric"]}
+    },
+    {
+      "if": {"properties": {"modality": {"const": "LAB_RESULT"}}},
+      "then": {"required": ["laboratory"]}
+    }
+  ]
+}
