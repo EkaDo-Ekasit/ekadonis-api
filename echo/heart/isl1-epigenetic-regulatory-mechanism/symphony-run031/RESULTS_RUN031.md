@@ -44,3 +44,11 @@ Wang et al., Nucleic Acids Research 44(14):6741–6755, DOI 10.1093/nar/gkw301, 
 
 ## Status
 `COMPLETED_WITH_EXPLICIT_HOLDS`: overlap and identifier intersections computed; GSE126400 coordinate model remains unresolved despite identical overlap results under both hypotheses. Day-7 raw RNA quantification remains outside this run. All biological contexts remain separated.
+
+
+## Addendum — correction to the 41.7% comparison (RUN032)
+The previous statement that RUN031's 41.7% was close to Gao et al.'s 42% must not be interpreted as a reproduction. Gao et al. Fig. 6c reports high-confidence replicate-supported peak sets: 14,082 ISL1 ChIP peaks, 26,232 ATAC peaks and 5,860 shared peaks. Thus 5,860 / 14,082 = 41.6134%, rounding to 42%. At TSS ±10 kb the published values are 5,219 / 6,886 = 75.80%, rounding to 76%.
+
+RUN031 used the deposited series-level tables (14,165 ChIP and 26,429 ATAC) and found 5,904 unique ChIP peaks overlapping ATAC (41.6802%). The count differences are +83 ChIP, +197 ATAC and +44 overlapping ChIP peaks relative to Fig. 6c. The similar percentage is a numerical resemblance only. RUN031's 6,011 interval-pair count is not the same metric as the paper's 5,860 unique overlapping ChIP peaks.
+
+Exact replication requires the two individual ChIP replicates (GSM3597784, GSM3597785) and two individual ATAC replicates (GSM2176273, GSM2176274), per-replicate peak calling, ENCODE blacklist filtering and replicate intersections using the published parameters. This raw-read reprocessing remains HOLD until completed. No causal claim follows from overlap alone.
