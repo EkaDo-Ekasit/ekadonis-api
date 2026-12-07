@@ -184,9 +184,9 @@ except Exception as e:
 for p in PEAKS:
  size=CHRS.get(p["chrom"])
  p["coordinate_valid"]=bool(size is not None and p["coordinate_convention"] not in ("UNKNOWN","BED_LIKE_ASSUMPTION_HOLD") and p["start"]>=0 and p["end"]>p["start"] and p["end"]<=size)
- overlaps=[a for a in ATAC if a["chrom"]==p["chrom"] and a["start"]<p["end"] and a["end"]>p["start"]] if p["context"]=="Day5_mouse_CPC" else []
+ overlaps=[a for a in ATAC if a["chrom"]==p["chrom"] and a["start"]<p["end"] and a["end"]>p["start"]] if p["context"]=="Day5_mouse_CPC" and p["coordinate_valid"] else []
  p["atac_overlap_count"]=len(overlaps)
- p["atac_link"]="OVERLAP" if overlaps else ("NO_OVERLAP_IN_IMPORTED_ATAC" if p["context"]=="Day5_mouse_CPC" and ATAC else "NOT_TESTED_CONTEXT_OR_ATAC_UNAVAILABLE")
+ p["atac_link"]="OVERLAP" if overlaps else ("NO_OVERLAP_IN_IMPORTED_ATAC" if p["context"]=="Day5_mouse_CPC" and p["coordinate_valid"] and ATAC else ("NOT_TESTED_UNVALIDATED_COORDINATES" if p["context"]=="Day5_mouse_CPC" and not p["coordinate_valid"] else "NOT_TESTED_CONTEXT_OR_ATAC_UNAVAILABLE"))
  p["rna_link_status"]="GENE_LINK_PENDING"
 # Conservative nearest-TSS association using UCSC mm9 refGene; this is proximity, not enhancer-target proof.
 GENES=[]
@@ -204,8 +204,8 @@ except Exception as e:
  AUDIT.append({"dataset":"UCSC_mm9_refGene","status":"HOLD","error":str(e)})
 RNA_BY_GENE={re.sub(r"[^a-z0-9]","",r["gene"].lower()):r for r in RNA}
 for p in PEAKS:
- if p["context"]!="Day5_mouse_CPC": 
-  p["nearest_gene"]=""; p["nearest_tss_distance_bp"]=""; p["rna_gene_match"]="NOT_TESTED_CONTEXT"; continue
+ if p["context"]!="Day5_mouse_CPC" or not p.get("coordinate_valid"):
+  p["nearest_gene"]=""; p["nearest_tss_distance_bp"]=""; p["rna_gene_match"]="NOT_TESTED_CONTEXT" if p["context"]!="Day5_mouse_CPC" else "NOT_TESTED_UNVALIDATED_COORDINATES"; p["gene_link_evidence"]="HOLD_UNVALIDATED_COORDINATES"; continue
  mid=(p["start"]+p["end"])//2
  candidates=[g for g in GENES if g["chrom"]==p["chrom"]]
  if candidates:
