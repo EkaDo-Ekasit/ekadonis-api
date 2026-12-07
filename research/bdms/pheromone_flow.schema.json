@@ -1,0 +1,196 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BDMS aggregate pheromone-flow research event",
+  "description": "Facility-level or de-identified aggregate event only; synthetic model values are not biological measurements.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "event_id",
+    "event_type",
+    "time_bucket",
+    "observed_at",
+    "evidence_status",
+    "permission_status",
+    "data_class",
+    "action_mode"
+  ],
+  "properties": {
+    "event_id": {
+      "type": "string",
+      "minLength": 8,
+      "maxLength": 160
+    },
+    "event_type": {
+      "enum": [
+        "PUBLIC_SERVICE_OBSERVATION",
+        "AGGREGATE_REFERRAL_FLOW",
+        "AGGREGATE_HANDOFF_METRIC",
+        "SYNTHETIC_SIGNAL",
+        "SUPERSESSION",
+        "RETRACTION"
+      ]
+    },
+    "facility_from": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "maxLength": 128
+    },
+    "facility_to": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "maxLength": 128
+    },
+    "service_type": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "maxLength": 128
+    },
+    "time_bucket": {
+      "type": "string",
+      "minLength": 4,
+      "maxLength": 64
+    },
+    "aggregate_count": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "aggregation_threshold": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 2
+    },
+    "source_ref": {
+      "type": "array",
+      "maxItems": 32,
+      "items": {
+        "type": "string",
+        "format": "uri",
+        "maxLength": 2048
+      }
+    },
+    "source_published_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "observed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "evidence_status": {
+      "enum": [
+        "SOURCE_VERIFIED",
+        "GITHUB_OBSERVED",
+        "USER_REPORTED",
+        "SIMULATION_ONLY",
+        "PENDING",
+        "UNKNOWN",
+        "HOLD"
+      ]
+    },
+    "permission_status": {
+      "enum": [
+        "ALLOWED_WITHIN_SCOPE",
+        "PERMISSION_PENDING",
+        "DENIED",
+        "CHECK_REQUIRED"
+      ]
+    },
+    "data_class": {
+      "enum": [
+        "PUBLIC_FACILITY",
+        "APPROVED_AGGREGATE",
+        "SYNTHETIC_ONLY"
+      ]
+    },
+    "model_intensity": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "model_decay": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "lineage_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "maxItems": 64,
+      "items": {
+        "type": "string"
+      }
+    },
+    "action_mode": {
+      "const": "NEVER_EXECUTE_BY_DEFAULT"
+    },
+    "contains_patient_identifiers": {
+      "const": false
+    },
+    "contains_individual_staff_location": {
+      "const": false
+    },
+    "contains_private_shift_roster": {
+      "const": false
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "data_class": {
+            "const": "SYNTHETIC_ONLY"
+          }
+        },
+        "required": [
+          "data_class"
+        ]
+      },
+      "then": {
+        "properties": {
+          "evidence_status": {
+            "const": "SIMULATION_ONLY"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "AGGREGATE_REFERRAL_FLOW"
+          }
+        },
+        "required": [
+          "event_type"
+        ]
+      },
+      "then": {
+        "required": [
+          "facility_from",
+          "facility_to",
+          "aggregate_count",
+          "aggregation_threshold"
+        ]
+      }
+    }
+  ]
+}
