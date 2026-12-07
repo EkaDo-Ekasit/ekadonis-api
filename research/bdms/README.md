@@ -33,3 +33,12 @@ This archive is the facility-level public-source research layer for the BDMS Hea
 
 ## Governance
 `ADD_MORE_NEVER_ERASE` · `VERIFY_BEFORE_INTEGRATION` · `USER_PROVIDED != VERIFIED` · `UNKNOWN_SOURCE = HOLD` · `PUBLIC_INFORMATION_ONLY` · `NO_PATIENT_DATA` · `NO_VERSION`
+
+## Satellite and geospatial extension
+- `satellite_sources.json` — public GISTDA, NASA and WHO geospatial source entry points; each product's terms must be checked individually.
+- `satellite_geo_observations.schema.json` — source/provenance schema for environmental and satellite-derived context.
+- `clinic_demand_aggregate.schema.json` — permission-gated aggregate facility/service demand only; no patient-level data.
+- `../npc/rooms/bdms-satellite-geo-observatory-room.json` — satellite/geospatial room boundaries and connection state.
+- `../docs/BDMS_NPC_SATELLITE_GEO_OBSERVATORY.md` — research scope, spatial/temporal design, offline/online reconciliation and privacy rules.
+
+Current state: source catalogues are identified, but GISTDA/NASA connectors and geospatial processing are not connected or implemented. No BDMS clinic-demand dataset has been supplied.
