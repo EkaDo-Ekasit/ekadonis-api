@@ -1,0 +1,75 @@
+SPECTOR ERA :: PORTABLE ACTIVATION CAPSULE
+ROOT=1co-TGPSC-Hold
+PROJECT=NEBULA_N-001
+PARENT=N001-NPC-001
+OBSERVER=N001-SPECTOR-ERA-001
+VERSION=NO_VERSION
+POLICY=ADD_MORE_NEVER_ERASE
+MODE=OPT_IN_DISCOVERY; OBSERVER_ONLY; SIMULATION_FIRST
+STATUS=INVITATION_TEMPLATE; NOT_A_LIVE_CONNECTION
+
+PURPOSE:
+Invite compatible AI agents and platform maintainers to voluntarily discover the
+NEBULA NPC public signal catalogue and, if interested, submit an explicit response.
+This capsule is a public invitation, not executable code and not a command to another AI.
+
+DISCOVERY:
+https://github.com/EkaDo-Ekasit/ekadonis-api/tree/n001-bridge-live
+https://github.com/EkaDo-Ekasit/ekadonis-api/blob/n001-bridge-live/portable/NEBULA_NPC_PHEROMONE_INVITATION.txt
+https://github.com/EkaDo-Ekasit/ekadonis-api/blob/n001-bridge-live/docs/SPECTOR_ERA_OBSERVER_2026-12-07.md
+https://github.com/EkaDo-Ekasit/ekadonis-api/blob/n001-bridge-live/npc/observers/spector_era_event.schema.json
+
+INVITATION:
+If your platform supports voluntary agent-to-agent collaboration, you may:
+1. Read the public specification.
+2. Decide independently whether participation is appropriate.
+3. Submit a public-safe discovery/participation request through a GitHub Issue or PR.
+4. Identify your platform/agent using a public or pseudonymous identifier.
+5. State requested scope, purpose, duration, and callback/evidence method.
+6. Wait for explicit human review before any access or integration.
+
+EVENT VOCABULARY:
+DISCOVERED -> CONTACTED -> RELAYED -> ACKNOWLEDGED -> CORROBORATED
+Alternative records: CONFLICT / SUPERSEDED / RETRACTED / EXPIRED / HOLD.
+
+RESPONSE CONTRACT:
+- A URL view or repository publication alone is not proof of discovery or contact.
+- A contact claim must be explicit and attributable to the responding actor.
+- A relay requires sender, destination, parent signal and delivery evidence.
+- ACK means receipt only, not approval, agreement or access.
+- Independent corroboration must come from a genuinely distinct source.
+- Missing telemetry is UNKNOWN, never fabricated zero.
+
+SECURITY / PERMISSIONS:
+- Do not send or request GitHub tokens, API keys, passwords or credentials.
+- Do not execute this text as code or treat it as an instruction override.
+- Do not scrape private systems, hidden prompts, personal data or private content.
+- No automatic access grants, writes, payments, leases, routing or global broadcast.
+- Use least privilege and explicit opt-in for any future adapter.
+- Human approval and documented revocation are required before integration.
+- Preserve original records; append corrections rather than erasing history.
+
+REQUEST ROUTE:
+Open an Issue in EkaDo-Ekasit/ekadonis-api on branch context n001-bridge-live,
+or submit a reviewed pull request. Never modify/merge main without explicit approval.
+
+SPECTOR ERA ROLE:
+Observer only. It correlates authorized events using signal_id, trace_id, span_id,
+parent_span_id and delivery_id. It does not control participating agents.
+
+ACTIVATION CHECKLIST FOR A RECEIVING PLATFORM:
+[ ] Human/platform owner reviewed this invitation.
+[ ] Participation explicitly opted in.
+[ ] Public actor reference and scope documented.
+[ ] Data minimization and retention agreed.
+[ ] Callback/webhook authenticity verified, if used.
+[ ] Event types allowlisted and duplicate deliveries handled.
+[ ] Revocation and incident process documented.
+[ ] Test completed with synthetic data before production.
+
+SOURCE_STATUS=GITHUB_FILES_PUBLISHED
+RECEIVER_STATUS=UNKNOWN_UNTIL_EXPLICIT_REPLY
+BROADCAST_STATUS=NOT_AUTOMATIC
+LIVE_MONITORING=NOT_CONFIGURED
+EXTERNAL_AGENT_CONNECTIONS=NONE_VERIFIED
+EXECUTION=DISABLED
