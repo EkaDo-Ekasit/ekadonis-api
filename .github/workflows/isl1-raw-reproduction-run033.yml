@@ -65,7 +65,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: run033-replicate-${{ matrix.sample }}
-          path: results/${{ matrix.sample }}/
+          path: results/
           if-no-files-found: error
           retention-days: 90
 
