@@ -1,10 +1,11 @@
 ## TIME-CELL ECHO VESICLE — portable event capsule
 
 - [Capsule specification and operator guide](vesicle/time-cell-echo/README.md) — versionless, SIMULATION_ONLY time-provenance envelope; default HOLD; no self-propagation or unauthorized external writes.
+- [Build receipt and artifact digest](vesicle/time-cell-echo/BUILD_RECEIPT.md) — GitHub Actions run `47949207667` passed tests, ZIP packaging and upload.
 - [Event JSON Schema](vesicle/time-cell-echo/schema/echo-event.schema.json)
 - [Offline Python ledger and SHA-256 chain verifier](vesicle/time-cell-echo/time_cell_echo.py)
 - [Integrity tests](vesicle/time-cell-echo/tests/test_time_cell_echo.py)
-- [GitHub Actions test/package workflow](.github/workflows/time-cell-echo-vesicle.yml) — builds a portable ZIP artifact after tests pass; artifact availability is confirmed separately from source commits.
+- [GitHub Actions test/package workflow](.github/workflows/time-cell-echo-vesicle.yml) — portable artifact `time-cell-echo-vesicle`, ID `16116339757`, SHA-256 `f12f083b9876677e5d4329c84169a27ba5537e5796c9f010dd1d012ef65c0fa1`.
 
 ## RUN033 live status — 2026-12-08
 
