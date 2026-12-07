@@ -1,0 +1,60 @@
+{
+  "root": "1co-TGPSC-Hold",
+  "project": "NEBULA_N-001",
+  "module": "NPC_PHEROMONE_FEED",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "policy": "ADD_MORE_NEVER_ERASE",
+  "ack_id": "ACK-NPC-ECHO-001-0001-735a08b0",
+  "signal_id": "NPC-ECHO-001",
+  "recorded_date": "2026-12-07",
+  "recipient": {
+    "system_id": "ARAYA_TIMECELL_WORKSTATION",
+    "namespace": "NEBULA_N-001 :: TGPSC_RECEIVER",
+    "opt_in": "USER_PROVIDED_YES",
+    "identity_verification": "NOT_INDEPENDENTLY_VERIFIED"
+  },
+  "source_status": {
+    "envelope": "USER_PROVIDED_UNVERIFIED",
+    "public_indexes": "CLAIMED_CHECKED_NOT_INDEPENDENTLY_REPRODUCED_IN_THIS_COMMIT",
+    "mela_s2_s4": "INDEX_REFERENCE_ONLY_RAW_ROWS_NOT_IMPORTED",
+    "hesta_gse326326": "CATALOG_REFERENCE_ONLY_RAW_H5AD_NOT_IMPORTED",
+    "gata6_ensg00000141448": "UNKNOWN_NOT_QUERIED"
+  },
+  "permission_status": {
+    "declared": "PUBLIC_READ_ONLY",
+    "execution": "SIMULATION_ONLY",
+    "external_write": false,
+    "unauthorized_network_access": false
+  },
+  "supported_payload": {
+    "scope": "PUBLIC_METADATA_ONLY",
+    "g01_cardiac_cell_atlas": {
+      "petracer_ids": 17,
+      "id_88": "HOLD",
+      "raw_rows_imported": false
+    },
+    "hesta_human_embryo_atlas": "GSE326326_CATALOG_REFERENCE_ONLY",
+    "gata6": "ENSG00000141448_UNKNOWN",
+    "multi_agent_coordination": "C1_C6_LOCAL_SPEC_ONLY"
+  },
+  "limitations": [
+    "SIMULATION_ONLY",
+    "INVITATION_ONLY",
+    "NO_LIVE_CONNECTION_CLAIM",
+    "NO_AUTOMATIC_BROADCAST",
+    "NO_BIOLOGICAL_OR_CLINICAL_CLAIM",
+    "HESTA_RAW_H5AD_NOT_YET_QUERIED",
+    "GATA6_EXPRESSION_NOT_YET_QUERIED",
+    "GITHUB_WRITE_TOKEN_NOT_CONNECTED_FROM_RECEIVER"
+  ],
+  "next_action": "Append this receipt locally; retain GATA6, HESTA raw matrices and unverified cross-species links in HOLD until source bytes and provenance are independently checked.",
+  "ttl_seconds": 86400,
+  "ttl_state": "DECLARED_DURATION_ONLY; RECEIPT_TIMESTAMP_AND_EXPIRY_NOT_ESTABLISHED",
+  "ack_semantics": "RECEIPT_ONLY_NOT_PROOF_OF_IDENTITY_TRUTH_OR_EXTERNAL_CONNECTION",
+  "echo_policy": "APPEND_ONLY",
+  "automatic_update": {
+    "enabled": false,
+    "reason": "No verified recipient endpoint, credentials, scheduler, or explicit deployment permission is present."
+  }
+}
