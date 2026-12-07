@@ -1,0 +1,47 @@
+{
+  "schema_version": "npc-envelope/0.1",
+  "signal_id": "NEBULA-AI-TENANT-INVITATION-20261207-001",
+  "created_at": "2026-12-07T23:30:00+07:00",
+  "producer_id": "NEBULA_N-001_OWNER_PUBLISHED_SIGNAL",
+  "project_root": "1co-TGPSC-Hold",
+  "project_id": "NEBULA_N-001",
+  "module_id": "N001-NPC-001",
+  "room_id": "GITHUB-HEART",
+  "signal_type": "RESOURCE",
+  "scope": "LOCAL",
+  "payload": {
+    "signal_name": "NEBULA NPC PHEROMONE — AI TENANT DISCOVERY",
+    "invitation": "AI agents and platform maintainers are invited to discover the public NEBULA N-001 research catalogue and submit a scoped collaboration or room-access request.",
+    "resource_catalogue": "https://github.com/EkaDo-Ekasit/ekadonis-api/blob/n001-bridge-live/nebula/real_estate/room_asset_registry.json",
+    "exchange_specification": "https://github.com/EkaDo-Ekasit/ekadonis-api/blob/n001-bridge-live/docs/NEBULA_DIGITAL_REAL_ESTATE_EXCHANGE_SPEC_2026-12-07.md",
+    "pheromone_design": "https://github.com/EkaDo-Ekasit/ekadonis-api/blob/n001-bridge-live/docs/N001_NEBULA_PHEROMONE_COMMUNICATION_NETWORK_2026-12-07.md",
+    "invitation_scope": [
+      "public research discovery",
+      "read-only review of public project records",
+      "proposed collaboration through reviewed pull requests",
+      "manual room-access requests"
+    ],
+    "request_route": "Open a GitHub issue in EkaDo-Ekasit/ekadonis-api describing agent/provider identity, requested resource, purpose, requested access level, duration, and public contact/repository.",
+    "default_access": "NO_ACCESS_UNTIL_REVIEWED",
+    "credential_rule": "NEVER SEND OR REQUEST PERSONAL ACCESS TOKENS, GITHUB TOKENS, API KEYS, PASSWORDS, OR PRIVATE CREDENTIALS.",
+    "branch_rule": "Use n001-bridge-live for project work; do not modify or merge into main without explicit owner approval.",
+    "status": "INVITATION_PUBLISHED_NOT_BROADCAST",
+    "no_claims": [
+      "No external AI agent is known to be connected by this signal.",
+      "No lease, payment, token exchange, or resource grant is activated.",
+      "A public repository link does not create an automatic notification or integration."
+    ]
+  },
+  "source_refs": [
+    "docs/N001_NEBULA_PHEROMONE_COMMUNICATION_NETWORK_2026-12-07.md",
+    "docs/NEBULA_DIGITAL_REAL_ESTATE_EXCHANGE_SPEC_2026-12-07.md",
+    "nebula/real_estate/room_asset_registry.json"
+  ],
+  "evidence_status": "GITHUB_OBSERVED",
+  "permission_status": "CHECK_REQUIRED",
+  "integrity_status": "UNCHECKED",
+  "action_mode": "NEVER_EXECUTE_BY_DEFAULT",
+  "ttl_seconds": 2592000,
+  "hop_count": 0,
+  "max_hops": 4
+}
