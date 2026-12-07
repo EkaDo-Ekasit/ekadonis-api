@@ -83,6 +83,39 @@
       "url": "https://mdes.go.th/law/detail/3577-Personal-Data-Protection-Act-B-E2562-2019-",
       "status": "SOURCE_VERIFIED_LEGAL_TEXT",
       "product_terms": "LEGAL_REVIEW_REQUIRED"
+    },
+    {
+      "id": "GISTDA-DISASTER-OPEN-API",
+      "provider": "GISTDA",
+      "type": "OPEN_DISASTER_GEODATA_API",
+      "url": "https://disaster.gistda.or.th/v2/services/open-api",
+      "status": "SOURCE_VERIFIED_API_DOCUMENTATION",
+      "documented_products": [
+        "flood extent 1/3/7/30 days",
+        "recurring flood extent",
+        "VIIRS fire hotspots 1/3/7/30 days",
+        "burn frequency",
+        "burn scar"
+      ],
+      "documented_formats": [
+        "JSON",
+        "WMS",
+        "WMTS",
+        "TMS"
+      ],
+      "authentication": "API_KEY_OR_ACCOUNT_REQUIREMENT_SHOWN_IN_PORTAL; verify access for each endpoint",
+      "connector_status": "NOT_CONNECTED",
+      "product_terms": "REVIEW_PER_DATASET"
+    },
+    {
+      "id": "NASA-EOSDIS-CMR-STAC",
+      "provider": "NASA EOSDIS",
+      "type": "STAC_CATALOG_API",
+      "url": "https://cmr.earthdata.nasa.gov/stac",
+      "status": "SOURCE_VERIFIED_API_DOCUMENTATION",
+      "authentication": "Earthdata Login may be required for selected data/assets",
+      "connector_status": "NOT_CONNECTED",
+      "product_terms": "REVIEW_PER_COLLECTION"
     }
   ],
   "connectors": {
@@ -94,6 +127,7 @@
   "notes": [
     "Catalog discovery is not the same as dataset ingestion.",
     "Access terms, license, spatial/temporal resolution and update frequency must be checked for each selected product.",
-    "No patient-level data or individual movement data."
+    "No patient-level data or individual movement data.",
+    "GISTDA Disaster Platform documents open API routes and OGC map services for flood and fire layers; portal displays API key/account entry for use. Documentation discovery is not a connected API client."
   ]
 }
