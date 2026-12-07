@@ -28,6 +28,9 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: isl1-cross-context-run026
-          path: results/isl1_run026/
+          path: |
+            results/isl1_run026/*.tsv
+            results/isl1_run026/*.json
+            results/isl1_run026/*.txt
           if-no-files-found: error
           retention-days: 90
