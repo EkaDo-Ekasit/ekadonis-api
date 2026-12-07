@@ -32,3 +32,7 @@ The workflow writes schema probes, coordinate audit, conditional ChIP–ATAC ove
 - ENA Portal API: https://www.ebi.ac.uk/ena/portal/api/
 - UCSC mm9 RefSeq genePred: https://hgdownload.soe.ucsc.edu/goldenPath/mm9/database/refGene.txt.gz
 
+
+
+## Refinement note
+RUN031 now preserves the GSE126400 six-column annotation header, validates GSE81815 as headerless BED, calculates overlap sensitivity under BED 0-based half-open and MACS 1-based closed coordinate models, and uses NCBI SRA runinfo plus GSE79700 GEO SOFT SRX-to-GSM relations. Any unresolved coordinate model remains explicitly flagged; robust intersections are reported only when the peak/ATAC pair overlaps under both models.
