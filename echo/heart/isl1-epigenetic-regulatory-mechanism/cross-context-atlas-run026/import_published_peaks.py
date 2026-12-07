@@ -206,7 +206,7 @@ for p in gse:
  mids={"BED_0_BASED_HALF_OPEN":(p["raw_start"]+p["raw_end"])/2,"HOMER_1_BASED_INCLUSIVE":(p["raw_start"]-1+p["raw_end"])/2}
  for conv,mid in mids.items():
   signed=(mid-g["tss"])*(1 if g["strand"]=="+" else -1)
-  if abs(round(signed)-d)<=1: counts[conv]+=1
+  if round(signed)==d: counts[conv]+=1
 rates={k:(v/tested if tested else 0) for k,v in counts.items()}
 best=max(rates,key=rates.get)
 chosen=best if tested>=500 and rates[best]>=0.80 and rates[best]-min(rates.values())>=0.05 else None
