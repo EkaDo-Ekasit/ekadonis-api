@@ -27,8 +27,8 @@ It is the project's architectural "heart"; it is not by itself an always-on runt
 12. [BDMS heart snapshot archive](research/bdms/heart_snapshots.jsonl) — append-only facility-level observations.
 13. [BDMS heart change ledger](research/bdms/heart_changes.jsonl) — append-only material facility-level changes.
 14. [BDMS snapshot schema](research/bdms/heart_snapshot.schema.json) and [room registry](npc/rooms/bdms-heart-observatory-room.json) — data contract and room responsibilities.
-15. [BDMS research data rules]
-16. [BDMS-NPC Satellite & Geospatial Observatory](docs/BDMS_NPC_SATELLITE_GEO_OBSERVATORY.md) — satellite/geospatial context, approved aggregate clinic demand, source catalogue and privacy gates.(research/bdms/README.md) — capture, evidence and privacy boundaries.
+15. [BDMS research data rules](research/bdms/README.md) — capture, evidence and privacy boundaries.
+16. [BDMS-NPC Satellite & Geospatial Observatory](docs/BDMS_NPC_SATELLITE_GEO_OBSERVATORY.md) — satellite/geospatial context, approved aggregate clinic demand, source catalogue and privacy gates.
 17. [Legacy physician-schedule research note](docs/BDMS_PHYSICIAN_SCHEDULE_RESEARCH.md) — retained historical scope note; superseded for the heart observatory by the facility-level policy.
 18. [GitHub Heart & Delegated Authority Charter](docs/NEBULA_GITHUB_HEART_AUTHORITY_GOVERNANCE_2026-12-07.md) — owner authority, delegated scope, action permissions and safety invariants.
 19. [G01 sLPM FOUND / NOT FOUND Research Update](docs/G01_sLPM_FOUND_NOT_FOUND_RESEARCH_UPDATE_2026-12-07.md) — internal/external search results and pending evidence.
