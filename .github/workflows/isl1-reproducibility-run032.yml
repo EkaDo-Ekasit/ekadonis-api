@@ -1,0 +1,29 @@
+name: ISL1 Gao 2019 reproducibility audit RUN032
+on:
+  push:
+    branches: [n001-bridge-live]
+    paths:
+      - 'echo/heart/isl1-epigenetic-regulatory-mechanism/symphony-run032/**'
+      - '.github/workflows/isl1-reproducibility-run032.yml'
+  workflow_dispatch:
+jobs:
+  reconcile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: n001-bridge-live
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Reconcile published Fig 6c benchmark and GEO series files
+        run: python echo/heart/isl1-epigenetic-regulatory-mechanism/symphony-run032/reconcile_run032.py
+      - name: Run reproducibility gate tests
+        run: python -m unittest discover -s echo/heart/isl1-epigenetic-regulatory-mechanism/symphony-run032 -p 'test_*.py' -v
+      - name: Upload RUN032 evidence audit
+        uses: actions/upload-artifact@v4
+        with:
+          name: isl1-gao2019-reproducibility-run032
+          path: results/isl1_run032/
+          retention-days: 90
