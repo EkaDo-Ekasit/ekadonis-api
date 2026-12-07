@@ -1,0 +1,100 @@
+{
+  "root": "1co-TGPSC-Hold",
+  "project": "NEBULA_N-001",
+  "parent_module": "N001-NPC-001",
+  "module": "N001-ANT-OTRX-001",
+  "name": "NEBULA_ANT_OPEN_TASK_RESOURCE_EXCHANGE",
+  "mode": "LOCAL_SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "policy": "ADD_MORE_NEVER_ERASE",
+  "default_scope": "LOCAL",
+  "signal_types": [
+    "P01_FOOD_SCENT",
+    "P02_TASK_SCENT",
+    "P03_NEED_SCENT",
+    "P04_SKILL_SCENT",
+    "P05_EXCHANGE_SCENT",
+    "P06_RETURN_SCENT"
+  ],
+  "task_states": [
+    "OPEN",
+    "PROPOSED_MATCH",
+    "CLAIMED",
+    "IN_PROGRESS",
+    "DONE",
+    "BLOCKED",
+    "EXPIRED",
+    "HOLD"
+  ],
+  "resource_states": [
+    "AVAILABLE",
+    "RESERVED",
+    "CONSUMED",
+    "EXPIRED",
+    "HOLD"
+  ],
+  "evidence_status": [
+    "VERIFIED",
+    "SECONDARY",
+    "DISPUTED",
+    "UNKNOWN",
+    "HOLD"
+  ],
+  "permission_status": [
+    "AUTHORIZED",
+    "RESTRICTED",
+    "NOT_GRANTED",
+    "UNKNOWN",
+    "HOLD"
+  ],
+  "matching_rules": {
+    "task_must_be": "OPEN",
+    "resource_must_be": "AVAILABLE",
+    "require_source_provenance": true,
+    "require_permission_check": true,
+    "capability_match_is_not_proof_of_competence": true,
+    "match_is_proposal_only": true,
+    "claim_requires_owner_acceptance": true,
+    "unknown_source_or_permission": "HOLD",
+    "tie_break": "DETERMINISTIC_SIGNAL_ID",
+    "no_personal_or_popularity_scoring": true
+  },
+  "safeguards": {
+    "local_only": true,
+    "simulation_only": true,
+    "human_or_owner_approval_before_consequential_action": true,
+    "no_external_dispatch": true,
+    "no_resource_transfer": true,
+    "no_purchase_or_spending": true,
+    "no_covert_surveillance": true,
+    "no_manipulation_or_targeting": true,
+    "no_credentials_or_secrets_in_payloads": true,
+    "append_only_corrections": true,
+    "ttl_expires_priority_not_audit_history": true
+  },
+  "integrations": {
+    "github": "VERSIONED_SPEC_AND_REFERENCE_SIMULATOR_ONLY",
+    "slack": "NOT_CONFIGURED",
+    "data": "NO_DATASET_BOUND",
+    "supabase": "NO_PROJECT_CONNECTED",
+    "external_agents": "NOT_CONNECTED"
+  },
+  "status": {
+    "specification": "RECORDED",
+    "reference_simulator": "OFFLINE_IN_MEMORY",
+    "live_transport": "NOT_CONFIGURED",
+    "deployment": "NOT_PERFORMED"
+  },
+  "invariants": [
+    "SOURCE",
+    "PERMISSION",
+    "KNOWLEDGE",
+    "EXCHANGE",
+    "INTEGRITY",
+    "HOLD",
+    "VERIFY_BEFORE_INTEGRATION",
+    "USER_PROVIDED_NOT_EQUAL_VERIFIED",
+    "UNKNOWN_SOURCE_HOLD",
+    "SIMULATION_NOT_LIVE_OPERATION"
+  ]
+}
