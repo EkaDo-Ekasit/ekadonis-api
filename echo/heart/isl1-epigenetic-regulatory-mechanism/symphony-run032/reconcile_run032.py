@@ -72,9 +72,23 @@ def runinfo_for_gsm(gsm):
       "experiment":x.get("experiment_accession") or x.get("Experiment",""),
       "sample":x.get("sample_accession") or x.get("BioSample") or x.get("Sample",""),
       "fastq_ftp":x.get("fastq_ftp") or x.get("fastqFTP",""),
-      "fastq_bytes":x.get("fastq_bytes") or x.get("size_MB",""),
+      "fastq_bytes":x.get("fastq_bytes",""),"sra_size_mb":x.get("size_MB",""),
       "read_count":x.get("read_count") or x.get("spots",""),
       "base_count":x.get("base_count") or x.get("bases",""),"metadata_url":url})
+    for item in norm:
+     run=item.get("run","")
+     if not run: continue
+     ena_url="https://www.ebi.ac.uk/ena/portal/api/filereport?accession="+run+"&result=read_run&fields=run_accession,fastq_ftp,fastq_bytes,read_count,base_count&format=tsv"
+     try:
+      req2=urllib.request.Request(ena_url,headers={"User-Agent":UA})
+      with urllib.request.urlopen(req2,timeout=60) as rr: eb=rr.read().decode("utf-8","replace")
+      erows=list(csv.DictReader(eb.splitlines(),delimiter="\t"))
+      if erows:
+       item["fastq_ftp"]=erows[0].get("fastq_ftp","")
+       item["fastq_bytes"]=erows[0].get("fastq_bytes","")
+       item["ena_metadata_url"]=ena_url
+     except Exception as e:
+      item["ena_metadata_error"]=str(e)
     return norm,"MAPPED"
    errors.append(url+": no rows")
   except Exception as e:errors.append(url+": "+str(e))
@@ -96,7 +110,7 @@ def main():
  for role,gsm in REPLICATES.items():
   rows,status=runinfo_for_gsm(gsm);run_rows.extend([{**x,"role":role} for x in rows]);run_status[role]=status
  with (OUT/"REPLICATE_RUN_MANIFEST_RUN032.tsv").open("w",newline="") as f:
-  fields=["role","gsm","run","experiment","sample","fastq_ftp","fastq_bytes","read_count","base_count","metadata_url"]
+  fields=["role","gsm","run","experiment","sample","fastq_ftp","fastq_bytes","sra_size_mb","read_count","base_count","metadata_url","ena_metadata_url","ena_metadata_error"]
   w=csv.DictWriter(f,fieldnames=fields,delimiter="\t");w.writeheader()
   for r in run_rows:w.writerow(r)
  audit={"run":"RUN032","branch":"n001-bridge-live","genome_build":"mm9","paper_reference":PUBLISHED,
