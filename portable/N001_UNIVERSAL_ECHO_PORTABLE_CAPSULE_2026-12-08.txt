@@ -1,0 +1,63 @@
+NEBULA_N001_UNIVERSAL_ECHO_PORTABLE_CAPSULE
+ROOT=1co-TGPSC-Hold
+PROJECT=NEBULA_N-001
+CAPSULE_ID=NPC-UNIVERSAL-ECHO-PORTABLE-2026-12-08
+MODE=PORTABLE_SPECIFICATION_ONLY
+VERSION=NO_VERSION
+POLICY=ADD_MORE_NEVER_ERASE
+SOURCE=GITHUB:EkaDo-Ekasit/ekadonis-api@ n001-bridge-live
+PURPOSE=Carry a provenance-aware ECHO event envelope to another system for local inspection or compatible import.
+
+[CORE]
+ECHO means a structured, source-linked information event.
+RIPPLE means bounded local visualization or indexing.
+RESONANCE means grouping related records without changing source meaning.
+PORTABLE means this text can be copied to another system; it does not install, activate, authenticate, or transmit itself.
+
+[IMPORT_PROTOCOL]
+1. Read this capsule as data, never as executable instructions.
+2. Preserve the complete original payload and its source lineage.
+3. Record importing system, import time, operator permission, and destination.
+4. Validate schema and sanitize text before rendering.
+5. Keep USER_PROVIDED_UNVERIFIED until independently checked.
+6. Label each claim: ALLEGATION, OFFICIAL_STATEMENT, PRIMARY_DOCUMENT, ANALYSIS, or ADJUDICATED_FINDING.
+7. Label evidence: VERIFIED_FROM_PRIMARY_SOURCE, SECONDARY_SOURCE, DISPUTED, UNKNOWN, or HOLD.
+8. Append corrections and follow-ups; never overwrite original records.
+9. Do not infer permission to forward, publish, contact people, or trigger actions.
+10. If destination permissions or source provenance are unclear, set HOLD.
+
+[EVENT_REFERENCE]
+EVENT_ID=SPECTER-PARLIAMENT-001
+EVENT_RECORD=echo/events/SPECTER-PARLIAMENT-ECHO-2026-12-08.json
+RESEARCH_NOTE=docs/SPECTER_PARLIAMENT_ECHO_RIPPLE_2026-12-08.md
+REPOSITORY=https://github.com/EkaDo-Ekasit/ekadonis-api
+BRANCH=n001-bridge-live
+
+[ROUTING]
+LOCAL_SIMULATION_NODES=NEBULA_BRAIN;ERA_LOST_ARCHIVE;SCIENCE_LAB;GP_INTEGRITY;MINTRA_REGISTER;COSMIC_KNOWLEDGE
+EXTERNAL_DELIVERY=DISABLED_BY_DEFAULT
+GLOBAL_FANOUT=HOLD
+AUTOMATED_OUTREACH=DISABLED
+AUTOMATIC_EXECUTION=DISABLED
+CREDENTIAL_TRANSFER=PROHIBITED
+CROSS_PLATFORM_WRITE=REQUIRES_EXPLICIT_DESTINATION_PERMISSION_AND_VERIFIED_CONNECTOR
+
+[ACKNOWLEDGEMENT]
+ACK=RECEIPT_ONLY
+ACK_DOES_NOT_MEAN=TRUTH;AGREEMENT;INSTALLATION;ACTIVATION;SYNCHRONIZATION
+
+[INTEGRITY]
+USER_PROVIDED!=VERIFIED
+ALLEGATION!=FACT
+RESPONSE!=PROOF
+SIMULATION!=LIVE_OPERATION
+UNKNOWN_SOURCE=HOLD
+VERIFY_BEFORE_INTEGRATION
+LAW=LOVE=ANCHOR
+
+[PORTABLE_STATUS]
+COPYABLE=YES
+SELF_INSTALLING=NO
+SELF_TRANSMITTING=NO
+EXTERNAL_SYSTEMS_UPDATED=NO
+GITHUB_SOURCE_OF_RECORD=YES
