@@ -49,3 +49,8 @@ A ChIP/ATAC interval overlap indicates co-occurrence of ISL1 occupancy and acces
 ## RUN033 continuation (2026-12-08)
 
 RUN033 adds a raw-read, replicate-resolved workflow for GSM3597784/SRR8558630, GSM3597785/SRR8558631, GSM2176273/SRR3583295 and GSM2176274/SRR3583296. It verifies ENA FASTQ MD5 and byte sizes, aligns each replicate separately to mm9, calls MACS14 peaks with the published assay-specific parameters, removes the mm9 ENCODE blacklist, intersects replicates within assay, then intersects high-confidence ChIP with ATAC. The run status and numerical/coordinate outputs are not asserted here; consult the RUN033 GitHub Actions artifact. Figure 6c's exact replicate-consensus BED coordinate set has not been identified as a separate public file; GEO series-level peak files are explicitly treated as coordinate proxies only. No threshold tuning to force 42%.
+
+
+## RUN033 live execution check — 2026-12-08
+
+GitHub Actions Run #1 (`47948043764`) is active: runner cleanup and environment setup passed; `chip_rep1` is processing; the remaining three replicate jobs are queued. Run #8 (`47948336448`) is pending with no jobs/artifacts available at the time of this check. Because both executions share the workflow concurrency group and `cancel-in-progress: false`, Run #8 is queued behind the active run. No RUN033 checksum/BAM/peak/coordinate results are yet available for inspection. This status is an execution snapshot, not a completed analysis claim.
