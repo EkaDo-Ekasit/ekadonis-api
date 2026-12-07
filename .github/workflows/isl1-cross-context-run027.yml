@@ -4,7 +4,7 @@ on:
     branches: [n001-bridge-live]
     paths:
       - ".github/workflows/isl1-cross-context-run027.yml"
-      - "echo/heart/isl1-epigenetic-regulatory-mechanism/cross-context-atlas-run027/**"
+      - "echo/heart/isl1-epigenetic-regulatory-mechanism/cross-context-atlas-run027/coordinate_link_run027.py"
   workflow_dispatch:
 permissions:
   contents: read
