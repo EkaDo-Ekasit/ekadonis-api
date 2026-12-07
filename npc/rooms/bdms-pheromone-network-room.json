@@ -44,7 +44,8 @@
     "private_staff_rosters": "EXCLUDED",
     "live_bdms_api": "NOT_CONNECTED",
     "live_agent_network": "NOT_IMPLEMENTED",
-    "simulation": "OFFLINE_ONLY"
+    "simulation": "OFFLINE_ONLY",
+    "offline_online_sync_runtime": "NOT_IMPLEMENTED"
   },
   "governing_flow": [
     "SOURCE",
@@ -53,5 +54,20 @@
     "EXCHANGE",
     "INTEGRITY",
     "HOLD"
-  ]
+  ],
+  "operating_modes": {
+    "offline": "LOCAL_APPEND_ONLY_CAPTURE; durable queue is a design requirement, not yet a deployed runtime",
+    "online": "AUTHORIZED_SOURCE_RECHECK_AND_RECONCILIATION; no live BDMS connector currently connected",
+    "reconnect": "RECHECK_PROVENANCE_PERMISSION_FRESHNESS_DEDUPLICATION_AND_SOURCE_CHANGES_BEFORE_APPEND",
+    "current_implementation": "OFFLINE_SIMULATOR_ONLY; ONLINE_RECONCILIATION_SPECIFIED_NOT_IMPLEMENTED"
+  },
+  "reconciliation_policy": {
+    "append_only": true,
+    "idempotent_deduplication": true,
+    "preserve_original_payload_and_lineage": true,
+    "separate_source_observed_received_reconciled_timestamps": true,
+    "cursor_or_watermark_only_if_source_supports_it": true,
+    "unknown_conflict_or_permission_failure": "HOLD",
+    "never_infer_no_change_from_source_unavailable": true
+  }
 }
