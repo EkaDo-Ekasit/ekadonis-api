@@ -1,0 +1,33 @@
+name: ISL1 ChIP ATAC RNA integration RUN027
+on:
+  push:
+    branches: [n001-bridge-live]
+    paths:
+      - ".github/workflows/isl1-integrated-run027.yml"
+      - "echo/heart/isl1-epigenetic-regulatory-mechanism/cross-context-atlas-run027/**"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: isl1-integrated-run027
+  cancel-in-progress: false
+jobs:
+  integrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: n001-bridge-live
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download public GEO processed datasets and mm9 annotation; audit and integrate
+        run: python echo/heart/isl1-epigenetic-regulatory-mechanism/cross-context-atlas-run027/integrate_isl1_chip_atac_rna.py
+      - name: Upload coordinate, overlap, RNA-link, and provenance reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: isl1-integrated-run027
+          path: results/isl1_run027/
+          if-no-files-found: error
+          retention-days: 90
