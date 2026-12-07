@@ -9,8 +9,18 @@
   "observed_at": "2026-12-07",
   "denominator": {
     "numbered_portfolio_entries": 60,
-    "structured_beds_sum": 9257,
-    "note": "The analyst appendix numbers 60 portfolio entities. Its Group 7 and Group 8 are non-hospital businesses and are not included in this hospital roster."
+    "structured_beds_sum_numbered_entries": 9257,
+    "unnumbered_associated_appendix_rows": [
+      {
+        "name": "Samitivej International Children’s",
+        "structured_beds_reported": 103,
+        "portfolio_number": null,
+        "brand": "Samitivej",
+        "status": "UNNUMBERED_APPENDIX_ROW_NOT_COUNTED_AS_ONE_OF_60"
+      }
+    ],
+    "appendix_structured_beds_including_unnumbered_row": 9360,
+    "note": "The 3Q26 appendix contains 60 numbered portfolio entries plus a separate unnumbered Samitivej International Children's row with 103 structured beds. Keep this unnumbered row separate; do not silently count it as a 61st numbered portfolio entry."
   },
   "sources": [
     {
@@ -28,8 +38,8 @@
   ],
   "reconciliation": {
     "status": "HOLD_FOR_SOURCE_RECONCILIATION",
-    "issue": "The July 2026 investor page brand counts differ from the 18 Nov 2026 analyst appendix roster grouping when grouped by labels: Samitivej and Phyathai counts differ; an unnumbered Samitivej International Children's row also appears in the appendix. Preserve both source statements; do not force reconciliation.",
-    "official_network_summary_as_of_2026_07": {
+    "issue": "Two BDMS official disclosures differ in brand-level counts and reported structured-bed totals. The July 2026 investor network page reports 60 hospitals / 9,297 beds and brand counts Bangkok 32, Samitivej 8, Phyathai 7, Paolo 7, BNH 1, Royal 2, Local 3. The 18 Nov 2026 analyst appendix numbers 60 portfolio entries; those numbered entries sum to 9,257 structured beds, and the separate unnumbered Samitivej International Children's row adds 103 beds, giving 9,360 across all listed rows. Its brand labels also differ from a simple July brand-count mapping.",
+    "july_2026_investor_summary": {
       "Bangkok_Hospital": 32,
       "Samitivej": 8,
       "Phyathai": 7,
@@ -37,12 +47,20 @@
       "BNH": 1,
       "Royal_International": 2,
       "Local_Hospital": 3,
-      "total": 60
+      "total_hospitals": 60,
+      "structured_beds": 9297
+    },
+    "nov_2026_analyst_appendix": {
+      "numbered_portfolio_entries": 60,
+      "numbered_structured_beds": 9257,
+      "unnumbered_samitivej_childrens_beds": 103,
+      "all_rows_structured_beds": 9360
     },
     "notes": [
-      "The appendix has numbered entries 1-60 and separately shows an unnumbered Samitivej International Children's row; the unnumbered row is not silently added to the 60.",
+      "The appendix has numbered entries 1-60 and separately shows an unnumbered Samitivej International Children's row; it is not silently added to the 60.",
       "Portfolio roster entries may include distinct facilities/buildings/portfolio entities; this is not a normalized legal-entity registry.",
-      "Ownership percentages and structured beds are transcribed as reported, not independently audited."
+      "Ownership percentages and structured beds are transcribed as reported, not independently audited.",
+      "July investor network and November analyst appendix totals are preserved as two separate source snapshots; do not overwrite one with the other."
     ]
   },
   "facilities": [
