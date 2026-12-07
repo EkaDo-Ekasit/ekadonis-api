@@ -62,3 +62,14 @@ The Day-5 CPC GSE126401 target extract is retained at the RefSeq transcript-row 
 - GSE79700 Day-7 RNA sample mapping remains HOLD; no raw RNA-seq quantification.
 
 This snapshot is historical for run 5. Later reruns must be recorded separately and do not erase this lineage.
+
+
+## Latest verified run (RUN030 run 10)
+
+- GitHub Actions: completed / success; run ID 47943342908.
+- Final artifact ID: 16115711173; SHA-256: 6987551c36c85bf7c3191eacf2740f1174cdbde55b5c0b98f77e2122bb17b792.
+- Final Day-5 CPC RNA extract preserves RefSeq transcript identifiers; 29 target transcript rows were retained across the curated cardiac target list. Repeated symbols are transcript rows, not independent biological replicates.
+- Day-5 CPC GSE126400 ChIP coordinate convention remains HOLD, so no CPC ChIP-to-ATAC peak intersection is claimed.
+- Day-7 EB GSE79699: 2,499 ISL1 and 12,135 JMJD3 mm9 BED intervals passed chromosome-bound checks; 24 interval overlaps were calculated.
+- Day-7 GSE79700 RNA sample mapping remains HOLD. No raw RNA-seq reprocessing was performed.
+- Wang et al. (2016) MYOCD/MEF2C enhancer evidence remains locus-specific ChIP-qPCR/re-ChIP/perturbation evidence; not genome-wide H3K27me3 peak calls or matched ATAC.
