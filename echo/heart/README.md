@@ -42,3 +42,10 @@ external system received the event. GitHub scheduling is best-effort and may be 
 The current public room contains only non-sensitive system heartbeat metadata.
 Do not add personal data, health data, secrets, credentials, or private messages.
 The heartbeat has `execution_authorized: false` and cannot authorize device actions.
+
+
+## Latest cardiac research append
+
+- **G01-TC-015 / RUN015:** [ISL1_CHROMATIN_REMODELING_CARDIAC_FATE_RUN015_2026-12-08.md](https://github.com/EkaDo-Ekasit/ekadonis-api/blob/n001-bridge-live/echo/heart/ISL1_CHROMATIN_REMODELING_CARDIAC_FATE_RUN015_2026-12-08.md)
+- Status: RESEARCH_ONLY; append-only; source-level evidence and caveats recorded.
+- The new record is an archive entry, not a running analysis or clinical validation.
