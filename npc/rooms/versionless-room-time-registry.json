@@ -1,0 +1,63 @@
+{
+  "policy": "NO_VERSION",
+  "project_root": "1co-TGPSC-Hold",
+  "project_id": "NEBULA_N-001",
+  "module_id": "N001-NPC-ENGINE",
+  "time_policy": {
+    "timestamp_format": "ISO-8601",
+    "canonical_storage_timezone": "UTC",
+    "local_display_timezone": "Asia/Bangkok",
+    "local_display_offset": "+07:00",
+    "required_distinct_fields": [
+      "created_at",
+      "discovered_at",
+      "received_at"
+    ],
+    "maximum_future_clock_skew_seconds": 300,
+    "missing_timezone": "REJECT",
+    "expired_record": "PRESERVE_AND_HOLD",
+    "unknown_time_source": "HOLD"
+  },
+  "rooms": [
+    {
+      "room_id": "NPC-LOCAL-LAB",
+      "state": "IMPLEMENTED_OFFLINE_SIMULATOR",
+      "time_source": "caller_supplied_timestamp",
+      "external_connection": false
+    },
+    {
+      "room_id": "NEBULA-ARCHIVE",
+      "state": "REGISTERED_LABEL_NOT_CONNECTED",
+      "time_source": "not_observed",
+      "external_connection": false
+    },
+    {
+      "room_id": "RESEARCH-INBOX",
+      "state": "REGISTERED_LABEL_NOT_CONNECTED",
+      "time_source": "per_item_source_timestamp_required",
+      "external_connection": false
+    },
+    {
+      "room_id": "GITHUB-HEART",
+      "state": "GITHUB_REPOSITORY_OBSERVED",
+      "time_source": "GitHub_commit_and_workflow_timestamps_when_available",
+      "external_connection": true
+    },
+    {
+      "room_id": "EXTERNAL-SOURCE-HOLD",
+      "state": "NOT_CONNECTED",
+      "time_source": "source_timestamp_and_discovery_timestamp_required",
+      "external_connection": false
+    }
+  ],
+  "governance": {
+    "append_only": true,
+    "unknown_source": "HOLD",
+    "global_routing": "HUMAN_REVIEW_REQUIRED",
+    "automatic_execution": false,
+    "credentials_shared_between_rooms": false
+  },
+  "recorded_at": "2026-12-07T18:34:24+07:00",
+  "evidence_status": "SIMULATION_ONLY",
+  "note": "Room names are stable labels, not proof that separate internal or external services are connected."
+}
