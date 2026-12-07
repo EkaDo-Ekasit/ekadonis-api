@@ -12,7 +12,10 @@ ROOT=Path("results/isl1_run027"); RAW=ROOT/"raw"; EX=ROOT/"extracted"
 RAW.mkdir(parents=True,exist_ok=True); EX.mkdir(parents=True,exist_ok=True)
 URLS={
  "GSE126400_peaks":"https://www.ncbi.nlm.nih.gov/geo/download/?acc=GSE126400&file=GSE126400_Day5_CPC_Isl1_peaks.txt.gz&format=file",
- "GSE79699_ISL1_BED":"https://ftp.ncbi.nlm.nih.gov/geo/series/GSE79nnn/GSE79699/suppl/GSM2101276_isl-7d_peaks.tss.bed.gz",
+ "GSE79699_ISL1_BED":"https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2101nnn/GSM2101276/suppl/GSM2101276_isl-7d_peaks.tss.bed.gz",
+ "GSE81815_CPC_ATAC_BED":"https://ftp.ncbi.nlm.nih.gov/geo/series/GSE81nnn/GSE81815/suppl/GSE81815_Day5_CPC_control_ATAC_seq_peaks_annot.bed.gz",
+ "GSE126401_CPC_RNA":"https://ftp.ncbi.nlm.nih.gov/geo/series/GSE126nnn/GSE126401/suppl/GSE126401_Day5_CPC_Isl1_quanty_transcripts_diff_expr.txt.gz",
+ "GSE126406_EMBRYO_RNA":"https://ftp.ncbi.nlm.nih.gov/geo/series/GSE126nnn/GSE126406/suppl/GSE126406_E8_75_Isl1_KO_quanty_transcripts_diff_expr.txt.gz",
  "GSE80383_RAW":"https://ftp.ncbi.nlm.nih.gov/geo/series/GSE80nnn/GSE80383/suppl/GSE80383_RAW.tar",
  "GSE126398_RAW":"https://ftp.ncbi.nlm.nih.gov/geo/series/GSE126nnn/GSE126398/suppl/GSE126398_RAW.tar",
  "mm9_refGene":"https://hgdownload.soe.ucsc.edu/goldenPath/mm9/database/refGene.txt.gz",
@@ -34,7 +37,7 @@ def read_gz(p):
 archive_manifest=[]
 def tar_text_members(p,archive):
  out=[]
- with tarfile.open(p,"r:*") as tf:
+ with tarfile.open(p,"r:*",ignore_zeros=True) as tf:
   for m in tf.getmembers():
    archive_manifest.append({"archive":archive,"member":m.name,"size_bytes":m.size,"is_file":m.isfile()})
    if not m.isfile(): continue
@@ -79,7 +82,7 @@ def nearest_gene(peak,genes):
  return (best[1][2],best[0])
 def parse_rna_table(name,txt):
  low=name.lower()
- context="Day5_mouse_CPC" if ("day5" in low or "cpc" in low) else ("E8.75_mouse_embryo" if ("e8" in low or "embryo" in low) else "UNRESOLVED")
+ context="Day5_mouse_CPC" if ("day5" in low or "cpc" in low or "gse126401" in low) else ("E8.75_mouse_embryo" if ("e8" in low or "embryo" in low or "gse126406" in low) else "UNRESOLVED")
  lines=[x for x in txt.splitlines() if x.strip() and not x.startswith("#")]
  if len(lines)<2: return []
  delim="\t" if "\t" in lines[0] else ","
@@ -88,7 +91,7 @@ def parse_rna_table(name,txt):
   for o in opts:
    if o in head: return head.index(o)
   return None
- gi=col(["gene","genesymbol","symbol","externalgeneid","geneid","name"])
+ gi=col(["symbol","genesymbol","gene_name","genename","gene","externalgeneid","geneid","name"])
  fi=col(["log2foldchange","log2fc","logfc","foldchange"])
  pi=col(["padj","fdr","adjpvalue","pvalue","pval"])
  if gi is None: return []
@@ -101,6 +104,29 @@ def parse_rna_table(name,txt):
   fc=a[fi].strip() if fi is not None and len(a)>fi else ""
   pv=a[pi].strip() if pi is not None and len(a)>pi else ""
   out.append({"gene":gene,"log2fc":fc,"pvalue_or_padj":pv,"source_file":name,"context":context})
+ return out
+def parse_annotated_peak_table(name,txt,dataset,context):
+ lines=[x for x in txt.splitlines() if x.strip()]
+ if not lines: return []
+ header=lines[0].lstrip("#").split("\t")
+ norm=[re.sub(r"[^a-z0-9]","",x.lower()) for x in header]
+ def idx(opts):
+  for x in opts:
+   if x in norm: return norm.index(x)
+  return None
+ ci=idx(["chr","chrom","chromosome"]); si=idx(["start"]); ei=idx(["end"])
+ gi=idx(["symbol","genesymbol","gene"]); di=idx(["distancetotss","distancetss","distance_to_tss"])
+ if ci is None or si is None or ei is None: return []
+ out=[]
+ for ln in lines[1:]:
+  a=ln.split("\t")
+  try:
+   chrom=a[ci].strip(); st=int(a[si]); en=int(a[ei])
+   if en<=st or not re.match(r"^(chr)?([0-9]+|X|Y|M|MT)$",chrom): continue
+   gene=a[gi].strip() if gi is not None and len(a)>gi else ""
+   dist=a[di].strip() if di is not None and len(a)>di else ""
+   out.append({"dataset":dataset,"context":context,"source_file":name,"chrom":chrom if chrom.startswith("chr") else "chr"+chrom,"start":st,"end":en,"source_gene":gene,"source_tss_distance":dist,"coordinate_convention":"UNVERIFIED_ANNOTATED_TABLE"})
+  except (ValueError,IndexError): pass
  return out
 def overlap(a,b):
  return a["chrom"]==b["chrom"] and min(a["end"],b["end"])>max(a["start"],b["start"])
@@ -122,14 +148,14 @@ for k in ("GSE80383_RAW","GSE126398_RAW"):
   try:
    vals=tar_text_members(downloaded[k],k)
    for n,t in vals: members.append((k,n,t))
-   with tarfile.open(downloaded[k],"r:*") as tf:
+   with tarfile.open(downloaded[k],"r:*",ignore_zeros=True) as tf:
     for m in tf.getmembers():
      if m.isfile() and m.name.lower().endswith((".bw",".bigwig")):
       manifest.append({"source":k+"_TRACK","url":"","file":m.name,"sha256":"","status":"ARCHIVE_BIGWIG_MEMBER_NOT_EXTRACTED"})
   except Exception as e:
    manifest.append({"source":k+"_TAR_INSPECTION","url":"","file":"","sha256":"","status":"FAILED:"+str(e)[:300]})
 # Published ChIP peak inputs: BED is safe; the Day5 GEO TXT is schema-audited and held unless explicit BED header.
-chip=[]; coordinate_audit=[]
+chip=[]; chip_annotated=[]; coordinate_audit=[]
 if "GSE79699_ISL1_BED" in downloaded:
  raw=read_gz(downloaded["GSE79699_ISL1_BED"]).decode("utf-8",errors="replace")
  vals=parse_bed("GSM2101276_isl-7d_peaks.tss.bed.gz",raw,"GSE79699","Day7_mESC_cardiac_EB")
@@ -138,7 +164,16 @@ if "GSE79699_ISL1_BED" in downloaded:
 if "GSE126400_peaks" in downloaded:
  raw=read_gz(downloaded["GSE126400_peaks"]).decode("utf-8",errors="replace")
  first=[x for x in raw.splitlines() if x.strip()][:8]
- coordinate_audit.append({"source":"GSE126400 Day5 CPC peaks TXT","rows":"","build":"mm9","convention":"UNRESOLVED_UNTIL_SCHEMA_REVIEW","status":"HOLD_SCHEMA_REVIEW","header_preview":" | ".join(first)[:1000]})
+ parsed=parse_annotated_peak_table("GSE126400_Day5_CPC_Isl1_peaks.txt.gz",raw,"GSE126400","Day5_mouse_CPC")
+  chip_annotated.extend(parsed)
+  coordinate_audit.append({"source":"GSE126400 Day5 CPC peaks TXT","rows":len(parsed),"build":"mm9","convention":"UNVERIFIED_ANNOTATED_TABLE","status":"PARSED_HOLD_COORDINATE_CONVENTION","header_preview":" | ".join(first)[:1000]})
+# Parse the embryo ChIP peak table from the published GEO archive; one IP only.
+for archive,name,txt in members:
+ low=name.lower()
+ if "isl1" in low and "chip" in low and "peaks" in low:
+  parsed=parse_annotated_peak_table(name,txt,"GSE126398","E8.75_mouse_embryo")
+  chip_annotated.extend(parsed)
+  coordinate_audit.append({"source":name,"rows":len(parsed),"build":"mm9","convention":"UNVERIFIED_ANNOTATED_TABLE","status":"PARSED_HOLD_SINGLE_IP_AND_COORDINATE_CONVENTION"})
 # Identify published ATAC BED peak tables and RNA differential-expression tables in GEO archives.
 atac=[]; rna=[]
 for archive,name,txt in members:
@@ -152,6 +187,18 @@ for archive,name,txt in members:
  if ("diff_expr" in low or "quanty_transcripts" in low or "differential" in low) and low.endswith((".txt",".txt.gz",".tsv",".tsv.gz")):
   rr=parse_rna_table(name,txt)
   if rr: rna.extend(rr)
+# Direct published CPC ATAC BED and RNA differential-expression tables.
+if "GSE81815_CPC_ATAC_BED" in downloaded:
+ raw=read_gz(downloaded["GSE81815_CPC_ATAC_BED"]).decode("utf-8",errors="replace")
+ vals=parse_bed("GSE81815_Day5_CPC_control_ATAC_seq_peaks_annot.bed.gz",raw,"GSE81815","Day5_mouse_CPC")
+ atac.extend(vals)
+ coordinate_audit.append({"source":"GSE81815 CPC ATAC BED","rows":len(vals),"build":"mm9","convention":"BED_0_BASED_HALF_OPEN","status":"ACCEPTED_BED"})
+for key,ctx in (("GSE126401_CPC_RNA","Day5_mouse_CPC"),("GSE126406_EMBRYO_RNA","E8.75_mouse_embryo")):
+ if key in downloaded:
+  raw=read_gz(downloaded[key]).decode("utf-8",errors="replace")
+  rr=parse_rna_table(key+".txt.gz",raw)
+  for x in rr: x["context"]=ctx
+  rna.extend(rr)
 # Nearest TSS using UCSC mm9 refGene is explicitly associative only.
 genes=[]
 if "mm9_refGene" in downloaded:
@@ -170,6 +217,12 @@ for p in chip:
  r=rna_by.get((p["context"],gene))
  mismatch=bool(gene and gene in rna_genes_by_context and p["context"] not in rna_genes_by_context[gene])
  peak_rna.append({"chip_dataset":p["dataset"],"chip_context":p["context"],"chrom":p["chrom"],"start":p["start"],"end":p["end"],"nearest_gene":p.get("nearest_gene",""),"tss_distance_bp":p.get("tss_distance_bp",""),"rna_context":r.get("context","") if r else "","rna_source":r.get("source_file","") if r else "","rna_log2fc":r.get("log2fc","") if r else "","rna_pvalue_or_padj":r.get("pvalue_or_padj","") if r else "","link_status":"NEAREST_TSS_PLUS_SAME_CONTEXT_RNA_MATCH_NOT_CAUSAL" if r else ("CONTEXT_MISMATCH_NO_JOIN" if mismatch else "NO_MATCH_OR_RNA_FILE_UNAVAILABLE")})
+# Source-annotated gene-symbol joins are kept separate from coordinate certainty.
+for p in chip_annotated:
+ gene=p.get("source_gene","").upper()
+ r=rna_by.get((p["context"],gene))
+ mismatch=bool(gene and gene in rna_genes_by_context and p["context"] not in rna_genes_by_context[gene])
+ peak_rna.append({"chip_dataset":p["dataset"],"chip_context":p["context"],"chrom":p["chrom"],"start":p["start"],"end":p["end"],"nearest_gene":p.get("source_gene",""),"tss_distance_bp":p.get("source_tss_distance",""),"rna_context":r.get("context","") if r else "","rna_source":r.get("source_file","") if r else "","rna_log2fc":r.get("log2fc","") if r else "","rna_pvalue_or_padj":r.get("pvalue_or_padj","") if r else "","link_status":"SOURCE_ANNOTATED_GENE_PLUS_SAME_CONTEXT_RNA_MATCH_NOT_CAUSAL" if r else ("CONTEXT_MISMATCH_NO_JOIN" if mismatch else "NO_MATCH_OR_RNA_FILE_UNAVAILABLE")})
 # Coordinate overlap is computed only for same-context mm9 BED sets.
 chip_atac=[]
 for c in chip:
@@ -185,10 +238,19 @@ for archive,name,txt in members:
 (ROOT/"SOURCE_PREVIEWS_RUN027.txt").write_text("\n\n".join(preview)[:50000],encoding="utf-8")
 write_tsv(ROOT/"COORDINATE_AUDIT_RUN027.tsv",["source","rows","build","convention","status","header_preview"],coordinate_audit)
 write_tsv(ROOT/"CHIP_ATAC_OVERLAP_RUN027.tsv",["chip_dataset","atac_dataset","context","chip_chrom","chip_start","chip_end","atac_source","atac_start","atac_end","overlap_bp","status"],chip_atac)
+sensitivity=[]
+for c in chip_annotated:
+ if c["context"]!="Day5_mouse_CPC": continue
+ for conv,st,en in (("AS_REPORTED_AS_0_BASED_HALF_OPEN",c["start"],c["end"]),("AS_1_BASED_CLOSED_TO_0_BASED_HALF_OPEN",max(0,c["start"]-1),c["end"])):
+  probe={"chrom":c["chrom"],"start":st,"end":en}
+  for a in atac:
+   if c["context"]==a["context"] and overlap(probe,a):
+    sensitivity.append({"chip_dataset":c["dataset"],"context":c["context"],"candidate_convention":conv,"chrom":c["chrom"],"candidate_start":st,"candidate_end":en,"atac_source":a["source_file"],"atac_start":a["start"],"atac_end":a["end"],"overlap_bp":min(en,a["end"])-max(st,a["start"]),"status":"SENSITIVITY_ONLY_COORDINATE_CONVENTION_UNVERIFIED"})
+write_tsv(ROOT/"CHIP_ATAC_OVERLAP_SENSITIVITY_RUN027.tsv",["chip_dataset","context","candidate_convention","chrom","candidate_start","candidate_end","atac_source","atac_start","atac_end","overlap_bp","status"],sensitivity)
 write_tsv(ROOT/"PEAK_RNA_NEAREST_TSS_RUN027.tsv",["chip_dataset","chip_context","chrom","start","end","nearest_gene","tss_distance_bp","rna_context","rna_source","rna_log2fc","rna_pvalue_or_padj","link_status"],peak_rna)
 status={
  "run":"RUN027","genome_build":"mm9","chip_bed_rows":len(chip),"atac_bed_rows":len(atac),
- "chip_atac_overlap_pairs":len(chip_atac),"rna_rows_parsed":len(rna),"peak_rna_rows":len(peak_rna),
+ "chip_annotated_table_rows":len(chip_annotated),"chip_atac_overlap_pairs":len(chip_atac),"chip_atac_sensitivity_pairs":len(sensitivity),"rna_rows_parsed":len(rna),"peak_rna_rows":len(peak_rna),
  "archive_text_members":len(members),"archive_members_total":len(archive_manifest),
  "nearest_gene_method":"UCSC mm9 refGene nearest TSS; association only",
  "coordinate_rule":"Only explicit BED inputs accepted as 0-based half-open; other schemas held",
