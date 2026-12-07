@@ -1,0 +1,22 @@
+name: isl1-run022
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - requests
+  - sra-tools
+  - fastp
+  - bowtie2
+  - samtools
+  - bedtools
+  - macs3
+  - salmon
+  - r-base=4.3
+  - bioconductor-deseq2
+  - bioconductor-tximport
+  - bioconductor-rtracklayer
+  - bioconductor-genomicranges
+  - bioconductor-genomeinfodb

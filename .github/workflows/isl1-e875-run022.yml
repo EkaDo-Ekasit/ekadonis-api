@@ -1,0 +1,63 @@
+name: ISL1 E8.75 raw-read reanalysis RUN022
+
+on:
+  workflow_dispatch:
+    inputs:
+      reference:
+        description: "Single reference assembly used for all assays"
+        required: true
+        type: choice
+        options: [GRCm39]
+        default: GRCm39
+      run_chipse:
+        description: "Process embryonic ISL1 ChIP-seq (one IP + one input; descriptive only)"
+        required: true
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: isl1-e875-run022-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  reanalysis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 480
+    steps:
+      - name: Checkout analysis branch
+        uses: actions/checkout@v4
+        with:
+          ref: n001-bridge-live
+
+      - name: Free runner disk
+        run: |
+          sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc
+          df -h
+
+      - name: Install micromamba
+        uses: mamba-org/setup-micromamba@v2
+        with:
+          environment-file: echo/heart/isl1-epigenetic-regulatory-mechanism/reanalysis-run022/environment.yml
+          environment-name: isl1-run022
+          cache-environment: true
+
+      - name: Run raw-read reanalysis
+        shell: bash -el {0}
+        env:
+          RUN_CHIP: ${{ inputs.run_chipse }}
+          REFERENCE: ${{ inputs.reference }}
+        run: |
+          python echo/heart/isl1-epigenetic-regulatory-mechanism/reanalysis-run022/run_pipeline.py
+
+      - name: Upload reproducible outputs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: isl1-e875-run022-results
+          path: |
+            results/isl1_run022/
+          if-no-files-found: warn
+          retention-days: 30

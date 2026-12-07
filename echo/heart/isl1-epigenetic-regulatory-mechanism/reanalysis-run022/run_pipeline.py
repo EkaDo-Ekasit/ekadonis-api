@@ -1,0 +1,238 @@
+#!/usr/bin/env python3
+"""Reproducible E8.75 ISL1 raw-read reanalysis. No results are asserted until this runs."""
+from __future__ import annotations
+import csv, gzip, json, os, re, shutil, subprocess, sys, time, urllib.parse, urllib.request
+from pathlib import Path
+
+ROOT = Path("results/isl1_run022")
+RAW = ROOT / "raw"
+TRIM = ROOT / "fastq"
+BAM = ROOT / "bam"
+PEAKS = ROOT / "peaks"
+QUANT = ROOT / "quant"
+META = ROOT / "metadata"
+OUT = ROOT / "results"
+for p in (RAW, TRIM, BAM, PEAKS, QUANT, META, OUT): p.mkdir(parents=True, exist_ok=True)
+
+BASE = Path("echo/heart/isl1-epigenetic-regulatory-mechanism/reanalysis-run022")
+manifest = list(csv.DictReader((BASE / "sample_manifest.tsv").open(), delimiter="\t"))
+run_chip = os.getenv("RUN_CHIP", "true").lower() == "true"
+manifest = [x for x in manifest if run_chip or x["assay"] not in ("ChIP", "ChIPInput")]
+# The embryonic ChIP series is one IP and one input: peak discovery only, not differential ChIP.
+with (META / "sample_manifest_used.tsv").open("w") as f:
+    w = csv.DictWriter(f, fieldnames=manifest[0].keys(), delimiter="\t"); w.writeheader(); w.writerows(manifest)
+
+def run(args, **kw):
+    print("+", " ".join(map(str,args)), flush=True)
+    subprocess.run(list(map(str,args)), check=True, **kw)
+
+def fetch(url: str, dest: Path):
+    if dest.exists() and dest.stat().st_size > 1000: return
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    print("DOWNLOAD", url, "->", dest, flush=True)
+    urllib.request.urlretrieve(url, dest)
+
+def sra_runs(gsm: str) -> list[str]:
+    # GEO GSM is queried through NCBI SRA Entrez; all returned technical runs are retained.
+    q = urllib.parse.quote(f"{gsm}[All Fields]")
+    url = f"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=sra&term={q}&retmode=json"
+    with urllib.request.urlopen(url, timeout=90) as r: search = json.load(r)
+    ids = search.get("esearchresult", {}).get("idlist", [])
+    found = set()
+    for uid in ids:
+        u = f"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=sra&id={uid}&retmode=json"
+        with urllib.request.urlopen(u, timeout=90) as r: summary = json.load(r)
+        rec = summary.get("result", {}).get(str(uid), {})
+        blob = json.dumps(rec)
+        found.update(re.findall(r"SRR\d+", blob))
+    if not found:
+        raise RuntimeError(f"Could not resolve an SRA run accession for {gsm}; stop rather than guess.")
+    return sorted(found)
+
+def fastq_for_sample(sample):
+    sid, gsm = sample["sample_id"], sample["gsm"]
+    runs = sra_runs(gsm)
+    (META / f"{sid}.sra_runs.txt").write_text("\n".join(runs)+"\n")
+    merged = []
+    for i, acc in enumerate(runs, 1):
+        dest = RAW / sid / acc
+        dest.mkdir(parents=True, exist_ok=True)
+        if not list(dest.glob("*.fastq")):
+            run(["fasterq-dump", acc, "--split-files", "--threads", "4", "--outdir", dest, "--temp", dest / "tmp"])
+        r1 = dest / f"{acc}_1.fastq"
+        r2 = dest / f"{acc}_2.fastq"
+        single = dest / f"{acc}.fastq"
+        if r1.exists():
+            merged.append((r1, r2 if r2.exists() else None))
+        elif single.exists():
+            merged.append((single, None))
+        else:
+            candidates = list(dest.glob("*.fastq"))
+            if not candidates: raise RuntimeError(f"No FASTQ output for {acc}")
+            merged.append((candidates[0], None))
+    paired = all(x[1] is not None for x in merged)
+    if any((x[1] is None) != (not paired) for x in merged):
+        raise RuntimeError(f"Mixed single/paired SRA runs within {gsm}; inspect run metadata.")
+    raw1, raw2 = TRIM / f"{sid}.raw_R1.fastq", TRIM / f"{sid}.raw_R2.fastq"
+    with raw1.open("wb") as o1:
+        for a,b in merged:
+            with a.open("rb") as f: shutil.copyfileobj(f,o1)
+    if paired:
+        with raw2.open("wb") as o2:
+            for a,b in merged:
+                with b.open("rb") as f: shutil.copyfileobj(f,o2)
+    clean1, clean2 = TRIM / f"{sid}_R1.fastq.gz", TRIM / f"{sid}_R2.fastq.gz"
+    if paired:
+        run(["fastp","-i",raw1,"-I",raw2,"-o",clean1,"-O",clean2,"--thread","4",
+             "--html",TRIM/f"{sid}.fastp.html","--json",TRIM/f"{sid}.fastp.json"])
+        raw2.unlink(missing_ok=True)
+    else:
+        run(["fastp","-i",raw1,"-o",clean1,"--thread","4",
+             "--html",TRIM/f"{sid}.fastp.html","--json",TRIM/f"{sid}.fastp.json"])
+    raw1.unlink(missing_ok=True)
+    return clean1, clean2 if paired else None
+
+# One GRCm39 reference for ATAC, ChIP and RNA annotation/quantification.
+ref = ROOT / "reference"; ref.mkdir(exist_ok=True)
+genome_gz = ref / "GRCm39.primary_assembly.genome.fa.gz"
+gtf_gz = ref / "gencode.vM36.primary_assembly.annotation.gtf.gz"
+tx_gz = ref / "gencode.vM36.transcripts.fa.gz"
+fetch("https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_mouse/release_M36/GRCm39.primary_assembly.genome.fa.gz", genome_gz)
+fetch("https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_mouse/release_M36/gencode.vM36.primary_assembly.annotation.gtf.gz", gtf_gz)
+fetch("https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_mouse/release_M36/gencode.vM36.transcripts.fa.gz", tx_gz)
+genome = ref / "GRCm39.fa"; gtf = ref / "annotation.gtf"; transcripts = ref / "transcripts.fa"
+for src,dst in ((genome_gz,genome),(gtf_gz,gtf),(tx_gz,transcripts)):
+    if not dst.exists():
+        with gzip.open(src,"rb") as fi, dst.open("wb") as fo: shutil.copyfileobj(fi,fo)
+
+bowtie_prefix = ref / "bt2" / "GRCm39"
+bowtie_prefix.parent.mkdir(exist_ok=True)
+if not Path(str(bowtie_prefix)+".1.bt2").exists() and not Path(str(bowtie_prefix)+".1.bt2l").exists():
+    run(["bowtie2-build",genome,bowtie_prefix])
+salmon_index = ref / "salmon_index"
+if not salmon_index.exists():
+    run(["salmon","index","-t",transcripts,"-i",salmon_index,"--threads","6"])
+
+# Transcript-to-gene map and gene TSS table, preserving Ensembl IDs.
+tx2gene = META / "tx2gene.tsv"
+tss = META / "gene_tss.bed"
+if not tx2gene.exists() or not tss.exists():
+    txmap, genes = {}, {}
+    with gtf.open() as f:
+        for line in f:
+            if line.startswith("#"): continue
+            z=line.rstrip("\n").split("\t")
+            if len(z)<9 or z[2] not in ("transcript","gene"): continue
+            attrs=dict(re.findall(r'([A-Za-z0-9_]+) "([^"]+)"',z[8]))
+            gid=attrs.get("gene_id"); tid=attrs.get("transcript_id")
+            if not gid: continue
+            if tid: txmap[tid]=gid
+            if z[2]=="gene":
+                start=int(z[3])-1; end=int(z[4]); pos=start if z[6]=="+" else end-1
+                genes[gid]=(z[0],pos,z[6],attrs.get("gene_name",gid))
+    with tx2gene.open("w") as f:
+        f.write("transcript_id\tgene_id\n")
+        for t,g in txmap.items(): f.write(f"{t}\t{g}\n")
+    with tss.open("w") as f:
+        for gid,(chrom,pos,strand,name) in genes.items():
+            f.write(f"{chrom}\t{pos}\t{pos+1}\t{gid}\t{name}\t{strand}\n")
+
+bam_by_id, quant_by_id = {}, {}
+for sample in manifest:
+    assay, sid = sample["assay"], sample["sample_id"]
+    if assay not in ("ATAC","ChIP","ChIPInput","RNA"): continue
+    r1,r2 = fastq_for_sample(sample)
+    if assay == "RNA":
+        qdir = QUANT / sid; qdir.mkdir(exist_ok=True)
+        cmd=["salmon","quant","-i",salmon_index,"-l","A","-o",qdir,"--threads","6"]
+        cmd += ["-1",r1,"-2",r2] if r2 else ["-r",r1]
+        run(cmd); quant_by_id[sid]=qdir/"quant.sf"
+        continue
+    sam = BAM / f"{sid}.sam"
+    bam = BAM / f"{sid}.sorted.bam"
+    cmd=["bowtie2","--very-sensitive","-x",bowtie_prefix,"-p","6"]
+    cmd += ["-1",r1,"-2",r2] if r2 else ["-U",r1]
+    with sam.open("w") as out: run(cmd,stdout=out)
+    run(["samtools","view","-b","-q","30","-F","1804",sam,"-o",BAM/f"{sid}.bam"])
+    run(["samtools","sort","-@","4","-o",bam,BAM/f"{sid}.bam"])
+    run(["samtools","index",bam])
+    sam.unlink(missing_ok=True); (BAM/f"{sid}.bam").unlink(missing_ok=True)
+    bam_by_id[sid]=bam
+    if assay=="ATAC":
+        peakdir=PEAKS/sid; peakdir.mkdir(exist_ok=True)
+        fmt="BAMPE" if r2 else "BAM"
+        extra=[] if r2 else ["--nomodel","--shift","-100","--extsize","200"]
+        run(["macs3","callpeak","-t",bam,"-f",fmt,"-g","mm","-n",sid,"--outdir",peakdir,"-q","0.01",*extra])
+    elif assay=="ChIP":
+        inp=sample["control_gsm"]
+        input_sample=next(x for x in manifest if x["gsm"]==inp)
+        input_bam=bam_by_id.get(input_sample["sample_id"])
+        if input_bam is None: raise RuntimeError("ChIP input must be processed before IP; manifest order is invalid.")
+        peakdir=PEAKS/"ISL1_embryo_ChIP"; peakdir.mkdir(exist_ok=True)
+        fmt="BAMPE" if r2 else "BAM"
+        extra=[] if r2 else ["--nomodel"]
+        run(["macs3","callpeak","-t",bam,"-c",input_bam,"-f",fmt,"-g","mm","-n","ISL1_embryo","--outdir",peakdir,"-q","0.01",*extra])
+
+# Unified ATAC peak universe; count alignments in every replicate on the same coordinates.
+peak_files=sorted(PEAKS.glob("ATAC_*/ *"))
+narrow=sorted(PEAKS.glob("ATAC_*/**_peaks.narrowPeak"))
+if not narrow:
+    narrow=sorted(PEAKS.glob("ATAC_*/*_peaks.narrowPeak"))
+if not narrow: raise RuntimeError("No ATAC narrowPeak files were produced.")
+merged=ROOT/"atac_consensus_peaks.bed"
+with subprocess.Popen(["bash","-lc","cat "+ " ".join("'" + str(p) + "'" for p in narrow) + " | sort -k1,1 -k2,2n | bedtools merge -i -"],stdout=subprocess.PIPE) as proc:
+    data=proc.communicate()[0]
+    if proc.returncode: raise RuntimeError("bedtools merge failed")
+with merged.open("w") as f:
+    for i,line in enumerate(data.decode().splitlines(),1):
+        a=line.split("\t"); f.write("\t".join(a[:3]+[f"peak_{i:07d}"])+"\n")
+bam_samples=[x for x in manifest if x["assay"]=="ATAC"]
+bam_paths=[bam_by_id[x["sample_id"]] for x in bam_samples]
+multicov=ROOT/"atac_peak_counts.tsv"
+with multicov.open("w") as f:
+    run(["bedtools","multicov","-bed",merged,"-bams",*bam_paths],stdout=f)
+# Replace BAM paths in header with stable sample IDs; multicov emits only 4+count columns.
+rows=[]
+with multicov.open() as f:
+    for line in f:
+        z=line.rstrip("\n").split("\t")
+        if len(z)<4+len(bam_samples): raise RuntimeError("Unexpected bedtools multicov output shape")
+        rows.append(z[:3]+[z[3]]+[str(int(float(v))) for v in z[4:4+len(bam_samples)]])
+with multicov.open("w") as f:
+    f.write("chrom\tstart\tend\tpeak_id\t"+"\t".join(x["sample_id"] for x in bam_samples)+"\n")
+    for z in rows: f.write("\t".join(z)+"\n")
+with (META/"atac_samples.tsv").open("w") as f:
+    f.write("sample_id\tcondition\n")
+    for x in bam_samples: f.write(f'{x["sample_id"]}\t{x["condition"]}\n')
+with (META/"rna_samples.tsv").open("w") as f:
+    f.write("sample_id\tcondition\n")
+    for x in manifest:
+        if x["assay"]=="RNA": f.write(f'{x["sample_id"]}\t{x["condition"]}\n')
+
+# Published processed tracks/tables are retained as external comparison inputs, not substituted for raw-read results.
+processed = ROOT/"published_processed"; processed.mkdir(exist_ok=True)
+geo = "https://ftp.ncbi.nlm.nih.gov/geo/series"
+for series,folder,filenames in [
+ ("GSE110nnn","GSE110436",["GSE110436_E8_75_Brg1_KO_ATAC-seq.bw","GSE110436_E8_75_Isl1_KO_ATAC-seq.bw","GSE110436_E8_75_control_ATAC-seq.bw","GSE110436_E8_75_control_ATAC-seq_peaks_annot.txt.gz"]),
+ ("GSE126nnn","GSE126406",["GSE126406_E8_75_Isl1_KO_RNA_seq.bw.gz","GSE126406_E8_75_Isl1_wt_RNA_seq.bw.gz","GSE126406_E8_75_Isl1_KO_quanty_transcripts_diff_expr.txt.gz"])
+]:
+    for fn in filenames:
+        try: fetch(f"{geo}/{series}/{folder}/suppl/{fn}",processed/fn)
+        except Exception as e: print("WARN processed supplement unavailable:",fn,str(e),flush=True)
+
+# Run DESeq2 and build conservative ISL1-peak / differential-ATAC / RNA candidate table.
+run(["Rscript",str(BASE/"deseq2_analysis.R"),str(ROOT),str(multicov),str(tx2gene)])
+run([sys.executable,str(BASE/"integrate_targets.py"),str(ROOT)])
+summary = {
+ "reference":"GRCm39 / GENCODE M36",
+ "raw_read_samples":len(manifest),
+ "assay_counts":{a:sum(x["assay"]==a for x in manifest) for a in sorted(set(x["assay"] for x in manifest))},
+ "sra_run_accessions":{p.stem:p.read_text().splitlines() for p in META.glob("*.sra_runs.txt")},
+ "limitations":["ATAC and RNA are different embryos/sample sets; cross-study integration only.",
+                "Embryonic ISL1 ChIP has one IP and one input; peak list is descriptive, not a replicated occupancy contrast.",
+                "Distal peak-to-gene links are proximity-only without enhancer perturbation or validated enhancer-gene maps.",
+                "No temporal precedence can be inferred from these cross-sectional samples."],
+ "completed_utc":time.strftime("%Y-%m-%dT%H:%M:%SZ",time.gmtime())
+}
+(OUT/"run_manifest.json").write_text(json.dumps(summary,indent=2)+"\n")
+print(json.dumps(summary,indent=2))
