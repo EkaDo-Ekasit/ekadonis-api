@@ -1,0 +1,73 @@
+{
+  "record_id": "N001-ACCOUNT-RETRO-2026-12-07",
+  "root": "1co-TGPSC-Hold",
+  "project": "NEBULA_N-001",
+  "mode": "ADDITIVE_INVENTORY_SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "policy": "ADD_MORE_NEVER_ERASE",
+  "branch": "n001-bridge-live",
+  "observed_tree_blob_count": 680,
+  "account_context": "PARTIAL_RETRIEVABLE_ONLY",
+  "all_repository_file_contents_audited": false,
+  "global_chat_sync": false,
+  "main_modified": false,
+  "workstreams": [
+    {
+      "id": "ARAYA_TGPSC_ECHO_TIME_CELL",
+      "status": "ARCHITECTURE_SIMULATION"
+    },
+    {
+      "id": "NPC_AI_INTEROPERABILITY",
+      "status": "RESEARCH_SIMULATION_NO_LIVE_BUS"
+    },
+    {
+      "id": "ANT_OPEN_TASK_RESOURCE_EXCHANGE",
+      "status": "OFFLINE_PROPOSAL_ONLY"
+    },
+    {
+      "id": "THAI_PARLIAMENT_PUBLIC_INFO",
+      "status": "NONPARTISAN_PUBLIC_INFO_DESIGN"
+    },
+    {
+      "id": "G01_sLPM_MELA_HESTA",
+      "status": "RAW_TABLES_AND_MATRIX_PENDING"
+    },
+    {
+      "id": "CARDIAC_ECG",
+      "status": "SIMULATION_REAL_WAVEFORM_QC_PENDING"
+    },
+    {
+      "id": "BDMS_HEART_NETWORK",
+      "status": "PUBLIC_FACILITY_LEVEL_ONLY_COUNT_RECONCILIATION_HOLD"
+    },
+    {
+      "id": "OTHER_RESEARCH_BOARDS",
+      "status": "INDEXED_EVIDENCE_STATES_PRESERVED"
+    },
+    {
+      "id": "PRODUCT_ECOSYSTEM",
+      "status": "CONCEPTS_NOT_COMMERCIAL_VALIDATION"
+    }
+  ],
+  "connectors": {
+    "github": "BRANCH_WRITE_INSPECTED",
+    "slack": "NO_DESTINATION_NO_POST",
+    "supabase": "NO_LINKED_PROJECT_NO_DB_CHANGE",
+    "data": "NO_DATASET_WORKSPACE_VERIFIED",
+    "spotify": "NOT_CONNECTED",
+    "apple_music": "TOOL_AVAILABLE_NOT_PROJECT_CONNECTED",
+    "binance": "READ_ONLY_PUBLIC_DATA_ONLY_OUT_OF_SCOPE",
+    "mail": "NO_BULK_EXPORT_OR_SEND",
+    "openai_platform": "NO_SECRET_STORED_NO_KEY_SETUP"
+  },
+  "invariants": [
+    "USER_PROVIDED_NOT_EQUAL_VERIFIED",
+    "UNKNOWN_SOURCE_HOLD",
+    "VERIFY_BEFORE_INTEGRATION",
+    "PERMISSION_BEFORE_SIDE_EFFECT",
+    "NO_GLOBAL_BROADCAST",
+    "NO_AUTONOMOUS_EXTERNAL_ACTION",
+    "NO_SECRET_OR_PATIENT_DATA",
+    "MAIN_UNTOUCHED"
+  ]
+}
