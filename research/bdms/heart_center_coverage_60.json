@@ -1,0 +1,616 @@
+{
+  "project": "NEBULA_N-001",
+  "module": "BDMS_HEART_NETWORK_OBSERVATORY",
+  "version_policy": "NO_VERSION",
+  "change_rule": "ADD_MORE_NEVER_ERASE",
+  "source_roster": "research/bdms/bdms_network_facilities_3q2026.json",
+  "observation_date": "2026-12-07",
+  "interpretation": "Coverage worklist only. NOT_ASSESSED means not yet checked, not absence of a heart service.",
+  "status_counts": {
+    "confirmed_public_heart_service": 13,
+    "partial_cardiac_diagnostic_evidence": 1,
+    "not_assessed": 46
+  },
+  "facilities": [
+    {
+      "facility_id": "BDMS-PORT-001",
+      "portfolio_number": 1,
+      "name": "Bangkok Hospital",
+      "brand": "Bangkok Hospital",
+      "heart_service_status": "CONFIRMED_PUBLIC_HEART_SERVICE",
+      "evidence_ref": "research/bdms/heart_centers.json",
+      "next_action": "RECHECK_OFFICIAL_PAGE_AND_NORMALIZE_SERVICE_CATEGORIES",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-002",
+      "portfolio_number": 2,
+      "name": "Bangkok Heart Hospital",
+      "brand": "Bangkok Hospital",
+      "heart_service_status": "CONFIRMED_PUBLIC_HEART_SERVICE",
+      "evidence_ref": "research/bdms/heart_centers.json",
+      "next_action": "RECHECK_OFFICIAL_PAGE_AND_NORMALIZE_SERVICE_CATEGORIES",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-003",
+      "portfolio_number": 3,
+      "name": "Wattanosoth Hospital",
+      "brand": "Bangkok Hospital",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-004",
+      "portfolio_number": 4,
+      "name": "Wattanosoth International",
+      "brand": "Bangkok Hospital",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-005",
+      "portfolio_number": 5,
+      "name": "Chiva Transitional Care",
+      "brand": "Bangkok Hospital",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-006",
+      "portfolio_number": 6,
+      "name": "Bangkok International",
+      "brand": "Bangkok Hospital",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-007",
+      "portfolio_number": 7,
+      "name": "Bangkok Huahin (BHN)",
+      "brand": "Bangkok Hospital",
+      "heart_service_status": "CONFIRMED_PUBLIC_HEART_SERVICE",
+      "evidence_ref": "research/bdms/heart_centers.json",
+      "next_action": "RECHECK_OFFICIAL_PAGE_AND_NORMALIZE_SERVICE_CATEGORIES",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-008",
+      "portfolio_number": 8,
+      "name": "Bangkok Sanamchan (BSN)",
+      "brand": "Bangkok Hospital",
+      "heart_service_status": "CONFIRMED_PUBLIC_HEART_SERVICE",
+      "evidence_ref": "research/bdms/heart_centers.json",
+      "next_action": "RECHECK_OFFICIAL_PAGE_AND_NORMALIZE_SERVICE_CATEGORIES",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-009",
+      "portfolio_number": 9,
+      "name": "Bangkok Phetchaburi (BPR)",
+      "brand": "Bangkok Hospital",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-010",
+      "portfolio_number": 10,
+      "name": "Bangkok Muangraj (BMR)",
+      "brand": "Bangkok Hospital",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-011",
+      "portfolio_number": 11,
+      "name": "Royal Phnom Penh (RPH)",
+      "brand": "Royal International",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-012",
+      "portfolio_number": 12,
+      "name": "Royal Angkor International (RAH)",
+      "brand": "Royal International",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-013",
+      "portfolio_number": 13,
+      "name": "Samitivej Sukhumvit (SVH)",
+      "brand": "Samitivej",
+      "heart_service_status": "CONFIRMED_PUBLIC_HEART_SERVICE",
+      "evidence_ref": "research/bdms/heart_centers.json",
+      "next_action": "RECHECK_OFFICIAL_PAGE_AND_NORMALIZE_SERVICE_CATEGORIES",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-014",
+      "portfolio_number": 14,
+      "name": "Japanese by Samitivej",
+      "brand": "Samitivej",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-015",
+      "portfolio_number": 15,
+      "name": "Samitivej Srinakarin (SNH)",
+      "brand": "Samitivej",
+      "heart_service_status": "CONFIRMED_PUBLIC_HEART_SERVICE",
+      "evidence_ref": "research/bdms/heart_centers.json",
+      "next_action": "RECHECK_OFFICIAL_PAGE_AND_NORMALIZE_SERVICE_CATEGORIES",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-016",
+      "portfolio_number": 16,
+      "name": "Samitivej Sriracha (SSH)",
+      "brand": "Samitivej",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-017",
+      "portfolio_number": 17,
+      "name": "Samitivej Thonburi (STH)",
+      "brand": "Samitivej",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-018",
+      "portfolio_number": 18,
+      "name": "Samitivej Chonburi (SCH)",
+      "brand": "Samitivej",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-019",
+      "portfolio_number": 19,
+      "name": "Samitivej Chinatown (SCT)",
+      "brand": "Samitivej",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-020",
+      "portfolio_number": 20,
+      "name": "BNH Hospital (BNH)",
+      "brand": "BNH",
+      "heart_service_status": "PARTIAL_CARDIAC_DIAGNOSTIC_EVIDENCE",
+      "evidence_ref": "research/bdms/heart_centers.json",
+      "next_action": "VERIFY_IF_DEDICATED_HEART_CENTER_EXISTS; DO_NOT_UPGRADE_FROM_DIAGNOSTIC_ONLY",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-021",
+      "portfolio_number": 21,
+      "name": "Bangkok Pattaya (BPH)",
+      "brand": "Bangkok Hospital",
+      "heart_service_status": "CONFIRMED_PUBLIC_HEART_SERVICE",
+      "evidence_ref": "research/bdms/heart_centers.json",
+      "next_action": "RECHECK_OFFICIAL_PAGE_AND_NORMALIZE_SERVICE_CATEGORIES",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-022",
+      "portfolio_number": 22,
+      "name": "Bangkok Rayong (BRH)",
+      "brand": "Bangkok Hospital",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-023",
+      "portfolio_number": 23,
+      "name": "Bangkok Rayong Cancer (BRC)",
+      "brand": "Bangkok Hospital",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-024",
+      "portfolio_number": 24,
+      "name": "Bangkok Maptaphut (BRM)",
+      "brand": "Bangkok Hospital",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-025",
+      "portfolio_number": 25,
+      "name": "Sri Rayong (SRH)",
+      "brand": "Local Hospital",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-026",
+      "portfolio_number": 26,
+      "name": "Bangkok Pluak Daeng (BRD)",
+      "brand": "Bangkok Hospital",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-027",
+      "portfolio_number": 27,
+      "name": "Bangkok Chanthaburi (BCH)",
+      "brand": "Bangkok Hospital",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-028",
+      "portfolio_number": 28,
+      "name": "Bangkok Trat (BTH)",
+      "brand": "Bangkok Hospital",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-029",
+      "portfolio_number": 29,
+      "name": "Koh Chang International",
+      "brand": "Bangkok Hospital",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-030",
+      "portfolio_number": 30,
+      "name": "Jomtien (JTH)",
+      "brand": "Local Hospital",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-031",
+      "portfolio_number": 31,
+      "name": "Bangkok Chiangmai (BCM)",
+      "brand": "Bangkok Hospital",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-032",
+      "portfolio_number": 32,
+      "name": "Bangkok Ratchasima (BKH)",
+      "brand": "Bangkok Hospital",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-033",
+      "portfolio_number": 33,
+      "name": "Bangkok Pakchong (BHP)",
+      "brand": "Bangkok Hospital",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-034",
+      "portfolio_number": 34,
+      "name": "Bangkok Udon (BUD)",
+      "brand": "Bangkok Hospital",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-035",
+      "portfolio_number": 35,
+      "name": "Bangkok Phitsanulok (BPL)",
+      "brand": "Bangkok Hospital",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-036",
+      "portfolio_number": 36,
+      "name": "Bangkok Khon Kaen (BKN)",
+      "brand": "Bangkok Hospital",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-037",
+      "portfolio_number": 37,
+      "name": "Bangkok Chiangrai (BCR)",
+      "brand": "Bangkok Hospital",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-038",
+      "portfolio_number": 38,
+      "name": "Bangkok Khao Yai (BHK)",
+      "brand": "Bangkok Hospital",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-039",
+      "portfolio_number": 39,
+      "name": "Phyathai 1 (PT1)",
+      "brand": "Phyathai",
+      "heart_service_status": "CONFIRMED_PUBLIC_HEART_SERVICE",
+      "evidence_ref": "research/bdms/heart_centers.json",
+      "next_action": "RECHECK_OFFICIAL_PAGE_AND_NORMALIZE_SERVICE_CATEGORIES",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-040",
+      "portfolio_number": 40,
+      "name": "Phyathai 2 (PT2)",
+      "brand": "Phyathai",
+      "heart_service_status": "CONFIRMED_PUBLIC_HEART_SERVICE",
+      "evidence_ref": "research/bdms/heart_centers.json",
+      "next_action": "RECHECK_OFFICIAL_PAGE_AND_NORMALIZE_SERVICE_CATEGORIES",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-041",
+      "portfolio_number": 41,
+      "name": "Phyathai 3 (PT3)",
+      "brand": "Phyathai",
+      "heart_service_status": "CONFIRMED_PUBLIC_HEART_SERVICE",
+      "evidence_ref": "research/bdms/heart_centers.json",
+      "next_action": "RECHECK_OFFICIAL_PAGE_AND_NORMALIZE_SERVICE_CATEGORIES",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-042",
+      "portfolio_number": 42,
+      "name": "Phyathai Sriracha (PTS)",
+      "brand": "Phyathai",
+      "heart_service_status": "CONFIRMED_PUBLIC_HEART_SERVICE",
+      "evidence_ref": "research/bdms/heart_centers.json",
+      "next_action": "RECHECK_OFFICIAL_PAGE_AND_NORMALIZE_SERVICE_CATEGORIES",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-043",
+      "portfolio_number": 43,
+      "name": "Phyathai Sriracha 2 (PTS2)",
+      "brand": "Phyathai",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-044",
+      "portfolio_number": 44,
+      "name": "Phyathai Bowin (PTW)",
+      "brand": "Phyathai",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-045",
+      "portfolio_number": 45,
+      "name": "Phyathai Nawamin (PTN)",
+      "brand": "Phyathai",
+      "heart_service_status": "CONFIRMED_PUBLIC_HEART_SERVICE",
+      "evidence_ref": "research/bdms/heart_centers.json",
+      "next_action": "RECHECK_OFFICIAL_PAGE_AND_NORMALIZE_SERVICE_CATEGORIES",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-046",
+      "portfolio_number": 46,
+      "name": "Phyathai Paholyothin (PTP)",
+      "brand": "Phyathai",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-047",
+      "portfolio_number": 47,
+      "name": "Paolo Samutprakarn (PLS)",
+      "brand": "Paolo",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-048",
+      "portfolio_number": 48,
+      "name": "Paolo Chokchai 4 (PLC)",
+      "brand": "Paolo",
+      "heart_service_status": "CONFIRMED_PUBLIC_HEART_SERVICE",
+      "evidence_ref": "research/bdms/heart_centers.json",
+      "next_action": "RECHECK_OFFICIAL_PAGE_AND_NORMALIZE_SERVICE_CATEGORIES",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-049",
+      "portfolio_number": 49,
+      "name": "Paolo Chokchai 4 Building 3 (PLC)",
+      "brand": "Paolo",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-050",
+      "portfolio_number": 50,
+      "name": "Paolo Chokchai 4 Building 5 (PLC)",
+      "brand": "Paolo",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-051",
+      "portfolio_number": 51,
+      "name": "Paolo Rangsit (PLR)",
+      "brand": "Paolo",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-052",
+      "portfolio_number": 52,
+      "name": "Paolo Kaset (PLK)",
+      "brand": "Paolo",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-053",
+      "portfolio_number": 53,
+      "name": "Paolo Phrapradaeng (PLD)",
+      "brand": "Paolo",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-054",
+      "portfolio_number": 54,
+      "name": "Bangkok Phuket (BPK)",
+      "brand": "Bangkok Hospital",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-055",
+      "portfolio_number": 55,
+      "name": "Bangkok Siriroj (BSI)",
+      "brand": "Bangkok Hospital",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-056",
+      "portfolio_number": 56,
+      "name": "Dibuk (DBK)",
+      "brand": "Local Hospital",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-057",
+      "portfolio_number": 57,
+      "name": "Bangkok Hat Yai (BHH)",
+      "brand": "Bangkok Hospital",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-058",
+      "portfolio_number": 58,
+      "name": "Bangkok Samui (BSH)",
+      "brand": "Bangkok Hospital",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-059",
+      "portfolio_number": 59,
+      "name": "Phangan International",
+      "brand": "Bangkok Hospital",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    },
+    {
+      "facility_id": "BDMS-PORT-060",
+      "portfolio_number": 60,
+      "name": "Bangkok Surat (BSR)",
+      "brand": "Bangkok Hospital",
+      "heart_service_status": "NOT_ASSESSED",
+      "evidence_ref": null,
+      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
+      "status_date": "2026-12-07"
+    }
+  ]
+}
