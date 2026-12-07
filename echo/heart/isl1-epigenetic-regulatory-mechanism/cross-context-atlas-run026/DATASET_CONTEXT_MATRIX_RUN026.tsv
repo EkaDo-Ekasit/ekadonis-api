@@ -1,0 +1,9 @@
+accession	assay	cell_context	genome_build	replicates_or_design	role_in_atlas	integration_rule	status
+GSE126400	ISL1 ChIP-seq	Day5 mouse cardiac progenitor (CPC)	mm9	2 IP replicates + 1 input	Primary ISL1 peak source	Compare only with Day5 CPC/mm9 ATAC and RNA; source TXT coordinate convention must be verified	PRIMARY_CHIP
+GSE81815	ATAC-seq	Day5 mouse CPC	mm9	2 CPC ATAC replicates; published merged control peaks	Matched accessibility comparator	Overlap only after GSE126400 coordinates validate; baseline ATAC overlap is not causal	CONTEXT_MATCHED_ATAC
+GSE126401	RNA-seq	Day5 mouse CPC	mm9	2 control + 2 Isl1-KO; DESeq2 differential table	Matched expression response	Nearest-TSS symbol join is candidate association only; no enhancer-to-gene claim	CONTEXT_MATCHED_RNA
+GSE79699	ISL1 ChIP-seq	Day7 mESC-derived cardiac embryoid body	mm9	2 biological replicates merged in published processing	Independent in-vitro context	Keep separate from Day5 CPC and embryo; compare only at context-aware summary level	SEPARATE_CHIP_CONTEXT
+GSE126398	ISL1 ChIP-seq	E8.25-E9.0 anterior embryo	mm9	1 IP + 1 input	Exploratory embryonic occupancy	No replicate reproducibility claim; keep separate from Day5 CPC	EXPLORATORY_CHIP
+GSE110436	ATAC-seq	E8.75 embryo: WT, Isl1-KO, Brg1-KO	mm9	n=3 per group	Embryonic accessibility comparison	Do not join to Day5 CPC peaks as if matched specimens	EMBRYO_COMPARISON_ONLY
+GSE126406	RNA-seq	E8.75 embryo: WT vs Isl1-KO	mm9	n=4 per group	Embryonic expression comparison	Do not join to Day5 CPC peaks as if matched specimens	EMBRYO_COMPARISON_ONLY
+GSE80383	SuperSeries	parent study	multiple subseries	multiple assays	Source-family registry	Resolve each subseries and assay context before integration	PARENT_ACCESSION
