@@ -1,3 +1,9 @@
+## RUN033 live status — 2026-12-08
+
+- Run #1 (`47948043764`): runner disk check and environment setup passed; `chip_rep1` is in the raw-read/checksum/alignment/peak-processing step; the other three replicate jobs are queued. No artifact is available yet.
+- Run #8 (`47948336448`): pending with no jobs/artifacts visible yet. The workflow uses a shared concurrency group with `cancel-in-progress: false`, so it is queued behind the active RUN033 execution rather than being treated as a successful run.
+- Do not report FASTQ checksum, BAM, peak BED, consensus counts, or coordinate comparison as passed until the corresponding uploaded artifact has been downloaded and inspected.
+
 <!-- ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.532821+07:00; TIMEZONE=Asia/Bangkok -->
 # NEBULA N-001 — GitHub Heart
 
