@@ -24,3 +24,12 @@ Downloads published ISL1 and JMJD3 BED files; validates mm9 BED 0-based half-ope
 - Nearest TSS is annotation, not proof of enhancer-to-gene regulation.
 - Original RUN016–RUN027 history remains intact. Append-only; never write to main.
 
+
+
+## RUN028 executed result (2026-12-08)
+- GitHub Actions run `47940222089` completed successfully on `n001-bridge-live`; artifact `16114675135`, 334,514 bytes, SHA-256 `8785763d1a5ba97cc44e77231a4c95112d127f566e67ec4aef0c677f4ab2bccd`.
+- Imported 2,499 ISL1 BED intervals (GSM2101276) and 12,135 JMJD3 BED intervals (GSM2101277); all 14,634 intervals passed mm9 chromosome-bound checks using BED 0-based half-open coordinates.
+- 24 ISL1/JMJD3 interval intersections were calculated. This is interval overlap, not proof of co-occupancy at every enhancer or functional regulation.
+- Nearest-TSS annotation did not assign MYOCD or MEF2C as nearest genes in this output. Their published enhancer-level ChIP-qPCR evidence is separately preserved in `PUBLISHED_TARGET_EVIDENCE_RUN028.tsv`; do not force a nearest-TSS link.
+- GSE79700 RNA runs SRR3309944–SRR3309947 are registered but not quantified; GSM/SRR group mapping is still HOLD. No peak-to-RNA differential-expression join was made.
+- ATAC is not available in the Wang GSE79699/GSE79700 study. Day-5 CPC GSE81815 ATAC remains excluded. Genome-wide H3K27me3 ChIP-seq is also unavailable; the paper supplies locus-specific ChIP-qPCR evidence.
