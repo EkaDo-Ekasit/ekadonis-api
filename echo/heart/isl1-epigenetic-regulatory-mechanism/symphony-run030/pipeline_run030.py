@@ -94,7 +94,7 @@ def main():
                              "status": "DOWNLOAD_HOLD", "error": str(exc)})
 
     chroms = {}
-    if "mm9_chrom_sizes" in [x[0] for x in SOURCES.values()]:
+    if (RAW / "mm9_chrom_sizes.txt").exists():
         chrom_path = RAW / "mm9_chrom_sizes.txt"
         if chrom_path.exists():
             for line in read_text(chrom_path).splitlines():
