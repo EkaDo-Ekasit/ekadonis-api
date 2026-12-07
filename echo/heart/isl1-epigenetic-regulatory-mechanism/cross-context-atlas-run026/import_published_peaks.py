@@ -9,9 +9,9 @@ OUT=Path("results/isl1_run026"); OUT.mkdir(parents=True,exist_ok=True); RAW=Path
 STATUS=[]; AUDIT=[]; PEAKS=[]; ATAC=[]; RNA=[]
 UA="NEBULA-ISL1-RUN026/1.1 (public GEO research)"
 SOURCES=[
- {"id":"GSE126400","context":"Day5_mouse_CPC","build":"mm9","kind":"CHIP","file":"GSE126400_Day5_CPC_Isl1_peaks.txt.gz","url":"https://ftp.ncbi.nlm.nih.gov/geo/series/GSE126nnn/GSE126400/suppl/GSE126400_Day5_CPC_Isl1_peaks.txt.gz","format":"table","convention":"UNKNOWN"},
- {"id":"GSE79699","context":"Day7_mESC_cardiac_EB","build":"mm9","kind":"CHIP","file":"GSM2101276_isl-7d_peaks.tss.bed.gz","url":"https://ftp.ncbi.nlm.nih.gov/geo/series/GSE79nnn/GSE79699/suppl/GSM2101276_isl-7d_peaks.tss.bed.gz","format":"bed","convention":"BED_0_BASED_HALF_OPEN"},
- {"id":"GSE79699","context":"Day7_mESC_cardiac_EB","build":"mm9","kind":"CHIP","file":"GSM2101276_isl1-7d_peaks.xls.gz","url":"https://ftp.ncbi.nlm.nih.gov/geo/series/GSE79nnn/GSE79699/suppl/GSM2101276_isl1-7d_peaks.xls.gz","format":"macs_xls","convention":"MACS_XLS_1_BASED_INCLUSIVE"},
+ {"id":"GSE126400","context":"Day5_mouse_CPC","build":"mm9","kind":"CHIP","file":"GSE126400_Day5_CPC_Isl1_peaks.txt.gz","url":"https://ftp.ncbi.nlm.nih.gov/geo/series/GSE126nnn/GSE126400/suppl/GSE126400_Day5_CPC_Isl1_peaks.txt.gz","format":"homer_annot","convention":"PENDING_TSS_DISTANCE_CROSSCHECK"},
+ {"id":"GSE79699","context":"Day7_mESC_cardiac_EB","build":"mm9","kind":"CHIP","file":"GSM2101276_isl-7d_peaks.tss.bed.gz","url":"https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2101nnn/GSM2101276/suppl/GSM2101276_isl-7d_peaks.tss.bed.gz","format":"bed","convention":"BED_0_BASED_HALF_OPEN"},
+ {"id":"GSE79699","context":"Day7_mESC_cardiac_EB","build":"mm9","kind":"CHIP","file":"GSM2101276_isl1-7d_peaks.xls.gz","url":"https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2101nnn/GSM2101276/suppl/GSM2101276_isl1-7d_peaks.xls.gz","format":"macs_xls","convention":"MACS_XLS_1_BASED_INCLUSIVE"},
 ]
 def fetch(url,name):
  p=RAW/name
@@ -106,7 +106,7 @@ def parse_table(txt,source):
    if scorei is not None and len(a)>scorei:
     try:score=float(a[scorei])
     except ValueError:pass
-   rows.append({"dataset":source["id"],"context":source["context"],"build":source["build"],"kind":source["kind"],"chrom":a[ci],"start":st,"end":en,"summit":summit,"summit_method":method,"score":score,"coordinate_convention":source["convention"],"origin":"PUBLISHED_PROCESSED"})
+   rows.append({"dataset":source["id"],"context":source["context"],"build":source["build"],"kind":source["kind"],"chrom":a[ci],"start":st,"end":en,"summit":summit,"summit_method":method,"score":score,"coordinate_convention":source["convention"],"reported_tss_distance":(int(float(a[dti])) if dti is not None and len(a)>dti and re.match(r"^-?\\d+$",a[dti]) else None),"refseq":(a[rfi] if rfi is not None and len(a)>rfi else ""),"gene_symbol":(a[syi] if syi is not None and len(a)>syi else ""),"raw_start":rawst,"raw_end":rawen,"origin":"PUBLISHED_PROCESSED"})
   except (ValueError,IndexError):continue
  return rows,{"schema":"tabular","header":fields,"coordinate_columns":{"chrom":fields[ci],"start":fields[si],"end":fields[ei]},"rows_parsed":len(rows)}
 def parse_rna(txt):
@@ -145,11 +145,11 @@ def download_atac_tar():
    candidates=[n for n in names if "Day5_CPC" in n and "peak" in n.lower() and n.lower().endswith((".bed",".txt"))]
   if candidates:
    member=candidates[0]; f=tf.extractfile(member)
-   if f: bed=f.read().decode("utf-8",errors="replace")
+   if f:\n    raw=f.read(); bed=(gzip.decompress(raw).decode("utf-8",errors="replace") if member.lower().endswith(".gz") else raw.decode("utf-8",errors="replace"))
   rna_candidates=[n for n in names if "Day5_CPC_Isl1_quanty_transcripts_diff_expr.txt" in n]
   if rna_candidates:
    rf=tf.extractfile(rna_candidates[0])
-   if rf: rna_text=rf.read().decode("utf-8",errors="replace")
+   if rf:\n    rawr=rf.read(); rna_text=(gzip.decompress(rawr).decode("utf-8",errors="replace") if rna_candidates[0].lower().endswith(".gz") else rawr.decode("utf-8",errors="replace"))
  if bed is None: raise ValueError("Day5 CPC ATAC peak BED member not found in GSE80383_RAW.tar")
  out=RAW/"GSE81815_Day5_CPC_ATAC_peaks.bed";out.write_text(bed)
  src={"id":"GSE81815","context":"Day5_mouse_CPC","build":"mm9","kind":"ATAC","format":"bed"}
@@ -192,6 +192,29 @@ try:
  CHRS={a[0]:int(a[1]) for a in (x.split() for x in cp.read_text().splitlines()) if len(a)>=2}
 except Exception as e:
  CHRS={}; AUDIT.append({"dataset":"UCSC_mm9_chrom_sizes","status":"HOLD","error":str(e)})
+# Infer GSE126400 coordinate convention empirically from its RefSeq and distance_to_TSS annotations.
+REFSEQ={re.sub(r"\\.\\d+$","",g["refseq"]):g for g in GENES}
+gse=[p for p in PEAKS if p["dataset"]=="GSE126400" and p.get("reported_tss_distance") is not None and p.get("refseq")]
+counts={"BED_0_BASED_HALF_OPEN":0,"HOMER_1_BASED_INCLUSIVE":0}; tested=0
+for p in gse:
+ g=REFSEQ.get(re.sub(r"\\.\\d+$","",p["refseq"]))
+ if not g: continue
+ tested+=1; d=p["reported_tss_distance"]
+ mids={"BED_0_BASED_HALF_OPEN":(p["raw_start"]+p["raw_end"])/2,"HOMER_1_BASED_INCLUSIVE":(p["raw_start"]-1+p["raw_end"])/2}
+ for conv,mid in mids.items():
+  signed=(mid-g["tss"])*(1 if g["strand"]=="+" else -1)
+  if abs(round(signed)-d)<=1: counts[conv]+=1
+rates={k:(v/tested if tested else 0) for k,v in counts.items()}
+best=max(rates,key=rates.get)
+chosen=best if tested>=500 and rates[best]>=0.80 and rates[best]-min(rates.values())>=0.05 else None
+if chosen:
+ for p in PEAKS:
+  if p["dataset"]=="GSE126400":
+   if chosen=="HOMER_1_BASED_INCLUSIVE": p["start"]=p["raw_start"]-1; p["end"]=p["raw_end"]
+   else: p["start"]=p["raw_start"]; p["end"]=p["raw_end"]
+   p["coordinate_convention"]=chosen
+   p["summit"]=(p["start"]+p["end"])//2; p["summit_method"]="MIDPOINT_PROXY"
+AUDIT.append({"dataset":"GSE126400_coordinate_convention_crosscheck","tested_refseq_rows":tested,"matches":counts,"rates":rates,"selected_convention":chosen or "HOLD"})
 # Validate intervals, annotate ATAC overlap only within identical Day5 CPC/mm9 context.
 for p in PEAKS:
  size=CHRS.get(p["chrom"])
@@ -209,7 +232,7 @@ try:
   if len(a)<13 or not chrom_ok(a[2]): continue
   try:
    txs,txe=int(a[4]),int(a[5]); strand=a[3]; tss=txs if strand=="+" else txe-1
-   GENES.append({"chrom":a[2],"tss":tss,"symbol":a[12],"strand":strand})
+   GENES.append({"chrom":a[2],"tss":tss,"symbol":a[12],"strand":strand,"refseq":a[1]})
   except (ValueError,IndexError): continue
  AUDIT.append({"dataset":"UCSC_mm9_refGene","status":"IMPORTED","sha256":gsha,"bytes":gsize,"transcripts":len(GENES),"url":"https://hgdownload.soe.ucsc.edu/goldenPath/mm9/database/refGene.txt.gz"})
 except Exception as e:
