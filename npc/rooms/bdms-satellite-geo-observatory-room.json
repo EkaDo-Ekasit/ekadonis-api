@@ -1,0 +1,66 @@
+{
+  "project": "NEBULA_N-001",
+  "root": "1co-TGPSC-Hold",
+  "module": "BDMS-NPC-SATELLITE-GEO-OBSERVATORY",
+  "parent_modules": [
+    "BDMS_HEART_NETWORK_OBSERVATORY",
+    "N001-BDMS-PHEROMONE-FLOW"
+  ],
+  "version_policy": "NO_VERSION",
+  "change_rule": "ADD_MORE_NEVER_ERASE",
+  "rooms": [
+    {
+      "id": "BDMS-GEO-SOURCE-CATALOG",
+      "path": "research/bdms/satellite_sources.json",
+      "purpose": "Register public satellite/geospatial providers, product terms and connector state",
+      "state": "GITHUB_OBSERVED",
+      "write_policy": "append_only"
+    },
+    {
+      "id": "BDMS-GEO-OBSERVATION-LEDGER",
+      "path": "research/bdms/satellite_geo_observations.schema.json",
+      "purpose": "Validate source metadata and coarse environmental/geospatial observations",
+      "state": "SCHEMA_DEFINED",
+      "write_policy": "schema_controlled"
+    },
+    {
+      "id": "BDMS-CLINIC-DEMAND-LEDGER",
+      "path": "research/bdms/clinic_demand_aggregate.schema.json",
+      "purpose": "Validate explicitly approved, de-identified aggregate facility/service demand events",
+      "state": "SCHEMA_DEFINED",
+      "write_policy": "permission_gated_append_only"
+    },
+    {
+      "id": "BDMS-GEO-ANALYTICS",
+      "purpose": "Join approved area-level context to facility-level aggregate service indicators; report coverage and uncertainty",
+      "state": "NOT_YET_POPULATED",
+      "write_policy": "validated_sources_only"
+    },
+    {
+      "id": "BDMS-GEO-HOLD",
+      "purpose": "Quarantine unclear license, missing provenance, small cells, personal data or unsupported inference",
+      "state": "ACTIVE_LABEL_ONLY",
+      "write_policy": "no_inference"
+    }
+  ],
+  "boundaries": {
+    "patient_level_data": "EXCLUDED",
+    "named_physician_tracking": "EXCLUDED",
+    "individual_visit_tracking": "EXCLUDED",
+    "satellite_as_patient_count_proxy": "EXCLUDED",
+    "live_bdms_clinic_data": "NOT_CONNECTED",
+    "gistda_connector": "NOT_CONNECTED",
+    "nasa_connector": "NOT_CONNECTED",
+    "geospatial_pipeline": "NOT_IMPLEMENTED",
+    "offline_online_runtime": "NOT_IMPLEMENTED",
+    "current_mode": "RESEARCH_AND_SCHEMA_ONLY"
+  },
+  "governing_flow": [
+    "SOURCE",
+    "PERMISSION",
+    "KNOWLEDGE",
+    "EXCHANGE",
+    "INTEGRITY",
+    "HOLD"
+  ]
+}
