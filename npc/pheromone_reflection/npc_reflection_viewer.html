@@ -29,7 +29,7 @@ or proof of live agent communication.</p>
 "use strict";
 const required=["ROOT","PROJECT","MODULE","MODE","VERSION_POLICY","SIGNAL_SCOPE",
 "EVIDENCE_STATUS","PERMISSION_STATUS","ACTION_MODE","SOURCE_REF","PAYLOAD"];
-const allowed=new Set([...required,"TIMESTAMP","PARENT","STATUS","NOTES"]);
+const allowed=new Set([...required,"TIMESTAMP","PARENT","STATUS","NOTES","RESEARCH_REF","COMMUNICATION_MODEL","INTEROPERABILITY","END"]);
 document.getElementById("check").addEventListener("click",()=>{
   const raw=document.getElementById("capsule").value;
   const values={},errors=[];
