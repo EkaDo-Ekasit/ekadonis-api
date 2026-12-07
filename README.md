@@ -56,3 +56,12 @@ It is the project's architectural "heart"; it is not by itself an always-on runt
 - Legacy root `index.js` has a Python/Node runtime mismatch with `package.json` and is under HOLD pending isolated review. Do not run `npm start` until reviewed.
 
 See the governance charter for the complete action matrix and current observed state.
+
+## BDMS Observatory data packs
+
+- [60-entry BDMS 3Q26 portfolio roster](research/bdms/bdms_network_facilities_3q2026.json) — issuer-listed numbered portfolio entries, ownership, structured beds and source reconciliation.
+- [60-facility heart-service coverage worklist](research/bdms/heart_center_coverage_60.json) — facility-level verification queue; NOT_ASSESSED does not mean no service.
+- [Facility geospatial enrichment queue](research/bdms/facility_geospatial_queue.json) — coordinate verification queue; no coordinates fabricated.
+- [Clinic demand synthetic fixture](research/bdms/clinic_demand_synthetic_fixture.jsonl) — test data only, not actual patient or clinic volumes.
+- [Satellite layer catalogue](research/bdms/satellite_layer_catalog.json) — documented GISTDA disaster data and NASA EOSDIS/HLS entry points.
+- [BDMS network data audit](research/bdms/BDMS_NETWORK_DATA_AUDIT_2026-12-07.md) — internal/external evidence, unresolved count discrepancies and missing-data ledger.
