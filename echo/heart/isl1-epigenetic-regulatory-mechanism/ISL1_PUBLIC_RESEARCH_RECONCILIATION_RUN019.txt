@@ -1,0 +1,58 @@
+ISL1 PIONEER FACTOR / PUBLIC RESEARCH RECONCILIATION / RUN019
+TIME_CELL_EVENT=G01-TC-019
+TIME_CELL_SEQUENCE=RUN019
+CELL_ID=ARAYA-TC-000019
+PARENT_CELL=ARAYA-TC-000018
+PARENT_RECORD=ISL1_EPIGENETIC_REGULATORY_MECHANISM_RUN018
+DATE=2026-12-08
+SPEC_VERSION=NO_VERSION
+MODE=PUBLIC_RESEARCH_REVIEW; DATA_SYMPHONY; SIMULATION_ONLY; MANUAL_REVIEW
+STATUS=SOURCE_RECONCILED; EVIDENCE_MAPPED; APPEND_ONLY
+SOURCE_POLICY=USER_PROVIDED!=VERIFIED; UNKNOWN_SOURCE=HOLD
+GOVERNANCE=ADD_MORE_NEVER_ERASE; VERIFY_BEFORE_INTEGRATION
+
+MAIN_RESULT:
+Evidence supports Isl1 as a pioneer-like TF in tested cardiac progenitor contexts:
+(1) recombinant Isl1 specifically binds a selected Ttn promoter probe assembled into nucleosomes in vitro;
+(2) Isl1 ChIP-seq overlaps CPC ATAC-seq;
+(3) Isl1 or Brg1 loss reduces accessibility at Isl1-bound loci in tested models;
+(4) early Isl1 occupancy precedes later high expression of selected cardiomyocyte structural genes.
+
+2019 QUANTITATIVE OBSERVATIONS:
+42% overlap between Isl1 ChIP-seq and ATAC-seq peaks in CPCs.
+76% of Isl1 binding sites at promoter-proximal regions (TSS +/- 10 kb) showed open chromatin.
+E8.75 Isl1 or Brg1 loss reduced accessibility at Isl1-ATAC peaks; ATAC-only sites were not similarly affected.
+These are study-specific statistics, not universal estimates.
+
+COMPLEMENTARY EPIGENETIC PATHWAY:
+ISL1 interacts with JMJD3/KDM6B; promotes H3K27me3 removal at selected enhancers including Myocd and Mef2c; supports CPC differentiation. This histone-mark pathway is distinct from direct nucleosome binding.
+
+LINEAGE CONTEXT:
+Human iPSC CP study (2023): nearly two-thirds of ISL1-bound loci co-occupied by NKX2.5 and/or GATA4; NKX2.5 loss redistributes ISL1; NKX2.5 expression in MNPs shifts ISL1 toward CP-specific loci. Supports combinatorial cardiac targeting, not direct human pioneer assay.
+
+BAF/SWI-SNF:
+BRG1/SMARCA4 is ATPase remodeler. BAF60C contributes to cardiac SWI/SNF programmes. Do NOT claim BAF60C is obligatory physical bridge for Isl1-BRG1: depletion did not abolish reported co-IP association.
+
+DATA:
+GSE126398 embryo Isl1 ChIP-seq
+GSE126400 CPC Isl1 ChIP-seq
+GSE81815 CPC ATAC-seq
+GSE110436 E8.75 embryo ATAC-seq
+GSE126401 Isl1 RNA-seq
+GSE126403 E10.5 hypomorphic RNA-seq
+GSE126406 E8.75 RNA-seq
+GSE80382 Baf60c RNA-seq
+GSE80383 SuperSeries (do not count as independent experiment in addition to subseries)
+
+HOLD:
+Universal Isl1 pioneer activity; Isl1 alone opens every closed enhancer; permanent epigenetic memory at all loci; clinical efficacy; BAF60C obligatory bridge.
+
+REFERENCES:
+Cordero et al 2019 DOI 10.1038/s41422-019-0168-1
+Wang et al 2016 DOI 10.1093/nar/gkw301
+Stem Cell Reports 2023 DOI 10.1016/j.stemcr.2023.09.014
+Lickert et al 2004 DOI 10.1038/nature03071
+2013 Baf60c-dependent commitment PMID 24186978
+Mini-review PMC9445115
+
+NO RAW DATA REANALYSIS; NO WET LAB; NO CLINICAL VALIDATION; NO WORKFLOW EXECUTION.
