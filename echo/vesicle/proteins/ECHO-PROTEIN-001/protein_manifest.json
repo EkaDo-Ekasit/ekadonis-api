@@ -1,0 +1,10 @@
+{
+  "protein_id":"ECHO-PROTEIN-001",
+  "status":"PLACEHOLDER_HOLD",
+  "components":[],
+  "source_payload_refs":[],
+  "lineage":[],
+  "permission_scope":"NONE",
+  "integrity":"NOT_COMPUTED",
+  "external_export":"NOT_AUTHORIZED"
+}

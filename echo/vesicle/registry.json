@@ -1,0 +1,13 @@
+{
+  "system_id":"NEBULA_N001_ECHO_VESICLE",
+  "capsule_id":"NPC-ECHO-VESICLE-PORTABLE-2026-12-08",
+  "status":"SIMULATION_ONLY",
+  "source_status":"USER_PROVIDED_DESIGN",
+  "preservation_rule":"ADD_MORE_NEVER_ERASE",
+  "amino_acid_room_codes":["ALA","ARG","ASN","ASP","CYS","GLN","GLU","GLY","HIS","ILE","LEU","LYS","MET","PHE","PRO","SER","THR","TRP","TYR","VAL"],
+  "layers":["VESICLE","AMINO_ACID_ROOM","PEPTIDE","POLYPEPTIDE","PROTEIN"],
+  "external_sync":"NOT_CONNECTED",
+  "execution":"DISABLED_UNLESS_SEPARATELY_AUTHORIZED",
+  "integrity":"VERIFY_BEFORE_INTEGRATION",
+  "unknown_source":"HOLD"
+}
