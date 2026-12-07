@@ -52,3 +52,5 @@ Current state: source catalogues are identified, but GISTDA/NASA connectors and 
 
 ### Source reconciliation hold
 BDMS's July 2026 investor page and 18 Nov 2026 analyst appendix both report a 60-hospital network, but their brand totals do not exactly align with a simple classification of the numbered appendix rows. Preserve both source statements and HOLD the reconciliation; do not force the totals to match.
+
+- `satellite_layer_catalog.json` — documented GISTDA flood/fire/drought and NASA HLS/STAC layer entry points; connectors remain disconnected pending access review.
