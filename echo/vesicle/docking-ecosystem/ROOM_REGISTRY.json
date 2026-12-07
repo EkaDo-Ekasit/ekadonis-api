@@ -1,0 +1,139 @@
+{
+  "system": "NEBULA_N-001",
+  "component": "ECHO_DOCKING_ECOSYSTEM",
+  "status": "SIMULATION_ONLY",
+  "created_date": "2026-12-08",
+  "branch": "n001-bridge-live",
+  "rooms": [
+    {
+      "order": 1,
+      "id": "01-intake",
+      "name": "INPUT INTAKE",
+      "description": "รับ receptor/ligand และข้อมูลอ้างอิง โดยไม่เปลี่ยนต้นฉบับ",
+      "path": "echo/vesicle/docking-ecosystem/rooms/01-intake",
+      "formats": [
+        "md",
+        "py",
+        "txt",
+        "html",
+        "tzm"
+      ],
+      "execution": "NOT_RUN"
+    },
+    {
+      "order": 2,
+      "id": "02-structure-validation",
+      "name": "STRUCTURE VALIDATION",
+      "description": "ตรวจชนิดไฟล์ ความครบถ้วน chain/residue/atom และ provenance",
+      "path": "echo/vesicle/docking-ecosystem/rooms/02-structure-validation",
+      "formats": [
+        "md",
+        "py",
+        "txt",
+        "html",
+        "tzm"
+      ],
+      "execution": "NOT_RUN"
+    },
+    {
+      "order": 3,
+      "id": "03-receptor-preparation",
+      "name": "RECEPTOR PREPARATION",
+      "description": "เตรียม receptor สำหรับ docking พร้อมบันทึกพารามิเตอร์",
+      "path": "echo/vesicle/docking-ecosystem/rooms/03-receptor-preparation",
+      "formats": [
+        "md",
+        "py",
+        "txt",
+        "html",
+        "tzm"
+      ],
+      "execution": "NOT_RUN"
+    },
+    {
+      "order": 4,
+      "id": "04-ligand-preparation",
+      "name": "LIGAND PREPARATION",
+      "description": "เตรียม ligand รวม protonation/charges/rotatable bonds ตาม protocol",
+      "path": "echo/vesicle/docking-ecosystem/rooms/04-ligand-preparation",
+      "formats": [
+        "md",
+        "py",
+        "txt",
+        "html",
+        "tzm"
+      ],
+      "execution": "NOT_RUN"
+    },
+    {
+      "order": 5,
+      "id": "05-docking-execution",
+      "name": "DOCKING EXECUTION",
+      "description": "เรียก AutoDock Vina แบบ explicit run เท่านั้น ไม่ทำงานอัตโนมัติ",
+      "path": "echo/vesicle/docking-ecosystem/rooms/05-docking-execution",
+      "formats": [
+        "md",
+        "py",
+        "txt",
+        "html",
+        "tzm"
+      ],
+      "execution": "NOT_RUN"
+    },
+    {
+      "order": 6,
+      "id": "06-pose-analysis",
+      "name": "POSE ANALYSIS",
+      "description": "ตรวจ poses, affinity scores, interactions และข้อจำกัด",
+      "path": "echo/vesicle/docking-ecosystem/rooms/06-pose-analysis",
+      "formats": [
+        "md",
+        "py",
+        "txt",
+        "html",
+        "tzm"
+      ],
+      "execution": "NOT_RUN"
+    },
+    {
+      "order": 7,
+      "id": "07-echo-provenance",
+      "name": "ECHO PROVENANCE",
+      "description": "เชื่อม input/output ด้วย timestamp, SHA-256 และ event lineage",
+      "path": "echo/vesicle/docking-ecosystem/rooms/07-echo-provenance",
+      "formats": [
+        "md",
+        "py",
+        "txt",
+        "html",
+        "tzm"
+      ],
+      "execution": "NOT_RUN"
+    },
+    {
+      "order": 8,
+      "id": "08-archive-hold",
+      "name": "ARCHIVE AND HOLD",
+      "description": "เก็บผลการทดลองและแยกรายการที่ยังไม่ผ่านการตรวจสอบ",
+      "path": "echo/vesicle/docking-ecosystem/rooms/08-archive-hold",
+      "formats": [
+        "md",
+        "py",
+        "txt",
+        "html",
+        "tzm"
+      ],
+      "execution": "NOT_RUN"
+    }
+  ],
+  "invariants": [
+    "ADD MORE, NEVER ERASE",
+    "VERIFY BEFORE INTEGRATION",
+    "USER_PROVIDED != VERIFIED",
+    "UNKNOWN_SOURCE = HOLD",
+    "No execution claim without run evidence",
+    "Preserve original inputs and lineage"
+  ],
+  "docking_engine": "AutoDock Vina (explicit local invocation required)",
+  "external_sync": "NOT_CONNECTED"
+}
