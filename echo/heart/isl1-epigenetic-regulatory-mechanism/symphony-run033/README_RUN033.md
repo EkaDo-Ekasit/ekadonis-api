@@ -37,7 +37,7 @@ The workflow records tool versions, source URLs, input MD5/bytes, reference/blac
 
 ## Important reproducibility boundary
 
-The published article's method describes Bowtie2, Picard 1.136, MACS14 and Bedtools v2.15. RUN033 pins Picard 1.136 and MACS14 1.4.3 (the available Bioconda MACS 1.x release), while Bowtie2, samtools and bedtools are version-pinned modern builds rather than the exact 2019 runtime. Any version or implementation difference is reported, not hidden. Exact numerical reproduction is not guaranteed.
+The published article's method describes Bowtie2, Picard 1.136, MACS14 and Bedtools v2.15. RUN033 pins Picard 1.136 and MACS14 1.4.2 (the pinned MACS 1.x release), while Bowtie2, samtools and bedtools are version-pinned modern builds rather than the exact 2019 runtime. Any version or implementation difference is reported, not hidden. Exact numerical reproduction is not guaranteed.
 
 The article's GEO record also identifies a Day-5 CPC ChIP input sample GSM3597783. The paper's published processing description does not explicitly show a MACS control argument; RUN033 follows the published stated command parameters and records this unresolved detail.
 
