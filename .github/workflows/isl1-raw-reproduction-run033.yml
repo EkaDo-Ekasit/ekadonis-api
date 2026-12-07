@@ -1,0 +1,105 @@
+name: ISL1 Gao 2019 raw-read reproducibility RUN033
+
+on:
+  push:
+    branches: [n001-bridge-live]
+    paths:
+      - 'echo/heart/isl1-epigenetic-regulatory-mechanism/symphony-run033/**'
+      - '.github/workflows/isl1-raw-reproduction-run033.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: isl1-run033-raw-reproduction
+  cancel-in-progress: false
+
+jobs:
+  replicate:
+    name: Process ${{ matrix.sample }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        sample: [chip_rep1, chip_rep2, atac_rep1, atac_rep2]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: n001-bridge-live
+
+      - name: Reclaim runner disk for raw reads and mm9 alignment
+        run: |
+          sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc /usr/local/share/powershell || true
+          df -h /
+          available=$(df --output=avail -B1 / | tail -1)
+          if [ "$available" -lt 12000000000 ]; then
+            echo "Insufficient free disk (<12 GB); refusing partial processing."
+            exit 1
+          fi
+
+      - uses: mamba-org/setup-micromamba@v2
+        with:
+          environment-file: echo/heart/isl1-epigenetic-regulatory-mechanism/symphony-run033/environment.yml
+          environment-name: isl1-run033
+          cache-environment: true
+          init-shell: bash
+
+      - name: Record runner and software environment
+        shell: bash -el {0}
+        run: |
+          echo "SAMPLE=${{ matrix.sample }}" >> "$GITHUB_ENV"
+          bowtie2 --version
+          samtools --version
+          bedtools --version
+          macs14 --version || true
+          java -version
+
+      - name: Download raw FASTQ, verify ENA MD5 and bytes, align to mm9, remove duplicates and call peaks
+        shell: bash -el {0}
+        run: /usr/bin/python3 echo/heart/isl1-epigenetic-regulatory-mechanism/symphony-run033/run_replicate.py
+
+      - name: Upload verified replicate alignment and peak evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: run033-replicate-${{ matrix.sample }}
+          path: results/${{ matrix.sample }}/
+          if-no-files-found: error
+          retention-days: 90
+
+  aggregate:
+    name: Replicate consensus and coordinate comparison
+    needs: replicate
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: n001-bridge-live
+
+      - uses: mamba-org/setup-micromamba@v2
+        with:
+          environment-file: echo/heart/isl1-epigenetic-regulatory-mechanism/symphony-run033/environment.yml
+          environment-name: isl1-run033
+          cache-environment: true
+          init-shell: bash
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: run033-replicate-*
+          path: results
+          merge-multiple: true
+
+      - name: Build high-confidence replicate intervals and cross-assay overlap
+        shell: bash -el {0}
+        run: /usr/bin/python3 echo/heart/isl1-epigenetic-regulatory-mechanism/symphony-run033/aggregate_run033.py
+
+      - name: Upload RUN033 aggregate coordinates and audit
+        uses: actions/upload-artifact@v4
+        with:
+          name: isl1-gao2019-raw-reproduction-run033
+          path: results/RUN033_AGGREGATE/
+          if-no-files-found: error
+          retention-days: 90
