@@ -1,0 +1,99 @@
+{
+  "project": "NEBULA_N-001",
+  "module": "BDMS-NPC-SATELLITE-GEO-OBSERVATORY",
+  "version_policy": "NO_VERSION",
+  "change_rule": "ADD_MORE_NEVER_ERASE",
+  "sources": [
+    {
+      "id": "GISTDA-DATACUBE",
+      "provider": "GISTDA",
+      "type": "GEOSPATIAL_CATALOG",
+      "url": "https://datacube.gistda.or.th/",
+      "status": "SOURCE_VERIFIED_ENTRY_POINT",
+      "product_terms": "REVIEW_PER_PRODUCT"
+    },
+    {
+      "id": "GISTDA-NSDC",
+      "provider": "GISTDA",
+      "type": "NATIONAL_SPACE_DATA_PLATFORM",
+      "url": "https://nsdc.gistda.or.th/",
+      "status": "SOURCE_VERIFIED_ENTRY_POINT",
+      "product_terms": "REVIEW_PER_PRODUCT"
+    },
+    {
+      "id": "GISTDA-OPENDATA",
+      "provider": "GISTDA",
+      "type": "OPEN_DATA_CATALOG",
+      "url": "https://opendata.gistda.or.th/en/",
+      "status": "SOURCE_VERIFIED_ENTRY_POINT",
+      "product_terms": "REVIEW_PER_DATASET"
+    },
+    {
+      "id": "GISTDA-PORTAL",
+      "provider": "GISTDA",
+      "type": "GEOSPATIAL_SERVICES",
+      "url": "https://gistdaportal.gistda.or.th/",
+      "status": "SOURCE_VERIFIED_ENTRY_POINT",
+      "product_terms": "REVIEW_PER_LAYER"
+    },
+    {
+      "id": "GISTDA-AWAGAD",
+      "provider": "GISTDA",
+      "type": "SATELLITE_IMAGERY_ORDERING",
+      "url": "https://awagad.gistda.or.th/",
+      "status": "SOURCE_VERIFIED_ENTRY_POINT",
+      "product_terms": "REVIEW_PER_PRODUCT"
+    },
+    {
+      "id": "NASA-GIBS",
+      "provider": "NASA",
+      "type": "SATELLITE_IMAGERY_WEB_SERVICES",
+      "url": "https://api.nasa.gov/",
+      "status": "SOURCE_VERIFIED_ENTRY_POINT",
+      "product_terms": "REVIEW_PER_PRODUCT"
+    },
+    {
+      "id": "NASA-LANDSAT",
+      "provider": "NASA",
+      "type": "EARTH_OBSERVATION_ARCHIVE",
+      "url": "https://science.nasa.gov/mission/landsat/data-overview/",
+      "status": "SOURCE_VERIFIED_ENTRY_POINT",
+      "product_terms": "OPEN_DATA_ACCESS_PATH;REVIEW_PRODUCT"
+    },
+    {
+      "id": "NASA-HLS",
+      "provider": "NASA",
+      "type": "HARMONIZED_LANDSAT_SENTINEL",
+      "url": "https://hls.gsfc.nasa.gov/data-access-and-tools/",
+      "status": "SOURCE_VERIFIED_ENTRY_POINT",
+      "product_terms": "EARTHDATA_LOGIN_FOR_SELECTED_ACCESS"
+    },
+    {
+      "id": "WHO-GIS",
+      "provider": "WHO",
+      "type": "HEALTH_GEOGRAPHY_GUIDANCE",
+      "url": "https://www.who.int/data/GIS",
+      "status": "SOURCE_VERIFIED_REFERENCE",
+      "product_terms": "REVIEW_DATASET_TERMS"
+    },
+    {
+      "id": "TH-PDPA",
+      "provider": "THAILAND-MDES",
+      "type": "LEGAL_REFERENCE",
+      "url": "https://mdes.go.th/law/detail/3577-Personal-Data-Protection-Act-B-E2562-2019-",
+      "status": "SOURCE_VERIFIED_LEGAL_TEXT",
+      "product_terms": "LEGAL_REVIEW_REQUIRED"
+    }
+  ],
+  "connectors": {
+    "gistda": "NOT_CONNECTED",
+    "nasa": "NOT_CONNECTED",
+    "who": "REFERENCE_ONLY",
+    "bdms_clinic_demand": "NOT_PROVIDED"
+  },
+  "notes": [
+    "Catalog discovery is not the same as dataset ingestion.",
+    "Access terms, license, spatial/temporal resolution and update frequency must be checked for each selected product.",
+    "No patient-level data or individual movement data."
+  ]
+}
