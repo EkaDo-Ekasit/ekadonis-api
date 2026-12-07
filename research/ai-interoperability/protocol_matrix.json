@@ -1,0 +1,90 @@
+{
+  "root": "1co-TGPSC-Hold",
+  "project": "NEBULA_N-001",
+  "record_policy": "NO_VERSION",
+  "snapshot_date": "2026-12-07",
+  "mode": "SIMULATION_ONLY",
+  "status": "RESEARCH_BASELINE_NOT_CONNECTED",
+  "protocols": [
+    {
+      "id": "MCP",
+      "layer": "AI_TO_TOOLS_DATA_PLATFORMS",
+      "purpose": "Expose tools, resources and prompts through host/client/server architecture",
+      "disposition": "PRIMARY_CANDIDATE",
+      "evidence": "OFFICIAL_SPEC",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28"
+    },
+    {
+      "id": "A2A",
+      "layer": "AGENT_TO_AGENT",
+      "purpose": "Agent discovery, task delegation, status and artifact exchange",
+      "disposition": "PRIMARY_CANDIDATE",
+      "evidence": "OFFICIAL_PROTOCOL_DOCS",
+      "url": "https://a2a-protocol.org/latest/topics/key-concepts/"
+    },
+    {
+      "id": "REST_OPENAPI",
+      "layer": "APPLICATION_TO_SERVICE",
+      "purpose": "Deterministic API integration",
+      "disposition": "BASELINE",
+      "evidence": "GENERAL_STANDARD",
+      "url": "https://www.openapis.org/"
+    },
+    {
+      "id": "AG_UI",
+      "layer": "AGENT_TO_USER_INTERFACE",
+      "purpose": "Stream agent events and user interaction",
+      "disposition": "INVESTIGATE",
+      "evidence": "RESEARCH_REQUIRED",
+      "url": ""
+    },
+    {
+      "id": "A2UI",
+      "layer": "AGENT_TO_UI_PRESENTATION",
+      "purpose": "Declarative agent-driven UI exchange",
+      "disposition": "OPTIONAL",
+      "evidence": "PUBLIC_PROJECT",
+      "url": "https://developers.googleblog.com/en/introducing-a2ui-an-open-project-for-agent-driven-interfaces/"
+    },
+    {
+      "id": "AGNTCY_OASF",
+      "layer": "AGENT_DISCOVERY_IDENTITY",
+      "purpose": "Research agent discovery and identity metadata",
+      "disposition": "HOLD_FOR_VERSION_VERIFICATION",
+      "evidence": "VERSION_AND_GOVERNANCE_RECHECK_REQUIRED",
+      "url": ""
+    }
+  ],
+  "controls": {
+    "default_mode": "READ_ONLY_SIMULATION",
+    "explicit_user_consent": true,
+    "least_privilege": true,
+    "secrets_in_repository": false,
+    "private_context_transfer": "CONSENT_AND_FIELD_ALLOWLIST_REQUIRED",
+    "remote_instructions": "UNTRUSTED_INPUT",
+    "writes_require_human_approval": true,
+    "global_broadcast": false,
+    "preserve_original_lineage": true
+  },
+  "execution": {
+    "external_endpoint_contacted": false,
+    "credentials_used": false,
+    "network_write": false,
+    "installation_claimed": false,
+    "connected": false
+  },
+  "status_legend": [
+    "VERIFIED",
+    "DISPUTED",
+    "UNKNOWN",
+    "HOLD",
+    "SIMULATED",
+    "CONNECTED"
+  ],
+  "invariants": [
+    "ADD_MORE_NEVER_ERASE",
+    "VERIFY_BEFORE_INTEGRATION",
+    "UNKNOWN_SOURCE_REMAINS_HOLD",
+    "ACK_NOT_EQUAL_AGREEMENT"
+  ]
+}
