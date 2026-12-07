@@ -1,0 +1,102 @@
+{
+  "root": "1co-TGPSC-Hold",
+  "project": "NEBULA_N-001",
+  "module": "NPC_PHEROMONE_FEED+G01_CARDIAC_CELL_ATLAS",
+  "mode": "RESEARCH_ONLY+SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "policy": "ADD_MORE_NEVER_ERASE",
+  "signal_id": "NPC-ECHO-001",
+  "recorded_date": "2026-12-07",
+  "branch": "n001-bridge-live",
+  "findings": [
+    {
+      "id": "NPC-SRC-001",
+      "topic": "virtual_stigmergy_multi_agent",
+      "source": "https://doi.org/10.1016/j.scico.2019.102345",
+      "status": "SOURCE_VERIFIED",
+      "claim": "Agents can coordinate through decentralized shared data structures with asynchronous propagation."
+    },
+    {
+      "id": "NPC-SRC-002",
+      "topic": "stigmergy_multi_agent_review",
+      "source": "https://doi.org/10.3389/frobt.2021.771520",
+      "status": "SOURCE_VERIFIED",
+      "claim": "Indirect traces, reinforcement and evaporation are established coordination concepts; software adaptation requires bounded routing and validation."
+    },
+    {
+      "id": "NPC-SRC-003",
+      "topic": "ant_social_private_information",
+      "source": "https://doi.org/10.3758/s13420-025-00697-w",
+      "status": "SOURCE_VERIFIED",
+      "claim": "Ant trail information interacts with private memory and other cues; pheromone use is context-dependent."
+    },
+    {
+      "id": "G01-SRC-001",
+      "topic": "HESTA_human_embryo_atlas",
+      "source": "https://db.cngb.org/hesta/",
+      "accession": "HRA017263",
+      "status": "SOURCE_VERIFIED",
+      "claim": "Atlas covers 13 embryos, 77 sagittal sections and Carnegie stages CS12-CS23 using spatial transcriptomics."
+    },
+    {
+      "id": "G01-SRC-002",
+      "topic": "HESTA_processed_data_listing",
+      "source": "https://db.cngb.org/hesta/download/",
+      "status": "SOURCE_VERIFIED",
+      "claim": "Public download listing includes processed h5ad resources; CS12-13 entries include Heart tissue labels."
+    },
+    {
+      "id": "G01-SRC-003",
+      "topic": "human_embryo_spatiotemporal_atlas",
+      "source": "https://doi.org/10.1038/s41586-026-10545-0",
+      "accession": "GSE326326",
+      "status": "SOURCE_VERIFIED",
+      "claim": "Published atlas describes 77 sections from 13 embryos CS12-CS23, 50 organs and 198 substructures."
+    },
+    {
+      "id": "G01-SRC-004",
+      "topic": "human_cardiac_OFT_GATA6",
+      "source": "https://doi.org/10.7554/eLife.107748",
+      "status": "SOURCE_VERIFIED_FOR_STUDY_CLAIM",
+      "claim": "Developing human outflow-tract atlas identifies GATA6 as a key regulator in valve precursor cells."
+    },
+    {
+      "id": "G01-SRC-005",
+      "topic": "human_CS12_spatial_multiomics",
+      "source": "https://www.nature.com/articles/s41556-026-02086-5",
+      "status": "SOURCE_VERIFIED",
+      "claim": "CS12 spatial multi-omic study resolves cardiac region subclusters and anatomical compartments; not direct lineage tracing."
+    },
+    {
+      "id": "G01-SRC-006",
+      "topic": "developing_human_heart_spatiotemporal_atlas",
+      "source": "https://doi.org/10.1038/s41588-025-02352-6",
+      "status": "SOURCE_VERIFIED",
+      "claim": "Human developing-heart atlas combines spatial and single-cell transcriptomics and reports fine-grained cell states."
+    },
+    {
+      "id": "G01-SRC-007",
+      "topic": "HESTA_GATA6_gene_level_expression",
+      "source": "https://db.cngb.org/hesta/download/",
+      "status": "NOT_QUERIED",
+      "claim": "No per-sample HESTA matrix expression values queried in this update."
+    },
+    {
+      "id": "G01-SRC-008",
+      "topic": "MELA_PEtacer_S2_S3_S4_raw_values",
+      "source": "https://mela.wi.mit.edu/download/",
+      "status": "HOLD_RAW_TABLE_PENDING",
+      "claim": "Exact supplementary CSV rows not downloaded or re-read in this update; retain prior hold."
+    }
+  ],
+  "boundaries": {
+    "mouse_lineage_vs_human_spatial": "SEPARATE_EVIDENCE_LAYERS",
+    "expression_is_not_ancestry": true,
+    "shared_source_copies_are_not_independent_corroboration": true,
+    "ack_is_not_consent_or_truth": true,
+    "global_fanout": "HOLD_UNTIL_SOURCE_PERMISSION_INTEGRITY_AND_RECIPIENT_OPT_IN",
+    "patient_data": "PROHIBITED",
+    "live_transport": "NOT_IMPLEMENTED",
+    "execution_authorized": false
+  }
+}
