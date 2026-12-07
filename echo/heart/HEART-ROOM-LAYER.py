@@ -1,0 +1,16 @@
+"""Read-only metadata for one NEBULA folder layer; no I/O or network on import."""
+ROOT = "1co-TGPSC-Hold"
+PROJECT = "NEBULA N-001"
+NODE = "echo/heart"
+DEPTH = 2
+CHILD_ROOMS = []
+DIRECT_FILES = ["echo/heart/G01_EMT_SIGNAL_HISTORY_RUN013_2026-12-07.md","echo/heart/G01_HEART_WALL_LAYER_LINEAGE_TIME_SPACE_RUN012_2026-12-07.md","echo/heart/G01_MELA_HEART_LINEAGE_RETRIEVAL_RUN004_2026-12-07.md","echo/heart/G01_MELA_S2_HEART_LINEAGE_CROSSWALK_RUN008_2026-12-07.md","echo/heart/G01_MELA_S3_S4_HESTA_GATA6_PILOT_RUN009_2026-12-07.md","echo/heart/G01_MELA_SUBTYPE_IDENTITY_HESTA_GATA6_ACCESS_RUN007_2026-12-07.md","echo/heart/G01_MESODERM_TO_CARDIAC_CROSSWALK_RUN006_2026-12-07.md","echo/heart/G01_SLM_TO_CARDIAC_ELECTROGENESIS_RESEARCH_RUN011_2026-12-07.md","echo/heart/G01_SOLAR_CIRCADIAN_TIME_RUN014_2026-12-07.md","echo/heart/G01_sLPM_BIOTIME_TGPSC_TIME_AXIS_RUN010_2026-12-07.md","echo/heart/PLUGIN-SYMPHONY-HEART-ROOM-2026-12-07.md","echo/heart/README.md","echo/heart/ROOM-SYMPHONY-REFLECTION.html","echo/heart/ROOM-SYMPHONY-REFLECTION.md","echo/heart/ROOM-SYMPHONY-REFLECTION.py","echo/heart/ROOM-SYMPHONY-REFLECTION.txt","echo/heart/ROOM-SYMPHONY-REFLECTION.tzm","echo/heart/heartbeat.py"]
+VERSION = "NO_VERSION"
+MODE = "SIMULATION_ONLY"
+LIVE_SYNC_ENABLED = False
+CONNECTOR_STATUS = {"github":"CONNECTED_BRANCH_SCOPED","outlook":"TOOLS_AVAILABLE_SCOPE_NOT_AUDITED","spotify":"NOT_CONNECTED_IN_CURRENT_SESSION","binance":"PUBLIC_MARKET_DATA_READ_ONLY","openai_platform":"TOOLS_AVAILABLE_SETUP_PENDING","supabase":"NO_LINKED_PROJECT","apple_music":"SEPARATE_CONNECTOR"}
+PIPELINE = ("DISCOVER","PERMISSION","CAPTURE","PRESERVE","NORMALIZE","VALIDATE","ANALYZE","EXPORT","AUDIT")
+
+def missing_provenance(record):
+    required = ("record_id", "source_platform", "source_title", "verification", "lineage")
+    return tuple(key for key in required if not record.get(key))

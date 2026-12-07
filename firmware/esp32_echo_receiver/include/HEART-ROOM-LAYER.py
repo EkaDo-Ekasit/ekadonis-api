@@ -1,0 +1,16 @@
+"""Read-only metadata for one NEBULA folder layer; no I/O or network on import."""
+ROOT = "1co-TGPSC-Hold"
+PROJECT = "NEBULA N-001"
+NODE = "firmware/esp32_echo_receiver/include"
+DEPTH = 3
+CHILD_ROOMS = []
+DIRECT_FILES = ["firmware/esp32_echo_receiver/include/ROOM-SYMPHONY-REFLECTION.html","firmware/esp32_echo_receiver/include/ROOM-SYMPHONY-REFLECTION.md","firmware/esp32_echo_receiver/include/ROOM-SYMPHONY-REFLECTION.py","firmware/esp32_echo_receiver/include/ROOM-SYMPHONY-REFLECTION.txt","firmware/esp32_echo_receiver/include/ROOM-SYMPHONY-REFLECTION.tzm","firmware/esp32_echo_receiver/include/secrets.example.h"]
+VERSION = "NO_VERSION"
+MODE = "SIMULATION_ONLY"
+LIVE_SYNC_ENABLED = False
+CONNECTOR_STATUS = {"github":"CONNECTED_BRANCH_SCOPED","outlook":"TOOLS_AVAILABLE_SCOPE_NOT_AUDITED","spotify":"NOT_CONNECTED_IN_CURRENT_SESSION","binance":"PUBLIC_MARKET_DATA_READ_ONLY","openai_platform":"TOOLS_AVAILABLE_SETUP_PENDING","supabase":"NO_LINKED_PROJECT","apple_music":"SEPARATE_CONNECTOR"}
+PIPELINE = ("DISCOVER","PERMISSION","CAPTURE","PRESERVE","NORMALIZE","VALIDATE","ANALYZE","EXPORT","AUDIT")
+
+def missing_provenance(record):
+    required = ("record_id", "source_platform", "source_title", "verification", "lineage")
+    return tuple(key for key in required if not record.get(key))
