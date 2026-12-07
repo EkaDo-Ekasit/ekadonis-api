@@ -78,7 +78,7 @@ def parse_table(txt,source):
  ci=col(["chr","chrom","chromosome"]); si=col(["start","chromstart"]); ei=col(["end","chromend"])
  if None in (ci,si,ei): return [],{"schema":"HEADER_FOUND_BUT_COORD_COLUMNS_MISSING_HOLD","header":fields,"preview":preview}
  scorei=col(["score","pileup","foldenrichment","foldenrich","logp","pvalue"])
- sumi=col(["summit","peak"])
+ sumi=col(["summit","peak"]); dti=col(["distance_to_tss"]); rfi=col(["refseq"]); syi=col(["symbol","genesymbol"])
  rows=[]
  for line in candidates[header_i+1:]:
   a=splitline(line)
@@ -134,26 +134,29 @@ def parse_rna(txt):
   rows.append({"gene":g,"log2FC":val(lfi),"padj":val(pi),"pvalue":val(pvi)})
  return rows,{"schema":"RNA_DE_table","header":h,"gene_column":h[gi],"log2FC_column":h[lfi] if lfi is not None else None,"padj_column":h[pi] if pi is not None else None,"rows_parsed":len(rows)}
 def download_atac_tar():
- rna_text=None
+ rna_text=None; bed=None; member=None
  url="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE80nnn/GSE80383/suppl/GSE80383_RAW.tar"
  p,sha,size=fetch(url,"GSE80383_RAW.tar")
- bed=None; member=None
  with tarfile.open(p,"r:") as tf:
   names=tf.getnames()
-  candidates=[n for n in names if "Day5_CPC" in n and "peaks_annot" in n.lower() and n.lower().endswith((".bed",".txt"))]
+  candidates=[n for n in names if "CPC" in n.upper() and "ATAC" in n.upper() and "PEAK" in n.upper() and n.lower().endswith((".bed",".txt",".bed.gz",".txt.gz"))]
   if not candidates:
-   candidates=[n for n in names if "Day5_CPC" in n and "peak" in n.lower() and n.lower().endswith((".bed",".txt"))]
+   candidates=[n for n in names if "ATAC" in n.upper() and "PEAK" in n.upper() and n.lower().endswith((".bed",".txt",".bed.gz",".txt.gz"))]
   if candidates:
    member=candidates[0]; f=tf.extractfile(member)
-   if f:\n    raw=f.read(); bed=(gzip.decompress(raw).decode("utf-8",errors="replace") if member.lower().endswith(".gz") else raw.decode("utf-8",errors="replace"))
-  rna_candidates=[n for n in names if "Day5_CPC_Isl1_quanty_transcripts_diff_expr.txt" in n]
+   if f:
+    raw=f.read(); bed=(gzip.decompress(raw).decode("utf-8",errors="replace") if member.lower().endswith(".gz") else raw.decode("utf-8",errors="replace"))
+  rna_candidates=[n for n in names if "quanty_transcripts_diff_expr.txt" in n.lower()]
   if rna_candidates:
    rf=tf.extractfile(rna_candidates[0])
-   if rf:\n    rawr=rf.read(); rna_text=(gzip.decompress(rawr).decode("utf-8",errors="replace") if rna_candidates[0].lower().endswith(".gz") else rawr.decode("utf-8",errors="replace"))
- if bed is None: raise ValueError("Day5 CPC ATAC peak BED member not found in GSE80383_RAW.tar")
- out=RAW/"GSE81815_Day5_CPC_ATAC_peaks.bed";out.write_text(bed)
- src={"id":"GSE81815","context":"Day5_mouse_CPC","build":"mm9","kind":"ATAC","format":"bed"}
- rows,meta=parse_bed(bed,src)
+   if rf:
+    rawr=rf.read(); rna_text=(gzip.decompress(rawr).decode("utf-8",errors="replace") if rna_candidates[0].lower().endswith(".gz") else rawr.decode("utf-8",errors="replace"))
+ if bed is not None:
+  out=RAW/"GSE81815_Day5_CPC_ATAC_peaks.bed";out.write_text(bed)
+  src={"id":"GSE81815","context":"Day5_mouse_CPC","build":"mm9","kind":"ATAC","format":"bed"}
+  rows,meta=parse_bed(bed,src)
+ else:
+  rows=[]; meta={"schema":"ATAC_MEMBER_NOT_FOUND_HOLD","archive_peak_members":[n for n in names if "PEAK" in n.upper() and n.lower().endswith((".bed",".txt",".bed.gz",".txt.gz"))][:100]}
  rna_rows=[]; rna_meta={"schema":"RNA_MEMBER_NOT_FOUND_HOLD"}
  if rna_text is not None:
   rp=RAW/"Day5_CPC_Isl1_quanty_transcripts_diff_expr.txt";rp.write_text(rna_text)
@@ -237,6 +240,35 @@ try:
  AUDIT.append({"dataset":"UCSC_mm9_refGene","status":"IMPORTED","sha256":gsha,"bytes":gsize,"transcripts":len(GENES),"url":"https://hgdownload.soe.ucsc.edu/goldenPath/mm9/database/refGene.txt.gz"})
 except Exception as e:
  AUDIT.append({"dataset":"UCSC_mm9_refGene","status":"HOLD","error":str(e)})
+# Verify GSE126400 coordinate convention against published RefSeq and distance_to_TSS annotations.
+REFSEQ={re.sub(r"\\.\\d+$","",g["refseq"]):g for g in GENES}
+gse=[p for p in PEAKS if p["dataset"]=="GSE126400" and p.get("reported_tss_distance") is not None and p.get("refseq")]
+counts={"BED_0_BASED_HALF_OPEN":0,"HOMER_1_BASED_INCLUSIVE":0}; tested=0
+for p in gse:
+ g=REFSEQ.get(re.sub(r"\\.\\d+$","",p["refseq"]))
+ if not g: continue
+ tested+=1; d=p["reported_tss_distance"]
+ mids={"BED_0_BASED_HALF_OPEN":(p["raw_start"]+p["raw_end"])/2,"HOMER_1_BASED_INCLUSIVE":(p["raw_start"]-1+p["raw_end"])/2}
+ for conv,mid in mids.items():
+  signed=(mid-g["tss"])*(1 if g["strand"]=="+" else -1)
+  if abs(round(signed)-d)<=1: counts[conv]+=1
+rates={k:(v/tested if tested else 0) for k,v in counts.items()}
+best=max(rates,key=rates.get)
+chosen=best if tested>=500 and rates[best]>=0.80 and rates[best]-min(rates.values())>=0.05 else None
+if chosen:
+ for p in PEAKS:
+  if p["dataset"]=="GSE126400":
+   p["start"]=p["raw_start"]-1 if chosen=="HOMER_1_BASED_INCLUSIVE" else p["raw_start"]
+   p["end"]=p["raw_end"]; p["coordinate_convention"]=chosen
+   p["summit"]=(p["start"]+p["end"])//2; p["summit_method"]="MIDPOINT_PROXY"
+AUDIT.append({"dataset":"GSE126400_coordinate_convention_crosscheck","tested_refseq_rows":tested,"matches":counts,"rates":rates,"selected_convention":chosen or "HOLD"})
+# Re-evaluate coordinate bounds and matched-context ATAC overlaps after convention verification.
+for p in PEAKS:
+ size=CHRS.get(p["chrom"])
+ p["coordinate_valid"]=bool(size is not None and p["coordinate_convention"] not in ("UNKNOWN","BED_LIKE_ASSUMPTION_HOLD","PENDING_TSS_DISTANCE_CROSSCHECK") and p["start"]>=0 and p["end"]>p["start"] and p["end"]<=size)
+ overlaps=[a for a in ATAC if a["chrom"]==p["chrom"] and a["start"]<p["end"] and a["end"]>p["start"]] if p["context"]=="Day5_mouse_CPC" and p["coordinate_valid"] else []
+ p["atac_overlap_count"]=len(overlaps)
+ p["atac_link"]="OVERLAP" if overlaps else ("NO_OVERLAP_IN_IMPORTED_ATAC" if p["context"]=="Day5_mouse_CPC" and p["coordinate_valid"] and ATAC else ("NOT_TESTED_UNVALIDATED_COORDINATES" if p["context"]=="Day5_mouse_CPC" and not p["coordinate_valid"] else "NOT_TESTED_CONTEXT_OR_ATAC_UNAVAILABLE"))
 RNA_BY_GENE={re.sub(r"[^a-z0-9]","",r["gene"].lower()):r for r in RNA}
 for p in PEAKS:
  if p["context"]!="Day5_mouse_CPC" or not p.get("coordinate_valid"):
