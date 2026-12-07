@@ -88,12 +88,20 @@ def tsv(p,h,rs):
   w=csv.writer(f,delimiter="\t");w.writerow(h);w.writerows(rs)
 
 def ena_runs():
- fields="run_accession,experiment_accession,sample_accession,study_accession,scientific_name,library_name,library_strategy,library_source,library_selection,experiment_title,sample_title,fastq_ftp"
- url="https://www.ebi.ac.uk/ena/portal/api/filereport?accession=SRP072523&result=read_run&fields="+fields+"&format=tsv"
+ url="https://trace.ncbi.nlm.nih.gov/Traces/sra-db-be/runinfo?acc=SRP072523"
  req=urllib.request.Request(url,headers={"User-Agent":UA})
  with urllib.request.urlopen(req,timeout=180) as r:body=r.read().decode()
- rec=list(csv.DictReader(body.splitlines(),delimiter="\t"))
- return [x for x in rec if x.get("run_accession") in RUNS],url
+ rec=list(csv.DictReader(body.splitlines()))
+ out=[]
+ for x in rec:
+  run=x.get("Run","")
+  if run in RUNS:
+   out.append({"run_accession":run,"experiment_accession":x.get("Experiment",""),
+    "sample_accession":x.get("BioSample",x.get("Sample","")),"sample_title":x.get("SampleName",""),
+    "study_accession":x.get("SRAStudy",""),"library_name":x.get("LibraryName",""),
+    "library_strategy":x.get("LibraryStrategy",""),"library_source":x.get("LibrarySource",""),
+    "platform":x.get("Platform",""),"model":x.get("Model","")})
+ return out,url
 
 def parse_geo_soft(p):
  samples={}; cur=None
@@ -197,7 +205,7 @@ def main():
  tsv(OUT/"DAY5_CPC_PEAK_GENE_BODY_ROBUST_RUN031.tsv",
   ["chip_peak_index_1based","gene_symbol","link_type","causal_status"],
   [(i+1,g,"GENE_BODY_OVERLAP_UNDER_BOTH_MODELS","NON_CAUSAL_ANNOTATION") for i,g in sorted(robust_genes)])
- rh,rd=parse_geo_table(files["day5_rna"]) if "day5_rna" in files else ([],[],{})
+ rh,rd,_=parse_geo_table(files["day5_rna"]) if "day5_rna" in files else ([],[],{})
  si=colidx(rh,"SYMBOL","gene_symbol")
  rnas={r[si].strip().upper() for r in rd if si is not None and len(r)>si}
  linked=sorted({g.upper() for i,g in robust_genes}&rnas)
@@ -212,7 +220,7 @@ def main():
   "day5_chip_atac_overlap_status":overlap_status,"overlap_pairs_bed_model":len(hits0),
   "overlap_pairs_macs_model":len(hits1),"overlap_pairs_robust_under_both_models":len(robust),
   "day7_sra_runs_returned":len(sra),"day7_sra_gsm_mappings":len([x for x in mapping if x["GSM"]]),
-  "day7_sra_mapping_status":mapping_status,"ena_error":ena_error,"geo_soft_error":geo_error,
+  "day7_sra_mapping_status":mapping_status,"ena_error":ena_error,"geo_soft_error":geo_error,"day7_run_ids_returned":[x.get("run_accession","") for x in sra],
   "day5_peak_gene_body_links_bed_model":len(gl0),"day5_peak_gene_body_links_macs_model":len(gl1),
   "day5_peak_gene_body_links_robust":len(robust_genes),"day5_peak_gene_rna_symbols_robust":len(linked),
   "peak_to_gene_rule":"mm9 RefSeq gene-body overlap, coordinate-model sensitivity; RNA symbol intersection; descriptive only",
