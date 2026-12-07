@@ -39,3 +39,7 @@ Downloads published ISL1 and JMJD3 BED files; validates mm9 BED 0-based half-ope
 - Final corrected Actions run `47940463080` completed successfully; artifact `16114346902`, 336,395 bytes, SHA-256 `7fcc64a4d32538910cabb975b02727efb875fdd5f470bc98ee84abedda934068`.
 - The artifact now preserves BED column 5 as `bed_field5_raw` without assigning an unsupported score/summit meaning, and includes the separate `PUBLISHED_TARGET_EVIDENCE_RUN028.tsv` for eight literature-supported target genes.
 - Earlier artifact `16114675135` remains in GitHub Actions history; use corrected artifact `16114346902` as the RUN028 reference artifact.
+
+
+## RUN030 follow-up
+RUN030 adds a separate cross-context audit. Day-5 CPC GSE126400/GSE81815/GSE126401 remains distinct from Day-7 EB GSE79699/GSE79700. It does not relabel CPC ATAC as Wang-study ATAC, and it retains GSE79700 sample-group mapping as HOLD until verified. See ../../symphony-run030/README_RUN030.md and the RUN030 Actions artifact.
