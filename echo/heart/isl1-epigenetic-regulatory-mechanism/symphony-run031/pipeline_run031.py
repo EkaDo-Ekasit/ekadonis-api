@@ -50,6 +50,17 @@ def parse_geo_table(p,bed=False):
   if len(c)>=3:data.append(c)
  return header,data,{"status":"HEADER_PARSED" if data else "HOLD_EMPTY","rows":len(data)}
 
+
+def parse_expression_table(p):
+ lines=[x for x in readtxt(p).splitlines() if x.strip()]
+ if not lines:return [],[]
+ header=lines[0].lstrip("#").split("\\t")
+ data=[]
+ for line in lines[1:]:
+  c=line.split("\\t")
+  if len(c)>=len(header):data.append(c)
+ return header,data
+
 def nm(s):return re.sub(r"[^a-z0-9]","",s.lower())
 def colidx(h,*names):
  d={nm(x):i for i,x in enumerate(h)}
@@ -88,7 +99,7 @@ def tsv(p,h,rs):
   w=csv.writer(f,delimiter="\t");w.writerow(h);w.writerows(rs)
 
 def ena_runs():
- url="https://trace.ncbi.nlm.nih.gov/Traces/sra-db-be/runinfo?acc=SRP072523"
+ url="https://trace.ncbi.nlm.nih.gov/Traces/sra-db-be/runinfo?acc=PRJNA316736"
  req=urllib.request.Request(url,headers={"User-Agent":UA})
  with urllib.request.urlopen(req,timeout=180) as r:body=r.read().decode()
  rec=list(csv.DictReader(body.splitlines()))
@@ -205,7 +216,7 @@ def main():
  tsv(OUT/"DAY5_CPC_PEAK_GENE_BODY_ROBUST_RUN031.tsv",
   ["chip_peak_index_1based","gene_symbol","link_type","causal_status"],
   [(i+1,g,"GENE_BODY_OVERLAP_UNDER_BOTH_MODELS","NON_CAUSAL_ANNOTATION") for i,g in sorted(robust_genes)])
- rh,rd,_=parse_geo_table(files["day5_rna"]) if "day5_rna" in files else ([],[],{})
+ rh,rd=parse_expression_table(files["day5_rna"]) if "day5_rna" in files else ([],[])
  si=colidx(rh,"SYMBOL","gene_symbol")
  rnas={r[si].strip().upper() for r in rd if si is not None and len(r)>si}
  linked=sorted({g.upper() for i,g in robust_genes}&rnas)
