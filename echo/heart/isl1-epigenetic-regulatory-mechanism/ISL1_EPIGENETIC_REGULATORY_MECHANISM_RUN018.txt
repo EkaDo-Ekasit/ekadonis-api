@@ -1,0 +1,44 @@
+ISL1 EPIGENETIC REGULATORY MECHANISM / RUN018
+TIME_CELL_EVENT=G01-TC-018
+TIME_CELL_SEQUENCE=RUN018
+CELL_ID=ARAYA-TC-000018
+PARENT_RESEARCH=RUN016_ISL1_CHROMATIN_EVIDENCE_RECONCILIATION
+RELATED_PORTABLE_CAPSULE=RUN017_NPC-NEBULA-TIME-CELL-ECHO-VESICLE
+DATE=2026-12-08
+SPEC_VERSION=NO_VERSION
+MODE=RESEARCH_ONLY; SIMULATION_ONLY; MANUAL_REVIEW
+STATUS=EVIDENCE_MAPPED; NO_BIOLOGICAL_EXECUTION
+SOURCE_POLICY=USER_PROVIDED!=VERIFIED; UNKNOWN_SOURCE=HOLD
+GOVERNANCE=ADD_MORE_NEVER_ERASE; VERIFY_BEFORE_INTEGRATION
+
+CORE:
+Isl1 is supported as a pioneer-like factor because it can bind a selected nucleosomal DNA probe in vitro, occupies cardiac progenitor regulatory loci, cooperates with BRG1/SMARCA4 SWI/SNF chromatin remodelling, and its perturbation is associated with reduced accessibility at subsets of target loci. Early binding/priming of cardiac structural genes is consistent with later expression and epigenetic memory.
+
+CAUTION:
+The nucleosome EMSA is in vitro and uses a selected Ttn promoter probe. Do not generalize to all loci. BAF60C/SMARCD3 is part of the cardiac remodelling programme but is NOT proven to be the obligatory physical bridge for Isl1-BRG1 binding; reported BAF60C depletion did not abolish their co-IP association.
+
+MODEL:
+ISL1 DNA recognition on nucleosomes
+=> Isl1 occupancy in CPC/SHF
+=> BRG1-SWI/SNF cooperation (+ cardiac BAF60C contribution)
+=> ATP-dependent nucleosome remodelling
+=> increased accessibility / permissive regulatory chromatin
+=> transcription-factor access and cardiac enhancer/promoter competence
+=> early progenitor programme + later cardiomyocyte gene activation
+=> chromatin priming consistent with epigenetic memory.
+
+DATASETS:
+GSE126398 embryo Isl1 ChIP-seq
+GSE126400 CPC Isl1 ChIP-seq
+GSE81815 CPC ATAC-seq
+GSE110436 E8.75 embryo ATAC-seq
+GSE126403 E10.5 hypomorphic/control RV-OFT RNA-seq
+GSE126406 E8.75 embryo RNA-seq
+GSE80383 study SuperSeries
+
+REFERENCE:
+Cordero et al. 2019, Cell Research 29:486-501, DOI 10.1038/s41422-019-0168-1
+https://pubmed.ncbi.nlm.nih.gov/31024170/
+https://www.nature.com/articles/s41422-019-0168-1
+
+NO RAW DATA REANALYSIS; NO WET LAB; NO CLINICAL VALIDATION; NO CODE OR WORKFLOW EXECUTION.
