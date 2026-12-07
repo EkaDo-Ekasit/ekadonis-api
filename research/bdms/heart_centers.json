@@ -701,11 +701,11 @@
   ],
   "research_summary": {
     "confirmed_public_heart_service_facilities": 14,
-    "additional_named_facility_candidates_not_yet_checked": 26,
+    "additional_named_facility_candidates_not_yet_checked": 27,
     "full_network_denominator": 60,
     "coverage_fraction_confirmed": 0.23333333333333334,
     "warning": "Do not interpret NOT_QUERIED or missing public pages as absence of cardiac services. Candidate list is partial and not a complete 60-facility roster.",
-    "note": "Count includes BNH cardiac diagnostic services; it is not counted as a dedicated Heart Center page."
+    "note": "Facility count includes BNH cardiac diagnostic-service evidence; it does not imply a separately named dedicated Heart Center at BNH."
   },
   "group_level_discrepancies": [
     {
