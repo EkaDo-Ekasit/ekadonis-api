@@ -251,6 +251,10 @@ preview=[]
 for archive,name,txt in members:
  if any(x in name.lower() for x in ("atac","diff_expr","quanty_transcripts","peak")):
   preview.append("### "+archive+" :: "+name+"\n"+"\n".join(txt.splitlines()[:6]))
+for key in ("GSE126400_peaks","GSE126398_EMBRYO_CHIP","GSE81815_CPC_ATAC_BED","GSE110436_EMBRYO_ATAC","GSE126401_CPC_RNA","GSE126406_EMBRYO_RNA"):
+ if key in downloaded:
+  raw=read_gz(downloaded[key]).decode("utf-8",errors="replace")
+  preview.append("### "+key+"\n"+"\n".join(raw.splitlines()[:8]))
 (ROOT/"SOURCE_PREVIEWS_RUN027.txt").write_text("\n\n".join(preview)[:50000],encoding="utf-8")
 write_tsv(ROOT/"COORDINATE_AUDIT_RUN027.tsv",["source","rows","build","convention","status","header_preview"],coordinate_audit)
 write_tsv(ROOT/"CHIP_ATAC_OVERLAP_RUN027.tsv",["chip_dataset","atac_dataset","context","chip_chrom","chip_start","chip_end","atac_source","atac_start","atac_end","overlap_bp","status"],chip_atac)
