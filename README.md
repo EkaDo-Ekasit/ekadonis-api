@@ -35,6 +35,8 @@ It is the project's architectural "heart"; it is not by itself an always-on runt
 20. [G01 sLPM PEtracer / HESTA record](docs/G01_sLPM_PEtracer_HESTA_2026-12-07.md) — lineage/spatial research record.
 21. [G01 sLPM S2-S4 / HESTA crosswalk audit](docs/G01_sLPM_PEtracer_S2-S4_HESTA_CROSSWALK_AUDIT_2026-12-07.md) — crosswalk audit.
 22. [G01 sLPM GATA6 addendum](docs/G01_sLPM_GATA6_CROSSWALK_ADDENDUM_2026-12-07.md) — GATA6 evidence boundaries.
+23. [NPC × G01 Symphony research update](docs/NPC_G01_SYMPHONY_RESEARCH_UPDATE_2026-12-07.md) — internal/external research, HESTA, GATA6, stigmergy, evidence boundaries and next tasks.
+24. [NPC × G01 public source register](research/npc/npc_g01_public_source_register.json) — machine-readable public references and verification states.
 
 ## Operating model
 
