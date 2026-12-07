@@ -57,7 +57,7 @@ def parse_expression_table(p):
  header=lines[0].lstrip("#").split("\t")
  data=[]
  for line in lines[1:]:
-  c=line.split("\\t")
+  c=line.split("\t")
   if len(c)>=len(header):data.append(c)
  return header,data
 
