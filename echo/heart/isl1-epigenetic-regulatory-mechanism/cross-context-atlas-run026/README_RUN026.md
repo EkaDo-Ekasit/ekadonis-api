@@ -30,3 +30,7 @@ This RUN026 import/audit step does not claim raw-read recalculation. The public 
 - 2023 Stem Cell Reports, PMID 37863045, DOI 10.1016/j.stemcr.2023.09.014
 
 Status fields: PUBLISHED_COORDINATE_IMPORT=RUN026_ACTIONS_EXECUTED; PER_PEAK_COORDINATE_VALIDATION=SEE_ARTIFACT_SCHEMA_AUDIT; ATAC_RNA_LINKS=VALIDATED_COORDINATES_ONLY; RAW_READS_RECOMPUTED=NO; PEAK_TO_GENE_CAUSALITY=NOT_ESTABLISHED; WET_LAB_VALIDATION=NOT_PERFORMED.
+
+
+## Published overlap benchmark (not a substitute for RUN026 output)
+Gao et al. (Cell Research 2019; DOI 10.1038/s41422-019-0168-1) report approximately 42% overlap of ISL1 ChIP-seq with ATAC-seq peaks in mESC-derived CPCs and 76% overlap for ISL1 sites within TSS ±10 kb, using high-confidence peaks found in both replicates. Use this as a published sanity-check benchmark only; exact percentages can differ with peak definitions, filtering, coordinate conventions and genome-build normalization. The same study reports decreased accessibility at ISL1-ATAC sites after Isl1 or Brg1 loss, supporting a context-specific pioneer-like role rather than universal opening of all chromatin.
