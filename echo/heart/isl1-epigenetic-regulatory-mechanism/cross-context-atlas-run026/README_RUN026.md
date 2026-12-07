@@ -6,14 +6,17 @@ This workflow imports the published coordinate files for GSE126400 and GSE79699 
 - GSE126398: E8.25–E9.0 anterior mouse embryo, one ISL1 IP and one input (exploratory embryonic occupancy).
 - GSE126400: Day-5 mouse cardiac progenitor cells, two ISL1 IP replicates plus one input.
 - GSE79699: Day-7 mESC-derived cardiac embryoid bodies, a distinct in-vitro differentiation model; published processed BED/MACS peak files.
+- GSE81815: Day-5 mouse CPC ATAC-seq; GEO lists a merged control ATAC peak BED and BigWig. This is the context-matched accessibility comparator for GSE126400, not a perturbation-matched ISL1-KO ATAC series.
+- GSE126401: Day-5 mouse CPC RNA-seq, control versus Isl1-KO, two biological replicates per group; published DESeq2 differential-expression table and BigWig tracks.
+- GSE110436 and GSE126406: E8.75 embryo ATAC-seq and RNA-seq, respectively; comparison-only embryonic context, never merged into Day-5 CPC links.
 
 These are different sample systems, not a longitudinal series of the same cells. Day 5 and Day 7 refer to differentiation model stages, while E8.25–E9.0 is embryonic developmental age. Never infer a continuous trajectory or temporal causality by sorting these datasets.
 
 ## Coordinates
-All three source records use mm9. Published coordinates remain mm9. The script downloads GSE126400 peak TXT and GSE79699 BED and MACS XLS, audits the schema and normalizes parsed rows to 0-based start / exclusive end. Summit is kept if available; otherwise midpoint is explicitly a derived proxy. Score is retained only if a recognized score-like column exists. Original files and SHA-256 hashes are kept in the run artifact.
+All three source records use mm9. Published coordinates remain mm9. The script downloads GSE126400 peak TXT, GSE79699 BED and MACS XLS, GSE81815 Day-5 CPC ATAC peaks from the GSE80383 raw supplementary archive, and GSE126401 Day-5 CPC differential RNA table. It also downloads UCSC mm9 chromosome sizes and refGene annotation. BED coordinates are interpreted as 0-based half-open; MACS XLS coordinates as 1-based inclusive; GSE126400 TXT remains HOLD until its coordinate convention is verified from its actual schema. Unknown conventions and missing chromosome-size validation are never marked valid. Summit is retained only when a source field can be recognized; otherwise midpoint is explicitly a derived proxy. Large raw downloads are kept outside the artifact; only normalized tables, audit JSON and status are uploaded with SHA-256 provenance.
 
 ## Gene links and causality
-Nearest TSS is not enhancer-to-gene proof. This import does not assign gene targets. Gene links require common-build annotation plus evidence such as enhancer-promoter contact, perturbation, or validated regulatory maps. Peak control of any gene remains NOT_ESTABLISHED without locus perturbation and expression readout.
+Day-5 CPC ISL1 peaks are intersected with the GSE81815 control ATAC peaks only when the ISL1 coordinates pass validation and both use mm9. Nearest-TSS links are joined to the GSE126401 differential RNA table by gene symbol only as candidate associations; distal nearest-TSS is not enhancer-to-gene proof, and a gene-expression change is not proof that a particular peak caused it. No cross-context join is allowed for Day-7 EB or E8.75 embryo data. Peak control of any gene remains NOT_ESTABLISHED without locus-specific perturbation and expression readout.
 
 ## Raw-read recomputation
 This RUN026 import/audit step does not claim raw-read recalculation. The public GEO records expose raw SRA accessions, but sample-to-run resolution, FASTQ retrieval, alignment, duplicate handling, MACS3 peak calling, replicate reproducibility and checksummed output must be executed and inspected in a separate raw-read run. GSE126398 has a single IP and cannot support replicate reproducibility statistics. Do not compare peak calls across builds without explicit conversion or re-calling against a common pinned reference.
@@ -26,4 +29,4 @@ This RUN026 import/audit step does not claim raw-read recalculation. The public 
 - Wang et al., Nucleic Acids Research (2016), PMID 27105846, DOI 10.1093/nar/gkw301
 - 2023 Stem Cell Reports, PMID 37863045, DOI 10.1016/j.stemcr.2023.09.014
 
-Status fields: PUBLISHED_COORDINATE_IMPORT=WORKFLOW_PENDING; RAW_READS_RECOMPUTED=NO; PEAK_TO_GENE_CAUSALITY=NOT_ESTABLISHED; WET_LAB_VALIDATION=NOT_PERFORMED.
+Status fields: PUBLISHED_COORDINATE_IMPORT=RUN026_ACTIONS_EXECUTED; PER_PEAK_COORDINATE_VALIDATION=SEE_ARTIFACT_SCHEMA_AUDIT; ATAC_RNA_LINKS=VALIDATED_COORDINATES_ONLY; RAW_READS_RECOMPUTED=NO; PEAK_TO_GENE_CAUSALITY=NOT_ESTABLISHED; WET_LAB_VALIDATION=NOT_PERFORMED.
