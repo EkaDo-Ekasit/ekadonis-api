@@ -1,0 +1,36 @@
+name: ISL1 Wang 2016 Day-7 EB integration RUN028
+on:
+  push:
+    branches: [n001-bridge-live]
+    paths:
+      - ".github/workflows/isl1-wang-day7-run028.yml"
+      - "echo/heart/isl1-epigenetic-regulatory-mechanism/day7-wang-2016-run028/**"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: isl1-wang-day7-run028
+  cancel-in-progress: true
+jobs:
+  day7-eb-integration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: n001-bridge-live
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Import and validate Wang 2016 Day-7 EB datasets
+        run: python echo/heart/isl1-epigenetic-regulatory-mechanism/day7-wang-2016-run028/import_day7_wang2016.py
+      - name: Upload Day-7 EB audit and peak integration
+        uses: actions/upload-artifact@v4
+        with:
+          name: isl1-wang-day7-run028
+          path: |
+            results/isl1_run028/*.tsv
+            results/isl1_run028/*.json
+            results/isl1_run028/*.txt
+          if-no-files-found: error
+          retention-days: 90
