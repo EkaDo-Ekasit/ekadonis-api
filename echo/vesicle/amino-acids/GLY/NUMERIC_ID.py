@@ -1,0 +1,6 @@
+"""NEBULA project-local amino-acid numeric identity; not a universal code."""
+REGISTRY_ID = "NEBULA-AA-NUMERIC-V1"
+NUMERIC_ID = "08"
+THREE_LETTER = "GLY"
+ONE_LETTER = "G"
+NAME = "Glycine"

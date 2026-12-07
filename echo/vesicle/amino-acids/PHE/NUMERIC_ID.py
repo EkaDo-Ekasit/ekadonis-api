@@ -1,0 +1,6 @@
+"""NEBULA project-local amino-acid numeric identity; not a universal code."""
+REGISTRY_ID = "NEBULA-AA-NUMERIC-V1"
+NUMERIC_ID = "14"
+THREE_LETTER = "PHE"
+ONE_LETTER = "F"
+NAME = "Phenylalanine"

@@ -1,0 +1,6 @@
+"""NEBULA project-local amino-acid numeric identity; not a universal code."""
+REGISTRY_ID = "NEBULA-AA-NUMERIC-V1"
+NUMERIC_ID = "04"
+THREE_LETTER = "ASP"
+ONE_LETTER = "D"
+NAME = "Aspartic acid"

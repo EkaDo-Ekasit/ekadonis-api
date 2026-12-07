@@ -1,0 +1,6 @@
+"""NEBULA project-local amino-acid numeric identity; not a universal code."""
+REGISTRY_ID = "NEBULA-AA-NUMERIC-V1"
+NUMERIC_ID = "17"
+THREE_LETTER = "THR"
+ONE_LETTER = "T"
+NAME = "Threonine"

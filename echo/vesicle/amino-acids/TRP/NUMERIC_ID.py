@@ -1,0 +1,6 @@
+"""NEBULA project-local amino-acid numeric identity; not a universal code."""
+REGISTRY_ID = "NEBULA-AA-NUMERIC-V1"
+NUMERIC_ID = "18"
+THREE_LETTER = "TRP"
+ONE_LETTER = "W"
+NAME = "Tryptophan"

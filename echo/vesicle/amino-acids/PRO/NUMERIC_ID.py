@@ -1,0 +1,6 @@
+"""NEBULA project-local amino-acid numeric identity; not a universal code."""
+REGISTRY_ID = "NEBULA-AA-NUMERIC-V1"
+NUMERIC_ID = "15"
+THREE_LETTER = "PRO"
+ONE_LETTER = "P"
+NAME = "Proline"

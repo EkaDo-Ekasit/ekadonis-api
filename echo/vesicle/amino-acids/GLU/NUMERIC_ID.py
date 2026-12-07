@@ -1,0 +1,6 @@
+"""NEBULA project-local amino-acid numeric identity; not a universal code."""
+REGISTRY_ID = "NEBULA-AA-NUMERIC-V1"
+NUMERIC_ID = "07"
+THREE_LETTER = "GLU"
+ONE_LETTER = "E"
+NAME = "Glutamic acid"

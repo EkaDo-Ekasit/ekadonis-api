@@ -1,0 +1,6 @@
+"""NEBULA project-local amino-acid numeric identity; not a universal code."""
+REGISTRY_ID = "NEBULA-AA-NUMERIC-V1"
+NUMERIC_ID = "09"
+THREE_LETTER = "HIS"
+ONE_LETTER = "H"
+NAME = "Histidine"

@@ -1,0 +1,128 @@
+{
+  "registry_id": "NEBULA-AA-NUMERIC-V1",
+  "scope": "PROJECT_LOCAL_NOT_UNIVERSAL",
+  "mapping_rule": "Stable two-digit IDs assigned alphabetically by three-letter code; do not renumber existing IDs.",
+  "source_basis": "Conventional amino-acid symbols; WIPO ST.26 Table B / IUPAC-IUB nomenclature.",
+  "entries": [
+    {
+      "numeric_id": "01",
+      "three_letter": "ALA",
+      "one_letter": "A",
+      "name": "Alanine"
+    },
+    {
+      "numeric_id": "02",
+      "three_letter": "ARG",
+      "one_letter": "R",
+      "name": "Arginine"
+    },
+    {
+      "numeric_id": "03",
+      "three_letter": "ASN",
+      "one_letter": "N",
+      "name": "Asparagine"
+    },
+    {
+      "numeric_id": "04",
+      "three_letter": "ASP",
+      "one_letter": "D",
+      "name": "Aspartic acid"
+    },
+    {
+      "numeric_id": "05",
+      "three_letter": "CYS",
+      "one_letter": "C",
+      "name": "Cysteine"
+    },
+    {
+      "numeric_id": "06",
+      "three_letter": "GLN",
+      "one_letter": "Q",
+      "name": "Glutamine"
+    },
+    {
+      "numeric_id": "07",
+      "three_letter": "GLU",
+      "one_letter": "E",
+      "name": "Glutamic acid"
+    },
+    {
+      "numeric_id": "08",
+      "three_letter": "GLY",
+      "one_letter": "G",
+      "name": "Glycine"
+    },
+    {
+      "numeric_id": "09",
+      "three_letter": "HIS",
+      "one_letter": "H",
+      "name": "Histidine"
+    },
+    {
+      "numeric_id": "10",
+      "three_letter": "ILE",
+      "one_letter": "I",
+      "name": "Isoleucine"
+    },
+    {
+      "numeric_id": "11",
+      "three_letter": "LEU",
+      "one_letter": "L",
+      "name": "Leucine"
+    },
+    {
+      "numeric_id": "12",
+      "three_letter": "LYS",
+      "one_letter": "K",
+      "name": "Lysine"
+    },
+    {
+      "numeric_id": "13",
+      "three_letter": "MET",
+      "one_letter": "M",
+      "name": "Methionine"
+    },
+    {
+      "numeric_id": "14",
+      "three_letter": "PHE",
+      "one_letter": "F",
+      "name": "Phenylalanine"
+    },
+    {
+      "numeric_id": "15",
+      "three_letter": "PRO",
+      "one_letter": "P",
+      "name": "Proline"
+    },
+    {
+      "numeric_id": "16",
+      "three_letter": "SER",
+      "one_letter": "S",
+      "name": "Serine"
+    },
+    {
+      "numeric_id": "17",
+      "three_letter": "THR",
+      "one_letter": "T",
+      "name": "Threonine"
+    },
+    {
+      "numeric_id": "18",
+      "three_letter": "TRP",
+      "one_letter": "W",
+      "name": "Tryptophan"
+    },
+    {
+      "numeric_id": "19",
+      "three_letter": "TYR",
+      "one_letter": "Y",
+      "name": "Tyrosine"
+    },
+    {
+      "numeric_id": "20",
+      "three_letter": "VAL",
+      "one_letter": "V",
+      "name": "Valine"
+    }
+  ]
+}
