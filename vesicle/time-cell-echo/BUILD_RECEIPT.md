@@ -12,6 +12,8 @@ Artifact ID: `16116339757`
 Artifact size: `5,421 bytes`
 Artifact SHA-256: `f12f083b9876677e5d4329c84169a27ba5537e5796c9f010dd1d012ef65c0fa1`
 Artifact expiry: `2027-01-06T23:57:05Z`
+Portable inner ZIP SHA-256: `eecdba462826a54c0b5f0aaadf35ccfd7734eccdb67c6a6ea90a7a20f7f590bb`
+Portable ZIP integrity: `unzip -t` passed; 4 files present (README, schema, Python utility, tests).
 
 ## Observed workflow steps
 - Checkout authorized branch: SUCCESS
