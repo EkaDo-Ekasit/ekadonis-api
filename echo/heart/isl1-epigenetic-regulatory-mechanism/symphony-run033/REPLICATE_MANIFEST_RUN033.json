@@ -1,0 +1,45 @@
+{
+  "run": "RUN033",
+  "scope": "Day-5 CPC only",
+  "reference": "mm9",
+  "replicates": [
+    {
+      "assay": "ISL1_ChIP",
+      "replicate": 1,
+      "GSM": "GSM3597784",
+      "SRA": "SRR8558630",
+      "layout": "single-end"
+    },
+    {
+      "assay": "ISL1_ChIP",
+      "replicate": 2,
+      "GSM": "GSM3597785",
+      "SRA": "SRR8558631",
+      "layout": "single-end"
+    },
+    {
+      "assay": "ATAC",
+      "replicate": 1,
+      "GSM": "GSM2176273",
+      "SRA": "SRR3583295",
+      "layout": "paired-end"
+    },
+    {
+      "assay": "ATAC",
+      "replicate": 2,
+      "GSM": "GSM2176274",
+      "SRA": "SRR3583296",
+      "layout": "paired-end"
+    }
+  ],
+  "publishedTargets": {
+    "ATAC": 26232,
+    "ISL1_ChIP": 14082,
+    "shared": 5860
+  },
+  "noThresholdTuning": true,
+  "rawDataChecksum": "ENA fastq_md5 and fastq_bytes checked at run time",
+  "lineage": "RUN031 -> RUN032 -> RUN033",
+  "createdDate": "2026-12-08",
+  "status": "PIPELINE_STAGED"
+}
