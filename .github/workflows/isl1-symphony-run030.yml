@@ -1,0 +1,39 @@
+name: ISL1 temporal data symphony RUN030
+on:
+  push:
+    branches: [n001-bridge-live]
+    paths:
+      - ".github/workflows/isl1-symphony-run030.yml"
+      - "echo/heart/isl1-epigenetic-regulatory-mechanism/symphony-run030/**"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: isl1-symphony-run030
+  cancel-in-progress: false
+jobs:
+  audit-and-artifact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout working branch
+        uses: actions/checkout@v4
+        with:
+          ref: n001-bridge-live
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run public GEO provenance and coordinate audit
+        run: python echo/heart/isl1-epigenetic-regulatory-mechanism/symphony-run030/pipeline_run030.py
+      - name: Validate context separation and evidence limits
+        run: python -m unittest discover -s echo/heart/isl1-epigenetic-regulatory-mechanism/symphony-run030 -p 'test_pipeline_run030.py' -v
+      - name: Upload RUN030 evidence artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: isl1-temporal-symphony-run030
+          path: |
+            results/isl1_run030/
+          if-no-files-found: warn
+          retention-days: 90
