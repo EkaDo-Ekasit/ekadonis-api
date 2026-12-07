@@ -29,7 +29,7 @@ The workflow downloads raw reads from SRA, resolves SRR accessions from GSM meta
 
 All coordinates are 0-based half-open BED/narrowPeak intervals on GRCm39. No mm9 coordinate is silently reused or converted.
 
-## Interpretation contract
+## Published locus evidence registry\n\nSee `PUBLISHED_EVIDENCE_MATRIX_RUN024.tsv` for a source-separated evidence matrix covering MYOCD, MEF2C, HAND2, FGF10, TBX3, GATA6, SMARCD3, TBX20, MYL4, TTN and the context-specific TBX5 HOLD. Every row retains `NOT_ESTABLISHED` or `HOLD_CONTEXT_SPECIFIC`; published gene-level/locus-level evidence is not silently promoted to RUN024 peak coordinates or causal regulation.\n\n## Interpretation contract
 
 1. A ChIP peak supports ISL1 occupancy in the assayed material; it does not prove that the interval regulates a nearby gene.
 2. Nearest-TSS is a candidate annotation only. Distal enhancer-to-gene assignment requires independent enhancer-link evidence.
