@@ -71,3 +71,6 @@ the relevant scope. APPROVED is a recorded assertion, not a credential.
 Created additively in `EkaDo-Ekasit/ekadonis-api`, branch
 `n001-bridge-live`. It does not modify `main`, replace earlier Echo records,
 or claim account-wide synchronization.
+
+## Latest build receipt
+See [BUILD_RECEIPT.md](BUILD_RECEIPT.md) for the observed successful GitHub Actions test/package run and artifact digest. This is build evidence only, not evidence of external installation.
