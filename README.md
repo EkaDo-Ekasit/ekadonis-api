@@ -20,7 +20,7 @@ It is the project's architectural "heart"; it is not by itself an always-on runt
 5. [NPC offline simulator](simulator/npc_pheromone_simulator.py) — deterministic, credential-free local processing.
 6. [NPC versionless engine](simulator/npc_versionless_engine.py) — offline timestamp-aware event processing.
 7. [NPC engine unit tests](tests/test_npc_versionless_engine.py) — time provenance, expiry, corroboration, relation lineage and HOLD checks.
-8. [BDMS Heart Network Observatory](docs/BDMS_HEART_NETWORK_OBSERVATORY.md) — facility-level public heart-center research, beginning with Bangkok Heart Hospital.
+8. [BDMS Heart Network Observatory](docs/BDMS_HEART_NETWORK_OBSERVATORY.md) — network-wide parallel public heart-center research across all BDMS brands.
 9. [BDMS heart-center registry](research/bdms/heart_centers.json) — facility, department, public services and source provenance.
 10. [BDMS heart snapshot archive](research/bdms/heart_snapshots.jsonl) — append-only facility-level observations.
 11. [BDMS heart change ledger](research/bdms/heart_changes.jsonl) — append-only material facility-level changes.
