@@ -31,3 +31,9 @@ Day-7 mESC-derived cardiac embryoid bodies (GSE79699/GSE79700) are a distinct in
 
 ## Literature
 Wang Y et al. Nucleic Acids Research. 2016;44(14):6741–6755. DOI: 10.1093/nar/gkw301. PMID: 27105846.
+
+
+## Corrected RUN028 artifact attempt
+- Initial successful run: `47940222089`, artifact `16114675135`.
+- Corrected rerun after preserving BED field 5 as uninterpreted and adding eight-row locus-level published evidence register: run `47940463080`, artifact `16114346902`, SHA-256 `7fcc64a4d32538910cabb975b02727efb875fdd5f470bc98ee84abedda934068`.
+- Corrected artifact is authoritative for RUN028; initial artifact remains retained in Actions history.
