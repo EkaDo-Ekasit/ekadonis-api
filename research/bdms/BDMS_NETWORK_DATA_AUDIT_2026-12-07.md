@@ -21,12 +21,13 @@ The existing heart registry contains a partial set of facility-specific public h
 
 1. BDMS 3Q26 & 9M26 Analyst Presentation, published 18 Nov 2026, Appendix 1:
    https://bdms.listedcompany.com/misc/PRESN/20261118-bdms-analyst-presentation-3q2026.pdf
-   - Numbered hospital portfolio entries 1–60, with ownership and structured beds.
+   - Numbered hospital portfolio entries 1–60, with ownership and structured beds. The 60 numbered entries sum to 9,257 structured beds.
+   - A separate unnumbered Samitivej International Children’s row lists 103 beds; including it gives 9,360 across all listed rows, but it is not silently added as a 61st numbered entry.
    - Appendix also contains an unnumbered Samitivej International Children's row. It is not silently added to the 60 numbered entries.
    - Group 7 (non-hospital) and Group 8 (wellness) are outside the 60 numbered hospital roster.
 2. BDMS Investor Relations Network page:
    https://investor.bdms.co.th/en/general/bdms-network
-   - Network summary as of July 2026 reports 60 hospitals and brand totals: Bangkok 32, Samitivej 8, Phyathai 7, Paolo 7, BNH 1, Royal International 2, Local 3.
+   - Network summary as of July 2026 reports 60 hospitals, 9,297 structured beds and brand totals: Bangkok 32, Samitivej 8, Phyathai 7, Paolo 7, BNH 1, Royal International 2, Local 3.
 3. GISTDA Disaster Platform:
    https://disaster.gistda.or.th/landing/services
    - Public-facing service describes satellite downloads, open API services for flood/fire/drought information and a STAC catalogue. Product-level access terms, schemas, update cadence and API permissions still require inspection.
@@ -34,7 +35,7 @@ The existing heart registry contains a partial set of facility-specific public h
 
 ## Reconciliation finding — HOLD
 
-The July 2026 investor page's brand-level totals do not exactly match the group-by-brand count obtained by naïvely classifying the numbered rows in the November appendix. The appendix includes an unnumbered Samitivej International Children's row and lists 8 Phyathai entries, while the July network summary reports 8 Samitivej and 7 Phyathai. Preserve both source statements and HOLD the mapping for reconciliation. Do not edit either source or force the arithmetic to match.
+The July 2026 investor page reports 60 hospitals / 9,297 structured beds and brand totals of Bangkok 32, Samitivej 8, Phyathai 7, Paolo 7, BNH 1, Royal 2 and Local 3. The 18 Nov 2026 appendix numbers 60 entries whose structured beds sum to 9,257; it also contains an unnumbered Samitivej International Children's row with 103 beds, bringing all listed rows to 9,360. The appendix's brand labels also differ from a simple July brand-count mapping. Preserve both snapshots and HOLD the mapping for reconciliation. Do not edit either source or force the arithmetic to match.
 
 The 60 numbered entries are a reported portfolio roster, not a verified legal-entity hierarchy or proof that each entry represents a distinct clinical site. The reported structured beds and ownership are transcribed as published.
 
