@@ -42,3 +42,13 @@ This archive is the facility-level public-source research layer for the BDMS Hea
 - `../docs/BDMS_NPC_SATELLITE_GEO_OBSERVATORY.md` — research scope, spatial/temporal design, offline/online reconciliation and privacy rules.
 
 Current state: source catalogues are identified, but GISTDA/NASA connectors and geospatial processing are not connected or implemented. No BDMS clinic-demand dataset has been supplied.
+
+## 60-facility portfolio and coverage build
+- `bdms_network_facilities_3q2026.json` — numbered 60-entry hospital portfolio from the BDMS 3Q26 analyst presentation; ownership and structured beds retain source provenance.
+- `heart_center_coverage_60.json` — 60-facility heart/cardiology verification worklist. `NOT_ASSESSED` is not evidence of service absence.
+- `facility_geospatial_queue.json` — geocoding queue for all portfolio entries; coordinates intentionally null until verified.
+- `clinic_demand_synthetic_fixture.jsonl` — synthetic-only schema/test fixture. Values are not actual BDMS visits or patient counts.
+- `BDMS_NETWORK_DATA_AUDIT_2026-12-07.md` — internal baseline, external evidence, source discrepancies and missing-data ledger.
+
+### Source reconciliation hold
+BDMS's July 2026 investor page and 18 Nov 2026 analyst appendix both report a 60-hospital network, but their brand totals do not exactly align with a simple classification of the numbered appendix rows. Preserve both source statements and HOLD the reconciliation; do not force the totals to match.
