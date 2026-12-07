@@ -69,3 +69,10 @@ Keep species and evidence modalities separate:
 - Append-only; prior records unchanged.
 - Source metadata verified from public pages; actual matrices not yet analyzed.
 - Missing payloads and unresolved mappings remain HOLD.
+
+
+## Time-Cell research append — G01-TC-015 / RUN015
+
+New append-only record: [ISL1_CHROMATIN_REMODELING_CARDIAC_FATE_RUN015_2026-12-08.md](https://github.com/EkaDo-Ekasit/ekadonis-api/blob/n001-bridge-live/echo/heart/ISL1_CHROMATIN_REMODELING_CARDIAC_FATE_RUN015_2026-12-08.md).
+
+Scope: Isl1 pioneer-factor evidence, nucleosomal Ttn EMSA, Brg1/Smarca4–Baf60c/Smarcd3 SWI/SNF cooperation, temporal chromatin priming, Isl1–Nkx2-5/Fgf10 enhancer regulation, and translational evidence boundaries. The record distinguishes independently reviewed public sources from user-provided synthesis; it does not claim a 36-source bibliography was verified.
