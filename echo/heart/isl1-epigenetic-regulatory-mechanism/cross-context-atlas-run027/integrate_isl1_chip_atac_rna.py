@@ -76,6 +76,8 @@ def nearest_gene(peak,genes):
  if best is None: return ("","")
  return (best[1][2],best[0])
 def parse_rna_table(name,txt):
+ low=name.lower()
+ context="Day5_mouse_CPC" if ("day5" in low or "cpc" in low) else ("E8.75_mouse_embryo" if ("e8" in low or "embryo" in low) else "UNRESOLVED")
  lines=[x for x in txt.splitlines() if x.strip() and not x.startswith("#")]
  if len(lines)<2: return []
  delim="\t" if "\t" in lines[0] else ","
@@ -96,7 +98,7 @@ def parse_rna_table(name,txt):
   if not gene: continue
   fc=a[fi].strip() if fi is not None and len(a)>fi else ""
   pv=a[pi].strip() if pi is not None and len(a)>pi else ""
-  out.append({"gene":gene,"log2fc":fc,"pvalue_or_padj":pv,"source_file":name})
+  out.append({"gene":gene,"log2fc":fc,"pvalue_or_padj":pv,"source_file":name,"context":context})
  return out
 def overlap(a,b):
  return a["chrom"]==b["chrom"] and min(a["end"],b["end"])>max(a["start"],b["start"])
@@ -157,11 +159,15 @@ for p in chip:
  p["nearest_gene"],p["tss_distance_bp"]=nearest_gene(p,genes)
  p["gene_link_type"]="NEAREST_TSS_ASSOCIATION_ONLY" if p["nearest_gene"] else "UNASSIGNED"
 # RNA expression is linked only through nearest-TSS gene symbol; this is not enhancer causality.
-rna_by={r["gene"].upper():r for r in rna}
+rna_by={(r["context"],r["gene"].upper()):r for r in rna}
+rna_genes_by_context={}
+for r in rna: rna_genes_by_context.setdefault(r["gene"].upper(),set()).add(r["context"])
 peak_rna=[]
 for p in chip:
- r=rna_by.get(p.get("nearest_gene","").upper())
- peak_rna.append({"chip_dataset":p["dataset"],"chip_context":p["context"],"chrom":p["chrom"],"start":p["start"],"end":p["end"],"nearest_gene":p.get("nearest_gene",""),"tss_distance_bp":p.get("tss_distance_bp",""),"rna_source":r.get("source_file","") if r else "","rna_log2fc":r.get("log2fc","") if r else "","rna_pvalue_or_padj":r.get("pvalue_or_padj","") if r else "","link_status":"NEAREST_TSS_PLUS_RNA_MATCH_NOT_CAUSAL" if r else "NO_MATCH_OR_RNA_FILE_UNAVAILABLE"})
+ gene=p.get("nearest_gene","").upper()
+ r=rna_by.get((p["context"],gene))
+ mismatch=bool(gene and gene in rna_genes_by_context and p["context"] not in rna_genes_by_context[gene])
+ peak_rna.append({"chip_dataset":p["dataset"],"chip_context":p["context"],"chrom":p["chrom"],"start":p["start"],"end":p["end"],"nearest_gene":p.get("nearest_gene",""),"tss_distance_bp":p.get("tss_distance_bp",""),"rna_context":r.get("context","") if r else "","rna_source":r.get("source_file","") if r else "","rna_log2fc":r.get("log2fc","") if r else "","rna_pvalue_or_padj":r.get("pvalue_or_padj","") if r else "","link_status":"NEAREST_TSS_PLUS_SAME_CONTEXT_RNA_MATCH_NOT_CAUSAL" if r else ("CONTEXT_MISMATCH_NO_JOIN" if mismatch else "NO_MATCH_OR_RNA_FILE_UNAVAILABLE")})
 # Coordinate overlap is computed only for same-context mm9 BED sets.
 chip_atac=[]
 for c in chip:
@@ -171,7 +177,7 @@ for c in chip:
 write_tsv(ROOT/"SOURCE_MANIFEST_RUN027.tsv",["source","url","file","sha256","status"],manifest)
 write_tsv(ROOT/"COORDINATE_AUDIT_RUN027.tsv",["source","rows","build","convention","status","header_preview"],coordinate_audit)
 write_tsv(ROOT/"CHIP_ATAC_OVERLAP_RUN027.tsv",["chip_dataset","atac_dataset","context","chip_chrom","chip_start","chip_end","atac_source","atac_start","atac_end","overlap_bp","status"],chip_atac)
-write_tsv(ROOT/"PEAK_RNA_NEAREST_TSS_RUN027.tsv",["chip_dataset","chip_context","chrom","start","end","nearest_gene","tss_distance_bp","rna_source","rna_log2fc","rna_pvalue_or_padj","link_status"],peak_rna)
+write_tsv(ROOT/"PEAK_RNA_NEAREST_TSS_RUN027.tsv",["chip_dataset","chip_context","chrom","start","end","nearest_gene","tss_distance_bp","rna_context","rna_source","rna_log2fc","rna_pvalue_or_padj","link_status"],peak_rna)
 status={
  "run":"RUN027","genome_build":"mm9","chip_bed_rows":len(chip),"atac_bed_rows":len(atac),
  "chip_atac_overlap_pairs":len(chip_atac),"rna_rows_parsed":len(rna),"peak_rna_rows":len(peak_rna),
