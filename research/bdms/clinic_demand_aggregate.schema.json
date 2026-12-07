@@ -1,0 +1,184 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BDMS approved aggregate clinic demand observation",
+  "description": "Facility/service category-level aggregated counts only. No patient-level or named-clinician data.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "event_id",
+    "facility_id",
+    "service_category",
+    "time_bucket",
+    "aggregate_count",
+    "aggregation_threshold",
+    "observed_at",
+    "source_ref",
+    "evidence_status",
+    "permission_status",
+    "data_class"
+  ],
+  "properties": {
+    "event_id": {
+      "type": "string",
+      "minLength": 8,
+      "maxLength": 160
+    },
+    "facility_id": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 128
+    },
+    "service_category": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 128
+    },
+    "time_bucket": {
+      "type": "string",
+      "minLength": 4,
+      "maxLength": 64
+    },
+    "aggregate_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "aggregation_threshold": {
+      "type": "integer",
+      "minimum": 2
+    },
+    "suppression_applied": {
+      "type": "boolean"
+    },
+    "source_ref": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 32,
+      "items": {
+        "type": "string",
+        "format": "uri",
+        "maxLength": 2048
+      }
+    },
+    "source_published_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "observed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "captured_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "received_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "reconciled_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "evidence_status": {
+      "enum": [
+        "SOURCE_VERIFIED",
+        "GITHUB_OBSERVED",
+        "USER_REPORTED",
+        "SIMULATION_ONLY",
+        "PENDING",
+        "UNKNOWN",
+        "HOLD"
+      ]
+    },
+    "permission_status": {
+      "enum": [
+        "ALLOWED_WITHIN_SCOPE",
+        "PERMISSION_PENDING",
+        "DENIED",
+        "CHECK_REQUIRED"
+      ]
+    },
+    "data_class": {
+      "enum": [
+        "APPROVED_AGGREGATE",
+        "PUBLIC_FACILITY",
+        "SYNTHETIC_ONLY"
+      ]
+    },
+    "lineage_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "maxItems": 64,
+      "items": {
+        "type": "string"
+      }
+    },
+    "contains_patient_identifiers": {
+      "const": false
+    },
+    "contains_free_text": {
+      "const": false
+    },
+    "contains_named_clinician_counts": {
+      "const": false
+    },
+    "contains_precise_visit_timestamps": {
+      "const": false
+    },
+    "contains_patient_coordinates": {
+      "const": false
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "data_class": {
+            "const": "SYNTHETIC_ONLY"
+          }
+        },
+        "required": [
+          "data_class"
+        ]
+      },
+      "then": {
+        "properties": {
+          "evidence_status": {
+            "const": "SIMULATION_ONLY"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "data_class": {
+            "const": "APPROVED_AGGREGATE"
+          }
+        },
+        "required": [
+          "data_class"
+        ]
+      },
+      "then": {
+        "properties": {
+          "permission_status": {
+            "const": "ALLOWED_WITHIN_SCOPE"
+          }
+        }
+      }
+    }
+  ]
+}
