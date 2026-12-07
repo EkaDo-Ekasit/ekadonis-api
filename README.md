@@ -9,9 +9,10 @@
 
 ## RUN033 live status — 2026-12-08
 
-- Run #1 (`47948043764`): runner disk check and environment setup passed; `chip_rep1` is in the raw-read/checksum/alignment/peak-processing step; the other three replicate jobs are queued. No artifact is available yet.
-- Run #8 (`47948336448`): pending with no jobs/artifacts visible yet. The workflow uses a shared concurrency group with `cancel-in-progress: false`, so it is queued behind the active RUN033 execution rather than being treated as a successful run.
-- Do not report FASTQ checksum, BAM, peak BED, consensus counts, or coordinate comparison as passed until the corresponding uploaded artifact has been downloaded and inspected.
+- Run #1 (`47948043764`) is INCOMPLETE: `chip_rep1` failed during ENA FASTQ download with curl exit 56 / TLS unexpected EOF for `SRR8558630.fastq.gz`, before checksum, alignment or peak-calling validation. No artifact was uploaded for that job.
+- Run #8 (`47948336448`) had no jobs or artifacts visible at the latest check.
+- [RUN033 execution receipt](echo/heart/isl1-epigenetic-regulatory-mechanism/symphony-run033/RESULTS_RUN033.md) records the failure and retry requirements. Raw-read reproduction remains NOT COMPLETED; no biological conclusion is drawn from this transport failure.
+
 
 <!-- ECHO_TIMESTAMP_EVENT=ECHO-EMBEDDED-TIMESTAMP-2026-12-08; ECHO_TIMESTAMP=2026-12-08T02:54:27.532821+07:00; TIMEZONE=Asia/Bangkok -->
 # NEBULA N-001 — GitHub Heart
