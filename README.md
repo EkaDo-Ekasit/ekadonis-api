@@ -20,11 +20,16 @@ It is the project's architectural "heart"; it is not by itself an always-on runt
 5. [NPC offline simulator](simulator/npc_pheromone_simulator.py) — deterministic, credential-free local processing.
 6. [NPC versionless engine](simulator/npc_versionless_engine.py) — offline timestamp-aware event processing.
 7. [NPC engine unit tests](tests/test_npc_versionless_engine.py) — time provenance, expiry, corroboration, relation lineage and HOLD checks.
-8. [GitHub Heart & Delegated Authority Charter](docs/NEBULA_GITHUB_HEART_AUTHORITY_GOVERNANCE_2026-12-07.md) — owner authority, delegated scope, action permissions and safety invariants.
-9. [G01 sLPM FOUND / NOT FOUND Research Update](docs/G01_sLPM_FOUND_NOT_FOUND_RESEARCH_UPDATE_2026-12-07.md) — internal/external search results and pending evidence.
-10. [G01 sLPM PEtracer / HESTA record](docs/G01_sLPM_PEtracer_HESTA_2026-12-07.md) — lineage/spatial research record.
-11. [G01 sLPM S2-S4 / HESTA crosswalk audit](docs/G01_sLPM_PEtracer_S2-S4_HESTA_CROSSWALK_AUDIT_2026-12-07.md) — crosswalk audit.
-12. [G01 sLPM GATA6 addendum](docs/G01_sLPM_GATA6_CROSSWALK_ADDENDUM_2026-12-07.md) — GATA6 evidence boundaries.
+8. [BDMS Physician Schedule Research](docs/BDMS_PHYSICIAN_SCHEDULE_RESEARCH.md) — public professional profiles and appointment schedules, Cardiology-first scope, privacy boundaries and time-aware change tracking.
+9. [BDMS source registry](research/bdms/source_registry.json) — official source entry points and explicit connection/evidence states.
+10. [BDMS observation ledger](research/bdms/observations.csv) — append-only dated public schedule snapshots; currently header-only.
+11. [BDMS change log](research/bdms/change_log.csv) — append-only differences between dated observations.
+12. [BDMS research data rules](research/bdms/README.md) — capture and privacy rules.
+13. [GitHub Heart & Delegated Authority Charter](docs/NEBULA_GITHUB_HEART_AUTHORITY_GOVERNANCE_2026-12-07.md) — owner authority, delegated scope, action permissions and safety invariants.
+14. [G01 sLPM FOUND / NOT FOUND Research Update](docs/G01_sLPM_FOUND_NOT_FOUND_RESEARCH_UPDATE_2026-12-07.md) — internal/external search results and pending evidence.
+15. [G01 sLPM PEtracer / HESTA record](docs/G01_sLPM_PEtracer_HESTA_2026-12-07.md) — lineage/spatial research record.
+16. [G01 sLPM S2-S4 / HESTA crosswalk audit](docs/G01_sLPM_PEtracer_S2-S4_HESTA_CROSSWALK_AUDIT_2026-12-07.md) — crosswalk audit.
+17. [G01 sLPM GATA6 addendum](docs/G01_sLPM_GATA6_CROSSWALK_ADDENDUM_2026-12-07.md) — GATA6 evidence boundaries.
 
 ## Operating model
 
@@ -42,6 +47,7 @@ It is the project's architectural "heart"; it is not by itself an always-on runt
 - GitHub branch access and CI are connected through the authorized GitHub integration.
 - CI tests/builds run in hosted runners; a successful firmware build does not mean a physical device is connected or controlled.
 - Gemini runtime, NotebookLM synchronization, Mintra archive synchronization and physical hardware operation must each be independently verified; do not infer them from source files or this repository.
+- BDMS module currently has source entry points and empty observation/change ledgers. No live schedule feed, authenticated EPMS connection or scheduled polling is configured.
 - Legacy root `index.js` has a Python/Node runtime mismatch with `package.json` and is under HOLD pending isolated review. Do not run `npm start` until reviewed.
 
 See the governance charter for the complete action matrix and current observed state.
