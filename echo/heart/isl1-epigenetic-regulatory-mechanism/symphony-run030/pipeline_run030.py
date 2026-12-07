@@ -127,7 +127,7 @@ def main():
     if rna_path.exists():
         rna_lines = [line for line in read_text(rna_path).splitlines() if line.strip()]
         if rna_lines:
-            reader = csv.DictReader(rna_lines, delimiter="\\t")
+            reader = csv.DictReader(rna_lines, delimiter="\t")
             wanted = {"MYOCD", "MEF2C", "BMP2", "FGF10", "GATA6", "SMARCD3", "TBX3", "TBX20"}
             for row in reader:
                 symbol = (row.get("SYMBOL") or "").strip().upper()
@@ -173,10 +173,10 @@ def main():
         fields = list(rna_register[0]); w = csv.DictWriter(f, fieldnames=fields, delimiter="\t"); w.writeheader(); w.writerows(rna_register)
     with OUT.joinpath("DAY5_CPC_TARGET_RNA_RUN030.tsv").open("w", newline="", encoding="utf-8") as f:
         fields = ["gene", "context", "dataset", "contrast", "baseMean", "log2FoldChange", "pvalue", "padj", "join_status"]
-        w = csv.DictWriter(f, fieldnames=fields, delimiter="\\t"); w.writeheader(); w.writerows(day5_rna_targets)
+        w = csv.DictWriter(f, fieldnames=fields, delimiter="\t"); w.writeheader(); w.writerows(day5_rna_targets)
     with OUT.joinpath("WANG2016_TARGET_EVIDENCE_RUN030.tsv").open("w", newline="", encoding="utf-8") as f:
         fields = list(target_evidence[0]); w = csv.DictWriter(f, fieldnames=fields, delimiter="\t"); w.writeheader(); w.writerows(target_evidence)
-    OUT.joinpath("STATUS_RUN030.txt").write_text("\\n".join([
+    OUT.joinpath("STATUS_RUN030.txt").write_text("\n".join([
         "RUN030=COMPLETED_WITH_HOLDS",
         "CONTEXTS=DAY5_CPC_AND_DAY7_EB_SEPARATE",
         "DAY5_CPC_CHIP_ATAC=HOLD_COORDINATE_SCHEMA",
@@ -188,7 +188,7 @@ def main():
         "GENOMEWIDE_H3K27ME3=NOT_AVAILABLE",
         "CROSS_CONTEXT_JOIN=NO",
         "CAUSALITY=NOT_ESTABLISHED",
-    ]) + "\\n", encoding="utf-8")
+    ]) + "\n", encoding="utf-8")
     print(json.dumps({"status": report["status"], "day7_overlaps": len(day7_hits),
                       "coordinate_audit": coordinate_audit, "source_count": len(manifest)}, indent=2))
 
