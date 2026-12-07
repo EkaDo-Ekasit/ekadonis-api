@@ -81,6 +81,10 @@ def fastq_for_sample(sample):
         with raw2.open("wb") as o2:
             for a,b in merged:
                 with b.open("rb") as f: shutil.copyfileobj(f,o2)
+    # Remove per-run temporary FASTQs after the merged sample FASTQ is safely written.
+    for a,b in merged:
+        a.unlink(missing_ok=True)
+        if b: b.unlink(missing_ok=True)
     clean1, clean2 = TRIM / f"{sid}_R1.fastq.gz", TRIM / f"{sid}_R2.fastq.gz"
     if paired:
         run(["fastp","-i",raw1,"-I",raw2,"-o",clean1,"-O",clean2,"--thread","4",
@@ -112,6 +116,9 @@ if not Path(str(bowtie_prefix)+".1.bt2").exists() and not Path(str(bowtie_prefix
 salmon_index = ref / "salmon_index"
 if not salmon_index.exists():
     run(["salmon","index","-t",transcripts,"-i",salmon_index,"--threads","6"])
+# The indexes are the reproducible reference inputs; release expanded FASTA copies to conserve runner disk.
+genome.unlink(missing_ok=True)
+transcripts.unlink(missing_ok=True)
 
 # Transcript-to-gene map and gene TSS table, preserving Ensembl IDs.
 tx2gene = META / "tx2gene.tsv"
@@ -147,6 +154,8 @@ for sample in manifest:
         cmd=["salmon","quant","-i",salmon_index,"-l","A","-o",qdir,"--threads","6"]
         cmd += ["-1",r1,"-2",r2] if r2 else ["-r",r1]
         run(cmd); quant_by_id[sid]=qdir/"quant.sf"
+        r1.unlink(missing_ok=True)
+        if r2: r2.unlink(missing_ok=True)
         continue
     sam = BAM / f"{sid}.sam"
     bam = BAM / f"{sid}.sorted.bam"
@@ -157,6 +166,8 @@ for sample in manifest:
     run(["samtools","sort","-@","4","-o",bam,BAM/f"{sid}.bam"])
     run(["samtools","index",bam])
     sam.unlink(missing_ok=True); (BAM/f"{sid}.bam").unlink(missing_ok=True)
+    r1.unlink(missing_ok=True)
+    if r2: r2.unlink(missing_ok=True)
     bam_by_id[sid]=bam
     if assay=="ATAC":
         peakdir=PEAKS/sid; peakdir.mkdir(exist_ok=True)
