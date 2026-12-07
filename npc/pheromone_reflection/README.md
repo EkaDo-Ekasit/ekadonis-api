@@ -77,3 +77,25 @@ processes pasted text locally and does not fetch or transmit data.
 
 No live agent network, external transport, webhook, credential or autonomous
 action is created by these files.
+
+
+## Research update — 2026-12-07
+
+See [NPC_RESEARCH_UPDATE_2026-12-07.md](NPC_RESEARCH_UPDATE_2026-12-07.md)
+for internal archive crosswalk and external research on ant navigation,
+A2A/MCP interoperability, and GitHub webhook validation.
+
+### New conceptual model
+
+- `SOCIAL_SIGNAL`: scoped signals shared with authorized subscribers.
+- `PRIVATE_CONTEXT`: local observations/context not automatically broadcast.
+- `REVIEW_FUSION`: compare both streams with source, time, permission,
+  independent corroboration and conflict checks.
+
+Do not equate message frequency, forwarding, popularity or ACK volume with truth.
+A2A (agent-to-agent) and MCP (agent-to-tool/resource) are future adapter
+candidates only. Neither adapter nor a live agent connection is implemented.
+
+Webhook payloads must be signature-verified before processing; secrets stay
+outside public source files and repositories. Global routing remains disabled
+by default.
