@@ -41,6 +41,14 @@ class PlanckFrequencyEnergyTests(unittest.TestCase):
         self.assertEqual(Decimal(periods["F1"]["period_ms"]), Decimal(periods["F1"]["period_s"]) * 1000)
         self.assertEqual(Decimal(periods["F2"]["period_fs"]), Decimal(periods["F2"]["period_s"]) * Decimal("1e15"))
 
+    def test_explicit_time_parameter_is_held_without_unit(self):
+        parameter = self.data["time_parameter"]
+        self.assertEqual(parameter["symbol"], "t")
+        self.assertEqual(parameter["raw_value"], "11.67")
+        self.assertIsNone(parameter["unit"])
+        self.assertEqual(parameter["status"], "UNKNOWN_SOURCE_HOLD")
+        self.assertTrue(self.data["validation"]["time_parameter_requires_unit_and_semantic_definition"])
+
     def test_synthetic_firewall(self):
         self.assertTrue(self.data["validation"]["synthetic_fixture"])
         self.assertFalse(self.data["validation"]["measured_data"])
