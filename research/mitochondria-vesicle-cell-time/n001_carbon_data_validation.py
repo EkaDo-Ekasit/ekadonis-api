@@ -19,7 +19,32 @@ def parse_time(value):
     except Exception:
         return None
 
-def check_carbon_flux(rows,out,policy):
+def check_carbon_calibrations(rows,out,policy):
+    if not isinstance(rows,list) or not rows:
+        issue(out,"C_CALIBRATION_MISSING","HIGH","Carbon analyzer calibration records are required"); return set()
+    valid=set()
+    threshold=(policy or {}).get("min_calibration_r_squared",0.995)
+    for i,cal in enumerate(rows):
+        for k in ("calibration_id","instrument_id","method","standard_id","calibrated_at","points"):
+            if not cal.get(k): issue(out,"C_CALIBRATION_PROVENANCE_MISSING","HIGH","Carbon calibration missing "+k,{"row":i})
+        if parse_time(cal.get("calibrated_at")) is None:
+            issue(out,"C_CALIBRATION_TIME_INVALID","HIGH","Calibration time must be timezone-aware ISO-8601",{"row":i})
+        pts=cal.get("points",[])
+        if not isinstance(pts,list) or len(pts)<2 or not all(isinstance(x,dict) and finite(x.get("reference")) and finite(x.get("observed")) for x in pts):
+            issue(out,"C_CALIBRATION_POINTS_INVALID","HIGH","At least two finite reference/observed calibration points required",{"row":i}); continue
+        xs=[x["reference"] for x in pts]; ys=[x["observed"] for x in pts]
+        xm=sum(xs)/len(xs); ym=sum(ys)/len(ys); den=sum((x-xm)**2 for x in xs)
+        if den<=0:
+            issue(out,"C_CALIBRATION_LEVELS_NOT_DISTINCT","HIGH","Calibration reference levels must be distinct",{"row":i}); continue
+        slope=sum((x-xm)*(y-ym) for x,y in zip(xs,ys))/den; intercept=ym-slope*xm
+        ss=sum((y-ym)**2 for y in ys); rr=sum((y-(slope*x+intercept))**2 for x,y in zip(xs,ys))
+        r2=1.0 if ss==0 and rr==0 else (0.0 if ss==0 else 1-rr/ss)
+        cal["computed_fit"]={"slope":slope,"intercept":intercept,"r_squared":r2}
+        if r2<threshold: issue(out,"C_CALIBRATION_R2_LOW","HIGH","Carbon calibration fit below configured threshold",{"row":i,"r_squared":r2,"threshold":threshold})
+        elif cal.get("calibration_id"): valid.add(cal["calibration_id"])
+    return valid
+
+def check_carbon_flux(rows,out,policy,calibration_ids=None):
     if not isinstance(rows,list) or not rows:
         issue(out,"C_FLUX_MISSING","HIGH","Carbon flux time series is required"); return
     allowed={"gross_fixation","net_exchange","respiration","dissolved_inorganic_carbon_change","organic_carbon_accumulation","carbon_export"}
@@ -43,6 +68,8 @@ def check_carbon_flux(rows,out,policy):
             issue(out,"C_FLUX_BASIS_INVALID","HIGH","Declare an explicit carbon amount basis",{"row":i})
         if r.get("calibration_status") not in ("valid","not_required_with_justification"):
             issue(out,"C_FLUX_CALIBRATION_UNCONFIRMED","MEDIUM","Calibration status must be supported by instrument record",{"row":i})
+        if calibration_ids is not None and r.get("calibration_id") not in calibration_ids:
+            issue(out,"C_FLUX_CALIBRATION_ID_UNRESOLVED","HIGH","Flux calibration_id does not resolve to a carbon calibration record",{"row":i,"calibration_id":r.get("calibration_id")})
         if t is not None and r.get("sample_id"):
             key=(r["sample_id"],t,r.get("flux_type"))
             if key in seen: issue(out,"C_FLUX_DUPLICATE","HIGH","Duplicate sample/time/flux-type record",{"row":i})
@@ -91,6 +118,8 @@ def check_isotopes(rows,out):
                 issue(out,"C13_ATOM_FRACTION_INVALID","HIGH","13C atom fractions must be within [0,1]",{"row":i,"field":k})
         if "delta13C_permil" in r and not finite(r["delta13C_permil"]):
             issue(out,"C13_DELTA_INVALID","HIGH","delta13C must be finite per mil",{"row":i})
+        if r.get("delta13C_permil") is not None and r.get("delta_scale") not in ("VPDB","VPDB-LSVEC"):
+            issue(out,"C13_DELTA_SCALE_MISSING","HIGH","Declare VPDB or VPDB-LSVEC scale for delta13C values",{"row":i})
         if r.get("mass_bias_correction_applied") is not True:
             issue(out,"C13_MASS_BIAS_UNCONFIRMED","MEDIUM","Mass-bias correction status must be documented",{"row":i})
         if r.get("blank_correction_applied") is not True:
@@ -154,7 +183,8 @@ def validate(data):
     out=list(upstream.get("issues",[]))
     c=data.get("carbon",{})
     policy=c.get("policy",{})
-    check_carbon_flux(c.get("flux_timeseries",[]),out,policy)
+    calibration_ids=check_carbon_calibrations(c.get("calibrations",[]),out,policy)
+    check_carbon_flux(c.get("flux_timeseries",[]),out,policy,calibration_ids)
     inventory=check_inventory(c.get("inventory_timeseries",[]),out,policy)
     check_isotopes(c.get("isotope_tracing",[]),out)
     check_materials(c.get("material_characterization"),out)
