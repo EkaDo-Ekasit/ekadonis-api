@@ -97,6 +97,36 @@
       ],
       "validation_status": "PENDING_REVIEW",
       "validation_notes": []
+    },
+    {
+      "from": "MITOCHONDRIAL_FUNCTION",
+      "to": "MOTS-c;HUMANIN;SHLP1-SHLP6",
+      "type": "MDP_METABOLIC_SIGNALING_RESEARCH_CONTEXT",
+      "evidence_status": "PEPTIDE_AND_MODEL_SPECIFIC_ASSOCIATION; NOT_GENERAL_CAUSATION",
+      "from_node_id": "N001:NODE:MITOCHONDRIAL_FUNCTION",
+      "to_node_ids": [
+        "N001:NODE:MOTS_C",
+        "N001:NODE:HUMANIN",
+        "N001:NODE:SHLP1",
+        "N001:NODE:SHLP2",
+        "N001:NODE:SHLP3",
+        "N001:NODE:SHLP4",
+        "N001:NODE:SHLP5",
+        "N001:NODE:SHLP6"
+      ],
+      "validation_status": "REVIEW_AND_PRIMARY_STUDY_SUPPORTED; TISSUE_AND_ASSAY_CONTEXT_REQUIRED",
+      "validation_notes": [
+        "MDPs have been studied in metabolic signaling and stress responses; effects vary by peptide and model.",
+        "Do not infer clinical efficacy, universal effects, or causal ATP production from genomic ORF annotation."
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_MDP_2020_REVIEW",
+        "SRC_MDP_2024_REVIEW",
+        "SRC_MOTS_C_2015",
+        "SRC_SHLP_2016"
+      ]
     }
   ],
   "global_constraints": [
