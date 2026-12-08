@@ -33,3 +33,11 @@ SOURCE → PERMISSION → KNOWLEDGE → EXCHANGE → INTEGRITY → HOLD
 
 ## Research quality
 Every claim must record source URL/DOI, publication year, primary/secondary status, species, tissue/cell type, assay, time context, limitations and evidence status. Genome coordinates require accession.version, assembly, strand, feature definition and coordinate convention. No sequence-level verification is claimed unless an alignment/feature audit was actually performed.
+
+## Global Cross-Room Registry
+- [Global Registry](./GLOBAL_CROSS_ROOM_REGISTRY.json)
+- [Relationship Audit](./GLOBAL_RELATIONSHIP_AUDIT.json)
+- [Shared Metadata Contract](./GLOBAL_REGISTRY_SCHEMA.md)
+- Canonical Node IDs: `N001:NODE:<NORMALIZED_LOCAL_ID>`; local IDs remain preserved as aliases.
+- Shared metadata: `source_id`, `reference_genome`, `evidence_grade`, `tissue`, `cell_type`, `cell_time`.
+- Structural endpoint resolution is not scientific proof; unresolved or directionally inconsistent relationships remain HOLD.
