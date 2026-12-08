@@ -82,5 +82,7 @@
     "Unknown remains UNKNOWN; unsupported remains HOLD",
     "No wet-lab execution or clinical validation claimed"
   ],
-  "validation_state": "PENDING_GITHUB_ACTIONS"
+  "validation_state": "PENDING_GITHUB_ACTIONS",
+  "created_at_local": "2026-12-08T15:06:00+07:00",
+  "time_basis": "Asia/Bangkok; ISO-8601 offset-aware timestamp"
 }
