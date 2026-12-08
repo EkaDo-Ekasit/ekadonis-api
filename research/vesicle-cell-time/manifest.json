@@ -96,6 +96,38 @@
       "year": 2024,
       "topic": "Engineered mitochondria and MTS targeting strategies",
       "status": "PUBLISHED_REVIEW"
+    },
+    {
+      "id": "E13",
+      "doi": "10.1172/JCI158449",
+      "pmid": "35499074",
+      "pmcid": "PMC9057581",
+      "year": 2022,
+      "topic": "Mitochondria-derived peptides: Humanin, MOTS-c, SHLP1-6",
+      "status": "PUBLISHED_REVIEW"
+    },
+    {
+      "id": "E14",
+      "doi": "10.1152/ajpendo.00249.2020",
+      "pmid": "32776825",
+      "pmcid": "PMC7750512",
+      "year": 2020,
+      "topic": "MDPs in energy metabolism and mitochondrial retrograde signaling",
+      "status": "PUBLISHED_REVIEW"
+    },
+    {
+      "id": "E15",
+      "pmcid": "PMC10838678",
+      "year": 2024,
+      "topic": "MDP genomic origins and peptide sequences",
+      "status": "PUBLISHED_REVIEW"
+    },
+    {
+      "id": "E16",
+      "doi": "10.1038/s41598-023-41053-0",
+      "year": 2023,
+      "topic": "Evolutionary selection in Humanin and SHLP6",
+      "status": "PUBLISHED_PRIMARY_RESEARCH"
     }
   ],
   "data_fields": [
@@ -134,7 +166,12 @@
     "recipient_system",
     "uptake_evidence",
     "endosomal_escape_evidence",
-    "functional_delivery_evidence"
+    "functional_delivery_evidence",
+    "mdp_name",
+    "mdp_genomic_origin",
+    "mdp_sequence_accession",
+    "mdp_assay",
+    "mdp_vesicle_association_evidence"
   ],
   "guardrails": [
     "Do not equate EV, SV and GUV",
@@ -167,6 +204,24 @@
       "wet_lab": "NOT_EXECUTED",
       "clinical_validation": "NOT_ESTABLISHED",
       "runtime_activation": false
+    },
+    "mdp_clarification_2026_12_08": {
+      "user_term": "Mito organelle mitochondria drive peptide",
+      "provisional_mapping": "mitochondria-derived peptides (MDPs)",
+      "examples": [
+        "Humanin",
+        "MOTS-c",
+        "SHLP1",
+        "SHLP2",
+        "SHLP3",
+        "SHLP4",
+        "SHLP5",
+        "SHLP6"
+      ],
+      "mdp_is_mts": false,
+      "vesicle_loading_requires_direct_assay": true,
+      "complete_clock_transfer": "UNKNOWN",
+      "mode": "SIMULATION_ONLY"
     }
   }
 }
