@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; CO2_WATER_O2_PHOTOSYNTHESIS_ATLAS_APPENDED",
+  "status": "APPEND_ONLY; CO2_WATER_O2_PHOTOSYNTHESIS_ATLAS_APPENDED; O2_CO2_ISOTOPE_THREE_STREAM_MEASUREMENT_APPENDED",
   "generated_on": "2026-12-08",
   "repository": {
     "name": "EkaDo-Ekasit/ekadonis-api",
@@ -612,6 +612,62 @@
       "source_type": "peer_reviewed_review",
       "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-physchem-052516-044820",
       "scope": "Oxygen-evolving complex, Mn4CaO5 cluster and S-state mechanism."
+    },
+    {
+      "source_id": "SRC_O2_EVOLUTION_METHODS_2024",
+      "title": "Measurements of Oxygen Evolution in Photosynthesis",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38649570/",
+      "scope": "Clark-type electrode and MIMS comparison.",
+      "source_type": "peer_reviewed_primary_or_methods_or_review"
+    },
+    {
+      "source_id": "SRC_LEAF_STABLE_ISOTOPE_MIMS_2024",
+      "title": "Measurement of O2 Uptake and Evolution in Leaves In Vivo Using Stable Isotopes and MIMS",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38649571/",
+      "scope": "Stable isotope MIMS for O2 uptake/evolution.",
+      "source_type": "peer_reviewed_primary_or_methods_or_review"
+    },
+    {
+      "source_id": "SRC_PHOTORESPIRATORY_O2_EXCHANGE_2024",
+      "title": "Measurement of Photorespiratory Oxygen Exchange by MIMS",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38861086/",
+      "scope": "Separating oxygen evolution, uptake and CO2 assimilation.",
+      "source_type": "peer_reviewed_primary_or_methods_or_review"
+    },
+    {
+      "source_id": "SRC_PHOTOSYNTHETIC_GAS_EXCHANGE_GUIDE_2023",
+      "title": "A guide to photosynthetic gas exchange measurements",
+      "year": 2023,
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/pce.14815",
+      "scope": "IRGA calibration, leak checks and gas exchange best practice.",
+      "source_type": "peer_reviewed_primary_or_methods_or_review"
+    },
+    {
+      "source_id": "SRC_LABELLED_WATER_BICARBONATE_1980",
+      "title": "Isotopic composition of photosynthetic O2 flash yields in the presence of H2-18O and HC-18O3",
+      "year": 1980,
+      "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1016/0014-5793%2880%2980022-6",
+      "scope": "Classic labelled water and bicarbonate experiment.",
+      "source_type": "peer_reviewed_primary_or_methods_or_review"
+    },
+    {
+      "source_id": "SRC_TIME_RESOLVED_MIMS_ISOTOPE_2013",
+      "title": "Studying the oxidation of water to molecular oxygen by time-resolved MIMS",
+      "year": 2013,
+      "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2013.00473/full",
+      "scope": "O2 isotopologues and isotope-fraction interpretation.",
+      "source_type": "peer_reviewed_primary_or_methods_or_review"
+    },
+    {
+      "source_id": "SRC_BICARBONATE_WATER_ISOTOPE_EXCHANGE_2024",
+      "title": "Rapid oxygen isotopic exchange between bicarbonate and water during photosynthesis",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38688041/",
+      "scope": "Contested interpretation; retain as replication-required.",
+      "source_type": "peer_reviewed_primary_or_methods_or_review"
     }
   ],
   "nodes": [
@@ -6562,6 +6618,366 @@
       "validation_notes": [
         "Photosynthetic mechanism indexed as comparative biology; not a human-cell pathway."
       ]
+    },
+    {
+      "node_id": "N001:NODE:O2_FLUX_MEASUREMENT",
+      "canonical_label": "O2_FLUX_MEASUREMENT_AND_NET_EXCHANGE",
+      "legacy_local_id": "O2_FLUX_MEASUREMENT",
+      "room_codes": [
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_O2_EVOLUTION_METHODS_2024",
+        "SRC_LEAF_STABLE_ISOTOPE_MIMS_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_METHOD_SUPPORTED; NO_LOCAL_MEASUREMENT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": [
+        "plants",
+        "algae",
+        "cyanobacteria"
+      ],
+      "validation_notes": [
+        "Method architecture only; no local assay, calibration or isotope experiment performed."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:CO2_FLUX_MEASUREMENT",
+      "canonical_label": "CO2_UPTAKE_AND_ASSIMILATION_MEASUREMENT",
+      "legacy_local_id": "CO2_FLUX_MEASUREMENT",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_PHOTOSYNTHETIC_GAS_EXCHANGE_GUIDE_2023"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_METHOD_SUPPORTED; NO_LOCAL_MEASUREMENT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": [
+        "plants",
+        "algae",
+        "cyanobacteria"
+      ],
+      "validation_notes": [
+        "Method architecture only; no local assay, calibration or isotope experiment performed."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:OXYGEN_ISOTOPOLOGUES",
+      "canonical_label": "OXYGEN_ISOTOPOLOGUE_M32_M34_M36",
+      "legacy_local_id": "OXYGEN_ISOTOPOLOGUES",
+      "room_codes": [
+        "01",
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_TIME_RESOLVED_MIMS_ISOTOPE_2013"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_METHOD_SUPPORTED; NO_LOCAL_MEASUREMENT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": [
+        "plants",
+        "algae",
+        "cyanobacteria"
+      ],
+      "validation_notes": [
+        "Method architecture only; no local assay, calibration or isotope experiment performed."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:H2_18O_TRACER",
+      "canonical_label": "H2_18O_SUBSTRATE_WATER_TRACING",
+      "legacy_local_id": "H2_18O_TRACER",
+      "room_codes": [
+        "01",
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_LABELLED_WATER_BICARBONATE_1980"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_METHOD_SUPPORTED; NO_LOCAL_MEASUREMENT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": [
+        "plants",
+        "algae",
+        "cyanobacteria"
+      ],
+      "validation_notes": [
+        "Method architecture only; no local assay, calibration or isotope experiment performed."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:C18O2_TRACER",
+      "canonical_label": "C18O2_AND_BICARBONATE_EXCHANGE_TRACING",
+      "legacy_local_id": "C18O2_TRACER",
+      "room_codes": [
+        "01",
+        "03"
+      ],
+      "source_id": [
+        "SRC_LABELLED_WATER_BICARBONATE_1980",
+        "SRC_BICARBONATE_WATER_ISOTOPE_EXCHANGE_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_METHOD_SUPPORTED; NO_LOCAL_MEASUREMENT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": [
+        "plants",
+        "algae",
+        "cyanobacteria"
+      ],
+      "validation_notes": [
+        "Method architecture only; no local assay, calibration or isotope experiment performed."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:MIMS",
+      "canonical_label": "MEMBRANE_INLET_MASS_SPECTROMETRY",
+      "legacy_local_id": "MIMS",
+      "room_codes": [
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_O2_EVOLUTION_METHODS_2024",
+        "SRC_LEAF_STABLE_ISOTOPE_MIMS_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_METHOD_SUPPORTED; NO_LOCAL_MEASUREMENT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": [
+        "plants",
+        "algae",
+        "cyanobacteria"
+      ],
+      "validation_notes": [
+        "Method architecture only; no local assay, calibration or isotope experiment performed."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:IRGA",
+      "canonical_label": "INFRARED_GAS_ANALYZER",
+      "legacy_local_id": "IRGA",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_PHOTOSYNTHETIC_GAS_EXCHANGE_GUIDE_2023"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_METHOD_SUPPORTED; NO_LOCAL_MEASUREMENT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": [
+        "plants",
+        "algae",
+        "cyanobacteria"
+      ],
+      "validation_notes": [
+        "Method architecture only; no local assay, calibration or isotope experiment performed."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:O2_GROSS_NET_SEPARATION",
+      "canonical_label": "GROSS_O2_EVOLUTION_VS_NET_O2_BALANCE",
+      "legacy_local_id": "O2_GROSS_NET_SEPARATION",
+      "room_codes": [
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_PHOTORESPIRATORY_O2_EXCHANGE_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_METHOD_SUPPORTED; NO_LOCAL_MEASUREMENT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": [
+        "plants",
+        "algae",
+        "cyanobacteria"
+      ],
+      "validation_notes": [
+        "Method architecture only; no local assay, calibration or isotope experiment performed."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:ISOTOPE_EXCHANGE_CONFOUND",
+      "canonical_label": "BICARBONATE_WATER_OXYGEN_ISOTOPE_EXCHANGE_CONFOUND",
+      "legacy_local_id": "ISOTOPE_EXCHANGE_CONFOUND",
+      "room_codes": [
+        "01",
+        "03"
+      ],
+      "source_id": [
+        "SRC_BICARBONATE_WATER_ISOTOPE_EXCHANGE_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_METHOD_SUPPORTED; NO_LOCAL_MEASUREMENT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": [
+        "plants",
+        "algae",
+        "cyanobacteria"
+      ],
+      "validation_notes": [
+        "Method architecture only; no local assay, calibration or isotope experiment performed."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:THREE_STREAM_QC",
+      "canonical_label": "THREE_STREAM_INDEPENDENT_QC_AND_TIME_JOIN",
+      "legacy_local_id": "THREE_STREAM_QC",
+      "room_codes": [
+        "01",
+        "03",
+        "04",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_O2_EVOLUTION_METHODS_2024",
+        "SRC_PHOTOSYNTHETIC_GAS_EXCHANGE_GUIDE_2023",
+        "SRC_TIME_RESOLVED_MIMS_ISOTOPE_2013"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_METHOD_SUPPORTED; NO_LOCAL_MEASUREMENT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": [
+        "plants",
+        "algae",
+        "cyanobacteria"
+      ],
+      "validation_notes": [
+        "Method architecture only; no local assay, calibration or isotope experiment performed."
+      ]
     }
   ],
   "relationships": [
@@ -8801,6 +9217,249 @@
         "Do not infer that O2 atoms originate from CO2; oxygenic photosynthesis releases O2 from water oxidation."
       ],
       "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:O2CO2:MEAS:001",
+      "source_room": "03",
+      "from": "O2_FLUX_MEASUREMENT",
+      "to": "MIMS",
+      "from_node_id": "N001:NODE:O2_FLUX_MEASUREMENT",
+      "to_node_ids": [
+        "N001:NODE:MIMS"
+      ],
+      "relation_type": "GROSS_EVOLUTION_AND_UPTAKE_CAN_BE_RESOLVED",
+      "normalized_relation_type": "GROSS_EVOLUTION_AND_UPTAKE_CAN_BE_RESOLVED",
+      "source_id": [
+        "SRC_O2_EVOLUTION_METHODS_2024",
+        "SRC_LEAF_STABLE_ISOTOPE_MIMS_2024",
+        "SRC_PHOTORESPIRATORY_O2_EXCHANGE_2024",
+        "SRC_PHOTOSYNTHETIC_GAS_EXCHANGE_GUIDE_2023",
+        "SRC_LABELLED_WATER_BICARBONATE_1980",
+        "SRC_TIME_RESOLVED_MIMS_ISOTOPE_2013",
+        "SRC_BICARBONATE_WATER_ISOTOPE_EXCHANGE_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_METHOD_SUPPORTED; NO_LOCAL_MEASUREMENT",
+      "validation_notes": [
+        "Do not infer local experimental results from literature methods."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:O2CO2:MEAS:002",
+      "source_room": "03",
+      "from": "CO2_FLUX_MEASUREMENT",
+      "to": "IRGA",
+      "from_node_id": "N001:NODE:CO2_FLUX_MEASUREMENT",
+      "to_node_ids": [
+        "N001:NODE:IRGA"
+      ],
+      "relation_type": "NET_CO2_ASSIMILATION_MEASURED_IN_SEPARATE_STREAM",
+      "normalized_relation_type": "NET_CO2_ASSIMILATION_MEASURED_IN_SEPARATE_STREAM",
+      "source_id": [
+        "SRC_O2_EVOLUTION_METHODS_2024",
+        "SRC_LEAF_STABLE_ISOTOPE_MIMS_2024",
+        "SRC_PHOTORESPIRATORY_O2_EXCHANGE_2024",
+        "SRC_PHOTOSYNTHETIC_GAS_EXCHANGE_GUIDE_2023",
+        "SRC_LABELLED_WATER_BICARBONATE_1980",
+        "SRC_TIME_RESOLVED_MIMS_ISOTOPE_2013",
+        "SRC_BICARBONATE_WATER_ISOTOPE_EXCHANGE_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_METHOD_SUPPORTED; NO_LOCAL_MEASUREMENT",
+      "validation_notes": [
+        "Do not infer local experimental results from literature methods."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:O2CO2:MEAS:003",
+      "source_room": "03",
+      "from": "H2_18O_TRACER",
+      "to": "OXYGEN_ISOTOPOLOGUES",
+      "from_node_id": "N001:NODE:H2_18O_TRACER",
+      "to_node_ids": [
+        "N001:NODE:OXYGEN_ISOTOPOLOGUES"
+      ],
+      "relation_type": "LABELLED_WATER_OXYGEN_SOURCE_TRACING",
+      "normalized_relation_type": "LABELLED_WATER_OXYGEN_SOURCE_TRACING",
+      "source_id": [
+        "SRC_O2_EVOLUTION_METHODS_2024",
+        "SRC_LEAF_STABLE_ISOTOPE_MIMS_2024",
+        "SRC_PHOTORESPIRATORY_O2_EXCHANGE_2024",
+        "SRC_PHOTOSYNTHETIC_GAS_EXCHANGE_GUIDE_2023",
+        "SRC_LABELLED_WATER_BICARBONATE_1980",
+        "SRC_TIME_RESOLVED_MIMS_ISOTOPE_2013",
+        "SRC_BICARBONATE_WATER_ISOTOPE_EXCHANGE_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_METHOD_SUPPORTED; NO_LOCAL_MEASUREMENT",
+      "validation_notes": [
+        "Do not infer local experimental results from literature methods."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:O2CO2:MEAS:004",
+      "source_room": "03",
+      "from": "C18O2_TRACER",
+      "to": "ISOTOPE_EXCHANGE_CONFOUND",
+      "from_node_id": "N001:NODE:C18O2_TRACER",
+      "to_node_ids": [
+        "N001:NODE:ISOTOPE_EXCHANGE_CONFOUND"
+      ],
+      "relation_type": "REQUIRES_WATER_EXCHANGE_ASSESSMENT",
+      "normalized_relation_type": "REQUIRES_WATER_EXCHANGE_ASSESSMENT",
+      "source_id": [
+        "SRC_O2_EVOLUTION_METHODS_2024",
+        "SRC_LEAF_STABLE_ISOTOPE_MIMS_2024",
+        "SRC_PHOTORESPIRATORY_O2_EXCHANGE_2024",
+        "SRC_PHOTOSYNTHETIC_GAS_EXCHANGE_GUIDE_2023",
+        "SRC_LABELLED_WATER_BICARBONATE_1980",
+        "SRC_TIME_RESOLVED_MIMS_ISOTOPE_2013",
+        "SRC_BICARBONATE_WATER_ISOTOPE_EXCHANGE_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_METHOD_SUPPORTED; NO_LOCAL_MEASUREMENT",
+      "validation_notes": [
+        "Do not infer local experimental results from literature methods."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:O2CO2:MEAS:005",
+      "source_room": "03",
+      "from": "O2_GROSS_NET_SEPARATION",
+      "to": "O2_FLUX_MEASUREMENT",
+      "from_node_id": "N001:NODE:O2_GROSS_NET_SEPARATION",
+      "to_node_ids": [
+        "N001:NODE:O2_FLUX_MEASUREMENT"
+      ],
+      "relation_type": "NET_O2_IS_NOT_GROSS_EVOLUTION_WHEN_UPTAKE_OCCURS",
+      "normalized_relation_type": "NET_O2_IS_NOT_GROSS_EVOLUTION_WHEN_UPTAKE_OCCURS",
+      "source_id": [
+        "SRC_O2_EVOLUTION_METHODS_2024",
+        "SRC_LEAF_STABLE_ISOTOPE_MIMS_2024",
+        "SRC_PHOTORESPIRATORY_O2_EXCHANGE_2024",
+        "SRC_PHOTOSYNTHETIC_GAS_EXCHANGE_GUIDE_2023",
+        "SRC_LABELLED_WATER_BICARBONATE_1980",
+        "SRC_TIME_RESOLVED_MIMS_ISOTOPE_2013",
+        "SRC_BICARBONATE_WATER_ISOTOPE_EXCHANGE_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_METHOD_SUPPORTED; NO_LOCAL_MEASUREMENT",
+      "validation_notes": [
+        "Do not infer local experimental results from literature methods."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:O2CO2:MEAS:006",
+      "source_room": "03",
+      "from": "THREE_STREAM_QC",
+      "to": "O2_FLUX_MEASUREMENT",
+      "from_node_id": "N001:NODE:THREE_STREAM_QC",
+      "to_node_ids": [
+        "N001:NODE:O2_FLUX_MEASUREMENT"
+      ],
+      "relation_type": "INDEPENDENT_QC_BEFORE_TIME_JOIN",
+      "normalized_relation_type": "INDEPENDENT_QC_BEFORE_TIME_JOIN",
+      "source_id": [
+        "SRC_O2_EVOLUTION_METHODS_2024",
+        "SRC_LEAF_STABLE_ISOTOPE_MIMS_2024",
+        "SRC_PHOTORESPIRATORY_O2_EXCHANGE_2024",
+        "SRC_PHOTOSYNTHETIC_GAS_EXCHANGE_GUIDE_2023",
+        "SRC_LABELLED_WATER_BICARBONATE_1980",
+        "SRC_TIME_RESOLVED_MIMS_ISOTOPE_2013",
+        "SRC_BICARBONATE_WATER_ISOTOPE_EXCHANGE_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_METHOD_SUPPORTED; NO_LOCAL_MEASUREMENT",
+      "validation_notes": [
+        "Do not infer local experimental results from literature methods."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:O2CO2:MEAS:007",
+      "source_room": "03",
+      "from": "THREE_STREAM_QC",
+      "to": "CO2_FLUX_MEASUREMENT",
+      "from_node_id": "N001:NODE:THREE_STREAM_QC",
+      "to_node_ids": [
+        "N001:NODE:CO2_FLUX_MEASUREMENT"
+      ],
+      "relation_type": "INDEPENDENT_QC_BEFORE_TIME_JOIN",
+      "normalized_relation_type": "INDEPENDENT_QC_BEFORE_TIME_JOIN",
+      "source_id": [
+        "SRC_O2_EVOLUTION_METHODS_2024",
+        "SRC_LEAF_STABLE_ISOTOPE_MIMS_2024",
+        "SRC_PHOTORESPIRATORY_O2_EXCHANGE_2024",
+        "SRC_PHOTOSYNTHETIC_GAS_EXCHANGE_GUIDE_2023",
+        "SRC_LABELLED_WATER_BICARBONATE_1980",
+        "SRC_TIME_RESOLVED_MIMS_ISOTOPE_2013",
+        "SRC_BICARBONATE_WATER_ISOTOPE_EXCHANGE_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_METHOD_SUPPORTED; NO_LOCAL_MEASUREMENT",
+      "validation_notes": [
+        "Do not infer local experimental results from literature methods."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:O2CO2:MEAS:008",
+      "source_room": "03",
+      "from": "THREE_STREAM_QC",
+      "to": "OXYGEN_ISOTOPOLOGUES",
+      "from_node_id": "N001:NODE:THREE_STREAM_QC",
+      "to_node_ids": [
+        "N001:NODE:OXYGEN_ISOTOPOLOGUES"
+      ],
+      "relation_type": "INDEPENDENT_QC_BEFORE_TIME_JOIN",
+      "normalized_relation_type": "INDEPENDENT_QC_BEFORE_TIME_JOIN",
+      "source_id": [
+        "SRC_O2_EVOLUTION_METHODS_2024",
+        "SRC_LEAF_STABLE_ISOTOPE_MIMS_2024",
+        "SRC_PHOTORESPIRATORY_O2_EXCHANGE_2024",
+        "SRC_PHOTOSYNTHETIC_GAS_EXCHANGE_GUIDE_2023",
+        "SRC_LABELLED_WATER_BICARBONATE_1980",
+        "SRC_TIME_RESOLVED_MIMS_ISOTOPE_2013",
+        "SRC_BICARBONATE_WATER_ISOTOPE_EXCHANGE_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_METHOD_SUPPORTED; NO_LOCAL_MEASUREMENT",
+      "validation_notes": [
+        "Do not infer local experimental results from literature methods."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:O2CO2:MEAS:009",
+      "source_room": "03",
+      "from": "ISOTOPE_EXCHANGE_CONFOUND",
+      "to": "H2_18O_TRACER",
+      "from_node_id": "N001:NODE:ISOTOPE_EXCHANGE_CONFOUND",
+      "to_node_ids": [
+        "N001:NODE:H2_18O_TRACER"
+      ],
+      "relation_type": "CONTROL_FOR_BICARBONATE_WATER_OXYGEN_EXCHANGE",
+      "normalized_relation_type": "CONTROL_FOR_BICARBONATE_WATER_OXYGEN_EXCHANGE",
+      "source_id": [
+        "SRC_O2_EVOLUTION_METHODS_2024",
+        "SRC_LEAF_STABLE_ISOTOPE_MIMS_2024",
+        "SRC_PHOTORESPIRATORY_O2_EXCHANGE_2024",
+        "SRC_PHOTOSYNTHETIC_GAS_EXCHANGE_GUIDE_2023",
+        "SRC_LABELLED_WATER_BICARBONATE_1980",
+        "SRC_TIME_RESOLVED_MIMS_ISOTOPE_2013",
+        "SRC_BICARBONATE_WATER_ISOTOPE_EXCHANGE_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_METHOD_SUPPORTED; NO_LOCAL_MEASUREMENT",
+      "validation_notes": [
+        "Do not infer local experimental results from literature methods."
+      ],
+      "preserved_original": true
     }
   ],
   "audit_summary": {
@@ -8874,9 +9533,9 @@
       "numt_exclusion": "NOT_RUN",
       "genomic_origin_grade": "U_HOLD"
     },
-    "node_count": 125,
-    "relationship_count": 53,
-    "source_count": 38,
+    "node_count": 204,
+    "relationship_count": 115,
+    "source_count": 69,
     "generated_on": "2026-12-08",
     "status": "APPEND_ONLY; ACQUISITION_PENDING; BIOLOGICAL_ORIGIN_HOLD",
     "latest_research_cycle": {
@@ -8941,6 +9600,7 @@
       ],
       "rooms_updated": 6,
       "scientific_correction": "O2 originates from water oxidation; CO2 fixation is a distinct reaction network."
-    }
+    },
+    "last_cycle": "N001-O2-CO2-ISOTOPE-MEASUREMENT-2026-12-08"
   }
 }
