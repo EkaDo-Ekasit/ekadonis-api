@@ -92,6 +92,36 @@
       "validation_status": "PENDING_SOURCE_AUDIT",
       "validation_notes": [],
       "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json"
+    },
+    {
+      "from": "MITOCHONDRIAL_GENOME",
+      "to": "HUMANIN;MOTS-c;SHLP1-SHLP6",
+      "type": "MDP_CANDIDATE_LOCUS_AND_NUMT_CONFOUND",
+      "evidence_status": "REFERENCE_INTERVALS_AND_LITERATURE_LOCUS_SUPPORTED; NUMT_EXCLUSION_NOT_RUN",
+      "from_node_id": "N001:NODE:MITOCHONDRIAL_GENOME",
+      "to_node_ids": [
+        "N001:NODE:HUMANIN",
+        "N001:NODE:MOTS_C",
+        "N001:NODE:SHLP1",
+        "N001:NODE:SHLP2",
+        "N001:NODE:SHLP3",
+        "N001:NODE:SHLP4",
+        "N001:NODE:SHLP5",
+        "N001:NODE:SHLP6"
+      ],
+      "validation_status": "COORDINATE_AUDIT_B_IN_SILICO; GENOMIC_ORIGIN_U_HOLD",
+      "validation_notes": [
+        "Candidate intervals are recorded against NC_012920.1 in 1-based closed coordinates; selected coding sequences were extracted from a public GenBank mirror, not checksum-compared to direct NCBI download.",
+        "GRCh38.p14, RHNumtS.2 and MTRNR2L paralog comparisons were not run; do not assign sample-level origin to mtDNA."
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "U",
+      "source_id": [
+        "SRC_NCBI_MT_REF",
+        "SRC_NUMT_RHNUMTS2",
+        "SRC_NUMT_REVIEW_2023",
+        "SRC_MDP_2024_REVIEW"
+      ]
     }
   ],
   "global_constraints": [
