@@ -1,0 +1,11 @@
+{
+  "protocol": "ARAYA-ECHO-ROOM-A",
+  "sequence": 4,
+  "event_id": "ECHO-CHROMOSOME-CROSSLINK-UPDATE-0004",
+  "source": "CHATGPT_GITHUB_CONNECTOR_USER_REQUEST",
+  "destination": "NEBULA-N001-GITHUB-ECHO",
+  "event_time": "2026-12-08T17:42:20+07:00",
+  "payload": "Append-only Evolution Echo directive and chromosome crosslink registry documentation created; chromosome-specific mappings remain HOLD until source files, species, assemblies, and coordinates are verified.",
+  "lineage_previous_sha256": "cc4857f23b184ea834b2348bf0a4f409511d5c48b0498a38dfbc1f056f67fd3d",
+  "execution_authorized": false
+}
