@@ -242,6 +242,32 @@
         "N001:NODE:SHLP5",
         "N001:NODE:SHLP6"
       ]
+    },
+    {
+      "from": "HUMANIN_AND_MTRNR2L_PARALOGS",
+      "to": "ORGAN_SIGNAL_NETWORK",
+      "type": "PARALOG_EXPRESSION_AND_SIGNALING_CONFOUND",
+      "evidence_status": "ALIGNMENT_WORK_PACKAGE_CREATED; SEQUENCE_ALIGNMENT_NOT_RUN; GENOMIC_ORIGIN_U_HOLD",
+      "from_node_id": "N001:NODE:HUMANIN_AND_MTRNR2L_PARALOGS",
+      "to_node_ids": [
+        "N001:NODE:GRCH38_P14_ASSEMBLY",
+        "N001:NODE:RHNUMTS2_CATALOG",
+        "N001:NODE:MTRNR2L_PARALOG_SET"
+      ],
+      "validation_status": "NOT_RUN",
+      "validation_notes": [
+        "MTRNR2L loci may be nuclear transcript sources; expression and peptide products require independent evidence.",
+        "Do not merge nuclear humanin-like paralog signals with mtDNA-derived peptide evidence.",
+        "No receptor identity or functional causality inferred."
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "U",
+      "source_id": [
+        "SRC_NCBI_GRCH38_P14",
+        "SRC_RHNUMTS2_HG18",
+        "SRC_NCBI_MTRNR2L1_13"
+      ],
+      "appended": true
     }
   ],
   "global_constraints": [
