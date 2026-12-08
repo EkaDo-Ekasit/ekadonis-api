@@ -27,7 +27,7 @@ source_file_sha256, retrieved_at, processing_commit, evidence_status.
 
 ## Known public-source coordinate metadata
 
-- GSM2101276 (Wang Day-7 EB ISL1 ChIP): GEO states mm9; Bowtie 2.2.4; MACS 1.4.2; PeakAnalyzer 1.4. Supplementary BED is a nearest-TSS annotated BED. Raw coordinate rows have not yet been imported or independently parsed.
+- GSE79700 (Wang Day-7 EB RNA-seq) contains GSM2101278 control shRNA and GSM2101279 Isl1 knockdown shRNA; GSM2101279 provides the Cuffdiff gene_exp.diff.xls condition-level table, not per-replicate raw counts.\n- GSM2101276 (Wang Day-7 EB ISL1 ChIP): GEO states mm9; Bowtie 2.2.4; MACS 1.4.2; PeakAnalyzer 1.4. Supplementary BED is a nearest-TSS annotated BED. Raw coordinate rows have not yet been imported or independently parsed.
 - GSM2101277 (Wang Day-7 EB JMJD3 ChIP): GEO states mm9; same processing description; supplementary nearest-TSS annotated BED.
 - GSM2176274 (Dobreva Day-5 CPC ATAC): GEO states mm9; Bowtie2; SAMtools filtering; Picard duplicate removal; MACS14; annotated BED peak file.
 - GSE126400 Day-5 CPC ISL1 ChIP provides a merged bigWig and peak text file. GEO summary identifies the CPC stage; the exact assembly and coordinate schema for each downloadable file must be verified before a coordinate join.
@@ -58,3 +58,15 @@ BED convention is generally 0-based, half-open, but this project must confirm th
 - Day-5 CPC and Day-7 EB remain separate strata
 - sample IDs and source links survive every transformation
 - test fixture includes a known interval with documented coordinate semantics
+
+
+## Actual downloaded coordinate audit — GitHub Actions run 47962618432
+
+- Day-5 CPC ATAC: 26,429 valid raw BED-like intervals, 15,351 unique annotated gene symbols.
+- Day-7 EB ISL1 ChIP: 2,499 valid raw intervals, 2,049 unique annotated symbols.
+- Day-7 EB JMJD3 ChIP: 12,135 valid raw intervals, 4,524 unique annotated symbols.
+- Combined per-peak export: 41,063 rows in reports/cardiac_genomics/peak_coordinates.tsv.
+- Day-5 CPC ATAC-to-RNA symbol join: 13,712 matched genes; expression table contains 20,701 symbols and per-replicate raw count/RPKM columns.
+- Day-7 EB ChIP-to-Cuffdiff gene join: 3,321 matched genes; condition-level values for control and shIsl1, not per-replicate expression.
+- MACS XLS peak row counts: ISL1 2,499; JMJD3 13,139. The PeakAnalyzer BED for JMJD3 has 12,135 intervals; preserve both source representations and do not treat them as interchangeable.
+- Genome build is mm9 in the relevant GEO sample metadata. Coordinates remain raw as supplied; coordinate origin/interval convention is not independently certified. No liftover.
