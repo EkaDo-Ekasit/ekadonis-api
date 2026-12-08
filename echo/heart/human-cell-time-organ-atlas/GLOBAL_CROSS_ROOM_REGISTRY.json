@@ -5356,6 +5356,287 @@
       "validation_notes": [
         "Pathway-level literature/database context; not evidence of flux or enzyme activity in a specific person/sample."
       ]
+    },
+    {
+      "node_id": "N001:NODE:PHENYLALANINE",
+      "canonical_label": "PHENYLALANINE",
+      "legacy_local_id": "PHENYLALANINE",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_AA_NCBI_ESSENTIAL",
+        "SRC_AA_NCBI_BOOKSHELF_SYNTHESIS"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "PATHWAY_OR_CONCEPT_CONTEXT; SAMPLE_LEVEL_ACTIVITY_NOT_ESTABLISHED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens",
+      "validation_notes": [
+        "Concept/pathway node added to resolve cross-room references; does not imply sample-level measurement."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:PROTEIN_SYNTHESIS",
+      "canonical_label": "PROTEIN_SYNTHESIS",
+      "legacy_local_id": "PROTEIN_SYNTHESIS",
+      "room_codes": [
+        "02",
+        "03"
+      ],
+      "source_id": [
+        "SRC_AA_REACTOME_71291"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "PATHWAY_OR_CONCEPT_CONTEXT; SAMPLE_LEVEL_ACTIVITY_NOT_ESTABLISHED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens",
+      "validation_notes": [
+        "Concept/pathway node added to resolve cross-room references; does not imply sample-level measurement."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:MITOCHONDRIAL_DERIVED_PEPTIDES",
+      "canonical_label": "MITOCHONDRIAL_DERIVED_PEPTIDE_CANDIDATES",
+      "legacy_local_id": "MITOCHONDRIAL_DERIVED_PEPTIDES",
+      "room_codes": [
+        "02",
+        "04"
+      ],
+      "source_id": [
+        "SRC_AA_REACTOME_71291"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "PATHWAY_OR_CONCEPT_CONTEXT; SAMPLE_LEVEL_ACTIVITY_NOT_ESTABLISHED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens",
+      "validation_notes": [
+        "Concept/pathway node added to resolve cross-room references; does not imply sample-level measurement."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:GLUTATHIONE",
+      "canonical_label": "GLUTATHIONE",
+      "legacy_local_id": "GLUTATHIONE",
+      "room_codes": [
+        "03",
+        "04",
+        "05"
+      ],
+      "source_id": [
+        "SRC_AA_CSH_PERSPECTIVES_2021"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "PATHWAY_OR_CONCEPT_CONTEXT; SAMPLE_LEVEL_ACTIVITY_NOT_ESTABLISHED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens",
+      "validation_notes": [
+        "Concept/pathway node added to resolve cross-room references; does not imply sample-level measurement."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:TRYPTOPHAN",
+      "canonical_label": "TRYPTOPHAN",
+      "legacy_local_id": "TRYPTOPHAN",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_AA_NCBI_ESSENTIAL",
+        "SRC_AA_CSH_PERSPECTIVES_2021"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "PATHWAY_OR_CONCEPT_CONTEXT; SAMPLE_LEVEL_ACTIVITY_NOT_ESTABLISHED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens",
+      "validation_notes": [
+        "Concept/pathway node added to resolve cross-room references; does not imply sample-level measurement."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:CATECHOLAMINES",
+      "canonical_label": "CATECHOLAMINES",
+      "legacy_local_id": "CATECHOLAMINES",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [
+        "SRC_AA_CSH_PERSPECTIVES_2021"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "PATHWAY_OR_CONCEPT_CONTEXT; SAMPLE_LEVEL_ACTIVITY_NOT_ESTABLISHED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens",
+      "validation_notes": [
+        "Concept/pathway node added to resolve cross-room references; does not imply sample-level measurement."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:NITRIC_OXIDE",
+      "canonical_label": "NITRIC_OXIDE",
+      "legacy_local_id": "NITRIC_OXIDE",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_AA_CSH_PERSPECTIVES_2021"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "PATHWAY_OR_CONCEPT_CONTEXT; SAMPLE_LEVEL_ACTIVITY_NOT_ESTABLISHED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens",
+      "validation_notes": [
+        "Concept/pathway node added to resolve cross-room references; does not imply sample-level measurement."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:EPIGENETIC_REGULATION",
+      "canonical_label": "EPIGENETIC_REGULATION",
+      "legacy_local_id": "EPIGENETIC_REGULATION",
+      "room_codes": [
+        "01",
+        "05"
+      ],
+      "source_id": [
+        "SRC_AA_CSH_PERSPECTIVES_2021",
+        "SRC_AA_HEALTH_DISEASE_2026"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "PATHWAY_OR_CONCEPT_CONTEXT; SAMPLE_LEVEL_ACTIVITY_NOT_ESTABLISHED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens",
+      "validation_notes": [
+        "Concept/pathway node added to resolve cross-room references; does not imply sample-level measurement."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:CELL_TIME",
+      "canonical_label": "CELL_TIME_METADATA",
+      "legacy_local_id": "CELL_TIME",
+      "room_codes": [
+        "06"
+      ],
+      "source_id": [
+        "SRC_AA_HEALTH_DISEASE_2026"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "PATHWAY_OR_CONCEPT_CONTEXT; SAMPLE_LEVEL_ACTIVITY_NOT_ESTABLISHED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens",
+      "validation_notes": [
+        "Concept/pathway node added to resolve cross-room references; does not imply sample-level measurement."
+      ]
     }
   ],
   "relationships": [
@@ -7210,7 +7491,8 @@
         "SRC_AA_PLANT_AROMATIC_2025"
       ],
       "rooms_updated": 6,
-      "interpretation": "Human endogenous nonessential AA synthesis is distinguished from dietary essential AAs and plant/microbial de novo pathways; no sample-level flux claimed."
+      "interpretation": "Human endogenous nonessential AA synthesis is distinguished from dietary essential AAs and plant/microbial de novo pathways; no sample-level flux claimed.",
+      "new_support_nodes": 9
     }
   }
 }
