@@ -154,3 +154,11 @@ Primary references:
 - https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE325829
 - https://github.com/Yuejiao2025/HESTA
 - https://elifesciences.org/articles/107748/figures
+
+## 2. Additive evidence capsule — HESTA SAN, MELA lineage and maternal–fetal clock (2026-12-08)
+- New detailed record: [G01 HESTA–MELA–Maternal/Fetal Clock capsule](data/literature/G01_HESTA_MELA_MATERNAL_FETAL_CLOCK_2026-12-08.md).
+- HESTA CS17 SAN: human spatial/RNA-scope localization supports RORA and KIAA1324L association with HCN4; functional CRISPR perturbation was in zebrafish orthologues, not human embryos.
+- MELA PEtracer: 16 mouse embryos, E7.5–E10.0, >1.4M cells and ~75% divisions resolved. The project's 17 subtype IDs remain USER_REPORTED until source annotation crosswalk is attached.
+- Fetal heart Per2 abundance rises at E15.5 and Clock at E18.5 in the cited developmental transcript study; this is not proof of a 24-hour oscillation starting at E15.5.
+- Maternal circadian cues are a supported entrainment framework; direct stage-specific entrainment of the fetal cardiac peripheral clock and deterministic long-term cardiac remodeling remain unproven.
+- Mode remains RESEARCH_ONLY / SIMULATION_ONLY; no payload download or analysis executed.
