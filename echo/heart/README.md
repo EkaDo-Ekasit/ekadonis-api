@@ -91,3 +91,10 @@ The heartbeat has `execution_authorized: false` and cannot authorize device acti
 - [Offline manifest validator](data/tools/validate_g01_manifest.py)
 - [Manual GitHub Actions manifest audit](../../.github/workflows/g01-data-manifest-audit.yml)
 - State: SOURCE DISCOVERY RECORDED; H5AD/CSV/GEF/FASTQ bytes not downloaded; SHA-256 not computed; biological reanalysis not run.
+
+## G01 Echo Symphony — HESTA SAN × MELA × Maternal–Fetal Circadian Axis
+
+- [Integrated evidence capsule](data/literature/G01_HESTA_MELA_MATERNAL_FETAL_CLOCK_2026-12-08.md) — HESTA CS17 SAN, zebrafish orthologue perturbation, MELA PEtracer and fetal clock evidence distinctions.
+- [G01 source register](data/manifests/G01_PUBLIC_DATASET_REGISTER_2026-12-08.json) — appended MELA and maternal/fetal circadian literature resources.
+- Evidence boundary: HESTA SAN functional CRISPR evidence is from zebrafish orthologues; MELA subtype IDs remain USER_REPORTED; fetal-heart transcript abundance is not proof of 24-hour oscillation.
+- No raw data download, analysis execution or external synchronization claimed.
