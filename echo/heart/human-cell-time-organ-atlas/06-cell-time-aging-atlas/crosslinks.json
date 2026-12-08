@@ -126,6 +126,32 @@
         "SRC_MDP_2024_REVIEW",
         "SRC_CIRCADIAN_2025_REVIEW"
       ]
+    },
+    {
+      "from": "SAMPLE_SPECIFIC_MDP_MEASUREMENTS",
+      "to": "INDIVIDUAL_NUMT_AND_MTRNR2L_CONTEXT",
+      "type": "SAMPLE_PROVENANCE_AND_TEMPORAL_METADATA",
+      "evidence_status": "ALIGNMENT_WORK_PACKAGE_CREATED; SEQUENCE_ALIGNMENT_NOT_RUN; GENOMIC_ORIGIN_U_HOLD",
+      "from_node_id": "N001:NODE:SAMPLE_SPECIFIC_MDP_MEASUREMENTS",
+      "to_node_ids": [
+        "N001:NODE:GRCH38_P14_ASSEMBLY",
+        "N001:NODE:RHNUMTS2_CATALOG",
+        "N001:NODE:MTRNR2L_PARALOG_SET"
+      ],
+      "validation_status": "NOT_RUN",
+      "validation_notes": [
+        "Reference genome/catalogue absence cannot exclude private or individual-specific NUMTs.",
+        "Record sample ID provenance, tissue, ancestry/population context, collection time and assay method separately.",
+        "No sample-level genomic origin claim until NUMT-aware reads or orthogonal evidence exist."
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "U",
+      "source_id": [
+        "SRC_NCBI_GRCH38_P14",
+        "SRC_RHNUMTS2_HG18",
+        "SRC_NCBI_MTRNR2L1_13"
+      ],
+      "appended": true
     }
   ],
   "constraints": [
