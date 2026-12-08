@@ -120,3 +120,8 @@ See the governance charter for the complete action matrix and current observed s
 - [G01 Data Symphony research synthesis](echo/heart/data/literature/G01_DATA_SYMPHONY_RESEARCH_2026-12-08.md) — published HESTA, Isl1, FHF/SHF, lineage and GATA6 data resources.
 - [HESTА H5AD intake/QC plan](echo/heart/data/hesta/README.md) and [MELA lineage intake/QC plan](echo/heart/data/mela/README.md).
 - [Offline manifest validator](echo/heart/data/tools/validate_g01_manifest.py) and [manual GitHub Actions audit workflow](.github/workflows/g01-data-manifest-audit.yml). Metadata validation only; no dataset download.
+
+## G01 HESTA–MELA–Maternal/Fetal Clock evidence capsule
+
+- [Integrated evidence capsule](echo/heart/data/literature/G01_HESTA_MELA_MATERNAL_FETAL_CLOCK_2026-12-08.md) — append-only synthesis for HESTA SAN, MELA PEtracer lineage and maternal–fetal circadian timing.
+- Archived on `n001-bridge-live`; `main` remains untouched. No raw biological payloads were downloaded or analyzed by this update.
