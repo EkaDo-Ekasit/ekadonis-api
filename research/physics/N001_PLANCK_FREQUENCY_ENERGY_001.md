@@ -198,3 +198,19 @@ No application runtime code was changed. This cross-link is a source-level numer
 
 ## Corrective CI verification — 2026-12-09
 Planck workflow run #48138256548 (run #60) on corrective head `f5fe58f965087d34f036637c05d9b33d523f0824` completed successfully. Both `Run focused regression tests` and `Validate reference dataset` passed. This confirms the regression suite and reference-data validator for the recorded three-value gate matrix and 11.61 µm coordinate cross-check. It does not validate physical elapsed time, biological effects, or runtime app behavior. Other workflows on the same commit are separate checks.
+
+
+## Four-value application-gate probe — 2026-12-09
+
+The user extended the ordered scalar series to `t=11.67, 11.61, 11.71, 11.76`. Evaluate each numeric value against the source-confirmed inclusive application interval `[11.60,11.70]`:
+
+| Input | Inclusive interval result | Evidence-aware classification |
+|---:|---|---|
+| 11.61 | true | inside-window probe; independently found as the app's `wavelength_um=11.61` field, but user intent for this t-series is not confirmed |
+| 11.67 | true | source-confirmed initial `state.t` default; interior gate value |
+| 11.71 | false | outside upper bound |
+| 11.76 | false | outside upper bound; farther beyond the interval |
+
+The gate results are arithmetic over application parameters only. They do not establish units, physical elapsed time, frequency, period, phase, or measurement events. Preserve the user's original sequence and keep the semantic roles separate. The application source gives 11.67 as the default; it does not make 11.61, 11.71, or 11.76 additional defaults.
+
+**Knowledge answer:** the number used to identify the app's known default is **11.67**. The full four-number set is useful for testing the gate: two in-range values (11.61, 11.67) and two out-of-range values (11.71, 11.76).
