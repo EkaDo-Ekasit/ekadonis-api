@@ -94,3 +94,5 @@ Documentation pointer only. This register does not alter organelle or vesicle re
 - [Research and screening note](../../../../research/transport/N001_TRANSPORT_SYSTEM.md)
 
 Documentation pointer only. Container and house-module movement is physical logistics metadata, not intracellular vesicle transport or organelle trafficking evidence.
+
+- [Transport asset intake register](../../../../research/transport/N001_TRANSPORT_ASSET_REGISTER.json) — empty template for logistics evidence; biological data and permissions remain separate.
