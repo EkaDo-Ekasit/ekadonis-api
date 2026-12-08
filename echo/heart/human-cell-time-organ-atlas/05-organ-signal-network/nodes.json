@@ -9,157 +9,262 @@
       "id": "GUT",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:GUT",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:GUT"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:GUT",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW"
+      ]
     },
     {
       "id": "LIVER",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:LIVER",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:LIVER"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:LIVER",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": []
     },
     {
       "id": "KIDNEY",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:KIDNEY",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:KIDNEY"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:KIDNEY",
+      "evidence_grade": "B",
+      "evidence_status": "PRIMARY_STUDY_SUPPORTS_RENAL_PROXIMAL_TUBULE_FGF23_RESPONSE",
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW",
+        "SRC_KLOTHO_FGFR1_FGF23_2006",
+        "SRC_FGF23_RENAL_TUBULE_2012"
+      ],
+      "primary_evidence": "Renal tissue binding/response studies and direct proximal-tubule signaling data."
     },
     {
       "id": "HEART",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:HEART",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:HEART"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:HEART",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": []
     },
     {
       "id": "HIPPOCAMPUS",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:HIPPOCAMPUS",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:HIPPOCAMPUS"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:HIPPOCAMPUS",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": []
     },
     {
       "id": "RECEPTOR_SIGNAL_TRANSDUCTION",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:RECEPTOR_SIGNAL_TRANSDUCTION",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:RECEPTOR_SIGNAL_TRANSDUCTION"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:RECEPTOR_SIGNAL_TRANSDUCTION",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": []
     },
     {
       "id": "SEROTONIN",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:SEROTONIN",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:SEROTONIN"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:SEROTONIN",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": []
     },
     {
       "id": "GROWTH_HORMONE",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:GROWTH_HORMONE",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:GROWTH_HORMONE"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:GROWTH_HORMONE",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": []
     },
     {
       "id": "FT3",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:FT3",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:FT3"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:FT3",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": []
     },
     {
       "id": "IGF1",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:IGF1",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:IGF1"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:IGF1",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": []
     },
     {
       "id": "KLOTHO",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:KLOTHO",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:KLOTHO"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:KLOTHO",
+      "evidence_grade": "B",
+      "evidence_status": "PRIMARY_STUDY_SUPPORTS_FGF23_CORECEPTOR_ROLE",
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW",
+        "SRC_KLOTHO_FGFR1_FGF23_2006",
+        "SRC_FGF23_RENAL_TUBULE_2012"
+      ],
+      "primary_evidence": "Klotho with FGFR1(IIIc) enables FGF23 binding/signaling; renal proximal tubule co-receptor expression reported."
     },
     {
       "id": "FGF23",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:FGF23",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:FGF23"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:FGF23",
+      "evidence_grade": "B",
+      "evidence_status": "PRIMARY_STUDIES_SUPPORT_HUMAN_GENETIC_ASSOCIATION_AND_PRECLINICAL_ENDOCRINE_FUNCTION",
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW",
+        "SRC_FGF23_ADHR_2000",
+        "SRC_KLOTHO_FGFR1_FGF23_2006",
+        "SRC_FGF23_RENAL_TUBULE_2012",
+        "SRC_FGF23_OSTEOCYTE_2011"
+      ],
+      "primary_evidence": "Human ADHR mutation study plus experimental bone/osteocyte-to-kidney signaling studies; species and model context must remain attached."
     },
     {
       "id": "VITAMIN_D",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:VITAMIN_D",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:VITAMIN_D"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:VITAMIN_D",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW"
+      ]
     },
     {
       "id": "IFN_ALPHA",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:IFN_ALPHA",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:IFN_ALPHA"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:IFN_ALPHA",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": []
     },
     {
       "id": "HS_CRP",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:HS_CRP",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:HS_CRP"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:HS_CRP",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": []
     },
     {
       "id": "PRP",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:PRP",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:PRP"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:PRP",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": []
     },
     {
       "id": "PHOSPHATE_BALANCE",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:PHOSPHATE_BALANCE",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:PHOSPHATE_BALANCE"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:PHOSPHATE_BALANCE",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW"
+      ]
     },
     {
       "id": "CALCIUM_BALANCE",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:CALCIUM_BALANCE",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:CALCIUM_BALANCE"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:CALCIUM_BALANCE",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": []
     },
     {
       "id": "CBC",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:CBC",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:CBC"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:CBC",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": []
     },
     {
       "id": "GLUCOSE_LEVELS",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:GLUCOSE_LEVELS",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:GLUCOSE_LEVELS"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:GLUCOSE_LEVELS",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": []
     },
     {
       "id": "CARDIAC_FUNCTION",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:CARDIAC_FUNCTION",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:CARDIAC_FUNCTION"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:CARDIAC_FUNCTION",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": []
     },
     {
       "id": "RENAL_FUNCTION",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:RENAL_FUNCTION",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:RENAL_FUNCTION"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:RENAL_FUNCTION",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": []
     },
     {
       "id": "HEPATIC_FUNCTION",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:HEPATIC_FUNCTION",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:HEPATIC_FUNCTION"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:HEPATIC_FUNCTION",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": []
     },
     {
       "id": "INTESTINAL_FUNCTION",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:INTESTINAL_FUNCTION",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:INTESTINAL_FUNCTION"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:INTESTINAL_FUNCTION",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": []
     },
     {
       "id": "NEURAL_FUNCTION",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:NEURAL_FUNCTION",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:NEURAL_FUNCTION"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:NEURAL_FUNCTION",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": []
     },
     {
       "id": "BONE_OSTEOCYTE",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:BONE_OSTEOCYTE",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:BONE_OSTEOCYTE"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:BONE_OSTEOCYTE",
+      "evidence_grade": "B",
+      "evidence_status": "PRIMARY_STUDY_SUPPORTS_OSTEOCYTE_FGF23_EXPRESSION",
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW",
+        "SRC_FGF23_OSTEOCYTE_2011"
+      ],
+      "primary_evidence": "Osteocyte-specific transgenic mouse and osteocyte-containing culture data; not a claim that all human bone cells express equivalent levels."
     }
   ],
   "scope": "Cross-organ endocrine, neural, immune and metabolic signaling linking gut, liver, kidney, heart and hippocampus; include receptor, hormone, cytokine and laboratory context.",
@@ -185,5 +290,6 @@
       "cell_type",
       "cell_time"
     ]
-  }
+  },
+  "primary_evidence_audit": "../PRIMARY_EVIDENCE_AUDIT.json"
 }
