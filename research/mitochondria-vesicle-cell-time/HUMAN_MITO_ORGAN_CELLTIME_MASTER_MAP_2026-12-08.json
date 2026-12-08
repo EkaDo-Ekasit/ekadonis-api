@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "RESEARCH_INDEX_CREATED; PATHWAYS_ARE_CONTEXT_NOT_PROVEN_CAUSATION",
+  "status": "APPEND_ONLY; SIX_ROOM_REAUDIT_APPENDED; GENOMIC_ORIGIN_HOLD",
   "original_terms_preserved": [
     "Humanin",
     "SHLP1–6",
@@ -254,7 +254,8 @@
     "genomic_guardrail": "NUMT and MTRNR2L paralog screening remains a separate gate. Existing alignment status remains NOT_RUN/NOT_PASSED; genomic origin stays U/HOLD.",
     "organelle_guardrail": "ER-mitochondria contact sites (MAM/MERC) support calcium/lipid/redox communication as a general mechanism; they do not prove MDP cargo transport.",
     "ev_guardrail": "Exosome is a biogenesis-defined EV subtype. Do not label generic extracellular vesicles as exosomes without evidence of endosomal/MVB origin and adequate characterization.",
-    "clinical_guardrail": "Literature mechanisms and animal/cell models do not establish clinical efficacy, diagnosis or treatment."
+    "clinical_guardrail": "Literature mechanisms and animal/cell models do not establish clinical efficacy, diagnosis or treatment.",
+    "latest_cycle": "General calcium and mitochondria-lysosome literature expands organelle-network context, but does not prove a Humanin/SHLP/MOTS-c→vesicle→organ causal pathway."
   },
   "external_sources": [
     {
@@ -288,6 +289,20 @@
     {
       "id": "SRC_MITO_ORGANELLE_CROSSTALK_2026",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13319017/"
+    },
+    {
+      "id": "SRC_MITO_CA2_SIGNAL_NATURE_2025",
+      "url": "https://www.nature.com/articles/s41580-024-00820-1",
+      "title": "The roles of mitochondria in global and local intracellular calcium signalling",
+      "year": 2025,
+      "scope": "Mitochondrial calcium uptake/release and local/global calcium signaling; broad mechanism context, not evidence for a specific MDP route."
+    },
+    {
+      "id": "SRC_MITO_LYSOSOME_CROSSTALK_2026",
+      "url": "https://link.springer.com/article/10.1038/s44321-026-00556-9",
+      "title": "Mitochondria-lysosome crosstalk in health and disease",
+      "year": 2026,
+      "scope": "Published 17 November 2026; reviews contact sites, signaling and selective vesicular trafficking between mitochondria and lysosomes; does not prove MDP cargo transport."
     }
   ],
   "pending": {
@@ -297,7 +312,54 @@
     "Na+-k+plum": "Confirm that Na+/K+ pump is intended",
     "PRP": "Clarify platelet-rich plasma or another meaning",
     "Bird": "Specify bird species and whether comparative biology is intended",
-    "Auditory": "Specify cochlea, auditory nerve or central auditory pathway"
+    "Auditory": "Specify cochlea, auditory nerve or central auditory pathway",
+    "Auditury": "Specify cochlea, hair cells, spiral ganglion, auditory nerve or central auditory pathway; preserve original spelling.",
+    "Placenta / รก": "Record placenta tissue separately from umbilical cord and cord blood; specify maternal/fetal side, cell type and gestational age.",
+    "O2 / glucose / ATP / Ca2+": "Record assay, compartment, units, direction/flux and collection time; concentration alone is not flux."
   },
-  "preservation": "Original spelling and wording retained. Normalized forms are separate derivatives. No clinical or causal claims are inferred."
+  "preservation": "Original spelling and wording retained. Normalized forms are separate derivatives. No clinical or causal claims are inferred.",
+  "research_cycle_2026_12_08_02": {
+    "cycle_id": "N001-RESEARCH-CYCLE-2026-12-08-02",
+    "mode": "SIMULATION_ONLY",
+    "version": "NO_VERSION",
+    "rule": "ADD_MORE_NEVER_ERASE",
+    "action": "APPEND_EXTERNAL_EVIDENCE_AND_REAUDIT_SIX_ROOM_LINKS",
+    "new_sources": [
+      "SRC_MITO_CA2_SIGNAL_NATURE_2025",
+      "SRC_MITO_LYSOSOME_CROSSTALK_2026"
+    ],
+    "room_scope": {
+      "01-genome-epigenome-atlas": "Reference genome, mtDNA vs nuclear genome, NUMT/MTRNR2L screening gates, epigenetic and species provenance.",
+      "02-mitochondrial-peptide-atlas": "Humanin/SHLP1-6 and MOTS-c locus assignments, peptide-specific conservation, mitochondrial translation code and ORF validation.",
+      "03-energy-ion-homeostasis": "Glucose/O2, NAD+/NADH, ATP/ADP/AMP, phosphate, H+, Na+/K+-ATPase and Ca2+ compartment/time measurements.",
+      "04-organelle-vesicle-network": "Mitochondria-ER/MAM, Golgi, endosome/MVB, lysosome, EV/exosome biogenesis and cargo proof.",
+      "05-organ-signal-network": "Liver, kidney, heart, gut, hippocampus, retina, auditory system, adrenal gland, placenta/umbilical cord, endocrine and immune signals.",
+      "06-cell-time-aging-atlas": "Developmental, circadian, metabolic, immune, aging and sample-collection time metadata."
+    },
+    "evidence_update": {
+      "mdp_loci": "Review-level mapping remains Humanin/SHLP1-6→MT-RNR2 and MOTS-c→MT-RNR1.",
+      "conservation": "Humanin and SHLP6 have stronger synonymous-codon-bias/conservation evidence than several other candidates; evidence is peptide-specific.",
+      "calcium": "Mitochondrial calcium handling is a core cell-signaling mechanism; this does not establish MDP-mediated calcium regulation.",
+      "lysosome": "Mitochondria-lysosome contact/signaling/vesicular communication is a general organelle-network context; cargo-specific MDP transfer remains unproven."
+    },
+    "unresolved_terms": [
+      "AMPs",
+      "Exosomes Quinn",
+      "Function",
+      "PRP",
+      "Na+-k+plum",
+      "Bird species",
+      "Auditury anatomical subregion"
+    ],
+    "gates": {
+      "mdp_full_genome_alignment": "NOT_RUN",
+      "rhnumts2_original_hg18_workbook": "DOWNLOAD_PENDING",
+      "grch38_p14_complete_reference_package": "DOWNLOAD_PENDING",
+      "hg18_to_grch38_liftover": "NOT_RUN",
+      "numt_exclusion": "NOT_PASSED",
+      "sample_specific_genomic_origin": "U/HOLD",
+      "clinical_validation": "NOT_ESTABLISHED"
+    },
+    "plugin_boundary": "GitHub repository and Issue #9 were used for persistence. Public web sources were used for research. Gmail, Outlook, Slack, Calendar, Binance, Skyscanner/Flight Network and Spotify were not accessed because private account data is not required for this biology index; no messages, bookings, trades or playlists were created. Data analysis was not run because no structured assay dataset was supplied/connected. Supabase and Vercel projects are not assumed connected."
+  }
 }
