@@ -108,3 +108,38 @@ ADD_MORE_NEVER_ERASE
 SIMULATION_ONLY
 NO_VERSION
 MAIN_BRANCH=UNTOUCHED
+
+
+[APPEND-ONLY SYMPHONY UPDATE: DO2 / VO2 / MITO]
+EVENT_FAMILY=OXYGEN_DELIVERY_EXTRACTION_MITOCHONDRIAL_CAPACITY
+ORDER=SpO2_CONTEXT -> Hb_SaO2_PaO2 -> CaO2 -> CO -> DO2 ->
+       MIXED_VENOUS_CvO2 -> FICK_VO2 -> ERO2 ->
+       MICROVASCULAR_DISTRIBUTION -> TISSUE_O2_UTILIZATION ->
+       MITOCHONDRIAL_OCR_OXPHOS_ETS -> ATP_ASSAY_IF_AVAILABLE
+NOTE=This is a conceptual dependency map, not a guaranteed linear causal
+sequence or an automatic biological process.
+EVENT_FIELDS=timestamp_iso8601,sample_id,event_id,variable,value,unit,method,
+source,evidence_class,measurement_domain,anatomical_site,context,quality_flag,
+derivation,parent_event_ids,status
+EVIDENCE_CLASS=MEASURED|CALCULATED|INFERRED|SIMULATED|USER_PROVIDED|UNKNOWN_HOLD
+FORMULAS:
+CaO2=1.34*Hb*SaO2_fraction+0.003*PaO2
+DO2=CO_L_min*CaO2_mL_dL*10
+VO2_Fick=CO_L_min*(CaO2-CvO2)_mL_dL*10
+ERO2=VO2/DO2
+VALIDATION:
+- Align arterial, venous, and cardiac-output time points.
+- Identify mixed venous versus central venous sampling.
+- Preserve units and conversion factor.
+- Never infer DO2, VO2, or ATP from SpO2 alone.
+- Record mitochondrial OCR/OXPHOS as a separate assay domain.
+- Global values do not resolve microvascular heterogeneity.
+CELL_ECHO:
+REQUEST_EVENT=SIMULATED_ONLY
+BIOLOGICAL_CELL_SYNTHESIS=NOT_PERFORMED
+BIOLOGICAL_STIMULATION=NOT_PERFORMED
+WET_LAB=NOT_EXECUTED
+CELL_CULTURE=NOT_EXECUTED
+RUNTIME_ACTIVATION=FALSE
+CROSS_ROOM_PROPAGATION=NOT_VERIFIED
+SOURCE_REGISTER=SEE_NE BULA_N001_DO2_VO2_MITOCHONDRIAL_CAPACITY_ECHO
