@@ -28,6 +28,12 @@ def main() -> int:
     assert hz["F2"] / hz["F1"] == Decimal("1e12")
     assert data["validation"]["synthetic_fixture"] is True
     assert data["validation"]["measured_data"] is False
+    unknown = data["unclassified_numeric_series"]
+    assert unknown["raw_values"] == ["11.61", "11.67", "11.71", "11.76"]
+    assert unknown["unit"] is None
+    assert unknown["variable"] is None
+    assert unknown["status"] == "UNKNOWN_SOURCE_HOLD"
+    assert unknown["energy_calculation_permitted"] is False
     assert data["room_route_policy"] == "CONCEPTUAL_METADATA_ONLY_NO_AUTOMATIC_FANOUT"
     routes = data["room_routes"]
     assert {item["room"] for item in routes} == {"M01", "M02", "M03", "M04", "M05", "M06"}
