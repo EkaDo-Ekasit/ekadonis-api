@@ -115,7 +115,9 @@
     "execution_authorized": false,
     "biological_action": false,
     "runtime_activation": false,
-    "cross_room_propagation": false
+    "cross_room_propagation": false,
+    "current_event_timestamp": "2026-12-08T17:53:44+07:00",
+    "timestamp_semantics": "Current operation timestamp only; source file timestamps are not overwritten or inferred."
   },
   "external_references": [
     {
@@ -144,5 +146,202 @@
       "use": "Processed file metadata, traceable feature identifiers, and genome assembly declaration."
     }
   ],
-  "status": "SCHEMA_CREATED; CHROMOSOME_ROOM_MAPPING_HOLD"
+  "status": "REPOSITORY_PATHS_INDEXED; DATASET_ASSEMBLY_CONTEXT_LINKS_CREATED; CHROMOSOME_COORDINATE_MAPPING_HOLD",
+  "dataset_assembly_links": [
+    {
+      "link_id": "DATASET_ASSEMBLY_GSE126400",
+      "dataset_accession": "GSE126400",
+      "species": "Mus musculus",
+      "assembly_alias": "mm9",
+      "assembly_name": "NCBI37 (MGSCv37)",
+      "assembly_accession": "GCF_000001635.18",
+      "biological_context": "Day5 mouse cardiac progenitor (CPC)",
+      "assay": "ISL1 ChIP-seq",
+      "source_context_path": "DATASET_CONTEXT_MATRIX_RUN026.tsv",
+      "external_assembly_reference": "https://epd.expasy.org/mga/AssemblyTable.html",
+      "evidence_class": "CALCULATED_FROM_SOURCE_CONTEXT_AND_ASSEMBLY_CROSSWALK",
+      "review_status": "DATASET_ASSEMBLY_CONTEXT_LINKED; COORDINATE_LINK_HOLD",
+      "retrieval_timestamp": "2026-12-08T17:53:44+07:00"
+    },
+    {
+      "link_id": "DATASET_ASSEMBLY_GSE81815",
+      "dataset_accession": "GSE81815",
+      "species": "Mus musculus",
+      "assembly_alias": "mm9",
+      "assembly_name": "NCBI37 (MGSCv37)",
+      "assembly_accession": "GCF_000001635.18",
+      "biological_context": "Day5 mouse CPC",
+      "assay": "ATAC-seq",
+      "source_context_path": "DATASET_CONTEXT_MATRIX_RUN026.tsv",
+      "external_assembly_reference": "https://epd.expasy.org/mga/AssemblyTable.html",
+      "evidence_class": "CALCULATED_FROM_SOURCE_CONTEXT_AND_ASSEMBLY_CROSSWALK",
+      "review_status": "DATASET_ASSEMBLY_CONTEXT_LINKED; COORDINATE_LINK_HOLD",
+      "retrieval_timestamp": "2026-12-08T17:53:44+07:00"
+    },
+    {
+      "link_id": "DATASET_ASSEMBLY_GSE126401",
+      "dataset_accession": "GSE126401",
+      "species": "Mus musculus",
+      "assembly_alias": "mm9",
+      "assembly_name": "NCBI37 (MGSCv37)",
+      "assembly_accession": "GCF_000001635.18",
+      "biological_context": "Day5 mouse CPC; control vs Isl1-KO",
+      "assay": "RNA-seq",
+      "source_context_path": "DATASET_CONTEXT_MATRIX_RUN026.tsv",
+      "external_assembly_reference": "https://epd.expasy.org/mga/AssemblyTable.html",
+      "evidence_class": "CALCULATED_FROM_SOURCE_CONTEXT_AND_ASSEMBLY_CROSSWALK",
+      "review_status": "DATASET_ASSEMBLY_CONTEXT_LINKED; COORDINATE_LINK_HOLD",
+      "retrieval_timestamp": "2026-12-08T17:53:44+07:00"
+    },
+    {
+      "link_id": "DATASET_ASSEMBLY_GSE79699",
+      "dataset_accession": "GSE79699",
+      "species": "Mus musculus",
+      "assembly_alias": "mm9",
+      "assembly_name": "NCBI37 (MGSCv37)",
+      "assembly_accession": "GCF_000001635.18",
+      "biological_context": "Day7 mESC-derived cardiac embryoid body",
+      "assay": "ISL1 ChIP-seq",
+      "source_context_path": "DATASET_CONTEXT_MATRIX_RUN026.tsv",
+      "external_assembly_reference": "https://epd.expasy.org/mga/AssemblyTable.html",
+      "evidence_class": "CALCULATED_FROM_SOURCE_CONTEXT_AND_ASSEMBLY_CROSSWALK",
+      "review_status": "DATASET_ASSEMBLY_CONTEXT_LINKED; COORDINATE_LINK_HOLD",
+      "retrieval_timestamp": "2026-12-08T17:53:44+07:00"
+    },
+    {
+      "link_id": "DATASET_ASSEMBLY_GSE126398",
+      "dataset_accession": "GSE126398",
+      "species": "Mus musculus",
+      "assembly_alias": "mm9",
+      "assembly_name": "NCBI37 (MGSCv37)",
+      "assembly_accession": "GCF_000001635.18",
+      "biological_context": "E8.25-E9.0 anterior embryo",
+      "assay": "ISL1 ChIP-seq",
+      "source_context_path": "DATASET_CONTEXT_MATRIX_RUN026.tsv",
+      "external_assembly_reference": "https://epd.expasy.org/mga/AssemblyTable.html",
+      "evidence_class": "CALCULATED_FROM_SOURCE_CONTEXT_AND_ASSEMBLY_CROSSWALK",
+      "review_status": "DATASET_ASSEMBLY_CONTEXT_LINKED; COORDINATE_LINK_HOLD",
+      "retrieval_timestamp": "2026-12-08T17:53:44+07:00"
+    },
+    {
+      "link_id": "DATASET_ASSEMBLY_GSE110436",
+      "dataset_accession": "GSE110436",
+      "species": "Mus musculus",
+      "assembly_alias": "mm9",
+      "assembly_name": "NCBI37 (MGSCv37)",
+      "assembly_accession": "GCF_000001635.18",
+      "biological_context": "E8.75 embryo; WT, Isl1-KO, Brg1-KO",
+      "assay": "ATAC-seq",
+      "source_context_path": "DATASET_CONTEXT_MATRIX_RUN026.tsv",
+      "external_assembly_reference": "https://epd.expasy.org/mga/AssemblyTable.html",
+      "evidence_class": "CALCULATED_FROM_SOURCE_CONTEXT_AND_ASSEMBLY_CROSSWALK",
+      "review_status": "DATASET_ASSEMBLY_CONTEXT_LINKED; COORDINATE_LINK_HOLD",
+      "retrieval_timestamp": "2026-12-08T17:53:44+07:00"
+    },
+    {
+      "link_id": "DATASET_ASSEMBLY_GSE126406",
+      "dataset_accession": "GSE126406",
+      "species": "Mus musculus",
+      "assembly_alias": "mm9",
+      "assembly_name": "NCBI37 (MGSCv37)",
+      "assembly_accession": "GCF_000001635.18",
+      "biological_context": "E8.75 embryo; WT vs Isl1-KO",
+      "assay": "RNA-seq",
+      "source_context_path": "DATASET_CONTEXT_MATRIX_RUN026.tsv",
+      "external_assembly_reference": "https://epd.expasy.org/mga/AssemblyTable.html",
+      "evidence_class": "CALCULATED_FROM_SOURCE_CONTEXT_AND_ASSEMBLY_CROSSWALK",
+      "review_status": "DATASET_ASSEMBLY_CONTEXT_LINKED; COORDINATE_LINK_HOLD",
+      "retrieval_timestamp": "2026-12-08T17:53:44+07:00"
+    },
+    {
+      "link_id": "DATASET_ASSEMBLY_GSE326326",
+      "dataset_accession": "GSE326326",
+      "species": "Homo sapiens",
+      "assembly_alias": "GRCh38.p12",
+      "assembly_name": "GRCh38.p12",
+      "assembly_accession": "GCF_000001405.38",
+      "biological_context": "Human post-gastrulation spatial embryo atlas; samples include CS12-CS17",
+      "assay": "Stereo-seq spatial transcriptomics",
+      "source_context_path": "echo/heart/data/hesta/README.md",
+      "external_assembly_reference": "https://rdrr.io/bioc/GenomeInfoDb/src/inst/registered/NCBI_assemblies/Homo_sapiens.R",
+      "evidence_class": "CALCULATED_FROM_SOURCE_CONTEXT_AND_ASSEMBLY_CROSSWALK",
+      "review_status": "DATASET_ASSEMBLY_CONTEXT_LINKED; COORDINATE_LINK_HOLD",
+      "retrieval_timestamp": "2026-12-08T17:53:44+07:00"
+    }
+  ],
+  "repository_file_inventory": {
+    "event_id": "ECHO-FULL-TREE-REINDEX-20261208-175241",
+    "index_path": "research/chromosome-crosslink/CHROMOSOME_REPOSITORY_FILE_INDEX_2026-12-08T175241.json",
+    "observed_related_path_count": 176,
+    "scope": "Observed repository paths related to chromosome, lineage, cardiac research, GEO and genomics; path inventory only, not chromosome-room IDs.",
+    "review_status": "PATHS_INDEXED_CONTENT_REVIEW_PARTIAL"
+  },
+  "crosslink_graph_documentary_edges": [
+    {
+      "from": "docs/NEBULA_STRATEGIC_INTAKE_CHROMOSOME_INDEX_2026-12-08.md",
+      "to": "research/chromosome-crosslink/CHROMOSOME_REPOSITORY_FILE_INDEX_2026-12-08T175241.json",
+      "relation": "RESEARCH_DOMAIN_TO_REPOSITORY_PATH_INDEX",
+      "status": "DOCUMENTARY_LINK"
+    },
+    {
+      "from": "research/chromosome-crosslink/NEBULA_N001_CHROMOSOME_CROSSLINK_REGISTRY.json",
+      "to": "research/chromosome-crosslink/CHROMOSOME_ROOM_TEMPLATE.txt",
+      "relation": "REGISTRY_TO_ROOM_SCHEMA",
+      "status": "DOCUMENTARY_LINK"
+    },
+    {
+      "from": "research/chromosome-crosslink/NEBULA_N001_CHROMOSOME_CROSSLINK_REGISTRY.json",
+      "to": "research/chromosome-crosslink/CHROMOSOME_ROOM_CROSSLINK_MATRIX.tsv",
+      "relation": "REGISTRY_TO_CROSSLINK_MATRIX",
+      "status": "DOCUMENTARY_LINK_MATRIX_HEADER_ONLY"
+    },
+    {
+      "from": "research/chromosome-crosslink/NEBULA_N001_CHROMOSOME_CROSSLINK_REGISTRY.json",
+      "to": "research/chromosome-crosslink/CHROMOSOME_DATASET_ASSEMBLY_LINKS_2026-12-08T175344.tsv",
+      "relation": "REGISTRY_TO_DATASET_ASSEMBLY_LINKS",
+      "status": "DATASET_LEVEL_LINKS_ONLY"
+    },
+    {
+      "from": "research/chromosome-crosslink/NEBULA_N001_CHROMOSOME_CROSSLINK_REGISTRY.json",
+      "to": "research/chromosome-crosslink/EXTERNAL_ASSEMBLY_METADATA_EVIDENCE_20261208.md",
+      "relation": "REGISTRY_TO_EXTERNAL_ASSEMBLY_EVIDENCE",
+      "status": "DOCUMENTARY_LINK"
+    },
+    {
+      "from": "research/chromosome-crosslink/NEBULA_N001_CHROMOSOME_CROSSLINK_REGISTRY.json",
+      "to": "tools/audit_chromosome_crosslinks.py",
+      "relation": "REGISTRY_TO_VALIDATOR",
+      "status": "DOCUMENTARY_LINK"
+    },
+    {
+      "from": "tools/audit_chromosome_crosslinks.py",
+      "to": "tests/test_chromosome_crosslinks.py",
+      "relation": "VALIDATOR_TO_TESTS",
+      "status": "DOCUMENTARY_LINK"
+    }
+  ],
+  "audit_history": [
+    {
+      "event_id": "ECHO-FULL-TREE-REINDEX-20261208-175241",
+      "recorded_at": "2026-12-08T17:53:44+07:00",
+      "source_tree_sha": "fb1511bdf409622d570384e4e561189de5a0b34e",
+      "tree_entries": 1516,
+      "files": 1364,
+      "folders_including_root": 153,
+      "related_paths_indexed": 176
+    }
+  ],
+  "completed_or_partially_resolved_components": [
+    "Repository-wide current file and folder traversal ledger created (1,364 files; 153 folders including root).",
+    "Related chromosome/cardio/lineage/GEO repository paths indexed (176 paths).",
+    "Dataset-to-species and dataset-to-assembly context links populated for seven mouse mm9 datasets and one human GRCh38.p12 HESTA series."
+  ],
+  "missing_components_current": [
+    "Sequence-level chromosome/contig accession inventory per assembly (including unlocalized and unplaced sequences).",
+    "Exact source data bytes and computed SHA-256 for each GEO peak/RNA/spatial file.",
+    "Feature-level gene/transcript/peak coordinates and source coordinate conventions per file.",
+    "Sample-level biosample, replicate, cell identity and developmental-time metadata for each data file.",
+    "Coordinate-validated peak-to-gene, regulatory-overlap and lineage cross-links.",
+    "Independent reviewer receipts for every biological cross-link."
+  ]
 }
