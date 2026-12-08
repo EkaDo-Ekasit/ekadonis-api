@@ -6,7 +6,7 @@
   "scope": {
     "rooms": 6,
     "global_nodes": 113,
-    "relationships": 47
+    "relationships": 49
   },
   "structural_checks": {
     "all_original_nodes_have_global_id": true,
@@ -28,7 +28,7 @@
     {
       "item": "FGF23 axis",
       "result": "DIRECTIONALITY_CORRECTION_APPENDED",
-      "detail": "Original KIDNEY -> FGF23 edge retained on HOLD; added BONE_OSTEOCYTE -> FGF23 and FGF23 -> KIDNEY at review-supported level.",
+      "detail": "Original KIDNEY -> FGF23 edge retained on HOLD; appended BONE_OSTEOCYTE -> FGF23 and FGF23 -> KIDNEY edges at review-supported level.",
       "source_id": [
         "SRC_FGF23_2023_REVIEW"
       ]
