@@ -34,24 +34,24 @@
         "branch_head": "7ca053d845af4d87b2dc8fc2563428d7edeb4dea"
       },
       "latest_nucleotide_audit": {
-        "workflow_run_id": 48046607782,
-        "workflow_run_url": "https://github.com/EkaDo-Ekasit/ekadonis-api/actions/runs/48046607782",
-        "status_at_snapshot": "PENDING_RUN_7; BASE_RUN_1_SUCCESS",
-        "enhanced_sources": [
-          "FANTOM5 mm9 enhancer GRanges",
-          "FOCS FANTOM5 mouse mm9 enhancer-promoter links"
-        ],
-        "enhancer_sequence_audit": "PENDING",
-        "human_mouse_firewall": "SEPARATE_NO_CROSS_SPECIES_COORDINATE_JOIN",
-        "base_run_id": 48045900876,
-        "enhanced_run_id": 48047050790,
+        "workflow_run_id": 48047050790,
+        "workflow_run_url": "https://github.com/EkaDo-Ekasit/ekadonis-api/actions/runs/48047050790",
+        "status": "SUCCESS",
+        "artifact_id": 16162886927,
+        "artifact_sha256": "86e51337b8192315f5fbb300a0c037256dcc27b7916dbe5763f58612f6e149ea",
         "base_counts": {
           "peak_intervals_passed": 41063,
           "gene_intervals_passed": 26812,
+          "enhancer_intervals_passed": 44459,
+          "peak_enhancer_positional_overlaps": 4194,
           "sequence_accessions_verified": 305
         },
-        "crosslink_summary": "research/chromosome-crosslink/CHROMOSOME_FEATURE_CROSSLINK_SUMMARY_RUN034.tsv",
-        "enhanced_status": "IN_PROGRESS_REFERENCE_PACKAGE_DOWNLOAD"
+        "focs_candidate_links": 47971,
+        "focs_exact_enhancer_id_matches": 0,
+        "held_sources": [
+          "GSE126400 coordinate convention unresolved",
+          "1,004 historical JMJD3 MACS-only intervals"
+        ]
       },
       "nucleotide_audit_base_result": {
         "workflow_run_id": 48045900876,
@@ -92,58 +92,33 @@
         "policy": "NO_CROSS_SPECIES_COORDINATE_JOIN_OR_LIFTOVER"
       },
       "latest_human_nucleotide_audit": {
-        "workflow": ".github/workflows/n001-hesta-human-nucleotide-audit-run035.yml",
         "workflow_run_ids": [
           48048390929,
           48048398751
         ],
-        "status": "RUN_1_IN_PROGRESS_RUN_2_PENDING",
+        "run1_status": "FAILURE_WITH_HOLD_RECORDS_ARTIFACT_UPLOADED",
+        "run1_artifact_id": 16162616795,
+        "run1_counts": {
+          "h5ad_features": 35421,
+          "exact_unambiguous_feature_gene_matches": 19236,
+          "exact_reference_slice_pass": 19236,
+          "unmatched_or_ambiguous_hold": 16185,
+          "reference_sequence_accessions": 594
+        },
+        "run2_status": "IN_PROGRESS_AT_2026-12-08T18:24:12+07:00",
         "species": "Homo sapiens",
         "dataset": "GSE326326",
         "sample": "GSM9629291",
         "assembly": "GRCh38.p12",
         "assembly_accession": "GCF_000001405.38",
-        "feature_mapping": "EXACT_IDENTIFIER_ONLY",
-        "ambiguous_or_unmatched": "HOLD",
         "no_enhancer_or_peak_inference_from_spatial_RNA": true
       },
       "capability_audit_path": "echo/events/MULTIPLATFORM_CAPABILITY_AUDIT_2026-12-08.md",
       "latest_action_snapshot": {
-        "branch_head_before_snapshot_commit": "9a65d4103f455a27482e7b03c9ad47a2f19ab5f1",
-        "branch_audit": {
-          "run_number": 1296,
-          "run_id": 48048570607,
-          "status": "IN_PROGRESS"
-        },
-        "cardiac_integrity": {
-          "run_number": 208,
-          "run_id": 48048570529,
-          "status": "SUCCESS"
-        },
-        "retrospective_integrity": {
-          "run_number": 214,
-          "run_id": 48048570515,
-          "status": "SUCCESS"
-        },
-        "public_cardiac_geo_refresh": {
-          "run_number": 205,
-          "run_id": 48048570443,
-          "status": "IN_PROGRESS"
-        },
-        "mouse_run034_enhanced": {
-          "run_number": 9,
-          "run_id": 48047050790,
-          "status": "IN_PROGRESS",
-          "current_step": "Install GenomicRanges"
-        },
-        "human_run035": {
-          "run_number": 1,
-          "run_id": 48048390929,
-          "status": "IN_PROGRESS",
-          "current_step": "Download exact GRCh38.p12 reference and annotation",
-          "second_run_id": 48048398751,
-          "second_run_status": "PENDING"
-        }
+        "timestamp": "2026-12-08T18:24:12+07:00",
+        "branch_head_before_this_append": "6e48f2cbd5f5e8cc97244354692d986c5e3672cd",
+        "branch": "n001-bridge-live",
+        "main": "UNTOUCHED"
       }
     },
     "outlook_email": {
@@ -158,13 +133,11 @@
       },
       "status": "SEARCHED_NO_MATCHES; NO_MAILBOX_WRITES",
       "latest_search": {
-        "timestamp": "2026-12-08T18:17:00+07:00",
+        "timestamp": "2026-12-08T18:24:12+07:00",
         "query_terms": [
           "NEBULA",
-          "GSE326326",
-          "GSE79699",
-          "GSE81815",
-          "RUN034"
+          "N001",
+          "chromosome"
         ],
         "matching_messages": 0,
         "mailbox_writes": 0
@@ -186,9 +159,8 @@
       },
       "status": "NOT_AVAILABLE_IN_THIS_SESSION; APPLE_MUSIC_IS_A_DISTINCT_PROVIDER",
       "latest_check": {
-        "timestamp": "2026-12-08T18:17:00+07:00",
+        "timestamp": "2026-12-08T18:24:12+07:00",
         "spotify_connector_available": false,
-        "plugin_search_results": 0,
         "playlist_write": "UNAVAILABLE"
       }
     },
@@ -203,7 +175,7 @@
         "status": "NOT_QUERIED_OUT_OF_SCOPE_FOR_GENOMICS_AND_CHROMOSOME_CROSS-LINK_TASK"
       },
       "latest_check": {
-        "timestamp": "2026-12-08T18:17:00+07:00",
+        "timestamp": "2026-12-08T18:24:12+07:00",
         "capability": "READ_ONLY_PUBLIC_MARKET_DATA",
         "order_placement_tool": false,
         "trading_or_account_actions": 0
@@ -229,12 +201,25 @@
       "status": "NO_PROJECT_AVAILABLE; DATABASE_NOT_INSPECTED_OR_WRITTEN",
       "organization_count": 1,
       "latest_check": {
-        "timestamp": "2026-12-08T18:17:00+07:00",
+        "timestamp": "2026-12-08T18:24:12+07:00",
         "organization_count": 1,
         "organization_plan": "free",
         "project_count": 0,
-        "project_creation": "AWAIT_USER_ORG_NAME_AND_REGION; COST_REVIEW_REQUIRED",
+        "cost_quote": "USD 0/month",
+        "project_creation": "WAITING_FOR_OWNER_ACKNOWLEDGEMENT_OF_QUOTE",
         "database_or_board_write": false
+      },
+      "organization_name": "ekasit.emmaline@gmail.com's Org",
+      "organization_id": "iyqftrwqojsksexxttdr",
+      "proposed_project_name": "NEBULA-N001",
+      "proposed_region": "ap-southeast-1",
+      "cost_quote": {
+        "amount": 0,
+        "currency": "USD",
+        "recurrence": "monthly",
+        "quoted_at": "2026-12-08T18:24:12+07:00",
+        "understanding_acknowledgement": "PENDING_OWNER_ACKNOWLEDGEMENT",
+        "project_created": false
       }
     },
     "gmail": {
@@ -252,13 +237,11 @@
       },
       "data_policy": "minimum necessary; no message content copied into repository; no sends",
       "latest_search": {
-        "timestamp": "2026-12-08T18:17:00+07:00",
+        "timestamp": "2026-12-08T18:24:12+07:00",
         "query_terms": [
           "NEBULA",
-          "GSE326326",
-          "GSE79699",
-          "GSE81815",
-          "RUN034"
+          "N001",
+          "chromosome"
         ],
         "matching_threads": 4,
         "mailbox_writes": 0
@@ -288,7 +271,7 @@
         "posts_sent": 0
       },
       "latest_check": {
-        "timestamp": "2026-12-08T18:17:00+07:00",
+        "timestamp": "2026-12-08T18:24:12+07:00",
         "workspace_count": 0,
         "accessible_conversations": 0,
         "post_status": "NOT_SENT_NO_ACCESSIBLE_CHANNEL"
@@ -300,7 +283,27 @@
         "catalog_search",
         "batch_track_metadata"
       ],
-      "playlist_create_or_edit": "NOT_AVAILABLE_IN_CONNECTED_ACTIONS"
+      "playlist_create_or_edit": "NOT_AVAILABLE_IN_CONNECTED_ACTIONS",
+      "latest_check": {
+        "timestamp": "2026-12-08T18:24:12+07:00",
+        "capabilities": [
+          "catalog_search",
+          "batch_track_metadata"
+        ],
+        "playlist_edit_operation": false,
+        "playlist_changed": false
+      }
+    },
+    "flight_network": {
+      "role": "commercial_passenger_flight_search",
+      "capabilities": [
+        "real_time_flight_search"
+      ],
+      "latest_check": {
+        "timestamp": "2026-12-08T18:24:12+07:00",
+        "search_performed": false,
+        "reason": "No itinerary details supplied."
+      }
     }
   },
   "pipeline": [
