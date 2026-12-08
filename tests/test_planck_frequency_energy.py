@@ -60,6 +60,15 @@ class PlanckFrequencyEnergyTests(unittest.TestCase):
         self.assertIsNone(probe["unit"])
         self.assertFalse(probe["physical_time_confirmed"])
 
+    def test_wavelength_coordinate_matches_frequency(self):
+        coordinate = self.data["coordinate_crosscheck_11_61"]
+        wavelength_m = Decimal(coordinate["independent_calculation"]["wavelength_m"])
+        c = Decimal(coordinate["source_constant_C_LIGHT_m_s"])
+        frequency_thz = c / wavelength_m / Decimal("1e12")
+        self.assertEqual(frequency_thz.quantize(Decimal("0.0001")), Decimal("25.8219"))
+        self.assertEqual(coordinate["source_fields"]["wavelength_um"], "11.61")
+        self.assertFalse(coordinate["user_intent_confirmed"])
+
     def test_synthetic_firewall(self):
         self.assertTrue(self.data["validation"]["synthetic_fixture"])
         self.assertFalse(self.data["validation"]["measured_data"])
