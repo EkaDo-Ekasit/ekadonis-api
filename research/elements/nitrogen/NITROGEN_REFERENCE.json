@@ -1,0 +1,123 @@
+{
+  "schema": "N001_ELEMENT_REFERENCE",
+  "record_id": "N001-NITROGEN-REF-001",
+  "status": "REFERENCE_ONLY",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "element": {
+    "name": "Nitrogen",
+    "symbol": "N",
+    "atomic_number": 7,
+    "standard_atomic_weight": "14.007",
+    "group": 15,
+    "period": 2
+  },
+  "species_distinction": [
+    {
+      "formula": "N",
+      "name": "atomic nitrogen",
+      "status": "DISTINCT_SPECIES"
+    },
+    {
+      "formula": "N2",
+      "name": "dinitrogen / molecular nitrogen",
+      "cas": "7727-37-9",
+      "status": "MAIN_ATMOSPHERIC_FORM"
+    },
+    {
+      "formula": "NH3",
+      "name": "ammonia",
+      "status": "SEPARATE_COMPOUND",
+      "note": "Do not treat ammonia hazards or properties as identical to nitrogen gas."
+    },
+    {
+      "formula": "NOx",
+      "name": "nitrogen oxides",
+      "status": "SEPARATE_COMPOUND_FAMILY",
+      "note": "Distinct reactive compounds with their own hazard profiles."
+    },
+    {
+      "formula": "NO3-",
+      "name": "nitrate",
+      "status": "ION"
+    },
+    {
+      "formula": "NO2-",
+      "name": "nitrite",
+      "status": "ION"
+    }
+  ],
+  "reference_properties": {
+    "atmospheric_abundance": "approximately 78% by volume",
+    "appearance": "colourless, odourless gas at ordinary conditions",
+    "molecular_mass_N2": "28.014 g/mol",
+    "phase_change": "liquid nitrogen boils near -195.8 °C at atmospheric pressure",
+    "sources": [
+      "https://pubchem.ncbi.nlm.nih.gov/element/Nitrogen",
+      "https://periodic-table.rsc.org/element/7/nitrogen"
+    ]
+  },
+  "safety": {
+    "gas": "Nitrogen gas is not toxic in the usual chemical sense but can displace oxygen and cause oxygen-deficient atmospheres and asphyxiation. Odour cannot warn of oxygen deficiency.",
+    "cryogenic_liquid": "Liquid nitrogen can cause severe cold burns/frostbite and rapid expansion can create pressure and oxygen-displacement hazards in inadequately ventilated spaces.",
+    "response": "For suspected oxygen-deficient atmosphere, do not enter or attempt rescue. Move to safety only if this can be done without entering the hazard area; call emergency responders trained and equipped for confined-space/oxygen-deficient rescue.",
+    "sources": [
+      "https://pubchem.ncbi.nlm.nih.gov/compound/nitrogen",
+      "https://www.cdc.gov/niosh/npg/"
+    ]
+  },
+  "nitrogen_cycle": {
+    "stages": [
+      "biological nitrogen fixation",
+      "assimilation",
+      "ammonification",
+      "nitrification",
+      "denitrification"
+    ],
+    "summary": "Nitrogen moves among atmospheric N2, biologically available nitrogen compounds, organisms, soil, and water. Microbial processes are central to transformations; the listed stages are a conceptual map, not an operational protocol.",
+    "source": "https://periodic-table.rsc.org/element/7/nitrogen"
+  },
+  "biological_relevance": {
+    "summary": "Nitrogen is a constituent of amino acids, proteins, nucleic acids, and other biomolecules. Organisms generally obtain biologically usable nitrogen through nitrogen-containing compounds rather than directly using atmospheric N2, with exceptions among nitrogen-fixing organisms.",
+    "evidence_boundary": "This general biochemical fact does not establish any specific peptide function, clinical effect, or causal link in NEBULA modules."
+  },
+  "evidence_governance": {
+    "measured_vs_synthetic": "Keep measured observations separate from SYNTHETIC fixtures. Label generated test values SYNTHETIC and never present them as atmospheric measurements.",
+    "provenance": "Store source, retrieval date, units, reference conditions, uncertainty, and transformation lineage.",
+    "unknown_source": "HOLD",
+    "noble_gas_boundary": "Nitrogen is not a noble gas. Do not add it to the noble-gas element set or noble-gas operational engine."
+  },
+  "safety_exclusions": [
+    "NO_AMMONIA_SYNTHESIS_OR_PRODUCTION_INSTRUCTIONS",
+    "NO_NITROGEN_FIXATION_PROCESS_OPTIMIZATION",
+    "NO_REACTIVE_NITROGEN_COMPOUND_SYNTHESIS",
+    "NO_PRESSURIZED_OR_CRYOGENIC_SYSTEM_BUILD_INSTRUCTIONS",
+    "NO_CONFINED_SPACE_ENTRY_OR_RESCUE_PROCEDURES",
+    "NO_PHYSICAL_LAB_OR_PLANT_EXECUTION"
+  ],
+  "crosslink_policy": "Informational links to N001 atmosphere, cell-time, genome, protein, and environment rooms only. No unsupported causal or clinical claims.",
+  "lineage": "ADD_MORE_NEVER_ERASE",
+  "provenance": [
+    {
+      "organization": "PubChem",
+      "title": "Nitrogen element data",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/element/Nitrogen"
+    },
+    {
+      "organization": "PubChem",
+      "title": "Molecular nitrogen (N2), CID 947",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/nitrogen"
+    },
+    {
+      "organization": "Royal Society of Chemistry",
+      "title": "Nitrogen element information",
+      "url": "https://periodic-table.rsc.org/element/7/nitrogen"
+    },
+    {
+      "organization": "CDC/NIOSH",
+      "title": "NIOSH Pocket Guide",
+      "url": "https://www.cdc.gov/niosh/npg/"
+    }
+  ],
+  "validation": "Source-attributed reference only. Verify current safety data sheets, local rules, and emergency response requirements before real-world use."
+}
