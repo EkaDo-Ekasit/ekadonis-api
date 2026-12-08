@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; ER68_REFERENCE_DATASET_AND_SIX_ROOM_CROSSLINKS_COMMITTED; CI_NOT_YET_VERIFIED",
+  "status": "APPEND_ONLY; ER68_REFERENCE_DATASET_AND_SIX_ROOM_CROSSLINKS_COMMITTED; RN_REFERENCE_DATASET_AND_SIX_ROOM_CONTEXT_LINKS_ADDED_ON_FEATURE_BRANCH; CI_PENDING",
   "generated_on": "2026-12-08",
   "repository": {
     "name": "EkaDo-Ekasit/ekadonis-api",
@@ -1190,6 +1190,38 @@
       "source_type": "government_chemical_reference",
       "url": "https://webbook.nist.gov/cgi/cbook.cgi?Name=Erbium",
       "scope": "Formula, molecular weight, CAS and chemical identifiers."
+    },
+    {
+      "source_id": "SRC_RSC_RN86",
+      "title": "Radon — Element information, properties and uses",
+      "year": null,
+      "source_type": "authoritative_reference",
+      "url": "https://periodic-table.rsc.org/element/86/",
+      "scope": "Element identity, physical properties and selected isotope half-lives."
+    },
+    {
+      "source_id": "SRC_PUBCHEM_RN86",
+      "title": "Radon | Rn (Element)",
+      "year": null,
+      "source_type": "authoritative_reference",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/element/86",
+      "scope": "Element identity, isotope masses, half-lives and decay data."
+    },
+    {
+      "source_id": "SRC_WHO_RADON_2023",
+      "title": "Radon and health fact sheet",
+      "year": 2023,
+      "source_type": "public_health_guidance",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/radon-and-health/",
+      "scope": "Radon exposure routes, indoor measurement and recommended national reference levels."
+    },
+    {
+      "source_id": "SRC_WHO_RADON_HANDBOOK",
+      "title": "WHO Handbook on Indoor Radon: A Public Health Perspective",
+      "year": 2009,
+      "source_type": "public_health_guidance",
+      "url": "https://iris.who.int/bitstream/handle/10665/44149/9789241547673_eng.pdf",
+      "scope": "Indoor radon risk management and recommended reference levels."
     }
   ],
   "nodes": [
@@ -14424,5 +14456,24 @@
       "Isotope values retain source-specific precision and rounding."
     ],
     "workflow_execution_note": "Workflow exists on n001-bridge-live. No Actions run was returned for the registry commit; do not report tests as passed. Workflow execution may require the workflow to be available on the repository default branch or an authorized manual dispatch."
-  }
+  },
+  "research_modules": [
+    {
+      "module_id": "N001-RN-REFERENCE-DATASET",
+      "path": "research/radon/RN_REFERENCE_DATASET.json",
+      "validator_path": "research/radon/n001_rn_validator.py",
+      "status": "REFERENCE_DATASET_ADDED_ON_FEATURE_BRANCH",
+      "scope": "Radon element and selected isotope reference metadata plus indoor exposure guidance context",
+      "room_crosslinks": [
+        "01-genome-epigenome-atlas",
+        "02-mitochondrial-peptide-atlas",
+        "03-energy-ion-homeostasis",
+        "04-organelle-vesicle-network",
+        "05-organ-signal-network",
+        "06-cell-time-aging-atlas"
+      ],
+      "evidence_policy": "VERIFIED_SOURCE_FIELDS; SYNTHETIC_FIXTURES_SEPARATE; ROOM_LINKS_CONTEXT_ONLY; BIOLOGICAL_CAUSALITY_HOLD",
+      "physical_synthesis": false
+    }
+  ]
 }
