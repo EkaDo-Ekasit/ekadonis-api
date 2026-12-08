@@ -47,6 +47,55 @@
       "year": 2024,
       "topic": "EV-mediated information transfer review",
       "status": "PUBLISHED_REVIEW"
+    },
+    {
+      "id": "E6",
+      "doi": "10.1038/s41467-025-61844-5",
+      "year": 2025,
+      "topic": "KaiABC circadian oscillator reconstituted in GUVs; primary research",
+      "status": "PUBLISHED_PRIMARY_RESEARCH"
+    },
+    {
+      "id": "E7",
+      "pmcid": "PMC13078680",
+      "year": 2026,
+      "topic": "MDV and mitoEV cargo, trafficking and quality control",
+      "status": "PUBLISHED_REVIEW"
+    },
+    {
+      "id": "E8",
+      "doi": "10.1016/j.phrs.2024.107307",
+      "year": 2024,
+      "topic": "EV-mitochondria crosstalk and mitochondrial material transfer",
+      "status": "PUBLISHED_REVIEW"
+    },
+    {
+      "id": "E9",
+      "doi": "10.1016/j.mito.2024.101935",
+      "year": 2024,
+      "topic": "EVs as carriers for mitochondria",
+      "status": "PUBLISHED_REVIEW"
+    },
+    {
+      "id": "E10",
+      "doi": "10.1111/febs.17103",
+      "year": 2024,
+      "topic": "Mitochondria-derived vesicle biogenesis and cargo",
+      "status": "PUBLISHED_REVIEW"
+    },
+    {
+      "id": "E11",
+      "pmcid": "PMC11452304",
+      "year": 2024,
+      "topic": "Mitochondrial protein import and TOM/TIM pathways",
+      "status": "PUBLISHED_REVIEW"
+    },
+    {
+      "id": "E12",
+      "doi": "10.1038/s41392-024-02081-y",
+      "year": 2024,
+      "topic": "Engineered mitochondria and MTS targeting strategies",
+      "status": "PUBLISHED_REVIEW"
     }
   ],
   "data_fields": [
@@ -73,7 +122,19 @@
     "source_doi_or_url",
     "evidence_class",
     "limitations",
-    "reviewer_status"
+    "reviewer_status",
+    "mitochondrial_cargo_class",
+    "cargo_identity",
+    "protein_accession_or_sequence_id",
+    "peptide_name_or_sequence_id",
+    "targeting_annotation",
+    "subcellular_compartment",
+    "cargo_assay",
+    "vesicle_characterization_method",
+    "recipient_system",
+    "uptake_evidence",
+    "endosomal_escape_evidence",
+    "functional_delivery_evidence"
   ],
   "guardrails": [
     "Do not equate EV, SV and GUV",
@@ -94,6 +155,18 @@
     "room_coverage_count": 41,
     "master_record": "archive/account-echo/NEBULA-CROSS-SYSTEM-PHILOSOPHY-ECHO-2026-12-08.md",
     "external_sync": "NOT_PERFORMED",
-    "runtime_activation": false
+    "runtime_activation": false,
+    "mitochondria_cell_time_echo": {
+      "capsule_id": "NEBULA_N001_MITOCHONDRIA_PROTEIN_PEPTIDE_CELL_TIME_ECHO",
+      "date": "2026-12-08",
+      "timezone": "Asia/Bangkok",
+      "mode": "SIMULATION_ONLY",
+      "status": "DIGITAL_CAPSULE_ADDED",
+      "drive_peptide_term": "UNKNOWN_HOLD",
+      "complete_clock_transfer_by_EV": "UNKNOWN",
+      "wet_lab": "NOT_EXECUTED",
+      "clinical_validation": "NOT_ESTABLISHED",
+      "runtime_activation": false
+    }
   }
 }
