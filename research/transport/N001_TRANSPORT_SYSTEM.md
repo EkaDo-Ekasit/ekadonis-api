@@ -32,6 +32,10 @@ Capture ISO/non-standard type, external and internal dimensions, tare, payload a
 ### C. House module
 Capture module dimensions and actual transport mass, centre-of-gravity evidence, manufacturer-approved lifting and tie-down drawings, structural bracing, loose contents, weather protection and utility isolation. For a multi-module house, treat each module and its connection interfaces separately.
 
+
+### D. Cars carried as cargo
+Capture passenger car, pickup, EV or non-running vehicle separately from the truck/trailer doing the hauling. Record actual transport mass and envelope, manufacturer-approved restraint/transport points, loading-deck and ramp compatibility, wheel/brake/steering/transmission condition, and fuel/energy-storage state. Any leak, damage, uncertain battery condition or special handling requirement remains HOLD pending qualified review. This module does not prescribe battery handling or dangerous-goods procedures.
+
 ## 4. Mandatory safety gates
 
 - **Dimensions:** loaded envelope, overhang, overhead clearance, bridges/tunnels, gates, swept path and turning radius.
