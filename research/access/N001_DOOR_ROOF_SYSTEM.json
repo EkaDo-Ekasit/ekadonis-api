@@ -1,0 +1,122 @@
+{
+  "record_id": "N001-DOOR-ROOF-SYSTEM-001",
+  "parent": "1co-TGPSC-Hold / NEBULA N-001",
+  "canon": "NO_VERSION",
+  "mode": "SIMULATION_ONLY",
+  "status": "CANOPY_METADATA_AND_ENGINEERING_SCREENING_ONLY",
+  "component_identity": "A roof or canopy located above or immediately outside a door entrance. Scope includes canopy cover, support frame, wall/column connections, flashing, gutter, downpipe, drainage and clearance.",
+  "paired_components": [
+    "N001 MASTER KEY",
+    "N001 MASTER LOCK",
+    "N001 DOOR LATCH",
+    "N001 DOOR DIRECTION",
+    "N001 DOOR SURFACE",
+    "N001 DOOR RING"
+  ],
+  "purpose": "Record the entrance canopy concept and screen engineering, weather, drainage, fire/egress, accessibility and maintenance evidence. This module does not design or certify a real structure.",
+  "roof_profile": {
+    "form": ["LEAN_TO", "FLAT_WITH_FALL", "GABLE", "CURVED", "POLYCARBONATE_CANOPY", "FABRIC_AWNING", "OTHER", "UNKNOWN"],
+    "support": ["WALL_CANTILEVER", "WALL_BRACKET_AND_TIE", "POST_SUPPORTED", "FRAME_SUPPORTED", "SUSPENDED", "UNKNOWN"],
+    "location": ["EXTERIOR_ENTRANCE", "SEMI_EXTERIOR", "INTERIOR_TRANSITION", "UNKNOWN"],
+    "cover_material": ["METAL_SHEET", "POLYCARBONATE", "LAMINATED_GLASS", "TEMPERED_GLASS", "FABRIC", "TILE", "CONCRETE", "OTHER", "UNKNOWN"],
+    "frame_material": ["GALVANIZED_STEEL", "STAINLESS_STEEL", "ALUMINUM", "REINFORCED_CONCRETE", "TIMBER", "OTHER", "UNKNOWN"],
+    "wall_substrate": ["REINFORCED_CONCRETE", "MASONRY", "STRUCTURAL_STEEL", "TIMBER", "LIGHTWEIGHT_CLADDING", "UNKNOWN"]
+  },
+  "geometry": {
+    "width_mm": "Measured clear canopy width or UNKNOWN",
+    "projection_mm": "Measured horizontal projection from support line or UNKNOWN",
+    "underside_clearance_mm": "Measured minimum headroom above finished approach surface or UNKNOWN",
+    "roof_slope_degrees": "Measured/design value or UNKNOWN",
+    "drip_edge_position": "Position relative to door threshold and accessible route or UNKNOWN",
+    "gutter_and_downpipe_route": "Defined route to lawful drainage point or UNKNOWN",
+    "door_swing_clearance": "Verified against full door leaf swing and hardware envelope or UNKNOWN",
+    "property_boundary_clearance": "Verified against survey and local requirements or UNKNOWN"
+  },
+  "engineering_inputs": {
+    "dead_load": "Cover, frame, gutters, fixtures and permanent attachments; engineer-calculated",
+    "maintenance_load": "Applicable maintenance access/load case; engineer-specified",
+    "wind_pressure_and_suction": "Site-specific governing design actions and applicable Thai requirements; engineer-calculated",
+    "rainfall_intensity": "Local design rainfall basis and catchment area; verified source required",
+    "ponding_and_drainage": "Drainage capacity, overflow path and blockage scenario assessed",
+    "connection_design": "Substrate, anchor type, embedment, edge distance, corrosion and load path verified",
+    "thermal_movement": "Expansion/contraction and compatible joint detailing assessed where relevant",
+    "seismic_or_other_actions": "Applicable to project/site and governing code; engineer-determined"
+  },
+  "weather_and_durability_screen": [
+    "RAIN_PENETRATION",
+    "WIND_UPLIFT",
+    "WIND_DRIVEN_RAIN",
+    "PONDING",
+    "GUTTER_BLOCKAGE",
+    "OVERFLOW_TOWARD_DOOR",
+    "CORROSION",
+    "UV_DEGRADATION",
+    "THERMAL_MOVEMENT",
+    "FASTENER_LOOSENING",
+    "VIBRATION",
+    "MATERIAL_AGING"
+  ],
+  "safety_and_accessibility": {
+    "screen_for": [
+      "INSUFFICIENT_HEADROOM",
+      "SHARP_EDGES",
+      "FALLING_OBJECTS",
+      "GLAZING_BREAKAGE_OR_FALL",
+      "WIND_BORNE_DEBRIS",
+      "SLIP_HAZARD_FROM_DRIP_OR_RUNOFF",
+      "WATER_DISCHARGE_ONTO_ACCESSIBLE_ROUTE",
+      "DOOR_SWING_INTERFERENCE",
+      "EGRESS_WIDTH_OR_HEIGHT_REDUCTION",
+      "FIRE_SERVICE_ACCESS_CONFLICT",
+      "MAINTENANCE_FALL_HAZARD",
+      "ELECTRICAL_LIGHTING_OR_CABLE_HAZARD"
+    ],
+    "accessible_route": "Maintain the applicable clear width, headroom, turning/approach area, threshold condition and slip resistance. Verify against current Thai requirements and building/use classification.",
+    "egress": "Canopy supports, gutters, downpipes and water discharge must not obstruct required exit routes, door operation, exit signage, fire equipment or emergency access.",
+    "glazing": "Where overhead glazing is proposed, verify glass type, retention, support, fragment/fall protection and product-specific evidence against applicable code and manufacturer details. Unknown overhead glazing design remains HOLD.",
+    "drainage": "Do not discharge runoff across the threshold or onto a pedestrian route where it creates a slip or accessibility hazard. Provide maintainable drainage and a safe overflow path."
+  },
+  "fire_and_building_rules": {
+    "structural_change": "Do not drill, cut, weld, remove cladding, penetrate waterproofing or attach supports to a building until substrate, reinforcement/services, ownership permission, design and approvals are verified.",
+    "fire_strategy": "Do not compromise fire-rated walls, compartmentation, smoke control, fire access, exit discharge or required egress clearances.",
+    "boundary": "Check property line, public way, neighboring property, utility clearances and local authority requirements before any real installation.",
+    "permit": "Whether a canopy is permit-exempt or requires notification/permission depends on current Thai law, dimensions, attachment, building classification and local authority interpretation. This module makes no permit determination."
+  },
+  "evidence_requirements": {
+    "survey_and_dimensions": "Required before design release",
+    "structural_calculation": "Signed/sealed as required by applicable law; include load path and anchors",
+    "wind_design_basis": "Site and exposure-specific, code-compliant",
+    "rainfall_and_drainage_calculation": "Catchment, design rainfall, gutter/downpipe capacity and overflow",
+    "material_and_product_data": "Exact product identity, thickness, finish, UV/fire/glazing test reports as applicable",
+    "installation_detail": "Manufacturer-approved details, substrate confirmation and waterproofing interfaces",
+    "inspection_and_maintenance_plan": "Fasteners, corrosion, sealants, gutters, downpipes and glazing retention"
+  },
+  "decision_rules": {
+    "default": "HOLD",
+    "unknown_dimensions_or_site": "HOLD",
+    "unknown_wind_or_load_basis": "HOLD",
+    "unknown_wall_substrate_or_anchor": "HOLD",
+    "unknown_drainage_or_overflow": "HOLD",
+    "water_on_threshold_or_accessible_route": "HOLD",
+    "egress_or_fire_conflict": "HOLD",
+    "unsafe_headroom_or_projection": "HOLD",
+    "overhead_glazing_without_retention_evidence": "HOLD",
+    "unverified_permit_or_boundary": "HOLD",
+    "simulation_validity_is_not_structural_approval": true
+  },
+  "simulation_contract": {
+    "valid_result": "DOOR_ROOF_PROFILE_RECORDED",
+    "hold_result": "HOLD_DOOR_ROOF_UNVERIFIED",
+    "construction_or_installation": false,
+    "structural_adequacy_certified": false,
+    "wind_or_rain_performance_certified": false,
+    "building_permit_determined": false,
+    "accessibility_or_fire_compliance_certified": false
+  },
+  "external_references": [
+    "https://www.bsa.or.th/LAW1/MO-MAT-2566.html",
+    "https://www.bsa.or.th/%E0%B8%81%E0%B8%8E%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2/%E0%B8%81%E0%B8%8E%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%A3%E0%B8%A7%E0%B8%87-%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88-6-%E0%B8%9E%E0%B8%A8-2527.html",
+    "https://a.tisi.go.th/t/?n=9287"
+  ],
+  "governance": ["ADD_MORE_NEVER_ERASE", "VERIFY_BEFORE_INTEGRATION", "UNKNOWN_SOURCE=HOLD", "SIMULATION_ONLY", "NO_VERSION"]
+}
