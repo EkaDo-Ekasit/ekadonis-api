@@ -1,0 +1,185 @@
+{
+  "schema": "N001_TIME_GATE_SYSTEM",
+  "record_id": "N001-TIME-GATE-SYSTEM-001",
+  "canonical_version": "NO_VERSION",
+  "mode": "SIMULATION_ONLY",
+  "status": "IMPLEMENTED_AS_OFFLINE_REFERENCE_ENGINE_PENDING_CI",
+  "purpose": "Evaluate a scalar input against a configured numeric interval without claiming a physical clock or real-time scheduler.",
+  "canonical_gate": {
+    "gate_id": "N001-APPLICATION-TIME-WINDOW-001",
+    "symbol": "t",
+    "default_value": "11.67",
+    "lower_bound": "11.60",
+    "upper_bound": "11.70",
+    "boundary_mode": "CLOSED",
+    "predicate": "lower <= t <= upper",
+    "unit": null,
+    "unit_status": "UNKNOWN",
+    "semantic_scope": "APPLICATION_TIME_WINDOW_GATE_PARAMETER",
+    "default_value_source": {
+      "repository": "EkaDo-Ekasit/ForyouMyson",
+      "branch": "main",
+      "file": "src/services/physics.ts",
+      "blob_sha": "0629409c4238ecd861347631be76f6b1445817ea",
+      "observed_fields": [
+        "INITIAL_EKADONIS_STATE.t = 11.67",
+        "T_range = [11.60, 11.70]"
+      ],
+      "evidence_status": "GITHUB_OBSERVED_READ_ONLY"
+    }
+  },
+  "engine_contract": {
+    "input": "Decimal-compatible scalar string or number",
+    "output_fields": [
+      "status",
+      "in_window",
+      "input",
+      "lower_bound",
+      "upper_bound",
+      "boundary_mode",
+      "reason"
+    ],
+    "statuses": [
+      "PASS_IN_WINDOW",
+      "REJECT_OUT_OF_WINDOW",
+      "HOLD_INVALID_INPUT",
+      "HOLD_INVALID_CONFIGURATION"
+    ],
+    "deterministic": true,
+    "side_effects": false,
+    "network_access": false,
+    "clock_access": false,
+    "unit_conversion": false
+  },
+  "test_vectors": [
+    {
+      "t": "11.60",
+      "expected": "PASS_IN_WINDOW",
+      "reason": "inclusive lower boundary"
+    },
+    {
+      "t": "11.61",
+      "expected": "PASS_IN_WINDOW",
+      "reason": "inside lower side"
+    },
+    {
+      "t": "11.67",
+      "expected": "PASS_IN_WINDOW",
+      "reason": "source-confirmed application default"
+    },
+    {
+      "t": "11.70",
+      "expected": "PASS_IN_WINDOW",
+      "reason": "inclusive upper boundary"
+    },
+    {
+      "t": "11.71",
+      "expected": "REJECT_OUT_OF_WINDOW",
+      "reason": "above upper boundary"
+    },
+    {
+      "t": "11.76",
+      "expected": "REJECT_OUT_OF_WINDOW",
+      "reason": "farther above upper boundary"
+    },
+    {
+      "t": "11.5999",
+      "expected": "REJECT_OUT_OF_WINDOW",
+      "reason": "below lower boundary"
+    },
+    {
+      "t": "not-a-number",
+      "expected": "HOLD_INVALID_INPUT",
+      "reason": "not a decimal scalar"
+    }
+  ],
+  "state_model": {
+    "PASS_IN_WINDOW": "The scalar satisfies the configured interval predicate.",
+    "REJECT_OUT_OF_WINDOW": "The scalar is valid but outside the configured interval.",
+    "HOLD_INVALID_INPUT": "Input cannot be safely parsed as a finite decimal.",
+    "HOLD_INVALID_CONFIGURATION": "Bounds are invalid or lower bound exceeds upper bound."
+  },
+  "integration_routes": [
+    {
+      "room": "M01",
+      "name": "Space Station Survival",
+      "role": "time/energy unit distinction; scalar gate vs physical time",
+      "write_scope": "REFERENCE_ROUTE"
+    },
+    {
+      "room": "M02",
+      "name": "STARLIGHT ONE",
+      "role": "prevent confusion between optical frequency and gate scalar",
+      "write_scope": "REFERENCE_ROUTE"
+    },
+    {
+      "room": "M03",
+      "name": "NEBULA BRAIN",
+      "role": "numeric predicate, deterministic evaluation, invalid-input handling",
+      "write_scope": "REFERENCE_ROUTE"
+    },
+    {
+      "room": "M04",
+      "name": "ERA LOST ARCHIVE",
+      "role": "append-only provenance and source lineage",
+      "write_scope": "REFERENCE_ROUTE"
+    },
+    {
+      "room": "M05",
+      "name": "Science Lab",
+      "role": "boundary-value tests and CI validation",
+      "write_scope": "REFERENCE_ROUTE"
+    },
+    {
+      "room": "M06",
+      "name": "Cosmic Exploration",
+      "role": "conceptual relation between frequency, period, and gate scalar",
+      "write_scope": "REFERENCE_ROUTE"
+    }
+  ],
+  "discussion": {
+    "slack_channel": "#n001-anomaly-validation",
+    "state": "DRAFT_PENDING_REVIEW",
+    "automatic_post": false
+  },
+  "scientific_boundaries": {
+    "t_is_input_to_E_equals_hf": false,
+    "physical_elapsed_time_confirmed": false,
+    "seconds_assigned": false,
+    "quantum_phase_calculated": false,
+    "real_time_scheduler_implemented": false,
+    "note": "The SI second is defined by the cesium-133 transition frequency; this app scalar has no declared unit. Do not infer seconds from its numeric value."
+  },
+  "sources": [
+    {
+      "id": "NIST_SI_SECOND",
+      "url": "https://www.nist.gov/si-redefinition/definitions-si-base-units",
+      "supports": "SI definition of the second and exact Planck constant"
+    },
+    {
+      "id": "BIPM_SI_SECOND",
+      "url": "https://www.bipm.org/en/si-base-units/second",
+      "supports": "SI second definition using caesium-133 frequency"
+    },
+    {
+      "id": "BIPM_DEFINING_CONSTANTS",
+      "url": "https://www.bipm.org/en/measurement-units/si-defining-constants",
+      "supports": "SI defining constants including h and caesium transition frequency"
+    },
+    {
+      "id": "NIST_CODATA_2018_PHASE_NOTE",
+      "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=931443#page=3",
+      "supports": "E=hν and quantum phase Et/ħ with t in seconds"
+    }
+  ],
+  "governance": {
+    "ADD_MORE_NEVER_ERASE": true,
+    "VERIFY_BEFORE_INTEGRATION": true,
+    "UNKNOWN_SOURCE_HOLD": true,
+    "SIMULATION_ONLY": true,
+    "NO_VERSION": true,
+    "default_branch_main_modified": false,
+    "deployment_performed": false,
+    "automatic_room_fanout": false
+  }
+}
