@@ -1,0 +1,60 @@
+{
+  "room": "Energy & Ion Homeostasis",
+  "link_semantics": "DOCUMENTED_RELATIONSHIP_OR_RESEARCH_HYPOTHESIS; NOT AUTOMATIC_CAUSATION",
+  "links": [
+    {
+      "from": "GLUCOSE",
+      "to": "GLYCOLYSIS",
+      "type": "SUBSTRATE_FLOW",
+      "evidence_status": "PENDING_REVIEW"
+    },
+    {
+      "from": "OXYGEN",
+      "to": "ELECTRON_TRANSPORT_CHAIN",
+      "type": "TERMINAL_ELECTRON_ACCEPTOR_CONTEXT",
+      "evidence_status": "PENDING_REVIEW"
+    },
+    {
+      "from": "NADH",
+      "to": "ELECTRON_TRANSPORT_CHAIN",
+      "type": "REDUCING_EQUIVALENT_TRANSFER",
+      "evidence_status": "PENDING_REVIEW"
+    },
+    {
+      "from": "PROTON_GRADIENT",
+      "to": "OXIDATIVE_PHOSPHORYLATION",
+      "type": "CHEMIOSMOTIC_COUPLING",
+      "evidence_status": "PENDING_REVIEW"
+    },
+    {
+      "from": "ADP",
+      "to": "ATP",
+      "type": "PHOSPHORYLATION",
+      "evidence_status": "PENDING_REVIEW"
+    },
+    {
+      "from": "ATP",
+      "to": "NA_K_ATPASE",
+      "type": "ATP_DEPENDENT_ION_TRANSPORT",
+      "evidence_status": "PENDING_REVIEW"
+    },
+    {
+      "from": "CA2_PLUS",
+      "to": "MITOCHONDRIA",
+      "type": "ION_BUFFERING_AND_SIGNALING",
+      "evidence_status": "PENDING_REVIEW"
+    },
+    {
+      "from": "PHOSPHATE",
+      "to": "ATP",
+      "type": "SUBSTRATE_FOR_ATP_SYNTHESIS",
+      "evidence_status": "PENDING_REVIEW"
+    }
+  ],
+  "global_constraints": [
+    "Association is not causation.",
+    "Preclinical is not clinical.",
+    "Simulation is not biological execution.",
+    "Preserve species boundaries."
+  ]
+}
