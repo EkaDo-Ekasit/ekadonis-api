@@ -91,3 +91,16 @@ References:
 RUN034 performs reference-slice checks for explicitly declared mm9 BED peak sources and NCBI GFF3 gene features. GSE126400 ISL1 peak coordinates remain HOLD until their source convention is independently resolved. Human HESTA GRCh38.p12 is maintained in a separate species/assembly firewall. No direct mouse-human coordinate join or liftover is allowed.
 
 ATAC accessibility and transcription-factor occupancy are not synonymous with enhancer annotation. Enhancer labels and enhancer-to-gene links remain HOLD until a source catalogue for the same species and assembly is independently validated.
+
+
+## FANTOM5 / FOCS mouse mm9 enhancer source evidence — 2026-12-08
+FOCS provides mouse (mm9) FANTOM5 enhancer-promoter links and the download page exposes a GRanges object of FANTOM5 enhancer genomic positions explicitly labelled mm9. Its interaction README lists promoter chromosome/start/end/strand, enhancer chromosome/start/end/strand, promoter ID, enhancer ID, distance and gene identifiers. The FOCS interaction file's coordinate convention is not asserted by its README, so RUN034 retains those raw coordinates without using them for reference slicing. The companion GRanges object is exported with its native 1-based closed coordinate semantics for exact FASTA slice validation.
+
+References:
+- FOCS download page and mm9 GRanges descriptions: https://acgt.cs.tau.ac.il/focs/download.html
+- FOCS interaction table README: https://acgt.cs.tau.ac.il/focs/data/README.txt
+- FOCS mouse mm9 enhancer-promoter interaction file: https://acgt.cs.tau.ac.il/focs/data/fantom_mm9_interactions.txt
+- FOCS FANTOM5 mm9 enhancer positions: https://acgt.cs.tau.ac.il/focs/data/fantom.enh.pos.mm9.RData
+- Hait et al. 2018, Genome Biology, DOI 10.1186/s13059-018-1432-2: https://pubmed.ncbi.nlm.nih.gov/29716618/
+
+Interpretation: FANTOM5 positions are putative enhancer annotations; FOCS enhancer-promoter edges are inferred candidate links. They are not direct proof of causal regulation in a particular cardiac cell type or developmental timepoint. RUN034 uses the GRanges source for coordinate conversion and reference slicing, and uses FOCS enhancer IDs for candidate-link cross-reference only.
