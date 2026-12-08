@@ -55,3 +55,17 @@ DISCOVER -> PERMISSION -> CAPTURE -> PRESERVE -> NORMALIZE -> VALIDATE -> ANALYZ
 - Dataset assembly crosswalk: seven Mus musculus datasets -> mm9 / NCBI37 / GCF_000001635.18; HESTA GSE326326 -> GRCh38.p12 / GCF_000001405.38. Feature coordinates remain HOLD.
 - Report: `echo/events/N001-PLUGIN-SYMPHONY-AUDIT-2026-12-08T175344.md`.
 - No autonomous propagation, runtime activation, email sending, message posting, trading or main-branch write.
+
+
+## Multi-plugin Symphony audit — nucleotide audit RUN034 (2026-12-08)
+- GitHub: added species-locked NCBI reference-slice audit workflow, unit tests, dataset firewall matrix, and board/registry addenda on n001-bridge-live only.
+- GitHub Actions RUN034 #1 / ID 48045900876: queued, then job entered NCBI reference package download. Sequence audit not yet complete at this snapshot.
+- Supabase: current re-check found one organization and zero projects. No database or board exists in the connected project scope; no project created and no write performed.
+- Gmail: current query for GSE126400 / GSE326326 / mm9 / HESTA / MELA returned zero matching threads.
+- Outlook Email: same research-keyword query returned zero messages.
+- Slack: separate mouse GSE126400 and human GSE326326 searches returned no results; no posts sent.
+- Spotify: no Spotify connector is exposed in this session. Apple Music is a separate provider and was not substituted.
+- Binance: not queried; public market data is outside the genomics evidence workflow. No trades or account changes.
+- Species firewall: mouse MELA = Mus musculus / mm9 / GCF_000001635.18; human HESTA = Homo sapiens / GRCh38.p12 / GCF_000001405.38. Cross-species coordinate joins prohibited.
+- Enhancer status: HOLD until an assembly-matched enhancer catalogue is sourced. ATAC and TF-binding peaks are not auto-labelled as enhancers.
+- No email, Slack post, Spotify library change, Binance action, Supabase project creation, biological execution, autonomous runtime, or main-branch write.
