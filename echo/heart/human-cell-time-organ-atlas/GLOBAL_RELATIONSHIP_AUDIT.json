@@ -1,0 +1,73 @@
+{
+  "audit_id": "N001-GLOBAL-CROSS-ROOM-RELATIONSHIP-AUDIT",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "generated_on": "2026-12-08",
+  "scope": {
+    "rooms": 6,
+    "global_nodes": 113,
+    "relationships": 47
+  },
+  "structural_checks": {
+    "all_original_nodes_have_global_id": true,
+    "duplicate_global_node_ids": 0,
+    "all_relationship_endpoints_resolve": true,
+    "unresolved_relationships": 0,
+    "alias_expansion": "SHLP1-SHLP6 -> SHLP1, SHLP2, SHLP3, SHLP4, SHLP5, SHLP6"
+  },
+  "scientific_review": [
+    {
+      "item": "MDP genomic origin",
+      "result": "SUPPORTED_BY_SECONDARY_REVIEW",
+      "detail": "Humanin and SHLP1–6 map to MT-RNR2; MOTS-c maps to MT-RNR1. Primary sequence/ORF alignment against NC_012920.1 not performed.",
+      "source_id": [
+        "SRC_MDP_2020_REVIEW",
+        "SRC_MDP_2024_REVIEW"
+      ]
+    },
+    {
+      "item": "FGF23 axis",
+      "result": "DIRECTIONALITY_CORRECTION_APPENDED",
+      "detail": "Original KIDNEY -> FGF23 edge retained on HOLD; added BONE_OSTEOCYTE -> FGF23 and FGF23 -> KIDNEY at review-supported level.",
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW"
+      ]
+    },
+    {
+      "item": "MAM",
+      "result": "SEMANTIC_CLARIFICATION_REQUIRED",
+      "detail": "MAM treated as ER–mitochondria contact membrane domain/site, not a separate organelle.",
+      "source_id": [
+        "SRC_MAM_2025_REVIEW"
+      ]
+    },
+    {
+      "item": "EV/exosome",
+      "result": "BIOGENESIS_CLAIM_ON_HOLD",
+      "detail": "Use generic EV/operational descriptors unless endosomal biogenesis is demonstrated.",
+      "source_id": [
+        "SRC_MISEV2023"
+      ]
+    },
+    {
+      "item": "Cell time",
+      "result": "METADATA_AXES_SEPARATED",
+      "detail": "Chronological age, biological age, circadian phase, sample collection time and zeitgeber time remain distinct; missing values are null.",
+      "source_id": [
+        "SRC_CIRCADIAN_2025_REVIEW",
+        "SRC_CIRCADIAN_2026_REVIEW"
+      ]
+    },
+    {
+      "item": "Tissue/cell type",
+      "result": "UNKNOWN_NOT_NEGATIVE",
+      "detail": "Empty arrays mean not reported; no tissue or cell type inferred from node name."
+    }
+  ],
+  "held_relationships": [],
+  "limitations": [
+    "Structural and literature-level audit only; not sequence alignment, primary-data reanalysis, wet-lab validation, clinical validation or causal proof.",
+    "Evidence grade U remains for unassessed nodes and edges.",
+    "Original local IDs and source lineage preserved; no deletion or numbered version."
+  ]
+}
