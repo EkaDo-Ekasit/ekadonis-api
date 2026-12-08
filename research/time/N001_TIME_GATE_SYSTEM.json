@@ -252,6 +252,19 @@
         "Verify canonical gate probes": "success"
       },
       "scope": "42 explicit synthetic cases and 121-point deterministic Decimal sweep; software predicate only."
+    },
+    {
+      "workflow": "N001 Time Gate Validation",
+      "run_id": 48141740095,
+      "run_number": 17,
+      "result": "SUCCESS",
+      "head_commit": "4750780f16112fd801ea3d4819e21ce4415a485d",
+      "job": "validate-time-gate",
+      "steps": {
+        "Run time-gate regression tests": "success",
+        "Verify canonical gate probes": "success"
+      },
+      "scope": "42 explicit synthetic cases and 121-point deterministic Decimal sweep; software predicate only."
     }
   ],
   "account_rollout_checkpoint": {
@@ -292,8 +305,8 @@
       "room_writes": "REFERENCE_ONLY",
       "discussion_posts": "PENDING_POST_VALIDATION",
       "validation_state": "CI_PASS",
-      "validation_run_id": 48141608507,
-      "validated_head": "f1f1114671eaea4232a37ef30bd268291d26d050"
+      "validation_run_id": 48141740095,
+      "validated_head": "4750780f16112fd801ea3d4819e21ce4415a485d"
     }
   },
   "synthetic_test_matrix": {
@@ -328,10 +341,10 @@
     "physical_measurement": false,
     "latest_validation": {
       "workflow": "N001 Time Gate Validation",
-      "run_id": 48141608507,
-      "run_number": 15,
+      "run_id": 48141740095,
+      "run_number": 17,
       "result": "SUCCESS",
-      "head_commit": "f1f1114671eaea4232a37ef30bd268291d26d050",
+      "head_commit": "4750780f16112fd801ea3d4819e21ce4415a485d",
       "job": "validate-time-gate",
       "successful_steps": [
         "Run time-gate regression tests",
