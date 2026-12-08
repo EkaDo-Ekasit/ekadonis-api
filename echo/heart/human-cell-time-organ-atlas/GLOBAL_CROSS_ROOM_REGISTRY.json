@@ -364,6 +364,46 @@
       "source_type": "authoritative_gene_annotation",
       "url": "https://www.ncbi.nlm.nih.gov/gene/100462977",
       "scope": "NCBI GRCh38.p14 gene loci and accession.version coordinates; locus FASTA extraction/alignment not yet run"
+    },
+    {
+      "source_id": "SRC_NCBI_RCRS_NC_012920_1",
+      "title": "NCBI RefSeq NC_012920.1 — human mitochondrial rCRS",
+      "year": null,
+      "source_type": "authoritative_reference",
+      "url": "https://www.ncbi.nlm.nih.gov/nuccore/NC_012920.1?report=fasta",
+      "scope": "16,569 bp circular human mtDNA reference; repository copy is a pinned mirror with official full-byte comparison pending"
+    },
+    {
+      "source_id": "SRC_RHNUMTS2_ORIGINAL_2011",
+      "title": "Simone et al. 2011 RHNumtS.2 original hg18 catalogue",
+      "year": 2011,
+      "source_type": "peer_reviewed_primary_research_and_supplement",
+      "url": "https://link.springer.com/article/10.1186/1471-2164-12-517",
+      "scope": "Original RHNumtS.2: 766 HSP fragments assembled into 585 NUMT loci on hg18; original XLS retrieval pending"
+    },
+    {
+      "source_id": "SRC_MILLS_DINUMT_BED_HG19",
+      "title": "Mills Lab dinumt refNumts.bed — hg19 RHNumtS-derived BED",
+      "year": 2020,
+      "source_type": "research_software_reference_resource",
+      "url": "https://github.com/mills-lab/dinumt/blob/abc25790072848b21adfdd3ff1823dabd7af10af/refNumts.bed",
+      "scope": "766 HSA HSP rows / 585 HSA loci plus one custom_Y_1 row"
+    },
+    {
+      "source_id": "SRC_MILLS_DINUMT_BED_GRCH38",
+      "title": "Mills Lab dinumt refNumts.38.bed — GRCh38-labelled derivative",
+      "year": 2020,
+      "source_type": "research_software_reference_resource",
+      "url": "https://github.com/mills-lab/dinumt/blob/abc25790072848b21adfdd3ff1823dabd7af10af/refNumts.38.bed",
+      "scope": "751 HSA HSP rows / 571 HSA loci; 14 HSA_NumtS IDs absent relative to hg19 BED; partial resource only"
+    },
+    {
+      "source_id": "SRC_NCBI_DATASETS_GRCH38_P14",
+      "title": "NCBI Datasets GRCh38.p14 assembly package GCF_000001405.40",
+      "year": 2025,
+      "source_type": "authoritative_reference",
+      "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001405.40/",
+      "scope": "Full genomic FASTA and sequence report available as remote package; not downloaded to repository"
     }
   ],
   "nodes": [
@@ -3891,6 +3931,67 @@
       "evidence_grade": "U",
       "evidence_status": "ALIGNMENT_WORK_PACKAGE_CREATED; SEQUENCE_ALIGNMENT_NOT_RUN",
       "reference_context": "Coordinate/source metadata only; no sequence-level alignment result is asserted."
+    },
+    {
+      "node_id": "N001:NODE:NC_012920_1_REFERENCE_SEQUENCE",
+      "canonical_label": "NC_012920.1 human mitochondrial rCRS reference sequence",
+      "legacy_local_id": "NC_012920_1_REFERENCE_SEQUENCE",
+      "room_codes": [
+        "01",
+        "02"
+      ],
+      "source_id": [
+        "SRC_NCBI_RCRS_NC_012920_1"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "REFERENCE_RESOURCE_PRESENT_OR_REMOTE_SOURCE_IDENTIFIED; ALIGNMENT_NOT_RUN",
+      "reference_context": "Resource provenance only; no candidate alignment or NUMT exclusion is asserted."
+    },
+    {
+      "node_id": "N001:NODE:RHNUMTS2_HG19_BED",
+      "canonical_label": "RHNumtS.2-derived hg19 BED reference",
+      "legacy_local_id": "RHNUMTS2_HG19_BED",
+      "room_codes": [
+        "01",
+        "02"
+      ],
+      "source_id": [
+        "SRC_RHNUMTS2_ORIGINAL_2011",
+        "SRC_MILLS_DINUMT_BED_HG19"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "REFERENCE_RESOURCE_PRESENT_OR_REMOTE_SOURCE_IDENTIFIED; ALIGNMENT_NOT_RUN",
+      "reference_context": "Resource provenance only; no candidate alignment or NUMT exclusion is asserted."
+    },
+    {
+      "node_id": "N001:NODE:RHNUMTS2_GRCH38_CANDIDATE_BED",
+      "canonical_label": "Partial GRCh38-labelled RHNumtS-derived BED",
+      "legacy_local_id": "RHNUMTS2_GRCH38_CANDIDATE_BED",
+      "room_codes": [
+        "01",
+        "02"
+      ],
+      "source_id": [
+        "SRC_RHNUMTS2_ORIGINAL_2011",
+        "SRC_MILLS_DINUMT_BED_GRCH38"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "REFERENCE_RESOURCE_PRESENT_OR_REMOTE_SOURCE_IDENTIFIED; ALIGNMENT_NOT_RUN",
+      "reference_context": "Resource provenance only; no candidate alignment or NUMT exclusion is asserted."
+    },
+    {
+      "node_id": "N001:NODE:GRCH38_P14_FULL_ASSEMBLY_REMOTE",
+      "canonical_label": "GRCh38.p14 full reference assembly package",
+      "legacy_local_id": "GRCH38_P14_FULL_ASSEMBLY_REMOTE",
+      "room_codes": [
+        "01"
+      ],
+      "source_id": [
+        "SRC_NCBI_DATASETS_GRCH38_P14"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "REFERENCE_RESOURCE_PRESENT_OR_REMOTE_SOURCE_IDENTIFIED; ALIGNMENT_NOT_RUN",
+      "reference_context": "Resource provenance only; no candidate alignment or NUMT exclusion is asserted."
     }
   ],
   "relationships": [
@@ -4895,13 +4996,45 @@
         "Reference catalogue absence cannot exclude private/individual-specific NUMTs."
       ],
       "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:01:APPEND:REFERENCE_RESOURCE_001",
+      "source_room": "01",
+      "from": "MDP_CANDIDATE_SEQUENCE_REFERENCE_AND_NUMTS",
+      "to": "NC_012920_1_AND_RHNUMTS2_REFERENCE_RESOURCES",
+      "from_node_id": "N001:NODE:MDP_NUMT_ALIGNMENT_WORK_PACKAGE",
+      "to_node_ids": [
+        "N001:NODE:NC_012920_1_REFERENCE_SEQUENCE",
+        "N001:NODE:RHNUMTS2_HG19_BED",
+        "N001:NODE:RHNUMTS2_GRCH38_CANDIDATE_BED",
+        "N001:NODE:GRCH38_P14_FULL_ASSEMBLY_REMOTE"
+      ],
+      "relation_type": "REFERENCE_RESOURCE_PROVENANCE_AND_BUILD_COMPATIBILITY",
+      "normalized_relation_type": "REFERENCE_RESOURCE_PROVENANCE_AND_BUILD_COMPATIBILITY",
+      "source_id": [
+        "SRC_NCBI_RCRS_NC_012920_1",
+        "SRC_RHNUMTS2_ORIGINAL_2011",
+        "SRC_MILLS_DINUMT_BED_HG19",
+        "SRC_MILLS_DINUMT_BED_GRCH38",
+        "SRC_NCBI_DATASETS_GRCH38_P14"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "REFERENCE_FILES_APPENDED; OFFICIAL_SEQUENCE_VERIFICATION_AND_ALIGNMENT_PENDING",
+      "validation_notes": [
+        "NC_012920.1 FASTA mirror is 16,569 bp; exact full-sequence comparison with direct NCBI download remains pending.",
+        "hg19 RHNumtS-derived BED contains 766 HSA HSP rows and 585 HSA loci plus one custom row.",
+        "GRCh38-labelled BED derivative contains 751 HSA HSP rows and 571 HSA loci; 14 IDs absent versus hg19.",
+        "Original RHNumtS.2 hg18 supplementary XLS and full GRCh38.p14 FASTA not downloaded.",
+        "No sequence-level alignment, NUMT exclusion or genomic-origin promotion."
+      ],
+      "preserved_original": false
     }
   ],
   "audit_summary": {
     "rooms": 6,
-    "global_nodes": 117,
-    "relationships": 50,
-    "structurally_resolved_relationships": 50,
+    "global_nodes": 121,
+    "relationships": 51,
+    "structurally_resolved_relationships": 51,
     "unresolved_relationships": 0,
     "source_assignments": {
       "SRC_NCBI_GRCH38_GRC": 11,
@@ -4920,13 +5053,15 @@
       "KIDNEY -> FGF23 directionality",
       "MULTIVESICULAR_BODY -> EXOSOME biogenesis not demonstrated",
       "MAM is a contact domain/site, not an organelle",
-      "RHNumtS.2 source build is hg18; GRCh38.p14 liftover and candidate-specific overlap remain NOT_RUN."
+      "RHNumtS.2 source build is hg18; GRCh38.p14 liftover and candidate-specific overlap remain NOT_RUN.",
+      "GRCh38-labelled RHNumtS BED derivative has 14 HSA_NumtS IDs absent relative to hg19 BED; not an exhaustive NUMT screen."
     ],
     "limitations": [
       "Structural endpoint resolution does not prove biology or causality.",
       "Node evidence grades remain U pending node-level primary-source audit.",
       "No nucleotide alignment, wet-lab validation or clinical validation performed.",
-      "GRCh38.p14 × RHNumtS.2 × MTRNR2L sequence alignment work package created; actual alignment NOT_RUN because exact assembly FASTA and RHNumtS.2 supplementary workbook were not retrieved and verified."
+      "GRCh38.p14 × RHNumtS.2 × MTRNR2L sequence alignment work package created; actual alignment NOT_RUN because exact assembly FASTA and RHNumtS.2 supplementary workbook were not retrieved and verified.",
+      "Reference assets appended: NC_012920.1 FASTA mirror; RHNumtS-derived hg19 BED; partial GRCh38-labelled BED derivative. Official NCBI full-byte verification, original RHNumtS.2 XLS retrieval and full GRCh38.p14 FASTA download remain pending."
     ],
     "mdp_orf_coordinate_audit": {
       "audit_file": "MDP_ORF_NUMT_COORDINATE_AUDIT.json",
