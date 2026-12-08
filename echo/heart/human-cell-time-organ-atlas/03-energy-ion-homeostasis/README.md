@@ -18,3 +18,16 @@ Use stable uppercase IDs. Each relationship must state its type, evidence refere
 
 ## Parent index
 [Six-room architecture](../SIX_ROOM_ARCHITECTURE.md)
+
+
+## N001 Time Gate — software-only reference
+
+This scalar is not energy, ATP, redox potential, ion concentration, proton motive force or a thermodynamic time measurement. No conversion to physical units is defined.
+
+- Canonical interval: `11.60 <= t <= 11.70` (inclusive); default `t=11.67`.
+- Unit: `UNKNOWN`; all fixtures are synthetic software tests, not biological or physical measurements.
+- [Synthetic test matrix](../../../../research/time/N001_TIME_GATE_TEST_MATRIX.json)
+- [Time Gate specification](../../../../research/time/README.md)
+- Room routing record: [N001_TIME_GATE_SIX_ROOM_ROUTING.json](../../../../research/time/N001_TIME_GATE_SIX_ROOM_ROUTING.json)
+
+This is an additive documentation pointer only. It creates no biological cross-link, causal claim, clinical inference or runtime room installation.
