@@ -99,3 +99,10 @@ Documentation pointer only. Transport timestamps are logistics metadata, not bio
 ## N001 Roof Leak Repair — external service reference
 - [Service workflow](../../../../research/roof-repair/N001_ROOF_LEAK_REPAIR.md)
 - Documentation pointer only; this is not biological evidence and does not alter room permissions.
+
+
+## N001 Forklift & Load Handling — external logistics reference
+- [System specification](../../../../research/forklift/N001_FORKLIFT_LOAD_HANDLING.md)
+- [Machine-readable system](../../../../research/forklift/N001_FORKLIFT_LOAD_HANDLING_SYSTEM.json)
+
+Room 6 receives a documentation pointer only. Forklift and cargo records are not biological evidence; no room permissions, biological data or runtime behavior are changed.
