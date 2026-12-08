@@ -69,3 +69,18 @@ DISCOVER -> PERMISSION -> CAPTURE -> PRESERVE -> NORMALIZE -> VALIDATE -> ANALYZ
 - Species firewall: mouse MELA = Mus musculus / mm9 / GCF_000001635.18; human HESTA = Homo sapiens / GRCh38.p12 / GCF_000001405.38. Cross-species coordinate joins prohibited.
 - Enhancer status: HOLD until an assembly-matched enhancer catalogue is sourced. ATAC and TF-binding peaks are not auto-labelled as enhancers.
 - No email, Slack post, Spotify library change, Binance action, Supabase project creation, biological execution, autonomous runtime, or main-branch write.
+
+
+## Nucleotide audit result — 2026-12-08T18:07:27+07:00
+- GitHub Actions RUN034 #1 (48045900876) completed SUCCESS. Its artifact verified 41,063 BED intervals and 26,812 NCBI GFF3 gene intervals against NCBI mm9 reference sequence GCF_000001635.18; all audited intervals passed exact sequence-slice length and bounds checks.
+- Sequence report contained 305 sequence accessions, including assembled chromosomes, mitochondrial sequence, unlocalized, unplaced and alternate scaffolds.
+- Breakdown: GSE81815 Day-5 CPC ATAC 26,429; GSE79699 Day-7 EB ISL1 ChIP 2,499; GSE79699 Day-7 EB JMJD3 ChIP 12,135.
+- 26,646 gene-body overlaps are positional annotations only, not causal regulatory links.
+- GSE126400 Day-5 CPC ISL1 ChIP remains HOLD; source SHA-256 recorded but no coordinate convention assumed.
+- FANTOM5 mouse mm9 enhancer GRanges and FOCS enhancer-promoter source added to the enhanced RUN034 pipeline. RUN034 #7 (48046607782) was pending at this snapshot; no enhancer audit result claimed yet.
+- FOCS links are inferred candidate associations; enhancer function and causal target claims remain unproven.
+- Supabase: one organization, zero projects; no board/database write possible in the connected project scope.
+- Gmail, Outlook and Slack current project-keyword searches returned zero matches; no messages sent or posted.
+- Spotify connector unavailable in this session; Apple Music was not substituted.
+- Binance not queried because financial market data is out of scope for genomic coordinate validation.
+- No autonomous deployment/runtime, biological execution, mail/Slack write, playlist change, trade, Supabase project creation, or main-branch write.
