@@ -1,0 +1,238 @@
+{
+  "record_id": "N001-TRANSPORT-SYSTEM-001",
+  "project": "NEBULA N-001",
+  "canonical_version": "NO_VERSION",
+  "mode": "SIMULATION_ONLY",
+  "state": "DESIGN_AND_DATA_VALIDATION_ONLY",
+  "scope": "transport of road vehicles, freight containers and prefabricated/container-based house modules",
+  "governance": [
+    "ADD_MORE_NEVER_ERASE",
+    "VERIFY_BEFORE_INTEGRATION",
+    "UNKNOWN_SOURCE=HOLD",
+    "SIMULATION_ONLY",
+    "NO_VERSION"
+  ],
+  "transport_assets": [
+    {
+      "asset_type": "ROAD_VEHICLE",
+      "variants": [
+        "car_transporter",
+        "rigid_truck",
+        "tractor_semitrailer",
+        "low_loader",
+        "special_transport_vehicle"
+      ],
+      "required_fields": [
+        "registration_identity",
+        "vehicle_class",
+        "manufacturer_dimensions_mm",
+        "tare_mass_kg",
+        "gross_vehicle_mass_rating_kg",
+        "axle_configuration",
+        "axle_load_limits_kg",
+        "coupling_rating_kg",
+        "inspection_status",
+        "insurance_and_operator_documents"
+      ]
+    },
+    {
+      "asset_type": "FREIGHT_CONTAINER",
+      "variants": [
+        "ISO_series_1_general_purpose",
+        "high_cube",
+        "open_top",
+        "flat_rack",
+        "platform",
+        "non_standard_container"
+      ],
+      "required_fields": [
+        "container_id",
+        "ISO_or_nonstandard_type",
+        "external_dimensions_mm",
+        "internal_dimensions_mm",
+        "maximum_gross_mass_kg",
+        "tare_mass_kg",
+        "payload_rating_kg",
+        "corner_fitting_condition",
+        "CSC_or_applicable_safety_evidence",
+        "lifting_points",
+        "floor_rating"
+      ]
+    },
+    {
+      "asset_type": "HOUSE_MODULE",
+      "variants": [
+        "container_house_empty_shell",
+        "prefabricated_house_module",
+        "fully_fitted_container_house",
+        "multi_module_house"
+      ],
+      "required_fields": [
+        "module_id",
+        "overall_dimensions_mm",
+        "transport_mass_kg",
+        "centre_of_gravity_evidence",
+        "lifting_point_drawings",
+        "tie_down_point_drawings",
+        "structural_bracing_status",
+        "loose_contents_secured",
+        "utilities_isolated",
+        "weather_protection_status"
+      ]
+    }
+  ],
+  "workflow": [
+    "INTAKE_AND_IDENTITY",
+    "DIMENSION_AND_MASS_CAPTURE",
+    "VEHICLE_CARGO_COMPATIBILITY",
+    "ROUTE_AND_CLEARANCE_SURVEY",
+    "PERMIT_AND_DOCUMENT_CHECK",
+    "LOAD_LIFT_AND_TRANSFER_PLAN",
+    "RESTRAINT_AND_SECUREMENT_CHECK",
+    "PRE_DEPARTURE_INSPECTION",
+    "IN_TRANSIT_MONITORING",
+    "SITE_ACCESS_AND_GROUND_CHECK",
+    "UNLOAD_AND_LIFT",
+    "FOUNDATION_AND_PLACEMENT_REVIEW",
+    "UTILITY_RECONNECTION_BY_QUALIFIED_PERSON",
+    "DELIVERY_HANDOVER_AND_EVIDENCE_ARCHIVE"
+  ],
+  "safety_gates": [
+    {
+      "gate": "DIMENSIONS",
+      "checks": [
+        "vehicle_width_height_length",
+        "cargo_overhang",
+        "total_loaded_envelope",
+        "bridge_tunnel_gate_clearance",
+        "overhead_lines_and_signage",
+        "turning_swept_path"
+      ]
+    },
+    {
+      "gate": "MASS",
+      "checks": [
+        "vehicle_gross_mass",
+        "payload",
+        "individual_axle_loads",
+        "axle_group_loads",
+        "container_max_gross_mass",
+        "floor_and_lifting_ratings"
+      ]
+    },
+    {
+      "gate": "STRUCTURE",
+      "checks": [
+        "manufacturer_approved_lifting_points",
+        "tie_down_points_and_load_paths",
+        "module_bracing",
+        "corner_fitting_compatibility",
+        "no_unverified_cutting_or_welding"
+      ]
+    },
+    {
+      "gate": "SECUREMENT",
+      "checks": [
+        "load_distribution",
+        "blocking_and_bracing",
+        "rated_lashings_and_angles",
+        "edge_protection",
+        "anti_slip_where_validated",
+        "post_loading_inspection"
+      ]
+    },
+    {
+      "gate": "ROUTE",
+      "checks": [
+        "road_authority_constraints",
+        "bridge_capacity",
+        "road_width_and_turning",
+        "gradient_and_surface",
+        "work_zone_and_time_restrictions",
+        "required_escort_or_permit"
+      ]
+    },
+    {
+      "gate": "SITE_AND_DELIVERY",
+      "checks": [
+        "access_road_and_gate",
+        "ground_bearing_capacity",
+        "crane_or_lifting_appliance_capacity",
+        "outrigger_ground_pressure",
+        "exclusion_zone",
+        "foundation_level_and_capacity",
+        "utility_isolation_and_reconnection"
+      ]
+    }
+  ],
+  "evidence_states": [
+    "HOLD_MISSING_DATA",
+    "READY_FOR_ENGINEERING_REVIEW",
+    "REVIEWED_NOT_AUTHORIZED",
+    "REJECTED_UNSAFE"
+  ],
+  "required_provenance": [
+    "source_document_or_measurement_file",
+    "issuer_or_measurer",
+    "measurement_date",
+    "method_and_units",
+    "asset_id",
+    "reviewer_when_reviewed"
+  ],
+  "hard_stops": [
+    "unknown_or_unverified mass, dimensions, axle loads, ratings or lifting points",
+    "route clearance or bridge capacity not verified",
+    "vehicle or container rating exceeded",
+    "unapproved structural alteration or lifting arrangement",
+    "damaged container corner fittings or defective restraint equipment",
+    "unsafe weather, ground, lifting zone or public interface",
+    "required permit, escort or authority approval absent"
+  ],
+  "synthetic_fixture_policy": "Any generated values must be labelled SYNTHETIC_ONLY_NOT_MEASURED_DATA and must never be presented as a real vehicle, cargo, route, site survey or engineering approval.",
+  "operational_boundary": {
+    "dispatch_authorized": false,
+    "route_permit_issued": false,
+    "vehicle_actuation": false,
+    "crane_actuation": false,
+    "construction_authorized": false,
+    "utility_work_authorized": false,
+    "compliance_certification": false
+  },
+  "source_register": [
+    {
+      "source": "IMO/ILO/UNECE CTU Code",
+      "url": "https://www.imo.org/en/ourwork/safety/pages/ctu-code.aspx",
+      "scope": "non-mandatory intermodal cargo packing, securing and handling guidance"
+    },
+    {
+      "source": "ISO 668:2020",
+      "url": "https://www.iso.org/standard/76912.html",
+      "scope": "series 1 freight-container classification, external dimensions and ratings"
+    },
+    {
+      "source": "ISO 1161:2026",
+      "url": "https://www.iso.org/standard/86404.html",
+      "scope": "corner and intermediate fitting dimensions, function and strength requirements"
+    },
+    {
+      "source": "Thailand DLT Ministerial Regulation No. 62 B.E. 2559",
+      "url": "https://legal.dlt.go.th/gen2/article/94",
+      "scope": "vehicle equipment and dimensions; applicability must be checked against current consolidated law"
+    },
+    {
+      "source": "Thailand DLT vehicle inspection criteria",
+      "url": "https://legal.dlt.go.th/gen2/app/api/legal-download.php?download=1&file=article_20250924_151424_502793b0.pdf",
+      "scope": "vehicle dimensions, gross mass, payload and axle-load inspection context"
+    },
+    {
+      "source": "Thailand DLT approval for non-standard dimensions",
+      "url": "https://legal.dlt.go.th/gen2/article/595",
+      "scope": "approval criteria for vehicles used to transport animals or goods with dimensions different from ministerial regulation"
+    }
+  ],
+  "notes": [
+    "ISO container dimensions do not establish that a particular road vehicle, route, bridge or site can carry the container.",
+    "A container house may be a cargo module rather than a certified freight container; do not assume ISO corner fittings, lifting strength or CSC status.",
+    "No universal truck dimensions, axle limits, bridge capacities, route permissions, crane capacities or foundation designs are encoded; obtain current asset- and route-specific evidence."
+  ]
+}
