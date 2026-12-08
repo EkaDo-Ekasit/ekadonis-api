@@ -1,0 +1,303 @@
+{
+  "record_id": "N001-HUMAN-MITO-ORGAN-CELLTIME-MASTER-MAP-2026-12-08",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "status": "RESEARCH_INDEX_CREATED; PATHWAYS_ARE_CONTEXT_NOT_PROVEN_CAUSATION",
+  "original_terms_preserved": [
+    "Humanin",
+    "SHLP1–6",
+    "MOTS-c",
+    "human genome",
+    "เซลล์เวลา",
+    "Glucose",
+    "O2",
+    "ตัวรับแปรสัญญาณ",
+    "Mitochrondria",
+    "ER",
+    "Vesicle",
+    "Gogi complex",
+    "Signal",
+    "ตับ",
+    "ไต",
+    "หัวใจ",
+    "Klotho",
+    "Exosomes Quinn",
+    "Nad",
+    "Phosphate balance",
+    "ลำไส้",
+    "Serotonin",
+    "Growth hormone",
+    "FT3",
+    "iGF1",
+    "Epigenetic",
+    "PRP",
+    "IFN alpha",
+    "Hs CRP",
+    "Vitamin D",
+    "Hippocampus",
+    "CBC",
+    "Function",
+    "Glucose levels",
+    "ATP",
+    "AMPs",
+    "ADP",
+    "H+",
+    "Na+-k+plum",
+    "Ca2+ balance",
+    "นก",
+    "สายสะดือ",
+    "Ratina-eye",
+    "Auditury",
+    "ต่อมหมวกไต"
+  ],
+  "normalized_terms": [
+    {
+      "original": "Humanin",
+      "normalized": "HUMANIN",
+      "gene_region": "MT-RNR2",
+      "status": "SUPPORTED_BY_REVIEW_AND_PRIMARY_LITERATURE"
+    },
+    {
+      "original": "SHLP1–6",
+      "normalized": "SHLP1,SHLP2,SHLP3,SHLP4,SHLP5,SHLP6",
+      "gene_region": "MT-RNR2",
+      "status": "CANDIDATE_MDP_SET; INDIVIDUAL_EVIDENCE_VARIES"
+    },
+    {
+      "original": "MOTS-c",
+      "normalized": "MOTS_C",
+      "gene_region": "MT-RNR1",
+      "status": "SUPPORTED_BY_REVIEW_AND_PRIMARY_LITERATURE"
+    },
+    {
+      "original": "human genome",
+      "normalized": "HUMAN_NUCLEAR_GENOME_AND_MTDNA",
+      "status": "REFERENCE_AND_SAMPLE_CONTEXT_REQUIRED"
+    },
+    {
+      "original": "เซลล์เวลา",
+      "normalized": "CELL_TIME_METADATA",
+      "fields": [
+        "sample_collection_time",
+        "timezone",
+        "zeitgeber_time",
+        "circadian_phase",
+        "feeding_state",
+        "exercise_or_stress_context",
+        "chronological_age",
+        "biological_age"
+      ]
+    },
+    {
+      "original": "Glucose / Glucose levels",
+      "normalized": "GLUCOSE_AND_GLUCOSE_LEVELS",
+      "status": "MEASUREMENT_CONTEXT_REQUIRED"
+    },
+    {
+      "original": "O2",
+      "normalized": "OXYGEN",
+      "status": "OXYGEN_DELIVERY_AND_CONSUMPTION_CONTEXT"
+    },
+    {
+      "original": "ตัวรับแปรสัญญาณ / Signal",
+      "normalized": "RECEPTOR_SIGNAL_TRANSDUCTION",
+      "status": "RECEPTOR_AND_DOWNSTREAM_PATHWAY_MUST_BE_SPECIFIED"
+    },
+    {
+      "original": "Mitochrondria",
+      "normalized": "MITOCHONDRIA",
+      "status": "ORGanelle_CONTEXT"
+    },
+    {
+      "original": "ER",
+      "normalized": "ENDOPLASMIC_RETICULUM",
+      "status": "MAM_CONTACT_SITE_CONTEXT"
+    },
+    {
+      "original": "Vesicle",
+      "normalized": "VESICLE_AND_EXTRACELLULAR_VESICLE",
+      "status": "CLASS_AND_CARGO_CHARACTERIZATION_REQUIRED"
+    },
+    {
+      "original": "Gogi complex",
+      "normalized": "GOLGI_COMPLEX",
+      "status": "SPELLING_NORMALIZED; ORIGINAL_PRESERVED"
+    },
+    {
+      "original": "ตับ / ไต / หัวใจ / ลำไส้ / Hippocampus / ต่อมหมวกไต / Ratina-eye / Auditury / สายสะดือ",
+      "normalized": "LIVER / KIDNEY / HEART / GUT / HIPPOCAMPUS / ADRENAL_GLAND / RETINA / AUDITORY_SYSTEM / UMBILICAL_CORD",
+      "status": "TISSUE_OR_ORGAN_ATLAS_CONTEXT; CELL_TYPE_AND_SAMPLE_METADATA_REQUIRED"
+    },
+    {
+      "original": "Klotho / Phosphate balance / Vitamin D",
+      "normalized": "KLOTHO / FGF23 / PHOSPHATE_BALANCE / VITAMIN_D",
+      "status": "ENDOCRINE_RENAL_BONE_AXIS_RESEARCH_CONTEXT"
+    },
+    {
+      "original": "Nad",
+      "normalized": "NAD_PLUS_AND_NADH",
+      "status": "REDOX_COFACTOR_CONTEXT; DISTINGUISH NAD+ FROM NADH"
+    },
+    {
+      "original": "Serotonin / Growth hormone / FT3 / iGF1 / IFN alpha",
+      "normalized": "SEROTONIN / GROWTH_HORMONE / FT3 / IGF1 / IFN_ALPHA",
+      "status": "SIGNAL_OR_HORMONE_CONTEXT; ASSAY_AND_TISSUE_REQUIRED"
+    },
+    {
+      "original": "Epigenetic",
+      "normalized": "EPIGENETIC_REGULATION",
+      "status": "DNA_METHYLATION_HISTONE_MODIFICATION_CHROMATIN_ACCESSIBILITY"
+    },
+    {
+      "original": "PRP / Hs CRP / CBC",
+      "normalized": "PRP / HS_CRP / CBC",
+      "status": "PRP_MEANING_AND_SPECIMEN_CONTEXT_REQUIRED; hsCRP_AND_CBC_ARE_DISTINCT_MEASUREMENT_CLASSES"
+    },
+    {
+      "original": "ATP / ADP / H+ / Ca2+ balance",
+      "normalized": "ATP / ADP / PROTON_GRADIENT / CALCIUM_BALANCE",
+      "status": "ENERGY_AND_ION_HOMEOSTASIS"
+    },
+    {
+      "original": "AMPs",
+      "normalized": "AMP_TERM_AMBIGUITY",
+      "status": "HOLD_AMBIGUOUS_ADENOSINE_MONOPHOSPHATE_VS_ANTIMICROBIAL_PEPTIDES"
+    },
+    {
+      "original": "Na+-k+plum",
+      "normalized": "NA_K_ATPASE",
+      "status": "PROVISIONAL_NORMALIZATION_TO_SODIUM_POTASSIUM_PUMP; CONFIRM_TERM"
+    },
+    {
+      "original": "นก",
+      "normalized": "BIRD_SPECIES_CONTEXT",
+      "status": "SPECIES_FIREWALL; DO_NOT_MERGE_WITH_HUMAN_EVIDENCE"
+    },
+    {
+      "original": "Exosomes Quinn",
+      "normalized": "EXOSOME + QUINN_UNRESOLVED",
+      "status": "PRESERVE_ORIGINAL; EXOSOME_CLASS_REQUIRES_BIOGENESIS_EVIDENCE; QUINN_UNKNOWN_HOLD"
+    },
+    {
+      "original": "Function",
+      "normalized": "FUNCTIONAL_ASSAY_CONTEXT",
+      "status": "HOLD_UNTIL_ENDPOINT_MODEL_AND_ASSAY_SPECIFIED"
+    }
+  ],
+  "rooms": {
+    "01-genome-epigenome-atlas": [
+      "human nuclear genome",
+      "mtDNA reference",
+      "MT-RNR1/MT-RNR2 loci",
+      "NUMT exclusion",
+      "MTRNR2L paralogs",
+      "epigenetic regulation",
+      "species firewall for bird data"
+    ],
+    "02-mitochondrial-peptide-atlas": [
+      "Humanin",
+      "SHLP1–6",
+      "MOTS-c",
+      "sORF/ORF",
+      "mitochondrial genetic code",
+      "peptide assay",
+      "AMP ambiguity hold"
+    ],
+    "03-energy-ion-homeostasis": [
+      "glucose",
+      "oxygen",
+      "NAD+/NADH",
+      "ATP/ADP/AMP",
+      "H+ gradient",
+      "Na+/K+ ATPase",
+      "Ca2+",
+      "phosphate",
+      "mitochondrial respiration"
+    ],
+    "04-organelle-vesicle-network": [
+      "mitochondria",
+      "ER/MAM",
+      "Golgi",
+      "vesicles",
+      "endosome/MVB",
+      "extracellular vesicles/exosomes",
+      "cargo characterization"
+    ],
+    "05-organ-signal-network": [
+      "liver",
+      "kidney",
+      "heart",
+      "gut",
+      "hippocampus",
+      "retina",
+      "auditory system",
+      "adrenal gland",
+      "umbilical cord",
+      "Klotho/FGF23/vitamin D/phosphate",
+      "serotonin/GH/FT3/IGF1/IFN-alpha/hsCRP/CBC/PRP"
+    ],
+    "06-cell-time-aging-atlas": [
+      "developmental time",
+      "circadian time",
+      "metabolic time",
+      "immune time",
+      "sample collection time",
+      "feeding/exercise/stress",
+      "umbilical cord developmental context",
+      "age and tissue metadata"
+    ]
+  },
+  "analysis": {
+    "mdp_origin": "Literature supports Humanin and SHLP1–6 as candidate short ORFs within MT-RNR2 and MOTS-c within MT-RNR1. This does not by itself prove translation, expression in a specific tissue, circulating secretion, vesicle encapsulation or sample-specific genomic origin.",
+    "conservation": "Comparative evidence reports strongest synonymous codon bias/conservation for Humanin and SHLP6; several other SHLPs have weaker or absent evidence. Treat the peptide set as non-uniform evidence, not one validated family.",
+    "genomic_guardrail": "NUMT and MTRNR2L paralog screening remains a separate gate. Existing alignment status remains NOT_RUN/NOT_PASSED; genomic origin stays U/HOLD.",
+    "organelle_guardrail": "ER-mitochondria contact sites (MAM/MERC) support calcium/lipid/redox communication as a general mechanism; they do not prove MDP cargo transport.",
+    "ev_guardrail": "Exosome is a biogenesis-defined EV subtype. Do not label generic extracellular vesicles as exosomes without evidence of endosomal/MVB origin and adequate characterization.",
+    "clinical_guardrail": "Literature mechanisms and animal/cell models do not establish clinical efficacy, diagnosis or treatment."
+  },
+  "external_sources": [
+    {
+      "id": "SRC_MDP_2024_PMC10838678",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10838678/"
+    },
+    {
+      "id": "SRC_MDP_CONSERVATION_2023",
+      "url": "https://www.nature.com/articles/s41598-023-41053-0"
+    },
+    {
+      "id": "SRC_NCBI_MTRNR2_GENE",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/4550"
+    },
+    {
+      "id": "SRC_HCA_PORTAL",
+      "url": "https://data.humancellatlas.org/"
+    },
+    {
+      "id": "SRC_RETINA_ATLAS_PRJNA1104225",
+      "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1104225"
+    },
+    {
+      "id": "SRC_NCBI_CALCIUM_PHOSPHATE",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK279023/"
+    },
+    {
+      "id": "SRC_MAM_REVIEW_2025",
+      "url": "https://febs.onlinelibrary.wiley.com/doi/full/10.1002/2211-5463.70121"
+    },
+    {
+      "id": "SRC_MITO_ORGANELLE_CROSSTALK_2026",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13319017/"
+    }
+  ],
+  "pending": {
+    "AMPs": "Clarify AMP or antimicrobial peptides",
+    "Exosomes Quinn": "Clarify what Quinn refers to; retain original phrase",
+    "Function": "Specify function, endpoint and assay",
+    "Na+-k+plum": "Confirm that Na+/K+ pump is intended",
+    "PRP": "Clarify platelet-rich plasma or another meaning",
+    "Bird": "Specify bird species and whether comparative biology is intended",
+    "Auditory": "Specify cochlea, auditory nerve or central auditory pathway"
+  },
+  "preservation": "Original spelling and wording retained. Normalized forms are separate derivatives. No clinical or causal claims are inferred."
+}
