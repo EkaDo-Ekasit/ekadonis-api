@@ -1,0 +1,322 @@
+{
+  "module": "HYPOTHALAMUS",
+  "parent": "NEBULA_N-001",
+  "concept": "NEUROENDOCRINE_HOMEOSTASIS_INTEGRATION",
+  "mode": "SIMULATION_ONLY",
+  "version_policy": "NO_VERSION",
+  "governance": [
+    "ADD_MORE_NEVER_ERASE",
+    "VERIFY_BEFORE_INTEGRATION",
+    "USER_PROVIDED_NOT_VERIFIED",
+    "UNKNOWN_SOURCE_HOLD",
+    "PDPA_ZERO_STORE"
+  ],
+  "purpose": "educational, source-traceable model of hypothalamic nuclei, neuroendocrine axes, autonomic outputs and homeostatic feedback",
+  "anatomical_scope": {
+    "region": "ventral diencephalon, inferior to thalamus, associated with third ventricle and pituitary",
+    "organization": "distributed nuclei and cell populations with overlapping, context-dependent functions",
+    "nuclei": [
+      {
+        "id": "POA",
+        "name": "Preoptic area",
+        "roles": [
+          "thermoregulation",
+          "sleep-wake regulation",
+          "reproductive neuroendocrine regulation"
+        ]
+      },
+      {
+        "id": "PVN",
+        "name": "Paraventricular nucleus",
+        "roles": [
+          "CRH and TRH neuroendocrine outputs",
+          "oxytocin and vasopressin magnocellular populations",
+          "autonomic and stress integration"
+        ]
+      },
+      {
+        "id": "SON",
+        "name": "Supraoptic nucleus",
+        "roles": [
+          "vasopressin and oxytocin magnocellular populations"
+        ]
+      },
+      {
+        "id": "SCN",
+        "name": "Suprachiasmatic nucleus",
+        "roles": [
+          "circadian pacemaker",
+          "retinal light-input synchronization"
+        ]
+      },
+      {
+        "id": "ARC",
+        "name": "Arcuate nucleus",
+        "roles": [
+          "POMC and AgRP/NPY energy-balance circuits",
+          "neuroendocrine regulation"
+        ]
+      },
+      {
+        "id": "VMH",
+        "name": "Ventromedial hypothalamus",
+        "roles": [
+          "energy balance",
+          "autonomic and metabolic regulation"
+        ]
+      },
+      {
+        "id": "DMH",
+        "name": "Dorsomedial hypothalamus",
+        "roles": [
+          "circadian and feeding-related modulation",
+          "thermoregulatory and autonomic integration"
+        ]
+      },
+      {
+        "id": "LHA",
+        "name": "Lateral hypothalamic area",
+        "roles": [
+          "feeding and arousal circuits",
+          "orexin/hypocretin and MCH populations"
+        ]
+      },
+      {
+        "id": "MB",
+        "name": "Mammillary bodies",
+        "roles": [
+          "limbic memory circuitry"
+        ]
+      }
+    ]
+  },
+  "axes": [
+    {
+      "id": "HPA",
+      "name": "Hypothalamic-pituitary-adrenal",
+      "sequence": [
+        "CRH (with context-dependent AVP)",
+        "anterior pituitary ACTH",
+        "adrenal cortex cortisol"
+      ],
+      "feedback": "cortisol exerts negative feedback at pituitary, hypothalamus and distributed brain sites",
+      "rhythm": "pulsatile and circadian; stress-responsive"
+    },
+    {
+      "id": "HPT",
+      "name": "Hypothalamic-pituitary-thyroid",
+      "sequence": [
+        "TRH",
+        "anterior pituitary TSH",
+        "thyroid T4 and T3"
+      ],
+      "feedback": "circulating thyroid hormones provide negative feedback to pituitary and hypothalamic regulation"
+    },
+    {
+      "id": "HPG",
+      "name": "Hypothalamic-pituitary-gonadal",
+      "sequence": [
+        "pulsatile GnRH",
+        "anterior pituitary LH and FSH",
+        "gonadal steroid hormones and inhibin"
+      ],
+      "feedback": "sex steroids and inhibin feed back; feedback direction depends on sex, cycle phase and physiological context"
+    },
+    {
+      "id": "GH_IGF1",
+      "name": "Growth hormone / IGF-1",
+      "sequence": [
+        "GHRH stimulates and somatostatin inhibits pituitary somatotrophs",
+        "anterior pituitary GH",
+        "liver and peripheral IGF-1"
+      ],
+      "feedback": "IGF-1 and GH participate in feedback; sleep, nutrition and pulses modify secretion"
+    },
+    {
+      "id": "PROLACTIN",
+      "name": "Prolactin regulation",
+      "sequence": [
+        "tuberoinfundibular dopamine tonically inhibits lactotrophs",
+        "anterior pituitary prolactin"
+      ],
+      "feedback": "prolactin increases hypothalamic dopaminergic inhibition; TRH and suckling-related inputs can modulate release"
+    },
+    {
+      "id": "NEUROHYPOPHYSIS",
+      "name": "Hypothalamic-neurohypophyseal pathway",
+      "sequence": [
+        "SON/PVN synthesize vasopressin and oxytocin",
+        "axonal transport to posterior pituitary",
+        "release into systemic circulation"
+      ],
+      "feedback": "vasopressin responds to osmolality and effective circulating volume; oxytocin release is stimulus- and context-dependent"
+    }
+  ],
+  "homeostasis": [
+    {
+      "id": "THERMOREGULATION",
+      "inputs": [
+        "core and skin thermal signals"
+      ],
+      "integration": [
+        "preoptic/anterior hypothalamic networks"
+      ],
+      "outputs": [
+        "sweating",
+        "cutaneous vasodilation",
+        "heat conservation and thermogenesis via distributed pathways"
+      ],
+      "caveat": "not a single thermostat nucleus; effectors involve brainstem, spinal and peripheral circuits"
+    },
+    {
+      "id": "CIRCADIAN",
+      "inputs": [
+        "retinal intrinsically photosensitive ganglion-cell signals"
+      ],
+      "integration": [
+        "retinohypothalamic tract to SCN"
+      ],
+      "outputs": [
+        "synchronization of sleep-wake and endocrine rhythms through downstream pathways"
+      ],
+      "caveat": "melatonin is synthesized by the pineal gland, not by the hypothalamus"
+    },
+    {
+      "id": "ENERGY_BALANCE",
+      "inputs": [
+        "leptin",
+        "insulin",
+        "ghrelin",
+        "nutrient and brainstem signals"
+      ],
+      "integration": [
+        "ARC POMC and AgRP/NPY populations; PVH, VMH, DMH and LHA networks"
+      ],
+      "outputs": [
+        "feeding behavior",
+        "energy expenditure",
+        "autonomic and endocrine modulation"
+      ],
+      "caveat": "avoid outdated single hunger-center/satiety-center model"
+    },
+    {
+      "id": "WATER_BALANCE",
+      "inputs": [
+        "plasma osmolality",
+        "effective circulating volume and pressure signals"
+      ],
+      "integration": [
+        "osmoreceptive circumventricular regions and hypothalamic SON/PVN networks"
+      ],
+      "outputs": [
+        "vasopressin release",
+        "thirst and water-seeking behavior"
+      ],
+      "caveat": "volume and osmotic signals interact; kidney is a major downstream effector"
+    },
+    {
+      "id": "AUTONOMIC",
+      "inputs": [
+        "visceral, limbic, brainstem and cortical signals"
+      ],
+      "integration": [
+        "distributed hypothalamic nuclei and descending pathways"
+      ],
+      "outputs": [
+        "sympathetic and parasympathetic modulation"
+      ],
+      "caveat": "not a direct one-to-one mapping from a single nucleus to an organ"
+    },
+    {
+      "id": "SLEEP_AROUSAL",
+      "inputs": [
+        "circadian light timing",
+        "homeostatic sleep pressure",
+        "arousal and metabolic signals"
+      ],
+      "integration": [
+        "SCN, preoptic sleep-promoting and LHA orexin networks"
+      ],
+      "outputs": [
+        "sleep-wake timing and arousal stability"
+      ],
+      "caveat": "sleep is a distributed brain network function"
+    }
+  ],
+  "simulation": {
+    "type": "conceptual_network_model",
+    "entities": [
+      "nucleus",
+      "cell_population",
+      "hormone",
+      "pituitary_cell_type",
+      "peripheral_gland",
+      "physiological_signal",
+      "feedback_edge"
+    ],
+    "edgeTypes": [
+      "stimulates",
+      "inhibits",
+      "releases",
+      "synthesizes",
+      "transports",
+      "feeds_back",
+      "modulates"
+    ],
+    "parametersMustDeclare": [
+      "species",
+      "age_or_developmental_stage",
+      "sex_or_reproductive_context_when_relevant",
+      "time_scale",
+      "baseline_assumptions",
+      "evidence_level",
+      "source_reference"
+    ],
+    "outputs": [
+      "qualitative pathway map",
+      "directional feedback graph",
+      "time-course illustration",
+      "uncertainty annotations"
+    ],
+    "forbiddenOutputs": [
+      "patient-specific diagnosis",
+      "treatment or dose recommendation",
+      "clinical risk score",
+      "unvalidated hormone concentration prediction",
+      "claim of a complete digital twin"
+    ]
+  },
+  "labels": [
+    "ANATOMY_REFERENCE",
+    "HUMAN_EVIDENCE",
+    "ANIMAL_MODEL",
+    "MECHANISTIC_HYPOTHESIS",
+    "SIMULATED",
+    "ILLUSTRATIVE",
+    "UNKNOWN",
+    "HOLD"
+  ],
+  "safeguards": [
+    "Human and animal evidence must be tagged separately.",
+    "Species, sex, age, developmental stage and experimental context must be recorded when material.",
+    "Do not flatten pulsatile, circadian or context-dependent endocrine regulation into a single constant.",
+    "Do not imply all hypothalamic nuclei have exclusive one-function mappings.",
+    "No medical diagnosis, treatment advice, hormone manipulation instructions or patient-specific prediction.",
+    "Do not store identifiable health data or infer sensitive traits."
+  ],
+  "roomRouting": [
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06"
+  ],
+  "validation": {
+    "clinical_validation": "not established",
+    "model_validation": "not established",
+    "human_dataset": "not connected",
+    "animal_dataset": "not connected",
+    "external_clinical_system": "not connected"
+  }
+}
