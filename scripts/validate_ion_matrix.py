@@ -65,6 +65,19 @@ def validate(data: dict[str, Any], root: Path = ROOT, require_source_files: bool
         require(isinstance(node.get("pull_request"), int), f"{node_id}: PR reference missing")
     checks.append("four source-node identities and paths")
 
+
+    sources = data.get("source_register")
+    require(isinstance(sources, list) and sources, "source_register missing")
+    source_ids = [s.get("id") for s in sources]
+    require(len(source_ids) == len(set(source_ids)), "duplicate source id")
+    for source in sources:
+        if source.get("status") == "UNKNOWN_SOURCE_HOLD":
+            require(not source.get("url"), "HOLD source must not contain an invented URL")
+            require(bool(source.get("hold_boundary")), "HOLD source boundary missing")
+        else:
+            require(source.get("url", "").startswith("https://"), "verified source URL must use HTTPS")
+    source_id_set = set(source_ids)
+
     # Additive lanthanide 59-66 chemical/materials subgraph; keep the four
     # physiological nutrient axes above unchanged.
     extension = data.get("lanthanide_extension", {})
@@ -117,18 +130,6 @@ def validate(data: dict[str, Any], root: Path = ROOT, require_source_files: bool
     require({row.get("atomic_number") for row in fixture_rows} == set(expected_lanthanides), "synthetic fixture element coverage mismatch")
     require(all(row.get("data_class") == "SYNTHETIC" and row.get("real_world_observation") is False and row.get("not_for_scientific_inference") is True for row in fixture_rows), "synthetic fixture row firewall mismatch")
     checks.append("synthetic fixture separation and element coverage")
-
-    sources = data.get("source_register")
-    require(isinstance(sources, list) and sources, "source_register missing")
-    source_ids = [s.get("id") for s in sources]
-    require(len(source_ids) == len(set(source_ids)), "duplicate source id")
-    for source in sources:
-        if source.get("status") == "UNKNOWN_SOURCE_HOLD":
-            require(not source.get("url"), "HOLD source must not contain an invented URL")
-            require(bool(source.get("hold_boundary")), "HOLD source boundary missing")
-        else:
-            require(source.get("url", "").startswith("https://"), "verified source URL must use HTTPS")
-    source_id_set = set(source_ids)
     checks.append("source register uniqueness and URLs")
 
     edges = data.get("crosslink_edges")
