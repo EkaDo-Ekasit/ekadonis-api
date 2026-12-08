@@ -28,6 +28,12 @@ def main() -> int:
     assert hz["F2"] / hz["F1"] == Decimal("1e12")
     assert data["validation"]["synthetic_fixture"] is True
     assert data["validation"]["measured_data"] is False
+    assert data["room_route_policy"] == "CONCEPTUAL_METADATA_ONLY_NO_AUTOMATIC_FANOUT"
+    routes = data["room_routes"]
+    assert {item["room"] for item in routes} == {"M01", "M02", "M03", "M04", "M05", "M06"}
+    assert all(item["automatic_write"] is False for item in routes)
+    assert data["discussion_routes"][0]["message_state"] == "DRAFT_PENDING_USER_REVIEW"
+    assert data["discussion_routes"][0]["automatic_post"] is False
     print("PASS: Planck constant, Hz/THz conversion, dual eV method, and synthetic-data boundary")
     return 0
 
