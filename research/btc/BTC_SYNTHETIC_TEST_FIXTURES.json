@@ -1,0 +1,50 @@
+{
+  "fixture_set": "BTC-HAGFISH-SYNTHETIC-001",
+  "data_class": "SYNTHETIC",
+  "synthetic": true,
+  "not_measurements": true,
+  "not_live_chain_data": true,
+  "cases": [
+    {
+      "case_id": "SYN-CHAIN-001",
+      "network": "regtest",
+      "height": 101,
+      "block_hash": "SYNTHETIC_BLOCK_HASH_101",
+      "parent_hash": "SYNTHETIC_BLOCK_HASH_100",
+      "expected": "ACCEPT_SCHEMA_ONLY"
+    },
+    {
+      "case_id": "SYN-MEMPOOL-001",
+      "network": "regtest",
+      "transaction_count": 3,
+      "total_vsize": 900,
+      "observed_at": "2026-01-01T00:00:00Z",
+      "expected": "ACCEPT_SCHEMA_ONLY"
+    },
+    {
+      "case_id": "SYN-UTXO-001",
+      "network": "regtest",
+      "value_sats": 250000,
+      "spent": false,
+      "expected": "ACCEPT_SCHEMA_ONLY"
+    },
+    {
+      "case_id": "SYN-UNKNOWN-NET-001",
+      "network": "UNKNOWN",
+      "height": 101,
+      "expected": "HOLD"
+    },
+    {
+      "case_id": "SYN-STALE-001",
+      "network": "mainnet",
+      "observed_at": "2000-01-01T00:00:00Z",
+      "freshness": "STALE",
+      "expected": "HOLD"
+    },
+    {
+      "case_id": "SYN-SECRET-001",
+      "payload_field": "private_key",
+      "expected": "REJECT_SECRET_FIELD"
+    }
+  ]
+}
