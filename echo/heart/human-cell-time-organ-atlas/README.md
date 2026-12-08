@@ -53,3 +53,7 @@ Original owner payload is retained in the initial event record. Additions must b
 ## Scope of this GitHub update
 
 This commit creates a dedicated atlas room on `n001-bridge-live`. It does not rewrite every unrelated repository room, deploy a service, start a biological process, modify Supabase, send external messages, or change `main`.
+
+## Additional organ-domain module
+
+- [07 — Liver Knowledge Atlas](./07-liver-atlas/README.md): source-traceable human liver anatomy, cell ecosystem, zonation, blood/bile flow, metabolic functions and regeneration research. This is an additive module; the original six rooms retain their names and lineage.
