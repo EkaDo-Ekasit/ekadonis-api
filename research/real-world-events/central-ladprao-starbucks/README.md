@@ -35,3 +35,12 @@ See `INTERNAL_SEARCH_LOG.md`. Gmail, Outlook, Google Calendar, public Slack, and
 
 ## Follow-up
 If the user supplies an approximate date and/or exact Starbucks floor/branch, append it as a new sourced observation and re-run targeted matching.
+
+
+## User clarification — 2026-12-09
+The user уточ clarified the approximate period as **October 2026** (“ช่วงเดือน ตุลาคม ที่ผ่านมา”). Store month-level precision only. Exact day, time, exact branch/floor, attendees, agenda, decisions, and outcome remain UNKNOWN/HOLD.
+
+### October cross-check
+Targeted searches were run in Gmail, Outlook, Google Calendar, and public Slack for October 2026. No matching records surfaced in those searched scopes. The date-only Outlook listing was paginated and not fully exhausted. Private Slack channels and DMs were not searched.
+
+This supports a more precise user-reported period, not independent proof of attendance.
