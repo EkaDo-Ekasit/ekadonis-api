@@ -1,0 +1,158 @@
+{
+  "module": "N001_NOBLE_GAS_UNIFIED_ENGINE",
+  "cycle_id": "N001-NOBLE-GAS-2026-12-08",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "species": [
+    {
+      "symbol": "He",
+      "atomic_number": 2,
+      "stable_isotopes": [
+        "3He",
+        "4He"
+      ],
+      "isotope_ratio": [
+        "3He/4He"
+      ],
+      "source_context": [
+        "atmospheric",
+        "crustal",
+        "mantle"
+      ]
+    },
+    {
+      "symbol": "Ne",
+      "atomic_number": 10,
+      "stable_isotopes": [
+        "20Ne",
+        "21Ne",
+        "22Ne"
+      ],
+      "isotope_ratio": [
+        "20Ne/22Ne",
+        "21Ne/22Ne"
+      ],
+      "source_context": [
+        "atmospheric",
+        "nucleogenic",
+        "cosmogenic",
+        "mantle"
+      ]
+    },
+    {
+      "symbol": "Ar",
+      "atomic_number": 18,
+      "stable_isotopes": [
+        "36Ar",
+        "38Ar",
+        "40Ar"
+      ],
+      "isotope_ratio": [
+        "40Ar/36Ar",
+        "38Ar/36Ar"
+      ],
+      "source_context": [
+        "atmospheric",
+        "radiogenic_40Ar_from_40K",
+        "nucleogenic",
+        "physical_fractionation"
+      ]
+    }
+  ],
+  "four_layers": {
+    "bulk_gas": {
+      "fields": [
+        "sample_id",
+        "timestamp",
+        "wet_or_dry_basis",
+        "components_mole_fraction"
+      ],
+      "checks": [
+        "He_Ne_Ar_present",
+        "fractions_finite_between_0_and_1",
+        "composition_closure",
+        "sample_provenance"
+      ]
+    },
+    "isotope_signature": {
+      "fields": [
+        "gas_specific_isotope_ratios",
+        "method",
+        "instrument",
+        "standard",
+        "mass_bias_correction",
+        "blank_correction",
+        "interference_correction",
+        "reference_composition"
+      ],
+      "checks": [
+        "gas_specific_ratio_set",
+        "positive_finite_ratios",
+        "traceable_standard",
+        "correction_documentation"
+      ]
+    },
+    "inventory": {
+      "model": "n_i = y_i * P * V / (Z * R * T) + n_i_dissolved_measured",
+      "units": {
+        "P": "Pa absolute",
+        "V": "m3",
+        "T": "K",
+        "Z": "dimensionless",
+        "n": "mol"
+      },
+      "checks": [
+        "positive_PVTZ",
+        "measured_mole_fraction",
+        "timezone_aware_time_series",
+        "net_inventory_change_not_gross_flux"
+      ]
+    },
+    "recovery_efficiency": {
+      "model": "molar_recovery = product_target_species_mol / feed_target_species_mol",
+      "checks": [
+        "defined_boundary",
+        "all_species_streams_accounted",
+        "nonnegative_mol_terms",
+        "species_balance_residual_with_tolerance"
+      ],
+      "separate_metrics": [
+        "product_purity_mole_fraction",
+        "specific_energy_kWh_per_recovered_mol"
+      ]
+    }
+  },
+  "process_context": {
+    "helium": "commonly recovered from helium-bearing natural gas; recovery and purification are separate process stages",
+    "neon": "recovered as a trace coproduct of large air separation operations and purified",
+    "argon": "recovered as an air-separation coproduct, typically with dedicated cryogenic separation/refining"
+  },
+  "firewalls": [
+    "bulk_composition_is_not_isotope_signature",
+    "net_inventory_change_is_not_gross_flux",
+    "molar_recovery_is_not_product_purity",
+    "molar_recovery_is_not_energy_efficiency",
+    "literature_performance_is_not_measured_plant_performance",
+    "reference_isotope_values_are_not_universal_acceptance_limits",
+    "no_nuclear_or_chemical_element_synthesis_claims"
+  ],
+  "engine": "research/mitochondria-vesicle-cell-time/n001_noble_gas_unified_engine.py",
+  "schema": "research/mitochondria-vesicle-cell-time/n001_noble_gas_unified_input.schema.json",
+  "tests": "research/mitochondria-vesicle-cell-time/tests/test_n001_noble_gas_unified_engine.py",
+  "readme": "research/mitochondria-vesicle-cell-time/README_NOBLE_GAS_UNIFIED_ENGINE.md",
+  "workflow": ".github/workflows/n001-noble-gas-unified.yml",
+  "sources": [
+    "SRC_USGS_NOBLE_ISOTOPE_ABUNDANCE",
+    "SRC_USGS_HELIUM_RARE_GASES",
+    "SRC_CIAAW_ARGON_ISOTOPES",
+    "SRC_USGS_GROUNDWATER_NOBLE_GAS_METHODS",
+    "SRC_STANLEY_2009_NOBLE_GAS_METHOD",
+    "SRC_RITTER_2021_COSMOGENIC_NE",
+    "SRC_GAO_2025_HELIUM_RECOVERY",
+    "SRC_WU_2024_HELIUM_PURIFICATION",
+    "SRC_ARGON_ASU_PROCESS_REVIEW",
+    "SRC_CRYOGENIC_ASU_RARE_GAS_COPRODUCTS"
+  ],
+  "status": "CODE_AUTHORED; CI_PENDING; NO_LOCAL_NOBLE_GAS_DATA"
+}
