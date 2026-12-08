@@ -4,7 +4,7 @@
   "root": "1co-TGPSC-Hold",
   "branch": "n001-bridge-live",
   "event_id": "ECHO-RUN034-RUN035-ARTIFACT-READBACK",
-  "event_time": "2026-12-08T18:24:12+07:00",
+  "event_time": "2026-12-08T18:27:57+07:00",
   "timezone": "Asia/Bangkok",
   "mode": [
     "RESEARCH_ONLY",
@@ -353,6 +353,21 @@
         "unmatched_or_ambiguous_hold": 16185
       },
       "policy": "NO_CROSS_SPECIES_COORDINATE_JOIN; ROOM_IDS_NOT_INFERRED"
+    },
+    {
+      "event_id": "ECHO-RUN035-RETRY-READBACK",
+      "recorded_at": "2026-12-08T18:27:57+07:00",
+      "run_id": 48048398751,
+      "artifact_id": 16161009148,
+      "artifact_sha256": "5a7fd974ba7c0d2d8f924a9c7117125726271f923ddbf6bfb4eb0ad6bb89e7ab",
+      "status": "FAILURE_WITH_HOLD_RECORDS",
+      "counts": {
+        "h5ad_features": 35421,
+        "exact_gene_intervals_pass": 19236,
+        "unmatched_or_ambiguous_hold": 16185,
+        "reference_accessions": 594
+      },
+      "interpretation": "Reproduced partial audit; no HOLD promoted."
     }
   ],
   "completed_or_partially_resolved_components": [
@@ -520,7 +535,7 @@
         "reference_accession": "GCF_000001405.38",
         "exact_id_match_only": true,
         "ambiguous_or_unmatched": "HOLD",
-        "status": "RUN035_RUN1_ARTIFACT_READBACK_19236_PASS_16185_HOLD; RUN2_IN_PROGRESS",
+        "status": "RUN035_RUN1_AND_RUN2_REPRODUCIBLE_PARTIAL; 19236_PASS; 16185_HOLD; NO_FULL_PASS",
         "workflow_run_ids": [
           48048390929,
           48048398751
@@ -532,7 +547,10 @@
           "exact_reference_slice_pass": 19236,
           "unmatched_or_ambiguous_hold": 16185,
           "reference_sequence_accessions": 594
-        }
+        },
+        "run2_artifact_id": 16161009148,
+        "run2_artifact_sha256": "5a7fd974ba7c0d2d8f924a9c7117125726271f923ddbf6bfb4eb0ad6bb89e7ab",
+        "retry_result": "Same exact counts as RUN035 #1; all unresolved identifiers remain HOLD."
       }
     },
     "policy": "NO_CROSS_SPECIES_COORDINATE_JOIN_OR_LIFTOVER"
