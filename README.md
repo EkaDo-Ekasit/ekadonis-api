@@ -161,3 +161,11 @@ See the governance charter for the complete action matrix and current observed s
 
 ## N001 Roof Leak Repair
 - [Service workflow and research](research/roof-repair/N001_ROOF_LEAK_REPAIR.md) — intake, diagnosis, quotation, safety, repair verification and handover.
+
+
+## N001 Forklift & Load Handling
+- [System specification](research/forklift/N001_FORKLIFT_LOAD_HANDLING.md)
+- [Machine-readable system](research/forklift/N001_FORKLIFT_LOAD_HANDLING_SYSTEM.json)
+- [Empty forklift/load/site/operator register](research/forklift/N001_FORKLIFT_ASSET_REGISTER.json)
+
+Forklift equipment is distinct from transported cargo. The register is empty; no actual machine, load, operator, site or lift is asserted.
