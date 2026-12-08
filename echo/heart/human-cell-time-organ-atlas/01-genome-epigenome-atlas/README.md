@@ -86,3 +86,13 @@ Documentation pointer only. This entrance-canopy record does not change genomic/
 - [Test-field guide](../../../../research/access/N001_DOOR_TEST_VALUES.md)
 
 Documentation pointer only. This register does not alter genomic/epigenomic evidence, biological measurements or room permissions. The provincial door-test values are external engineering records, not genomic data.
+
+
+## N001 Transport System — additive logistics reference
+
+- [Machine-readable system](../../../../research/transport/N001_TRANSPORT_SYSTEM.json)
+- [Research and screening note](../../../../research/transport/N001_TRANSPORT_SYSTEM.md)
+
+Documentation pointer only. Transport asset records do not alter genomic or epigenomic evidence, access permissions or biological measurements. Unknown vehicle, cargo and route evidence remains HOLD.
+
+- [Transport asset intake register](../../../../research/transport/N001_TRANSPORT_ASSET_REGISTER.json) — empty template for logistics evidence; biological data and permissions remain separate.

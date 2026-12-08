@@ -86,3 +86,13 @@ Documentation pointer only. This entrance-canopy record does not authorize pepti
 - [Test-field guide](../../../../research/access/N001_DOOR_TEST_VALUES.md)
 
 Documentation pointer only. This register does not alter peptide, mtDNA or ORF evidence or room permissions. Door-test values are external engineering records, not biological assay measurements.
+
+
+## N001 Transport System — additive logistics reference
+
+- [Machine-readable system](../../../../research/transport/N001_TRANSPORT_SYSTEM.json)
+- [Research and screening note](../../../../research/transport/N001_TRANSPORT_SYSTEM.md)
+
+Documentation pointer only. Transport asset records do not authorize peptide, mtDNA or ORF access and are not biological assay data. Unknown lifting and cargo provenance remains HOLD.
+
+- [Transport asset intake register](../../../../research/transport/N001_TRANSPORT_ASSET_REGISTER.json) — empty template for logistics evidence; biological data and permissions remain separate.

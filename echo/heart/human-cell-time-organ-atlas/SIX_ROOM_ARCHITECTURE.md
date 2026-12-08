@@ -114,3 +114,13 @@ All six rooms share this entrance-canopy documentation pointer only. It does not
 - [Test-field guide](../../../research/access/N001_DOOR_TEST_VALUES.md)
 
 All six rooms share a pointer to the Nonthaburi/Bangkok/Nakhon Pathom door-test register. This does not create biological cross-links or alter room permissions. Province is not a substitute for site-specific exposure or acceptance criteria; all unmeasured results remain HOLD.
+
+
+## N001 Transport System — six-room logistics reference
+
+- [Machine-readable system](../../../research/transport/N001_TRANSPORT_SYSTEM.json)
+- [Research and screening note](../../../research/transport/N001_TRANSPORT_SYSTEM.md)
+
+All six rooms share a documentation pointer for road vehicles, freight containers and prefabricated/container-house modules. It does not create biological cross-links, alter room permissions or authorize dispatch, lifting, construction or utility work. Actual dimensions, mass, axle loads, route clearance, lift points, ground capacity and permits remain HOLD until independently evidenced.
+
+- [Transport asset intake register](../../../research/transport/N001_TRANSPORT_ASSET_REGISTER.json) — empty logistics evidence template; no biological cross-link or permission change.

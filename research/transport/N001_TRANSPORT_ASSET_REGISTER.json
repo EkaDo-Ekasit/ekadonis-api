@@ -1,0 +1,121 @@
+{
+  "record_id": "N001-TRANSPORT-ASSET-REGISTER",
+  "canonical_version": "NO_VERSION",
+  "mode": "SIMULATION_ONLY",
+  "state": "EMPTY_TEMPLATE_AWAITING_USER_DATA",
+  "data_policy": "No real asset, measurement, route, permit, lifting or site data has been supplied. Keep assets empty until evidence is provided.",
+  "evidence_states": [
+    "HOLD_MISSING_DATA",
+    "READY_FOR_ENGINEERING_REVIEW",
+    "REVIEWED_NOT_AUTHORIZED",
+    "REJECTED_UNSAFE"
+  ],
+  "asset_types": {
+    "ROAD_VEHICLE": [
+      "asset_id",
+      "registration_reference",
+      "vehicle_class",
+      "manufacturer",
+      "model",
+      "overall_length_mm",
+      "overall_width_mm",
+      "overall_height_mm",
+      "tare_mass_kg",
+      "gross_vehicle_mass_rating_kg",
+      "axle_configuration",
+      "axle_load_limits_kg",
+      "inspection_evidence",
+      "measurement_date",
+      "source_document"
+    ],
+    "VEHICLE_CARGO": [
+      "asset_id",
+      "vehicle_type",
+      "overall_length_mm",
+      "overall_width_mm",
+      "overall_height_mm",
+      "transport_mass_kg",
+      "manufacturer_transport_point_evidence",
+      "wheel_brake_steering_condition",
+      "fuel_or_energy_storage_state",
+      "measurement_date",
+      "source_document"
+    ],
+    "FREIGHT_CONTAINER": [
+      "asset_id",
+      "container_type",
+      "container_id",
+      "external_dimensions_mm",
+      "tare_mass_kg",
+      "payload_rating_kg",
+      "maximum_gross_mass_kg",
+      "floor_rating_evidence",
+      "corner_fitting_condition",
+      "lifting_point_evidence",
+      "CSC_or_applicable_safety_evidence",
+      "measurement_date",
+      "source_document"
+    ],
+    "HOUSE_MODULE": [
+      "asset_id",
+      "module_type",
+      "overall_dimensions_mm",
+      "transport_mass_kg",
+      "centre_of_gravity_evidence",
+      "approved_lifting_drawing",
+      "approved_tie_down_drawing",
+      "structural_bracing_status",
+      "utility_isolation_status",
+      "measurement_date",
+      "source_document"
+    ]
+  },
+  "shared_fields": [
+    "asset_id",
+    "asset_type",
+    "state",
+    "owner_or_operator_reference",
+    "measurer_or_issuer",
+    "measurement_method_and_units",
+    "measurement_date",
+    "source_document_or_file",
+    "reviewer_reference"
+  ],
+  "route_record_fields": [
+    "route_id",
+    "origin",
+    "destination",
+    "planned_vehicle_combination",
+    "loaded_dimensions_mm",
+    "loaded_mass_kg",
+    "bridge_and_clearance_evidence",
+    "road_authority_restrictions",
+    "permit_reference_or_NOT_REQUIRED_EVIDENCE",
+    "survey_date",
+    "source_document"
+  ],
+  "delivery_site_fields": [
+    "site_id",
+    "site_address_or_location",
+    "access_width_mm",
+    "access_height_mm",
+    "turning_and_approach_evidence",
+    "ground_bearing_capacity_evidence",
+    "crane_capacity_at_working_radius",
+    "outrigger_support_evidence",
+    "foundation_design_reference",
+    "utility_isolation_and_reconnection_plan",
+    "site_survey_date",
+    "source_document"
+  ],
+  "assets": [],
+  "routes": [],
+  "delivery_sites": [],
+  "governance": [
+    "ADD_MORE_NEVER_ERASE",
+    "VERIFY_BEFORE_INTEGRATION",
+    "UNKNOWN_SOURCE=HOLD",
+    "SIMULATION_ONLY",
+    "NO_VERSION"
+  ]
+}

@@ -86,3 +86,13 @@ Documentation pointer only. This entrance-canopy record does not grant access to
 - [Test-field guide](../../../../research/access/N001_DOOR_TEST_VALUES.md)
 
 Documentation pointer only. This register does not alter organelle or vesicle records or room permissions. Door-test values are external engineering data, not cellular transport measurements.
+
+
+## N001 Transport System — additive logistics reference
+
+- [Machine-readable system](../../../../research/transport/N001_TRANSPORT_SYSTEM.json)
+- [Research and screening note](../../../../research/transport/N001_TRANSPORT_SYSTEM.md)
+
+Documentation pointer only. Container and house-module movement is physical logistics metadata, not intracellular vesicle transport or organelle trafficking evidence.
+
+- [Transport asset intake register](../../../../research/transport/N001_TRANSPORT_ASSET_REGISTER.json) — empty template for logistics evidence; biological data and permissions remain separate.
