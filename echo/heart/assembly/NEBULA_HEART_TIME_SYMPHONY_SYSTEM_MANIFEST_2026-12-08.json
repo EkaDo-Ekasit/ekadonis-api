@@ -1,0 +1,229 @@
+{
+  "capsule_id": "NHTS-MTV-ECHO-001",
+  "root": "1co-TGPSC-Hold",
+  "project": "NEBULA N-001",
+  "subsystem": "NEBULA HEART & TIME SYMPHONY",
+  "version": "NO_VERSION",
+  "mode": [
+    "RESEARCH_ONLY",
+    "SIMULATION_ONLY"
+  ],
+  "policy": "ADD_MORE_NEVER_ERASE",
+  "branch": "n001-bridge-live",
+  "main_branch_mutation": false,
+  "assembly_state": "REPOSITORY_ARCHITECTURE_ASSEMBLED; RUNTIME_NOT_DEPLOYED",
+  "layers": [
+    {
+      "id": "L0",
+      "name": "Source Intake",
+      "rooms": [
+        "encyclopedia_volumes_04_16_21",
+        "GEO",
+        "GSA-Human",
+        "MELA",
+        "HESTA",
+        "literature"
+      ],
+      "required": [
+        "source_url",
+        "accession",
+        "retrieved_at",
+        "license_terms",
+        "organism",
+        "assay",
+        "stage"
+      ],
+      "default_state": "HOLD"
+    },
+    {
+      "id": "L1",
+      "name": "Evidence and Provenance",
+      "rooms": [
+        "source_registry",
+        "file_receipts",
+        "data_lineage",
+        "QC"
+      ],
+      "required": [
+        "evidence_class",
+        "source_id",
+        "original_filename",
+        "observed_bytes",
+        "sha256_if_computed",
+        "QC_receipt"
+      ],
+      "default_state": "PENDING"
+    },
+    {
+      "id": "L2",
+      "name": "Biological Ontology",
+      "rooms": [
+        "sLPM",
+        "FHF",
+        "SHF",
+        "cardiac_progenitor",
+        "cardiomyocyte",
+        "endocardium",
+        "endothelium",
+        "vascular_development",
+        "mitochondrial_maturation"
+      ],
+      "required": [
+        "organism_taxid",
+        "stage",
+        "tissue",
+        "assay",
+        "evidence_typed_edges"
+      ],
+      "default_state": "PROPOSED"
+    },
+    {
+      "id": "L3",
+      "name": "Temporal and Spatial Echo",
+      "rooms": [
+        "cell_lineage",
+        "transcriptome",
+        "time",
+        "space",
+        "glucose",
+        "oxygen",
+        "blood_flow",
+        "developmental_events"
+      ],
+      "required": [
+        "event_time",
+        "observed_at",
+        "recorded_at",
+        "coordinate_system",
+        "stage"
+      ],
+      "default_state": "SIMULATION_ONLY"
+    },
+    {
+      "id": "L4",
+      "name": "Integrity, Species and Genomic Validation",
+      "rooms": [
+        "species_firewall",
+        "genome_build",
+        "gene",
+        "enhancer",
+        "ATAC_peak",
+        "ChIP_peak",
+        "GP_review"
+      ],
+      "required": [
+        "species",
+        "assembly",
+        "FASTA_identity",
+        "coordinates",
+        "assay",
+        "replicate",
+        "QC"
+      ],
+      "default_state": "HOLD"
+    },
+    {
+      "id": "L5",
+      "name": "Exchange and Export",
+      "rooms": [
+        "GitHub",
+        "Supabase",
+        "Slack",
+        "Gmail",
+        "Outlook",
+        "Apple_Music",
+        "Spotify",
+        "Binance",
+        "Flight_Network",
+        "Trip_com",
+        "Data",
+        "Tarot"
+      ],
+      "required": [
+        "provider_capability",
+        "destination",
+        "permission",
+        "action_receipt"
+      ],
+      "default_state": "PERMISSION_PENDING"
+    }
+  ],
+  "species_firewall": {
+    "human": "Homo sapiens / HESTA / GRCh38.p12",
+    "mouse": "Mus musculus / MELA and mouse ChIP/ATAC resources / assembly per exact sample",
+    "cross_species_edges": [
+      "ORTHOLOGY",
+      "HYPOTHESIS"
+    ],
+    "forbid_untyped_cross_species_merge": true,
+    "spatial_association_is_not_lineage": true,
+    "expression_similarity_is_not_direct_binding": true
+  },
+  "evidence_classes": [
+    "USER_REPORTED",
+    "SOURCE_VERIFIED",
+    "GITHUB_OBSERVED",
+    "PROPOSED",
+    "PENDING",
+    "NOT_FOUND_IN_SCOPE",
+    "NOT_QUERIED",
+    "HOLD"
+  ],
+  "genomic_feature_gate": {
+    "status": "HOLD",
+    "required": [
+      "organism",
+      "genome_assembly",
+      "reference_FASTA_checksum",
+      "chromosome",
+      "start",
+      "end",
+      "strand",
+      "coordinate_convention",
+      "feature_id",
+      "assay",
+      "sample",
+      "replicate",
+      "stage",
+      "tissue",
+      "annotation_release",
+      "summit_if_peak",
+      "tool_versions",
+      "parameters",
+      "input_output_checksums",
+      "QC_receipt"
+    ],
+    "no_fabricated_coordinates": true
+  },
+  "temporal_event_order": [
+    "INTERNAL_INVENTORY",
+    "PUBLIC_SOURCE_DISCOVERY",
+    "SOURCE_METADATA_VALIDATION",
+    "RAW_PAYLOAD_RETRIEVAL",
+    "SPECIES_AND_STAGE_FIREWALL",
+    "COORDINATE_AND_FEATURE_QC",
+    "CROSS_LINK_CANDIDATE_BUILD",
+    "GP_INTEGRITY_REVIEW",
+    "HUMAN_PERMISSION_GATE",
+    "DESTINATION_EXPORT",
+    "READBACK_AND_RECEIPT"
+  ],
+  "connector_capability_snapshot": {
+    "GitHub": "connected; additive writes permitted on n001-bridge-live; main untouched",
+    "Supabase": "organization observed; project not created; schema proposed only; re-quote and approval required",
+    "Slack": "no workspace surfaced in current connection",
+    "Gmail_Outlook": "search/draft/send tools exist; no message sent",
+    "Apple_Music": "catalog search; playlist write not exposed in current session",
+    "Spotify": "playlist connector not exposed in current session",
+    "Binance": "public read-only market data; no trade action",
+    "Flight_Network_Trip_com": "search tools available; no real route/date submitted",
+    "Data": "no project dataset binding loaded in this pass",
+    "Tarot": "three-card spread prepared; user draw/interpretation pending"
+  },
+  "real_world_geography_firewall": "biological spatial coordinates and lineage trajectories are not road, airport, route, timetable, or travel-time data",
+  "external_side_effects": "require a separate explicit scoped authorization",
+  "biological_synthesis": "NOT_PERFORMED",
+  "raw_biological_payload_ingestion": "NOT_PERFORMED_IN_THIS_ASSEMBLY",
+  "supabase_migration": "NOT_APPLIED",
+  "github_commit_policy": "append-only; never write main without explicit authorization"
+}
