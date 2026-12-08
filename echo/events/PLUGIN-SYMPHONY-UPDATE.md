@@ -30,3 +30,15 @@ DISCOVER -> PERMISSION -> CAPTURE -> PRESERVE -> NORMALIZE -> VALIDATE -> ANALYZ
 - No emails sent, purchases made, trades placed, projects created, or external records changed.
 - Existing originals preserved; this is an additive status reflection.
 - Record source, timestamp, verification state, and limitations for every connector result.
+
+
+## Connector snapshot — 2026-12-08T17:48:00+07:00 (observed)
+- GitHub: repository push permission and `n001-bridge-live` confirmed; current tree contains 1,359 files / 151 directories. Branch-only writes; `main` untouched.
+- Supabase: one organization listed, zero projects returned. No database/table/board can be inspected or updated until a project is connected. No project created.
+- Gmail: one matching `Tera-era` archival thread found and read for project schema context. No mailbox writes; no content copied to repository.
+- Outlook Email: no matching messages returned for NEBULA/chromosome/Echo/cardiac research in searched scope. No mailbox writes.
+- External sources: NCBI GEO sequence submission guidance and NCBI Genome Assembly Data Report/data-model references added to audit addenda.
+- Cross-link state: documentary topology added; biological chromosome mapping remains HOLD until species, assembly accession, coordinate system, source bytes/checksum and sample metadata are verified.
+- Timestamp semantics: operation timestamp only; historical files were not assigned fabricated per-file update times.
+- Audit: `echo/events/N001-PLUGIN-SYMPHONY-AUDIT-2026-12-08T1748.md`.
+- Safety: no email sent, no Supabase project created, no autonomous deployment/runtime activation, no main-branch write.
