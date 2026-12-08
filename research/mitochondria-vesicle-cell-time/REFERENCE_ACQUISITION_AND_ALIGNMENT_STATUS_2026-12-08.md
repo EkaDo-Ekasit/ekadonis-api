@@ -53,3 +53,14 @@ Repeat against extracted RHNumtS.2 genomic intervals and MTRNR2L1–13 sequences
 - RHNumtS.2 hg18 coordinates must never be relabelled GRCh38 without a versioned liftover.
 - Candidate alignment is not proof of transcription, peptide translation, biological function or genomic origin.
 - NUMT exclusion remains NOT_PASSED until the complete comparison and sample-specific limitations are assessed.
+
+
+## Append-only update — Human–Mitochondria–Organ–Cell-Time atlas (2026-12-08)
+- External research atlas created: `HUMAN_MITO_ORGAN_CELLTIME_RESEARCH_ATLAS_2026-12-08.md`
+- Machine-readable map created: `HUMAN_MITO_ORGAN_CELLTIME_MASTER_MAP_2026-12-08.json`
+- Six room crosslinks appended; Global Registry now includes tissue/term nodes and source anchors.
+- Discussion board: https://github.com/EkaDo-Ekasit/ekadonis-api/issues/9
+- New literature anchors: MDP review (2024), Humanin/SHLP6 conservation study (2023), NCBI MT-RNR2 record, Human Cell Atlas portal, human retina BioProject PRJNA1104225, NCBI calcium/phosphate reference, MAM review (2025), inter-organelle crosstalk review (2026).
+- Interpretation boundary: literature-supported candidate loci do not prove translation, tissue-specific expression, vesicle cargo, clinical efficacy or sample-specific genomic origin.
+- NUMT exclusion remains NOT_PASSED; full MDP alignment remains NOT_RUN; genomic origin remains U/HOLD.
+- Original terms “AMPs”, “Exosomes Quinn”, “Function”, “PRP”, “Na+-k+plum” and “Bird” remain preserved with explicit ambiguity/species holds.
