@@ -55,3 +55,12 @@ Current state: source catalogues are identified, but GISTDA/NASA connectors and 
 BDMS's July 2026 investor page and 18 Nov 2026 analyst appendix both report a 60-hospital network, but their brand totals do not exactly align with a simple classification of the numbered appendix rows. Preserve both source statements and HOLD the reconciliation; do not force the totals to match.
 
 - `satellite_layer_catalog.json` — documented GISTDA flood/fire/drought and NASA HLS/STAC layer entry points; connectors remain disconnected pending access review.
+
+
+## Network-wide review — 2026-12-08
+
+- The BDMS official network summary reports 60 hospitals as of August 2026. Brand denominator: Bangkok Hospital 32, Samitivej 7, Phyathai 8, Paolo 7, BNH 1, Royal International 2, Local 3.
+- The 60-facility cardiac coverage worklist remains 13 confirmed public heart-service records, 1 partial cardiac-diagnostic record (BNH), and 46 not assessed. Not assessed is not absence.
+- The 2026-12-08 parallel recheck re-observed six facility records (Bangkok Hospital Headquarter, Bangkok Hospital Pattaya, Phyathai 2, Phyathai Nawamin, Samitivej Sukhumvit and Srinakarin). No material service change was verified; these are observation records, not new facility counts.
+- BDMS detailed portfolio disclosures and current brand aggregate counts have unresolved row/group differences. Preserve both and HOLD normalization.
+- Sources: https://investor.bdms.co.th/en/general/bdms-network ; https://investor.bdms.co.th/storage/general-info/bdms-at-a-glance/20260226-bdms-healthcare-business-en.pdf ; https://www.bdms.co.th/find-hospital/
