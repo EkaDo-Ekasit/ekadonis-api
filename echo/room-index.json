@@ -1,13 +1,13 @@
 {
   "room_protocol": "ARAYA-ECHO-ROOM-A",
   "room_id": "NEBULA-N001-GITHUB-ECHO",
-  "sequence": 4,
-  "event_id": "ECHO-CHROMOSOME-CROSSLINK-UPDATE-0004",
-  "event_path": "echo/events/ECHO-CHROMOSOME-CROSSLINK-UPDATE-0004.json",
-  "canonical_body": "{\"destination\":\"NEBULA-N001-GITHUB-ECHO\",\"event_id\":\"ECHO-CHROMOSOME-CROSSLINK-UPDATE-0004\",\"event_time\":\"2026-12-08T17:42:20+07:00\",\"execution_authorized\":false,\"lineage_previous_sha256\":\"cc4857f23b184ea834b2348bf0a4f409511d5c48b0498a38dfbc1f056f67fd3d\",\"payload\":\"Append-only Evolution Echo directive and chromosome crosslink registry documentation created; chromosome-specific mappings remain HOLD until source files, species, assemblies, and coordinates are verified.\",\"protocol\":\"ARAYA-ECHO-ROOM-A\",\"sequence\":4,\"source\":\"CHATGPT_GITHUB_CONNECTOR_USER_REQUEST\"}",
-  "sha256": "d8a80efcd2086b4a92d0e936bd02fc8dd1ac46998e3529b741f882ebf1e4d919",
-  "previous_sha256": "cc4857f23b184ea834b2348bf0a4f409511d5c48b0498a38dfbc1f056f67fd3d",
-  "status": "CHROMOSOME_CROSSLINK_DOCUMENTATION_APPENDED_PARTIAL_COVERAGE",
+  "sequence": 5,
+  "event_id": "ECHO-CHROMOSOME-CROSSLINK-CORRECTION-0005",
+  "event_path": "echo/events/ECHO-CHROMOSOME-CROSSLINK-CORRECTION-0005.json",
+  "canonical_body": "{\"destination\":\"NEBULA-N001-GITHUB-ECHO\",\"event_id\":\"ECHO-CHROMOSOME-CROSSLINK-CORRECTION-0005\",\"event_time\":\"2026-12-08T17:44:47+07:00\",\"execution_authorized\":false,\"lineage_previous_sha256\":\"d8a80efcd2086b4a92d0e936bd02fc8dd1ac46998e3529b741f882ebf1e4d919\",\"payload\":\"Append-only correction: preserve event 0004; publish canonical compact JSON event and align room-index canonical_body and SHA-256 so the committed event bytes and pointer match exactly.\",\"protocol\":\"ARAYA-ECHO-ROOM-A\",\"sequence\":5,\"source\":\"CHATGPT_GITHUB_CONNECTOR_CORRECTION\"}",
+  "sha256": "7a05101861473c80f04e08e3d873a07cc39a394158d9637c3b2e2195e304eed4",
+  "previous_sha256": "d8a80efcd2086b4a92d0e936bd02fc8dd1ac46998e3529b741f882ebf1e4d919",
+  "status": "CHROMOSOME_CROSSLINK_EVENT_POINTER_CORRECTED_APPEND_ONLY",
   "execution_authorized": false,
-  "note": "Append-only room pointer. Event documents registry creation; chromosome-specific mappings remain HOLD. No execution, heartbeat, or external synchronization proof."
+  "note": "Correction event 0005 preserves event 0004 and aligns canonical_body with exact compact event-file bytes. Chromosome-specific mappings remain HOLD; no execution or external synchronization is implied."
 }
