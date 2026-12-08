@@ -31,3 +31,10 @@ This scalar is not endocrine, neural, immune or metabolic signal latency; it is 
 - Room routing record: [N001_TIME_GATE_SIX_ROOM_ROUTING.json](../../../../research/time/N001_TIME_GATE_SIX_ROOM_ROUTING.json)
 
 This is an additive documentation pointer only. It creates no biological cross-link, causal claim, clinical inference or runtime room installation.
+
+## N001 Master Key — scoped-access reference
+
+- [N001 Master Key specification](../../../../research/keys/README.md)
+- [Machine-readable key policy](../../../../research/keys/N001_MASTER_KEY_SYSTEM.json)
+
+Cross-organ signal records require least-privilege scopes and a verified identity; a key cannot bypass evidence or permission gates. This is a documentation pointer only; no credential is enrolled and no room access is activated.
