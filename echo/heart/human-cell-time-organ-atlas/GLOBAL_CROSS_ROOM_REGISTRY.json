@@ -1,0 +1,4408 @@
+{
+  "registry_id": "N001-GLOBAL-CROSS-ROOM-REGISTRY",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "status": "DRAFT_SHARED_REGISTRY; NOT_ALL_NODES_OR_EDGES_VERIFIED",
+  "generated_on": "2026-12-08",
+  "repository": {
+    "name": "EkaDo-Ekasit/ekadonis-api",
+    "branch": "n001-bridge-live",
+    "root": "echo/heart/human-cell-time-organ-atlas"
+  },
+  "rooms": [
+    {
+      "room_code": "01",
+      "name": "Genome & Epigenome Atlas",
+      "path": "echo/heart/human-cell-time-organ-atlas/01-genome-epigenome-atlas"
+    },
+    {
+      "room_code": "02",
+      "name": "Mitochondrial Peptide Atlas",
+      "path": "echo/heart/human-cell-time-organ-atlas/02-mitochondrial-peptide-atlas"
+    },
+    {
+      "room_code": "03",
+      "name": "Energy & Ion Homeostasis",
+      "path": "echo/heart/human-cell-time-organ-atlas/03-energy-ion-homeostasis"
+    },
+    {
+      "room_code": "04",
+      "name": "Organelle & Vesicle Network",
+      "path": "echo/heart/human-cell-time-organ-atlas/04-organelle-vesicle-network"
+    },
+    {
+      "room_code": "05",
+      "name": "Organ–Signal Network",
+      "path": "echo/heart/human-cell-time-organ-atlas/05-organ-signal-network"
+    },
+    {
+      "room_code": "06",
+      "name": "Cell Time & Aging Atlas",
+      "path": "echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas"
+    }
+  ],
+  "node_id_policy": {
+    "format": "N001:NODE:<NORMALIZED_LOCAL_ID>",
+    "source_of_truth": "This registry",
+    "legacy_ids": "Preserved as legacy_local_id; never silently rename",
+    "alias_map": {
+      "SHLP1-SHLP6": [
+        "SHLP1",
+        "SHLP2",
+        "SHLP3",
+        "SHLP4",
+        "SHLP5",
+        "SHLP6"
+      ]
+    }
+  },
+  "metadata_contract": {
+    "source_id": {
+      "type": "array<string>",
+      "description": "Foreign keys into registry.sources; [] means no source assigned yet."
+    },
+    "reference_genome": {
+      "type": "object|null",
+      "description": "Assembly/accession.version when genome-anchored; null means not applicable or not assigned."
+    },
+    "evidence_grade": {
+      "type": "enum",
+      "values": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "U"
+      ],
+      "description": "Project-local rubric, not formal GRADE: A=replicated direct human primary evidence; B=direct primary experimental evidence; C=secondary review/indirect synthesis; D=hypothesis/weak indirect; U=unassessed."
+    },
+    "tissue": {
+      "type": "array<string>",
+      "description": "Explicitly reported tissue only; [] means unknown/not reported."
+    },
+    "cell_type": {
+      "type": "array<string>",
+      "description": "Explicitly reported cell type only; [] means unknown/not reported."
+    },
+    "cell_time": {
+      "type": "object",
+      "fields": [
+        "sample_collection_time",
+        "timezone",
+        "zeitgeber_time",
+        "circadian_phase",
+        "feeding_state",
+        "time_since_injury",
+        "chronological_age",
+        "biological_age"
+      ],
+      "description": "Temporal metadata; null means not reported. Keep time axes separate."
+    }
+  },
+  "evidence_grade_rubric": {
+    "A": "Replicated direct primary evidence in relevant human context.",
+    "B": "Direct primary experimental evidence; replication or human-context coverage incomplete.",
+    "C": "Peer-reviewed secondary synthesis or indirect evidence.",
+    "D": "Hypothesis or weak indirect support.",
+    "U": "Unassessed; default."
+  },
+  "global_constraints": [
+    "USER_PROVIDED != VERIFIED",
+    "ASSOCIATION != CAUSATION",
+    "PRECLINICAL != CLINICAL",
+    "SIMULATION != BIOLOGICAL_EXECUTION",
+    "UNKNOWN_SOURCE = HOLD",
+    "PRESERVE_SPECIES_BOUNDARIES",
+    "ADD_MORE_NEVER_ERASE"
+  ],
+  "sources": [
+    {
+      "source_id": "SRC_NCBI_GRCH38_GRC",
+      "title": "Genome Reference Consortium / NCBI GRCh38 reference assembly",
+      "year": null,
+      "source_type": "authoritative_reference",
+      "url": "https://www.ncbi.nlm.nih.gov/grc/help/faq/",
+      "scope": "GRCh38 naming and assembly accession conventions"
+    },
+    {
+      "source_id": "SRC_NCBI_GRCH38_P14",
+      "title": "NCBI Genome Data Viewer — GRCh38.p14",
+      "year": 2025,
+      "source_type": "authoritative_reference",
+      "url": "https://www.ncbi.nlm.nih.gov/gdv",
+      "scope": "GCF_000001405.40 and GRCh38.p14 identity"
+    },
+    {
+      "source_id": "SRC_NCBI_MT_REF",
+      "title": "NCBI RefSeq — Homo sapiens mitochondrion, complete genome",
+      "year": null,
+      "source_type": "authoritative_reference",
+      "url": "https://www.ncbi.nlm.nih.gov/nuccore/NC_012920.1",
+      "scope": "Human mitochondrial reference sequence NC_012920.1"
+    },
+    {
+      "source_id": "SRC_MDP_2020_REVIEW",
+      "title": "Mitochondrial-derived peptides in energy metabolism",
+      "year": 2020,
+      "source_type": "peer_reviewed_review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7750512/",
+      "scope": "MOTS-c in MT-RNR1; Humanin and SHLP1–6 in MT-RNR2"
+    },
+    {
+      "source_id": "SRC_MDP_2024_REVIEW",
+      "title": "Mitochondrial-derived peptides: Antidiabetic functions and evolutionary perspectives",
+      "year": 2024,
+      "source_type": "peer_reviewed_review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10838678/",
+      "scope": "MDP loci and mitochondrial genetic-code context"
+    },
+    {
+      "source_id": "SRC_MISEV2023",
+      "title": "Minimal information for studies of extracellular vesicles (MISEV2023)",
+      "year": 2024,
+      "source_type": "consensus_guideline",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10850029/",
+      "scope": "EV definition, characterization and operational terminology"
+    },
+    {
+      "source_id": "SRC_MAM_2025_REVIEW",
+      "title": "Mitochondria-Associated Endoplasmic Reticulum Membranes in Health and Diseases",
+      "year": 2025,
+      "source_type": "peer_reviewed_review",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/mco2.70379",
+      "scope": "MAM as ER–mitochondria contact architecture; calcium and lipid transfer"
+    },
+    {
+      "source_id": "SRC_FGF23_2023_REVIEW",
+      "title": "Regulation of FGF23 production and phosphate metabolism by bone–kidney interactions",
+      "year": 2023,
+      "source_type": "peer_reviewed_review",
+      "url": "https://www.nature.com/articles/s41581-022-00665-x",
+      "scope": "Osteocyte-derived FGF23; renal FGFR/α-Klotho; phosphate and vitamin D"
+    },
+    {
+      "source_id": "SRC_NA_K_ION_REVIEW",
+      "title": "Multipurpose Na+ ions mediate excitation and cellular homeostasis",
+      "year": 2020,
+      "source_type": "peer_reviewed_review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32006802/",
+      "scope": "Na+/K+-ATPase and ionic gradients"
+    },
+    {
+      "source_id": "SRC_CIRCADIAN_2025_REVIEW",
+      "title": "Circadian clock communication during homeostasis and ageing",
+      "year": 2025,
+      "source_type": "peer_reviewed_review",
+      "url": "https://www.nature.com/articles/s41580-024-00802-3",
+      "scope": "Tissue/cell clocks and aging context"
+    },
+    {
+      "source_id": "SRC_CIRCADIAN_2026_REVIEW",
+      "title": "Time matters: circadian genetics and the molecular logic of human health and disease",
+      "year": 2026,
+      "source_type": "peer_reviewed_review",
+      "url": "https://www.nature.com/articles/s41576-026-00962-2",
+      "scope": "Circadian timing as tissue-level regulatory network"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "N001:NODE:HUMAN_NUCLEAR_GENOME",
+      "canonical_label": "HUMAN_NUCLEAR_GENOME",
+      "legacy_local_id": "HUMAN_NUCLEAR_GENOME",
+      "room_codes": [
+        "01"
+      ],
+      "source_id": [
+        "SRC_NCBI_GRCH38_GRC",
+        "SRC_NCBI_GRCH38_P14"
+      ],
+      "reference_genome": {
+        "species": "Homo sapiens",
+        "assembly": "GRCh38.p14",
+        "refseq_assembly_accession": "GCF_000001405.40",
+        "genbank_assembly_accession": "GCA_000001405.29",
+        "status": "REFERENCE_CONTEXT_NOT_LOCUS_VALIDATION"
+      },
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:MITOCHONDRIAL_GENOME",
+      "canonical_label": "MITOCHONDRIAL_GENOME",
+      "legacy_local_id": "MITOCHONDRIAL_GENOME",
+      "room_codes": [
+        "01"
+      ],
+      "source_id": [
+        "SRC_NCBI_MT_REF",
+        "SRC_MDP_2020_REVIEW",
+        "SRC_MDP_2024_REVIEW"
+      ],
+      "reference_genome": {
+        "species": "Homo sapiens",
+        "accession": "NC_012920.1",
+        "molecule": "mitochondrial genome",
+        "status": "REFERENCE_SEQUENCE_ONLY; FEATURE_COORDINATES_REQUIRE_AUDIT"
+      },
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:REFERENCE_ASSEMBLY",
+      "canonical_label": "REFERENCE_ASSEMBLY",
+      "legacy_local_id": "REFERENCE_ASSEMBLY",
+      "room_codes": [
+        "01"
+      ],
+      "source_id": [
+        "SRC_NCBI_GRCH38_GRC",
+        "SRC_NCBI_GRCH38_P14"
+      ],
+      "reference_genome": {
+        "species": "Homo sapiens",
+        "assembly": "GRCh38.p14",
+        "refseq_assembly_accession": "GCF_000001405.40",
+        "genbank_assembly_accession": "GCA_000001405.29",
+        "status": "REFERENCE_CONTEXT_NOT_LOCUS_VALIDATION"
+      },
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:MITOCHONDRIAL_REFERENCE_NC_012920_1",
+      "canonical_label": "MITOCHONDRIAL_REFERENCE_NC_012920_1",
+      "legacy_local_id": "MITOCHONDRIAL_REFERENCE_NC_012920_1",
+      "room_codes": [
+        "01"
+      ],
+      "source_id": [
+        "SRC_NCBI_MT_REF",
+        "SRC_MDP_2020_REVIEW",
+        "SRC_MDP_2024_REVIEW"
+      ],
+      "reference_genome": {
+        "species": "Homo sapiens",
+        "accession": "NC_012920.1",
+        "molecule": "mitochondrial genome",
+        "status": "REFERENCE_SEQUENCE_ONLY; FEATURE_COORDINATES_REQUIRE_AUDIT"
+      },
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:GENE_ANNOTATION",
+      "canonical_label": "GENE_ANNOTATION",
+      "legacy_local_id": "GENE_ANNOTATION",
+      "room_codes": [
+        "01"
+      ],
+      "source_id": [
+        "SRC_NCBI_GRCH38_GRC",
+        "SRC_NCBI_GRCH38_P14"
+      ],
+      "reference_genome": {
+        "species": "Homo sapiens",
+        "assembly": "GRCh38.p14",
+        "refseq_assembly_accession": "GCF_000001405.40",
+        "genbank_assembly_accession": "GCA_000001405.29",
+        "status": "REFERENCE_CONTEXT_NOT_LOCUS_VALIDATION"
+      },
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:TRANSCRIPT_ANNOTATION",
+      "canonical_label": "TRANSCRIPT_ANNOTATION",
+      "legacy_local_id": "TRANSCRIPT_ANNOTATION",
+      "room_codes": [
+        "01"
+      ],
+      "source_id": [
+        "SRC_NCBI_GRCH38_GRC",
+        "SRC_NCBI_GRCH38_P14"
+      ],
+      "reference_genome": {
+        "species": "Homo sapiens",
+        "assembly": "GRCh38.p14",
+        "refseq_assembly_accession": "GCF_000001405.40",
+        "genbank_assembly_accession": "GCA_000001405.29",
+        "status": "REFERENCE_CONTEXT_NOT_LOCUS_VALIDATION"
+      },
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:DNA_METHYLATION",
+      "canonical_label": "DNA_METHYLATION",
+      "legacy_local_id": "DNA_METHYLATION",
+      "room_codes": [
+        "01"
+      ],
+      "source_id": [
+        "SRC_NCBI_GRCH38_GRC",
+        "SRC_NCBI_GRCH38_P14"
+      ],
+      "reference_genome": {
+        "species": "Homo sapiens",
+        "assembly": "GRCh38.p14",
+        "refseq_assembly_accession": "GCF_000001405.40",
+        "genbank_assembly_accession": "GCA_000001405.29",
+        "status": "REFERENCE_CONTEXT_NOT_LOCUS_VALIDATION"
+      },
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:HISTONE_MODIFICATION",
+      "canonical_label": "HISTONE_MODIFICATION",
+      "legacy_local_id": "HISTONE_MODIFICATION",
+      "room_codes": [
+        "01"
+      ],
+      "source_id": [
+        "SRC_NCBI_GRCH38_GRC",
+        "SRC_NCBI_GRCH38_P14"
+      ],
+      "reference_genome": {
+        "species": "Homo sapiens",
+        "assembly": "GRCh38.p14",
+        "refseq_assembly_accession": "GCF_000001405.40",
+        "genbank_assembly_accession": "GCA_000001405.29",
+        "status": "REFERENCE_CONTEXT_NOT_LOCUS_VALIDATION"
+      },
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:CHROMATIN_ACCESSIBILITY",
+      "canonical_label": "CHROMATIN_ACCESSIBILITY",
+      "legacy_local_id": "CHROMATIN_ACCESSIBILITY",
+      "room_codes": [
+        "01"
+      ],
+      "source_id": [
+        "SRC_NCBI_GRCH38_GRC",
+        "SRC_NCBI_GRCH38_P14"
+      ],
+      "reference_genome": {
+        "species": "Homo sapiens",
+        "assembly": "GRCh38.p14",
+        "refseq_assembly_accession": "GCF_000001405.40",
+        "genbank_assembly_accession": "GCA_000001405.29",
+        "status": "REFERENCE_CONTEXT_NOT_LOCUS_VALIDATION"
+      },
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:CHROMATIN_STATE",
+      "canonical_label": "CHROMATIN_STATE",
+      "legacy_local_id": "CHROMATIN_STATE",
+      "room_codes": [
+        "01"
+      ],
+      "source_id": [
+        "SRC_NCBI_GRCH38_GRC",
+        "SRC_NCBI_GRCH38_P14"
+      ],
+      "reference_genome": {
+        "species": "Homo sapiens",
+        "assembly": "GRCh38.p14",
+        "refseq_assembly_accession": "GCF_000001405.40",
+        "genbank_assembly_accession": "GCA_000001405.29",
+        "status": "REFERENCE_CONTEXT_NOT_LOCUS_VALIDATION"
+      },
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:NONCODING_RNA",
+      "canonical_label": "NONCODING_RNA",
+      "legacy_local_id": "NONCODING_RNA",
+      "room_codes": [
+        "01"
+      ],
+      "source_id": [
+        "SRC_NCBI_GRCH38_GRC",
+        "SRC_NCBI_GRCH38_P14"
+      ],
+      "reference_genome": {
+        "species": "Homo sapiens",
+        "assembly": "GRCh38.p14",
+        "refseq_assembly_accession": "GCF_000001405.40",
+        "genbank_assembly_accession": "GCA_000001405.29",
+        "status": "REFERENCE_CONTEXT_NOT_LOCUS_VALIDATION"
+      },
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:CIS_REGULATORY_ELEMENTS",
+      "canonical_label": "CIS_REGULATORY_ELEMENTS",
+      "legacy_local_id": "CIS_REGULATORY_ELEMENTS",
+      "room_codes": [
+        "01"
+      ],
+      "source_id": [
+        "SRC_NCBI_GRCH38_GRC",
+        "SRC_NCBI_GRCH38_P14"
+      ],
+      "reference_genome": {
+        "species": "Homo sapiens",
+        "assembly": "GRCh38.p14",
+        "refseq_assembly_accession": "GCF_000001405.40",
+        "genbank_assembly_accession": "GCA_000001405.29",
+        "status": "REFERENCE_CONTEXT_NOT_LOCUS_VALIDATION"
+      },
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:CELL_TYPE_SPECIFIC_EPIGENOME",
+      "canonical_label": "CELL_TYPE_SPECIFIC_EPIGENOME",
+      "legacy_local_id": "CELL_TYPE_SPECIFIC_EPIGENOME",
+      "room_codes": [
+        "01"
+      ],
+      "source_id": [
+        "SRC_NCBI_GRCH38_GRC",
+        "SRC_NCBI_GRCH38_P14"
+      ],
+      "reference_genome": {
+        "species": "Homo sapiens",
+        "assembly": "GRCh38.p14",
+        "refseq_assembly_accession": "GCF_000001405.40",
+        "genbank_assembly_accession": "GCA_000001405.29",
+        "status": "REFERENCE_CONTEXT_NOT_LOCUS_VALIDATION"
+      },
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:NUMT_SCREENING",
+      "canonical_label": "NUMT_SCREENING",
+      "legacy_local_id": "NUMT_SCREENING",
+      "room_codes": [
+        "01"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:MT_RNR1",
+      "canonical_label": "MT-RNR1",
+      "legacy_local_id": "MT-RNR1",
+      "room_codes": [
+        "02"
+      ],
+      "source_id": [
+        "SRC_NCBI_MT_REF",
+        "SRC_MDP_2020_REVIEW",
+        "SRC_MDP_2024_REVIEW"
+      ],
+      "reference_genome": {
+        "species": "Homo sapiens",
+        "accession": "NC_012920.1",
+        "molecule": "mitochondrial genome",
+        "status": "REFERENCE_SEQUENCE_ONLY; FEATURE_COORDINATES_REQUIRE_AUDIT"
+      },
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:MT_RNR2",
+      "canonical_label": "MT-RNR2",
+      "legacy_local_id": "MT-RNR2",
+      "room_codes": [
+        "02"
+      ],
+      "source_id": [
+        "SRC_NCBI_MT_REF",
+        "SRC_MDP_2020_REVIEW",
+        "SRC_MDP_2024_REVIEW"
+      ],
+      "reference_genome": {
+        "species": "Homo sapiens",
+        "accession": "NC_012920.1",
+        "molecule": "mitochondrial genome",
+        "status": "REFERENCE_SEQUENCE_ONLY; FEATURE_COORDINATES_REQUIRE_AUDIT"
+      },
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:HUMANIN",
+      "canonical_label": "HUMANIN",
+      "legacy_local_id": "HUMANIN",
+      "room_codes": [
+        "02"
+      ],
+      "source_id": [
+        "SRC_NCBI_MT_REF",
+        "SRC_MDP_2020_REVIEW",
+        "SRC_MDP_2024_REVIEW"
+      ],
+      "reference_genome": {
+        "species": "Homo sapiens",
+        "accession": "NC_012920.1",
+        "molecule": "mitochondrial genome",
+        "status": "REFERENCE_SEQUENCE_ONLY; FEATURE_COORDINATES_REQUIRE_AUDIT"
+      },
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:MOTS_C",
+      "canonical_label": "MOTS-c",
+      "legacy_local_id": "MOTS-c",
+      "room_codes": [
+        "02"
+      ],
+      "source_id": [
+        "SRC_NCBI_MT_REF",
+        "SRC_MDP_2020_REVIEW",
+        "SRC_MDP_2024_REVIEW"
+      ],
+      "reference_genome": {
+        "species": "Homo sapiens",
+        "accession": "NC_012920.1",
+        "molecule": "mitochondrial genome",
+        "status": "REFERENCE_SEQUENCE_ONLY; FEATURE_COORDINATES_REQUIRE_AUDIT"
+      },
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:SHLP1",
+      "canonical_label": "SHLP1",
+      "legacy_local_id": "SHLP1",
+      "room_codes": [
+        "02"
+      ],
+      "source_id": [
+        "SRC_NCBI_MT_REF",
+        "SRC_MDP_2020_REVIEW",
+        "SRC_MDP_2024_REVIEW"
+      ],
+      "reference_genome": {
+        "species": "Homo sapiens",
+        "accession": "NC_012920.1",
+        "molecule": "mitochondrial genome",
+        "status": "REFERENCE_SEQUENCE_ONLY; FEATURE_COORDINATES_REQUIRE_AUDIT"
+      },
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:SHLP2",
+      "canonical_label": "SHLP2",
+      "legacy_local_id": "SHLP2",
+      "room_codes": [
+        "02"
+      ],
+      "source_id": [
+        "SRC_NCBI_MT_REF",
+        "SRC_MDP_2020_REVIEW",
+        "SRC_MDP_2024_REVIEW"
+      ],
+      "reference_genome": {
+        "species": "Homo sapiens",
+        "accession": "NC_012920.1",
+        "molecule": "mitochondrial genome",
+        "status": "REFERENCE_SEQUENCE_ONLY; FEATURE_COORDINATES_REQUIRE_AUDIT"
+      },
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:SHLP3",
+      "canonical_label": "SHLP3",
+      "legacy_local_id": "SHLP3",
+      "room_codes": [
+        "02"
+      ],
+      "source_id": [
+        "SRC_NCBI_MT_REF",
+        "SRC_MDP_2020_REVIEW",
+        "SRC_MDP_2024_REVIEW"
+      ],
+      "reference_genome": {
+        "species": "Homo sapiens",
+        "accession": "NC_012920.1",
+        "molecule": "mitochondrial genome",
+        "status": "REFERENCE_SEQUENCE_ONLY; FEATURE_COORDINATES_REQUIRE_AUDIT"
+      },
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:SHLP4",
+      "canonical_label": "SHLP4",
+      "legacy_local_id": "SHLP4",
+      "room_codes": [
+        "02"
+      ],
+      "source_id": [
+        "SRC_NCBI_MT_REF",
+        "SRC_MDP_2020_REVIEW",
+        "SRC_MDP_2024_REVIEW"
+      ],
+      "reference_genome": {
+        "species": "Homo sapiens",
+        "accession": "NC_012920.1",
+        "molecule": "mitochondrial genome",
+        "status": "REFERENCE_SEQUENCE_ONLY; FEATURE_COORDINATES_REQUIRE_AUDIT"
+      },
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:SHLP5",
+      "canonical_label": "SHLP5",
+      "legacy_local_id": "SHLP5",
+      "room_codes": [
+        "02"
+      ],
+      "source_id": [
+        "SRC_NCBI_MT_REF",
+        "SRC_MDP_2020_REVIEW",
+        "SRC_MDP_2024_REVIEW"
+      ],
+      "reference_genome": {
+        "species": "Homo sapiens",
+        "accession": "NC_012920.1",
+        "molecule": "mitochondrial genome",
+        "status": "REFERENCE_SEQUENCE_ONLY; FEATURE_COORDINATES_REQUIRE_AUDIT"
+      },
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:SHLP6",
+      "canonical_label": "SHLP6",
+      "legacy_local_id": "SHLP6",
+      "room_codes": [
+        "02"
+      ],
+      "source_id": [
+        "SRC_NCBI_MT_REF",
+        "SRC_MDP_2020_REVIEW",
+        "SRC_MDP_2024_REVIEW"
+      ],
+      "reference_genome": {
+        "species": "Homo sapiens",
+        "accession": "NC_012920.1",
+        "molecule": "mitochondrial genome",
+        "status": "REFERENCE_SEQUENCE_ONLY; FEATURE_COORDINATES_REQUIRE_AUDIT"
+      },
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:SHORT_OPEN_READING_FRAME",
+      "canonical_label": "SHORT_OPEN_READING_FRAME",
+      "legacy_local_id": "SHORT_OPEN_READING_FRAME",
+      "room_codes": [
+        "02"
+      ],
+      "source_id": [
+        "SRC_NCBI_MT_REF",
+        "SRC_MDP_2020_REVIEW",
+        "SRC_MDP_2024_REVIEW"
+      ],
+      "reference_genome": {
+        "species": "Homo sapiens",
+        "accession": "NC_012920.1",
+        "molecule": "mitochondrial genome",
+        "status": "REFERENCE_SEQUENCE_ONLY; FEATURE_COORDINATES_REQUIRE_AUDIT"
+      },
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:MITOCHONDRIAL_GENETIC_CODE",
+      "canonical_label": "MITOCHONDRIAL_GENETIC_CODE",
+      "legacy_local_id": "MITOCHONDRIAL_GENETIC_CODE",
+      "room_codes": [
+        "02"
+      ],
+      "source_id": [
+        "SRC_NCBI_MT_REF",
+        "SRC_MDP_2020_REVIEW",
+        "SRC_MDP_2024_REVIEW"
+      ],
+      "reference_genome": {
+        "species": "Homo sapiens",
+        "accession": "NC_012920.1",
+        "molecule": "mitochondrial genome",
+        "status": "REFERENCE_SEQUENCE_ONLY; FEATURE_COORDINATES_REQUIRE_AUDIT"
+      },
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:PEPTIDE_SEQUENCE",
+      "canonical_label": "PEPTIDE_SEQUENCE",
+      "legacy_local_id": "PEPTIDE_SEQUENCE",
+      "room_codes": [
+        "02"
+      ],
+      "source_id": [
+        "SRC_NCBI_MT_REF",
+        "SRC_MDP_2020_REVIEW",
+        "SRC_MDP_2024_REVIEW"
+      ],
+      "reference_genome": {
+        "species": "Homo sapiens",
+        "accession": "NC_012920.1",
+        "molecule": "mitochondrial genome",
+        "status": "REFERENCE_SEQUENCE_ONLY; FEATURE_COORDINATES_REQUIRE_AUDIT"
+      },
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:PEPTIDE_ASSAY",
+      "canonical_label": "PEPTIDE_ASSAY",
+      "legacy_local_id": "PEPTIDE_ASSAY",
+      "room_codes": [
+        "02"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:SPECIES_CONSERVATION",
+      "canonical_label": "SPECIES_CONSERVATION",
+      "legacy_local_id": "SPECIES_CONSERVATION",
+      "room_codes": [
+        "02"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:NUMT_EXCLUSION",
+      "canonical_label": "NUMT_EXCLUSION",
+      "legacy_local_id": "NUMT_EXCLUSION",
+      "room_codes": [
+        "02"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:GLUCOSE",
+      "canonical_label": "GLUCOSE",
+      "legacy_local_id": "GLUCOSE",
+      "room_codes": [
+        "03"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:OXYGEN",
+      "canonical_label": "OXYGEN",
+      "legacy_local_id": "OXYGEN",
+      "room_codes": [
+        "03"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:GLYCOLYSIS",
+      "canonical_label": "GLYCOLYSIS",
+      "legacy_local_id": "GLYCOLYSIS",
+      "room_codes": [
+        "03"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:TCA_CYCLE",
+      "canonical_label": "TCA_CYCLE",
+      "legacy_local_id": "TCA_CYCLE",
+      "room_codes": [
+        "03"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:ELECTRON_TRANSPORT_CHAIN",
+      "canonical_label": "ELECTRON_TRANSPORT_CHAIN",
+      "legacy_local_id": "ELECTRON_TRANSPORT_CHAIN",
+      "room_codes": [
+        "03"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:OXIDATIVE_PHOSPHORYLATION",
+      "canonical_label": "OXIDATIVE_PHOSPHORYLATION",
+      "legacy_local_id": "OXIDATIVE_PHOSPHORYLATION",
+      "room_codes": [
+        "03"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:NAD_PLUS",
+      "canonical_label": "NAD_PLUS",
+      "legacy_local_id": "NAD_PLUS",
+      "room_codes": [
+        "03"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:NADH",
+      "canonical_label": "NADH",
+      "legacy_local_id": "NADH",
+      "room_codes": [
+        "03"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:ATP",
+      "canonical_label": "ATP",
+      "legacy_local_id": "ATP",
+      "room_codes": [
+        "03"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:ADP",
+      "canonical_label": "ADP",
+      "legacy_local_id": "ADP",
+      "room_codes": [
+        "03"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:AMP",
+      "canonical_label": "AMP",
+      "legacy_local_id": "AMP",
+      "room_codes": [
+        "03"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:PHOSPHATE",
+      "canonical_label": "PHOSPHATE",
+      "legacy_local_id": "PHOSPHATE",
+      "room_codes": [
+        "03"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:PROTON_GRADIENT",
+      "canonical_label": "PROTON_GRADIENT",
+      "legacy_local_id": "PROTON_GRADIENT",
+      "room_codes": [
+        "03"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:PH_BALANCE",
+      "canonical_label": "PH_BALANCE",
+      "legacy_local_id": "PH_BALANCE",
+      "room_codes": [
+        "03"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:NA_PLUS",
+      "canonical_label": "NA_PLUS",
+      "legacy_local_id": "NA_PLUS",
+      "room_codes": [
+        "03"
+      ],
+      "source_id": [
+        "SRC_NA_K_ION_REVIEW"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:K_PLUS",
+      "canonical_label": "K_PLUS",
+      "legacy_local_id": "K_PLUS",
+      "room_codes": [
+        "03"
+      ],
+      "source_id": [
+        "SRC_NA_K_ION_REVIEW"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:NA_K_ATPASE",
+      "canonical_label": "NA_K_ATPASE",
+      "legacy_local_id": "NA_K_ATPASE",
+      "room_codes": [
+        "03"
+      ],
+      "source_id": [
+        "SRC_NA_K_ION_REVIEW"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:CA2_PLUS",
+      "canonical_label": "CA2_PLUS",
+      "legacy_local_id": "CA2_PLUS",
+      "room_codes": [
+        "03"
+      ],
+      "source_id": [
+        "SRC_NA_K_ION_REVIEW"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:CALCIUM_STORES",
+      "canonical_label": "CALCIUM_STORES",
+      "legacy_local_id": "CALCIUM_STORES",
+      "room_codes": [
+        "03"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:MEMBRANE_POTENTIAL",
+      "canonical_label": "MEMBRANE_POTENTIAL",
+      "legacy_local_id": "MEMBRANE_POTENTIAL",
+      "room_codes": [
+        "03"
+      ],
+      "source_id": [
+        "SRC_NA_K_ION_REVIEW"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:MITOCHONDRIAL_FUNCTION",
+      "canonical_label": "MITOCHONDRIAL_FUNCTION",
+      "legacy_local_id": "MITOCHONDRIAL_FUNCTION",
+      "room_codes": [
+        "03"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:MITOCHONDRIA",
+      "canonical_label": "MITOCHONDRIA",
+      "legacy_local_id": "MITOCHONDRIA",
+      "room_codes": [
+        "04"
+      ],
+      "source_id": [
+        "SRC_MAM_2025_REVIEW"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:ENDOPLASMIC_RETICULUM",
+      "canonical_label": "ENDOPLASMIC_RETICULUM",
+      "legacy_local_id": "ENDOPLASMIC_RETICULUM",
+      "room_codes": [
+        "04"
+      ],
+      "source_id": [
+        "SRC_MAM_2025_REVIEW"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:MAM",
+      "canonical_label": "MAM",
+      "legacy_local_id": "MAM",
+      "room_codes": [
+        "04"
+      ],
+      "source_id": [
+        "SRC_MAM_2025_REVIEW"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:MEMBRANE_CONTACT_SITE",
+      "canonical_label": "MEMBRANE_CONTACT_SITE",
+      "legacy_local_id": "MEMBRANE_CONTACT_SITE",
+      "room_codes": [
+        "04"
+      ],
+      "source_id": [
+        "SRC_MAM_2025_REVIEW"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:GOLGI_COMPLEX",
+      "canonical_label": "GOLGI_COMPLEX",
+      "legacy_local_id": "GOLGI_COMPLEX",
+      "room_codes": [
+        "04"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:VESICLE",
+      "canonical_label": "VESICLE",
+      "legacy_local_id": "VESICLE",
+      "room_codes": [
+        "04"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:ENDOSOME",
+      "canonical_label": "ENDOSOME",
+      "legacy_local_id": "ENDOSOME",
+      "room_codes": [
+        "04"
+      ],
+      "source_id": [
+        "SRC_MISEV2023"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:LYSOSOME",
+      "canonical_label": "LYSOSOME",
+      "legacy_local_id": "LYSOSOME",
+      "room_codes": [
+        "04"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:MULTIVESICULAR_BODY",
+      "canonical_label": "MULTIVESICULAR_BODY",
+      "legacy_local_id": "MULTIVESICULAR_BODY",
+      "room_codes": [
+        "04"
+      ],
+      "source_id": [
+        "SRC_MISEV2023"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:EXTRACELLULAR_VESICLE",
+      "canonical_label": "EXTRACELLULAR_VESICLE",
+      "legacy_local_id": "EXTRACELLULAR_VESICLE",
+      "room_codes": [
+        "04"
+      ],
+      "source_id": [
+        "SRC_MISEV2023"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:SMALL_EV",
+      "canonical_label": "SMALL_EV",
+      "legacy_local_id": "SMALL_EV",
+      "room_codes": [
+        "04"
+      ],
+      "source_id": [
+        "SRC_MISEV2023"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:LARGE_EV",
+      "canonical_label": "LARGE_EV",
+      "legacy_local_id": "LARGE_EV",
+      "room_codes": [
+        "04"
+      ],
+      "source_id": [
+        "SRC_MISEV2023"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:EXOSOME",
+      "canonical_label": "EXOSOME",
+      "legacy_local_id": "EXOSOME",
+      "room_codes": [
+        "04"
+      ],
+      "source_id": [
+        "SRC_MISEV2023"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:ECTOSOME",
+      "canonical_label": "ECTOSOME",
+      "legacy_local_id": "ECTOSOME",
+      "room_codes": [
+        "04"
+      ],
+      "source_id": [
+        "SRC_MISEV2023"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:AUTOPHAGY",
+      "canonical_label": "AUTOPHAGY",
+      "legacy_local_id": "AUTOPHAGY",
+      "room_codes": [
+        "04"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:MITOPHAGY",
+      "canonical_label": "MITOPHAGY",
+      "legacy_local_id": "MITOPHAGY",
+      "room_codes": [
+        "04"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:CALCIUM_TRANSFER",
+      "canonical_label": "CALCIUM_TRANSFER",
+      "legacy_local_id": "CALCIUM_TRANSFER",
+      "room_codes": [
+        "04"
+      ],
+      "source_id": [
+        "SRC_MAM_2025_REVIEW"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:LIPID_TRANSFER",
+      "canonical_label": "LIPID_TRANSFER",
+      "legacy_local_id": "LIPID_TRANSFER",
+      "room_codes": [
+        "04"
+      ],
+      "source_id": [
+        "SRC_MAM_2025_REVIEW"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:CARGO_CHARACTERIZATION",
+      "canonical_label": "CARGO_CHARACTERIZATION",
+      "legacy_local_id": "CARGO_CHARACTERIZATION",
+      "room_codes": [
+        "04"
+      ],
+      "source_id": [
+        "SRC_MISEV2023"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:GUT",
+      "canonical_label": "GUT",
+      "legacy_local_id": "GUT",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:LIVER",
+      "canonical_label": "LIVER",
+      "legacy_local_id": "LIVER",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:KIDNEY",
+      "canonical_label": "KIDNEY",
+      "legacy_local_id": "KIDNEY",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:HEART",
+      "canonical_label": "HEART",
+      "legacy_local_id": "HEART",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:HIPPOCAMPUS",
+      "canonical_label": "HIPPOCAMPUS",
+      "legacy_local_id": "HIPPOCAMPUS",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:RECEPTOR_SIGNAL_TRANSDUCTION",
+      "canonical_label": "RECEPTOR_SIGNAL_TRANSDUCTION",
+      "legacy_local_id": "RECEPTOR_SIGNAL_TRANSDUCTION",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:SEROTONIN",
+      "canonical_label": "SEROTONIN",
+      "legacy_local_id": "SEROTONIN",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:GROWTH_HORMONE",
+      "canonical_label": "GROWTH_HORMONE",
+      "legacy_local_id": "GROWTH_HORMONE",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:FT3",
+      "canonical_label": "FT3",
+      "legacy_local_id": "FT3",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:IGF1",
+      "canonical_label": "IGF1",
+      "legacy_local_id": "IGF1",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:KLOTHO",
+      "canonical_label": "KLOTHO",
+      "legacy_local_id": "KLOTHO",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:FGF23",
+      "canonical_label": "FGF23",
+      "legacy_local_id": "FGF23",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:VITAMIN_D",
+      "canonical_label": "VITAMIN_D",
+      "legacy_local_id": "VITAMIN_D",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:IFN_ALPHA",
+      "canonical_label": "IFN_ALPHA",
+      "legacy_local_id": "IFN_ALPHA",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:HS_CRP",
+      "canonical_label": "HS_CRP",
+      "legacy_local_id": "HS_CRP",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:PRP",
+      "canonical_label": "PRP",
+      "legacy_local_id": "PRP",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:PHOSPHATE_BALANCE",
+      "canonical_label": "PHOSPHATE_BALANCE",
+      "legacy_local_id": "PHOSPHATE_BALANCE",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:CALCIUM_BALANCE",
+      "canonical_label": "CALCIUM_BALANCE",
+      "legacy_local_id": "CALCIUM_BALANCE",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:CBC",
+      "canonical_label": "CBC",
+      "legacy_local_id": "CBC",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:GLUCOSE_LEVELS",
+      "canonical_label": "GLUCOSE_LEVELS",
+      "legacy_local_id": "GLUCOSE_LEVELS",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:CARDIAC_FUNCTION",
+      "canonical_label": "CARDIAC_FUNCTION",
+      "legacy_local_id": "CARDIAC_FUNCTION",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:RENAL_FUNCTION",
+      "canonical_label": "RENAL_FUNCTION",
+      "legacy_local_id": "RENAL_FUNCTION",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:HEPATIC_FUNCTION",
+      "canonical_label": "HEPATIC_FUNCTION",
+      "legacy_local_id": "HEPATIC_FUNCTION",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:INTESTINAL_FUNCTION",
+      "canonical_label": "INTESTINAL_FUNCTION",
+      "legacy_local_id": "INTESTINAL_FUNCTION",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:NEURAL_FUNCTION",
+      "canonical_label": "NEURAL_FUNCTION",
+      "legacy_local_id": "NEURAL_FUNCTION",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:BONE_OSTEOCYTE",
+      "canonical_label": "BONE_OSTEOCYTE",
+      "legacy_local_id": "BONE_OSTEOCYTE",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [
+        "bone"
+      ],
+      "cell_type": [
+        "osteocyte"
+      ],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:DEVELOPMENTAL_TIME",
+      "canonical_label": "DEVELOPMENTAL_TIME",
+      "legacy_local_id": "DEVELOPMENTAL_TIME",
+      "room_codes": [
+        "06"
+      ],
+      "source_id": [
+        "SRC_CIRCADIAN_2025_REVIEW",
+        "SRC_CIRCADIAN_2026_REVIEW"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:CIRCADIAN_TIME",
+      "canonical_label": "CIRCADIAN_TIME",
+      "legacy_local_id": "CIRCADIAN_TIME",
+      "room_codes": [
+        "06"
+      ],
+      "source_id": [
+        "SRC_CIRCADIAN_2025_REVIEW",
+        "SRC_CIRCADIAN_2026_REVIEW"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:METABOLIC_TIME",
+      "canonical_label": "METABOLIC_TIME",
+      "legacy_local_id": "METABOLIC_TIME",
+      "room_codes": [
+        "06"
+      ],
+      "source_id": [
+        "SRC_CIRCADIAN_2025_REVIEW",
+        "SRC_CIRCADIAN_2026_REVIEW"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:IMMUNE_TIME",
+      "canonical_label": "IMMUNE_TIME",
+      "legacy_local_id": "IMMUNE_TIME",
+      "room_codes": [
+        "06"
+      ],
+      "source_id": [
+        "SRC_CIRCADIAN_2025_REVIEW",
+        "SRC_CIRCADIAN_2026_REVIEW"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:REPAIR_TIME",
+      "canonical_label": "REPAIR_TIME",
+      "legacy_local_id": "REPAIR_TIME",
+      "room_codes": [
+        "06"
+      ],
+      "source_id": [
+        "SRC_CIRCADIAN_2025_REVIEW",
+        "SRC_CIRCADIAN_2026_REVIEW"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:AGING_TIME",
+      "canonical_label": "AGING_TIME",
+      "legacy_local_id": "AGING_TIME",
+      "room_codes": [
+        "06"
+      ],
+      "source_id": [
+        "SRC_CIRCADIAN_2025_REVIEW",
+        "SRC_CIRCADIAN_2026_REVIEW"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:CLOCK_GENE_NETWORK",
+      "canonical_label": "CLOCK_GENE_NETWORK",
+      "legacy_local_id": "CLOCK_GENE_NETWORK",
+      "room_codes": [
+        "06"
+      ],
+      "source_id": [
+        "SRC_CIRCADIAN_2025_REVIEW",
+        "SRC_CIRCADIAN_2026_REVIEW"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:LIGHT_DARK_CYCLE",
+      "canonical_label": "LIGHT_DARK_CYCLE",
+      "legacy_local_id": "LIGHT_DARK_CYCLE",
+      "room_codes": [
+        "06"
+      ],
+      "source_id": [
+        "SRC_CIRCADIAN_2025_REVIEW",
+        "SRC_CIRCADIAN_2026_REVIEW"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:FEEDING_FASTING_STATE",
+      "canonical_label": "FEEDING_FASTING_STATE",
+      "legacy_local_id": "FEEDING_FASTING_STATE",
+      "room_codes": [
+        "06"
+      ],
+      "source_id": [
+        "SRC_CIRCADIAN_2025_REVIEW",
+        "SRC_CIRCADIAN_2026_REVIEW"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:IMMUNE_CHALLENGE_PHASE",
+      "canonical_label": "IMMUNE_CHALLENGE_PHASE",
+      "legacy_local_id": "IMMUNE_CHALLENGE_PHASE",
+      "room_codes": [
+        "06"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:TIME_SINCE_INJURY",
+      "canonical_label": "TIME_SINCE_INJURY",
+      "legacy_local_id": "TIME_SINCE_INJURY",
+      "room_codes": [
+        "06"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:CHRONOLOGICAL_AGE",
+      "canonical_label": "CHRONOLOGICAL_AGE",
+      "legacy_local_id": "CHRONOLOGICAL_AGE",
+      "room_codes": [
+        "06"
+      ],
+      "source_id": [
+        "SRC_CIRCADIAN_2025_REVIEW",
+        "SRC_CIRCADIAN_2026_REVIEW"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:BIOLOGICAL_AGE",
+      "canonical_label": "BIOLOGICAL_AGE",
+      "legacy_local_id": "BIOLOGICAL_AGE",
+      "room_codes": [
+        "06"
+      ],
+      "source_id": [
+        "SRC_CIRCADIAN_2025_REVIEW",
+        "SRC_CIRCADIAN_2026_REVIEW"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:TISSUE_CONTEXT",
+      "canonical_label": "TISSUE_CONTEXT",
+      "legacy_local_id": "TISSUE_CONTEXT",
+      "room_codes": [
+        "06"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:SAMPLE_COLLECTION_TIME",
+      "canonical_label": "SAMPLE_COLLECTION_TIME",
+      "legacy_local_id": "SAMPLE_COLLECTION_TIME",
+      "room_codes": [
+        "06"
+      ],
+      "source_id": [
+        "SRC_CIRCADIAN_2025_REVIEW",
+        "SRC_CIRCADIAN_2026_REVIEW"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:TIMEZONE",
+      "canonical_label": "TIMEZONE",
+      "legacy_local_id": "TIMEZONE",
+      "room_codes": [
+        "06"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:CELL_STATE",
+      "canonical_label": "CELL_STATE",
+      "legacy_local_id": "CELL_STATE",
+      "room_codes": [
+        "06"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_id": "N001:REL:01:001",
+      "source_room": "01",
+      "from": "HUMAN_NUCLEAR_GENOME",
+      "to": "GENE_ANNOTATION",
+      "from_node_id": "N001:NODE:HUMAN_NUCLEAR_GENOME",
+      "to_node_ids": [
+        "N001:NODE:GENE_ANNOTATION"
+      ],
+      "relation_type": "ANNOTATION_CONTEXT",
+      "normalized_relation_type": "ANNOTATION_CONTEXT",
+      "source_id": [
+        "SRC_NCBI_GRCH38_GRC",
+        "SRC_NCBI_GRCH38_P14"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:01:002",
+      "source_room": "01",
+      "from": "HUMAN_NUCLEAR_GENOME",
+      "to": "DNA_METHYLATION",
+      "from_node_id": "N001:NODE:HUMAN_NUCLEAR_GENOME",
+      "to_node_ids": [
+        "N001:NODE:DNA_METHYLATION"
+      ],
+      "relation_type": "EPIGENETIC_REGULATION",
+      "normalized_relation_type": "EPIGENETIC_REGULATION",
+      "source_id": [
+        "SRC_NCBI_GRCH38_GRC",
+        "SRC_NCBI_GRCH38_P14"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:01:003",
+      "source_room": "01",
+      "from": "HUMAN_NUCLEAR_GENOME",
+      "to": "HISTONE_MODIFICATION",
+      "from_node_id": "N001:NODE:HUMAN_NUCLEAR_GENOME",
+      "to_node_ids": [
+        "N001:NODE:HISTONE_MODIFICATION"
+      ],
+      "relation_type": "CHROMATIN_REGULATION",
+      "normalized_relation_type": "CHROMATIN_REGULATION",
+      "source_id": [
+        "SRC_NCBI_GRCH38_GRC",
+        "SRC_NCBI_GRCH38_P14"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:01:004",
+      "source_room": "01",
+      "from": "HUMAN_NUCLEAR_GENOME",
+      "to": "CHROMATIN_ACCESSIBILITY",
+      "from_node_id": "N001:NODE:HUMAN_NUCLEAR_GENOME",
+      "to_node_ids": [
+        "N001:NODE:CHROMATIN_ACCESSIBILITY"
+      ],
+      "relation_type": "REGULATORY_ACCESSIBILITY",
+      "normalized_relation_type": "REGULATORY_ACCESSIBILITY",
+      "source_id": [
+        "SRC_NCBI_GRCH38_GRC",
+        "SRC_NCBI_GRCH38_P14"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:01:005",
+      "source_room": "01",
+      "from": "MITOCHONDRIAL_GENOME",
+      "to": "MITOCHONDRIAL_REFERENCE_NC_012920_1",
+      "from_node_id": "N001:NODE:MITOCHONDRIAL_GENOME",
+      "to_node_ids": [
+        "N001:NODE:MITOCHONDRIAL_REFERENCE_NC_012920_1"
+      ],
+      "relation_type": "REFERENCE_SEQUENCE",
+      "normalized_relation_type": "REFERENCE_SEQUENCE",
+      "source_id": [
+        "SRC_NCBI_MT_REF",
+        "SRC_MDP_2020_REVIEW",
+        "SRC_MDP_2024_REVIEW"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:01:006",
+      "source_room": "01",
+      "from": "NONCODING_RNA",
+      "to": "GENE_ANNOTATION",
+      "from_node_id": "N001:NODE:NONCODING_RNA",
+      "to_node_ids": [
+        "N001:NODE:GENE_ANNOTATION"
+      ],
+      "relation_type": "TRANSCRIPTIONAL_REGULATION",
+      "normalized_relation_type": "TRANSCRIPTIONAL_REGULATION",
+      "source_id": [
+        "SRC_NCBI_GRCH38_GRC",
+        "SRC_NCBI_GRCH38_P14"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:01:007",
+      "source_room": "01",
+      "from": "CELL_TYPE_SPECIFIC_EPIGENOME",
+      "to": "CHROMATIN_ACCESSIBILITY",
+      "from_node_id": "N001:NODE:CELL_TYPE_SPECIFIC_EPIGENOME",
+      "to_node_ids": [
+        "N001:NODE:CHROMATIN_ACCESSIBILITY"
+      ],
+      "relation_type": "TISSUE_CONTEXT",
+      "normalized_relation_type": "TISSUE_CONTEXT",
+      "source_id": [
+        "SRC_NCBI_GRCH38_GRC",
+        "SRC_NCBI_GRCH38_P14"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:02:001",
+      "source_room": "02",
+      "from": "MT-RNR2",
+      "to": "HUMANIN",
+      "from_node_id": "N001:NODE:MT_RNR2",
+      "to_node_ids": [
+        "N001:NODE:HUMANIN"
+      ],
+      "relation_type": "OVERLAPPING_MDP_ORF_REPORTED",
+      "normalized_relation_type": "OVERLAPPING_MDP_ORF_REPORTED",
+      "source_id": [
+        "SRC_NCBI_MT_REF",
+        "SRC_MDP_2020_REVIEW",
+        "SRC_MDP_2024_REVIEW"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:02:002",
+      "source_room": "02",
+      "from": "MT-RNR2",
+      "to": "SHLP1-SHLP6",
+      "from_node_id": "N001:NODE:MT_RNR2",
+      "to_node_ids": [
+        "N001:NODE:SHLP1",
+        "N001:NODE:SHLP2",
+        "N001:NODE:SHLP3",
+        "N001:NODE:SHLP4",
+        "N001:NODE:SHLP5",
+        "N001:NODE:SHLP6"
+      ],
+      "relation_type": "OVERLAPPING_MDP_ORFS_REPORTED",
+      "normalized_relation_type": "OVERLAPPING_MDP_ORFS_REPORTED",
+      "source_id": [
+        "SRC_NCBI_MT_REF",
+        "SRC_MDP_2020_REVIEW",
+        "SRC_MDP_2024_REVIEW"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:02:003",
+      "source_room": "02",
+      "from": "MT-RNR1",
+      "to": "MOTS-c",
+      "from_node_id": "N001:NODE:MT_RNR1",
+      "to_node_ids": [
+        "N001:NODE:MOTS_C"
+      ],
+      "relation_type": "OVERLAPPING_MDP_ORF_REPORTED",
+      "normalized_relation_type": "OVERLAPPING_MDP_ORF_REPORTED",
+      "source_id": [
+        "SRC_NCBI_MT_REF",
+        "SRC_MDP_2020_REVIEW",
+        "SRC_MDP_2024_REVIEW"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:02:004",
+      "source_room": "02",
+      "from": "MITOCHONDRIAL_GENETIC_CODE",
+      "to": "PEPTIDE_SEQUENCE",
+      "from_node_id": "N001:NODE:MITOCHONDRIAL_GENETIC_CODE",
+      "to_node_ids": [
+        "N001:NODE:PEPTIDE_SEQUENCE"
+      ],
+      "relation_type": "TRANSLATION_INTERPRETATION",
+      "normalized_relation_type": "TRANSLATION_INTERPRETATION",
+      "source_id": [
+        "SRC_NCBI_MT_REF",
+        "SRC_MDP_2020_REVIEW",
+        "SRC_MDP_2024_REVIEW"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:02:005",
+      "source_room": "02",
+      "from": "PEPTIDE_ASSAY",
+      "to": "TISSUE_CONTEXT",
+      "from_node_id": "N001:NODE:PEPTIDE_ASSAY",
+      "to_node_ids": [
+        "N001:NODE:TISSUE_CONTEXT"
+      ],
+      "relation_type": "MEASUREMENT_CONTEXT",
+      "normalized_relation_type": "MEASUREMENT_CONTEXT",
+      "source_id": [],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:02:006",
+      "source_room": "02",
+      "from": "SPECIES_CONSERVATION",
+      "to": "HUMANIN",
+      "from_node_id": "N001:NODE:SPECIES_CONSERVATION",
+      "to_node_ids": [
+        "N001:NODE:HUMANIN"
+      ],
+      "relation_type": "COMPARATIVE_EVIDENCE",
+      "normalized_relation_type": "COMPARATIVE_EVIDENCE",
+      "source_id": [
+        "SRC_NCBI_MT_REF",
+        "SRC_MDP_2020_REVIEW",
+        "SRC_MDP_2024_REVIEW"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:03:001",
+      "source_room": "03",
+      "from": "GLUCOSE",
+      "to": "GLYCOLYSIS",
+      "from_node_id": "N001:NODE:GLUCOSE",
+      "to_node_ids": [
+        "N001:NODE:GLYCOLYSIS"
+      ],
+      "relation_type": "SUBSTRATE_FLOW",
+      "normalized_relation_type": "SUBSTRATE_FLOW",
+      "source_id": [],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_REVIEW",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:03:002",
+      "source_room": "03",
+      "from": "OXYGEN",
+      "to": "ELECTRON_TRANSPORT_CHAIN",
+      "from_node_id": "N001:NODE:OXYGEN",
+      "to_node_ids": [
+        "N001:NODE:ELECTRON_TRANSPORT_CHAIN"
+      ],
+      "relation_type": "TERMINAL_ELECTRON_ACCEPTOR_CONTEXT",
+      "normalized_relation_type": "TERMINAL_ELECTRON_ACCEPTOR_CONTEXT",
+      "source_id": [],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_REVIEW",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:03:003",
+      "source_room": "03",
+      "from": "NADH",
+      "to": "ELECTRON_TRANSPORT_CHAIN",
+      "from_node_id": "N001:NODE:NADH",
+      "to_node_ids": [
+        "N001:NODE:ELECTRON_TRANSPORT_CHAIN"
+      ],
+      "relation_type": "REDUCING_EQUIVALENT_TRANSFER",
+      "normalized_relation_type": "REDUCING_EQUIVALENT_TRANSFER",
+      "source_id": [],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_REVIEW",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:03:004",
+      "source_room": "03",
+      "from": "PROTON_GRADIENT",
+      "to": "OXIDATIVE_PHOSPHORYLATION",
+      "from_node_id": "N001:NODE:PROTON_GRADIENT",
+      "to_node_ids": [
+        "N001:NODE:OXIDATIVE_PHOSPHORYLATION"
+      ],
+      "relation_type": "CHEMIOSMOTIC_COUPLING",
+      "normalized_relation_type": "CHEMIOSMOTIC_COUPLING",
+      "source_id": [],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_REVIEW",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:03:005",
+      "source_room": "03",
+      "from": "ADP",
+      "to": "ATP",
+      "from_node_id": "N001:NODE:ADP",
+      "to_node_ids": [
+        "N001:NODE:ATP"
+      ],
+      "relation_type": "PHOSPHORYLATION",
+      "normalized_relation_type": "PHOSPHORYLATION",
+      "source_id": [],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_REVIEW",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:03:006",
+      "source_room": "03",
+      "from": "ATP",
+      "to": "NA_K_ATPASE",
+      "from_node_id": "N001:NODE:ATP",
+      "to_node_ids": [
+        "N001:NODE:NA_K_ATPASE"
+      ],
+      "relation_type": "ATP_DEPENDENT_ION_TRANSPORT",
+      "normalized_relation_type": "ATP_DEPENDENT_ION_TRANSPORT",
+      "source_id": [
+        "SRC_NA_K_ION_REVIEW"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_REVIEW",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:03:007",
+      "source_room": "03",
+      "from": "CA2_PLUS",
+      "to": "MITOCHONDRIA",
+      "from_node_id": "N001:NODE:CA2_PLUS",
+      "to_node_ids": [
+        "N001:NODE:MITOCHONDRIA"
+      ],
+      "relation_type": "ION_BUFFERING_AND_SIGNALING",
+      "normalized_relation_type": "ION_BUFFERING_AND_SIGNALING",
+      "source_id": [
+        "SRC_NA_K_ION_REVIEW",
+        "SRC_MAM_2025_REVIEW"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_REVIEW",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:03:008",
+      "source_room": "03",
+      "from": "PHOSPHATE",
+      "to": "ATP",
+      "from_node_id": "N001:NODE:PHOSPHATE",
+      "to_node_ids": [
+        "N001:NODE:ATP"
+      ],
+      "relation_type": "SUBSTRATE_FOR_ATP_SYNTHESIS",
+      "normalized_relation_type": "SUBSTRATE_FOR_ATP_SYNTHESIS",
+      "source_id": [],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_REVIEW",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:04:001",
+      "source_room": "04",
+      "from": "ENDOPLASMIC_RETICULUM",
+      "to": "MAM",
+      "from_node_id": "N001:NODE:ENDOPLASMIC_RETICULUM",
+      "to_node_ids": [
+        "N001:NODE:MAM"
+      ],
+      "relation_type": "ORGanelle_CONTACT_SITE",
+      "normalized_relation_type": "ORGANELLE_CONTACT_SITE",
+      "source_id": [
+        "SRC_MAM_2025_REVIEW"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_REVIEW",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:04:002",
+      "source_room": "04",
+      "from": "MAM",
+      "to": "MITOCHONDRIA",
+      "from_node_id": "N001:NODE:MAM",
+      "to_node_ids": [
+        "N001:NODE:MITOCHONDRIA"
+      ],
+      "relation_type": "CALCIUM_AND_LIPID_SIGNALING_CONTEXT",
+      "normalized_relation_type": "CALCIUM_AND_LIPID_SIGNALING_CONTEXT",
+      "source_id": [
+        "SRC_MAM_2025_REVIEW"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_REVIEW",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:04:003",
+      "source_room": "04",
+      "from": "ENDOSOME",
+      "to": "MULTIVESICULAR_BODY",
+      "from_node_id": "N001:NODE:ENDOSOME",
+      "to_node_ids": [
+        "N001:NODE:MULTIVESICULAR_BODY"
+      ],
+      "relation_type": "ENDOSOMAL_TRAFFICKING",
+      "normalized_relation_type": "ENDOSOMAL_TRAFFICKING",
+      "source_id": [
+        "SRC_MISEV2023"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_REVIEW",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:04:004",
+      "source_room": "04",
+      "from": "MULTIVESICULAR_BODY",
+      "to": "EXOSOME",
+      "from_node_id": "N001:NODE:MULTIVESICULAR_BODY",
+      "to_node_ids": [
+        "N001:NODE:EXOSOME"
+      ],
+      "relation_type": "BIOGENESIS_CANDIDATE_REQUIRES_EVIDENCE",
+      "normalized_relation_type": "BIOGENESIS_CANDIDATE_REQUIRES_EVIDENCE",
+      "source_id": [
+        "SRC_MISEV2023"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_REVIEW",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:04:005",
+      "source_room": "04",
+      "from": "GOLGI_COMPLEX",
+      "to": "VESICLE",
+      "from_node_id": "N001:NODE:GOLGI_COMPLEX",
+      "to_node_ids": [
+        "N001:NODE:VESICLE"
+      ],
+      "relation_type": "SECRETORY_TRAFFICKING",
+      "normalized_relation_type": "SECRETORY_TRAFFICKING",
+      "source_id": [],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_REVIEW",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:04:006",
+      "source_room": "04",
+      "from": "LYSOSOME",
+      "to": "AUTOPHAGY",
+      "from_node_id": "N001:NODE:LYSOSOME",
+      "to_node_ids": [
+        "N001:NODE:AUTOPHAGY"
+      ],
+      "relation_type": "DEGRADATION_AND_RECYCLING",
+      "normalized_relation_type": "DEGRADATION_AND_RECYCLING",
+      "source_id": [],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_REVIEW",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:04:007",
+      "source_room": "04",
+      "from": "MITOCHONDRIA",
+      "to": "MITOPHAGY",
+      "from_node_id": "N001:NODE:MITOCHONDRIA",
+      "to_node_ids": [
+        "N001:NODE:MITOPHAGY"
+      ],
+      "relation_type": "QUALITY_CONTROL",
+      "normalized_relation_type": "QUALITY_CONTROL",
+      "source_id": [
+        "SRC_MAM_2025_REVIEW"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_REVIEW",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:04:008",
+      "source_room": "04",
+      "from": "EXTRACELLULAR_VESICLE",
+      "to": "CARGO_CHARACTERIZATION",
+      "from_node_id": "N001:NODE:EXTRACELLULAR_VESICLE",
+      "to_node_ids": [
+        "N001:NODE:CARGO_CHARACTERIZATION"
+      ],
+      "relation_type": "REQUIRED_CHARACTERIZATION",
+      "normalized_relation_type": "REQUIRED_CHARACTERIZATION",
+      "source_id": [
+        "SRC_MISEV2023"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_REVIEW",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:05:001",
+      "source_room": "05",
+      "from": "GUT",
+      "to": "LIVER",
+      "from_node_id": "N001:NODE:GUT",
+      "to_node_ids": [
+        "N001:NODE:LIVER"
+      ],
+      "relation_type": "PORTAL_AND_METABOLIC_COMMUNICATION",
+      "normalized_relation_type": "PORTAL_AND_METABOLIC_COMMUNICATION",
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_REVIEW",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:05:002",
+      "source_room": "05",
+      "from": "KIDNEY",
+      "to": "FGF23",
+      "from_node_id": "N001:NODE:KIDNEY",
+      "to_node_ids": [
+        "N001:NODE:FGF23"
+      ],
+      "relation_type": "RENAL_RESPONSE_TO_ENDOCRINE_SIGNAL",
+      "normalized_relation_type": "RENAL_RESPONSE_TO_ENDOCRINE_SIGNAL",
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_REVIEW",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:05:003",
+      "source_room": "05",
+      "from": "FGF23",
+      "to": "KLOTHO",
+      "from_node_id": "N001:NODE:FGF23",
+      "to_node_ids": [
+        "N001:NODE:KLOTHO"
+      ],
+      "relation_type": "CO_RECEPTOR_DEPENDENT_SIGNALING",
+      "normalized_relation_type": "CO_RECEPTOR_DEPENDENT_SIGNALING",
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_REVIEW",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:05:004",
+      "source_room": "05",
+      "from": "FGF23",
+      "to": "PHOSPHATE_BALANCE",
+      "from_node_id": "N001:NODE:FGF23",
+      "to_node_ids": [
+        "N001:NODE:PHOSPHATE_BALANCE"
+      ],
+      "relation_type": "PHOSPHATURIC_REGULATION",
+      "normalized_relation_type": "PHOSPHATURIC_REGULATION",
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_REVIEW",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:05:005",
+      "source_room": "05",
+      "from": "FGF23",
+      "to": "VITAMIN_D",
+      "from_node_id": "N001:NODE:FGF23",
+      "to_node_ids": [
+        "N001:NODE:VITAMIN_D"
+      ],
+      "relation_type": "ACTIVE_VITAMIN_D_REGULATION",
+      "normalized_relation_type": "ACTIVE_VITAMIN_D_REGULATION",
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_REVIEW",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:05:006",
+      "source_room": "05",
+      "from": "VITAMIN_D",
+      "to": "GUT",
+      "from_node_id": "N001:NODE:VITAMIN_D",
+      "to_node_ids": [
+        "N001:NODE:GUT"
+      ],
+      "relation_type": "MINERAL_ABSORPTION_REGULATION",
+      "normalized_relation_type": "MINERAL_ABSORPTION_REGULATION",
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_REVIEW",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:05:007",
+      "source_room": "05",
+      "from": "HEART",
+      "to": "KIDNEY",
+      "from_node_id": "N001:NODE:HEART",
+      "to_node_ids": [
+        "N001:NODE:KIDNEY"
+      ],
+      "relation_type": "CARDIORENAL_INTERACTION",
+      "normalized_relation_type": "CARDIORENAL_INTERACTION",
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_REVIEW",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:05:008",
+      "source_room": "05",
+      "from": "HIPPOCAMPUS",
+      "to": "SEROTONIN",
+      "from_node_id": "N001:NODE:HIPPOCAMPUS",
+      "to_node_ids": [
+        "N001:NODE:SEROTONIN"
+      ],
+      "relation_type": "NEUROTRANSMISSION_CONTEXT",
+      "normalized_relation_type": "NEUROTRANSMISSION_CONTEXT",
+      "source_id": [],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_REVIEW",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:05:009",
+      "source_room": "05",
+      "from": "IFN_ALPHA",
+      "to": "RECEPTOR_SIGNAL_TRANSDUCTION",
+      "from_node_id": "N001:NODE:IFN_ALPHA",
+      "to_node_ids": [
+        "N001:NODE:RECEPTOR_SIGNAL_TRANSDUCTION"
+      ],
+      "relation_type": "CYTOKINE_RECEPTOR_SIGNALING",
+      "normalized_relation_type": "CYTOKINE_RECEPTOR_SIGNALING",
+      "source_id": [],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_REVIEW",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:05:010",
+      "source_room": "05",
+      "from": "HS_CRP",
+      "to": "CBC",
+      "from_node_id": "N001:NODE:HS_CRP",
+      "to_node_ids": [
+        "N001:NODE:CBC"
+      ],
+      "relation_type": "LABORATORY_CONTEXT_NOT_DIRECT_ORGAN_FUNCTION",
+      "normalized_relation_type": "LABORATORY_CONTEXT_NOT_DIRECT_ORGAN_FUNCTION",
+      "source_id": [],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_REVIEW",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:06:001",
+      "source_room": "06",
+      "from": "CIRCADIAN_TIME",
+      "to": "CLOCK_GENE_NETWORK",
+      "from_node_id": "N001:NODE:CIRCADIAN_TIME",
+      "to_node_ids": [
+        "N001:NODE:CLOCK_GENE_NETWORK"
+      ],
+      "relation_type": "TRANSCRIPTIONAL_AND_SIGNALING_RHYTHM",
+      "normalized_relation_type": "TRANSCRIPTIONAL_AND_SIGNALING_RHYTHM",
+      "source_id": [
+        "SRC_CIRCADIAN_2025_REVIEW",
+        "SRC_CIRCADIAN_2026_REVIEW"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_REVIEW",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:06:002",
+      "source_room": "06",
+      "from": "LIGHT_DARK_CYCLE",
+      "to": "CIRCADIAN_TIME",
+      "from_node_id": "N001:NODE:LIGHT_DARK_CYCLE",
+      "to_node_ids": [
+        "N001:NODE:CIRCADIAN_TIME"
+      ],
+      "relation_type": "ENTRAINMENT_CUE",
+      "normalized_relation_type": "ENTRAINMENT_CUE",
+      "source_id": [
+        "SRC_CIRCADIAN_2025_REVIEW",
+        "SRC_CIRCADIAN_2026_REVIEW"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_REVIEW",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:06:003",
+      "source_room": "06",
+      "from": "FEEDING_FASTING_STATE",
+      "to": "METABOLIC_TIME",
+      "from_node_id": "N001:NODE:FEEDING_FASTING_STATE",
+      "to_node_ids": [
+        "N001:NODE:METABOLIC_TIME"
+      ],
+      "relation_type": "METABOLIC_PHASE_CONTEXT",
+      "normalized_relation_type": "METABOLIC_PHASE_CONTEXT",
+      "source_id": [
+        "SRC_CIRCADIAN_2025_REVIEW",
+        "SRC_CIRCADIAN_2026_REVIEW"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_REVIEW",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:06:004",
+      "source_room": "06",
+      "from": "IMMUNE_CHALLENGE_PHASE",
+      "to": "IMMUNE_TIME",
+      "from_node_id": "N001:NODE:IMMUNE_CHALLENGE_PHASE",
+      "to_node_ids": [
+        "N001:NODE:IMMUNE_TIME"
+      ],
+      "relation_type": "RESPONSE_PHASE",
+      "normalized_relation_type": "RESPONSE_PHASE",
+      "source_id": [
+        "SRC_CIRCADIAN_2025_REVIEW",
+        "SRC_CIRCADIAN_2026_REVIEW"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_REVIEW",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:06:005",
+      "source_room": "06",
+      "from": "TIME_SINCE_INJURY",
+      "to": "REPAIR_TIME",
+      "from_node_id": "N001:NODE:TIME_SINCE_INJURY",
+      "to_node_ids": [
+        "N001:NODE:REPAIR_TIME"
+      ],
+      "relation_type": "REPAIR_PHASE_CONTEXT",
+      "normalized_relation_type": "REPAIR_PHASE_CONTEXT",
+      "source_id": [
+        "SRC_CIRCADIAN_2025_REVIEW",
+        "SRC_CIRCADIAN_2026_REVIEW"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_REVIEW",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:06:006",
+      "source_room": "06",
+      "from": "AGING_TIME",
+      "to": "CIRCADIAN_TIME",
+      "from_node_id": "N001:NODE:AGING_TIME",
+      "to_node_ids": [
+        "N001:NODE:CIRCADIAN_TIME"
+      ],
+      "relation_type": "AGE_ASSOCIATED_CLOCK_COMMUNICATION_CHANGE",
+      "normalized_relation_type": "AGE_ASSOCIATED_CLOCK_COMMUNICATION_CHANGE",
+      "source_id": [
+        "SRC_CIRCADIAN_2025_REVIEW",
+        "SRC_CIRCADIAN_2026_REVIEW"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_REVIEW",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:06:007",
+      "source_room": "06",
+      "from": "DEVELOPMENTAL_TIME",
+      "to": "CELL_STATE",
+      "from_node_id": "N001:NODE:DEVELOPMENTAL_TIME",
+      "to_node_ids": [
+        "N001:NODE:CELL_STATE"
+      ],
+      "relation_type": "DEVELOPMENTAL_CONTEXT",
+      "normalized_relation_type": "DEVELOPMENTAL_CONTEXT",
+      "source_id": [
+        "SRC_CIRCADIAN_2025_REVIEW",
+        "SRC_CIRCADIAN_2026_REVIEW"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_REVIEW",
+      "validation_notes": [],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:06:008",
+      "source_room": "06",
+      "from": "SAMPLE_COLLECTION_TIME",
+      "to": "CIRCADIAN_TIME",
+      "from_node_id": "N001:NODE:SAMPLE_COLLECTION_TIME",
+      "to_node_ids": [
+        "N001:NODE:CIRCADIAN_TIME"
+      ],
+      "relation_type": "TEMPORAL_METADATA",
+      "normalized_relation_type": "TEMPORAL_METADATA",
+      "source_id": [
+        "SRC_CIRCADIAN_2025_REVIEW",
+        "SRC_CIRCADIAN_2026_REVIEW"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_REVIEW",
+      "validation_notes": [],
+      "preserved_original": true
+    }
+  ],
+  "audit_summary": {
+    "rooms": 6,
+    "global_nodes": 113,
+    "relationships": 47,
+    "structurally_resolved_relationships": 47,
+    "unresolved_relationships": 0,
+    "source_assignments": {
+      "SRC_NCBI_GRCH38_GRC": 11,
+      "SRC_NCBI_GRCH38_P14": 11,
+      "SRC_NCBI_MT_REF": 15,
+      "SRC_MDP_2020_REVIEW": 15,
+      "SRC_MDP_2024_REVIEW": 15,
+      "SRC_MISEV2023": 8,
+      "SRC_MAM_2025_REVIEW": 6,
+      "SRC_FGF23_2023_REVIEW": 7,
+      "SRC_NA_K_ION_REVIEW": 5,
+      "SRC_CIRCADIAN_2025_REVIEW": 12,
+      "SRC_CIRCADIAN_2026_REVIEW": 12
+    },
+    "known_holds": [
+      "KIDNEY -> FGF23 directionality",
+      "MULTIVESICULAR_BODY -> EXOSOME biogenesis not demonstrated",
+      "MAM is a contact domain/site, not an organelle"
+    ],
+    "limitations": [
+      "Structural endpoint resolution does not prove biology or causality.",
+      "Node evidence grades remain U pending node-level primary-source audit.",
+      "No nucleotide alignment, wet-lab validation or clinical validation performed."
+    ]
+  }
+}
