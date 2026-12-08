@@ -1,0 +1,59 @@
+{
+  "room": "Cell Time & Aging Atlas",
+  "link_semantics": "TEMPORAL_ASSOCIATION_OR_RESEARCH_HYPOTHESIS; NOT AUTOMATIC_CAUSATION",
+  "links": [
+    {
+      "from": "CIRCADIAN_TIME",
+      "to": "CLOCK_GENE_NETWORK",
+      "type": "TRANSCRIPTIONAL_AND_SIGNALING_RHYTHM",
+      "evidence_status": "PENDING_REVIEW"
+    },
+    {
+      "from": "LIGHT_DARK_CYCLE",
+      "to": "CIRCADIAN_TIME",
+      "type": "ENTRAINMENT_CUE",
+      "evidence_status": "PENDING_REVIEW"
+    },
+    {
+      "from": "FEEDING_FASTING_STATE",
+      "to": "METABOLIC_TIME",
+      "type": "METABOLIC_PHASE_CONTEXT",
+      "evidence_status": "PENDING_REVIEW"
+    },
+    {
+      "from": "IMMUNE_CHALLENGE_PHASE",
+      "to": "IMMUNE_TIME",
+      "type": "RESPONSE_PHASE",
+      "evidence_status": "PENDING_REVIEW"
+    },
+    {
+      "from": "TIME_SINCE_INJURY",
+      "to": "REPAIR_TIME",
+      "type": "REPAIR_PHASE_CONTEXT",
+      "evidence_status": "PENDING_REVIEW"
+    },
+    {
+      "from": "AGING_TIME",
+      "to": "CIRCADIAN_TIME",
+      "type": "AGE_ASSOCIATED_CLOCK_COMMUNICATION_CHANGE",
+      "evidence_status": "PENDING_REVIEW"
+    },
+    {
+      "from": "DEVELOPMENTAL_TIME",
+      "to": "CELL_STATE",
+      "type": "DEVELOPMENTAL_CONTEXT",
+      "evidence_status": "PENDING_REVIEW"
+    },
+    {
+      "from": "SAMPLE_COLLECTION_TIME",
+      "to": "CIRCADIAN_TIME",
+      "type": "TEMPORAL_METADATA",
+      "evidence_status": "PENDING_REVIEW"
+    }
+  ],
+  "constraints": [
+    "Chronological age is not biological age.",
+    "Association is not causation.",
+    "Preserve tissue and species context."
+  ]
+}
