@@ -209,6 +209,28 @@
       ],
       "evidence_grade": "B",
       "appended": true
+    },
+    {
+      "from": "HUMANIN;MOTS-c;SHLP1-SHLP6",
+      "to": "RECEPTOR_SIGNAL_TRANSDUCTION",
+      "type": "PEPTIDE_SIGNALING_AND_RECEPTOR_MECHANISM_RESEARCH_CONTEXT",
+      "evidence_status": "PEPTIDE_SPECIFIC; RECEPTOR_IDENTITY_AND_DIRECT_BINDING_REQUIRE_SOURCE_LEVEL_VALIDATION",
+      "from_node_id": "N001:NODE:HUMANIN",
+      "to_node_ids": [
+        "N001:NODE:RECEPTOR_SIGNAL_TRANSDUCTION"
+      ],
+      "validation_status": "HOLD_FOR_UNSPECIFIED_RECEPTOR_OR_UNPROVEN_DIRECT_BINDING",
+      "validation_notes": [
+        "MDPs are reported to influence intracellular and systemic signaling, but do not assume a single shared cell-surface receptor for all eight peptides.",
+        "Map receptor, tissue, species, assay and downstream pathway per primary study."
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "U",
+      "source_id": [
+        "SRC_MDP_2020_REVIEW",
+        "SRC_MDP_2024_REVIEW",
+        "SRC_MDP_RIBOSEQ_2025"
+      ]
     }
   ],
   "global_constraints": [
