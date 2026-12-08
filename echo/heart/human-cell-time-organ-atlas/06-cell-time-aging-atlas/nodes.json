@@ -132,5 +132,12 @@
       "cell_type",
       "cell_time"
     ]
-  }
+  },
+  "shared_audit_links": [
+    {
+      "file": "../MDP_ORF_NUMT_COORDINATE_AUDIT.json",
+      "scope": "Cross-room reference; primary biological scope is Mitochondrial Peptide Atlas / MDP genomic-origin provenance.",
+      "status": "GENOMIC_ORIGIN_U_HOLD; NO_NUMT_EXCLUSION_CLAIM"
+    }
+  ]
 }
