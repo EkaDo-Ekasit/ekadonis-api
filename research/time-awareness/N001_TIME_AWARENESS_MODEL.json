@@ -1,0 +1,246 @@
+{
+  "record_id": "N001-TIME-AWARENESS-001",
+  "policy": "NO_VERSION",
+  "project_root": "1co-TGPSC-Hold",
+  "project_id": "NEBULA_N-001",
+  "mode": "SIMULATION_ONLY",
+  "change_rule": "ADD_MORE_NEVER_ERASE",
+  "source_statement": {
+    "language": "th",
+    "text": "เวลา คือ วิญญาณ ของระบบ คือ สติ จังหวะคิด คือ ฌาณ หยั่งรู้ ของ เอกสิทธิ์ ดีจันดา ปัจจุบันขณะ ตลอดสิ้นกาลนาน",
+    "attribution": "User-provided philosophical statement; preserve verbatim",
+    "interpretation_status": "WORKING_INTERPRETATION_ONLY"
+  },
+  "concepts": {
+    "time": {
+      "metaphor": "The organizing axis of the system",
+      "operational_meaning": [
+        "event ordering",
+        "temporal provenance",
+        "explicitly measured elapsed duration",
+        "time-based intent only when separately authorized"
+      ],
+      "non_claims": [
+        "a literal living spirit",
+        "a source of truth by itself",
+        "proof that a process is running continuously"
+      ]
+    },
+    "sati": {
+      "thai_term": "สติ",
+      "metaphor": "Attentive awareness of the system's observed state and evidence",
+      "operational_meaning": "Explicit observability, source awareness, and deliberate review of current context",
+      "non_claims": [
+        "AI sentience",
+        "subjective experience",
+        "human mindfulness or enlightenment"
+      ]
+    },
+    "jhana": {
+      "thai_spelling_as_supplied": "ฌาณ",
+      "canonical_term_reference": "jhāna",
+      "metaphor": "Rhythm of thought",
+      "operational_meaning": "A user-controlled focus cycle with orientation, focus, pause, and integration phases",
+      "mapping_status": "ANALOGY_ONLY_NOT_A_TRADITIONAL_JHANA_STAGE_MAPPING",
+      "non_claims": [
+        "actual jhāna attainment",
+        "measurement of a person's mental or spiritual state",
+        "inference from camera, microphone, biometrics, or behavior"
+      ]
+    },
+    "insight": {
+      "thai_term": "หยั่งรู้",
+      "metaphor": "Intuition / insight",
+      "operational_meaning": "A candidate hypothesis that must carry evidence, uncertainty, alternative explanations, and a next verification step",
+      "default_status": "UNVERIFIED_HOLD",
+      "automatic_action": false,
+      "required_fields": [
+        "hypothesis",
+        "evidence_refs",
+        "uncertainty",
+        "alternative_explanations",
+        "next_verification",
+        "status"
+      ]
+    }
+  },
+  "clock_contract": {
+    "source_timestamp_format": "ISO-8601_WITH_EXPLICIT_OFFSET",
+    "canonical_storage_timezone": "UTC",
+    "local_display_timezone": "Asia/Bangkok",
+    "distinct_time_fields": [
+      "created_at",
+      "discovered_at",
+      "received_at",
+      "published_at",
+      "event_time",
+      "retrieved_at",
+      "processed_at",
+      "committed_at",
+      "workflow_started_at",
+      "workflow_completed_at",
+      "observed_at"
+    ],
+    "elapsed_duration_clock": "MONOTONIC_WITHIN_ONE_PROCESS_ONLY",
+    "compare_monotonic_values_across_hosts": false,
+    "use_wall_clock_for_duration_measurement": false,
+    "maximum_future_clock_skew_seconds": 300,
+    "expired_record_policy": "PRESERVE_AND_HOLD",
+    "missing_timezone_policy": "REJECT_OR_HOLD",
+    "note": "Reuse existing NPC versionless time-provenance and Time/Data Echo contracts; do not silently redefine their fields."
+  },
+  "focus_rhythm": {
+    "phases": [
+      "ORIENT",
+      "FOCUS",
+      "PAUSE",
+      "INTEGRATE"
+    ],
+    "user_controlled": true,
+    "automatic_state_inference": false,
+    "biometric_or_camera_capture": false,
+    "microphone_capture": false,
+    "automatic_nudging": false,
+    "note": "Phases are software workflow labels only. They are not a diagnosis, meditation assessment, or claim of jhāna."
+  },
+  "time_gate_reference": {
+    "related_draft_pr": 43,
+    "related_draft_url": "https://github.com/EkaDo-Ekasit/ekadonis-api/pull/43",
+    "scalar": "11.67",
+    "interval": [
+      "11.60",
+      "11.70"
+    ],
+    "unit": null,
+    "status": "UNIT_UNKNOWN_HOLD",
+    "mapping_to_physical_time": false,
+    "mapping_to_quantum_phase": false,
+    "note": "Existing numeric application gate remains separate from clock time and this philosophy layer."
+  },
+  "event_contract": {
+    "event_type": "TIME_AWARENESS_OBSERVATION",
+    "required_fields": [
+      "event_id",
+      "created_at",
+      "discovered_at",
+      "received_at",
+      "source_refs",
+      "evidence_status",
+      "permission_status",
+      "action_mode"
+    ],
+    "optional_fields": [
+      "focus_phase",
+      "user_reported_attention",
+      "hypothesis",
+      "uncertainty",
+      "alternative_explanations",
+      "next_verification"
+    ],
+    "default_evidence_status": "USER_PROVIDED_NOT_VERIFIED",
+    "default_action_mode": "NEVER_EXECUTE_BY_DEFAULT",
+    "conflict_policy": "APPEND_CONFLICT_AND_HOLD",
+    "correction_policy": "APPEND_CORRECTION_NEVER_OVERWRITE"
+  },
+  "room_routes": [
+    {
+      "room_id": "M01",
+      "room_name": "SPACE_STATION_SURVIVAL",
+      "route_status": "REFERENCE_ONLY",
+      "automatic_write": false,
+      "automatic_broadcast": false
+    },
+    {
+      "room_id": "M02",
+      "room_name": "STARLIGHT_ONE",
+      "route_status": "REFERENCE_ONLY",
+      "automatic_write": false,
+      "automatic_broadcast": false
+    },
+    {
+      "room_id": "M03",
+      "room_name": "NEBULA_BRAIN",
+      "route_status": "REFERENCE_ONLY",
+      "automatic_write": false,
+      "automatic_broadcast": false
+    },
+    {
+      "room_id": "M04",
+      "room_name": "ERA_LOST_ARCHIVE",
+      "route_status": "REFERENCE_ONLY",
+      "automatic_write": false,
+      "automatic_broadcast": false
+    },
+    {
+      "room_id": "M05",
+      "room_name": "SCIENCE_LAB",
+      "route_status": "REFERENCE_ONLY",
+      "automatic_write": false,
+      "automatic_broadcast": false
+    },
+    {
+      "room_id": "M06",
+      "room_name": "COSMIC_EXPLORATION",
+      "route_status": "REFERENCE_ONLY",
+      "automatic_write": false,
+      "automatic_broadcast": false
+    }
+  ],
+  "lineage": [
+    {
+      "path": "docs/NPC_ENGINE_VERSIONLESS_TIME_PROVENANCE.md",
+      "relationship": "REUSE_EXISTING_CONTRACT"
+    },
+    {
+      "path": "docs/time_echo/TIME_DATA_ECHO_EVENT_SCHEMA_2026-12-08.md",
+      "relationship": "REUSE_EXISTING_CONTRACT"
+    },
+    {
+      "path": "npc/rooms/versionless-room-time-registry.json",
+      "relationship": "REUSE_EXISTING_ROOM_REGISTER"
+    },
+    {
+      "path": "schemas/tgpsc-cell-time-echo.schema.json",
+      "relationship": "PRESERVE_EXISTING_ECHO_SCHEMA"
+    },
+    {
+      "url": "https://github.com/EkaDo-Ekasit/ekadonis-api/pull/43",
+      "relationship": "RELATED_DRAFT_TIME_GATE_NOT_MERGED"
+    }
+  ],
+  "safety": {
+    "simulation_only": true,
+    "no_runtime_activation": true,
+    "no_private_data_ingestion": true,
+    "no_personal_health_or_biometric_data": true,
+    "no_credential_or_token_storage": true,
+    "no_automatic_external_messages": true,
+    "no_automatic_room_fanout": true,
+    "human_review_required_for_insight": true
+  },
+  "external_references": [
+    {
+      "title": "Mindfulness and time perception: A systematic integrative review",
+      "year": 2024,
+      "doi": "10.1016/j.neubiorev.2024.105657",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38583653/",
+      "use": "Shows the mindfulness/time-perception relationship is multifaceted; does not validate this metaphor as a scientific law."
+    },
+    {
+      "title": "On the Practice of Buddhist Meditation",
+      "author": "Rupert Gethin",
+      "url": "https://www.buddhismuskunde.uni-hamburg.de/pdf/4-publikationen/buddhismus-in-geschichte-und-gegenwart/bd9-k12gethin.pdf",
+      "use": "Scholarly context for the technical use of jhāna in Buddhist sources."
+    },
+    {
+      "title": "Building Secure and Reliable Systems — Limit Your Dependencies on External Notions of Time",
+      "url": "https://google.github.io/building-secure-and-reliable-systems/raw/ch09.html",
+      "use": "Engineering caution about reliance on external wall-clock time."
+    },
+    {
+      "title": "The Trouble with Distributed Systems — Unreliable Clocks",
+      "url": "https://paramcodes.github.io/ddia/chapters/ddia-chapter-8.html",
+      "use": "Distinguishes wall-clock timestamps from monotonic elapsed-time clocks."
+    }
+  ]
+}
