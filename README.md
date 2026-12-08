@@ -146,3 +146,8 @@ See the governance charter for the complete action matrix and current observed s
 
 ## NEBULA Time Gate System
 - [N001 Time Gate System](research/time/README.md) — deterministic offline scalar interval gate; default t=11.67, inclusive [11.60,11.70], exact Decimal comparisons, boundary and invalid-input tests. Unit remains unknown; no physical clock, scheduler, or quantum phase is claimed.
+
+
+## N001 Time Gate synthetic test matrix
+- [Synthetic test matrix](research/time/N001_TIME_GATE_TEST_MATRIX.json) — 42 explicit cases plus a deterministic 121-point Decimal sweep around the canonical [11.60, 11.70] interval.
+- [Expanded regression tests](tests/test_time_gate.py) — boundary, precision, input/configuration HOLD, repeatability and order-independence checks. Unit remains UNKNOWN; synthetic fixtures only.
