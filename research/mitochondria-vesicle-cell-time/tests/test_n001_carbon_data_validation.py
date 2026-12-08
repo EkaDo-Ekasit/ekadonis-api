@@ -10,6 +10,9 @@ class CarbonTests(unittest.TestCase):
   rows=[{"timestamp":"2026-12-08T10:00:00Z","system_id":"x","carbon_inventory_mol_atoms":1,"carbon_basis":"mol_C_atoms"},{"timestamp":"2026-12-08T10:01:00Z","system_id":"x","carbon_inventory_mol_atoms":2,"carbon_basis":"mol_C_atoms"}]
   out=[]; d=m.check_inventory(rows,out,{})
   self.assertEqual(len(d),1); self.assertIn("NOT_GROSS",d[0]["interpretation"])
+ def test_calibration_fit_and_traceability(self):
+  out=[]; ids=m.check_carbon_calibrations([{"calibration_id":"cal1","instrument_id":"ea-irms","method":"EA-IRMS","standard_id":"IAEA-603","calibrated_at":"2026-12-08T10:00:00Z","points":[{"reference":0,"observed":1},{"reference":1,"observed":3},{"reference":2,"observed":5}]}],out,{})
+  self.assertIn("cal1",ids); self.assertEqual(out,[])
  def test_13c_requires_baseline(self):
   out=[]; m.check_isotopes([{"sample_id":"s","timestamp":"2026-12-08T10:00:00Z","method":"IRMS","instrument_id":"i","reference_material":"std","tracer_species":"13CO2","atom_fraction_13C":0.02}],out)
   self.assertIn("C13_BASELINE_MISSING",[x["code"] for x in out])
