@@ -61,3 +61,9 @@ The audited coordinate anchor is the assembly-specific RefSeq sequence accession
 6. Keep all mouse and human streams isolated; no liftover or cross-species joins.
 
 Artifact sequence hashes and interval-to-reference checks verify coordinate consistency, not biological function or causality. No wet-lab action, biological activation, autonomous runtime, or deployment is implied.
+
+
+## RUN035 retry #2 final readback — 2026-12-08T18:27:57+07:00
+- GitHub Actions [RUN035 #2 / 48048398751](https://github.com/EkaDo-Ekasit/ekadonis-api/actions/runs/48048398751) concluded FAILURE for the same explicit HOLD condition; artifact [16161009148](https://github.com/EkaDo-Ekasit/ekadonis-api/actions/runs/48048398751/artifacts/16161009148) uploaded successfully (ZIP digest `sha256:5a7fd974ba7c0d2d8f924a9c7117125726271f923ddbf6bfb4eb0ad6bb89e7ab`).
+- Artifact JSON reproduces the same counts as #1: 35,421 H5AD features; 19,236 exact unambiguous feature-to-gene matches and exact GRCh38.p12 reference-slice PASS; 16,185 unmatched/ambiguous features remain HOLD; 594 reference sequence accessions. The retry does not clear any HOLD.
+- Therefore RUN035 is reproducibly partial, not a clean full PASS. The nonzero workflow exit is an intentional guard against silently promoting unresolved feature IDs.
