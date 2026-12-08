@@ -1,0 +1,365 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "N001 CHO Coupled Flux Input",
+  "type": "object",
+  "required": [
+    "o2_flux",
+    "co2_flux",
+    "oxygen_isotopes",
+    "calibrations",
+    "mass_balance",
+    "hydrogen",
+    "argon",
+    "carbon",
+    "cho"
+  ],
+  "properties": {
+    "cho": {
+      "type": "object",
+      "required": [
+        "organism_context",
+        "compartments",
+        "flux_timeseries",
+        "inventory_timeseries",
+        "transfers",
+        "compartment_balances",
+        "pathway_benchmarks",
+        "proton_flux"
+      ],
+      "properties": {
+        "organism_context": {
+          "type": "object",
+          "required": [
+            "organism",
+            "system_type",
+            "photosynthesis_capable",
+            "pathway_scope"
+          ],
+          "properties": {
+            "organism": {
+              "type": "string"
+            },
+            "system_type": {
+              "enum": [
+                "plant",
+                "alga",
+                "cyanobacterium",
+                "microbe",
+                "human_cell",
+                "animal_cell",
+                "ecosystem",
+                "industrial_system",
+                "other"
+              ]
+            },
+            "photosynthesis_capable": {
+              "type": "boolean"
+            },
+            "pathway_scope": {
+              "type": "string"
+            }
+          }
+        },
+        "compartments": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "compartment_id",
+              "compartment_type"
+            ],
+            "properties": {
+              "compartment_id": {
+                "type": "string"
+              },
+              "compartment_type": {
+                "type": "string"
+              },
+              "definition": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "flux_timeseries": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "timestamp",
+              "sample_id",
+              "window_id",
+              "compartment_id",
+              "flux_type",
+              "species",
+              "value",
+              "unit",
+              "method",
+              "interval_seconds",
+              "gross_or_net"
+            ],
+            "properties": {
+              "timestamp": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "sample_id": {
+                "type": "string"
+              },
+              "window_id": {
+                "type": "string"
+              },
+              "compartment_id": {
+                "type": "string"
+              },
+              "flux_type": {
+                "type": "string"
+              },
+              "species": {
+                "type": "string"
+              },
+              "value": {
+                "type": "number",
+                "minimum": 0
+              },
+              "unit": {
+                "type": "string"
+              },
+              "method": {
+                "type": "string"
+              },
+              "interval_seconds": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "gross_or_net": {
+                "enum": [
+                  "gross",
+                  "net"
+                ]
+              },
+              "uncertainty": {
+                "type": "number",
+                "minimum": 0
+              }
+            }
+          }
+        },
+        "inventory_timeseries": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "timestamp",
+              "sample_id",
+              "compartment_id",
+              "C_mol_atoms",
+              "H_mol_atoms",
+              "O_mol_atoms"
+            ],
+            "properties": {
+              "timestamp": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "sample_id": {
+                "type": "string"
+              },
+              "compartment_id": {
+                "type": "string"
+              },
+              "C_mol_atoms": {
+                "type": "number",
+                "minimum": 0
+              },
+              "H_mol_atoms": {
+                "type": "number",
+                "minimum": 0
+              },
+              "O_mol_atoms": {
+                "type": "number",
+                "minimum": 0
+              }
+            }
+          }
+        },
+        "transfers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "timestamp",
+              "sample_id",
+              "window_id",
+              "from_compartment",
+              "to_compartment",
+              "transferred_mol_atoms"
+            ],
+            "properties": {
+              "timestamp": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "sample_id": {
+                "type": "string"
+              },
+              "window_id": {
+                "type": "string"
+              },
+              "from_compartment": {
+                "type": "string"
+              },
+              "to_compartment": {
+                "type": "string"
+              },
+              "transferred_mol_atoms": {
+                "type": "object",
+                "required": [
+                  "C",
+                  "H",
+                  "O"
+                ],
+                "properties": {
+                  "C": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "H": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "O": {
+                    "type": "number",
+                    "minimum": 0
+                  }
+                }
+              }
+            }
+          }
+        },
+        "compartment_balances": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "compartment_id",
+              "element",
+              "system_boundary_defined",
+              "all_streams_accounted",
+              "input_mol_atoms",
+              "output_mol_atoms",
+              "accumulation_mol_atoms",
+              "tolerance_mol_atoms"
+            ],
+            "properties": {
+              "compartment_id": {
+                "type": "string"
+              },
+              "element": {
+                "enum": [
+                  "C",
+                  "H",
+                  "O"
+                ]
+              },
+              "system_boundary_defined": {
+                "type": "boolean"
+              },
+              "all_streams_accounted": {
+                "type": "boolean"
+              },
+              "input_mol_atoms": {
+                "type": "number",
+                "minimum": 0
+              },
+              "output_mol_atoms": {
+                "type": "number",
+                "minimum": 0
+              },
+              "accumulation_mol_atoms": {
+                "type": "number"
+              },
+              "tolerance_mol_atoms": {
+                "type": "number",
+                "minimum": 0
+              }
+            }
+          }
+        },
+        "pathway_benchmarks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "pathway",
+              "co2_fixed_mol",
+              "atp_consumed_mol",
+              "nadph_consumed_mol"
+            ],
+            "properties": {
+              "pathway": {
+                "type": "string"
+              },
+              "co2_fixed_mol": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "atp_consumed_mol": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "nadph_consumed_mol": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              }
+            }
+          }
+        },
+        "proton_flux": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "hplus_mol_s",
+              "from_compartment",
+              "to_compartment",
+              "method"
+            ],
+            "properties": {
+              "hplus_mol_s": {
+                "type": "number",
+                "minimum": 0
+              },
+              "from_compartment": {
+                "type": "string"
+              },
+              "to_compartment": {
+                "type": "string"
+              },
+              "method": {
+                "type": "string"
+              },
+              "converted_to_h2": {
+                "type": "boolean"
+              }
+            }
+          }
+        },
+        "policy": {
+          "type": "object",
+          "properties": {
+            "max_gap_seconds": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "calvin_relative_tolerance": {
+              "type": "number",
+              "minimum": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": true
+}
