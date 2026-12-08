@@ -1,0 +1,121 @@
+{
+  "room": "Organ–Signal Network",
+  "atlas_id": "N001-HUMAN-CELL-TIME-ORGAN-ATLAS",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "nodes": [
+    {
+      "id": "GUT",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "LIVER",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "KIDNEY",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "HEART",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "HIPPOCAMPUS",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "RECEPTOR_SIGNAL_TRANSDUCTION",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "SEROTONIN",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "GROWTH_HORMONE",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "FT3",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "IGF1",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "KLOTHO",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "FGF23",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "VITAMIN_D",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "IFN_ALPHA",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "HS_CRP",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "PRP",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "PHOSPHATE_BALANCE",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "CALCIUM_BALANCE",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "CBC",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "GLUCOSE_LEVELS",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "CARDIAC_FUNCTION",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "RENAL_FUNCTION",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "HEPATIC_FUNCTION",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "INTESTINAL_FUNCTION",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "NEURAL_FUNCTION",
+      "status": "PENDING_SOURCE_AUDIT"
+    }
+  ],
+  "scope": "Cross-organ endocrine, neural, immune and metabolic signaling linking gut, liver, kidney, heart and hippocampus; include receptor, hormone, cytokine and laboratory context.",
+  "required_metadata": [
+    "species",
+    "reference_assembly_or_accession",
+    "tissue",
+    "cell_type",
+    "assay",
+    "sample_time",
+    "source_id",
+    "evidence_grade"
+  ],
+  "unknown_policy": "UNKNOWN_SOURCE=HOLD"
+}
