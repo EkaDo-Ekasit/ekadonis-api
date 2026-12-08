@@ -3,8 +3,8 @@
   "project": "NEBULA N-001",
   "root": "1co-TGPSC-Hold",
   "branch": "n001-bridge-live",
-  "event_id": "ECHO-HUMAN-HESTA-SPECIES-FIREWALL-METADATA",
-  "event_time": "2026-12-08T18:10:50+07:00",
+  "event_id": "ECHO-MULTIPLATFORM-SPECIES-FIREWALL-RUN035",
+  "event_time": "2026-12-08T18:17:00+07:00",
   "timezone": "Asia/Bangkok",
   "mode": [
     "RESEARCH_ONLY",
@@ -119,7 +119,7 @@
     "biological_action": false,
     "runtime_activation": false,
     "cross_room_propagation": false,
-    "current_event_timestamp": "2026-12-08T18:10:50+07:00",
+    "current_event_timestamp": "2026-12-08T18:17:00+07:00",
     "timestamp_semantics": "Current operation timestamp only; source file timestamps are not overwritten or inferred."
   },
   "external_references": [
@@ -149,7 +149,7 @@
       "use": "Processed file metadata, traceable feature identifiers, and genome assembly declaration."
     }
   ],
-  "status": "MOUSE_GENE_AND_PEAK_NUCLEOTIDE_AUDIT_PASS; HUMAN_HESTA_ASSEMBLY_METADATA_VERIFIED_FEATURE_COORDINATES_PENDING; FANTOM5_ENHANCER_AUDIT_IN_PROGRESS",
+  "status": "MOUSE_GENE_AND_PEAK_BASE_AUDIT_PASS; MOUSE_FANTOM5_ENHANCER_AUDIT_IN_PROGRESS; HUMAN_HESTA_GENE_AUDIT_IN_PROGRESS; NO_CROSS_SPECIES_JOIN",
   "dataset_assembly_links": [
     {
       "link_id": "DATASET_ASSEMBLY_GSE126400",
@@ -403,16 +403,11 @@
       "workflow_run_id": 48047050790,
       "workflow_run_url": "https://github.com/EkaDo-Ekasit/ekadonis-api/actions/runs/48047050790",
       "status": "IN_PROGRESS_REFERENCE_PACKAGE_DOWNLOAD",
-      "head_commit": "ee28794a88c1d13fb08391d022aa0f4924ddcdee",
-      "additional_sources": [
-        "FANTOM5 mm9 enhancer GRanges",
-        "FOCS FANTOM5 mouse mm9 enhancer-promoter candidate links"
+      "added_sources": [
+        "FANTOM5 mouse mm9 enhancer GRangesList",
+        "FOCS mouse mm9 enhancer-promoter interaction table"
       ],
-      "intended_outputs": [
-        "ENHANCER_NUCLEOTIDE_AUDIT_RUN034.tsv",
-        "PEAK_ENHANCER_OVERLAPS_RUN034.tsv",
-        "FOCS_ENHANCER_PROMOTER_CANDIDATE_LINKS_RUN034.tsv"
-      ]
+      "coordinate_policy": "GRANGES_NATIVE_1_BASED_CLOSED; FOCS_RAW_COORDINATES_RETAINED_NOT_SLICED"
     }
   },
   "dataset_link_matrix": "research/chromosome-crosslink/SPECIES_FIREWALL_DATASET_LINKS_RUN034.tsv",
@@ -476,8 +471,25 @@
       "assembly_accession": "GCF_000001405.38",
       "series_metadata": "VERIFIED",
       "sample_assembly_metadata": "VERIFIED",
-      "feature_level_nucleotide_coordinates": "PENDING_RAW_OR_PROCESSED_FEATURE_FILE"
+      "feature_level_nucleotide_coordinates": "PENDING_RAW_OR_PROCESSED_FEATURE_FILE",
+      "feature_level_gene_audit": {
+        "workflow": ".github/workflows/n001-hesta-human-nucleotide-audit-run035.yml",
+        "code": "research/chromosome-crosslink/hesta-human-run035/hesta_gene_nucleotide_audit_run035.py",
+        "dataset": "GSE326326",
+        "sample": "GSM9629291",
+        "sample_context": "CS12-13 Embryo1 Section2",
+        "processed_input": "HESTA.h5ad",
+        "reference_assembly": "GRCh38.p12",
+        "reference_accession": "GCF_000001405.38",
+        "exact_id_match_only": true,
+        "ambiguous_or_unmatched": "HOLD",
+        "status": "RUN035_IN_PROGRESS_NO_PASS_COUNTS_YET",
+        "workflow_run_ids": [
+          48048390929,
+          48048398751
+        ]
+      }
     },
-    "policy": "NO_CROSS_SPECIES_COORDINATE_JOIN_OR_LIFTOVER_IN_THIS_WORKFLOW"
+    "policy": "NO_CROSS_SPECIES_COORDINATE_JOIN_OR_LIFTOVER"
   }
 }
