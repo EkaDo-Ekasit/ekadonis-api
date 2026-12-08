@@ -108,3 +108,5 @@ Seven test families are registered for Nonthaburi, Bangkok and Nakhon Pathom. Pr
 - Synthetic tests: `tests/test_transport_system.py`
 
 End-to-end logistics chain from vehicle/cargo intake through route, permits, lift/load, securement, delivery, placement and handover. Engineering, legal and site approvals are external evidence gates; the validator does not issue them.
+
+- [Empty real-asset intake register](../transport/N001_TRANSPORT_ASSET_REGISTER.json) — actual vehicle, cargo, container, house-module, route and site evidence only; arrays intentionally empty.
