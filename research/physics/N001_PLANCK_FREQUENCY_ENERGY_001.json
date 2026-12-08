@@ -191,5 +191,43 @@
       "treat as measured period"
     ],
     "note": "The user explicitly supplied t=11.67. No unit or physical interpretation was specified. Keep this distinct from the earlier unclassified numeric series and from reciprocal period T=1/f."
+  },
+  "external_research_addendum": {
+    "research_id": "N001-PLANCK-TIME-EVOLUTION-RESEARCH-ADDENDUM-20261209",
+    "status": "REFERENCE_REVIEWED",
+    "findings": [
+      {
+        "source": "NIST_CODATA_2022",
+        "url": "https://physics.nist.gov/cuu/pdf/all.pdf#page=7",
+        "finding": "Photon energy E=hν; unitary time evolution exp(-iEt/ħ)|ψ>; Et/ħ is a phase; t is expressed in seconds.",
+        "scope": "General quantum time-evolution relation; does not identify the user's t=11.67."
+      },
+      {
+        "source": "NIST_CODATA_2022_WALLET",
+        "url": "https://physics.nist.gov/cuu/pdf/wallet_2022.pdf",
+        "finding": "h=6.62607015e-34 J Hz^-1; ħ=1.054571817...e-34 J s; elementary charge=1.602176634e-19 C.",
+        "scope": "Reference constants and units."
+      },
+      {
+        "source": "BIPM_SI_DEFINING_CONSTANTS",
+        "url": "https://www.bipm.org/en/measurement-units/si-defining-constants",
+        "finding": "The SI defining value of h is exact.",
+        "scope": "Metrology reference."
+      }
+    ],
+    "interpretation_boundary": "These sources support the general formula and units only. They do not assign seconds, milliseconds, period, elapsed time, phase, or any other meaning to the user's raw t=11.67.",
+    "parameter_disposition": {
+      "symbol": "t",
+      "raw_value": "11.67",
+      "unit": null,
+      "semantic_role": "UNCONFIRMED_TIME_PARAMETER",
+      "status": "UNKNOWN_SOURCE_HOLD",
+      "derived_calculation": false
+    },
+    "next_required_inputs": [
+      "unit",
+      "physical meaning (elapsed time, period, timestamp, or model parameter)",
+      "model/state and reference origin if phase is intended"
+    ]
   }
 }
