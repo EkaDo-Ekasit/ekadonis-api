@@ -387,7 +387,16 @@
       "validator": "f970c9c3f0c2c57f52818fdbd13966ea67960f58"
     },
     "corrected_test_scope": "Three-value application gate matrix 11.61=true, 11.67=true, 11.71=false; unit remains null.",
-    "latest_ci": "PENDING_OR_UNCONFIRMED",
+    "latest_ci": {
+      "status": "SUCCESS",
+      "run_id": 48138256548,
+      "run_number": 60,
+      "head_commit": "f5fe58f965087d34f036637c05d9b33d523f0824",
+      "steps": {
+        "Run focused regression tests": "success",
+        "Validate reference dataset": "success"
+      }
+    },
     "runtime_code_changed": false
   },
   "coordinate_crosscheck_11_61": {
