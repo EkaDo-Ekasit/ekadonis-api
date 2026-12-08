@@ -134,3 +134,23 @@ References:
 - https://elifesciences.org/reviewed-preprints/107748v2/reviews
 
 Interpretation update: retain the Board Update's five-gene list as USER_REPORTED/CANDIDATE until exact per-gene evidence is checked. The currently reviewed publication supports MECOM, NOTCH2 and LTBP1 more directly than SEMA3C and PLXNA2; do not imply all five have equivalent direct-target support.
+
+
+## 8. Public H5AD/CSV source discovery and intake-room creation — 2026-12-08
+
+- Created the G01 cardiac data intake room under `echo/heart/data/`, with separate HESTA (human) and MELA (mouse) subrooms, a machine-readable accession register, literature synthesis, and an offline manifest validator.
+- HESTA spatial Stereo-seq series: GSE326326 (77 sections, 13 embryos, CS12–23); processed sample files include HESTA.h5ad, GEF and H&E TIFF. GEO reports an aggregate 2.2 TB RAW TAR. Do not download the aggregate archive wholesale.
+- HESTA companion snRNA-seq: GSE325829; raw spatial Stereo-seq HRA017263 and raw snRNA-seq HRA017541 are separate GSA-Human deposits.
+- Sample metadata confirmed: GSM9629291 = CS12–13, Embryo1 Section2, male, H5AD 199.0 MB; GSM9629316 = CS14–15, Embryo3 Section1, male, H5AD 785.3 MB. GSM9629329 appears in the GSE326326 roster as CS17, Embryo1 Section9; sample-level sex, exact file name and file size remain pending direct sample-page verification.
+- Public HESTA analysis code located: https://github.com/Yuejiao2025/HESTA. It documents use of cell2location and spatial bin aggregation; use it as a reproducibility reference, not as proof that this repository ran those methods.
+- MELA register separates GSE126398 embryo Isl1 ChIP-seq, GSE126400 Day-5 CPC Isl1 ChIP-seq, GSE81815 CPC ATAC context, GSE110436 embryo ATAC context, GSE108879 SHF single-cell lineage, GSE59033 early FHF/SHF lineage and GSE267719 Wnt2-CreERT2 cardiopulmonary lineage.
+- GATA6 supplements: eLife Supplementary file 1 (accessions), file 2 (cluster markers), file 3 (GATA6 regulon genes associated with mouse E11.5 OFT/pharyngeal-arch occupancy). The supplement is cross-species support; it is not direct human OFT ChIP-seq.
+- GitHub Actions workflow `.github/workflows/g01-data-manifest-audit.yml` is staged for manual invocation and validates manifest structure only. It does not download data or execute biological analysis. It was not dispatched in this operation.
+- No H5AD, CSV, GEF, FASTQ or XLSX payload bytes were downloaded; no exact-byte SHA-256 values were computed; no biological analysis was run. The repository contains source manifests and methods only.
+
+Primary references:
+- https://doi.org/10.1038/s41586-026-10545-0
+- https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE326326
+- https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE325829
+- https://github.com/Yuejiao2025/HESTA
+- https://elifesciences.org/articles/107748/figures
