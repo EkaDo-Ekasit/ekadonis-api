@@ -40,7 +40,7 @@
   "analytical_domains": {
     "flux": "CO2 exchange and carbon fluxes with gross/net semantics, units, calibration and time basis",
     "inventory": "Carbon pools and measured inventory over time; net pool change is not gross fixation",
-    "isotope": "13CO2, 13C-bicarbonate and 13C-substrate tracing with baseline, standards, blank, mass-bias and matrix corrections",
+    "isotope": "13CO2, 13C-bicarbonate and 13C-substrate tracing with baseline, standards, blank, mass-bias and matrix corrections; δ13C scale (VPDB or VPDB-LSVEC) must be explicit and not mixed within a calibration batch.",
     "composition": "Material-specific carbon mass fraction, moisture/ash basis, structure and impurity methods",
     "mass_balance": "All carbon-bearing inputs, outputs, accumulation and uncertainty tolerance inside an explicit boundary",
     "mrv": "Baseline, additionality, gross removal, lifecycle emissions, leakage, storage pathway, permanence, monitoring, reversal and independent verification"
@@ -152,6 +152,22 @@
       "source_type": "government_emissions_reference",
       "url": "https://www.epa.gov/sites/default/files/2020-10/documents/c06s01.pdf",
       "scope": "Carbon black industrial product and emissions context"
+    },
+    {
+      "source_id": "SRC_CARBON_IAEA_603_REFERENCE",
+      "title": "IAEA-603 Stable Isotope Reference Material for δ13C and δ18O",
+      "year": 2016,
+      "source_type": "certified_reference_material",
+      "url": "https://analytical-reference-materials.iaea.org/iaea-603",
+      "scope": "Certified δ13C value, uncertainty and VPDB traceability"
+    },
+    {
+      "source_id": "SRC_CARBON_CIAAW_REFERENCE",
+      "title": "CIAAW Carbon Isotope Reference Materials",
+      "year": null,
+      "source_type": "international_isotope_reference",
+      "url": "https://ciaaw.org/carbon-references.htm",
+      "scope": "δ13C reference material context and VPDB scale cautions"
     }
   ]
 }
