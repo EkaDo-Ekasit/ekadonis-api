@@ -392,6 +392,131 @@
       "source_id": [
         "SRC_CALVIN_BENSON_CYCLE_2019"
       ]
+    },
+    {
+      "from": "H2_18O_TRACER",
+      "to": "O2_CO2_ISOTOPE_MEASUREMENT_SYSTEM",
+      "type": "THREE_STREAM_MEASUREMENT_CROSS_LINK",
+      "evidence_status": "LITERATURE_METHOD_SUPPORTED; NO_LOCAL_MEASUREMENT",
+      "from_node_id": "N001:NODE:H2_18O_TRACER",
+      "to_node_ids": [
+        "N001:NODE:THREE_STREAM_QC"
+      ],
+      "validation_status": "METHOD_ARCHITECTURE_ONLY; LOCAL_VALIDATION_NOT_RUN",
+      "validation_notes": [
+        "Keep O2, CO2 and isotope raw data independent; join only after stream-specific QC."
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_O2_EVOLUTION_METHODS_2024",
+        "SRC_LEAF_STABLE_ISOTOPE_MIMS_2024",
+        "SRC_PHOTORESPIRATORY_O2_EXCHANGE_2024",
+        "SRC_PHOTOSYNTHETIC_GAS_EXCHANGE_GUIDE_2023",
+        "SRC_LABELLED_WATER_BICARBONATE_1980",
+        "SRC_TIME_RESOLVED_MIMS_ISOTOPE_2013",
+        "SRC_BICARBONATE_WATER_ISOTOPE_EXCHANGE_2024"
+      ]
+    },
+    {
+      "from": "C18O2_TRACER",
+      "to": "O2_CO2_ISOTOPE_MEASUREMENT_SYSTEM",
+      "type": "THREE_STREAM_MEASUREMENT_CROSS_LINK",
+      "evidence_status": "LITERATURE_METHOD_SUPPORTED; NO_LOCAL_MEASUREMENT",
+      "from_node_id": "N001:NODE:C18O2_TRACER",
+      "to_node_ids": [
+        "N001:NODE:THREE_STREAM_QC"
+      ],
+      "validation_status": "METHOD_ARCHITECTURE_ONLY; LOCAL_VALIDATION_NOT_RUN",
+      "validation_notes": [
+        "Keep O2, CO2 and isotope raw data independent; join only after stream-specific QC."
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_O2_EVOLUTION_METHODS_2024",
+        "SRC_LEAF_STABLE_ISOTOPE_MIMS_2024",
+        "SRC_PHOTORESPIRATORY_O2_EXCHANGE_2024",
+        "SRC_PHOTOSYNTHETIC_GAS_EXCHANGE_GUIDE_2023",
+        "SRC_LABELLED_WATER_BICARBONATE_1980",
+        "SRC_TIME_RESOLVED_MIMS_ISOTOPE_2013",
+        "SRC_BICARBONATE_WATER_ISOTOPE_EXCHANGE_2024"
+      ]
+    },
+    {
+      "from": "OXYGEN_ISOTOPOLOGUES",
+      "to": "O2_CO2_ISOTOPE_MEASUREMENT_SYSTEM",
+      "type": "THREE_STREAM_MEASUREMENT_CROSS_LINK",
+      "evidence_status": "LITERATURE_METHOD_SUPPORTED; NO_LOCAL_MEASUREMENT",
+      "from_node_id": "N001:NODE:OXYGEN_ISOTOPOLOGUES",
+      "to_node_ids": [
+        "N001:NODE:THREE_STREAM_QC"
+      ],
+      "validation_status": "METHOD_ARCHITECTURE_ONLY; LOCAL_VALIDATION_NOT_RUN",
+      "validation_notes": [
+        "Keep O2, CO2 and isotope raw data independent; join only after stream-specific QC."
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_O2_EVOLUTION_METHODS_2024",
+        "SRC_LEAF_STABLE_ISOTOPE_MIMS_2024",
+        "SRC_PHOTORESPIRATORY_O2_EXCHANGE_2024",
+        "SRC_PHOTOSYNTHETIC_GAS_EXCHANGE_GUIDE_2023",
+        "SRC_LABELLED_WATER_BICARBONATE_1980",
+        "SRC_TIME_RESOLVED_MIMS_ISOTOPE_2013",
+        "SRC_BICARBONATE_WATER_ISOTOPE_EXCHANGE_2024"
+      ]
+    },
+    {
+      "from": "ISOTOPE_EXCHANGE_CONFOUND",
+      "to": "O2_CO2_ISOTOPE_MEASUREMENT_SYSTEM",
+      "type": "THREE_STREAM_MEASUREMENT_CROSS_LINK",
+      "evidence_status": "LITERATURE_METHOD_SUPPORTED; NO_LOCAL_MEASUREMENT",
+      "from_node_id": "N001:NODE:ISOTOPE_EXCHANGE_CONFOUND",
+      "to_node_ids": [
+        "N001:NODE:THREE_STREAM_QC"
+      ],
+      "validation_status": "METHOD_ARCHITECTURE_ONLY; LOCAL_VALIDATION_NOT_RUN",
+      "validation_notes": [
+        "Keep O2, CO2 and isotope raw data independent; join only after stream-specific QC."
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_O2_EVOLUTION_METHODS_2024",
+        "SRC_LEAF_STABLE_ISOTOPE_MIMS_2024",
+        "SRC_PHOTORESPIRATORY_O2_EXCHANGE_2024",
+        "SRC_PHOTOSYNTHETIC_GAS_EXCHANGE_GUIDE_2023",
+        "SRC_LABELLED_WATER_BICARBONATE_1980",
+        "SRC_TIME_RESOLVED_MIMS_ISOTOPE_2013",
+        "SRC_BICARBONATE_WATER_ISOTOPE_EXCHANGE_2024"
+      ]
+    },
+    {
+      "from": "THREE_STREAM_QC",
+      "to": "O2_CO2_ISOTOPE_MEASUREMENT_SYSTEM",
+      "type": "THREE_STREAM_MEASUREMENT_CROSS_LINK",
+      "evidence_status": "LITERATURE_METHOD_SUPPORTED; NO_LOCAL_MEASUREMENT",
+      "from_node_id": "N001:NODE:THREE_STREAM_QC",
+      "to_node_ids": [
+        "N001:NODE:THREE_STREAM_QC"
+      ],
+      "validation_status": "METHOD_ARCHITECTURE_ONLY; LOCAL_VALIDATION_NOT_RUN",
+      "validation_notes": [
+        "Keep O2, CO2 and isotope raw data independent; join only after stream-specific QC."
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_O2_EVOLUTION_METHODS_2024",
+        "SRC_LEAF_STABLE_ISOTOPE_MIMS_2024",
+        "SRC_PHOTORESPIRATORY_O2_EXCHANGE_2024",
+        "SRC_PHOTOSYNTHETIC_GAS_EXCHANGE_GUIDE_2023",
+        "SRC_LABELLED_WATER_BICARBONATE_1980",
+        "SRC_TIME_RESOLVED_MIMS_ISOTOPE_2013",
+        "SRC_BICARBONATE_WATER_ISOTOPE_EXCHANGE_2024"
+      ]
     }
   ],
   "global_constraints": [
@@ -455,6 +580,29 @@
         "SRC_PSII_WATER_OXIDATION_FRONTIERS_2017"
       ],
       "semantic_limit": "O2 evolves from H2O oxidation; CO2 is fixed into carbon products. Photosynthesis is plant/algae/cyanobacteria context, not a human-cell pathway."
+    },
+    {
+      "cycle_id": "N001-O2-CO2-ISOTOPE-MEASUREMENT-2026-12-08",
+      "date": "2026-12-08",
+      "review_status": "APPENDED; THREE_STREAM_MEASUREMENT_DESIGN",
+      "master_atlas": "research/mitochondria-vesicle-cell-time/CO2_WATER_O2_PHOTOSYNTHESIS_ATLAS_2026-12-08.md",
+      "machine_map": "research/mitochondria-vesicle-cell-time/CO2_WATER_O2_PHOTOSYNTHESIS_ATLAS_2026-12-08.json",
+      "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/12",
+      "measurement_streams": [
+        "O2_FLUX",
+        "CO2_FLUX",
+        "OXYGEN_ISOTOPE"
+      ],
+      "source_ids": [
+        "SRC_O2_EVOLUTION_METHODS_2024",
+        "SRC_LEAF_STABLE_ISOTOPE_MIMS_2024",
+        "SRC_PHOTORESPIRATORY_O2_EXCHANGE_2024",
+        "SRC_PHOTOSYNTHETIC_GAS_EXCHANGE_GUIDE_2023",
+        "SRC_LABELLED_WATER_BICARBONATE_1980",
+        "SRC_TIME_RESOLVED_MIMS_ISOTOPE_2013",
+        "SRC_BICARBONATE_WATER_ISOTOPE_EXCHANGE_2024"
+      ],
+      "semantic_limit": "Independent QC for O2 evolution/uptake, CO2 assimilation and oxygen-isotope tracing; no local experiments performed. Photosynthesis is not a human-cell pathway."
     }
   ]
 }
