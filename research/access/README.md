@@ -45,3 +45,13 @@ python -m py_compile scripts/door_latch.py
 ## Governance
 
 `ADD_MORE_NEVER_ERASE`; `VERIFY_BEFORE_INTEGRATION`; `UNKNOWN_SOURCE=HOLD`; `SIMULATION_ONLY`; `NO_VERSION`.
+
+
+## N001 Door Direction — additive orientation/flow reference
+
+- [Machine-readable specification](N001_DOOR_DIRECTION_SYSTEM.json)
+- [Research and simulation note](N001_DOOR_DIRECTION.md)
+- Validator: `scripts/door_direction.py`
+- Tests: `tests/test_door_direction.py`
+
+Physical swing/handing and logical ingress/egress are separate fields. Direction labels never grant access or override emergency egress. Simulation only; no hardware actuation or code-compliance certification.
