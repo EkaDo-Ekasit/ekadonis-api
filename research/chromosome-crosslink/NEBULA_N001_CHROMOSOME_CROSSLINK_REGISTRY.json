@@ -270,6 +270,41 @@
       "evidence_class": "CALCULATED_FROM_SOURCE_CONTEXT_AND_ASSEMBLY_CROSSWALK",
       "review_status": "DATASET_ASSEMBLY_CONTEXT_LINKED; COORDINATE_LINK_HOLD",
       "retrieval_timestamp": "2026-12-08T17:53:44+07:00"
+    },
+    {
+      "accession": "GSE267719",
+      "organism": "Mus musculus",
+      "modality": "lineage-traced scRNA-seq",
+      "assembly": "NOT_ESTABLISHED_FROM_GEO_SERIES_PAGE",
+      "status": "HOLD_SOURCE_FILE_METADATA_REQUIRED"
+    },
+    {
+      "accession": "PRJEB121250",
+      "organism": "Homo sapiens",
+      "modality": "snRNA-seq/snATAC multiome",
+      "reference_package": "GRCh38-2020-A",
+      "status": "ARTICLE_REPORTED_REFERENCE; PEAK_INTERVALS_NOT_INGESTED"
+    },
+    {
+      "accession": "PRJEB76689",
+      "organism": "Homo sapiens",
+      "modality": "Visium SD/HD",
+      "reference_package": "GRCh38-3.0.0 OCT; GRCh38-2020-A FFPE",
+      "status": "ARTICLE_REPORTED_REFERENCE; SPATIAL_RNA_NOT_PEAK_COORDINATES"
+    },
+    {
+      "accession": "E-MTAB-17440",
+      "organism": "Homo sapiens",
+      "modality": "Visium HD",
+      "reference_package": "GRCh38-3.0.0 or GRCh38-2020-A by sample context",
+      "status": "ARTICLE_REPORTED; SAMPLE_LEVEL_REFERENCE_REQUIRED"
+    },
+    {
+      "accession": "GSE240137",
+      "organism": "Mus musculus",
+      "modality": "scRNA-seq comparator",
+      "reference_package": "refdata-gex-mm10-2020-A",
+      "status": "ARTICLE_REPORTED; KEEP_SEPARATE_FROM_MM9"
     }
   ],
   "repository_file_inventory": {
@@ -340,6 +375,39 @@
       "to": "research/chromosome-crosslink/NEBULA_N001_CHROMOSOME_CROSSLINK_REGISTRY.json",
       "relation": "LINEAGE_TIME_SPACE_EVIDENCE_TO_SPECIES_LOCKED_CHROMOSOME_REGISTRY",
       "status": "DOCUMENTARY_LINK; NO_CROSS_SPECIES_JOIN"
+    },
+    {
+      "from": "GSE267719_Wnt2_E8.5_lineage_traced_CPP",
+      "to": "splanchnic_mesoderm_and_cardiac_lung_progeny",
+      "relation": "LINEAGE_TRACING_CONTEXT",
+      "species": "Mus musculus",
+      "coordinate_status": "NO_NUCLEOTIDE_COORDINATES",
+      "status": "SOURCE_SUPPORTED_DOCUMENTARY_LINK"
+    },
+    {
+      "from": "PRJEB121250_human_snATAC_multiome",
+      "to": "human_cardiac_cell_type_accessibility_peaks",
+      "relation": "ATAC_PEAK_DATASET_INTAKE",
+      "species": "Homo sapiens",
+      "reference_package": "GRCh38-2020-A",
+      "coordinate_status": "508040_PUBLISHED_PEAK_UNION_NOT_INGESTED",
+      "status": "HOLD_INTERVAL_FILE_AND_FASTA_VALIDATION"
+    },
+    {
+      "from": "PRJEB76689_E-MTAB-17440",
+      "to": "human_cardiac_spatial_niches",
+      "relation": "SPATIAL_CONTEXT",
+      "species": "Homo sapiens",
+      "coordinate_status": "NO_GENOMIC_PEAK_COORDINATES_INFERRED",
+      "status": "DOCUMENTARY_SPATIAL_LINK"
+    },
+    {
+      "from": "GSE240137_mm10",
+      "to": "existing_MELA_mm9",
+      "relation": "SAME_SPECIES_DIFFERENT_REFERENCE_PACKAGE",
+      "species": "Mus musculus",
+      "coordinate_status": "NO_CROSS_ASSEMBLY_JOIN",
+      "status": "FIREWALL_HOLD"
     }
   ],
   "audit_history": [
@@ -600,15 +668,35 @@
       "new_nucleotide_coordinates_asserted": false,
       "cross_species_join": false,
       "status": "ADDITIVE_RESEARCH_EVIDENCE; FEATURE_LEVEL_LINKS_REMAIN_GATED"
+    },
+    {
+      "event_id": "N001-ECHO-SLPM-CARDIAC-METABOLIC-20261208-02",
+      "recorded_at": "2026-12-08T18:59:52.100+07:00",
+      "report_path": "research/development/NEBULA_N001_SLPM_CARDIAC_METABOLIC_ECHO_2026-12-08_02.md",
+      "intake_path": "research/development/NEBULA_N001_EXTERNAL_DATASET_INTAKE_2026-12-08.tsv",
+      "coordinate_gate_path": "research/development/NEBULA_N001_NUCLEOTIDE_COORDINATE_VALIDATION_GATE_2026-12-08.md",
+      "source_accessions": [
+        "GSE267719",
+        "PRJNA1112451",
+        "PRJEB121250",
+        "PRJEB76689",
+        "E-MTAB-17440",
+        "GSE240137"
+      ],
+      "evidence_scope": "NEW_DATASET_INTAKE_AND_DOCUMENTARY_LINEAGE_TIME_SPACE_LINKS",
+      "new_nucleotide_coordinates_validated": false,
+      "species_firewall": "STRICT",
+      "status": "ADDITIVE; NEW_FEATURE_INTERVALS_NOT_INGESTED; HOLD"
     }
   ],
   "latest_lineage_time_space_echo": {
-    "event_id": "N001-SLPM-CARDIAC-VASCULAR-TIME-SPACE-001",
-    "recorded_at": "2026-12-08T18:47:16.058+07:00",
-    "report_path": "research/development/NEBULA_N001_SLPM_CARDIAC_VASCULAR_TIME_SPACE_ECHO_2026-12-08.md",
-    "matrix_path": "research/development/NEBULA_N001_LINEAGE_TIME_SPACE_CROSSLINK_MAP_2026-12-08.tsv",
-    "species_firewall": "PRESERVED",
-    "feature_coordinate_claims": "NONE_NEW",
+    "event_id": "N001-ECHO-SLPM-CARDIAC-METABOLIC-20261208-02",
+    "recorded_at": "2026-12-08T18:59:52.100+07:00",
+    "report_path": "research/development/NEBULA_N001_SLPM_CARDIAC_METABOLIC_ECHO_2026-12-08_02.md",
+    "intake_path": "research/development/NEBULA_N001_EXTERNAL_DATASET_INTAKE_2026-12-08.tsv",
+    "coordinate_gate": "research/development/NEBULA_N001_NUCLEOTIDE_COORDINATE_VALIDATION_GATE_2026-12-08.md",
+    "species_firewall": "STRICT",
+    "new_nucleotide_coordinates_validated": false,
     "room_ids": "NOT_INVENTORIED_HOLD"
   }
 }
