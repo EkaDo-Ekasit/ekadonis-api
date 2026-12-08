@@ -122,6 +122,32 @@
         "SRC_NUMT_REVIEW_2023",
         "SRC_MDP_2024_REVIEW"
       ]
+    },
+    {
+      "from": "MITOCHONDRIAL_MDP_CANDIDATES",
+      "to": "GRCH38_P14_AND_RHNUMTS2_AND_MTRNR2L_PARALOG_SET",
+      "type": "NUCLEAR_COMPETING_TEMPLATE_ALIGNMENT_GATE",
+      "evidence_status": "ALIGNMENT_WORK_PACKAGE_CREATED; SEQUENCE_ALIGNMENT_NOT_RUN; GENOMIC_ORIGIN_U_HOLD",
+      "from_node_id": "N001:NODE:MITOCHONDRIAL_MDP_CANDIDATES",
+      "to_node_ids": [
+        "N001:NODE:GRCH38_P14_ASSEMBLY",
+        "N001:NODE:RHNUMTS2_CATALOG",
+        "N001:NODE:MTRNR2L_PARALOG_SET"
+      ],
+      "validation_status": "NOT_RUN",
+      "validation_notes": [
+        "GRCh38.p14 and MTRNR2L1–MTRNR2L13 locus manifest recorded; sequence alignment NOT_RUN.",
+        "RHNumtS.2 source is hg18-based; coordinate liftover to GRCh38.p14 is mandatory and NOT_RUN.",
+        "No candidate-specific NUMT exclusion or genomic-origin promotion is permitted."
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "U",
+      "source_id": [
+        "SRC_NCBI_GRCH38_P14",
+        "SRC_RHNUMTS2_HG18",
+        "SRC_NCBI_MTRNR2L1_13"
+      ],
+      "appended": true
     }
   ],
   "global_constraints": [
