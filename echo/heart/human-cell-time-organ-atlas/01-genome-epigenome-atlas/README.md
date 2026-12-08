@@ -96,3 +96,8 @@ Documentation pointer only. This register does not alter genomic/epigenomic evid
 Documentation pointer only. Transport asset records do not alter genomic or epigenomic evidence, access permissions or biological measurements. Unknown vehicle, cargo and route evidence remains HOLD.
 
 - [Transport asset intake register](../../../../research/transport/N001_TRANSPORT_ASSET_REGISTER.json) — empty template for logistics evidence; biological data and permissions remain separate.
+
+
+## N001 Roof Leak Repair — external service reference
+- [Service workflow](../../../../research/roof-repair/N001_ROOF_LEAK_REPAIR.md)
+- Documentation pointer only; this building-maintenance workflow is not biological evidence and does not change room permissions.
