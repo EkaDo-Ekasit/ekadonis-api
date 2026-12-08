@@ -130,3 +130,13 @@ DISCOVER -> PERMISSION -> CAPTURE -> PRESERVE -> NORMALIZE -> VALIDATE -> ANALYZ
 - Vercel board identity verified; board post is being used as the available board channel, not as a substitute Slack post.
 - Detailed readback: `research/chromosome-crosslink/RUN034_RUN035_NUCLEOTIDE_ARTIFACT_READBACK_2026-12-08.md`.
 - No email, Slack message, playlist edit, trade, autonomous deployment, biological action, or main-branch write occurred.
+
+
+## Chromosome accession cross-link + RUN035 retry — 2026-12-08T18:27:57+07:00
+- Added `research/chromosome-crosslink/CHROMOSOME_ACCESSION_CROSSLINK_SUMMARY_RUN034.tsv`: 22 assembled molecules (chr1–19, X, Y, MT), keyed by NCBI RefSeq sequence accession; 305 total mm9 sequence accessions remain in RUN034 artifact inventory.
+- RUN034 #9 / 48047050790 SUCCESS: 41,063 peak, 26,812 gene and 44,459 FANTOM5 enhancer intervals exact reference-slice PASS; 4,194 peak-enhancer positional overlaps; 47,971 FOCS candidate rows but zero exact enhancer-ID matches; FOCS remains HOLD.
+- RUN035 #2 / 48048398751 FAILURE_WITH_HOLD_RECORDS, artifact 16161009148. Same reproducible counts as #1: 19,236 of 35,421 exact gene-feature mappings pass; 16,185 unmatched/ambiguous remain HOLD. Human pipeline is not full PASS; no enhancer/peak inferred from spatial RNA.
+- Board status thread posted on Vercel Board `General / dev`; no Slack workspace/channel is accessible, so this is not a Slack post.
+- Supabase selected organization/project/region cost quote USD 0/month; project creation waits for owner acknowledgement. No project created.
+- Spotify unavailable; Apple Music catalog/metadata only (no playlist edit); Binance read-only; no trades or playlist changes. Gmail search only (4 broad matches); Outlook search 0; no email writes. Flight Network search available but no itinerary supplied.
+- Room IDs remain NOT_INVENTORIED; sequence accessions are not substituted as room IDs. Detailed feature overlap rows remain in the verified Actions artifact.
