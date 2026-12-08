@@ -15,6 +15,10 @@ class HydrogenEngineTests(unittest.TestCase):
  def test_hydrogen_atom_residual(self):
   out=[]; mod._h_balance([{"system_boundary_defined":True,"all_hydrogen_fluxes_accounted":True,"hydrogen_in_mol_atoms":2,"hydrogen_out_mol_atoms":1,"hydrogen_accumulation_mol_atoms":0,"hydrogen_tolerance_mol_atoms":0.1}],out)
   self.assertIn("H_ATOM_RESIDUAL_HIGH",[x["code"] for x in out])
+ def test_missing_h2_calibration_is_hold(self):
+  data={"o2_flux":[],"co2_flux":[],"oxygen_isotopes":[],"calibrations":{},"mass_balance":[],"hydrogen":{}}
+  r=mod.validate(data)
+  self.assertIn("H2_CALIBRATION_MISSING",[x["code"] for x in r["issues"]])
  def test_missing_gas_composition_holds(self):
   out=[]; mod._gas_composition([{"components":{"N2":0.9},"basis":"dry"}],{},out)
   self.assertIn("GAS_H2_COMPONENT_MISSING",[x["code"] for x in out])
