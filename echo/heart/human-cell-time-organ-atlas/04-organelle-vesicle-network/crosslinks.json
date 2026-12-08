@@ -1,0 +1,60 @@
+{
+  "room": "Organelle & Vesicle Network",
+  "link_semantics": "DOCUMENTED_RELATIONSHIP_OR_RESEARCH_HYPOTHESIS; NOT AUTOMATIC_CAUSATION",
+  "links": [
+    {
+      "from": "ENDOPLASMIC_RETICULUM",
+      "to": "MAM",
+      "type": "ORGanelle_CONTACT_SITE",
+      "evidence_status": "PENDING_REVIEW"
+    },
+    {
+      "from": "MAM",
+      "to": "MITOCHONDRIA",
+      "type": "CALCIUM_AND_LIPID_SIGNALING_CONTEXT",
+      "evidence_status": "PENDING_REVIEW"
+    },
+    {
+      "from": "ENDOSOME",
+      "to": "MULTIVESICULAR_BODY",
+      "type": "ENDOSOMAL_TRAFFICKING",
+      "evidence_status": "PENDING_REVIEW"
+    },
+    {
+      "from": "MULTIVESICULAR_BODY",
+      "to": "EXOSOME",
+      "type": "BIOGENESIS_CANDIDATE_REQUIRES_EVIDENCE",
+      "evidence_status": "PENDING_REVIEW"
+    },
+    {
+      "from": "GOLGI_COMPLEX",
+      "to": "VESICLE",
+      "type": "SECRETORY_TRAFFICKING",
+      "evidence_status": "PENDING_REVIEW"
+    },
+    {
+      "from": "LYSOSOME",
+      "to": "AUTOPHAGY",
+      "type": "DEGRADATION_AND_RECYCLING",
+      "evidence_status": "PENDING_REVIEW"
+    },
+    {
+      "from": "MITOCHONDRIA",
+      "to": "MITOPHAGY",
+      "type": "QUALITY_CONTROL",
+      "evidence_status": "PENDING_REVIEW"
+    },
+    {
+      "from": "EXTRACELLULAR_VESICLE",
+      "to": "CARGO_CHARACTERIZATION",
+      "type": "REQUIRED_CHARACTERIZATION",
+      "evidence_status": "PENDING_REVIEW"
+    }
+  ],
+  "global_constraints": [
+    "Association is not causation.",
+    "Preclinical is not clinical.",
+    "Simulation is not biological execution.",
+    "Preserve species boundaries."
+  ]
+}
