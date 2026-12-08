@@ -85,42 +85,66 @@
       "name": "Space Station Survival",
       "scope": "Energy-unit reference and basic physics context",
       "route": "REFERENCE_ONLY",
-      "automatic_write": false
+      "automatic_write": false,
+      "research_cross_reference": "N001-PLANCK-TIME-EVOLUTION-RESEARCH-ADDENDUM-20261209",
+      "application_context": "N001-PLANCK-APPLICATION-CONTEXT-001",
+      "scope_addendum": "Energy and unit literacy; distinguish frequency, period, application gate scalar and physical time.",
+      "write_performed": false
     },
     {
       "room": "M02",
       "name": "STARLIGHT ONE",
       "scope": "Optical-frequency and photon-energy reference",
       "route": "REFERENCE_ONLY",
-      "automatic_write": false
+      "automatic_write": false,
+      "research_cross_reference": "N001-PLANCK-TIME-EVOLUTION-RESEARCH-ADDENDUM-20261209",
+      "application_context": "N001-PLANCK-APPLICATION-CONTEXT-001",
+      "scope_addendum": "Photon-frequency and energy reference; do not treat gate scalar as optical frequency or photon period.",
+      "write_performed": false
     },
     {
       "room": "M03",
       "name": "NEBULA BRAIN",
       "scope": "Dimensional analysis and computational test fixtures",
       "route": "REFERENCE_ONLY",
-      "automatic_write": false
+      "automatic_write": false,
+      "research_cross_reference": "N001-PLANCK-TIME-EVOLUTION-RESEARCH-ADDENDUM-20261209",
+      "application_context": "N001-PLANCK-APPLICATION-CONTEXT-001",
+      "scope_addendum": "Dimensional analysis; preserve t=11.67 as an application gate parameter with unknown unit; track UI/state mismatch for review.",
+      "write_performed": false
     },
     {
       "room": "M04",
       "name": "ERA LOST ARCHIVE",
       "scope": "Append-only source lineage and historical record",
-      "route": "ARCHIVE_REFERENCE_ONLY",
-      "automatic_write": false
+      "route": "REFERENCE_ONLY",
+      "automatic_write": false,
+      "research_cross_reference": "N001-PLANCK-TIME-EVOLUTION-RESEARCH-ADDENDUM-20261209",
+      "application_context": "N001-PLANCK-APPLICATION-CONTEXT-001",
+      "scope_addendum": "Append-only source lineage for NIST research and ForyouMyson source inspection.",
+      "write_performed": false
     },
     {
       "room": "M05",
       "name": "Science Lab",
       "scope": "Formula validation, constants, unit conversions and regression tests",
-      "route": "VALIDATION_REFERENCE_ONLY",
-      "automatic_write": false
+      "route": "REFERENCE_ONLY",
+      "automatic_write": false,
+      "research_cross_reference": "N001-PLANCK-TIME-EVOLUTION-RESEARCH-ADDENDUM-20261209",
+      "application_context": "N001-PLANCK-APPLICATION-CONTEXT-001",
+      "scope_addendum": "Validation route; record inclusive interval check and review-only UI/state mismatch.",
+      "write_performed": false
     },
     {
       "room": "M06",
       "name": "Cosmic Exploration",
       "scope": "Frequency-energy conceptual cross-reference",
       "route": "REFERENCE_ONLY",
-      "automatic_write": false
+      "automatic_write": false,
+      "research_cross_reference": "N001-PLANCK-TIME-EVOLUTION-RESEARCH-ADDENDUM-20261209",
+      "application_context": "N001-PLANCK-APPLICATION-CONTEXT-001",
+      "scope_addendum": "Conceptual cross-reference between frequency-energy, reciprocal period and application time-window gate.",
+      "write_performed": false
     }
   ],
   "discussion_routes": [
@@ -128,8 +152,9 @@
       "platform": "Slack",
       "channel": "#n001-anomaly-validation",
       "channel_id": "C0CQLU8SCP4",
-      "message_state": "DRAFT_PENDING_USER_REVIEW",
-      "automatic_post": false
+      "message_state": "DRAFT_CREATED_PENDING_USER_REVIEW",
+      "automatic_post": false,
+      "posted": false
     }
   ],
   "unclassified_numeric_series": {
@@ -299,6 +324,7 @@
       "observation": "App initial state t=11.67 while ExecutionVerificationLayer selectedT initializes to 0; header gate status is derived from state.t, but verification panel payload initially uses selectedT=0.",
       "status": "REVIEW_REQUIRED_NOT_MODIFIED",
       "rationale": "Potential UI/state consistency issue; do not silently change runtime behavior without a separate reviewed patch."
-    }
+    },
+    "issue_creation_status": "BLOCKED_REPOSITORY_ISSUES_DISABLED_HTTP_410"
   }
 }
