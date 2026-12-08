@@ -84,3 +84,19 @@ No dispatch, booking, vehicle movement, crane operation, construction, utility r
 ## Governance
 
 `ADD_MORE_NEVER_ERASE`; `VERIFY_BEFORE_INTEGRATION`; `UNKNOWN_SOURCE=HOLD`; `SIMULATION_ONLY`; `NO_VERSION`.
+
+
+## 9. Live asset intake register — empty template
+
+Use `N001_TRANSPORT_ASSET_REGISTER.json` to enter each real truck/trailer, carried car, freight container, house module, route and delivery site as a separate record. The register intentionally starts with empty `assets`, `routes` and `delivery_sites` arrays; no real measurements or permits were provided.
+
+### Intake rules
+- One physical asset per `asset_id`; do not reuse an ID for a different vehicle or module.
+- Record measured dimensions in mm and mass in kg, with date, method, measurer and source evidence.
+- Distinguish rated capacity from measured mass. Never substitute one for the other.
+- Attach manufacturer drawings for lifting/tie-down points; photographs alone do not establish structural capacity.
+- A route record must identify the exact loaded vehicle combination and route-specific bridge/clearance/permit evidence.
+- A delivery-site record must include ground and lifting evidence for the actual crane configuration and working radius.
+- Until the minimum fields and provenance exist, keep the record at `HOLD_MISSING_DATA`.
+- `REVIEWED_NOT_AUTHORIZED` means evidence reviewed only; it does not authorize dispatch, lifting or construction.
+
