@@ -161,5 +161,46 @@
     "GSM9629329 sample-level sex, exact file name and size are not asserted.",
     "GSE326326 aggregate 2.2 TB archive must not be downloaded wholesale.",
     "GSE325829 is snRNA-seq, not spatial Stereo-seq; keep modalities distinct."
+  ],
+  "resources": [
+    {
+      "accession": "MELA-PEtracer-2026",
+      "type": "lineage atlas / H5TD TreeData",
+      "organism": "Mus musculus",
+      "scope": "16 embryos E7.5-E10.0; >1.4M cells; approximately 75% divisions resolved",
+      "publication": "https://doi.org/10.1016/j.cell.2026.09.050",
+      "source": "https://mela.wi.mit.edu/",
+      "download": "https://zenodo.org/records/23088914",
+      "status": "SOURCE_VERIFIED_RESOURCE; PAYLOAD_BYTES_NOT_DOWNLOADED"
+    },
+    {
+      "accession": "FETAL-CLOCK-ONTOGENY-2025",
+      "type": "published developmental transcript-abundance study",
+      "organism": "Mus musculus",
+      "scope": "Fetal/postnatal brain, heart, liver and kidney; fetal-heart Per2 increase at E15.5 and Clock at E18.5",
+      "publication": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12409321/",
+      "status": "SOURCE_VERIFIED_PUBLICATION; NOT_A_TIME_SERIES_OSCILLATION_PROOF"
+    },
+    {
+      "accession": "MATERNAL-FETAL-CIRCADIAN-REVIEW-2022",
+      "type": "review",
+      "organism": "Mammals",
+      "scope": "Maternal melatonin/cortisol/temperature and fetal circadian development",
+      "publication": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9109407/",
+      "status": "REVIEW_LEVEL_EVIDENCE"
+    },
+    {
+      "accession": "MATERNAL-CIRCADIAN-CARDIOMETABOLIC-REVIEW-2026",
+      "type": "review",
+      "organism": "Mammals",
+      "scope": "Maternal circadian disruption and offspring cardiometabolic risk",
+      "publication": "https://doi.org/10.3389/fcell.2026.1879135",
+      "status": "REVIEW_LEVEL_MIXED_EVIDENCE"
+    }
+  ],
+  "notes": [
+    "HESTA SAN: Nature 2026 CS17 E1S3 spatial/RNA-scope evidence; CRISPR functional tests were performed on zebrafish orthologues, not human embryos.",
+    "MELA project subtype IDs remain USER_REPORTED until mapped to original annotation tables; MELA H5TD/TreeData must not be relabeled H5AD/CSV.",
+    "Fetal cardiac Per2/Clock developmental transcript abundance is not equivalent to measured circadian oscillation."
   ]
 }
