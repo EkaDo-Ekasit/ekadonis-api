@@ -145,3 +145,22 @@ The application time-gate discovery and the NIST time-evolution reference are cr
 These are **reference routes only**. No direct room writes or automatic fanout were performed. A Slack draft was created in `#n001-anomaly-validation` and is awaiting user review; it was not posted.
 
 A GitHub issue was attempted for the potential UI/state mismatch in `ForyouMyson`, but the repository has Issues disabled (GitHub API HTTP 410). No issue was created and no runtime code was changed.
+
+
+## Three-value application-gate probe — 2026-12-09
+
+The current user supplied the ordered values `t=11.67, 11.61, 11.71`. Cross-checking against the previously inspected application interval `[11.60, 11.70]` (inclusive) yields this deterministic static test matrix:
+
+| Input t | Interval check | Classification |
+|---:|---|---|
+| 11.61 | true | inside lower-side probe |
+| 11.67 | true | known application default / interior point |
+| 11.71 | false | outside upper bound |
+
+These results describe only the application's numeric interval predicate. They do not establish a physical time unit, elapsed time, frequency, period, quantum phase, or measured event. The user did not explicitly label 11.61 and 11.71 as boundary tests; their role here is a derived test interpretation based on the known interval.
+
+**Knowledge distinction:** 11.67 is the value that identifies the known application default because the inspected source explicitly initializes `state.t = 11.67`. 11.61 and 11.71 do not independently identify the app's default; they show the inclusive gate's in-range and out-of-range behavior.
+
+**Input correction:** `f2 = 787e12` is a frequency expressed in Hz, numerically equivalent to 787 THz. The code comment should say `# Hz representation of 787 THz`, not `# THz`. If `f2` were literally 787e12 THz, it would require another factor of 10^12 when converted to Hz.
+
+External reference: NIST CODATA 2022 lists the exact Planck constant and electronvolt conversion; BIPM lists the SI defining value of h. Neither assigns units to this application's t parameter.
