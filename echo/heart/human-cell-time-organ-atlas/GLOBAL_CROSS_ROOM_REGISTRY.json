@@ -4057,6 +4057,26 @@
       "evidence_grade": "B",
       "evidence_status": "WORKFLOW_AUTHORED; NOT_YET_EXECUTED",
       "reference_context": "Manual GitHub Actions workflow downloads, validates and uploads an immutable short-retention artifact; no claim of completed acquisition."
+    },
+    {
+      "node_id": "N001:NODE:REFERENCE_ACQUISITION_STATUS_LEDGER_20261208",
+      "canonical_label": "Reference acquisition and MDP alignment status ledger — 2026-12-08",
+      "legacy_local_id": "REFERENCE_ACQUISITION_STATUS_LEDGER_20261208",
+      "room_codes": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_RHNUMTS2_ORIGINAL_WORKBOOK_2011",
+        "SRC_NCBI_GRCH38_P14_GENOME_PACKAGE"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SOURCE_IDENTIFIED; ACQUISITION_PENDING; LIFTOVER_AND_ALIGNMENT_NOT_RUN; NUMT_EXCLUSION_NOT_PASSED; GENOMIC_ORIGIN_U_HOLD",
+      "reference_context": "Canonical status ledger. It explicitly separates original RHNumtS.2 hg18 workbook, full GRCh38.p14 package, derived liftover and candidate alignment outputs."
     }
   ],
   "relationships": [
@@ -5118,6 +5138,31 @@
         "Acquisition does not perform liftover, MDP alignment, NUMT exclusion or genomic-origin promotion."
       ],
       "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:01:APPEND:REFERENCE_STATUS_LEDGER_001",
+      "source_room": "01",
+      "from": "RHNUMTS2_AND_GRCH38P14_REFERENCE_ACQUISITION",
+      "to": "MDP_EVIDENCE_STATUS_LEDGER",
+      "from_node_id": "N001:NODE:RHNUMTS2_ORIGINAL_HG18_WORKBOOK",
+      "to_node_ids": [
+        "N001:NODE:GRCH38_P14_GENOMIC_FASTA",
+        "N001:NODE:REFERENCE_ACQUISITION_STATUS_LEDGER_20261208"
+      ],
+      "relation_type": "PROVENANCE_AND_EVIDENCE_STATUS_TRACKING",
+      "normalized_relation_type": "PROVENANCE_AND_EVIDENCE_STATUS_TRACKING",
+      "source_id": [
+        "SRC_RHNUMTS2_ORIGINAL_WORKBOOK_2011",
+        "SRC_NCBI_GRCH38_P14_GENOME_PACKAGE"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "DOWNLOAD_PENDING; LIFTOVER_NOT_RUN; ALIGNMENT_NOT_RUN; NUMT_EXCLUSION_NOT_PASSED; GENOMIC_ORIGIN_U_HOLD",
+      "validation_notes": [
+        "Original RHNumtS.2 XLS is hg18 and must remain immutable.",
+        "NCBI GCF_000001405.40 is the full GRCh38.p14 target assembly.",
+        "No artifact receipt, checksum verification, liftover or candidate alignment has been confirmed."
+      ],
+      "preserved_original": true
     }
   ],
   "audit_summary": {
@@ -5191,10 +5236,10 @@
       "numt_exclusion": "NOT_RUN",
       "genomic_origin_grade": "U_HOLD"
     },
-    "node_count": 124,
-    "relationship_count": 52,
+    "node_count": 125,
+    "relationship_count": 53,
     "source_count": 38,
     "generated_on": "2026-12-08",
-    "status": "APPEND_ONLY; NEW_ACQUISITION_EDGE_ENDPOINTS_RESOLVE_STRUCTURALLY"
+    "status": "APPEND_ONLY; ACQUISITION_PENDING; BIOLOGICAL_ORIGIN_HOLD"
   }
 }
