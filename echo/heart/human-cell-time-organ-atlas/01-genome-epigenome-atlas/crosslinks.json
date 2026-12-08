@@ -704,6 +704,36 @@
       "validation_notes": [
         "20Ne, 21Ne and 22Ne can distinguish atmospheric, nucleogenic and cosmogenic components."
       ]
+    },
+    {
+      "from": "NOBLE_GAS_HELIUM",
+      "to": "NOBLE_GAS_ISOTOPE_LAYER",
+      "type": "HELIUM_3HE_4HE_SOURCE_TRACING",
+      "evidence_status": "USGS_AND_GEOCHEMISTRY_REFERENCE_SUPPORTED",
+      "validation_status": "NO_LOCAL_HE_ISOTOPE_DATA",
+      "validation_notes": [
+        "3He/4He can inform atmospheric, crustal and mantle source contributions; interpretation requires suitable endmembers and mixing assumptions."
+      ]
+    },
+    {
+      "from": "NOBLE_GAS_NEON",
+      "to": "NOBLE_GAS_ISOTOPE_LAYER",
+      "type": "NEON_STABLE_ISOTOPE_SOURCE_CONTEXT",
+      "evidence_status": "USGS_AND_PEER_REVIEWED_METHOD_SUPPORTED",
+      "validation_status": "NO_LOCAL_NE_ISOTOPE_DATA",
+      "validation_notes": [
+        "20Ne, 21Ne and 22Ne ratios may reflect atmospheric, nucleogenic, cosmogenic and mantle components."
+      ]
+    },
+    {
+      "from": "NOBLE_GAS_ARGON",
+      "to": "NOBLE_GAS_ISOTOPE_LAYER",
+      "type": "ARGON_RADIOGENIC_ISOTOPE_CONTEXT",
+      "evidence_status": "CIAAW_REFERENCE_SUPPORTED",
+      "validation_status": "NO_LOCAL_AR_ISOTOPE_DATA",
+      "validation_notes": [
+        "40Ar/36Ar varies in terrestrial materials; radiogenic 40Ar is linked to 40K decay."
+      ]
     }
   ],
   "global_constraints": [
@@ -913,6 +943,26 @@
       "engine": "research/mitochondria-vesicle-cell-time/n001_neon_data_validation.py",
       "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/19",
       "semantic_limit": "Neon industrial recovery, stable isotope source interpretation and measured inventory are distinct. No local sample, purity or isotope result is claimed."
+    },
+    {
+      "cycle_id": "N001-NOBLE-GAS-2026-12-08",
+      "date": "2026-12-08",
+      "review_status": "APPENDED; UNIFIED_ENGINE_SCHEMA_TESTS_WORKFLOW_AUTHORED; CI_PENDING",
+      "source_ids": [
+        "SRC_USGS_NOBLE_ISOTOPE_ABUNDANCE",
+        "SRC_USGS_HELIUM_RARE_GASES",
+        "SRC_CIAAW_ARGON_ISOTOPES",
+        "SRC_USGS_GROUNDWATER_NOBLE_GAS_METHODS",
+        "SRC_STANLEY_2009_NOBLE_GAS_METHOD",
+        "SRC_RITTER_2021_COSMOGENIC_NE",
+        "SRC_GAO_2025_HELIUM_RECOVERY",
+        "SRC_WU_2024_HELIUM_PURIFICATION",
+        "SRC_ARGON_ASU_PROCESS_REVIEW",
+        "SRC_CRYOGENIC_ASU_RARE_GAS_COPRODUCTS"
+      ],
+      "engine": "research/mitochondria-vesicle-cell-time/n001_noble_gas_unified_engine.py",
+      "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/20",
+      "semantic_limit": "Bulk gas, isotope signature, PVT inventory and molar recovery are independent layers; no local noble-gas samples or plant data are claimed."
     }
   ]
 }
