@@ -1,0 +1,84 @@
+{
+  "schema": "nebula-desi-source-register/1",
+  "observed_at": "2026-12-09",
+  "evidence_scope": "Official DESI collaboration and DESI data documentation pages reviewed; no raw data downloaded",
+  "sources": [
+    {
+      "source_id": "DESI-DOC-RELEASES",
+      "title": "DESI Data Releases",
+      "url": "https://data.desi.lbl.gov/doc/releases/",
+      "publisher": "DESI Data",
+      "source_type": "official_data_documentation",
+      "release": "EDR, DR1, DR2 supporting products",
+      "license": "CC BY 4.0 for released data; follow acknowledgments",
+      "evidence_status": "SOURCE_VERIFIED",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "source_id": "DESI-DOC-DR2-PAPERS",
+      "title": "DESI DR2 Publications",
+      "url": "https://data.desi.lbl.gov/doc/papers/dr2/",
+      "publisher": "DESI Data",
+      "source_type": "official_publication_index",
+      "release": "DR2",
+      "license": "See each publication/data product",
+      "evidence_status": "SOURCE_VERIFIED",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "source_id": "DESI-DOC-PAPERS",
+      "title": "DESI Key Publications",
+      "url": "https://data.desi.lbl.gov/doc/papers/",
+      "publisher": "DESI Data",
+      "source_type": "official_publication_index",
+      "release": "DR1 and DR2",
+      "license": "See each publication/data product",
+      "evidence_status": "SOURCE_VERIFIED",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "source_id": "DESI-DOC-ACCESS",
+      "title": "DESI Data Access",
+      "url": "https://data.desi.lbl.gov/doc/access/",
+      "publisher": "DESI Data",
+      "source_type": "official_data_access_documentation",
+      "release": "Public releases",
+      "license": "CC BY 4.0; include official acknowledgments",
+      "evidence_status": "SOURCE_VERIFIED",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "source_id": "DESI-DOC-ORGANIZATION",
+      "title": "DESI Data Organization",
+      "url": "https://data.desi.lbl.gov/doc/organization/",
+      "publisher": "DESI Data",
+      "source_type": "official_data_model_documentation",
+      "release": "DR1",
+      "license": "See release license",
+      "evidence_status": "SOURCE_VERIFIED",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "source_id": "DESI-COLLAB-OVERVIEW",
+      "title": "Dark Energy Spectroscopic Instrument",
+      "url": "https://www.desi.lbl.gov/",
+      "publisher": "DESI Collaboration",
+      "source_type": "official_project_overview",
+      "release": "Survey overview",
+      "license": "Website content; data licenses apply separately",
+      "evidence_status": "SOURCE_VERIFIED",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "source_id": "DESI-DR2-LYA-2026",
+      "title": "New DESI DR2 Lyman-alpha Results Shed Light on Dark Energy",
+      "url": "https://www.desi.lbl.gov/2026/07/30/new-desi-dr2-lyman-alpha-results-shed-light-on-dark-energy/",
+      "publisher": "DESI Collaboration",
+      "source_type": "official_science_release",
+      "release": "DR2",
+      "license": "See paper and supporting data",
+      "evidence_status": "SOURCE_VERIFIED",
+      "reviewed_at": "2026-12-09"
+    }
+  ]
+}
