@@ -1,0 +1,33 @@
+name: N001 Transport System Validation
+
+on:
+  push:
+    branches:
+      - n001-transport-system-20261209
+    paths:
+      - "research/transport/**"
+      - "scripts/transport_system.py"
+      - "tests/test_transport_system.py"
+      - ".github/workflows/n001_transport_system_validation.yml"
+  pull_request:
+    paths:
+      - "research/transport/**"
+      - "scripts/transport_system.py"
+      - "tests/test_transport_system.py"
+      - ".github/workflows/n001_transport_system_validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run focused synthetic tests
+        run: python -m unittest discover -s tests -p "test_transport_system.py" -v
+      - name: Compile validator
+        run: python -m py_compile scripts/transport_system.py
