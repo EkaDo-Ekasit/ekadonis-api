@@ -41,3 +41,8 @@ Every claim must record source URL/DOI, publication year, primary/secondary stat
 - Canonical Node IDs: `N001:NODE:<NORMALIZED_LOCAL_ID>`; local IDs remain preserved as aliases.
 - Shared metadata: `source_id`, `reference_genome`, `evidence_grade`, `tissue`, `cell_type`, `cell_time`.
 - Structural endpoint resolution is not scientific proof; unresolved or directionally inconsistent relationships remain HOLD.
+
+## Primary Evidence Audit
+- [PRIMARY_EVIDENCE_AUDIT.json](./PRIMARY_EVIDENCE_AUDIT.json)
+- Grades are scoped to specific nodes/relationships; unreviewed nodes remain `U`.
+- MDP, FGF23–Klotho and EV audit performed; exosome/MVB biogenesis remains HOLD.
