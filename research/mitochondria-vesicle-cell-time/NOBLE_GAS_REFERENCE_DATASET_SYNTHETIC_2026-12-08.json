@@ -1,0 +1,667 @@
+{
+  "dataset_id": "N001-NOBLE-GAS-REFERENCE-SYNTHETIC-001",
+  "dataset_class": "SYNTHETIC_TEST_DATA",
+  "evidence_status": "SYNTHETIC_NOT_REAL_MEASUREMENT",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "synthetic_notice": {
+    "is_synthetic": true,
+    "real_sample": false,
+    "certified_reference_material": false,
+    "instrument_observation": false,
+    "generated_for_software_test_only": true,
+    "numeric_values_are_not_empirical_and_must_not_be_used_for_geochemical_source_attribution_or_process_design": true,
+    "all_ids_prefixed": "SYNTH-",
+    "provenance": "Deterministic illustrative fixture authored for N001 end-to-end QC testing; no physical specimen, lab instrument, supplier certificate or plant dataset."
+  },
+  "run_upstream_validation": true,
+  "policy": {
+    "max_gap_seconds": 900,
+    "calibration": {
+      "He": {
+        "min_r_squared": 0.995
+      },
+      "Ne": {
+        "min_r_squared": 0.995
+      },
+      "Ar": {
+        "min_r_squared": 0.995
+      },
+      "H2": {
+        "min_r_squared": 0.995
+      },
+      "O2": {
+        "min_r_squared": 0.995
+      }
+    }
+  },
+  "calibrations": {
+    "He": {
+      "instrument_id": "SYNTH-He-MS",
+      "standard_id": "SYNTH-STANDARD-He",
+      "calibrated_at": "2026-12-08T10:00:00Z",
+      "points": [
+        {
+          "reference": 0,
+          "observed": 0.01
+        },
+        {
+          "reference": 1,
+          "observed": 1.01
+        },
+        {
+          "reference": 2,
+          "observed": 2.01
+        }
+      ],
+      "synthetic": true
+    },
+    "Ne": {
+      "instrument_id": "SYNTH-Ne-MS",
+      "standard_id": "SYNTH-STANDARD-Ne",
+      "calibrated_at": "2026-12-08T10:00:00Z",
+      "points": [
+        {
+          "reference": 0,
+          "observed": 0.01
+        },
+        {
+          "reference": 1,
+          "observed": 1.01
+        },
+        {
+          "reference": 2,
+          "observed": 2.01
+        }
+      ],
+      "synthetic": true
+    },
+    "Ar": {
+      "instrument_id": "SYNTH-Ar-MS",
+      "standard_id": "SYNTH-STANDARD-Ar",
+      "calibrated_at": "2026-12-08T10:00:00Z",
+      "points": [
+        {
+          "reference": 0,
+          "observed": 0.01
+        },
+        {
+          "reference": 1,
+          "observed": 1.01
+        },
+        {
+          "reference": 2,
+          "observed": 2.01
+        }
+      ],
+      "synthetic": true
+    },
+    "H2": {
+      "instrument_id": "SYNTH-H2-MS",
+      "standard_id": "SYNTH-STANDARD-H2",
+      "calibrated_at": "2026-12-08T10:00:00Z",
+      "points": [
+        {
+          "reference": 0,
+          "observed": 0.01
+        },
+        {
+          "reference": 1,
+          "observed": 1.01
+        },
+        {
+          "reference": 2,
+          "observed": 2.01
+        }
+      ],
+      "synthetic": true
+    },
+    "O2": {
+      "instrument_id": "SYNTH-O2-MS",
+      "standard_id": "SYNTH-STANDARD-O2",
+      "calibrated_at": "2026-12-08T10:00:00Z",
+      "points": [
+        {
+          "reference": 0,
+          "observed": 0.01
+        },
+        {
+          "reference": 1,
+          "observed": 1.01
+        },
+        {
+          "reference": 2,
+          "observed": 2.01
+        }
+      ],
+      "synthetic": true
+    }
+  },
+  "o2_flux": [
+    {
+      "timestamp": "2026-12-08T10:00:00Z",
+      "sample_id": "SYNTH-UPSTREAM-01",
+      "flux_mol_s": 0.0002
+    },
+    {
+      "timestamp": "2026-12-08T10:10:00Z",
+      "sample_id": "SYNTH-UPSTREAM-01",
+      "flux_mol_s": 0.00021
+    }
+  ],
+  "co2_flux": [
+    {
+      "timestamp": "2026-12-08T10:00:00Z",
+      "sample_id": "SYNTH-UPSTREAM-01",
+      "flux_mol_s": 0.00018
+    },
+    {
+      "timestamp": "2026-12-08T10:10:00Z",
+      "sample_id": "SYNTH-UPSTREAM-01",
+      "flux_mol_s": 0.00019
+    }
+  ],
+  "oxygen_isotopes": [
+    {
+      "timestamp": "2026-12-08T10:00:00Z",
+      "sample_id": "SYNTH-UPSTREAM-01",
+      "observed_m32_m34_m36": [
+        0.2,
+        0.3,
+        0.5
+      ],
+      "background_m32_m34_m36": [
+        0.01,
+        0.01,
+        0.01
+      ],
+      "natural_abundance_m32_m34_m36": [
+        0.2,
+        0.3,
+        0.5
+      ],
+      "instrument_response_matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "water_18o_enrichment_fraction": 0.01
+    }
+  ],
+  "mass_balance": [
+    {
+      "system_boundary_defined": true,
+      "all_fluxes_accounted": true,
+      "carbon_in_mol": 10,
+      "carbon_out_mol": 6,
+      "carbon_accumulation_mol": 4,
+      "oxygen_in_mol": 20,
+      "oxygen_out_mol": 12,
+      "oxygen_accumulation_mol": 8,
+      "carbon_tolerance_mol": 0.001,
+      "oxygen_tolerance_mol": 0.001
+    }
+  ],
+  "hydrogen": {
+    "policy": {
+      "gas_fraction_sum_tolerance": 0.001,
+      "max_gap_seconds": 900
+    },
+    "inventory_timeseries": [
+      {
+        "timestamp": "2026-12-08T10:00:00Z",
+        "sample_id": "SYNTH-H2-01",
+        "system_id": "SYNTH-H2-SYS",
+        "h2_mole_fraction": 0.1,
+        "total_pressure_pa": 101325,
+        "pressure_basis": "absolute",
+        "headspace_volume_m3": 0.01,
+        "temperature_k": 298.15,
+        "dissolved_h2_mol": 0.00001
+      },
+      {
+        "timestamp": "2026-12-08T10:10:00Z",
+        "sample_id": "SYNTH-H2-01",
+        "system_id": "SYNTH-H2-SYS",
+        "h2_mole_fraction": 0.11,
+        "total_pressure_pa": 101325,
+        "pressure_basis": "absolute",
+        "headspace_volume_m3": 0.01,
+        "temperature_k": 298.15,
+        "dissolved_h2_mol": 0.000011
+      }
+    ],
+    "production_flux": [
+      {
+        "timestamp": "2026-12-08T10:00:00Z",
+        "sample_id": "SYNTH-H2-01",
+        "flux_mol_s": 0.00002,
+        "method": "SYNTHETIC_DIRECT_GC"
+      }
+    ],
+    "uptake_flux": [
+      {
+        "timestamp": "2026-12-08T10:00:00Z",
+        "sample_id": "SYNTH-H2-01",
+        "flux_mol_s": 0.000003,
+        "method": "SYNTHETIC_DIRECT_GC"
+      }
+    ],
+    "gas_composition": [
+      {
+        "timestamp": "2026-12-08T10:00:00Z",
+        "basis": "dry",
+        "components": {
+          "H2": 0.1,
+          "N2": 0.7,
+          "Ar": 0.2
+        }
+      }
+    ],
+    "hydrogenase_evidence": [
+      {
+        "sample_id": "SYNTH-H2-01",
+        "organism_or_strain": "SYNTHETIC_REFERENCE_SYSTEM",
+        "evidence_level": "activity",
+        "method": "SYNTHETIC_ASSAY",
+        "timestamp": "2026-12-08T10:00:00Z",
+        "direct_h2_measurement": true
+      }
+    ],
+    "hydrogen_atom_balance": [
+      {
+        "system_boundary_defined": true,
+        "all_hydrogen_fluxes_accounted": true,
+        "hydrogen_in_mol_atoms": 4,
+        "hydrogen_out_mol_atoms": 2,
+        "hydrogen_accumulation_mol_atoms": 2,
+        "hydrogen_tolerance_mol_atoms": 0.001
+      }
+    ]
+  },
+  "argon": {
+    "policy": {
+      "gas_fraction_sum_tolerance": 0.001,
+      "max_gap_seconds": 900,
+      "min_calibration_r_squared": 0.995
+    },
+    "inventory_timeseries": [
+      {
+        "timestamp": "2026-12-08T10:00:00Z",
+        "system_id": "SYNTH-AR-SYS",
+        "ar_mole_fraction": 0.0093,
+        "total_pressure_pa": 101325,
+        "pressure_basis": "absolute",
+        "headspace_volume_m3": 0.01,
+        "temperature_k": 298.15
+      },
+      {
+        "timestamp": "2026-12-08T10:10:00Z",
+        "system_id": "SYNTH-AR-SYS",
+        "ar_mole_fraction": 0.0094,
+        "total_pressure_pa": 101325,
+        "pressure_basis": "absolute",
+        "headspace_volume_m3": 0.01,
+        "temperature_k": 298.15
+      }
+    ],
+    "gas_composition": [
+      {
+        "basis": "dry",
+        "components": {
+          "Ar": 0.0093,
+          "N2": 0.7808,
+          "O2": 0.2095,
+          "CO2": 0.0004
+        }
+      }
+    ],
+    "isotope_ratios": [
+      {
+        "sample_id": "SYNTH-AR-01",
+        "method": "SYNTHETIC_MS",
+        "instrument_id": "SYNTH-AR-MS",
+        "timestamp": "2026-12-08T10:00:00Z",
+        "standard_id": "SYNTH-AR-STD",
+        "ratios": {
+          "40Ar/36Ar": 298.5,
+          "38Ar/36Ar": 0.188
+        },
+        "mass_bias_correction_applied": true,
+        "blank_correction_applied": true
+      }
+    ],
+    "mass_balance": [
+      {
+        "system_boundary_defined": true,
+        "all_argon_streams_accounted": true,
+        "argon_in_mol": 10,
+        "argon_out_mol": 8,
+        "argon_accumulation_mol": 2,
+        "tolerance_mol": 0.001
+      }
+    ]
+  },
+  "neon": {
+    "policy": {
+      "gas_fraction_sum_tolerance": 0.001,
+      "max_gap_seconds": 900,
+      "min_calibration_r_squared": 0.995
+    },
+    "gas_composition": [
+      {
+        "basis": "dry",
+        "components": {
+          "Ne": 0.000018,
+          "N2": 0.7808,
+          "O2": 0.2095,
+          "Ar": 0.0093,
+          "CO2": 0.000382
+        }
+      }
+    ],
+    "inventory_timeseries": [
+      {
+        "timestamp": "2026-12-08T10:00:00Z",
+        "sample_id": "SYNTH-NE-01",
+        "system_id": "SYNTH-NE-SYS",
+        "ne_mole_fraction": 0.000018,
+        "total_pressure_pa": 101325,
+        "pressure_basis": "absolute",
+        "headspace_volume_m3": 0.01,
+        "temperature_k": 298.15
+      },
+      {
+        "timestamp": "2026-12-08T10:10:00Z",
+        "sample_id": "SYNTH-NE-01",
+        "system_id": "SYNTH-NE-SYS",
+        "ne_mole_fraction": 0.000019,
+        "total_pressure_pa": 101325,
+        "pressure_basis": "absolute",
+        "headspace_volume_m3": 0.01,
+        "temperature_k": 298.15
+      }
+    ],
+    "isotope_ratios": [
+      {
+        "sample_id": "SYNTH-NE-01",
+        "method": "SYNTHETIC_MS",
+        "instrument_id": "SYNTH-NE-MS",
+        "timestamp": "2026-12-08T10:00:00Z",
+        "standard_id": "SYNTH-NE-STD",
+        "ratios": {
+          "20Ne/21Ne": 300,
+          "20Ne/22Ne": 9.8
+        },
+        "mass_bias_correction_applied": true,
+        "blank_correction_applied": true,
+        "interference_correction_applied": true,
+        "reference_composition": "SYNTHETIC_REFERENCE_ONLY"
+      }
+    ],
+    "mass_balance": [
+      {
+        "system_boundary_defined": true,
+        "all_neon_streams_accounted": true,
+        "neon_in_mol": 10,
+        "neon_out_mol": 7,
+        "neon_accumulation_mol": 3,
+        "tolerance_mol": 0.001
+      }
+    ]
+  },
+  "carbon": {
+    "policy": {
+      "max_gap_seconds": 900,
+      "min_calibration_r_squared": 0.995
+    },
+    "calibrations": [
+      {
+        "calibration_id": "SYNTH-CARBON-CAL-01",
+        "instrument_id": "SYNTH-CARBON-ANALYZER",
+        "method": "SYNTHETIC_LINEAR_CALIBRATION",
+        "standard_id": "SYNTH-CARBON-STD",
+        "calibrated_at": "2026-12-08T10:00:00Z",
+        "points": [
+          {
+            "reference": 0,
+            "observed": 0.01
+          },
+          {
+            "reference": 1,
+            "observed": 1.01
+          },
+          {
+            "reference": 2,
+            "observed": 2.01
+          }
+        ]
+      }
+    ],
+    "flux_timeseries": [
+      {
+        "timestamp": "2026-12-08T10:00:00Z",
+        "sample_id": "SYNTH-CARBON-01",
+        "flux_type": "gross_fixation",
+        "value": 1.2,
+        "unit": "mol_C_s",
+        "method": "SYNTHETIC_METHOD",
+        "calibration_id": "SYNTH-CARBON-CAL-01",
+        "calibration_status": "valid",
+        "carbon_basis": "mol_C",
+        "gross_or_net": "gross"
+      }
+    ],
+    "inventory_timeseries": [
+      {
+        "timestamp": "2026-12-08T10:00:00Z",
+        "sample_id": "SYNTH-CARBON-01",
+        "system_id": "SYNTH-CARBON-SYS",
+        "carbon_inventory_mol_atoms": 100,
+        "carbon_basis": "mol_C_atoms"
+      },
+      {
+        "timestamp": "2026-12-08T10:10:00Z",
+        "sample_id": "SYNTH-CARBON-01",
+        "system_id": "SYNTH-CARBON-SYS",
+        "carbon_inventory_mol_atoms": 101,
+        "carbon_basis": "mol_C_atoms"
+      }
+    ],
+    "isotope_tracing": [
+      {
+        "sample_id": "SYNTH-CARBON-01",
+        "timestamp": "2026-12-08T10:00:00Z",
+        "method": "SYNTHETIC_IRMS",
+        "instrument_id": "SYNTH-CARBON-IRMS",
+        "reference_material": "SYNTH-13C-STD",
+        "tracer_species": "natural_abundance",
+        "atom_fraction_13C": 0.011,
+        "baseline_atom_fraction_13C": 0.011,
+        "mass_bias_correction_applied": true,
+        "blank_correction_applied": true
+      }
+    ],
+    "material_characterization": null,
+    "mass_balance": [
+      {
+        "system_boundary_defined": true,
+        "all_carbon_streams_accounted": true,
+        "carbon_in_mol_atoms": 10,
+        "carbon_out_mol_atoms": 6,
+        "carbon_accumulation_mol_atoms": 4,
+        "tolerance_mol_atoms": 0.001
+      }
+    ],
+    "removal_accounting": null
+  },
+  "noble_gases": {
+    "policy": {
+      "gas_fraction_sum_tolerance": 0.001,
+      "min_calibration_r_squared": 0.995
+    },
+    "bulk_composition": [
+      {
+        "sample_id": "SYNTH-BULK-01",
+        "timestamp": "2026-12-08T10:00:00Z",
+        "basis": "dry",
+        "components": {
+          "He": 0.000005,
+          "Ne": 0.000018,
+          "Ar": 0.00934,
+          "N2": 0.7808,
+          "O2": 0.2095,
+          "CO2": 0.000337
+        }
+      }
+    ],
+    "isotope_signature": [
+      {
+        "gas": "He",
+        "sample_id": "SYNTH-HE-01",
+        "method": "SYNTHETIC_MS",
+        "instrument_id": "SYNTH-HE-MS",
+        "standard_id": "SYNTH-HE-STD",
+        "timestamp": "2026-12-08T10:00:00Z",
+        "ratios": {
+          "3He/4He": 0.0000014
+        },
+        "mass_bias_correction_applied": true,
+        "blank_correction_applied": true,
+        "interference_correction_applied": true,
+        "reference_composition": "SYNTHETIC_REFERENCE_ONLY"
+      },
+      {
+        "gas": "Ne",
+        "sample_id": "SYNTH-NE-01",
+        "method": "SYNTHETIC_MS",
+        "instrument_id": "SYNTH-NE-MS",
+        "standard_id": "SYNTH-NE-STD",
+        "timestamp": "2026-12-08T10:00:00Z",
+        "ratios": {
+          "20Ne/22Ne": 9.8,
+          "21Ne/22Ne": 0.03
+        },
+        "mass_bias_correction_applied": true,
+        "blank_correction_applied": true,
+        "interference_correction_applied": true,
+        "reference_composition": "SYNTHETIC_REFERENCE_ONLY"
+      },
+      {
+        "gas": "Ar",
+        "sample_id": "SYNTH-AR-01",
+        "method": "SYNTHETIC_MS",
+        "instrument_id": "SYNTH-AR-MS",
+        "standard_id": "SYNTH-AR-STD",
+        "timestamp": "2026-12-08T10:00:00Z",
+        "ratios": {
+          "40Ar/36Ar": 298.5,
+          "38Ar/36Ar": 0.188
+        },
+        "mass_bias_correction_applied": true,
+        "blank_correction_applied": true,
+        "interference_correction_applied": true,
+        "reference_composition": "SYNTHETIC_REFERENCE_ONLY"
+      }
+    ],
+    "inventory_timeseries": [
+      {
+        "timestamp": "2026-12-08T10:00:00Z",
+        "sample_id": "SYNTH-BULK-01",
+        "system_id": "SYNTH-NG-SYS",
+        "total_pressure_pa": 101325,
+        "pressure_basis": "absolute",
+        "headspace_volume_m3": 0.01,
+        "temperature_k": 298.15,
+        "compressibility_factor": 1,
+        "mole_fractions": {
+          "He": 0.000005,
+          "Ne": 0.000018,
+          "Ar": 0.00934
+        },
+        "dissolved_mol_by_species": {
+          "He": 0,
+          "Ne": 0,
+          "Ar": 0
+        }
+      },
+      {
+        "timestamp": "2026-12-08T10:10:00Z",
+        "sample_id": "SYNTH-BULK-01",
+        "system_id": "SYNTH-NG-SYS",
+        "total_pressure_pa": 101500,
+        "pressure_basis": "absolute",
+        "headspace_volume_m3": 0.01,
+        "temperature_k": 298.15,
+        "compressibility_factor": 1,
+        "mole_fractions": {
+          "He": 0.0000051,
+          "Ne": 0.000019,
+          "Ar": 0.0094
+        },
+        "dissolved_mol_by_species": {
+          "He": 0,
+          "Ne": 0,
+          "Ar": 0
+        }
+      }
+    ],
+    "recovery_performance": [
+      {
+        "gas": "He",
+        "sample_id": "SYNTH-REC-HE",
+        "system_boundary_defined": true,
+        "all_species_streams_accounted": true,
+        "feed_species_mol": 100,
+        "product_species_mol": 80,
+        "tail_species_mol": 15,
+        "measured_loss_species_mol": 3,
+        "species_accumulation_mol": 2,
+        "tolerance_mol": 0.001,
+        "product_mole_fraction": 0.999,
+        "energy_input_kwh": 2
+      },
+      {
+        "gas": "Ne",
+        "sample_id": "SYNTH-REC-NE",
+        "system_boundary_defined": true,
+        "all_species_streams_accounted": true,
+        "feed_species_mol": 100,
+        "product_species_mol": 75,
+        "tail_species_mol": 20,
+        "measured_loss_species_mol": 3,
+        "species_accumulation_mol": 2,
+        "tolerance_mol": 0.001,
+        "product_mole_fraction": 0.995,
+        "energy_input_kwh": 3
+      },
+      {
+        "gas": "Ar",
+        "sample_id": "SYNTH-REC-AR",
+        "system_boundary_defined": true,
+        "all_species_streams_accounted": true,
+        "feed_species_mol": 100,
+        "product_species_mol": 90,
+        "tail_species_mol": 7,
+        "measured_loss_species_mol": 2,
+        "species_accumulation_mol": 1,
+        "tolerance_mol": 0.001,
+        "product_mole_fraction": 0.9995,
+        "energy_input_kwh": 1
+      }
+    ]
+  }
+}
