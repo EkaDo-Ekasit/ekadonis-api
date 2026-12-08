@@ -1,0 +1,54 @@
+{
+  "room": "Genome & Epigenome Atlas",
+  "link_semantics": "DOCUMENTED_RELATIONSHIP_OR_RESEARCH_HYPOTHESIS; NOT AUTOMATIC_CAUSATION",
+  "links": [
+    {
+      "from": "HUMAN_NUCLEAR_GENOME",
+      "to": "GENE_ANNOTATION",
+      "type": "ANNOTATION_CONTEXT",
+      "evidence_status": "PENDING_REVIEW"
+    },
+    {
+      "from": "HUMAN_NUCLEAR_GENOME",
+      "to": "DNA_METHYLATION",
+      "type": "EPIGENETIC_REGULATION",
+      "evidence_status": "PENDING_REVIEW"
+    },
+    {
+      "from": "HUMAN_NUCLEAR_GENOME",
+      "to": "HISTONE_MODIFICATION",
+      "type": "CHROMATIN_REGULATION",
+      "evidence_status": "PENDING_REVIEW"
+    },
+    {
+      "from": "HUMAN_NUCLEAR_GENOME",
+      "to": "CHROMATIN_ACCESSIBILITY",
+      "type": "REGULATORY_ACCESSIBILITY",
+      "evidence_status": "PENDING_REVIEW"
+    },
+    {
+      "from": "MITOCHONDRIAL_GENOME",
+      "to": "MITOCHONDRIAL_REFERENCE_NC_012920_1",
+      "type": "REFERENCE_SEQUENCE",
+      "evidence_status": "PENDING_REVIEW"
+    },
+    {
+      "from": "NONCODING_RNA",
+      "to": "GENE_ANNOTATION",
+      "type": "TRANSCRIPTIONAL_REGULATION",
+      "evidence_status": "PENDING_REVIEW"
+    },
+    {
+      "from": "CELL_TYPE_SPECIFIC_EPIGENOME",
+      "to": "CHROMATIN_ACCESSIBILITY",
+      "type": "TISSUE_CONTEXT",
+      "evidence_status": "PENDING_REVIEW"
+    }
+  ],
+  "global_constraints": [
+    "Association is not causation.",
+    "Preclinical is not clinical.",
+    "Simulation is not biological execution.",
+    "Preserve species boundaries."
+  ]
+}
