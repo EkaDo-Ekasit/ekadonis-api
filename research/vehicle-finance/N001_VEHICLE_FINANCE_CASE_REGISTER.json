@@ -1,0 +1,30 @@
+{
+  "record_id": "N001-VEHICLE-FINANCE-CASE-REGISTER-001",
+  "canonical_version": "NO_VERSION",
+  "mode": "SIMULATION_ONLY",
+  "state": "EMPTY_TEMPLATE_AWAITING_VERIFIED_INPUT",
+  "cases": [],
+  "customers": [],
+  "vehicles": [],
+  "ownership_checks": [],
+  "encumbrance_checks": [],
+  "valuations": [],
+  "affordability_reviews": [],
+  "compliance_approvals": [],
+  "offers": [],
+  "contracts": [],
+  "payments": [],
+  "custody_events": [],
+  "release_events": [],
+  "complaints": [],
+  "incidents": [],
+  "rules": [
+    "No real customer or vehicle data stored in this template.",
+    "Never place ID scans, registration documents, VIN, plates, bank details or precise location in GitHub or public discussion boards.",
+    "24-hour enquiry is not 24-hour pledge acceptance or loan approval.",
+    "Classify product and confirm authorization before offer or contract.",
+    "Pawnshop prohibited-hour restriction applies to licensed pawn transactions; do not assume another product label bypasses law.",
+    "Unknown owner, co-owner consent, encumbrance, stolen status, legal basis, rate, fee or insurance evidence remains HOLD.",
+    "All sample data must be labelled SYNTHETIC_ONLY_NOT_REAL_CUSTOMER_OR_VEHICLE_DATA."
+  ]
+}
