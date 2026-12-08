@@ -69,3 +69,9 @@ The six-room atlas uses HIPPOCAMPUS as a shared provenance and retrieval design 
 Canonical design and connector contract are maintained in [Draft PR #85](https://github.com/EkaDo-Ekasit/ekadonis-api/pull/85) and [Draft PR #86](https://github.com/EkaDo-Ekasit/ekadonis-api/pull/86). These links are review references until merged. Routing is metadata-only; no automatic fanout, clinical validation, biological simulation or private-data export is implied.
 
 Governance: ADD_MORE_NEVER_ERASE; VERIFY_BEFORE_INTEGRATION; USER_PROVIDED != VERIFIED; UNKNOWN_SOURCE = HOLD.
+
+
+## Additional organ-domain module — Liver Atlas (2026-12-09)
+
+The original six shared rooms remain unchanged in identity and scope. A separate seventh organ-domain module is added at [07-liver-atlas](./07-liver-atlas/README.md). It records human liver microanatomy, portal-to-central blood flow, counter-directional bile flow, cell populations, zonation, metabolism, immune niches and regeneration literature. Its cross-links to the six rooms are typed, non-causal research references. The 2026 human live-donor spatial atlas is used with donor/species/assay limitations; mouse zonation is not silently transferred to humans. Structural CI is read-only and does not validate biological or clinical claims.
+
