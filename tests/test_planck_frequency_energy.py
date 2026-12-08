@@ -2,6 +2,7 @@ import json
 import subprocess
 import sys
 import unittest
+from decimal import Decimal
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -30,6 +31,13 @@ class PlanckFrequencyEnergyTests(unittest.TestCase):
             int(inputs["F2"]["frequency_Hz"]) // int(inputs["F1"]["frequency_Hz"]),
             10**12,
         )
+
+    def test_period_is_reciprocal_frequency(self):
+        periods = {row["id"]: row for row in self.data["period_results"]}
+        self.assertEqual(Decimal(periods["F1"]["period_s"]), Decimal(1) / Decimal(787))
+        self.assertEqual(Decimal(periods["F2"]["period_s"]), Decimal(1) / Decimal("787e12"))
+        self.assertEqual(Decimal(periods["F1"]["period_ms"]), Decimal(periods["F1"]["period_s"]) * 1000)
+        self.assertEqual(Decimal(periods["F2"]["period_fs"]), Decimal(periods["F2"]["period_s"]) * Decimal("1e15"))
 
     def test_synthetic_firewall(self):
         self.assertTrue(self.data["validation"]["synthetic_fixture"])
