@@ -270,6 +270,24 @@
       "workflow": "N001 Time Gate Validation",
       "status": "PENDING_AFTER_SIX_ROOM_DOCUMENTATION_APPEND",
       "note": "Six room README files and architecture index updated with software-only pointers; exact-head CI required."
+    },
+    {
+      "workflow": "N001 Time Gate Validation",
+      "run_id": 48142127305,
+      "run_number": 25,
+      "result": "SUCCESS",
+      "head_commit": "cb7b9b7c7eeaf2523e694f13297579434c3fbad4",
+      "job": "validate-time-gate",
+      "steps": {
+        "Run time-gate regression tests": "success",
+        "Verify canonical gate probes": "success"
+      },
+      "scope": "42 explicit synthetic cases, 121-point Decimal sweep, six-room documentation cross-references; software-only validation."
+    },
+    {
+      "workflow": "N001 Time Gate Validation",
+      "status": "PENDING_AFTER_ROOM_CI_RECEIPT_APPEND",
+      "note": "Manifest receipt appended after run #25; exact-head CI required for the new manifest commit."
     }
   ],
   "account_rollout_checkpoint": {
@@ -365,6 +383,14 @@
     "write_scope": "APPEND_ONLY_DOCUMENT_REFERENCE",
     "biological_crosslink": false,
     "runtime_installation": false,
-    "automatic_fanout": false
+    "automatic_fanout": false,
+    "ci": {
+      "workflow": "N001 Time Gate Validation",
+      "run_id": 48142127305,
+      "run_number": 25,
+      "result": "SUCCESS",
+      "head_commit": "cb7b9b7c7eeaf2523e694f13297579434c3fbad4",
+      "job": "validate-time-gate"
+    }
   }
 }
