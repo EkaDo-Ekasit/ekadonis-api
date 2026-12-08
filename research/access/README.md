@@ -68,3 +68,13 @@ Thailand-specific legal references are documented in `N001_DOOR_DIRECTION.md`; a
 - Tests: `tests/test_door_surface.py`
 
 Record substrate, texture, tactile profile, finish, location and tested performance separately. Unknown or unverified claims remain HOLD. Never modify a listed fire-door assembly without explicit listing/manufacturer and authority approval.
+
+
+## N001 Door Ring — additive ring-fitting reference
+
+- [Machine-readable specification](N001_DOOR_RING_SYSTEM.json)
+- [Research and screening note](N001_DOOR_RING.md)
+- Validator: `scripts/door_ring.py`
+- Tests: `tests/test_door_ring.py`
+
+Record ring function, construction, mounting, material, geometry, fastener evidence and product-specific tests separately. Screen pinch/entrapment, snagging, projection, egress and accessibility. A ring fitting is not a lock or access credential. Unknown evidence remains HOLD; no physical installation or certification is claimed.
