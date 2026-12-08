@@ -25,6 +25,9 @@ python scripts/validate_ion_matrix.py --require-source-files
 
 The strict file-presence option is intentionally not used in this PR's CI because the four canonical source records are currently on separate open PR branches (#30-#33). Metadata validation must not be misreported as proof that those files are already present in the base branch.
 
+## Source reconciliation
+Citation IDs that cannot yet be matched to a bibliographic source are retained in `source_register` with `status: UNKNOWN_SOURCE_HOLD`, an empty URL, and a mandatory hold boundary. The validator rejects unresolved IDs absent from the register and rejects invented URLs for HOLD entries.
+
 ## Governance
 - This is static reference validation, not biological/clinical validation.
 - No supplement dosing, diagnosis, chemical preparation, wet-lab execution, or instrument control.
