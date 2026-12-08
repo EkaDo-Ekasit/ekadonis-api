@@ -4,6 +4,7 @@ on:
   pull_request:
     branches:
       - n001-bridge-live
+      - n001-travel-luggage-20261209
     paths:
       - "research/travel-luggage/**"
       - "tests/test_travel_luggage.py"
@@ -11,6 +12,7 @@ on:
   push:
     branches:
       - n001-travel-luggage-20261209
+      - n001-travel-luggage-red-20261209
     paths:
       - "research/travel-luggage/**"
       - "tests/test_travel_luggage.py"
@@ -27,6 +29,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Parse red colorway JSON and luggage schema
+        run: |
+          python -m json.tool research/travel-luggage/TRAVEL_BAG_SCHEMA.json > /dev/null
+          python -m json.tool research/travel-luggage/RED_COLORWAY_ADDENDUM.json > /dev/null
       - name: Run synthetic travel luggage tests
         run: python -m unittest discover -s tests -p 'test_travel_luggage.py' -v
       - name: Validate travel luggage metadata
