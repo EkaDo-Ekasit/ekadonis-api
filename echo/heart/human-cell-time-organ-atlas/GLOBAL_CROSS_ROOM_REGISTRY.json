@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; O2_CO2_H2_ARGON_CARBON_CHO_INTEGRATED_VALIDATION_AUTHORED; CI_SUCCESS; NO_LOCAL_CHO_DATA",
+  "status": "APPEND_ONLY; CARBON_HYDROGEN_OXYGEN_ARGON_NEON_RESEARCH_AND_VALIDATION_CHAIN_AUTHORED; NEON_CI_SUCCESS; NO_LOCAL_NEON_DATA",
   "generated_on": "2026-12-08",
   "repository": {
     "name": "EkaDo-Ekasit/ekadonis-api",
@@ -13116,7 +13116,8 @@
       "CHO-CFE GitHub Actions run 48102329010 completed successfully: 7 CHO unit tests and 18 upstream validation tests reported OK; no local experimental dataset was supplied.",
       "Neon research module appended: industrial air separation and purification are recovery operations, not elemental synthesis.",
       "Natural neon stable isotopes 20Ne, 21Ne and 22Ne have reference abundances, but geological, cosmogenic and processed samples can differ.",
-      "No local neon gas composition, calibration, isotope-ratio or mass-balance dataset was supplied; CI validates software only."
+      "No local neon gas composition, calibration, isotope-ratio or mass-balance dataset was supplied; CI validates software only.",
+      "Neon workflow run 48103140833 completed successfully: 6 Neon-specific tests and 18 upstream validation tests passed; this is software QC only, with no local Neon sample or isotope dataset."
     ],
     "mdp_orf_coordinate_audit": {
       "audit_file": "MDP_ORF_NUMT_COORDINATE_AUDIT.json",
@@ -13330,6 +13331,16 @@
       "SRC_NEON_NIST_CALIBRATION"
     ],
     "rooms_updated": 6,
-    "status": "CODE_AUTHORED; CI_PENDING; NO_LOCAL_NEON_DATA"
+    "status": "CI_SUCCESS; NEON_TESTS_6_PASS; UPSTREAM_TESTS_18_PASS; NO_LOCAL_NEON_DATA",
+    "workflow_run": {
+      "run_id": 48103140833,
+      "run_number": 1,
+      "conclusion": "success",
+      "head_sha": "359e9d3cc601db1536ca73840ef14ef196531802",
+      "url": "https://github.com/EkaDo-Ekasit/ekadonis-api/actions/runs/48103140833",
+      "neon_tests": 6,
+      "upstream_validation_tests": 18,
+      "total_tests": 24
+    }
   }
 }
