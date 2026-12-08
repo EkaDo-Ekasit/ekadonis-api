@@ -1,5 +1,8 @@
 name: N001 Promethium Reference Validation
 on:
+  push:
+    branches:
+      - 'n001-promethium-pm61-reference-20261209'
   pull_request:
     paths:
       - 'research/elements/promethium/**'
