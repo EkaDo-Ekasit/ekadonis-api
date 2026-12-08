@@ -94,3 +94,5 @@ Documentation pointer only. This register does not alter cross-organ signal evid
 - [Research and screening note](../../../../research/transport/N001_TRANSPORT_SYSTEM.md)
 
 Documentation pointer only. Transport route events are not biological signals and do not alter cross-organ evidence or room permissions.
+
+- [Transport asset intake register](../../../../research/transport/N001_TRANSPORT_ASSET_REGISTER.json) — empty template for logistics evidence; biological data and permissions remain separate.
