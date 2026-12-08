@@ -177,3 +177,11 @@ Forklift equipment is distinct from transported cargo. The register is empty; no
 - [Empty event register](research/catering/N001_CATERING_EVENT_REGISTER.json)
 
 Wedding, banquet and event catering workflow; register remains empty until verified event data is supplied.
+
+
+## N001 Vehicle Collateral Finance
+- [Legal research and service workflow](research/vehicle-finance/N001_VEHICLE_COLLATERAL_FINANCE.md)
+- [Machine-readable specification](research/vehicle-finance/N001_VEHICLE_COLLATERAL_FINANCE_SYSTEM.json)
+- [Empty case register](research/vehicle-finance/N001_VEHICLE_FINANCE_CASE_REGISTER.json)
+
+24-hour inquiry intake is distinct from legally permitted loan execution, pawn acceptance, custody and release. Simulation only.
