@@ -1,0 +1,248 @@
+{
+  "record_id": "N001-HO67-REF-001",
+  "canonical_version": "NO_VERSION",
+  "title": "Holmium (Ho) — Elemental, Isotopic, Materials and Radiological Reference",
+  "mode": "SIMULATION_ONLY",
+  "status": "DRAFT_EVIDENCE_REGISTER",
+  "identity": {
+    "name": "Holmium",
+    "symbol": "Ho",
+    "atomic_number": 67,
+    "group": "lanthanides",
+    "period": 6,
+    "block": "f",
+    "standard_atomic_weight": "164.930329(5)",
+    "cas": "7440-60-0",
+    "pubchem_cid": 23988,
+    "electron_configuration": "[Xe] 4f11 6s2",
+    "common_oxidation_state": "+3",
+    "state_at_20C": "solid",
+    "appearance": "bright silvery metal"
+  },
+  "isotopes": {
+    "natural": {
+      "isotope": "165Ho",
+      "atomic_mass_u": "164.930329(5)",
+      "natural_abundance_fraction": 1,
+      "stability": "stable",
+      "provenance": "CIAAW and NIST"
+    },
+    "radionuclides": [
+      {
+        "isotope": "166Ho",
+        "half_life": "26.8 h",
+        "decay": "beta-minus with gamma emission",
+        "status": "radioactive medical/research isotope",
+        "use_context": "Holmium-166-loaded microspheres have been used in transarterial radioembolization research and clinical practice in some jurisdictions; regulatory status and indications are jurisdiction-specific."
+      },
+      {
+        "isotope": "163Ho",
+        "half_life": "approximately 4570 y",
+        "decay": "electron capture",
+        "status": "radioactive isotope",
+        "use_context": "specialized nuclear/physics research; not a natural stable isotope"
+      }
+    ],
+    "firewall": "Do not conflate stable naturally occurring 165Ho with radioactive 166Ho or other radionuclides. Isotope identity, activity, decay data and regulatory status must be separately sourced."
+  },
+  "chemistry": {
+    "family": "rare-earth lanthanide",
+    "common_oxidation_state": "+3",
+    "ion": "Ho3+",
+    "compounds": "Oxides, hydroxides and inorganic salts occur; compound-specific solubility and hazards must be assessed independently.",
+    "no_assumed_biological_role": true,
+    "nutrition_status": "No established essential biological or nutritional role; do not add Ho to essential trace-element or physiological-ion lists."
+  },
+  "properties_and_applications": [
+    {
+      "domain": "magnetics",
+      "summary": "Holmium has a large magnetic moment and is used in specialized magnetic materials and research contexts.",
+      "evidence_level": "established_materials_application"
+    },
+    {
+      "domain": "laser_materials",
+      "summary": "Holmium-doped solid-state laser materials (including Ho:YAG) are used in technical and medical laser systems.",
+      "evidence_level": "established_technology"
+    },
+    {
+      "domain": "neutron_absorption",
+      "summary": "Holmium has a high thermal-neutron absorption capability and has been used in nuclear-control materials.",
+      "evidence_level": "established_materials_application"
+    },
+    {
+      "domain": "nuclear_medicine",
+      "summary": "Radioactive 166Ho microspheres have been used for transarterial radioembolization; beta emission supports local radiation and gamma emission plus paramagnetism can support imaging.",
+      "evidence_level": "clinical_use_in_some_jurisdictions; verify current local authorization and indication"
+    }
+  ],
+  "safety_and_exposure": {
+    "general": "Risk depends on chemical form, physical form, route, quantity and exposure conditions. Do not infer that all holmium compounds or radionuclides have the same hazard profile.",
+    "solid_metal": "Ames Laboratory safety data sheet reports solid forms under normal handling/use present few health hazards; this does not establish safety for dust, compounds, aerosols or radioactive forms.",
+    "occupational_boundary": "Dust/fume inhalation and uncontrolled release should be treated as occupational/environmental safety concerns; follow the specific current SDS and institutional controls.",
+    "radiological_boundary": "166Ho and other radionuclides require licensed radiological facilities, radiation protection and jurisdiction-specific authorization. This reference is not a handling, production, irradiation, dose-calculation or treatment protocol.",
+    "medical_boundary": "No patient selection, clinical dosing, administration, dosimetry or treatment recommendation is provided."
+  },
+  "environmental_context": {
+    "occurrence": "Holmium occurs as a minor constituent in rare-earth minerals including monazite and bastnaesite.",
+    "supply_chain": "Rare-earth supply and production concentration are supply-chain topics; values vary by year and source and should not be treated as fixed physical constants.",
+    "evidence_caveat": "No site-specific environmental concentration, bioavailability or ecological risk is inferred by this reference."
+  },
+  "cross_links": [
+    {
+      "target": "N001-ER68-REF",
+      "relation": "ADJACENT_LANTHANIDE",
+      "note": "Erbium atomic number 68; compare isotope and material properties without merging identities."
+    },
+    {
+      "target": "N001-DY66-REF",
+      "relation": "ADJACENT_LANTHANIDE",
+      "note": "Dysprosium atomic number 66; compare rare-earth magnetic-material context."
+    },
+    {
+      "target": "N001-ION-TRACE-MATRIX",
+      "relation": "NON_NUTRIENT_FIREWALL",
+      "note": "Ho3+ is not classified as an essential physiological ion or nutrient."
+    },
+    {
+      "target": "N001-MITOCHONDRIAL-REDOX",
+      "relation": "NO_COFACTOR_CLAIM",
+      "note": "No established physiological mitochondrial cofactor role."
+    },
+    {
+      "target": "M01-SPACE-STATION-SURVIVAL",
+      "relation": "MATERIALS_REFERENCE_ONLY"
+    },
+    {
+      "target": "M02-STARLIGHT-ONE",
+      "relation": "LASER_AND_OPTICAL_MATERIALS_REFERENCE"
+    },
+    {
+      "target": "M03-NEBULA-BRAIN",
+      "relation": "KNOWLEDGE_AND_PROVENANCE_INDEX"
+    },
+    {
+      "target": "M04-ERA-LOST-ARCHIVE",
+      "relation": "SOURCE_LINEAGE_ARCHIVE"
+    },
+    {
+      "target": "M05-SCIENCE-LAB",
+      "relation": "CHEMISTRY_ISOTOPE_AND_SAFETY_REFERENCE"
+    },
+    {
+      "target": "M06-COSMIC-EXPLORATION",
+      "relation": "NUCLEAR_AND_MATERIALS_CONTEXT"
+    }
+  ],
+  "governance": [
+    "ADD_MORE_NEVER_ERASE",
+    "VERIFY_BEFORE_INTEGRATION",
+    "USER_PROVIDED_NOT_EQUAL_VERIFIED",
+    "UNKNOWN_SOURCE_HOLD",
+    "SIMULATION_ONLY",
+    "NO_VERSION",
+    "PRESERVE_ORIGINAL_NAMES_AND_LINEAGE",
+    "SYNTHETIC_FIXTURES_SEPARATE_FROM_MEASURED_DATA"
+  ],
+  "safety_exclusions": [
+    "no holmium metal extraction, refining or separation procedures",
+    "no chemical synthesis recipes or reactive-compound preparation",
+    "no powder generation, aerosolization or exposure procedures",
+    "no neutron irradiation or radionuclide production instructions",
+    "no radioactive source handling, transport, storage or waste instructions",
+    "no radioembolization patient selection, activity calculation, administration or dosimetry protocol",
+    "no medical treatment recommendation",
+    "no site-specific environmental safety or contamination clearance without validated measurements"
+  ],
+  "sources": [
+    {
+      "id": "SRC-CIAAW-HO",
+      "organization": "Commission on Isotopic Abundances and Atomic Weights",
+      "title": "Holmium standard atomic weight and isotopic composition",
+      "url": "https://ciaaw.org/holmium.htm",
+      "supports": [
+        "standard atomic weight",
+        "monoisotopic status",
+        "165Ho natural abundance 100%",
+        "discovery history"
+      ]
+    },
+    {
+      "id": "SRC-NIST-HO",
+      "organization": "National Institute of Standards and Technology",
+      "title": "Atomic Data for Holmium",
+      "url": "https://physics.nist.gov/PhysRefData/Handbook/Tables/holmiumtable1.htm",
+      "supports": [
+        "atomic number 67",
+        "atomic weight",
+        "165Ho isotope data",
+        "atomic spectra"
+      ]
+    },
+    {
+      "id": "SRC-RSC-HO",
+      "organization": "Royal Society of Chemistry",
+      "title": "Holmium element information",
+      "url": "https://periodic-table.rsc.org/element/67",
+      "supports": [
+        "periodic properties",
+        "oxidation state +3",
+        "physical state",
+        "applications",
+        "no known biological role"
+      ]
+    },
+    {
+      "id": "SRC-PUBCHEM-HO",
+      "organization": "PubChem",
+      "title": "Holmium element and compound record CID 23988",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Holmium",
+      "supports": [
+        "element identifiers",
+        "CAS 7440-60-0",
+        "molecular mass",
+        "lanthanoid classification"
+      ]
+    },
+    {
+      "id": "SRC-AMES-HO-SDS",
+      "organization": "Ames Laboratory, U.S. Department of Energy",
+      "title": "Holmium Safety Data Sheet",
+      "url": "https://www.ameslab.gov/sites/default/files/inline-files/67_Holmium_SDS.pdf",
+      "supports": [
+        "solid-metal hazard caveats",
+        "physical-form-specific safety information"
+      ]
+    },
+    {
+      "id": "SRC-ICRP-HO166",
+      "organization": "International Commission on Radiological Protection",
+      "title": "ICRP Publication 141 — Occupational Intakes of Radionuclides: Part 4 (Holmium section)",
+      "url": "https://journals.sagepub.com/doi/pdf/10.1177/0146645319834139",
+      "supports": [
+        "holmium chemical forms",
+        "166Ho and other radionuclides",
+        "radiological intake context"
+      ]
+    },
+    {
+      "id": "SRC-REVIEW-HO166",
+      "organization": "Peer-reviewed review article",
+      "title": "New frontiers in radioembolization",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11456171/",
+      "supports": [
+        "166Ho microspheres",
+        "beta and gamma emissions",
+        "SPECT and MRI imaging context",
+        "CE-mark history as described by review"
+      ]
+    }
+  ],
+  "validation": {
+    "schema": "n001-lanthanide-reference-v1",
+    "require_isotope_firewall": true,
+    "require_nutritional_boundary": true,
+    "require_radiological_safety_boundary": true,
+    "require_authoritative_sources": true,
+    "require_no_operational_radiological_procedures": true
+  }
+}
