@@ -112,3 +112,20 @@ Sources:
 - BIPM SI defining constants: https://www.bipm.org/en/measurement-units/si-defining-constants
 
 **Boundary:** these sources support the general physics relation only. They do not assign a unit or meaning to the supplied `t=11.67`. Keep it `UNKNOWN_SOURCE_HOLD`; no phase or other derived quantity is calculated until the unit, semantic role, and physical model/reference state are specified.
+
+
+## Internal implementation discovery — meaning of `t=11.67`
+
+A read-only inspection of `EkaDo-Ekasit/ForyouMyson` on `main` found that `src/services/physics.ts` sets `INITIAL_EKADONIS_STATE.t = 11.67` and `T_range = [11.60, 11.70]`. Its `isTimeInWindow` function checks the inclusive condition `t >= range[0] && t <= range[1]`. Therefore, at the application-logic level, `11.67` is a **time-window gate parameter** and the static interval check returns `true`.
+
+The same code does **not** declare a unit for `t`, and it does not calculate a quantum phase from `Et/ħ`. The value is also used by `ExecutionVerificationLayer` as a selectable corridor value in a verification payload. Keep the unit unknown; do not interpret it as seconds or as a physical elapsed-time measurement.
+
+Read-only source references (blob SHAs recorded in the JSON addendum):
+- `src/services/physics.ts`: default `t`, interval and inclusive gate function
+- `src/App.tsx`: application derives the header gate state from `state.t`
+- `src/components/ExecutionVerificationLayer.tsx`: selectable `t=0` / `t=11.67` values; payload uses `selectedT`
+- `src/components/Header.tsx`: UI label describes the gate interval `[11.60,11.70]`
+
+### Separate implementation review finding
+
+The app initializes `state.t` to `11.67`, while `ExecutionVerificationLayer` initializes its separate local `selectedT` to `0`. The header therefore evaluates the state-based gate at 11.67, while the verification panel initially builds its payload with 0 until the corridor option is selected. This is a potential UI/state consistency mismatch, recorded for review only; no runtime code was modified.
