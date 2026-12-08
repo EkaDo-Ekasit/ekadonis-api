@@ -23,25 +23,34 @@
       ],
       "write_policy": "working branch only; no main writes by default",
       "last_audit": {
-        "timestamp": "2026-12-08T18:07:27+07:00",
+        "timestamp": "2026-12-08T18:09:38+07:00",
         "branch": "n001-bridge-live",
         "tree_entries": 1516,
         "files": 1364,
         "folders_including_root": 153,
         "related_research_paths_indexed": 176,
         "full_tree_ledger": "echo/events/ECHO_PROPAGATION_LEDGER_V2_2026-12-08T175241.json",
-        "status": "BASE_NUCLEOTIDE_AUDIT_SUCCESS; FANTOM5_ENHANCER_AUDIT_PENDING"
+        "status": "BASE_NUCLEOTIDE_AUDIT_SUCCESS; FANTOM5_ENHANCER_AUDIT_PENDING",
+        "branch_head": "7ca053d845af4d87b2dc8fc2563428d7edeb4dea"
       },
       "latest_nucleotide_audit": {
         "workflow_run_id": 48046607782,
         "workflow_run_url": "https://github.com/EkaDo-Ekasit/ekadonis-api/actions/runs/48046607782",
-        "status_at_snapshot": "PENDING",
+        "status_at_snapshot": "PENDING_RUN_7; BASE_RUN_1_SUCCESS",
         "enhanced_sources": [
           "FANTOM5 mm9 enhancer GRanges",
           "FOCS FANTOM5 mouse mm9 enhancer-promoter links"
         ],
         "enhancer_sequence_audit": "PENDING",
-        "human_mouse_firewall": "SEPARATE_NO_CROSS_SPECIES_COORDINATE_JOIN"
+        "human_mouse_firewall": "SEPARATE_NO_CROSS_SPECIES_COORDINATE_JOIN",
+        "base_run_id": 48045900876,
+        "enhanced_run_id": 48046607782,
+        "base_counts": {
+          "peak_intervals_passed": 41063,
+          "gene_intervals_passed": 26812,
+          "sequence_accessions_verified": 305
+        },
+        "crosslink_summary": "research/chromosome-crosslink/CHROMOSOME_FEATURE_CROSSLINK_SUMMARY_RUN034.tsv"
       },
       "nucleotide_audit_base_result": {
         "workflow_run_id": 48045900876,
