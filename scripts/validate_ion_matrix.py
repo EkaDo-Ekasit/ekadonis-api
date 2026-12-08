@@ -115,6 +115,11 @@ def validate(data: dict[str, Any], root: Path = ROOT, require_source_files: bool
             require(element_data.get("element", {}).get("atomic_number") == z, f"{item['symbol']}: element file atomic number mismatch")
     require(set(extension.get("elements", [])[i].get("id") for i in range(8)) == set(lanthanide_ids), "matrix/profile lanthanide node mismatch")
     checks.append("lanthanide 59-66 identities, source links and biological firewall")
+    routes = extension.get("room_routes", [])
+    require({item.get("room") for item in routes} == {"M01", "M02", "M03", "M04", "M05", "M06"}, "lanthanide room route set must cover M01-M06")
+    require(extension.get("room_route_policy") == "CONCEPTUAL_METADATA_ONLY_NO_AUTOMATIC_FANOUT", "lanthanide room route must remain metadata-only")
+    require(all(item.get("route") and item.get("allowed") for item in routes), "lanthanide room route metadata incomplete")
+    checks.append("conceptual M01-M06 room routing and no-fanout policy")
 
     material_edges = data.get("lanthanide_material_edges", [])
     require(len(material_edges) >= 6, "lanthanide material cross-links missing")
