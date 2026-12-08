@@ -75,7 +75,7 @@ def check_recovery_balance(record):
         return [_issue("NG_RECOVERY_FEED_INVALID","HIGH",{})]
     residual=record["feed_species_mol"]-record["product_species_mol"]-record["tail_species_mol"]-record["measured_loss_species_mol"]-record["accumulation_mol"]
     out=[]
-    if abs(residual)>record["tolerance_mol"]:
+    if _exceeds(abs(residual),record["tolerance_mol"]):
         out.append(_issue("NG_RECOVERY_BALANCE_FAILURE","HIGH",{
             "residual_mol":residual,"tolerance_mol":record["tolerance_mol"]}))
     recovery=record["product_species_mol"]/record["feed_species_mol"]
