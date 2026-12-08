@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; O2_CO2_H2_ARGON_INTEGRATED_VALIDATION_AUTHORED; CI_PENDING",
+  "status": "APPEND_ONLY; O2_CO2_H2_ARGON_CARBON_INTEGRATED_VALIDATION_AUTHORED; CI_PENDING",
   "original_terms_preserved": [
     "Humanin",
     "SHLP1–6",
@@ -952,6 +952,45 @@
       "BULK_CONCENTRATION_NOT_ISOTOPE_RATIO",
       "NET_INVENTORY_CHANGE_NOT_GROSS_SOURCE_OR_SINK",
       "NO_CLINICAL_EFFICACY_OR_INHALATION_ADVICE"
+    ]
+  },
+  "carbon_research_module": {
+    "cycle_id": "N001-CARBON-RESEARCH-2026-12-08",
+    "mode": "SIMULATION_ONLY",
+    "version": "NO_VERSION",
+    "atlas_json": "research/mitochondria-vesicle-cell-time/CARBON_RESEARCH_ATLAS_2026-12-08.json",
+    "atlas_markdown": "research/mitochondria-vesicle-cell-time/CARBON_RESEARCH_ATLAS_2026-12-08.md",
+    "engine": "research/mitochondria-vesicle-cell-time/n001_carbon_data_validation.py",
+    "schema": "research/mitochondria-vesicle-cell-time/n001_carbon_validation_input.schema.json",
+    "tests": "research/mitochondria-vesicle-cell-time/tests/test_n001_carbon_data_validation.py",
+    "workflow": ".github/workflows/n001-integrated-carbon-validation.yml",
+    "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/17",
+    "upstream_engines": [
+      "n001_argon_data_validation.py",
+      "n001_hydrogen_data_validation.py",
+      "n001_data_validation_engine.py"
+    ],
+    "new_nodes": 9,
+    "new_relationships": 9,
+    "source_ids": [
+      "SRC_CARBON_NOAA_CYCLE",
+      "SRC_CARBON_NASA_CYCLE",
+      "SRC_CARBON_CALVIN_CYCLE",
+      "SRC_CARBON_MINERALIZATION_2024",
+      "SRC_CARBON_MINERALIZATION_NATURE_2024",
+      "SRC_CARBON_GRAPHITE_NETL_2023",
+      "SRC_CARBON_GRAPHENE_REVIEW_2025",
+      "SRC_CARBON_MRV_IEAGHG_2024",
+      "SRC_CARBON_MRV_GHG_PROTOCOL",
+      "SRC_CARBON_BLACK_EPA_AP42"
+    ],
+    "rooms_updated": 6,
+    "guardrails": [
+      "CARBON_FIXATION_IS_ATOM_TRANSFER_NOT_ELEMENT_CREATION",
+      "HUMAN_CELLS_NOT_PHOTOSYNTHETIC_AUTOTROPHS",
+      "CARBONATE_MINERALIZATION_NOT_ELEMENTAL_CARBON",
+      "GROSS_FIXATION_NOT_NET_DURABLE_REMOVAL",
+      "NO_VERIFIED_CARBON_CREDIT_OR_PERMANENCE_CLAIM"
     ]
   }
 }
