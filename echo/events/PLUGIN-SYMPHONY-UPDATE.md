@@ -93,3 +93,10 @@ DISCOVER -> PERMISSION -> CAPTURE -> PRESERVE -> NORMALIZE -> VALIDATE -> ANALYZ
 - N001 retrospective integrity #188 / 48046832974: SUCCESS.
 - RUN034 base nucleotide audit #1 / 48045900876: SUCCESS; 41,063 peaks and 26,812 gene intervals matched exact mm9 reference slices.
 - RUN034 enhanced FANTOM5/FOCS audit #7 / 48046607782: PENDING. No enhancer interval PASS count claimed until artifact readback.
+
+
+## FANTOM5 enhanced RUN034 rerun — 2026-12-08T18:10:06+07:00
+- RUN034 #7 was cancelled while queued after pipeline changes.
+- Enhanced RUN034 #9 / ID 48047050790 is now IN_PROGRESS, currently downloading the exact mm9 reference package.
+- The run includes FANTOM5 mm9 enhancer GRanges extraction and FOCS candidate enhancer-promoter ID cross-reference.
+- No enhancer coordinates are reported PASS until the workflow artifact is completed and inspected.
