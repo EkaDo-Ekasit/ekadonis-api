@@ -115,3 +115,10 @@ Room 3 receives a documentation pointer only. Forklift and cargo records are not
 - [Machine-readable system](../../../../research/catering/N001_WEDDING_EVENT_CATERING_SYSTEM.json)
 
 Room 3 receives a documentation pointer only. Catering records are not biological evidence; no biological data, room permissions or runtime behavior are changed.
+
+
+## N001 Vehicle Collateral Finance — external reference
+- [Legal research and workflow](../../../../research/vehicle-finance/N001_VEHICLE_COLLATERAL_FINANCE.md)
+- [Machine-readable specification](../../../../research/vehicle-finance/N001_VEHICLE_COLLATERAL_FINANCE_SYSTEM.json)
+
+Room 3 receives a documentation pointer only. Vehicle finance records are not biological evidence; no biological data, permissions or runtime behavior are changed.

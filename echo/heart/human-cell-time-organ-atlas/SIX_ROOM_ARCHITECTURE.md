@@ -143,3 +143,10 @@ Documentation-only cross-room pointer; no biological cross-link, data change, ro
 - [Machine-readable system](../../../research/catering/N001_WEDDING_EVENT_CATERING_SYSTEM.json)
 
 Documentation-only pointer. Catering, supplier, guest and food-safety records are external operational records, not biological evidence or biological cross-links.
+
+
+## N001 Vehicle Collateral Finance — six-room reference
+- [Legal research and workflow](../../../research/vehicle-finance/N001_VEHICLE_COLLATERAL_FINANCE.md)
+- [Machine-readable specification](../../../research/vehicle-finance/N001_VEHICLE_COLLATERAL_FINANCE_SYSTEM.json)
+
+Documentation-only pointer. Customer, vehicle, collateral and finance records are external operational records, not biological evidence or biological cross-links.
