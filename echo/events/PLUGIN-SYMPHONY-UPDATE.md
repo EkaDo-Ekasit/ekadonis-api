@@ -166,3 +166,14 @@ DISCOVER -> PERMISSION -> CAPTURE -> PRESERVE -> NORMALIZE -> VALIDATE -> ANALYZ
 - Supabase organization, project and region preserved; refreshed quote USD 0/month, project not created pending explicit price acknowledgement.
 - Slack: no accessible workspace. Gmail: 4 keyword threads found, search only; Outlook: 0. Data settings read error. Apple Music metadata only; no playlist editing. Spotify connector unavailable. Binance read-only; no trade. Flight Network search awaits destination/date.
 - No side effects on mail, playlists, trades, bookings, database creation, wet-lab or runtime. Human approval gates retained.
+
+
+## Plugin Symphony — N001-ECHO-SLPM-CARDIAC-METABOLIC-20261208-02 (2026-12-08T19:00:21.685+07:00)
+- GitHub: created new research report, external dataset intake TSV and nucleotide coordinate validation gate; appended chromosome registry, documentary lineage matrix, prior report, development README, parent mitochondrial capsule, board update and manifest on `n001-bridge-live`. Main untouched.
+- New sources: GSE267719/PRJNA1112451 (mouse Wnt2+ CPP lineage tracing, E8.5 label; assembly not established on GEO series page); PRJEB121250 (human cardiac multiome, paper reports 167,022 ATAC-QC nuclei and 508,040 union peaks on GRCh38-2020-A); PRJEB76689/E-MTAB-17440 (human spatial data); GSE240137 (mouse comparator, mm10-2020-A).
+- New nucleotide coordinates validated: NONE. 508,040 is a published peak count, not ingested/validated intervals. No new gene/enhancer/peak feature positions asserted.
+- Strict firewall: existing mm9, new mm10-2020-A, HESTA GRCh38.p12, human GRCh38-2020-A and GRCh38-3.0.0 remain separate until exact FASTA/contig/annotation provenance reconciled. No liftover or cross-species join.
+- Atlas datasets are expression/ATAC/spatial evidence; they do not directly measure blood flow, glucose flux, O2 delivery or ATP flux.
+- Supabase: organization `ekasit.emmaline@gmail.com's Org` / ID `iyqftrwqojsksexxttdr`; project `NEBULA-N001`; region `ap-southeast-1`; current quote `USD 0/month`; 0 projects. Not created; waiting for explicit acknowledgement of quoted price.
+- Slack: 0 accessible workspaces, no post. Gmail: 4 keyword threads, search only; no email sent. Outlook: 0 results. Data settings read failed internally. Apple Music catalog search only; no playlist editing. Spotify connector unavailable. Binance market overview read-only; no trade. Flight Network/Trip.com need destination and departure date. Tarot spread ID `63572612-88c6-4b52-8de6-b73d2df18dd1`, waiting for user to draw 3 cards.
+- No mail, playlist mutation, trade, purchase, flight booking, Supabase project creation, biological action or runtime activation.
