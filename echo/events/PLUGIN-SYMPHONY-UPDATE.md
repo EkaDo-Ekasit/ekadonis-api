@@ -149,3 +149,10 @@ DISCOVER -> PERMISSION -> CAPTURE -> PRESERVE -> NORMALIZE -> VALIDATE -> ANALYZ
 - Supabase cost re-quoted at USD 0/month for `ekasit.emmaline@gmail.com's Org`, `NEBULA-N001`, `ap-southeast-1`; zero projects exist; no creation until user acknowledges quote.
 - User's location context is city-level Nakhon Pathom. Destination and travel date missing; Flight Network search deferred; no route/time/venue claims invented. Playlist is waiting for trip context; Apple Music can prepare catalog-verified draft, not save automatically. Spotify connector not available in this session.
 - Slack workspace list empty; no Slack post. Data settings read failed internally. Binance has public market data only. No mail, playlist, trade or project mutation.
+
+
+## Glucose × oxygen integrated research Echo — 2026-12-08
+- GitHub-only research integration written to `research/metabolism/NEBULA_N001_GLUCOSE_OXYGEN_TRANSPORT_INTEGRATED_ECHO.txt`; parent mitochondrial Echo appended; Board updated.
+- Biology crosswalk: intestinal SGLT1/GLUT2 -> portal/liver -> tissue GLUTs (GLUT1/3 brain, GLUT4 muscle/adipose, GLUT1/4 heart) -> glycolysis -> MPC/PDH -> TCA -> ETC Complex IV consumes O2 -> ATP synthase. Separate O2 path: ventilation -> alveolar diffusion -> Hb -> cardiac output -> microcirculation -> tissue diffusion.
+- Evidence controls: SpO2 != CaO2/DO2/VO2/ATP; glucose availability and oxygen delivery are coupled but not interchangeable. Mature RBCs lack mitochondria. Candidate gene symbols remain functional labels only; no genomic coordinate claim.
+- Other connectors were not invoked because this task required no mail, trading, playlist, flight, database provisioning or external posting. No side-effect actions taken in those apps. No Slack post, email, trade, playlist mutation, Supabase project, wet-lab action or runtime activation.
