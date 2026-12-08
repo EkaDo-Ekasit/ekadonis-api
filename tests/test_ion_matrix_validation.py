@@ -55,6 +55,12 @@ class IonMatrixValidationTests(unittest.TestCase):
     def test_lanthanide_extension_has_eight_elements(self):
         self.assertEqual(len(self.data["lanthanide_extension"]["elements"]), 8)
 
+    def test_promethium_reuses_existing_reference_pr(self):
+        profile = json.loads((MATRIX.parent / "LANTHANIDE_59_66_REFERENCE.json").read_text(encoding="utf-8"))
+        pm = next(item for item in profile["elements"] if item["atomic_number"] == 61)
+        self.assertEqual(pm["source_artifact_pr"], 41)
+        self.assertEqual(pm["source_branch"], "n001-promethium-pm61-reference-20261209")
+
     def test_promethium_has_no_standard_atomic_weight(self):
         profile = json.loads((MATRIX.parent / "LANTHANIDE_59_66_REFERENCE.json").read_text(encoding="utf-8"))
         pm = next(item for item in profile["elements"] if item["atomic_number"] == 61)
