@@ -155,3 +155,5 @@ See the governance charter for the complete action matrix and current observed s
 
 ## N001 Transport System
 - [Vehicle / container / house transport model](research/transport/N001_TRANSPORT_SYSTEM.md) — simulation-only evidence workflow for vehicle compatibility, container handling, house-module lifting, route and site gates.
+
+- [Transport asset intake register](research/transport/N001_TRANSPORT_ASSET_REGISTER.json) — empty evidence-led template; no actual asset data entered.
