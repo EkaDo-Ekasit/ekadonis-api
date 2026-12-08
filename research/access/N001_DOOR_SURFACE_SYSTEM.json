@@ -1,0 +1,62 @@
+{
+  "record_id": "N001-DOOR-SURFACE-SYSTEM-001",
+  "parent": "1co-TGPSC-Hold / NEBULA N-001",
+  "canon": "NO_VERSION",
+  "mode": "SIMULATION_ONLY",
+  "status": "DESIGN_AND_MATERIAL_SCREENING_ONLY",
+  "paired_components": ["N001 MASTER KEY", "N001 MASTER LOCK", "N001 DOOR LATCH", "N001 DOOR DIRECTION"],
+  "purpose": "Describe tactile feel, substrate, finish, durability, cleanability, accessibility and fire-assembly constraints without claiming product certification.",
+  "surface_model": {
+    "texture": ["SMOOTH", "MATTE_MICROTEXTURE", "WOOD_GRAIN", "FABRIC_GRAIN", "EMBOSSED_PATTERN", "PERFORATED", "UNKNOWN"],
+    "tactile_profile": ["FLUSH", "LOW_RELIEF", "HIGH_RELIEF", "SOFT", "RIGID", "UNKNOWN"],
+    "finish": ["UNCOATED", "PAINTED", "POWDER_COATED", "LAMINATED", "VENEERED", "BRUSHED_METAL", "GLAZED", "UNKNOWN"],
+    "substrate": ["SOLID_WOOD", "ENGINEERED_WOOD", "STEEL", "ALUMINUM", "GLASS", "COMPOSITE", "OTHER", "UNKNOWN"],
+    "surface_location": ["PUSH_SIDE", "PULL_SIDE", "BOTH_SIDES", "EDGE", "LOWER_KICK_ZONE", "GLAZING", "UNKNOWN"]
+  },
+  "performance_screen": {
+    "abrasion": ["TESTED_PASS", "TESTED_FAIL", "NOT_TESTED", "UNKNOWN"],
+    "impact": ["TESTED_PASS", "TESTED_FAIL", "NOT_TESTED", "UNKNOWN"],
+    "moisture": ["TESTED_PASS", "TESTED_FAIL", "NOT_TESTED", "UNKNOWN"],
+    "chemical_cleaning": ["COMPATIBLE_TESTED", "INCOMPATIBLE_TESTED", "NOT_TESTED", "UNKNOWN"],
+    "corrosion": ["TESTED_PASS", "TESTED_FAIL", "NOT_TESTED", "UNKNOWN"],
+    "fire_assembly": ["CERTIFIED_ASSEMBLY_UNCHANGED", "ASSEMBLY_MODIFIED_OR_UNVERIFIED", "NOT_FIRE_RATED", "UNKNOWN"]
+  },
+  "accessibility_and_safety": {
+    "lower_swinging_door_push_side": "For ADA reference screening, keep the bottom 10 in (255 mm) smooth across the full width on the push side where applicable; account for stated exceptions and governing local requirements.",
+    "projections": "Screen for sharp edges, snag points, exposed fasteners, splinters, pinch points and protrusions into required clear width.",
+    "glazing": "Use durable visual markings where transparent door/panels could be mistaken for an opening; assess glare and contrast.",
+    "hardware": "Texture must not make handles, pulls, latches or controls difficult to grasp, identify or clean.",
+    "tactile_wayfinding": "Use tactile cues only where their purpose, placement and accessibility requirements are verified; do not add raised textures blindly."
+  },
+  "fire_and_assembly_rules": {
+    "tested_fire_door": "Do not sand, drill, route, laminate, veneer, repaint, recoat, add film, adhesive, kick plates or tactile attachments unless explicitly permitted by the door assembly listing/manufacturer and applicable authority.",
+    "rating": "Surface appearance alone cannot establish a fire-resistance rating.",
+    "thai_reference": "Check TIS 1335 Part 1-2567 for applicable fire-resistance testing of door/shutter assemblies and verify the certified complete assembly, not just the surface material.",
+    "unknown": "HOLD"
+  },
+  "decision_rules": {
+    "default": "HOLD",
+    "unknown_substrate_or_finish": "HOLD",
+    "unverified_performance_claim": "HOLD",
+    "fire_rated_assembly_modified_or_unknown": "HOLD",
+    "sharp_or_snagging_surface": "HOLD",
+    "accessibility_conflict": "HOLD",
+    "simulation_validity_is_not_certification": true
+  },
+  "simulation_contract": {
+    "valid_result": "SURFACE_PROFILE_RECORDED",
+    "hold_result": "HOLD_SURFACE_UNVERIFIED",
+    "physical_installation": false,
+    "fire_certification": false,
+    "accessibility_certification": false,
+    "product_performance_claim": false
+  },
+  "governance": ["ADD_MORE_NEVER_ERASE", "VERIFY_BEFORE_INTEGRATION", "UNKNOWN_SOURCE=HOLD", "SIMULATION_ONLY", "NO_VERSION"],
+  "external_references": [
+    "https://a.tisi.go.th/t/?n=7997",
+    "https://www.access-board.gov/guidelines-and-standards/buildings-and-sites/about-the-ada-standards/ada-standards/",
+    "https://www.access-board.gov/ada/guides/chapter-3-floor-and-ground-surfaces/",
+    "https://www.access-board.gov/ada/guides/chapter-4-entrances-doors-and-gates/",
+    "https://www1.bca.gov.sg/docs/default-source/universaldesign/udguide2016.pdf"
+  ]
+}

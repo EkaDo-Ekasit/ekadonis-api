@@ -58,3 +58,13 @@ Physical swing/handing and logical ingress/egress are separate fields. Direction
 
 
 Thailand-specific legal references are documented in `N001_DOOR_DIRECTION.md`; applicability depends on building/use classification and must be verified against official current law and the local authority. No compliance certification is claimed.
+
+
+## N001 Door Surface — additive material/tactile reference
+
+- [Machine-readable specification](N001_DOOR_SURFACE_SYSTEM.json)
+- [Research and screening note](N001_DOOR_SURFACE.md)
+- Validator: `scripts/door_surface.py`
+- Tests: `tests/test_door_surface.py`
+
+Record substrate, texture, tactile profile, finish, location and tested performance separately. Unknown or unverified claims remain HOLD. Never modify a listed fire-door assembly without explicit listing/manufacturer and authority approval.
