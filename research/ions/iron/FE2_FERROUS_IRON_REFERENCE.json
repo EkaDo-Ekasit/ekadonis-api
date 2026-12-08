@@ -146,5 +146,15 @@
       "url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2024.8819"
     }
   ],
-  "validation": "Source-attributed general reference. Clinical interpretation requires full iron profile, method-specific reference intervals, and qualified professional judgment."
+  "validation": "Source-attributed general reference. Clinical interpretation requires full iron profile, method-specific reference intervals, and qualified professional judgment.",
+  "cross_links": [
+    {
+      "record": "N001-ION-MATRIX-001",
+      "path": "research/ion-matrix/ION_TRACE_MATRIX.json",
+      "pull_request": 34,
+      "url": "https://github.com/EkaDo-Ekasit/ekadonis-api/pull/34",
+      "relationship": "bidirectional_reference_index",
+      "status": "CROSS_LINK_PENDING_MERGE"
+    }
+  ]
 }
