@@ -51,3 +51,37 @@ Photoelectrochemical systems may couple water oxidation (O2 evolution) with CO2 
 
 ## Evidence status
 Mechanism is literature-supported. No oxygen-generation apparatus, photosynthetic culture, isotope experiment or gas measurement was operated in this task. This is a research atlas and cross-room index, not experimental O2 production.
+
+ 
+## Measurement system: three independent streams (append-only, 2026-12-08)
+
+### A. O2 evolution and O2 exchange
+- Clark-type polarographic O2 electrode: suitable for liquid-phase dissolved-O2 rate measurements; retain sensor calibration, response time, temperature, stirring/mixing, chamber volume, light intensity and dark baseline.
+- MIMS: preferred when simultaneous O2 evolution and O2 uptake (respiration/photorespiration) must be resolved, or when isotopologues are measured.
+- Do not label a net O2 accumulation slope as gross O2 evolution without correcting for simultaneous O2 consumption. Record gross evolution, uptake and net balance as separate outputs where the method supports it.
+- Normalize explicitly (e.g., per chlorophyll, biomass, leaf area or cell number); never compare differently normalized rates as if identical.
+
+### B. CO2 uptake / carbon assimilation
+- IRGA gas exchange: quantify inlet/outlet CO2 with matched flow and chamber metadata; calibrate against reference gases, check zero/span, water-vapour correction and leaks.
+- Report net CO2 assimilation separately from gross carboxylation/fixation. Respiration, photorespiration, stomatal conductance and chamber leakage can change the net signal.
+- Keep CO2 flux independent from O2 sensor output; synchronize by sample_id and timestamp only after each stream passes its own QC.
+
+### C. Oxygen-atom source: stable-isotope tracing
+- Primary water-label arm: enrich substrate water with H2-18O, measure actual water 18O enrichment over time, and detect evolved O2 isotopologues by MIMS/IRMS: 16O2 (m/z 32), 16O18O (m/z 34), 18O2 (m/z 36).
+- A separate C-18O2 / H-C-18O3 arm can interrogate carbon/bicarbonate oxygen exchange. It must not be treated as a direct atom-origin proof without measuring oxygen-isotope exchange between dissolved inorganic carbon and water.
+- Apply natural-abundance, background, instrument discrimination and water-enrichment corrections. Record raw ion-current time series, standards, blank, uncertainty and isotope fraction calculations.
+- Classical labelled-water work supports water as the immediate source of evolved photosynthetic O2. A 2024 report argues for rapid bicarbonate-water oxygen-isotope exchange and a revised interpretation; classify it as CONTESTED / REPLICATION_REQUIRED, preserve the citation, and do not silently overwrite the established PSII mechanism.
+
+### Shared controls and metadata
+Light/dark comparison; biological blank or inactive-photosystem control; unlabeled baseline; gas-tightness/leak test; instrument calibration; independent biological and technical replicate identifiers. Record organism/species/strain, sample type, biomass/chlorophyll/leaf area, temperature, pH, irradiance/PPFD, CO2 concentration, gas flow, chamber volume, water isotope enrichment, time interval, instrument, calibration record, timezone and sample collection time.
+
+### Data contract
+Keep three independently versioned tables/streams:
+1. `o2_flux`: timestamp, sample_id, raw_signal, calibrated_o2, gross_evolution, uptake, net_o2, normalization_basis, qc_flag.
+2. `co2_flux`: timestamp, sample_id, inlet_co2, outlet_co2, flow, net_assimilation, gross_carboxylation_if_measured, normalization_basis, qc_flag.
+3. `oxygen_isotopes`: timestamp, sample_id, m32, m34, m36, water_18O_enrichment, corrected_18O_fraction, natural_abundance_correction, uncertainty, qc_flag.
+
+Join only on validated sample_id + timestamp; never collapse the three raw streams into one inferred variable. Preserve raw observations and all corrections as separate fields.
+
+### Evidence status
+Literature-based method architecture only. No local O2 sensor calibration, IRGA run, isotope experiment, sample analysis or wet-lab validation has been performed. Species firewall remains active: plants/algae/cyanobacteria photosynthesis is not a human-cell pathway.
