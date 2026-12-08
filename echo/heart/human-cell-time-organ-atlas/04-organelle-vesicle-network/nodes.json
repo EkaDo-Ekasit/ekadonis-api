@@ -89,7 +89,7 @@
     },
     {
       "id": "MULTIVESICULAR_BODY",
-      "status": "PENDING_SOURCE_AUDIT",
+      "status": "PENDING_PRIMARY_BIOGENESIS_AUDIT",
       "global_node_id": "N001:NODE:MULTIVESICULAR_BODY",
       "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:MULTIVESICULAR_BODY",
       "evidence_grade": "U",
@@ -102,7 +102,7 @@
     },
     {
       "id": "EXTRACELLULAR_VESICLE",
-      "status": "PENDING_SOURCE_AUDIT",
+      "status": "CONSENSUS_GUIDELINE_SUPPORTED_DEFINITION; NOT_PRIMARY_EXPERIMENT",
       "global_node_id": "N001:NODE:EXTRACELLULAR_VESICLE",
       "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:EXTRACELLULAR_VESICLE",
       "evidence_grade": "C",
@@ -137,7 +137,7 @@
     },
     {
       "id": "EXOSOME",
-      "status": "PENDING_SOURCE_AUDIT",
+      "status": "HOLD_BIOGENESIS_NOT_DEMONSTRATED",
       "global_node_id": "N001:NODE:EXOSOME",
       "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:EXOSOME",
       "evidence_grade": "U",
