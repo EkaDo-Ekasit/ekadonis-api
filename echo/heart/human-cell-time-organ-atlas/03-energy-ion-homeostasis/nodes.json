@@ -1,0 +1,105 @@
+{
+  "room": "Energy & Ion Homeostasis",
+  "atlas_id": "N001-HUMAN-CELL-TIME-ORGAN-ATLAS",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "nodes": [
+    {
+      "id": "GLUCOSE",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "OXYGEN",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "GLYCOLYSIS",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "TCA_CYCLE",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "ELECTRON_TRANSPORT_CHAIN",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "OXIDATIVE_PHOSPHORYLATION",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "NAD_PLUS",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "NADH",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "ATP",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "ADP",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "AMP",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "PHOSPHATE",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "PROTON_GRADIENT",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "PH_BALANCE",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "NA_PLUS",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "K_PLUS",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "NA_K_ATPASE",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "CA2_PLUS",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "CALCIUM_STORES",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "MEMBRANE_POTENTIAL",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "MITOCHONDRIAL_FUNCTION",
+      "status": "PENDING_SOURCE_AUDIT"
+    }
+  ],
+  "scope": "Cellular substrate use, redox couples, oxidative phosphorylation, adenylate energy state, phosphate/proton balance and sodium, potassium and calcium gradients.",
+  "required_metadata": [
+    "species",
+    "reference_assembly_or_accession",
+    "tissue",
+    "cell_type",
+    "assay",
+    "sample_time",
+    "source_id",
+    "evidence_grade"
+  ],
+  "unknown_policy": "UNKNOWN_SOURCE=HOLD"
+}
