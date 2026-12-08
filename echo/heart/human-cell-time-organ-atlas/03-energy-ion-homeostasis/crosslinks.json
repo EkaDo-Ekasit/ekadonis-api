@@ -189,6 +189,37 @@
         "SRC_NCBI_DATASETS_GRCH38_P14"
       ],
       "appended": true
+    },
+    {
+      "relation_id": "N001:REL:REFERENCE_ACQUISITION:03",
+      "from": "RHNUMTS2_ORIGINAL_HG18_WORKBOOK_AND_GRCH38_P14_FULL_FASTA",
+      "to": "N001_REFERENCE_ACQUISITION_WORKFLOW",
+      "type": "REFERENCE_ACQUISITION_PROVENANCE_AND_EVIDENCE_GATE",
+      "from_node_id": "N001:NODE:RHNUMTS2_ORIGINAL_HG18_WORKBOOK",
+      "to_node_ids": [
+        "N001:NODE:GRCH38_P14_GENOMIC_FASTA",
+        "N001:NODE:N001_REFERENCE_ACQUISITION_WORKFLOW"
+      ],
+      "resource_paths": [
+        "reference/ACQUISITION_MANIFEST.json",
+        "reference/README_ACQUISITION.md",
+        ".github/workflows/n001-reference-acquisition.yml"
+      ],
+      "evidence_status": "WORKFLOW_AUTHORED; DOWNLOAD_PENDING; NO_ALIGNMENT_CLAIM",
+      "validation_status": "NOT_RUN",
+      "validation_notes": [
+        "Original RHNumtS.2 XLS remains hg18; preserve source bytes and all original coordinates.",
+        "GRCh38.p14 exact accession is GCF_000001405.40; download full genomic FASTA plus sequence report and checksums.",
+        "Manual workflow artifact is the transport layer; Git stores provenance and pipeline, not the multi-GB FASTA.",
+        "Liftover, peptide alignment, NUMT exclusion and genomic-origin promotion remain NOT_RUN / U_HOLD."
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_RHNUMTS2_ORIGINAL_WORKBOOK_2011",
+        "SRC_NCBI_GRCH38_P14_GENOME_PACKAGE"
+      ],
+      "appended": true
     }
   ],
   "global_constraints": [
