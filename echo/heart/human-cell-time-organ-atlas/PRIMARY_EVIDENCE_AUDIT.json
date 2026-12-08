@@ -606,6 +606,14 @@
       "source_type": "primary_research",
       "url": "https://pubmed.ncbi.nlm.nih.gov/15040831/",
       "scope": "FGF23 administration in rodent models altered serum phosphate, renal NaPi-2a, renal 1α-hydroxylase and 24-hydroxylase expression and circulating 1,25(OH)2D."
+    },
+    {
+      "source_id": "SRC_NC012920_GENBANK_MIRROR",
+      "title": "NC_012920.1 GenBank flatfile mirror",
+      "year": null,
+      "source_type": "reference_sequence_mirror",
+      "url": "https://github.com/lmtani/wf-human-mito/blob/main/NC_012920.1.gb",
+      "scope": "In-silico interval extraction; direct official byte-level comparison not performed."
     }
   ],
   "methodology": [
@@ -630,8 +638,8 @@
     {
       "audit_file": "MDP_ORF_NUMT_COORDINATE_AUDIT.json",
       "scope": "Humanin, MOTS-c, SHLP1-6; rCRS coordinate candidates, translation-code assessment and NUMT exclusion status",
-      "status": "COORDINATE_CANDIDATES_COMPILED; DIRECT_ALIGNMENT_AND_NUMT_EXCLUSION_NOT_RUN",
-      "decision": "No genomic-origin evidence promotion; retain U/HOLD for genomic origin, coordinate validation and NUMT exclusion."
+      "status": "REFERENCE_SEQUENCE_EXTRACTION_AND_TRANSLATION_CHECK_COMPLETE; NUMT_EXCLUSION_NOT_RUN",
+      "decision": "Coordinate/strand extraction and translation matching completed in silico; do not promote genomic origin until NUMT exclusion and sample provenance are assessed."
     }
   ]
 }
