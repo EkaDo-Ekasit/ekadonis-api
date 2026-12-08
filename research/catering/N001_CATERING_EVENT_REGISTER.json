@@ -1,0 +1,32 @@
+{
+  "record_id": "N001-CATERING-EVENT-REGISTER-001",
+  "canonical_version": "NO_VERSION",
+  "mode": "SIMULATION_ONLY",
+  "state": "EMPTY_TEMPLATE_AWAITING_VERIFIED_INPUT",
+  "events": [],
+  "clients": [],
+  "venues": [],
+  "menus": [],
+  "menu_items": [],
+  "suppliers": [],
+  "ingredients": [],
+  "batches": [],
+  "dietary_requirements": [],
+  "staff_assignments": [],
+  "equipment_allocations": [],
+  "quotations": [],
+  "change_orders": [],
+  "food_safety_logs": [],
+  "deliveries": [],
+  "incidents": [],
+  "invoices": [],
+  "rules": [
+    "Use event_id as the parent key across all event records.",
+    "Keep client personal data to the minimum necessary; do not store sensitive guest health details unless strictly required and access-controlled.",
+    "Allergen and dietary flags must be tied to a verified menu revision, supplier and cross-contact review.",
+    "Record actual guest count separately from estimates.",
+    "Supplier licence/notification applicability is determined by business model and local authority; do not infer from a venue booking.",
+    "Unknown source, temperature, allergen, venue or cost evidence remains HOLD_MISSING_DATA.",
+    "No live event, order, booking, payment or food-safety release is implied."
+  ]
+}
