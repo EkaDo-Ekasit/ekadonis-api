@@ -171,3 +171,15 @@ Corrections and additional evidence must be appended as new records or linked ad
 - External evidence requirements: NCBI GEO and Assembly Data Reports references are linked in the audit/addendum.
 - Chromosome biological mapping remains HOLD pending per-dataset species, assembly accession, sequence accession, coordinate system, source checksum and sample metadata.
 - No autonomous propagation, runtime activation, email sending, Supabase project creation or main-branch modification.
+
+
+## 10. Full-tree Echo and dataset assembly cross-link addendum — 2026-12-08T17:53:44+07:00
+
+- Full-tree ledger: `echo/events/ECHO_PROPAGATION_LEDGER_V2_2026-12-08T175241.json` — 1,364 files; 153 folders including root; deterministic path traversal and source blob SHA records. One batch timestamp; no original files rewritten.
+- Related repository research path index: `research/chromosome-crosslink/CHROMOSOME_REPOSITORY_FILE_INDEX_2026-12-08T175241.json` — 176 paths; file paths do not constitute chromosome-room IDs.
+- Dataset assembly links: `research/chromosome-crosslink/CHROMOSOME_DATASET_ASSEMBLY_LINKS_2026-12-08T175344.tsv` — seven mouse datasets mapped to mm9 / NCBI37 (MGSCv37) / GCF_000001635.18; HESTA GSE326326 mapped to GRCh38.p12 / GCF_000001405.38.
+- These are dataset-to-assembly context links, not feature-level coordinate matches. Coordinate-level gene/peak/ATAC/RNA/lineage edges remain HOLD.
+- Supabase: one organization, zero projects; no database or board write possible.
+- Gmail: four matching threads; Tera-era archive and Audit Ai thread read; Audit Ai concerns an Android audit-log app, not genomics. No mailbox writes.
+- Outlook: zero matches. Slack: two public/private research searches, zero matches. Spotify: Thai podcast search yielded no directly relevant genomics content; no library changes. Binance: not queried, as market data is outside this genomics task.
+- Main branch untouched; no emails/messages sent; no autonomous runtime or biological action.
