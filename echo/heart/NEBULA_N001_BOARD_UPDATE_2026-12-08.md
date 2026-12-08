@@ -305,3 +305,20 @@ Reference: NCBI GCF_000001635.18 / NCBI37 / MGSCv37 / mm9
 - Human feature-level gene/enhancer/peak coordinates have not yet been extracted and nucleotide-validated; status remains PENDING.
 - No human-to-mouse liftover or cross-species coordinate join is permitted.
 - Dataset metadata edge appended to research/chromosome-crosslink/SPECIES_FIREWALL_DATASET_LINKS_RUN034.tsv.
+
+
+## MULTI-PLATFORM + HUMAN SPECIES FIREWALL ADDENDUM — 2026-12-08 18:17 +07
+- Added a separate human HESTA gene-coordinate audit workflow RUN035 using GEO GSE326326 / GSM9629291 processed H5AD feature metadata and exact NCBI GRCh38.p12 reference GCF_000001405.38.
+- HESTA sample context: CS12-13, Embryo1, Section2. Processed H5AD listed at 199.0 MB; GEF at 5.1 GB; raw sequencing data not provided by GEO.
+- RUN035 exact-ID-only mapping; ambiguous/unmatched IDs remain HOLD; per-gene sequence SHA-256 recorded. No enhancer/peak positions inferred from spatial RNA expression.
+- RUN035 #1 / 48048390929: IN_PROGRESS. RUN035 #2 / 48048398751: PENDING. No human nucleotide PASS count claimed.
+- Enhanced mouse RUN034 #9 / 48047050790 remains IN_PROGRESS at mm9 reference package download; no FANTOM5 enhancer PASS count claimed.
+- FANTOM5/FOCS external metadata checked: mm9 enhancer positions supplied as GRangesList (chromosome/start/end/name/score); interaction README defines 15 fields but does not define coordinate convention. FOCS raw coordinates are retained, not used for sequence slicing.
+- At the earlier head a297a1ad, N001 branch audit #1287, cardiac integrity #199 and retrospective integrity #205 all succeeded. Later workflows triggered by RUN035 commits were still running at the audit snapshot.
+- Multi-platform capability audit: echo/events/MULTIPLATFORM_CAPABILITY_AUDIT_2026-12-08.md.
+- Supabase: one free organization, zero projects; creation awaits user choice of organization, project name and region, then cost review.
+- Slack: connector returned no accessible workspace/conversations; no post sent.
+- Gmail: 4 project-keyword threads found; search only. Outlook: zero matches.
+- Spotify: no Spotify tool or plugin result available. Apple Music exposes catalog search/track metadata only, not playlist editing.
+- Binance connector is read-only market data; no trade execution tool exposed.
+- No mail or Slack post, playlist mutation, Binance trade, Supabase project creation, biological operation, or main-branch write occurred.
