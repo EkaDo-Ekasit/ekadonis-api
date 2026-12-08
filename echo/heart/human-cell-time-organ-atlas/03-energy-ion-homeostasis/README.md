@@ -94,3 +94,5 @@ Documentation pointer only. This register does not alter energy, redox, ion or a
 - [Research and screening note](../../../../research/transport/N001_TRANSPORT_SYSTEM.md)
 
 Documentation pointer only. Vehicle/container mass and load records are engineering data, not cellular energy, redox or ion measurements. No physiological inference is permitted.
+
+- [Transport asset intake register](../../../../research/transport/N001_TRANSPORT_ASSET_REGISTER.json) — empty template for logistics evidence; biological data and permissions remain separate.
