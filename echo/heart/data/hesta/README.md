@@ -45,3 +45,9 @@ Before analysis, record exact bytes and SHA-256, then inspect:
 - Companion snRNA-seq: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE325829
 
 Status: SOURCE DISCOVERY RECORDED / H5AD BYTES NOT YET DOWNLOADED OR VALIDATED.
+
+## SAN / pacemaker evidence note (2026-12-08)
+- Nature 2026 localizes a SAN-associated region in CS17 E1S3; spatial panels include SHOX2 and RORA, and RNA-scope supports KIAA1324L/RORA co-localization with HCN4.
+- CRISPR-Cas9 functional perturbation reported by the paper targets zebrafish orthologues; reduced pacemaker-cell counts/heart rate are model-organism functional evidence, not direct human embryo knockout evidence.
+- Do not assume GSM9629329 is the exact E1S3 section. Resolve the paper-to-GEO sample crosswalk before selecting a sample.
+- Reference: https://doi.org/10.1038/s41586-026-10545-0
