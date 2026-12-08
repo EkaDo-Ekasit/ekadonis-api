@@ -1,0 +1,157 @@
+{
+  "record_id": "N001-CARBON-RESEARCH-ATLAS-2026-12-08",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "status": "RESEARCH_ATLAS_APPENDED; NO_LOCAL_CARBON_DATA",
+  "scientific_scope": "Carbon fixation, carbon cycle, carbon material formation, mineralization, isotope tracing and carbon accounting.",
+  "core_distinctions": [
+    "Carbon fixation transfers existing carbon atoms from CO2 into organic molecules; it does not create the element carbon.",
+    "Oxygenic photosynthesis oxidizes water to release O2 while the Calvin-Benson cycle fixes CO2 using ATP and NADPH; these are coupled but chemically distinct modules.",
+    "Human cells do not perform oxygenic photosynthesis or net autotrophic CO2 fixation; bicarbonate transport and anaplerotic carboxylation are not equivalent to autotrophy.",
+    "Carbon mineralization stores carbon in carbonate minerals such as Ca/Mg carbonates; this is not elemental graphite, graphene or diamond production.",
+    "Industrial carbon materials are produced by transforming carbon-containing feedstocks or carbon structures; elemental transmutation is nuclear physics, not ordinary chemistry."
+  ],
+  "pathways": {
+    "biological_fixation": [
+      "Plants, algae and cyanobacteria: photosynthetic carbon fixation, Calvin-Benson cycle, Rubisco and ATP/NADPH coupling",
+      "Microbial autotrophy: pathway-specific CO2 fixation (e.g. Calvin-Benson-Bassham, reductive TCA, Wood-Ljungdahl); organism and pathway evidence must be explicit",
+      "Separate gross fixation, respiration, photorespiration, dissolved inorganic carbon exchange, export and net ecosystem exchange"
+    ],
+    "carbon_cycle": [
+      "Atmospheric CO2 exchange with terrestrial biosphere, ocean, soil, sediments and geological reservoirs",
+      "Organic carbon turnover through food webs, respiration, decomposition, burial and combustion",
+      "Time scales range from sub-daily biological fluxes to geological reservoirs"
+    ],
+    "mineralization": [
+      "CO2 reacts with Ca/Mg/Fe-bearing materials to form carbonate minerals",
+      "Distinguish dissolved inorganic carbon, precipitated carbonate and residual dissolved CO2",
+      "Track feedstock composition, carbon uptake, product mineralogy, lifecycle emissions, leakage and permanence"
+    ],
+    "materials": [
+      "Graphite and synthetic graphite",
+      "Carbon black",
+      "Graphene and carbon nanotubes",
+      "Diamond",
+      "Biochar and other carbonized biomass",
+      "Carbonate minerals; explicitly not elemental carbon"
+    ]
+  },
+  "analytical_domains": {
+    "flux": "CO2 exchange and carbon fluxes with gross/net semantics, units, calibration and time basis",
+    "inventory": "Carbon pools and measured inventory over time; net pool change is not gross fixation",
+    "isotope": "13CO2, 13C-bicarbonate and 13C-substrate tracing with baseline, standards, blank, mass-bias and matrix corrections",
+    "composition": "Material-specific carbon mass fraction, moisture/ash basis, structure and impurity methods",
+    "mass_balance": "All carbon-bearing inputs, outputs, accumulation and uncertainty tolerance inside an explicit boundary",
+    "mrv": "Baseline, additionality, gross removal, lifecycle emissions, leakage, storage pathway, permanence, monitoring, reversal and independent verification"
+  },
+  "integration": {
+    "engine": "research/mitochondria-vesicle-cell-time/n001_carbon_data_validation.py",
+    "schema": "research/mitochondria-vesicle-cell-time/n001_carbon_validation_input.schema.json",
+    "tests": "research/mitochondria-vesicle-cell-time/tests/test_n001_carbon_data_validation.py",
+    "readme": "research/mitochondria-vesicle-cell-time/README_CARBON_DATA_VALIDATION_ENGINE.md",
+    "workflow": ".github/workflows/n001-integrated-carbon-validation.yml",
+    "upstream_chain": [
+      "n001_argon_data_validation.py",
+      "n001_hydrogen_data_validation.py",
+      "n001_data_validation_engine.py"
+    ],
+    "domains": [
+      "carbon flux",
+      "gross/net distinction",
+      "carbon inventory",
+      "13C isotope tracing",
+      "material characterization",
+      "carbon atom balance",
+      "CDR/MRV candidate accounting"
+    ],
+    "issue": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/17",
+    "limitations": [
+      "No local carbon-flux, isotope, material or mineralization measurements supplied",
+      "No carbon credit or permanence claim",
+      "PASS means configured data QC only"
+    ]
+  },
+  "sources": [
+    {
+      "source_id": "SRC_CARBON_NOAA_CYCLE",
+      "title": "NOAA Carbon Cycle",
+      "year": null,
+      "source_type": "government_science_reference",
+      "url": "https://www.noaa.gov/education/resource-collections/climate/carbon-cycle",
+      "scope": "Carbon reservoirs and exchange among atmosphere, ocean, biosphere, rocks and sediments"
+    },
+    {
+      "source_id": "SRC_CARBON_NASA_CYCLE",
+      "title": "NASA The Carbon Cycle",
+      "year": null,
+      "source_type": "government_science_reference",
+      "url": "https://science.nasa.gov/earth/earth-observatory/the-carbon-cycle/",
+      "scope": "Fast and slow carbon cycle and photosynthetic carbon fixation"
+    },
+    {
+      "source_id": "SRC_CARBON_CALVIN_CYCLE",
+      "title": "Khan Academy Calvin cycle",
+      "year": null,
+      "source_type": "education_reference",
+      "url": "https://www.khanacademy.org/science/ap-biology/cell-structure-and-function/photosynthesis/a/calvin-cycle",
+      "scope": "Rubisco-mediated fixation, reduction and regeneration using ATP/NADPH"
+    },
+    {
+      "source_id": "SRC_CARBON_MINERALIZATION_2024",
+      "title": "A review of CO2 mineral storage: Current processes, typical applications, and life cycle assessment",
+      "year": 2024,
+      "source_type": "peer_reviewed_review",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2213343724029178",
+      "scope": "CO2 mineral storage, pathway comparison and lifecycle assessment"
+    },
+    {
+      "source_id": "SRC_CARBON_MINERALIZATION_NATURE_2024",
+      "title": "Mineralization of alkaline waste for CCUS",
+      "year": 2024,
+      "source_type": "peer_reviewed_review",
+      "url": "https://www.nature.com/articles/s44296-024-00031-x",
+      "scope": "Ex-situ mineralization of CO2 into carbonate minerals and kinetic/scale constraints"
+    },
+    {
+      "source_id": "SRC_CARBON_GRAPHITE_NETL_2023",
+      "title": "Gas to Carbon Crystals",
+      "year": 2023,
+      "source_type": "government_laboratory_technical_report",
+      "url": "https://netl.doe.gov/sites/default/files/netl-file/24RS_MMT_Rupp.pdf",
+      "scope": "Synthetic graphite process context and energy requirements"
+    },
+    {
+      "source_id": "SRC_CARBON_GRAPHENE_REVIEW_2025",
+      "title": "Top-down strategies for achieving high-quality graphene: Recent advancements",
+      "year": 2025,
+      "source_type": "peer_reviewed_review",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1226086X24004982",
+      "scope": "Graphene production families and scalability challenges"
+    },
+    {
+      "source_id": "SRC_CARBON_MRV_IEAGHG_2024",
+      "title": "Measurement, reporting and verification and accounting for carbon dioxide removal",
+      "year": 2024,
+      "source_type": "technical_report",
+      "url": "https://ieaghg.org/publications/measurement-reporting-and-verification-and-accounting-for-carbon-dioxide-removal/",
+      "scope": "CDR MRV and accounting frameworks"
+    },
+    {
+      "source_id": "SRC_CARBON_MRV_GHG_PROTOCOL",
+      "title": "Land Sector and Removals Guidance",
+      "year": 2022,
+      "source_type": "accounting_guidance",
+      "url": "https://ghgprotocol.org/sites/default/files/2022-12/Land-Sector-and-Removals-Guidance-Pilot-Testing-and-Review-Draft-Part-1.pdf",
+      "scope": "CO2 removal accounting, monitoring and permanence principles"
+    },
+    {
+      "source_id": "SRC_CARBON_BLACK_EPA_AP42",
+      "title": "AP-42 Carbon Black",
+      "year": null,
+      "source_type": "government_emissions_reference",
+      "url": "https://www.epa.gov/sites/default/files/2020-10/documents/c06s01.pdf",
+      "scope": "Carbon black industrial product and emissions context"
+    }
+  ]
+}
