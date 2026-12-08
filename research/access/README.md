@@ -106,3 +106,11 @@ Seven test families are registered for Nonthaburi, Bangkok and Nakhon Pathom. Pr
 - [Empty asset register](../automatic-door/N001_AUTO_DOOR_ASSET_REGISTER.json)
 
 Powered pedestrian door safety is separate from vehicle gates/garage doors. No hardware control or certification is enabled.
+
+
+## N001 Dental Care System
+- [Dental care safety and quality architecture](../dental-care/N001_DENTAL_CARE_SYSTEM.md)
+- [Machine-readable specification](../dental-care/N001_DENTAL_CARE_SYSTEM.json)
+- [Empty synthetic-only register](../dental-care/N001_DENTAL_SYNTHETIC_REGISTER.json)
+
+Generic dental workflow reference only. Actual patient records remain in provider-authorized secure systems.
