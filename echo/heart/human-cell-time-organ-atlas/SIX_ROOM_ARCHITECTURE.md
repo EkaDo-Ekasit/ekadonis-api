@@ -46,3 +46,7 @@ Every claim must record source URL/DOI, publication year, primary/secondary stat
 - [PRIMARY_EVIDENCE_AUDIT.json](./PRIMARY_EVIDENCE_AUDIT.json)
 - Grades are scoped to specific nodes/relationships; unreviewed nodes remain `U`.
 - MDP, FGF23–Klotho and EV audit performed; exosome/MVB biogenesis remains HOLD.
+
+## MDP ORF / NUMT follow-up audit
+- [MDP_ORF_NUMT_COORDINATE_AUDIT.json](./MDP_ORF_NUMT_COORDINATE_AUDIT.json)
+- Candidate coordinates are literature-derived and conflicting; direct nucleotide extraction/alignment and NUMT exclusion remain pending. Genomic origin remains `U/HOLD`.
