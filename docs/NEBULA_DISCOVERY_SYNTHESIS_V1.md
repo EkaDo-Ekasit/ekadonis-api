@@ -131,3 +131,5 @@ source records. This avoids creating an unreviewed background agent.
 
 - [Official GitHub platform research synthesis](../research/platform/github/NEBULA_GITHUB_PLATFORM_RESEARCH_2026-12-09.md).
 - [Machine-readable official source register](../research/platform/github/NEBULA_GITHUB_PLATFORM_SOURCES_2026-12-09.json). The validator checks structure only; it does not fetch URLs.
+
+- [Observed connector capability register](../integrations/connector-capability-register.json) — machine-readable session capability snapshot and integration boundaries.
