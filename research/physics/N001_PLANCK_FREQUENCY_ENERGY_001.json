@@ -326,5 +326,41 @@
       "rationale": "Potential UI/state consistency issue; do not silently change runtime behavior without a separate reviewed patch."
     },
     "issue_creation_status": "BLOCKED_REPOSITORY_ISSUES_DISABLED_HTTP_410"
+  },
+  "application_gate_probe": {
+    "record_id": "N001-APPLICATION-GATE-THREE-VALUE-PROBE-20261209",
+    "source_values_ordered": [
+      "11.67",
+      "11.61",
+      "11.71"
+    ],
+    "application_interval": {
+      "lower": "11.60",
+      "upper": "11.70",
+      "inclusive": true
+    },
+    "evaluations": [
+      {
+        "t": "11.67",
+        "in_window": true,
+        "role": "KNOWN_APPLICATION_DEFAULT_INTERIOR_POINT"
+      },
+      {
+        "t": "11.61",
+        "in_window": true,
+        "role": "IN_RANGE_LOWER_SIDE_PROBE"
+      },
+      {
+        "t": "11.71",
+        "in_window": false,
+        "role": "OUT_OF_RANGE_UPPER_SIDE_PROBE"
+      }
+    ],
+    "interpretation": "Only the inspected application source establishes 11.67 as the default state.t. The other two values are evaluated against the same interval; their intended user meaning is not confirmed.",
+    "unit": null,
+    "physical_time_confirmed": false,
+    "quantum_phase_calculated": false,
+    "status": "APPLICATION_LOGIC_TEST_ONLY_UNIT_UNKNOWN",
+    "input_note": "787e12 is the Hz representation of 787 THz; it is not 787e12 THz."
   }
 }
