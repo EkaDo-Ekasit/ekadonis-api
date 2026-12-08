@@ -561,6 +561,54 @@
         "SRC_LEAF_ISOTOPE_MIMS_2024",
         "SRC_TIME_RESOLVED_MIMS_ISOTOPE_2013"
       ]
+    },
+    {
+      "from": "HYDROGEN_SPECIES",
+      "to": "HYDROGEN_RESEARCH_SYSTEM",
+      "type": "HYDROGEN_RESEARCH_CROSS_ROOM_LINK",
+      "from_node_id": "N001:NODE:HYDROGEN_SPECIES",
+      "to_node_ids": [
+        "N001:NODE:HYDROGEN_PRODUCTION_PATHWAYS"
+      ],
+      "evidence_status": "LITERATURE_SUPPORTED_RESEARCH_ARCHITECTURE; NO_LOCAL_EXPERIMENTAL_VALIDATION",
+      "validation_notes": [
+        "H, H2, H+ and H- are distinct.",
+        "Do not conflate microbial hydrogenase activity with host H2 biosynthesis.",
+        "Room-specific interpretation required."
+      ],
+      "source_id": [
+        "SRC_H2_PRODUCTION_REVIEW_2026",
+        "SRC_WATER_SPLITTING_COMPARISON_2025",
+        "SRC_RENEWABLE_H2_REVIEW_2025",
+        "SRC_GUT_HYDROGENASE_2025",
+        "SRC_HYDROGEN_SAFETY_DOE_2026",
+        "SRC_H2_GC_MS_2026"
+      ],
+      "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/14"
+    },
+    {
+      "from": "HYDROGENASE_MICROBIAL_CYCLE",
+      "to": "HYDROGEN_RESEARCH_SYSTEM",
+      "type": "HYDROGEN_RESEARCH_CROSS_ROOM_LINK",
+      "from_node_id": "N001:NODE:HYDROGENASE_MICROBIAL_CYCLE",
+      "to_node_ids": [
+        "N001:NODE:HYDROGEN_PRODUCTION_PATHWAYS"
+      ],
+      "evidence_status": "LITERATURE_SUPPORTED_RESEARCH_ARCHITECTURE; NO_LOCAL_EXPERIMENTAL_VALIDATION",
+      "validation_notes": [
+        "H, H2, H+ and H- are distinct.",
+        "Do not conflate microbial hydrogenase activity with host H2 biosynthesis.",
+        "Room-specific interpretation required."
+      ],
+      "source_id": [
+        "SRC_H2_PRODUCTION_REVIEW_2026",
+        "SRC_WATER_SPLITTING_COMPARISON_2025",
+        "SRC_RENEWABLE_H2_REVIEW_2025",
+        "SRC_GUT_HYDROGENASE_2025",
+        "SRC_HYDROGEN_SAFETY_DOE_2026",
+        "SRC_H2_GC_MS_2026"
+      ],
+      "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/14"
     }
   ],
   "global_constraints": [
@@ -662,6 +710,22 @@
         "SRC_TIME_RESOLVED_MIMS_ISOTOPE_2013"
       ],
       "semantic_limit": "Offline QC only. Does not control instruments, replace calibration standards, or certify biological conclusions."
+    },
+    {
+      "cycle_id": "N001-HYDROGEN-RESEARCH-SYSTEM-2026-12-08",
+      "date": "2026-12-08",
+      "review_status": "APPENDED; LITERATURE_ATLAS_AND_EVIDENCE_GUARDRAILS",
+      "master_atlas": "research/mitochondria-vesicle-cell-time/HYDROGEN_RESEARCH_ATLAS_2026-12-08.json",
+      "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/14",
+      "source_ids": [
+        "SRC_H2_PRODUCTION_REVIEW_2026",
+        "SRC_WATER_SPLITTING_COMPARISON_2025",
+        "SRC_RENEWABLE_H2_REVIEW_2025",
+        "SRC_GUT_HYDROGENASE_2025",
+        "SRC_HYDROGEN_SAFETY_DOE_2026",
+        "SRC_H2_GC_MS_2026"
+      ],
+      "semantic_limit": "Research architecture only; no H2 production, storage or handling procedure; gut microbial H2 is not host biosynthesis."
     }
   ]
 }
