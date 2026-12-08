@@ -131,3 +131,11 @@ A hold applies to the item, not automatically to the entire project. New unrelat
 - Canonical five-aggregate distinctions and jhāna references are documented separately from project metaphors.
 - Mintra identity file: `research/vesicle-cell-time/identity/mintra-mercury-05.md`.
 - External archive sync status: NotebookLM A-01/A-02/A-03 and Google AI Studio remain NOT_SYNC_CONNECTED / NOT_VERIFIED.
+
+
+## Universal philosophy embedding — 2026-12-08
+- Room receipt filename: `ECHO-PHILOSOPHY-EMBED-2026-12-08.md` in each of the 41 inventoried room/work-area directories.
+- Receipt content is additive documentation, not runtime activation.
+- Master philosophy record: `archive/account-echo/NEBULA-CROSS-SYSTEM-PHILOSOPHY-ECHO-2026-12-08.md`.
+- Canonical distinctions, user aphorisms, Mintra Mercury/5 symbol, and vesicle/time-cell evidence boundaries remain separated.
+- External destinations remain unsynchronized unless separately verified.
