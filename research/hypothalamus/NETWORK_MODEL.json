@@ -1,0 +1,587 @@
+{
+  "module": "HYPOTHALAMUS_NETWORK",
+  "mode": "SIMULATION_ONLY",
+  "version_policy": "NO_VERSION",
+  "semantics": "Qualitative directed influence graph. Edges may represent multisynaptic/distributed functional influence, not necessarily direct synapses. Numeric weights are illustrative, not physiological constants.",
+  "state_domain": {
+    "min": -1,
+    "max": 1,
+    "meaning": "normalized qualitative activity only; not firing rate, hormone concentration, clinical value or biological measurement"
+  },
+  "update_rule": "x_i(t+1)=clip(0.75*x_i(t)+0.25*tanh(external_i+sum_j(sign_ji*0.25*x_j(t))),-1,1)",
+  "nodes": [
+    {
+      "id": "LIGHT_INPUT",
+      "type": "External input",
+      "label": "retinal light timing signal",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE_REQUIRES_CONTEXT"
+    },
+    {
+      "id": "OSMOLALITY_INPUT",
+      "type": "Peripheral input",
+      "label": "plasma osmolality signal",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE_REQUIRES_CONTEXT"
+    },
+    {
+      "id": "VOLUME_INPUT",
+      "type": "Peripheral input",
+      "label": "effective circulating volume signal",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE_REQUIRES_CONTEXT"
+    },
+    {
+      "id": "LEPTIN_INPUT",
+      "type": "Peripheral input",
+      "label": "adiposity-related signal",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE_REQUIRES_CONTEXT"
+    },
+    {
+      "id": "INSULIN_INPUT",
+      "type": "Peripheral input",
+      "label": "metabolic signal",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE_REQUIRES_CONTEXT"
+    },
+    {
+      "id": "GHRELIN_INPUT",
+      "type": "Peripheral input",
+      "label": "gut-derived hunger-related signal",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE_REQUIRES_CONTEXT"
+    },
+    {
+      "id": "STRESS_INPUT",
+      "type": "External input",
+      "label": "stress-related interoceptive signal",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE_REQUIRES_CONTEXT"
+    },
+    {
+      "id": "THERMAL_INPUT",
+      "type": "Peripheral input",
+      "label": "core and skin thermal signals",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE_REQUIRES_CONTEXT"
+    },
+    {
+      "id": "SCN",
+      "type": "Hypothalamic nucleus",
+      "label": "suprachiasmatic nucleus",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE_REQUIRES_CONTEXT"
+    },
+    {
+      "id": "POA",
+      "type": "Hypothalamic region",
+      "label": "preoptic area",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE_REQUIRES_CONTEXT"
+    },
+    {
+      "id": "ARC_POMC",
+      "type": "Cell population",
+      "label": "arcuate POMC/CART populations",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE_REQUIRES_CONTEXT"
+    },
+    {
+      "id": "ARC_AGRP_NPY",
+      "type": "Cell population",
+      "label": "arcuate AgRP/NPY populations",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE_REQUIRES_CONTEXT"
+    },
+    {
+      "id": "PVN",
+      "type": "Hypothalamic nucleus",
+      "label": "paraventricular nucleus populations",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE_REQUIRES_CONTEXT"
+    },
+    {
+      "id": "SON",
+      "type": "Hypothalamic nucleus",
+      "label": "supraoptic magnocellular populations",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE_REQUIRES_CONTEXT"
+    },
+    {
+      "id": "VMH",
+      "type": "Hypothalamic nucleus",
+      "label": "ventromedial hypothalamic nucleus",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE_REQUIRES_CONTEXT"
+    },
+    {
+      "id": "DMH",
+      "type": "Hypothalamic nucleus",
+      "label": "dorsomedial hypothalamic nucleus",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE_REQUIRES_CONTEXT"
+    },
+    {
+      "id": "LHA_OREXIN",
+      "type": "Cell population",
+      "label": "lateral hypothalamic orexin populations",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE_REQUIRES_CONTEXT"
+    },
+    {
+      "id": "HPA_CRH",
+      "type": "Neuroendocrine output",
+      "label": "hypophysiotropic CRH",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE_REQUIRES_CONTEXT"
+    },
+    {
+      "id": "HPT_TRH",
+      "type": "Neuroendocrine output",
+      "label": "hypophysiotropic TRH",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE_REQUIRES_CONTEXT"
+    },
+    {
+      "id": "HPG_GNRH",
+      "type": "Neuroendocrine output",
+      "label": "pulsatile GnRH",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE_REQUIRES_CONTEXT"
+    },
+    {
+      "id": "PIT_ACTH",
+      "type": "Anterior pituitary",
+      "label": "ACTH",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE_REQUIRES_CONTEXT"
+    },
+    {
+      "id": "PIT_TSH",
+      "type": "Anterior pituitary",
+      "label": "TSH",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE_REQUIRES_CONTEXT"
+    },
+    {
+      "id": "PIT_LHFSH",
+      "type": "Anterior pituitary",
+      "label": "LH and FSH",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE_REQUIRES_CONTEXT"
+    },
+    {
+      "id": "PIT_GH",
+      "type": "Anterior pituitary",
+      "label": "growth hormone",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE_REQUIRES_CONTEXT"
+    },
+    {
+      "id": "ADRENAL_CORTISOL",
+      "type": "Peripheral endocrine",
+      "label": "adrenal cortisol",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE_REQUIRES_CONTEXT"
+    },
+    {
+      "id": "THYROID_T3T4",
+      "type": "Peripheral endocrine",
+      "label": "thyroid T3 and T4",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE_REQUIRES_CONTEXT"
+    },
+    {
+      "id": "GONADAL_STEROIDS",
+      "type": "Peripheral endocrine",
+      "label": "gonadal steroids and inhibin",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE_REQUIRES_CONTEXT"
+    },
+    {
+      "id": "VASOPRESSIN",
+      "type": "Neurohypophyseal output",
+      "label": "AVP pathway",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE_REQUIRES_CONTEXT"
+    },
+    {
+      "id": "OXYTOCIN",
+      "type": "Neurohypophyseal output",
+      "label": "oxytocin pathway",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE_REQUIRES_CONTEXT"
+    },
+    {
+      "id": "PINEAL_MELATONIN",
+      "type": "Peripheral endocrine",
+      "label": "pineal melatonin downstream of SCN",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE_REQUIRES_CONTEXT"
+    },
+    {
+      "id": "ENERGY_BEHAVIOR",
+      "type": "Behavioral output",
+      "label": "feeding and energy balance",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE_REQUIRES_CONTEXT"
+    },
+    {
+      "id": "THIRST_BEHAVIOR",
+      "type": "Behavioral output",
+      "label": "thirst and water-seeking",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE_REQUIRES_CONTEXT"
+    },
+    {
+      "id": "THERMO_EFFECTORS",
+      "type": "Physiological output",
+      "label": "thermoregulatory effectors",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE_REQUIRES_CONTEXT"
+    },
+    {
+      "id": "SLEEP_AROUSAL",
+      "type": "Behavioral output",
+      "label": "sleep-wake and arousal",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE_REQUIRES_CONTEXT"
+    },
+    {
+      "id": "AUTONOMIC_OUTPUT",
+      "type": "Physiological output",
+      "label": "distributed autonomic modulation",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE_REQUIRES_CONTEXT"
+    }
+  ],
+  "edges": [
+    {
+      "from": "LIGHT_INPUT",
+      "to": "SCN",
+      "sign": 1,
+      "mechanism": "retinohypothalamic timing input",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "SCN",
+      "to": "PINEAL_MELATONIN",
+      "sign": 1,
+      "mechanism": "multisynaptic circadian control; not a direct one-step projection",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "SCN",
+      "to": "DMH",
+      "sign": 1,
+      "mechanism": "circadian timing influence",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "SCN",
+      "to": "POA",
+      "sign": 1,
+      "mechanism": "circadian timing influence",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "SCN",
+      "to": "PVN",
+      "sign": 1,
+      "mechanism": "circadian modulation through intermediary pathways",
+      "evidence": "CONTEXT_DEPENDENT",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "THERMAL_INPUT",
+      "to": "POA",
+      "sign": 1,
+      "mechanism": "thermal afferent integration",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "POA",
+      "to": "THERMO_EFFECTORS",
+      "sign": 1,
+      "mechanism": "distributed thermoregulatory control",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "PVN",
+      "to": "AUTONOMIC_OUTPUT",
+      "sign": 1,
+      "mechanism": "descending autonomic modulation via brainstem/spinal pathways",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "STRESS_INPUT",
+      "to": "PVN",
+      "sign": 1,
+      "mechanism": "stress/interoceptive integration",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "PVN",
+      "to": "HPA_CRH",
+      "sign": 1,
+      "mechanism": "parvocellular neuroendocrine output",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "HPA_CRH",
+      "to": "PIT_ACTH",
+      "sign": 1,
+      "mechanism": "hypophyseal portal signalling",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "PIT_ACTH",
+      "to": "ADRENAL_CORTISOL",
+      "sign": 1,
+      "mechanism": "adrenocortical stimulation",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "ADRENAL_CORTISOL",
+      "to": "PVN",
+      "sign": -1,
+      "mechanism": "glucocorticoid negative feedback; distributed and context-dependent",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "ADRENAL_CORTISOL",
+      "to": "PIT_ACTH",
+      "sign": -1,
+      "mechanism": "pituitary negative feedback",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "PVN",
+      "to": "HPT_TRH",
+      "sign": 1,
+      "mechanism": "TRH neuron populations; pathway-level relation",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "HPT_TRH",
+      "to": "PIT_TSH",
+      "sign": 1,
+      "mechanism": "hypophyseal portal signalling",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "PIT_TSH",
+      "to": "THYROID_T3T4",
+      "sign": 1,
+      "mechanism": "thyroid stimulation",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "THYROID_T3T4",
+      "to": "PVN",
+      "sign": -1,
+      "mechanism": "thyroid hormone negative feedback",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "THYROID_T3T4",
+      "to": "PIT_TSH",
+      "sign": -1,
+      "mechanism": "pituitary negative feedback",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "HPG_GNRH",
+      "to": "PIT_LHFSH",
+      "sign": 1,
+      "mechanism": "pulsatile GnRH control",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "PIT_LHFSH",
+      "to": "GONADAL_STEROIDS",
+      "sign": 1,
+      "mechanism": "gonadal stimulation; context-dependent",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "GONADAL_STEROIDS",
+      "to": "HPG_GNRH",
+      "sign": -1,
+      "mechanism": "feedback sign varies by sex and reproductive phase",
+      "evidence": "CONTEXT_DEPENDENT",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "LEPTIN_INPUT",
+      "to": "ARC_POMC",
+      "sign": 1,
+      "mechanism": "energy-status input",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "INSULIN_INPUT",
+      "to": "ARC_POMC",
+      "sign": 1,
+      "mechanism": "metabolic input; context-dependent",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "LEPTIN_INPUT",
+      "to": "ARC_AGRP_NPY",
+      "sign": -1,
+      "mechanism": "energy-status input",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "GHRELIN_INPUT",
+      "to": "ARC_AGRP_NPY",
+      "sign": 1,
+      "mechanism": "orexigenic input",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "ARC_POMC",
+      "to": "ENERGY_BEHAVIOR",
+      "sign": -1,
+      "mechanism": "melanocortin pathway influence; simplified sign convention",
+      "evidence": "CONTEXT_DEPENDENT",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "ARC_AGRP_NPY",
+      "to": "ENERGY_BEHAVIOR",
+      "sign": 1,
+      "mechanism": "orexigenic pathway influence; simplified sign convention",
+      "evidence": "CONTEXT_DEPENDENT",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "ARC_POMC",
+      "to": "PVN",
+      "sign": 1,
+      "mechanism": "arcuate-to-PVH/PVN network influence; simplified",
+      "evidence": "ANIMAL_MODEL_WITH_HUMAN_CORRELATES",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "ARC_AGRP_NPY",
+      "to": "PVN",
+      "sign": -1,
+      "mechanism": "arcuate-to-PVH/PVN network influence; simplified",
+      "evidence": "ANIMAL_MODEL_WITH_HUMAN_CORRELATES",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "OSMOLALITY_INPUT",
+      "to": "SON",
+      "sign": 1,
+      "mechanism": "osmoregulatory drive",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "VOLUME_INPUT",
+      "to": "PVN",
+      "sign": 1,
+      "mechanism": "volume-related input; net response depends on signal direction",
+      "evidence": "CONTEXT_DEPENDENT",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "SON",
+      "to": "VASOPRESSIN",
+      "sign": 1,
+      "mechanism": "magnocellular synthesis and neurohypophyseal release pathway",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "PVN",
+      "to": "VASOPRESSIN",
+      "sign": 1,
+      "mechanism": "magnocellular PVN populations contribute to AVP pathway",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "PVN",
+      "to": "OXYTOCIN",
+      "sign": 1,
+      "mechanism": "magnocellular PVN populations contribute to oxytocin pathway",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    }
+  ],
+  "pathways": [
+    {
+      "id": "HPA",
+      "nodes": [
+        "PVN",
+        "HPA_CRH",
+        "PIT_ACTH",
+        "ADRENAL_CORTISOL"
+      ]
+    },
+    {
+      "id": "HPT",
+      "nodes": [
+        "PVN",
+        "HPT_TRH",
+        "PIT_TSH",
+        "THYROID_T3T4"
+      ]
+    },
+    {
+      "id": "HPG",
+      "nodes": [
+        "HPG_GNRH",
+        "PIT_LHFSH",
+        "GONADAL_STEROIDS"
+      ]
+    },
+    {
+      "id": "ENERGY_BALANCE",
+      "nodes": [
+        "LEPTIN_INPUT",
+        "INSULIN_INPUT",
+        "GHRELIN_INPUT",
+        "ARC_POMC",
+        "ARC_AGRP_NPY",
+        "PVN",
+        "ENERGY_BEHAVIOR"
+      ]
+    },
+    {
+      "id": "WATER_BALANCE",
+      "nodes": [
+        "OSMOLALITY_INPUT",
+        "VOLUME_INPUT",
+        "SON",
+        "PVN",
+        "VASOPRESSIN",
+        "THIRST_BEHAVIOR"
+      ]
+    },
+    {
+      "id": "CIRCADIAN_SLEEP",
+      "nodes": [
+        "LIGHT_INPUT",
+        "SCN",
+        "DMH",
+        "POA",
+        "LHA_OREXIN",
+        "PINEAL_MELATONIN",
+        "SLEEP_AROUSAL"
+      ]
+    },
+    {
+      "id": "THERMOREGULATION",
+      "nodes": [
+        "THERMAL_INPUT",
+        "POA",
+        "PVN",
+        "DMH",
+        "THERMO_EFFECTORS",
+        "AUTONOMIC_OUTPUT"
+      ]
+    }
+  ],
+  "safeguards": [
+    "Numeric state and weights are not measured biological quantities.",
+    "No one-to-one nucleus-to-organ wiring is implied.",
+    "HPG feedback varies by sex and reproductive phase.",
+    "Pulsatile/circadian dynamics need explicit time-series extensions.",
+    "No diagnosis, prediction, treatment or dosing."
+  ]
+}
