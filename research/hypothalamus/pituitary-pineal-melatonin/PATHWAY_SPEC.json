@@ -86,7 +86,7 @@
     {"from": "SCN", "to": "PVN", "type": "CIRCADIAN_RELAY", "sign": "CONTEXT_DEPENDENT", "source_ids": ["S1"]},
     {"from": "PVN", "to": "SUPERIOR_CERVICAL_GANGLION", "type": "AUTONOMIC_RELAY", "sign": "INDIRECT", "source_ids": ["S1"]},
     {"from": "SUPERIOR_CERVICAL_GANGLION", "to": "PINEALOCYTE", "type": "NOREPINEPHRINE_SIGNAL", "sign": "STIMULATES_AT_BIOLOGICAL_NIGHT", "source_ids": ["S1"]},
-    {"from": "PINEALOCYTE", "to": "MELATONIN", "type": "SYNTHESIZES_AND_SECREtes", "sign": "POSITIVE", "source_ids": ["S1", "S2"]},
+    {"from": "PINEALOCYTE", "to": "MELATONIN", "type": "SYNTHESIZES_AND_SECRETES", "sign": "POSITIVE", "source_ids": ["S1", "S2"]},
     {"from": "MELATONIN", "to": "PITUITARY_MT1_MT2", "type": "RECEPTOR_MEDIATED_MODULATION", "sign": "CONTEXT_DEPENDENT", "source_ids": ["S1"]}
   ],
   "model": {
