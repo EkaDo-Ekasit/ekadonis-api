@@ -61,6 +61,44 @@
       "to": "CBC",
       "type": "LABORATORY_CONTEXT_NOT_DIRECT_ORGAN_FUNCTION",
       "evidence_status": "PENDING_REVIEW"
+    },
+    {
+      "from": "BONE_OSTEOCYTE",
+      "to": "FGF23",
+      "type": "HORMONE_PRODUCTION",
+      "evidence_status": "SUPPORTED_BY_SECONDARY_REVIEW_PENDING_PRIMARY_AUDIT",
+      "from_node_id": "N001:NODE:BONE_OSTEOCYTE",
+      "to_node_ids": [
+        "N001:NODE:FGF23"
+      ],
+      "validation_status": "SUPPORTED_BY_SECONDARY_REVIEW_PENDING_PRIMARY_AUDIT",
+      "validation_notes": [
+        "Review identifies osteocytes/osteoblasts in bone as the predominant FGF23 source."
+      ],
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW"
+      ],
+      "evidence_grade": "C",
+      "appended": true
+    },
+    {
+      "from": "FGF23",
+      "to": "KIDNEY",
+      "type": "ENDOCRINE_TARGET_RESPONSE",
+      "evidence_status": "SUPPORTED_BY_SECONDARY_REVIEW_PENDING_PRIMARY_AUDIT",
+      "from_node_id": "N001:NODE:FGF23",
+      "to_node_ids": [
+        "N001:NODE:KIDNEY"
+      ],
+      "validation_status": "SUPPORTED_BY_SECONDARY_REVIEW_PENDING_PRIMARY_AUDIT",
+      "validation_notes": [
+        "FGF23 acts on renal FGFR/α-Klotho complexes to regulate phosphate handling and active vitamin D."
+      ],
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW"
+      ],
+      "evidence_grade": "C",
+      "appended": true
     }
   ],
   "global_constraints": [
