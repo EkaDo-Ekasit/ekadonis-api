@@ -158,3 +158,16 @@ To promote claims from USER_REPORTED to verified:
 
 ---
 Corrections and additional evidence must be appended as new records or linked addenda. Do not rewrite this submitted historical snapshot.
+
+
+## 9. Multi-plugin audit addendum — 2026-12-08T17:48:00+07:00
+
+- Audit record: `echo/events/N001-PLUGIN-SYMPHONY-AUDIT-2026-12-08T1748.md`.
+- Chromosome cross-link addendum: `research/chromosome-crosslink/PLUGIN_CROSSLINK_ADDENDUM_2026-12-08T1748.md`.
+- GitHub branch inventory: 1,510 tree entries (1,359 files, 151 directories); previous 918-file propagation ledger is a historical snapshot, not current coverage.
+- Supabase: one organization listed, zero projects returned; database/board write remains NOT_CONFIGURED / HOLD.
+- Gmail: one matching Tera-era archival thread found and read for schema context; mailbox content not copied; no mailbox writes.
+- Outlook: zero matching messages in searched scope; no mailbox writes.
+- External evidence requirements: NCBI GEO and Assembly Data Reports references are linked in the audit/addendum.
+- Chromosome biological mapping remains HOLD pending per-dataset species, assembly accession, sequence accession, coordinate system, source checksum and sample metadata.
+- No autonomous propagation, runtime activation, email sending, Supabase project creation or main-branch modification.
