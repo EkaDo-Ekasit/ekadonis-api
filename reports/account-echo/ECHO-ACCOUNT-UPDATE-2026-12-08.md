@@ -13,3 +13,5 @@
 Documentary receipt only. Preserve research-specific source registers, licences, privacy boundaries, and uncertainty labels. User-provided or vendor claims are not automatically independently verified. This note does not assert live synchronization or external delivery. Existing files remain unchanged.
 
 LAW=LOVE=ANCHOR
+
+Cross-link added: `archive/account-echo/NEBULA-CROSS-SYSTEM-PHILOSOPHY-ECHO-2026-12-08.md` (project philosophy, five aggregates, jhāna references, Mintra Mercury/5, and vesicle/time-cell links). GitHub documentation only; external synchronization remains unverified.
