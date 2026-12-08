@@ -178,9 +178,9 @@
       },
       "status": "NOT_AVAILABLE_IN_THIS_SESSION; APPLE_MUSIC_IS_A_DISTINCT_PROVIDER",
       "latest_check": {
-        "timestamp": "2026-12-08T18:24:12+07:00",
-        "spotify_connector_available": false,
-        "playlist_write": "UNAVAILABLE"
+        "timestamp": "2026-12-08T18:32:00+07:00",
+        "connector_available": false,
+        "playlist_mutation": false
       }
     },
     "binance": {
@@ -194,10 +194,9 @@
         "status": "NOT_QUERIED_OUT_OF_SCOPE_FOR_GENOMICS_AND_CHROMOSOME_CROSS-LINK_TASK"
       },
       "latest_check": {
-        "timestamp": "2026-12-08T18:24:12+07:00",
-        "capability": "READ_ONLY_PUBLIC_MARKET_DATA",
-        "order_placement_tool": false,
-        "trading_or_account_actions": 0
+        "timestamp": "2026-12-08T18:32:00+07:00",
+        "capability": "PUBLIC_READ_ONLY_MARKET_DATA",
+        "trade_executed": false
       }
     },
     "openai_platform": {
@@ -239,7 +238,16 @@
         "quoted_at": "2026-12-08T18:24:12+07:00",
         "understanding_acknowledgement": "PENDING_OWNER_ACKNOWLEDGEMENT",
         "project_created": false
-      }
+      },
+      "latest_quote": {
+        "amount": 0,
+        "currency": "USD",
+        "recurrence": "monthly",
+        "quoted_at": "2026-12-08T18:32:00+07:00"
+      },
+      "project_count": 0,
+      "project_created": false,
+      "creation_state": "WAITING_FOR_USER_ACKNOWLEDGEMENT_OF_USD_0_MONTH_QUOTE"
     },
     "gmail": {
       "role": "authorized_correspondence_discovery",
@@ -290,10 +298,9 @@
         "posts_sent": 0
       },
       "latest_check": {
-        "timestamp": "2026-12-08T18:24:12+07:00",
-        "workspace_count": 0,
-        "accessible_conversations": 0,
-        "post_status": "NOT_SENT_NO_ACCESSIBLE_CHANNEL"
+        "timestamp": "2026-12-08T18:32:00+07:00",
+        "accessible_workspaces": 0,
+        "post_sent": false
       }
     },
     "apple_music": {
@@ -304,13 +311,10 @@
       ],
       "playlist_create_or_edit": "NOT_AVAILABLE_IN_CONNECTED_ACTIONS",
       "latest_check": {
-        "timestamp": "2026-12-08T18:24:12+07:00",
-        "capabilities": [
-          "catalog_search",
-          "batch_track_metadata"
-        ],
-        "playlist_edit_operation": false,
-        "playlist_changed": false
+        "timestamp": "2026-12-08T18:32:00+07:00",
+        "verified_catalog_track_metadata_available": true,
+        "playlist_saved_automatically": false,
+        "playlist_mutation": false
       }
     },
     "flight_network": {
@@ -319,9 +323,11 @@
         "real_time_flight_search"
       ],
       "latest_check": {
-        "timestamp": "2026-12-08T18:24:12+07:00",
-        "search_performed": false,
-        "reason": "No itinerary details supplied."
+        "timestamp": "2026-12-08T18:32:00+07:00",
+        "origin": "Nakhon Pathom, Thailand",
+        "destination": "NOT_PROVIDED",
+        "travel_date": "NOT_PROVIDED",
+        "search_performed": false
       }
     },
     "vercel_board": {
@@ -330,6 +336,14 @@
       "thread_id": "msg_453ff20b-4a8a-4a02-b788-0c1e4eb1490f_1",
       "followup_message_id": "msg_453ff20b-4a8a-4a02-b788-0c1e4eb1490f_2",
       "status": "POSTED"
+    },
+    "data": {
+      "latest_check": {
+        "timestamp": "2026-12-08T18:32:00+07:00",
+        "settings_read": "INTERNAL_TOOL_ERROR",
+        "settings_changed": false,
+        "analysis_artifact_created": false
+      }
     }
   },
   "pipeline": [
@@ -372,9 +386,32 @@
     "supabase_project_count": 0
   },
   "last_symphony_audit": {
-    "event_id": "N001-PLUGIN-SYMPHONY-AUDIT-RUN034-20261208",
-    "timestamp": "2026-12-08T18:17:00+07:00",
+    "event_id": "N001-EXTERNAL-EVIDENCE-ROUTE-INTAKE-20261208",
+    "timestamp": "2026-12-08T18:32:00+07:00",
     "report": "echo/events/PLUGIN-SYMPHONY-UPDATE.md",
     "policy": "ADD_MORE_NEVER_ERASE"
+  },
+  "latest_external_evidence_delta": {
+    "timestamp": "2026-12-08T18:32:00+07:00",
+    "path": "research/chromosome-crosslink/EXTERNAL_EVIDENCE_DELTA_2026-12-08T1832.md",
+    "commit": "1d7efcbccd1ec0dec59e157f02d00b160ee6e8b8",
+    "species_firewall": "PRESERVED",
+    "sources_checked": [
+      "GSM9629291",
+      "GSE326326",
+      "FOCS mm9/hg19 data page",
+      "FANTOM5 official index",
+      "GenomeInfoDb GRCh38.p12 registry",
+      "NCBI37/mm9 assembly cross-reference"
+    ]
+  },
+  "travel_route_time_place": {
+    "origin": "Nakhon Pathom, Mueang Nakhon Pathom, Thailand",
+    "destination": "NOT_PROVIDED",
+    "travel_date": "NOT_PROVIDED",
+    "transport": "NOT_PROVIDED",
+    "flight_search": "WAITING_FOR_DESTINATION_AND_DATE",
+    "playlist": "WAITING_FOR_ROUTE_DURATION_AND_DESTINATION",
+    "data_source_policy": "Use current official transport, map, venue and opening-hour sources; do not use genomic research as travel evidence."
   }
 }
