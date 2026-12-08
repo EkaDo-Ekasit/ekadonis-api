@@ -155,3 +155,15 @@ See the governance charter for the complete action matrix and current observed s
 - [GitHub Actions workflow](.github/workflows/nebula-discovery.yml) — manual / pull-request run; uploads a read-only room inventory report.
 
 Account-wide repository scanning and external-provider synchronization are NOT_CONNECTED until separately scoped read-only credentials and provider adapters are approved. No secrets, private message contents, personal records, or external writes are part of this workflow.
+
+
+## DESI — Dark Energy Spectroscopic Instrument research system
+
+- [DESI system specification](docs/DESI_SYSTEM_V1.md) — evidence pipeline, logical research rooms, privacy and reproducibility gates.
+- [DESI research synthesis (2026-12-09)](research/desi/DESI_RESEARCH_SYNTHESIS_2026-12-09.md) — DR1/DR2 release distinctions, BAO, Lyman-alpha and Milky Way research tracks.
+- [Official DESI source register](research/desi/DESI_SOURCE_REGISTER_2026-12-09.json).
+- [DESI observation record schema](schemas/desi-observation-record.schema.json).
+- [Read-only record audit tool](tools/desi_record_audit.py) and [tests](tests/test_desi_record_audit.py).
+- [Manual / pull-request validation workflow](.github/workflows/desi-record-audit.yml).
+
+The current contribution is documentation and metadata-validation scaffolding. No DESI spectra or catalog rows were downloaded; no paper was reproduced; no new scientific result is claimed. Account-wide repository content scans, GitHub Discussions enumeration and external board synchronization remain outside the verified scope.
