@@ -1,0 +1,56 @@
+{
+  "map_id": "N001-NOBLE-GAS-ANOMALY-CROSS-ROOM-MAP",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "dataset_class": "SYNTHETIC_TEST_DATA",
+  "canonical_suite": "research/mitochondria-vesicle-cell-time/NOBLE_GAS_ANOMALY_CASES_SYNTHETIC_2026-12-08.json",
+  "guard_module": "research/mitochondria-vesicle-cell-time/n001_noble_gas_anomaly_guard.py",
+  "test_module": "research/mitochondria-vesicle-cell-time/tests/test_n001_noble_gas_anomaly_guard.py",
+  "room_links": [
+    {
+      "room_code": "01",
+      "name": "Genome & Epigenome Atlas",
+      "relation": "isotope provenance and reference identity; no genomic inference"
+    },
+    {
+      "room_code": "02",
+      "name": "Mitochondrial Peptide Atlas",
+      "relation": "metadata-only crosslink; no biological peptide inference from gas QC"
+    },
+    {
+      "room_code": "03",
+      "name": "Energy & Ion Homeostasis",
+      "relation": "species inventory and molar-balance evidence"
+    },
+    {
+      "room_code": "04",
+      "name": "Organelle & Vesicle Network",
+      "relation": "containment and boundary-accounting analogy only; not physical vesicle validation"
+    },
+    {
+      "room_code": "05",
+      "name": "Organ-Signal Network",
+      "relation": "no biological signal inference; QC status only"
+    },
+    {
+      "room_code": "06",
+      "name": "Cell Time & Aging Atlas",
+      "relation": "time-series calibration and inventory provenance only"
+    }
+  ],
+  "gates": [
+    "SOURCE",
+    "PERMISSION",
+    "KNOWLEDGE",
+    "EXCHANGE",
+    "INTEGRITY",
+    "HOLD"
+  ],
+  "constraints": [
+    "USER_PROVIDED != VERIFIED",
+    "SYNTHETIC != MEASUREMENT",
+    "UNKNOWN_SOURCE = HOLD",
+    "NO_AUTOMATIC_CROSS_ROOM_PROMOTION"
+  ]
+}
