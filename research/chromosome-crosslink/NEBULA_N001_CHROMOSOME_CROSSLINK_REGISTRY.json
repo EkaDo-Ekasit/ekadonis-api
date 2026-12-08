@@ -396,7 +396,8 @@
         "held": 0
       },
       "positional_gene_body_overlaps": 26646,
-      "interpretation": "Exact coordinate-to-reference sequence checks only; gene-body overlap is positional, not causal."
+      "interpretation": "Exact coordinate-to-reference sequence checks only; gene-body overlap is positional, not causal.",
+      "chromosome_summary_path": "research/chromosome-crosslink/CHROMOSOME_FEATURE_CROSSLINK_SUMMARY_RUN034.tsv"
     },
     "enhanced_run": {
       "workflow_run_id": 48046607782,
@@ -421,5 +422,14 @@
     "echo/heart/isl1-epigenetic-regulatory-mechanism/nucleotide-audit-run034/test_nucleotide_audit_run034.py",
     "echo/heart/isl1-epigenetic-regulatory-mechanism/nucleotide-audit-run034/README_RUN034.md",
     "echo/heart/isl1-epigenetic-regulatory-mechanism/nucleotide-audit-run034/extract_fantom5_enhancers_run034.R"
-  ]
+  ],
+  "chromosome_sequence_crosslink_summary": {
+    "path": "research/chromosome-crosslink/CHROMOSOME_FEATURE_CROSSLINK_SUMMARY_RUN034.tsv",
+    "basis": "NCBI RefSeq sequence accession + exact interval overlaps",
+    "nuclear_chromosomes_in_summary": 21,
+    "source_peak_intervals": 41063,
+    "gene_body_overlap_rows": 26646,
+    "room_ids": "NOT_PRESENT; NOT_INFERRED",
+    "detailed_interval_records": "GitHub Actions artifact n001-nucleotide-audit-run034 from run 48045900876"
+  }
 }
