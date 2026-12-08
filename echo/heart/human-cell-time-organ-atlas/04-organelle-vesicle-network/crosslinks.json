@@ -855,6 +855,26 @@
       "validation_notes": [
         "Mineralization stores carbon in carbonate minerals."
       ]
+    },
+    {
+      "from": "CHO_COMPARTMENT_MODEL",
+      "to": "ATP_NADPH_COUPLING",
+      "type": "THYLAKOID_STROMA_ENERGY_COUPLING",
+      "evidence_status": "REVIEW_SUPPORTED",
+      "validation_status": "STRUCTURAL_ONLY",
+      "validation_notes": [
+        "Light reactions occur at thylakoid membranes; Calvin cycle uses ATP/NADPH in stroma."
+      ]
+    },
+    {
+      "from": "O2_GROSS_EVOLUTION_UPTAKE",
+      "to": "CHO_ELEMENTAL_BALANCE",
+      "type": "WATER_OXIDATION_OXYGEN_ACCOUNTING",
+      "evidence_status": "NCBI_REFERENCE_SUPPORTED",
+      "validation_status": "NO_LOCAL_ISOTOPE_DATA",
+      "validation_notes": [
+        "O2 released by oxygenic photosynthesis originates from water oxidation."
+      ]
     }
   ],
   "global_constraints": [
@@ -1029,6 +1049,25 @@
         "SRC_CARBON_BLACK_EPA_AP42"
       ],
       "interpretation": "Carbon fixation transfers CO2 carbon atoms into molecules; mineralization and carbon material production are separate pathways."
+    },
+    {
+      "cycle_id": "N001-CHO-COUPLED-FLUX-2026-12-08",
+      "date": "2026-12-08",
+      "review_status": "APPENDED; ENGINE_SCHEMA_TESTS_AND_WORKFLOW_AUTHORED; CI_NOT_VERIFIED",
+      "source_ids": [
+        "SRC_CHO_CALVIN_OPENSTAX_2013",
+        "SRC_CHO_GAS_EXCHANGE_2024",
+        "SRC_CHO_PHOTOSYN_ETC_NATURE_2025",
+        "SRC_CHO_NCBI_CHLOROPLASTS",
+        "SRC_CHO_CHLOROPLAST_TRANSPORT_2018",
+        "SRC_CHO_TERRESTRIAL_CARBON_SINK_2018",
+        "SRC_CHO_ECOSYSTEM_FLUX_PARTITION_2020"
+      ],
+      "engine": "research/mitochondria-vesicle-cell-time/n001_cho_coupled_flux_engine.py",
+      "schema": "research/mitochondria-vesicle-cell-time/n001_cho_coupled_flux_input.schema.json",
+      "tests": "research/mitochondria-vesicle-cell-time/tests/test_n001_cho_coupled_flux_engine.py",
+      "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/18",
+      "semantic_limit": "Compartment and flux relationships are structural QC; no local experimental data, causal claim or pathway activity is inferred."
     }
   ]
 }
