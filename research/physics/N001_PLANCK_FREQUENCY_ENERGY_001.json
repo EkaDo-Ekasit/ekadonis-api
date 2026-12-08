@@ -422,5 +422,49 @@
     "user_intent_confirmed": false,
     "runtime_code_changed": false,
     "status": "SOURCE_FIELD_MATCH_AND_DIMENSIONAL_CROSSCHECK"
+  },
+  "four_value_application_gate_probe": {
+    "record_id": "N001-APPLICATION-GATE-FOUR-VALUE-PROBE-20261209",
+    "raw_values_ordered": [
+      "11.67",
+      "11.61",
+      "11.71",
+      "11.76"
+    ],
+    "interval": {
+      "lower": "11.60",
+      "upper": "11.70",
+      "inclusive": true
+    },
+    "evaluations": [
+      {
+        "value": "11.67",
+        "in_window": true,
+        "classification": "SOURCE_CONFIRMED_INITIAL_STATE_T_DEFAULT"
+      },
+      {
+        "value": "11.61",
+        "in_window": true,
+        "classification": "IN_WINDOW_PROBE_SEMANTIC_USER_INTENT_UNCONFIRMED",
+        "separate_source_field": "wavelength_um"
+      },
+      {
+        "value": "11.71",
+        "in_window": false,
+        "classification": "ABOVE_UPPER_BOUND"
+      },
+      {
+        "value": "11.76",
+        "in_window": false,
+        "classification": "ABOVE_UPPER_BOUND_FARTHER_OUT"
+      }
+    ],
+    "default_identifying_value": "11.67",
+    "unit": null,
+    "physical_time_confirmed": false,
+    "quantum_phase_calculated": false,
+    "runtime_code_changed": false,
+    "status": "APPLICATION_INTERVAL_TEST_ONLY_UNIT_UNKNOWN",
+    "note": "The source code confirms 11.67 as the initial application state.t. 11.61 is separately present in the same application as wavelength_um, but the user's intended meaning for this supplied scalar series remains unconfirmed. Do not conflate those roles."
   }
 }
