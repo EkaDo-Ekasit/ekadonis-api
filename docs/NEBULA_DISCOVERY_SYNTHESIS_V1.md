@@ -126,3 +126,8 @@ source records. This avoids creating an unreviewed background agent.
 - No writes to `main`.
 - No claim of continuous operation from a workflow definition alone.
 - ADD_MORE_NEVER_ERASE; VERIFY_BEFORE_INTEGRATION.
+
+## External research record
+
+- [Official GitHub platform research synthesis](../research/platform/github/NEBULA_GITHUB_PLATFORM_RESEARCH_2026-12-09.md).
+- [Machine-readable official source register](../research/platform/github/NEBULA_GITHUB_PLATFORM_SOURCES_2026-12-09.json). The validator checks structure only; it does not fetch URLs.
