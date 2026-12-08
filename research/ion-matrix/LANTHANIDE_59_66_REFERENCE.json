@@ -98,14 +98,17 @@
       "materials_and_technology_roles": [
         "radioisotope reference and controlled specialist applications"
       ],
-      "repository_path": "research/elements/lanthanides/PM_61_REFERENCE.json",
+      "repository_path": "research/elements/promethium/PROMETHIUM_REFERENCE.json",
       "source_ids": [
         "CIAAW2024",
         "NIST2019",
         "RSC_PM61",
         "RSC_OX2025"
       ],
-      "safety_boundary": "RADIOACTIVE_ELEMENT; no isotope production, handling, exposure, dosing or clinical instructions."
+      "safety_boundary": "RADIOACTIVE_ELEMENT; no isotope production, handling, exposure, dosing or clinical instructions.",
+      "source_artifact_pr": 41,
+      "source_branch": "n001-promethium-pm61-reference-20261209",
+      "source_pr_url": "https://github.com/EkaDo-Ekasit/ekadonis-api/pull/41"
     },
     {
       "id": "SM62",
