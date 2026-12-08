@@ -138,6 +138,16 @@
         "assembly_accession": "GCF_000001635.18",
         "room_ids": "NOT_INVENTORIED_DO_NOT_INFER",
         "feature_overlap_detail": "RUN034 Actions artifact 16162886927"
+      },
+      "latest_development_lineage_echo": {
+        "event_id": "N001-SLPM-CARDIAC-VASCULAR-TIME-SPACE-001",
+        "recorded_at": "2026-12-08T18:47:16.058+07:00",
+        "report": "research/development/NEBULA_N001_SLPM_CARDIAC_VASCULAR_TIME_SPACE_ECHO_2026-12-08.md",
+        "crosslink_matrix": "research/development/NEBULA_N001_LINEAGE_TIME_SPACE_CROSSLINK_MAP_2026-12-08.tsv",
+        "scope": "DOCUMENTARY_LINKS_ONLY",
+        "new_nucleotide_coordinates_asserted": false,
+        "species_firewall": "PRESERVED",
+        "room_ids": "NOT_INVENTORIED_HOLD"
       }
     },
     "outlook_email": {
@@ -152,12 +162,7 @@
       },
       "status": "SEARCHED_NO_MATCHES; NO_MAILBOX_WRITES",
       "latest_search": {
-        "timestamp": "2026-12-08T18:24:12+07:00",
-        "query_terms": [
-          "NEBULA",
-          "N001",
-          "chromosome"
-        ],
+        "timestamp": "2026-12-08T18:47:16.058+07:00",
         "matching_messages": 0,
         "mailbox_writes": 0
       }
@@ -219,13 +224,15 @@
       "status": "NO_PROJECT_AVAILABLE; DATABASE_NOT_INSPECTED_OR_WRITTEN",
       "organization_count": 1,
       "latest_check": {
-        "timestamp": "2026-12-08T18:24:12+07:00",
-        "organization_count": 1,
-        "organization_plan": "free",
+        "timestamp": "2026-12-08T18:47:16.058+07:00",
+        "organization_name": "ekasit.emmaline@gmail.com's Org",
+        "organization_id": "iyqftrwqojsksexxttdr",
+        "project_name": "NEBULA-N001",
+        "region": "ap-southeast-1",
         "project_count": 0,
         "cost_quote": "USD 0/month",
-        "project_creation": "WAITING_FOR_OWNER_ACKNOWLEDGEMENT_OF_QUOTE",
-        "database_or_board_write": false
+        "project_creation": "WAITING_FOR_USER_EXPLICIT_PRICE_ACKNOWLEDGEMENT",
+        "project_created": false
       },
       "organization_name": "ekasit.emmaline@gmail.com's Org",
       "organization_id": "iyqftrwqojsksexxttdr",
@@ -264,13 +271,9 @@
       },
       "data_policy": "minimum necessary; no message content copied into repository; no sends",
       "latest_search": {
-        "timestamp": "2026-12-08T18:24:12+07:00",
-        "query_terms": [
-          "NEBULA",
-          "N001",
-          "chromosome"
-        ],
+        "timestamp": "2026-12-08T18:47:16.058+07:00",
         "matching_threads": 4,
+        "search_only": true,
         "mailbox_writes": 0
       }
     },
@@ -298,9 +301,10 @@
         "posts_sent": 0
       },
       "latest_check": {
-        "timestamp": "2026-12-08T18:32:00+07:00",
+        "timestamp": "2026-12-08T18:47:16.058+07:00",
         "accessible_workspaces": 0,
-        "post_sent": false
+        "post_sent": false,
+        "status": "NO_ACCESSIBLE_WORKSPACE"
       }
     },
     "apple_music": {
@@ -311,9 +315,9 @@
       ],
       "playlist_create_or_edit": "NOT_AVAILABLE_IN_CONNECTED_ACTIONS",
       "latest_check": {
-        "timestamp": "2026-12-08T18:32:00+07:00",
-        "verified_catalog_track_metadata_available": true,
-        "playlist_saved_automatically": false,
+        "timestamp": "2026-12-08T18:47:16.058+07:00",
+        "catalog_search_tool_available": true,
+        "playlist_edit_operation": false,
         "playlist_mutation": false
       }
     },
@@ -323,7 +327,7 @@
         "real_time_flight_search"
       ],
       "latest_check": {
-        "timestamp": "2026-12-08T18:32:00+07:00",
+        "timestamp": "2026-12-08T18:47:16.058+07:00",
         "origin": "Nakhon Pathom, Thailand",
         "destination": "NOT_PROVIDED",
         "travel_date": "NOT_PROVIDED",
@@ -339,7 +343,7 @@
     },
     "data": {
       "latest_check": {
-        "timestamp": "2026-12-08T18:32:00+07:00",
+        "timestamp": "2026-12-08T18:47:16.058+07:00",
         "settings_read": "INTERNAL_TOOL_ERROR",
         "settings_changed": false,
         "analysis_artifact_created": false
@@ -386,8 +390,8 @@
     "supabase_project_count": 0
   },
   "last_symphony_audit": {
-    "event_id": "N001-EXTERNAL-EVIDENCE-ROUTE-INTAKE-20261208",
-    "timestamp": "2026-12-08T18:32:00+07:00",
+    "event_id": "N001-SLPM-CARDIAC-VASCULAR-TIME-SPACE-001",
+    "timestamp": "2026-12-08T18:47:16.058+07:00",
     "report": "echo/events/PLUGIN-SYMPHONY-UPDATE.md",
     "policy": "ADD_MORE_NEVER_ERASE"
   },
