@@ -25,7 +25,7 @@ def run_mutations():
         assert guard.check_inventory_balance({
             "boundary_defined": True, "all_streams_accounted": True,
             "measured_inflow_mol": 10, "measured_outflow_mol": 9,
-            "measured_accumulation_mol": 0.9, "tolerance_mol": 0.1}) == []
+            "measured_accumulation_mol": 0, "tolerance_mol": 1}) == []
         survived.append("MUT_BOUNDARY_GT_TO_GTE")
     except AssertionError:
         killed.append("MUT_BOUNDARY_GT_TO_GTE")
