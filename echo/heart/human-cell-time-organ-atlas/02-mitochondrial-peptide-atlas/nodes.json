@@ -1,0 +1,85 @@
+{
+  "room": "Mitochondrial Peptide Atlas",
+  "atlas_id": "N001-HUMAN-CELL-TIME-ORGAN-ATLAS",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "nodes": [
+    {
+      "id": "MT-RNR1",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "MT-RNR2",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "HUMANIN",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "MOTS-c",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "SHLP1",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "SHLP2",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "SHLP3",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "SHLP4",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "SHLP5",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "SHLP6",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "SHORT_OPEN_READING_FRAME",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "MITOCHONDRIAL_GENETIC_CODE",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "PEPTIDE_SEQUENCE",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "PEPTIDE_ASSAY",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "SPECIES_CONSERVATION",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "NUMT_EXCLUSION",
+      "status": "PENDING_SOURCE_AUDIT"
+    }
+  ],
+  "scope": "Mitochondrial-derived peptides (MDPs), short ORFs, peptide sequence provenance, mtDNA translation code, tissue distribution, assay and evidence grade.",
+  "required_metadata": [
+    "species",
+    "reference_assembly_or_accession",
+    "tissue",
+    "cell_type",
+    "assay",
+    "sample_time",
+    "source_id",
+    "evidence_grade"
+  ],
+  "unknown_policy": "UNKNOWN_SOURCE=HOLD"
+}
