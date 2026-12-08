@@ -12,6 +12,7 @@ import hashlib
 import json
 import os
 import re
+from bisect import bisect_left
 import urllib.request
 from pathlib import Path
 from urllib.parse import unquote
@@ -174,7 +175,7 @@ def main():
 
     alias, seq_lengths, sequence_rows = load_sequence_report(seq_report)
     fasta_path, gff_path = fasta_paths[0], gff_paths[0]
-    fasta = Fasta(str(fasta_path), as_raw=True, sequence_always_upper=True)
+    fasta = Fasta(str(fasta_path), as_raw=True)
     for accession, length in seq_lengths.items():
         if accession not in fasta:
             raise SystemExit("Sequence report accession missing from FASTA: " + accession)
@@ -267,11 +268,28 @@ def main():
     for g in gene_rows:
         if g["status"].startswith("PASS"):
             genes_by_seq.setdefault(g["sequence_accession"], []).append(g)
+    gene_indexes = {}
+    for accession, items in genes_by_seq.items():
+        items.sort(key=lambda x: x["start_0based"])
+        starts = [x["start_0based"] for x in items]
+        prefix_max_end = []
+        current = 0
+        for item in items:
+            current = max(current, item["end_exclusive"])
+            prefix_max_end.append(current)
+        gene_indexes[accession] = (items, starts, prefix_max_end)
     overlap_rows = []
     for p in peak_rows:
         if p["status"] != "PASS_EXACT_REFERENCE_SLICE":
             continue
-        for g in genes_by_seq.get(p["sequence_accession"], []):
+        indexed = gene_indexes.get(p["sequence_accession"])
+        if not indexed:
+            continue
+        items, starts, prefix_max_end = indexed
+        stop = bisect_left(starts, p["end_exclusive"])
+        j = stop - 1
+        while j >= 0 and prefix_max_end[j] > p["start_0based"]:
+            g = items[j]
             ov_start = max(p["start_0based"], g["start_0based"])
             ov_end = min(p["end_exclusive"], g["end_exclusive"])
             if ov_start < ov_end:
@@ -286,6 +304,7 @@ def main():
                     "link_type": "GENE_BODY_OVERLAP_POSITIONAL_ONLY",
                     "causal_or_enhancer_claim": "NOT_ESTABLISHED",
                 })
+            j -= 1
 
     write_tsv(OUT / "SEQUENCE_ACCESSION_INVENTORY_RUN034.tsv", sequence_rows,
               ["refseq_accession","genbank_accession","ucsc_style_name","sequence_name",
