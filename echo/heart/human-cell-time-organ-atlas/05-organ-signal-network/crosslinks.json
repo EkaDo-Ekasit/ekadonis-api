@@ -268,6 +268,42 @@
         "SRC_NCBI_MTRNR2L1_13"
       ],
       "appended": true
+    },
+    {
+      "relation_id": "N001:REL:REFERENCE_RESOURCES:05",
+      "from": "MDP_REFERENCE_SEQUENCE_AND_RHNUMTS2_RESOURCES",
+      "to": "NC_012920_1_RHNUMTS2_HG19_AND_GRCH38_CANDIDATE_BEDS",
+      "type": "REFERENCE_RESOURCE_PROVENANCE_AND_LIMITATIONS",
+      "from_node_id": "N001:NODE:MDP_NUMT_ALIGNMENT_WORK_PACKAGE",
+      "to_node_ids": [
+        "N001:NODE:NC_012920_1_REFERENCE_SEQUENCE",
+        "N001:NODE:RHNUMTS2_HG19_BED",
+        "N001:NODE:RHNUMTS2_GRCH38_CANDIDATE_BED",
+        "N001:NODE:GRCH38_P14_FULL_ASSEMBLY_REMOTE"
+      ],
+      "resource_paths": [
+        "reference/NC_012920.1.fasta",
+        "reference/RHNUMTS2_hg19_refNumts.bed",
+        "reference/RHNUMTS2_GRCh38_candidate_refNumts.38.bed",
+        "reference/REFERENCE_SEQUENCE_AND_RHNUMTS2_MANIFEST.json"
+      ],
+      "evidence_status": "REFERENCE_FILES_PRESENT; OFFICIAL_FULL_SEQUENCE_VERIFICATION_PENDING; ALIGNMENT_NOT_RUN; NUMT_EXCLUSION_NOT_PASSED",
+      "evidence_grade": "B",
+      "validation_notes": [
+        "NC_012920.1 FASTA copy has 16,569 bp and historical N placeholder at position 3107; full byte-for-byte NCBI comparison remains pending.",
+        "hg19 BED has 766 HSA HSP rows / 585 HSA loci plus one custom_Y_1 row.",
+        "GRCh38-labelled BED derivative has 751 HSA HSP rows / 571 loci; 14 HSA_NumtS IDs are absent versus hg19.",
+        "Original RHNumtS.2 hg18 workbook and full GRCh38.p14 genomic FASTA were not downloaded.",
+        "Do not infer alignment success or genomic origin from reference file presence."
+      ],
+      "source_id": [
+        "SRC_NCBI_RCRS_NC_012920_1",
+        "SRC_RHNUMTS2_ORIGINAL_2011",
+        "SRC_MILLS_DINUMT_BED_HG19",
+        "SRC_MILLS_DINUMT_BED_GRCH38",
+        "SRC_NCBI_DATASETS_GRCH38_P14"
+      ],
+      "appended": true
     }
   ],
   "global_constraints": [
