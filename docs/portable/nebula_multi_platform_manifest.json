@@ -464,5 +464,99 @@
     "biological_action": false,
     "runtime_activation": false,
     "timestamp": "2026-12-08"
+  },
+  "latest_plugin_symphony_run": {
+    "event_id": "N001-ECHO-SLPM-CARDIAC-METABOLIC-20261208-02",
+    "recorded_at": "2026-12-08T19:00:21.685+07:00",
+    "branch": "n001-bridge-live",
+    "main": "UNTOUCHED",
+    "research_report": "research/development/NEBULA_N001_SLPM_CARDIAC_METABOLIC_ECHO_2026-12-08_02.md",
+    "intake": "research/development/NEBULA_N001_EXTERNAL_DATASET_INTAKE_2026-12-08.tsv",
+    "coordinate_gate": "research/development/NEBULA_N001_NUCLEOTIDE_COORDINATE_VALIDATION_GATE_2026-12-08.md",
+    "species_firewall": "STRICT",
+    "new_nucleotide_coordinates_validated": false,
+    "board_thread": "msg_453ff20b-4a8a-4a02-b788-0c1e4eb1490f_1",
+    "actions": {
+      "supabase": {
+        "organization_id": "iyqftrwqojsksexxttdr",
+        "organization_name": "ekasit.emmaline@gmail.com's Org",
+        "project_name": "NEBULA-N001",
+        "region": "ap-southeast-1",
+        "cost_quote": "USD 0/month",
+        "project_count": 0,
+        "project_created": false,
+        "waiting_for_user_cost_ack": true
+      },
+      "slack": {
+        "accessible_workspaces": 0,
+        "post_sent": false
+      },
+      "gmail": {
+        "matched_threads": 4,
+        "search_only": true,
+        "mail_mutations": 0
+      },
+      "outlook": {
+        "matched_messages": 0,
+        "search_only": true,
+        "mail_mutations": 0
+      },
+      "apple_music": {
+        "catalog_search": true,
+        "playlist_mutation_capability": false,
+        "playlist_changed": false
+      },
+      "spotify": {
+        "connector_available": false,
+        "playlist_changed": false
+      },
+      "binance": {
+        "market_overview_read_only": true,
+        "trade_capability": false,
+        "trade_executed": false
+      },
+      "flight_network": {
+        "origin_context": "Nakhon Pathom, Thailand",
+        "destination": "MISSING",
+        "departure_date": "MISSING",
+        "search_executed": false
+      },
+      "trip_com": {
+        "flight_and_activity_search_available": true,
+        "destination": "MISSING",
+        "departure_date": "MISSING",
+        "search_executed": false
+      },
+      "data": {
+        "settings_read": "INTERNAL_TOOL_ERROR",
+        "settings_changed": false,
+        "artifact_created": false
+      },
+      "tarot": {
+        "spread_id": "63572612-88c6-4b52-8de6-b73d2df18dd1",
+        "cards": 3,
+        "status": "WAITING_FOR_USER_DRAW"
+      }
+    }
+  },
+  "latest_external_research": {
+    "event_id": "N001-ECHO-SLPM-CARDIAC-METABOLIC-20261208-02",
+    "recorded_at": "2026-12-08T19:00:21.685+07:00",
+    "datasets": [
+      "GSE267719",
+      "PRJNA1112451",
+      "PRJEB121250",
+      "PRJEB76689",
+      "E-MTAB-17440",
+      "GSE240137"
+    ],
+    "reported_human_atac_peak_union": 508040,
+    "reported_human_atac_qc_nuclei": 167022,
+    "peak_intervals_ingested": false,
+    "new_nucleotide_coordinates_validated": false,
+    "blood_flow_glucose_oxygen_flux_measured_by_these_atlases": false,
+    "report": "research/development/NEBULA_N001_SLPM_CARDIAC_METABOLIC_ECHO_2026-12-08_02.md",
+    "intake": "research/development/NEBULA_N001_EXTERNAL_DATASET_INTAKE_2026-12-08.tsv",
+    "coordinate_gate": "research/development/NEBULA_N001_NUCLEOTIDE_COORDINATE_VALIDATION_GATE_2026-12-08.md"
   }
 }
