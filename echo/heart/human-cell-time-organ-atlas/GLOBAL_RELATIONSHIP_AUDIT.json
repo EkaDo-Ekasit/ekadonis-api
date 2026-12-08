@@ -6,7 +6,10 @@
   "scope": {
     "rooms": 6,
     "global_nodes": 113,
-    "relationships": 49
+    "relationships": 49,
+    "primary_evidence_audit": "PRIMARY_EVIDENCE_AUDIT.json",
+    "audited_nodes": 17,
+    "audited_relationships": 6
   },
   "structural_checks": {
     "all_original_nodes_have_global_id": true,
@@ -62,6 +65,24 @@
       "item": "Tissue/cell type",
       "result": "UNKNOWN_NOT_NEGATIVE",
       "detail": "Empty arrays mean not reported; no tissue or cell type inferred from node name."
+    },
+    {
+      "item": "Primary evidence audit",
+      "result": "FOCUSED_NODE_LEVEL_AUDIT_APPENDED",
+      "detail": "Primary research supports selected MDP and FGF23-Klotho nodes/edges at grade B; EV definition/cargo reporting is supported by consensus guidance at grade C; exosome/MVB biogenesis remains U/HOLD. See PRIMARY_EVIDENCE_AUDIT.json.",
+      "source_id": [
+        "SRC_MISEV2023",
+        "SRC_FGF23_2023_REVIEW",
+        "SRC_HUMANIN_PNAS_2001",
+        "SRC_HUMANIN_MTRNR2_2002",
+        "SRC_MOTS_C_2015",
+        "SRC_SHLP_2016",
+        "SRC_FGF23_ADHR_2000",
+        "SRC_KLOTHO_FGFR1_FGF23_2006",
+        "SRC_FGF23_RENAL_TUBULE_2012",
+        "SRC_FGF23_OSTEOCYTE_2011",
+        "SRC_MISEV2023_PRIMARY_CONSENSUS"
+      ]
     }
   ],
   "held_relationships": [],
