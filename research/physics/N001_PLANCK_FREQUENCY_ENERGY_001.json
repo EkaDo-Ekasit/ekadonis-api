@@ -1,0 +1,78 @@
+{
+  "schema": "N001_PLANCK_FREQUENCY_ENERGY",
+  "record_id": "N001-PLANCK-FREQUENCY-ENERGY-001",
+  "canonical_version": "NO_VERSION",
+  "mode": "SIMULATION_ONLY",
+  "status": "REFERENCE_AND_TEST_FIXTURE",
+  "formula": "E = h * f",
+  "constants": {
+    "h_J_s": "6.62607015e-34",
+    "h_eV_s_user_supplied": "4.135667696e-15",
+    "elementary_charge_C": "1.602176634e-19",
+    "note": "The supplied eV·s constant is a truncated representation; preserve it for reproducing the user's calculation and separately expose the SI-derived conversion."
+  },
+  "inputs": [
+    {
+      "id": "F1",
+      "frequency_value": "787",
+      "frequency_unit": "Hz",
+      "frequency_Hz": "787"
+    },
+    {
+      "id": "F2",
+      "frequency_value": "787",
+      "frequency_unit": "THz",
+      "frequency_Hz": "787000000000000"
+    }
+  ],
+  "results": [
+    {
+      "id": "F1",
+      "energy_J": "5.21471720805e-31",
+      "energy_eV_using_supplied_h_eV_s": "3.254770476752e-12",
+      "energy_eV_from_exact_J_per_eV": "3.254770477479076754529675658720160813430e-12"
+    },
+    {
+      "id": "F2",
+      "energy_J": "5.21471720805e-19",
+      "energy_eV_using_supplied_h_eV_s": "3.254770476752",
+      "energy_eV_from_exact_J_per_eV": "3.254770477479076754529675658720160813430"
+    }
+  ],
+  "unit_rules": [
+    "1 THz = 10^12 Hz",
+    "E = h*f requires frequency in cycles per second (Hz), not angular frequency in rad/s",
+    "For angular frequency omega, use E = hbar*omega",
+    "F2 is 787 THz converted to 7.87e14 Hz"
+  ],
+  "validation": {
+    "ratio_energy_F2_to_F1": "1e12",
+    "synthetic_fixture": true,
+    "measured_data": false,
+    "biological_or_clinical_claim": false
+  },
+  "sources": [
+    {
+      "id": "BIPM_SI_DEFINING_CONSTANTS",
+      "url": "https://www.bipm.org/en/measurement-units/si-defining-constants",
+      "supports": "Exact SI value of Planck constant and elementary charge"
+    },
+    {
+      "id": "NIST_CODATA_2022",
+      "url": "https://physics.nist.gov/cuu/pdf/wallet_2022.pdf",
+      "supports": "Planck constant, electronvolt conversion, CODATA constants"
+    },
+    {
+      "id": "NIST_ATOMIC_SPECTROSCOPY",
+      "url": "https://physics.nist.gov/Pubs/AtSpec/node01.html",
+      "supports": "Spectroscopic relation delta E = h nu"
+    }
+  ],
+  "governance": {
+    "ADD_MORE_NEVER_ERASE": true,
+    "VERIFY_BEFORE_INTEGRATION": true,
+    "UNKNOWN_SOURCE_HOLD": true,
+    "SIMULATION_ONLY": true,
+    "NO_VERSION": true
+  }
+}
