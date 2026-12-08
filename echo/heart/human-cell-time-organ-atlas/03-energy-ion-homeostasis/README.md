@@ -54,3 +54,11 @@ Energy, redox and ion datasets require request-level authorization; a simulated 
 - [Research and simulation note](../../../../research/access/N001_DOOR_DIRECTION.md)
 
 Record physical orientation and logical ingress/egress separately. Unknown viewing side, swing or flow direction remains HOLD. This documentation does not change room permissions, biological evidence status or runtime behavior; physical orientation never grants data access.
+
+
+## N001 Door Surface — additive reference
+
+- [Machine-readable specification](../../../../research/access/N001_DOOR_SURFACE_SYSTEM.json)
+- [Research and screening note](../../../../research/access/N001_DOOR_SURFACE.md)
+
+Record surface substrate, texture, finish, tactile profile and evidence separately. This is an architecture/documentation reference only and does not change room permissions, biological evidence or runtime behavior. Unknown source or performance remains HOLD.
