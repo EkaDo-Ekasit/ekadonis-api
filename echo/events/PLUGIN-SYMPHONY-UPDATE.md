@@ -140,3 +140,12 @@ DISCOVER -> PERMISSION -> CAPTURE -> PRESERVE -> NORMALIZE -> VALIDATE -> ANALYZ
 - Supabase selected organization/project/region cost quote USD 0/month; project creation waits for owner acknowledgement. No project created.
 - Spotify unavailable; Apple Music catalog/metadata only (no playlist edit); Binance read-only; no trades or playlist changes. Gmail search only (4 broad matches); Outlook search 0; no email writes. Flight Network search available but no itinerary supplied.
 - Room IDs remain NOT_INVENTORIED; sequence accessions are not substituted as room IDs. Detailed feature overlap rows remain in the verified Actions artifact.
+
+
+## External source refresh + travel-route intake — 2026-12-08T18:32:00+07:00
+- New readback file: `research/chromosome-crosslink/EXTERNAL_EVIDENCE_DELTA_2026-12-08T1832.md`.
+- GEO GSM9629291 confirms Homo sapiens, CS12-13 Embryo1 Section2, GRCh38.p12 alignment; GSE326326 confirms 77 sagittal sections / 13 embryos and notes raw data unavailable due to privacy. FOCS lists mouse mm9 and human hg19 FANTOM5 position datasets; official FANTOM5 lists mouse mm9/mm10 and human GRCh37/GRCh38 resources. Metadata confirms provenance only; does not supply additional nucleotide validation.
+- Mouse and human species firewall preserved. RUN034 remains prior exact-slice PASS; RUN035 remains partial with 16,185 unresolved feature IDs in HOLD.
+- Supabase cost re-quoted at USD 0/month for `ekasit.emmaline@gmail.com's Org`, `NEBULA-N001`, `ap-southeast-1`; zero projects exist; no creation until user acknowledges quote.
+- User's location context is city-level Nakhon Pathom. Destination and travel date missing; Flight Network search deferred; no route/time/venue claims invented. Playlist is waiting for trip context; Apple Music can prepare catalog-verified draft, not save automatically. Spotify connector not available in this session.
+- Slack workspace list empty; no Slack post. Data settings read failed internally. Binance has public market data only. No mail, playlist, trade or project mutation.
