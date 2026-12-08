@@ -142,3 +142,10 @@ Shared documentation pointer only; no room permission, government access, politi
 - [Machine-readable identity record](../../../research/identity/N001_OWNER_IDENTITY_ANCHOR.json)
 
 Shared documentation pointer only; no room permissions or runtime identity services are changed. Distinguish owner-provided project identity from official-source name matches.
+
+
+## N001 ONWR — six-room shared reference
+- [System architecture](../../../research/onwr/N001_ONWR_WATER_SYSTEM.md)
+- [Machine-readable specification](../../../research/onwr/N001_ONWR_WATER_SYSTEM.json)
+
+Shared documentation pointer only. No room permission, live data connection, physical control, or official warning authority is created.
