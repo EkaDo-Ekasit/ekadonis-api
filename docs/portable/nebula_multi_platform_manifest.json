@@ -121,14 +121,23 @@
           "unmatched_or_ambiguous_hold": 16185,
           "reference_sequence_accessions": 594
         },
-        "status": "REPRODUCIBLE_PARTIAL; 16185_FEATURES_HOLD; NO_FULL_PASS"
+        "status": "REPRODUCIBLE_PARTIAL; 19236_PASS; 16185_HOLD; NO_FULL_PASS"
       },
       "capability_audit_path": "echo/events/MULTIPLATFORM_CAPABILITY_AUDIT_2026-12-08.md",
       "latest_action_snapshot": {
         "timestamp": "2026-12-08T18:27:57+07:00",
         "branch": "n001-bridge-live",
         "main": "UNTOUCHED",
-        "branch_head_before_manifest_append": "8b728bafc8a529f7916e7916a63dc93e79647c61"
+        "branch_head_before_manifest_append": "ae2f08bacb71f3ed0e993be0e6bec0d3e5837741"
+      },
+      "chromosome_accession_crosslink_summary": {
+        "path": "research/chromosome-crosslink/CHROMOSOME_ACCESSION_CROSSLINK_SUMMARY_RUN034.tsv",
+        "assembled_molecule_rows": 22,
+        "sequence_accessions_in_reference_inventory": 305,
+        "mouse_species": "Mus musculus",
+        "assembly_accession": "GCF_000001635.18",
+        "room_ids": "NOT_INVENTORIED_DO_NOT_INFER",
+        "feature_overlap_detail": "RUN034 Actions artifact 16162886927"
       }
     },
     "outlook_email": {
@@ -314,6 +323,13 @@
         "search_performed": false,
         "reason": "No itinerary details supplied."
       }
+    },
+    "vercel_board": {
+      "board": "General",
+      "channel": "dev",
+      "thread_id": "msg_453ff20b-4a8a-4a02-b788-0c1e4eb1490f_1",
+      "followup_message_id": "msg_453ff20b-4a8a-4a02-b788-0c1e4eb1490f_2",
+      "status": "POSTED"
     }
   },
   "pipeline": [
