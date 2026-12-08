@@ -18,7 +18,11 @@
         "SRC_MDP_2024_REVIEW",
         "SRC_MOTS_C_2015"
       ],
-      "primary_evidence": "MOTS-c 16-aa sORF reported in mitochondrial 12S rRNA; exact feature coordinates not independently aligned to NC_012920.1."
+      "primary_evidence": "MOTS-c 16-aa sORF reported in mitochondrial 12S rRNA; exact feature coordinates not independently aligned to NC_012920.1.",
+      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_REFERENCE_ALIGNMENT_AND_NUMT_EXCLUSION",
+      "coordinate_audit_ref": "../MDP_ORF_NUMT_COORDINATE_AUDIT.json",
+      "coordinate_validation_grade": "U",
+      "numt_exclusion_status": "NOT_RUN"
     },
     {
       "id": "MT-RNR2",
@@ -35,7 +39,11 @@
         "SRC_HUMANIN_MTRNR2_2002",
         "SRC_SHLP_2016"
       ],
-      "primary_evidence": "Humanin coding region mapped to mitochondrial 16S rRNA; SHLP1–6 candidate sORFs reported in same region. Exact feature coordinates not independently aligned."
+      "primary_evidence": "Humanin coding region mapped to mitochondrial 16S rRNA; SHLP1–6 candidate sORFs reported in same region. Exact feature coordinates not independently aligned.",
+      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_REFERENCE_ALIGNMENT_AND_NUMT_EXCLUSION",
+      "coordinate_audit_ref": "../MDP_ORF_NUMT_COORDINATE_AUDIT.json",
+      "coordinate_validation_grade": "U",
+      "numt_exclusion_status": "NOT_RUN"
     },
     {
       "id": "HUMANIN",
@@ -51,7 +59,11 @@
         "SRC_HUMANIN_PNAS_2001",
         "SRC_HUMANIN_MTRNR2_2002"
       ],
-      "primary_evidence": "Functional cDNA screen and independent mitochondrial 16S rRNA mapping. Do not infer clinical efficacy."
+      "primary_evidence": "Functional cDNA screen and independent mitochondrial 16S rRNA mapping. Do not infer clinical efficacy.",
+      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_REFERENCE_ALIGNMENT_AND_NUMT_EXCLUSION",
+      "coordinate_audit_ref": "../MDP_ORF_NUMT_COORDINATE_AUDIT.json",
+      "coordinate_validation_grade": "U",
+      "numt_exclusion_status": "NOT_RUN"
     },
     {
       "id": "MOTS-c",
@@ -66,7 +78,11 @@
         "SRC_MDP_2024_REVIEW",
         "SRC_MOTS_C_2015"
       ],
-      "primary_evidence": "16-aa peptide; mitochondrial origin supported by mtDNA/RNA perturbation experiments; tissue/circulating detection reported in model systems."
+      "primary_evidence": "16-aa peptide; mitochondrial origin supported by mtDNA/RNA perturbation experiments; tissue/circulating detection reported in model systems.",
+      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_REFERENCE_ALIGNMENT_AND_NUMT_EXCLUSION",
+      "coordinate_audit_ref": "../MDP_ORF_NUMT_COORDINATE_AUDIT.json",
+      "coordinate_validation_grade": "U",
+      "numt_exclusion_status": "NOT_RUN"
     },
     {
       "id": "SHLP1",
@@ -81,7 +97,11 @@
         "SRC_MDP_2024_REVIEW",
         "SRC_SHLP_2016"
       ],
-      "primary_evidence": "Candidate sORF reported in MT-RNR2; evidence differs by peptide and model; do not transfer SHLP2/3 functional findings to all SHLPs."
+      "primary_evidence": "Candidate sORF reported in MT-RNR2; evidence differs by peptide and model; do not transfer SHLP2/3 functional findings to all SHLPs.",
+      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_REFERENCE_ALIGNMENT_AND_NUMT_EXCLUSION",
+      "coordinate_audit_ref": "../MDP_ORF_NUMT_COORDINATE_AUDIT.json",
+      "coordinate_validation_grade": "U",
+      "numt_exclusion_status": "NOT_RUN"
     },
     {
       "id": "SHLP2",
@@ -96,7 +116,11 @@
         "SRC_MDP_2024_REVIEW",
         "SRC_SHLP_2016"
       ],
-      "primary_evidence": "Candidate sORF reported in MT-RNR2; evidence differs by peptide and model; do not transfer SHLP2/3 functional findings to all SHLPs."
+      "primary_evidence": "Candidate sORF reported in MT-RNR2; evidence differs by peptide and model; do not transfer SHLP2/3 functional findings to all SHLPs.",
+      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_REFERENCE_ALIGNMENT_AND_NUMT_EXCLUSION",
+      "coordinate_audit_ref": "../MDP_ORF_NUMT_COORDINATE_AUDIT.json",
+      "coordinate_validation_grade": "U",
+      "numt_exclusion_status": "NOT_RUN"
     },
     {
       "id": "SHLP3",
@@ -111,7 +135,11 @@
         "SRC_MDP_2024_REVIEW",
         "SRC_SHLP_2016"
       ],
-      "primary_evidence": "Candidate sORF reported in MT-RNR2; evidence differs by peptide and model; do not transfer SHLP2/3 functional findings to all SHLPs."
+      "primary_evidence": "Candidate sORF reported in MT-RNR2; evidence differs by peptide and model; do not transfer SHLP2/3 functional findings to all SHLPs.",
+      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_REFERENCE_ALIGNMENT_AND_NUMT_EXCLUSION",
+      "coordinate_audit_ref": "../MDP_ORF_NUMT_COORDINATE_AUDIT.json",
+      "coordinate_validation_grade": "U",
+      "numt_exclusion_status": "NOT_RUN"
     },
     {
       "id": "SHLP4",
@@ -126,7 +154,11 @@
         "SRC_MDP_2024_REVIEW",
         "SRC_SHLP_2016"
       ],
-      "primary_evidence": "Candidate sORF reported in MT-RNR2; evidence differs by peptide and model; do not transfer SHLP2/3 functional findings to all SHLPs."
+      "primary_evidence": "Candidate sORF reported in MT-RNR2; evidence differs by peptide and model; do not transfer SHLP2/3 functional findings to all SHLPs.",
+      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_REFERENCE_ALIGNMENT_AND_NUMT_EXCLUSION",
+      "coordinate_audit_ref": "../MDP_ORF_NUMT_COORDINATE_AUDIT.json",
+      "coordinate_validation_grade": "U",
+      "numt_exclusion_status": "NOT_RUN"
     },
     {
       "id": "SHLP5",
@@ -141,7 +173,11 @@
         "SRC_MDP_2024_REVIEW",
         "SRC_SHLP_2016"
       ],
-      "primary_evidence": "Candidate sORF reported in MT-RNR2; authors could not obtain a specific antibody for SHLP5, so endogenous protein validation remains limited."
+      "primary_evidence": "Candidate sORF reported in MT-RNR2; authors could not obtain a specific antibody for SHLP5, so endogenous protein validation remains limited.",
+      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_REFERENCE_ALIGNMENT_AND_NUMT_EXCLUSION",
+      "coordinate_audit_ref": "../MDP_ORF_NUMT_COORDINATE_AUDIT.json",
+      "coordinate_validation_grade": "U",
+      "numt_exclusion_status": "NOT_RUN"
     },
     {
       "id": "SHLP6",
@@ -156,7 +192,11 @@
         "SRC_MDP_2024_REVIEW",
         "SRC_SHLP_2016"
       ],
-      "primary_evidence": "Candidate sORF reported in MT-RNR2; evidence differs by peptide and model; do not transfer SHLP2/3 functional findings to all SHLPs."
+      "primary_evidence": "Candidate sORF reported in MT-RNR2; evidence differs by peptide and model; do not transfer SHLP2/3 functional findings to all SHLPs.",
+      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_REFERENCE_ALIGNMENT_AND_NUMT_EXCLUSION",
+      "coordinate_audit_ref": "../MDP_ORF_NUMT_COORDINATE_AUDIT.json",
+      "coordinate_validation_grade": "U",
+      "numt_exclusion_status": "NOT_RUN"
     },
     {
       "id": "SHORT_OPEN_READING_FRAME",
@@ -249,5 +289,12 @@
       "cell_time"
     ]
   },
-  "primary_evidence_audit": "../PRIMARY_EVIDENCE_AUDIT.json"
+  "primary_evidence_audit": "../PRIMARY_EVIDENCE_AUDIT.json",
+  "shared_audit_links": [
+    {
+      "file": "../MDP_ORF_NUMT_COORDINATE_AUDIT.json",
+      "scope": "Cross-room reference; primary biological scope is Mitochondrial Peptide Atlas / MDP genomic-origin provenance.",
+      "status": "GENOMIC_ORIGIN_U_HOLD; NO_NUMT_EXCLUSION_CLAIM"
+    }
+  ]
 }
