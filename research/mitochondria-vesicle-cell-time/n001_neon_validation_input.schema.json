@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "N001 Neon Validation Input",
+  "type": "object",
+  "required": ["o2_flux", "co2_flux", "oxygen_isotopes", "calibrations", "mass_balance", "hydrogen", "argon", "neon"],
+  "properties": {
+    "neon": {
+      "type": "object",
+      "required": ["gas_composition", "inventory_timeseries", "isotope_ratios", "mass_balance"],
+      "properties": {
+        "policy": {"type":"object","properties":{"gas_fraction_sum_tolerance":{"type":"number","minimum":0},"min_calibration_r_squared":{"type":"number","minimum":0,"maximum":1}}},
+        "gas_composition": {"type":"array","items":{"type":"object","required":["timestamp","basis","components"],"properties":{"timestamp":{"type":"string","format":"date-time"},"basis":{"enum":["wet","dry"]},"components":{"type":"object","additionalProperties":{"type":"number","minimum":0,"maximum":1}}}}},
+        "inventory_timeseries": {"type":"array","items":{"type":"object","required":["timestamp","sample_id","ne_mole_fraction","total_pressure_pa","pressure_basis","headspace_volume_m3","temperature_k"],"properties":{"timestamp":{"type":"string","format":"date-time"},"sample_id":{"type":"string"},"system_id":{"type":"string"},"ne_mole_fraction":{"type":"number","minimum":0,"maximum":1},"total_pressure_pa":{"type":"number","exclusiveMinimum":0},"pressure_basis":{"const":"absolute"},"headspace_volume_m3":{"type":"number","exclusiveMinimum":0},"temperature_k":{"type":"number","exclusiveMinimum":0},"dissolved_ne_mol":{"type":"number","minimum":0}}}},
+        "isotope_ratios": {"type":"array","items":{"type":"object","required":["sample_id","method","instrument_id","timestamp","standard_id","ratios"],"properties":{"sample_id":{"type":"string"},"method":{"type":"string"},"instrument_id":{"type":"string"},"timestamp":{"type":"string","format":"date-time"},"standard_id":{"type":"string"},"ratios":{"type":"object","required":["20Ne/21Ne","20Ne/22Ne"],"additionalProperties":{"type":"number","exclusiveMinimum":0}},"mass_bias_correction_applied":{"type":"boolean"},"blank_correction_applied":{"type":"boolean"},"interference_correction_applied":{"type":"boolean"},"reference_composition":{"type":"string"}}}},
+        "mass_balance": {"type":"array","items":{"type":"object","required":["system_boundary_defined","all_neon_streams_accounted","neon_in_mol","neon_out_mol","neon_accumulation_mol","tolerance_mol"],"properties":{"system_boundary_defined":{"type":"boolean"},"all_neon_streams_accounted":{"type":"boolean"},"neon_in_mol":{"type":"number"},"neon_out_mol":{"type":"number"},"neon_accumulation_mol":{"type":"number"},"tolerance_mol":{"type":"number","minimum":0}}}}
+      }
+    }
+  },
+  "additionalProperties": true
+}
