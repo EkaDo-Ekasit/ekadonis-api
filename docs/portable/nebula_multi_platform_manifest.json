@@ -21,14 +21,29 @@
         "pull",
         "push"
       ],
-      "write_policy": "working branch only; no main writes by default"
+      "write_policy": "working branch only; no main writes by default",
+      "last_audit": {
+        "timestamp": "2026-12-08T17:53:44+07:00",
+        "branch": "n001-bridge-live",
+        "tree_entries": 1516,
+        "files": 1364,
+        "folders_including_root": 153,
+        "related_research_paths_indexed": 176,
+        "full_tree_ledger": "echo/events/ECHO_PROPAGATION_LEDGER_V2_2026-12-08T175241.json",
+        "status": "READ_AND_APPEND_ONLY_WRITES_VERIFIED"
+      }
     },
     "outlook_email": {
       "role": "authorized_correspondence_discovery",
       "capabilities": [
         "mail_search"
       ],
-      "data_policy": "minimum necessary; user-authorized mailbox scope"
+      "data_policy": "minimum necessary; user-authorized mailbox scope",
+      "last_search": {
+        "timestamp": "2026-12-08T17:53:44+07:00",
+        "matching_messages": 0
+      },
+      "status": "SEARCHED_NO_MATCHES; NO_MAILBOX_WRITES"
     },
     "spotify": {
       "role": "audio_podcast_discovery_and_authorized_library_context",
@@ -37,14 +52,25 @@
         "collection_inspection",
         "playlist_workflows"
       ],
-      "data_policy": "preserve provider provenance"
+      "data_policy": "preserve provider provenance",
+      "last_search": {
+        "timestamp": "2026-12-08T17:53:44+07:00",
+        "query_type": "Thai science podcast discovery",
+        "relevant_results": 0,
+        "low_relevance_result": "Human-ศาสตร์ episode discussing biology and meaning of life"
+      },
+      "status": "SEARCHED_READ_ONLY; NO_LIBRARY_OR_PLAYLIST_CHANGES"
     },
     "binance": {
       "role": "market_research",
       "capabilities": [
         "read_only_market_data"
       ],
-      "execution_policy": "no trading or account actions"
+      "execution_policy": "no trading or account actions",
+      "last_audit": {
+        "timestamp": "2026-12-08T17:53:44+07:00",
+        "status": "NOT_QUERIED_OUT_OF_SCOPE_FOR_GENOMICS_AND_CHROMOSOME_CROSS-LINK_TASK"
+      }
     },
     "openai_platform": {
       "role": "AI_API_platform_integration",
@@ -63,7 +89,38 @@
         "database_tools"
       ],
       "observed_projects": [],
-      "status": "NOT_CONFIGURED"
+      "status": "NO_PROJECT_AVAILABLE; DATABASE_NOT_INSPECTED_OR_WRITTEN",
+      "organization_count": 1
+    },
+    "gmail": {
+      "role": "authorized_correspondence_discovery",
+      "capabilities": [
+        "mail_search",
+        "thread_read"
+      ],
+      "last_search": {
+        "timestamp": "2026-12-08T17:53:44+07:00",
+        "matching_threads": 4,
+        "project_related_thread": "Tera-era",
+        "other_read_thread": "Audit Ai",
+        "mailbox_writes": 0
+      },
+      "data_policy": "minimum necessary; no message content copied into repository; no sends"
+    },
+    "slack": {
+      "role": "project_discussion_discovery",
+      "capabilities": [
+        "public_and_private_message_search"
+      ],
+      "last_search": {
+        "timestamp": "2026-12-08T17:53:44+07:00",
+        "queries": [
+          "NEBULA chromosome",
+          "sLPM cardiac"
+        ],
+        "results": 0
+      },
+      "status": "SEARCHED_NO_MATCHES"
     }
   },
   "pipeline": [
@@ -104,5 +161,11 @@
     "branch": "n001-bridge-live",
     "workflow": ".github/workflows/n001_audit.yml",
     "supabase_project_count": 0
+  },
+  "last_symphony_audit": {
+    "event_id": "N001-PLUGIN-SYMPHONY-AUDIT-20261208-175344",
+    "timestamp": "2026-12-08T17:53:44+07:00",
+    "report": "echo/events/N001-PLUGIN-SYMPHONY-AUDIT-2026-12-08T175344.md",
+    "policy": "ADD_MORE_NEVER_ERASE"
   }
 }
