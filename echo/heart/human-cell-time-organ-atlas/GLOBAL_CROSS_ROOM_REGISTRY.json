@@ -934,6 +934,62 @@
       "source_type": "international_isotope_reference",
       "url": "https://ciaaw.org/carbon-references.htm",
       "scope": "δ13C reference material context and VPDB scale cautions"
+    },
+    {
+      "source_id": "SRC_CHO_CALVIN_OPENSTAX_2013",
+      "title": "OpenStax Concepts of Biology: The Calvin Cycle",
+      "year": 2013,
+      "source_type": "open_textbook",
+      "url": "https://openstax.org/books/concepts-biology/pages/5-3-the-calvin-cycle",
+      "scope": "C3 Calvin cycle: 3 CO2, 9 ATP, 6 NADPH per net G3P"
+    },
+    {
+      "source_id": "SRC_CHO_GAS_EXCHANGE_2024",
+      "title": "A guide to photosynthetic gas exchange measurements: Fundamental principles, best practice and potential pitfalls",
+      "year": 2024,
+      "source_type": "peer_reviewed_methodological_review",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/pce.14815",
+      "scope": "Leaf gas exchange measurements and interpretation of net CO2 assimilation"
+    },
+    {
+      "source_id": "SRC_CHO_PHOTOSYN_ETC_NATURE_2025",
+      "title": "Structure, regulation and assembly of the photosynthetic electron transport chain",
+      "year": 2025,
+      "source_type": "peer_reviewed_review",
+      "url": "https://www.nature.com/articles/s41580-025-00847-y",
+      "scope": "Thylakoid electron transport, water splitting, proton gradient, ATP and NADPH"
+    },
+    {
+      "source_id": "SRC_CHO_NCBI_CHLOROPLASTS",
+      "title": "Chloroplasts and Photosynthesis",
+      "year": null,
+      "source_type": "NCBI_Bookshelf_reference",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK26819/",
+      "scope": "Water-derived electrons, O2 evolution, ATP/NADPH generation and separate carbon fixation"
+    },
+    {
+      "source_id": "SRC_CHO_CHLOROPLAST_TRANSPORT_2018",
+      "title": "Ion and metabolite transport in the chloroplast of algae: lessons from land plants",
+      "year": 2018,
+      "source_type": "peer_reviewed_review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5948301/",
+      "scope": "Thylakoid lumen/stroma compartment transport and proton gradient"
+    },
+    {
+      "source_id": "SRC_CHO_TERRESTRIAL_CARBON_SINK_2018",
+      "title": "The Terrestrial Carbon Sink",
+      "year": 2018,
+      "source_type": "peer_reviewed_review",
+      "url": "https://doi.org/10.1146/ANNUREV-ENVIRON-102017-030204",
+      "scope": "Gross photosynthesis, respiration, GPP, NPP, NEP and NEE definitions"
+    },
+    {
+      "source_id": "SRC_CHO_ECOSYSTEM_FLUX_PARTITION_2020",
+      "title": "Partitioning net carbon dioxide fluxes into photosynthesis and respiration using neural networks",
+      "year": 2020,
+      "source_type": "peer_reviewed_primary_method",
+      "url": "https://doi.org/10.1111/GCB.15203",
+      "scope": "Partitioning measured NEE into gross photosynthesis and respiration"
     }
   ],
   "nodes": [
@@ -8442,6 +8498,314 @@
         "biological_age": null
       },
       "metadata_completeness": "PARTIAL_BY_DESIGN; NO_EXPERIMENTAL_SAMPLE"
+    },
+    {
+      "node_id": "N001:NODE:CHO_COUPLED_FLUX_ENGINE",
+      "canonical_label": "CHO_COUPLED_FLUX_ENGINE",
+      "legacy_local_id": "CHO_COUPLED_FLUX_ENGINE",
+      "room_codes": [
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_CHO_CALVIN_OPENSTAX_2013",
+        "SRC_CHO_GAS_EXCHANGE_2024",
+        "SRC_CHO_PHOTOSYN_ETC_NATURE_2025",
+        "SRC_CHO_NCBI_CHLOROPLASTS",
+        "SRC_CHO_CHLOROPLAST_TRANSPORT_2018",
+        "SRC_CHO_TERRESTRIAL_CARBON_SINK_2018",
+        "SRC_CHO_ECOSYSTEM_FLUX_PARTITION_2020"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "REFERENCE_SUPPORTED_METHOD_AND_PATHWAY_CONTEXT; NO_LOCAL_CHO_DATA",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_EXPERIMENTAL_SAMPLE",
+      "description": "Compartment-aware coupled C-H-O flux QC; composes upstream O2/CO2/H2/argon/carbon validators."
+    },
+    {
+      "node_id": "N001:NODE:CHO_COMPARTMENT_MODEL",
+      "canonical_label": "CHO_COMPARTMENT_MODEL",
+      "legacy_local_id": "CHO_COMPARTMENT_MODEL",
+      "room_codes": [
+        "03",
+        "04",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CHO_CALVIN_OPENSTAX_2013",
+        "SRC_CHO_GAS_EXCHANGE_2024",
+        "SRC_CHO_PHOTOSYN_ETC_NATURE_2025",
+        "SRC_CHO_NCBI_CHLOROPLASTS",
+        "SRC_CHO_CHLOROPLAST_TRANSPORT_2018",
+        "SRC_CHO_TERRESTRIAL_CARBON_SINK_2018",
+        "SRC_CHO_ECOSYSTEM_FLUX_PARTITION_2020"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "REFERENCE_SUPPORTED_METHOD_AND_PATHWAY_CONTEXT; NO_LOCAL_CHO_DATA",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_EXPERIMENTAL_SAMPLE",
+      "description": "Explicit compartment IDs, transfers and time-resolved C/H/O inventories."
+    },
+    {
+      "node_id": "N001:NODE:CO2_GROSS_NET_PARTITION",
+      "canonical_label": "CO2_GROSS_NET_PARTITION",
+      "legacy_local_id": "CO2_GROSS_NET_PARTITION",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_CHO_CALVIN_OPENSTAX_2013",
+        "SRC_CHO_GAS_EXCHANGE_2024",
+        "SRC_CHO_PHOTOSYN_ETC_NATURE_2025",
+        "SRC_CHO_NCBI_CHLOROPLASTS",
+        "SRC_CHO_CHLOROPLAST_TRANSPORT_2018",
+        "SRC_CHO_TERRESTRIAL_CARBON_SINK_2018",
+        "SRC_CHO_ECOSYSTEM_FLUX_PARTITION_2020"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "REFERENCE_SUPPORTED_METHOD_AND_PATHWAY_CONTEXT; NO_LOCAL_CHO_DATA",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_EXPERIMENTAL_SAMPLE",
+      "description": "Gross fixation, respiration, photorespiration and net CO2 assimilation remain separate."
+    },
+    {
+      "node_id": "N001:NODE:O2_GROSS_EVOLUTION_UPTAKE",
+      "canonical_label": "O2_GROSS_EVOLUTION_UPTAKE",
+      "legacy_local_id": "O2_GROSS_EVOLUTION_UPTAKE",
+      "room_codes": [
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_CHO_CALVIN_OPENSTAX_2013",
+        "SRC_CHO_GAS_EXCHANGE_2024",
+        "SRC_CHO_PHOTOSYN_ETC_NATURE_2025",
+        "SRC_CHO_NCBI_CHLOROPLASTS",
+        "SRC_CHO_CHLOROPLAST_TRANSPORT_2018",
+        "SRC_CHO_TERRESTRIAL_CARBON_SINK_2018",
+        "SRC_CHO_ECOSYSTEM_FLUX_PARTITION_2020"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "REFERENCE_SUPPORTED_METHOD_AND_PATHWAY_CONTEXT; NO_LOCAL_CHO_DATA",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_EXPERIMENTAL_SAMPLE",
+      "description": "Gross O2 evolution from water oxidation and O2 uptake are distinct observables."
+    },
+    {
+      "node_id": "N001:NODE:H2_HPLUS_FIREWALL",
+      "canonical_label": "H2_HPLUS_FIREWALL",
+      "legacy_local_id": "H2_HPLUS_FIREWALL",
+      "room_codes": [
+        "02",
+        "03"
+      ],
+      "source_id": [
+        "SRC_CHO_CALVIN_OPENSTAX_2013",
+        "SRC_CHO_GAS_EXCHANGE_2024",
+        "SRC_CHO_PHOTOSYN_ETC_NATURE_2025",
+        "SRC_CHO_NCBI_CHLOROPLASTS",
+        "SRC_CHO_CHLOROPLAST_TRANSPORT_2018",
+        "SRC_CHO_TERRESTRIAL_CARBON_SINK_2018",
+        "SRC_CHO_ECOSYSTEM_FLUX_PARTITION_2020"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "REFERENCE_SUPPORTED_METHOD_AND_PATHWAY_CONTEXT; NO_LOCAL_CHO_DATA",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_EXPERIMENTAL_SAMPLE",
+      "description": "Molecular H2 production/uptake is distinct from proton translocation and proton-motive force."
+    },
+    {
+      "node_id": "N001:NODE:ATP_NADPH_COUPLING",
+      "canonical_label": "ATP_NADPH_COUPLING",
+      "legacy_local_id": "ATP_NADPH_COUPLING",
+      "room_codes": [
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_CHO_CALVIN_OPENSTAX_2013",
+        "SRC_CHO_GAS_EXCHANGE_2024",
+        "SRC_CHO_PHOTOSYN_ETC_NATURE_2025",
+        "SRC_CHO_NCBI_CHLOROPLASTS",
+        "SRC_CHO_CHLOROPLAST_TRANSPORT_2018",
+        "SRC_CHO_TERRESTRIAL_CARBON_SINK_2018",
+        "SRC_CHO_ECOSYSTEM_FLUX_PARTITION_2020"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "REFERENCE_SUPPORTED_METHOD_AND_PATHWAY_CONTEXT; NO_LOCAL_CHO_DATA",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_EXPERIMENTAL_SAMPLE",
+      "description": "ATP production/consumption and NADPH production/consumption are separate energy/reducing-equivalent accounts."
+    },
+    {
+      "node_id": "N001:NODE:CHO_ELEMENTAL_BALANCE",
+      "canonical_label": "CHO_ELEMENTAL_BALANCE",
+      "legacy_local_id": "CHO_ELEMENTAL_BALANCE",
+      "room_codes": [
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_CHO_CALVIN_OPENSTAX_2013",
+        "SRC_CHO_GAS_EXCHANGE_2024",
+        "SRC_CHO_PHOTOSYN_ETC_NATURE_2025",
+        "SRC_CHO_NCBI_CHLOROPLASTS",
+        "SRC_CHO_CHLOROPLAST_TRANSPORT_2018",
+        "SRC_CHO_TERRESTRIAL_CARBON_SINK_2018",
+        "SRC_CHO_ECOSYSTEM_FLUX_PARTITION_2020"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "REFERENCE_SUPPORTED_METHOD_AND_PATHWAY_CONTEXT; NO_LOCAL_CHO_DATA",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_EXPERIMENTAL_SAMPLE",
+      "description": "Compartment C/H/O balances require explicit atom counts, boundaries and uncertainty tolerances."
+    },
+    {
+      "node_id": "N001:NODE:CALVIN_BENSON_C3_BENCHMARK",
+      "canonical_label": "CALVIN_BENSON_C3_BENCHMARK",
+      "legacy_local_id": "CALVIN_BENSON_C3_BENCHMARK",
+      "room_codes": [
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_CHO_CALVIN_OPENSTAX_2013",
+        "SRC_CHO_GAS_EXCHANGE_2024",
+        "SRC_CHO_PHOTOSYN_ETC_NATURE_2025",
+        "SRC_CHO_NCBI_CHLOROPLASTS",
+        "SRC_CHO_CHLOROPLAST_TRANSPORT_2018",
+        "SRC_CHO_TERRESTRIAL_CARBON_SINK_2018",
+        "SRC_CHO_ECOSYSTEM_FLUX_PARTITION_2020"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "REFERENCE_SUPPORTED_METHOD_AND_PATHWAY_CONTEXT; NO_LOCAL_CHO_DATA",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_EXPERIMENTAL_SAMPLE",
+      "description": "Idealized C3 benchmark: 3 CO2 fixed to net G3P requires 9 ATP and 6 NADPH."
+    },
+    {
+      "node_id": "N001:NODE:HUMAN_PHOTOSYNTHESIS_SPECIES_FIREWALL",
+      "canonical_label": "HUMAN_PHOTOSYNTHESIS_SPECIES_FIREWALL",
+      "legacy_local_id": "HUMAN_PHOTOSYNTHESIS_SPECIES_FIREWALL",
+      "room_codes": [
+        "01",
+        "02",
+        "05"
+      ],
+      "source_id": [
+        "SRC_CHO_CALVIN_OPENSTAX_2013",
+        "SRC_CHO_GAS_EXCHANGE_2024",
+        "SRC_CHO_PHOTOSYN_ETC_NATURE_2025",
+        "SRC_CHO_NCBI_CHLOROPLASTS",
+        "SRC_CHO_CHLOROPLAST_TRANSPORT_2018",
+        "SRC_CHO_TERRESTRIAL_CARBON_SINK_2018",
+        "SRC_CHO_ECOSYSTEM_FLUX_PARTITION_2020"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "REFERENCE_SUPPORTED_METHOD_AND_PATHWAY_CONTEXT; NO_LOCAL_CHO_DATA",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_EXPERIMENTAL_SAMPLE",
+      "description": "Human cells do not perform oxygenic photosynthesis or Calvin-cycle autotrophy."
     }
   ],
   "relationships": [
@@ -11861,6 +12225,316 @@
         "Gross fixation, net exchange, pool accumulation and durable removal are distinct.",
         "No local carbon flux, isotope or material measurement supplied."
       ]
+    },
+    {
+      "relationship_id": "N001:REL:CHO:01",
+      "source_room": "03",
+      "from": "CO2_GROSS_NET_PARTITION",
+      "to": "CHO_COMPARTMENT_MODEL",
+      "from_node_id": "N001:NODE:CO2_GROSS_NET_PARTITION",
+      "to_node_ids": [
+        "N001:NODE:CHO_COMPARTMENT_MODEL"
+      ],
+      "relation_type": "TIME_RESOLVED_GROSS_NET_AND_POOL_SEPARATION",
+      "normalized_relation_type": "TIME_RESOLVED_GROSS_NET_AND_POOL_SEPARATION",
+      "source_id": [
+        "SRC_CHO_CALVIN_OPENSTAX_2013",
+        "SRC_CHO_GAS_EXCHANGE_2024",
+        "SRC_CHO_PHOTOSYN_ETC_NATURE_2025",
+        "SRC_CHO_NCBI_CHLOROPLASTS",
+        "SRC_CHO_CHLOROPLAST_TRANSPORT_2018",
+        "SRC_CHO_TERRESTRIAL_CARBON_SINK_2018",
+        "SRC_CHO_ECOSYSTEM_FLUX_PARTITION_2020"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_FLUX_MEASUREMENT",
+      "validation_notes": [
+        "Gross process fluxes, net exchange and inventory change are separate.",
+        "No universal O2:CO2 ratio is assumed.",
+        "H+ translocation is not molecular H2 production.",
+        "Human cells are not oxygenic photosynthetic autotrophs.",
+        "Structural integration does not prove causality or pathway activity."
+      ],
+      "validation_status": "STRUCTURAL_LINK_ONLY"
+    },
+    {
+      "relationship_id": "N001:REL:CHO:02",
+      "source_room": "03",
+      "from": "O2_GROSS_EVOLUTION_UPTAKE",
+      "to": "CHO_COMPARTMENT_MODEL",
+      "from_node_id": "N001:NODE:O2_GROSS_EVOLUTION_UPTAKE",
+      "to_node_ids": [
+        "N001:NODE:CHO_COMPARTMENT_MODEL"
+      ],
+      "relation_type": "WATER_OXIDATION_AND_O2_UPTAKE_ARE_SEPARATE",
+      "normalized_relation_type": "WATER_OXIDATION_AND_O2_UPTAKE_ARE_SEPARATE",
+      "source_id": [
+        "SRC_CHO_CALVIN_OPENSTAX_2013",
+        "SRC_CHO_GAS_EXCHANGE_2024",
+        "SRC_CHO_PHOTOSYN_ETC_NATURE_2025",
+        "SRC_CHO_NCBI_CHLOROPLASTS",
+        "SRC_CHO_CHLOROPLAST_TRANSPORT_2018",
+        "SRC_CHO_TERRESTRIAL_CARBON_SINK_2018",
+        "SRC_CHO_ECOSYSTEM_FLUX_PARTITION_2020"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_FLUX_MEASUREMENT",
+      "validation_notes": [
+        "Gross process fluxes, net exchange and inventory change are separate.",
+        "No universal O2:CO2 ratio is assumed.",
+        "H+ translocation is not molecular H2 production.",
+        "Human cells are not oxygenic photosynthetic autotrophs.",
+        "Structural integration does not prove causality or pathway activity."
+      ],
+      "validation_status": "STRUCTURAL_LINK_ONLY"
+    },
+    {
+      "relationship_id": "N001:REL:CHO:03",
+      "source_room": "03",
+      "from": "H2_HPLUS_FIREWALL",
+      "to": "ATP_NADPH_COUPLING",
+      "from_node_id": "N001:NODE:H2_HPLUS_FIREWALL",
+      "to_node_ids": [
+        "N001:NODE:ATP_NADPH_COUPLING"
+      ],
+      "relation_type": "PROTON_MOTIVE_FORCE_NOT_H2_GAS_FLUX",
+      "normalized_relation_type": "PROTON_MOTIVE_FORCE_NOT_H2_GAS_FLUX",
+      "source_id": [
+        "SRC_CHO_CALVIN_OPENSTAX_2013",
+        "SRC_CHO_GAS_EXCHANGE_2024",
+        "SRC_CHO_PHOTOSYN_ETC_NATURE_2025",
+        "SRC_CHO_NCBI_CHLOROPLASTS",
+        "SRC_CHO_CHLOROPLAST_TRANSPORT_2018",
+        "SRC_CHO_TERRESTRIAL_CARBON_SINK_2018",
+        "SRC_CHO_ECOSYSTEM_FLUX_PARTITION_2020"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_FLUX_MEASUREMENT",
+      "validation_notes": [
+        "Gross process fluxes, net exchange and inventory change are separate.",
+        "No universal O2:CO2 ratio is assumed.",
+        "H+ translocation is not molecular H2 production.",
+        "Human cells are not oxygenic photosynthetic autotrophs.",
+        "Structural integration does not prove causality or pathway activity."
+      ],
+      "validation_status": "STRUCTURAL_LINK_ONLY"
+    },
+    {
+      "relationship_id": "N001:REL:CHO:04",
+      "source_room": "03",
+      "from": "ATP_NADPH_COUPLING",
+      "to": "CALVIN_BENSON_C3_BENCHMARK",
+      "from_node_id": "N001:NODE:ATP_NADPH_COUPLING",
+      "to_node_ids": [
+        "N001:NODE:CALVIN_BENSON_C3_BENCHMARK"
+      ],
+      "relation_type": "ENERGY_AND_REDUCING_EQUIVALENT_BUDGET",
+      "normalized_relation_type": "ENERGY_AND_REDUCING_EQUIVALENT_BUDGET",
+      "source_id": [
+        "SRC_CHO_CALVIN_OPENSTAX_2013",
+        "SRC_CHO_GAS_EXCHANGE_2024",
+        "SRC_CHO_PHOTOSYN_ETC_NATURE_2025",
+        "SRC_CHO_NCBI_CHLOROPLASTS",
+        "SRC_CHO_CHLOROPLAST_TRANSPORT_2018",
+        "SRC_CHO_TERRESTRIAL_CARBON_SINK_2018",
+        "SRC_CHO_ECOSYSTEM_FLUX_PARTITION_2020"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_FLUX_MEASUREMENT",
+      "validation_notes": [
+        "Gross process fluxes, net exchange and inventory change are separate.",
+        "No universal O2:CO2 ratio is assumed.",
+        "H+ translocation is not molecular H2 production.",
+        "Human cells are not oxygenic photosynthetic autotrophs.",
+        "Structural integration does not prove causality or pathway activity."
+      ],
+      "validation_status": "STRUCTURAL_LINK_ONLY"
+    },
+    {
+      "relationship_id": "N001:REL:CHO:05",
+      "source_room": "04",
+      "from": "CHO_COMPARTMENT_MODEL",
+      "to": "CHO_ELEMENTAL_BALANCE",
+      "from_node_id": "N001:NODE:CHO_COMPARTMENT_MODEL",
+      "to_node_ids": [
+        "N001:NODE:CHO_ELEMENTAL_BALANCE"
+      ],
+      "relation_type": "COMPARTMENT_INVENTORY_TRANSFER_AND_BALANCE",
+      "normalized_relation_type": "COMPARTMENT_INVENTORY_TRANSFER_AND_BALANCE",
+      "source_id": [
+        "SRC_CHO_CALVIN_OPENSTAX_2013",
+        "SRC_CHO_GAS_EXCHANGE_2024",
+        "SRC_CHO_PHOTOSYN_ETC_NATURE_2025",
+        "SRC_CHO_NCBI_CHLOROPLASTS",
+        "SRC_CHO_CHLOROPLAST_TRANSPORT_2018",
+        "SRC_CHO_TERRESTRIAL_CARBON_SINK_2018",
+        "SRC_CHO_ECOSYSTEM_FLUX_PARTITION_2020"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_FLUX_MEASUREMENT",
+      "validation_notes": [
+        "Gross process fluxes, net exchange and inventory change are separate.",
+        "No universal O2:CO2 ratio is assumed.",
+        "H+ translocation is not molecular H2 production.",
+        "Human cells are not oxygenic photosynthetic autotrophs.",
+        "Structural integration does not prove causality or pathway activity."
+      ],
+      "validation_status": "STRUCTURAL_LINK_ONLY"
+    },
+    {
+      "relationship_id": "N001:REL:CHO:06",
+      "source_room": "03",
+      "from": "CHO_ELEMENTAL_BALANCE",
+      "to": "CHO_COUPLED_FLUX_ENGINE",
+      "from_node_id": "N001:NODE:CHO_ELEMENTAL_BALANCE",
+      "to_node_ids": [
+        "N001:NODE:CHO_COUPLED_FLUX_ENGINE"
+      ],
+      "relation_type": "ELEMENTAL_CLOSURE_QC",
+      "normalized_relation_type": "ELEMENTAL_CLOSURE_QC",
+      "source_id": [
+        "SRC_CHO_CALVIN_OPENSTAX_2013",
+        "SRC_CHO_GAS_EXCHANGE_2024",
+        "SRC_CHO_PHOTOSYN_ETC_NATURE_2025",
+        "SRC_CHO_NCBI_CHLOROPLASTS",
+        "SRC_CHO_CHLOROPLAST_TRANSPORT_2018",
+        "SRC_CHO_TERRESTRIAL_CARBON_SINK_2018",
+        "SRC_CHO_ECOSYSTEM_FLUX_PARTITION_2020"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_FLUX_MEASUREMENT",
+      "validation_notes": [
+        "Gross process fluxes, net exchange and inventory change are separate.",
+        "No universal O2:CO2 ratio is assumed.",
+        "H+ translocation is not molecular H2 production.",
+        "Human cells are not oxygenic photosynthetic autotrophs.",
+        "Structural integration does not prove causality or pathway activity."
+      ],
+      "validation_status": "STRUCTURAL_LINK_ONLY"
+    },
+    {
+      "relationship_id": "N001:REL:CHO:07",
+      "source_room": "05",
+      "from": "HUMAN_PHOTOSYNTHESIS_SPECIES_FIREWALL",
+      "to": "CHO_COUPLED_FLUX_ENGINE",
+      "from_node_id": "N001:NODE:HUMAN_PHOTOSYNTHESIS_SPECIES_FIREWALL",
+      "to_node_ids": [
+        "N001:NODE:CHO_COUPLED_FLUX_ENGINE"
+      ],
+      "relation_type": "SPECIES_PATHWAY_COMPATIBILITY_GATE",
+      "normalized_relation_type": "SPECIES_PATHWAY_COMPATIBILITY_GATE",
+      "source_id": [
+        "SRC_CHO_CALVIN_OPENSTAX_2013",
+        "SRC_CHO_GAS_EXCHANGE_2024",
+        "SRC_CHO_PHOTOSYN_ETC_NATURE_2025",
+        "SRC_CHO_NCBI_CHLOROPLASTS",
+        "SRC_CHO_CHLOROPLAST_TRANSPORT_2018",
+        "SRC_CHO_TERRESTRIAL_CARBON_SINK_2018",
+        "SRC_CHO_ECOSYSTEM_FLUX_PARTITION_2020"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_FLUX_MEASUREMENT",
+      "validation_notes": [
+        "Gross process fluxes, net exchange and inventory change are separate.",
+        "No universal O2:CO2 ratio is assumed.",
+        "H+ translocation is not molecular H2 production.",
+        "Human cells are not oxygenic photosynthetic autotrophs.",
+        "Structural integration does not prove causality or pathway activity."
+      ],
+      "validation_status": "STRUCTURAL_LINK_ONLY"
+    },
+    {
+      "relationship_id": "N001:REL:CHO:08",
+      "source_room": "03",
+      "from": "CALVIN_BENSON_C3_BENCHMARK",
+      "to": "CO2_GROSS_NET_PARTITION",
+      "from_node_id": "N001:NODE:CALVIN_BENSON_C3_BENCHMARK",
+      "to_node_ids": [
+        "N001:NODE:CO2_GROSS_NET_PARTITION"
+      ],
+      "relation_type": "C3_STOICHIOMETRIC_REFERENCE_NOT_UNIVERSAL",
+      "normalized_relation_type": "C3_STOICHIOMETRIC_REFERENCE_NOT_UNIVERSAL",
+      "source_id": [
+        "SRC_CHO_CALVIN_OPENSTAX_2013",
+        "SRC_CHO_GAS_EXCHANGE_2024",
+        "SRC_CHO_PHOTOSYN_ETC_NATURE_2025",
+        "SRC_CHO_NCBI_CHLOROPLASTS",
+        "SRC_CHO_CHLOROPLAST_TRANSPORT_2018",
+        "SRC_CHO_TERRESTRIAL_CARBON_SINK_2018",
+        "SRC_CHO_ECOSYSTEM_FLUX_PARTITION_2020"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_FLUX_MEASUREMENT",
+      "validation_notes": [
+        "Gross process fluxes, net exchange and inventory change are separate.",
+        "No universal O2:CO2 ratio is assumed.",
+        "H+ translocation is not molecular H2 production.",
+        "Human cells are not oxygenic photosynthetic autotrophs.",
+        "Structural integration does not prove causality or pathway activity."
+      ],
+      "validation_status": "STRUCTURAL_LINK_ONLY"
+    },
+    {
+      "relationship_id": "N001:REL:CHO:09",
+      "source_room": "04",
+      "from": "CHO_COMPARTMENT_MODEL",
+      "to": "ATP_NADPH_COUPLING",
+      "from_node_id": "N001:NODE:CHO_COMPARTMENT_MODEL",
+      "to_node_ids": [
+        "N001:NODE:ATP_NADPH_COUPLING"
+      ],
+      "relation_type": "THYLAKOID_STROMA_COMPARTMENT_COUPLING",
+      "normalized_relation_type": "THYLAKOID_STROMA_COMPARTMENT_COUPLING",
+      "source_id": [
+        "SRC_CHO_CALVIN_OPENSTAX_2013",
+        "SRC_CHO_GAS_EXCHANGE_2024",
+        "SRC_CHO_PHOTOSYN_ETC_NATURE_2025",
+        "SRC_CHO_NCBI_CHLOROPLASTS",
+        "SRC_CHO_CHLOROPLAST_TRANSPORT_2018",
+        "SRC_CHO_TERRESTRIAL_CARBON_SINK_2018",
+        "SRC_CHO_ECOSYSTEM_FLUX_PARTITION_2020"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_FLUX_MEASUREMENT",
+      "validation_notes": [
+        "Gross process fluxes, net exchange and inventory change are separate.",
+        "No universal O2:CO2 ratio is assumed.",
+        "H+ translocation is not molecular H2 production.",
+        "Human cells are not oxygenic photosynthetic autotrophs.",
+        "Structural integration does not prove causality or pathway activity."
+      ],
+      "validation_status": "STRUCTURAL_LINK_ONLY"
+    },
+    {
+      "relationship_id": "N001:REL:CHO:10",
+      "source_room": "03",
+      "from": "CHO_COUPLED_FLUX_ENGINE",
+      "to": "CHO_ELEMENTAL_BALANCE",
+      "from_node_id": "N001:NODE:CHO_COUPLED_FLUX_ENGINE",
+      "to_node_ids": [
+        "N001:NODE:CHO_ELEMENTAL_BALANCE"
+      ],
+      "relation_type": "INTEGRATED_C_H_O_VALIDATION",
+      "normalized_relation_type": "INTEGRATED_C_H_O_VALIDATION",
+      "source_id": [
+        "SRC_CHO_CALVIN_OPENSTAX_2013",
+        "SRC_CHO_GAS_EXCHANGE_2024",
+        "SRC_CHO_PHOTOSYN_ETC_NATURE_2025",
+        "SRC_CHO_NCBI_CHLOROPLASTS",
+        "SRC_CHO_CHLOROPLAST_TRANSPORT_2018",
+        "SRC_CHO_TERRESTRIAL_CARBON_SINK_2018",
+        "SRC_CHO_ECOSYSTEM_FLUX_PARTITION_2020"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_FLUX_MEASUREMENT",
+      "validation_notes": [
+        "Gross process fluxes, net exchange and inventory change are separate.",
+        "No universal O2:CO2 ratio is assumed.",
+        "H+ translocation is not molecular H2 production.",
+        "Human cells are not oxygenic photosynthetic autotrophs.",
+        "Structural integration does not prove causality or pathway activity."
+      ],
+      "validation_status": "STRUCTURAL_LINK_ONLY"
     }
   ],
   "audit_summary": {
@@ -11933,7 +12607,12 @@
       "Carbon module authored; no local carbon flux, 13C tracer, material characterization, mineralization or CDR verification data supplied.",
       "Carbon fixation transfers existing carbon atoms; it does not create elemental carbon.",
       "Carbon mineralization creates carbonate minerals, not elemental carbon materials.",
-      "Gross fixation, respiration, net exchange, inventory change and durable removal remain separate measurements."
+      "Gross fixation, respiration, net exchange, inventory change and durable removal remain separate measurements.",
+      "CHO-CFE authored; no compartment-resolved C/H/O experimental dataset, direct gas fluxes, ATP/NADPH measurements or calibration set supplied.",
+      "Net CO2 assimilation is derived only when gross fixation, respiration and photorespiration are all present for the same sample/window/compartment/unit.",
+      "Net O2, H2, ATP and NADPH diagnostics require paired gross production and uptake/consumption observations; missing counterparts are never assumed zero.",
+      "H+ translocation and H2 molecular gas are distinct quantities.",
+      "Idealized C3 Calvin benchmark (3 ATP + 2 NADPH per CO2) is not universal across C4, CAM, microbial or nonphotosynthetic systems."
     ],
     "mdp_orf_coordinate_audit": {
       "audit_file": "MDP_ORF_NUMT_COORDINATE_AUDIT.json",
@@ -11944,9 +12623,9 @@
       "numt_exclusion": "NOT_RUN",
       "genomic_origin_grade": "U_HOLD"
     },
-    "node_count": 238,
-    "relationship_count": 148,
-    "source_count": 103,
+    "node_count": 247,
+    "relationship_count": 158,
+    "source_count": 110,
     "generated_on": "2026-12-08",
     "status": "APPEND_ONLY; CARBON_RESEARCH_AND_VALIDATION_ENGINE_ADDED; CI_PENDING; NO_LOCAL_CARBON_DATA",
     "latest_research_cycle": {
@@ -12035,9 +12714,9 @@
     "rooms_updated": 6,
     "status": "CODE_AUTHORED; CI_NOT_YET_VERIFIED; NO_EXPERIMENTAL_DATA"
   },
-  "node_count": 238,
-  "relationship_count": 148,
-  "source_count": 103,
+  "node_count": 247,
+  "relationship_count": 158,
+  "source_count": 110,
   "argon_validation_module": {
     "cycle_id": "N001-ARGON-RESEARCH-2026-12-08",
     "engine": "research/mitochondria-vesicle-cell-time/n001_argon_data_validation.py",
@@ -12083,5 +12762,33 @@
     ],
     "rooms_updated": 6,
     "status": "CODE_AUTHORED; CI_NOT_VERIFIED; NO_LOCAL_CARBON_DATA"
+  },
+  "cho_coupled_flux_module": {
+    "cycle_id": "N001-CHO-COUPLED-FLUX-2026-12-08",
+    "engine": "research/mitochondria-vesicle-cell-time/n001_cho_coupled_flux_engine.py",
+    "schema": "research/mitochondria-vesicle-cell-time/n001_cho_coupled_flux_input.schema.json",
+    "tests": "research/mitochondria-vesicle-cell-time/tests/test_n001_cho_coupled_flux_engine.py",
+    "readme": "research/mitochondria-vesicle-cell-time/README_CHO_COUPLED_FLUX_ENGINE.md",
+    "workflow": ".github/workflows/n001-cho-coupled-flux.yml",
+    "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/18",
+    "upstream_engines": [
+      "n001_carbon_data_validation.py",
+      "n001_argon_data_validation.py",
+      "n001_hydrogen_data_validation.py",
+      "n001_data_validation_engine.py"
+    ],
+    "new_nodes": 9,
+    "new_relationships": 10,
+    "new_sources": [
+      "SRC_CHO_CALVIN_OPENSTAX_2013",
+      "SRC_CHO_GAS_EXCHANGE_2024",
+      "SRC_CHO_PHOTOSYN_ETC_NATURE_2025",
+      "SRC_CHO_NCBI_CHLOROPLASTS",
+      "SRC_CHO_CHLOROPLAST_TRANSPORT_2018",
+      "SRC_CHO_TERRESTRIAL_CARBON_SINK_2018",
+      "SRC_CHO_ECOSYSTEM_FLUX_PARTITION_2020"
+    ],
+    "rooms_updated": 6,
+    "status": "CODE_AUTHORED; CI_NOT_VERIFIED; NO_LOCAL_CHO_DATA"
   }
 }
