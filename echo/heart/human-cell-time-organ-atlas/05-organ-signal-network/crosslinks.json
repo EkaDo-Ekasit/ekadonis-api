@@ -59,32 +59,38 @@
       "from": "FGF23",
       "to": "PHOSPHATE_BALANCE",
       "type": "PHOSPHATURIC_REGULATION",
-      "evidence_status": "PENDING_REVIEW",
+      "evidence_status": "SUPPORTED_BY_PRIMARY_PRECLINICAL_STUDY",
       "from_node_id": "N001:NODE:FGF23",
       "to_node_ids": [
         "N001:NODE:PHOSPHATE_BALANCE"
       ],
-      "validation_status": "PENDING_REVIEW",
-      "validation_notes": [],
-      "evidence_grade": "U",
+      "validation_status": "SUPPORTED_BY_PRIMARY_PRECLINICAL_STUDY",
+      "validation_notes": [
+        "Primary experimental evidence supports FGF23 effects on phosphate handling and vitamin D metabolism in rodent models; not direct human clinical efficacy."
+      ],
+      "evidence_grade": "B",
       "source_id": [
-        "SRC_FGF23_2023_REVIEW"
+        "SRC_FGF23_2023_REVIEW",
+        "SRC_FGF23_VITD_2003"
       ]
     },
     {
       "from": "FGF23",
       "to": "VITAMIN_D",
       "type": "ACTIVE_VITAMIN_D_REGULATION",
-      "evidence_status": "PENDING_REVIEW",
+      "evidence_status": "SUPPORTED_BY_PRIMARY_PRECLINICAL_STUDY",
       "from_node_id": "N001:NODE:FGF23",
       "to_node_ids": [
         "N001:NODE:VITAMIN_D"
       ],
-      "validation_status": "PENDING_REVIEW",
-      "validation_notes": [],
-      "evidence_grade": "U",
+      "validation_status": "SUPPORTED_BY_PRIMARY_PRECLINICAL_STUDY",
+      "validation_notes": [
+        "Primary experimental evidence supports FGF23 effects on phosphate handling and vitamin D metabolism in rodent models; not direct human clinical efficacy."
+      ],
+      "evidence_grade": "B",
       "source_id": [
-        "SRC_FGF23_2023_REVIEW"
+        "SRC_FGF23_2023_REVIEW",
+        "SRC_FGF23_VITD_2003"
       ]
     },
     {
