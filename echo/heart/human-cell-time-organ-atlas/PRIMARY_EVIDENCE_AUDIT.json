@@ -625,5 +625,13 @@
   "scope": {
     "audited_nodes": 19,
     "audited_relationships": 12
-  }
+  },
+  "follow_up_audits": [
+    {
+      "audit_file": "MDP_ORF_NUMT_COORDINATE_AUDIT.json",
+      "scope": "Humanin, MOTS-c, SHLP1-6; rCRS coordinate candidates, translation-code assessment and NUMT exclusion status",
+      "status": "COORDINATE_CANDIDATES_COMPILED; DIRECT_ALIGNMENT_AND_NUMT_EXCLUSION_NOT_RUN",
+      "decision": "No genomic-origin evidence promotion; retain U/HOLD for genomic origin, coordinate validation and NUMT exclusion."
+    }
+  ]
 }
