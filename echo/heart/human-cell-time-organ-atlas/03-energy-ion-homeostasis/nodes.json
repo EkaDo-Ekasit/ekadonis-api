@@ -9,127 +9,127 @@
       "id": "GLUCOSE",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:GLUCOSE",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:GLUCOSE"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:GLUCOSE"
     },
     {
       "id": "OXYGEN",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:OXYGEN",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:OXYGEN"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:OXYGEN"
     },
     {
       "id": "GLYCOLYSIS",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:GLYCOLYSIS",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:GLYCOLYSIS"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:GLYCOLYSIS"
     },
     {
       "id": "TCA_CYCLE",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:TCA_CYCLE",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:TCA_CYCLE"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:TCA_CYCLE"
     },
     {
       "id": "ELECTRON_TRANSPORT_CHAIN",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:ELECTRON_TRANSPORT_CHAIN",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:ELECTRON_TRANSPORT_CHAIN"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:ELECTRON_TRANSPORT_CHAIN"
     },
     {
       "id": "OXIDATIVE_PHOSPHORYLATION",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:OXIDATIVE_PHOSPHORYLATION",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:OXIDATIVE_PHOSPHORYLATION"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:OXIDATIVE_PHOSPHORYLATION"
     },
     {
       "id": "NAD_PLUS",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:NAD_PLUS",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:NAD_PLUS"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:NAD_PLUS"
     },
     {
       "id": "NADH",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:NADH",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:NADH"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:NADH"
     },
     {
       "id": "ATP",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:ATP",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:ATP"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:ATP"
     },
     {
       "id": "ADP",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:ADP",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:ADP"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:ADP"
     },
     {
       "id": "AMP",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:AMP",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:AMP"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:AMP"
     },
     {
       "id": "PHOSPHATE",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:PHOSPHATE",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:PHOSPHATE"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:PHOSPHATE"
     },
     {
       "id": "PROTON_GRADIENT",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:PROTON_GRADIENT",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:PROTON_GRADIENT"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:PROTON_GRADIENT"
     },
     {
       "id": "PH_BALANCE",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:PH_BALANCE",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:PH_BALANCE"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:PH_BALANCE"
     },
     {
       "id": "NA_PLUS",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:NA_PLUS",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:NA_PLUS"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:NA_PLUS"
     },
     {
       "id": "K_PLUS",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:K_PLUS",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:K_PLUS"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:K_PLUS"
     },
     {
       "id": "NA_K_ATPASE",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:NA_K_ATPASE",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:NA_K_ATPASE"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:NA_K_ATPASE"
     },
     {
       "id": "CA2_PLUS",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:CA2_PLUS",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:CA2_PLUS"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:CA2_PLUS"
     },
     {
       "id": "CALCIUM_STORES",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:CALCIUM_STORES",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:CALCIUM_STORES"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:CALCIUM_STORES"
     },
     {
       "id": "MEMBRANE_POTENTIAL",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:MEMBRANE_POTENTIAL",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:MEMBRANE_POTENTIAL"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:MEMBRANE_POTENTIAL"
     },
     {
       "id": "MITOCHONDRIAL_FUNCTION",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:MITOCHONDRIAL_FUNCTION",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:MITOCHONDRIAL_FUNCTION"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:MITOCHONDRIAL_FUNCTION"
     }
   ],
   "scope": "Cellular substrate use, redox couples, oxidative phosphorylation, adenylate energy state, phosphate/proton balance and sodium, potassium and calcium gradients.",
