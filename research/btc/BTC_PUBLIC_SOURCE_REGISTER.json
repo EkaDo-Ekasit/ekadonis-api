@@ -1,0 +1,113 @@
+{
+  "record_id": "BTC-PUBLIC-SOURCE-REGISTER-001",
+  "status": "REFERENCE_ONLY",
+  "sources": [
+    {
+      "source_id": "BTC-P2P-DEVGUIDE",
+      "title": "Bitcoin Developer Guide — P2P Network",
+      "url": "https://developer.bitcoin.org/devguide/p2p_network.html",
+      "source_class": "PRIMARY_TECHNICAL_DOCUMENTATION",
+      "supports": [
+        "peer_to_peer_node_exchange",
+        "block_and_transaction_relay",
+        "full_node_validation"
+      ],
+      "limitations": [
+        "Does_not_prove_a_particular_node_is_connected_or_synced"
+      ]
+    },
+    {
+      "source_id": "BTC-TX-DEVGUIDE",
+      "title": "Bitcoin Developer Guide — Transactions",
+      "url": "https://developer.bitcoin.org/devguide/transactions.html",
+      "source_class": "PRIMARY_TECHNICAL_DOCUMENTATION",
+      "supports": [
+        "transaction_inputs_outputs",
+        "UTXO_model",
+        "satoshi_values"
+      ],
+      "limitations": [
+        "Does_not_identify_real_world_owners"
+      ]
+    },
+    {
+      "source_id": "BTC-CORE-RPC",
+      "title": "Bitcoin Core RPC Reference",
+      "url": "https://developer.bitcoin.org/reference/rpc/index.html",
+      "source_class": "PRIMARY_TECHNICAL_DOCUMENTATION",
+      "supports": [
+        "blockchain_info",
+        "blocks",
+        "transactions",
+        "UTXO",
+        "mempool",
+        "network_rpc"
+      ],
+      "limitations": [
+        "RPC_availability_depends_on_node_configuration_and_permissions"
+      ]
+    },
+    {
+      "source_id": "BTC-CORE-30",
+      "title": "Bitcoin Core 30.0 RPC Documentation",
+      "url": "https://bitcoincore.org/en/doc/30.0.0/rpc/",
+      "source_class": "PRIMARY_TECHNICAL_DOCUMENTATION",
+      "supports": [
+        "version_scoped_RPC_reference"
+      ],
+      "limitations": [
+        "Do_not_assume_all_nodes_run_this_version"
+      ]
+    },
+    {
+      "source_id": "BTC-LIGHTNING-OVERVIEW",
+      "title": "Lightning Network Builder's Guide — Overview",
+      "url": "https://docs.lightning.engineering/the-lightning-network/overview",
+      "source_class": "TECHNICAL_DOCUMENTATION",
+      "supports": [
+        "payment_channel_overlay",
+        "public_node_channel_graph_concepts"
+      ],
+      "limitations": [
+        "Public topology does_not_grant_access_to_private_channels_or_payments"
+      ]
+    },
+    {
+      "source_id": "BINANCE-SPOT-API",
+      "title": "Binance Spot REST API — General Information",
+      "url": "https://developers.binance.com/en/docs/products/spot/rest-api",
+      "source_class": "OFFICIAL_EXCHANGE_DOCUMENTATION",
+      "supports": [
+        "public_market_data_endpoints",
+        "timestamp_units",
+        "data_source_and_rate_limit_context"
+      ],
+      "limitations": [
+        "Venue_specific_data_not_global_price_or_personal_account_state"
+      ]
+    },
+    {
+      "source_id": "BINANCE-MARKET-OBSERVATION",
+      "title": "Binance BTCUSDT 24-hour ticker observation",
+      "url": "https://developers.binance.com/en/docs/products/spot/rest-api",
+      "source_class": "CONNECTED_PUBLIC_MARKET_DATA_OBSERVATION",
+      "supports": [
+        "one_exchange_pair_24h_snapshot"
+      ],
+      "limitations": [
+        "Single venue and USDT quote; not investment advice, ownership evidence, or global spot index"
+      ]
+    }
+  ],
+  "not_queried": [
+    "Bitcoin_Core_live_node",
+    "blockchain_height",
+    "block_hashes",
+    "UTXO_set",
+    "mempool",
+    "peer_count",
+    "Lightning_public_graph",
+    "other_exchange_venues",
+    "historical_full_market_series"
+  ]
+}
