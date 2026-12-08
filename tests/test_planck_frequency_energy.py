@@ -1,0 +1,50 @@
+import json
+import subprocess
+import sys
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+class PlanckFrequencyEnergyTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.data = json.loads(
+            (ROOT / "research/physics/N001_PLANCK_FREQUENCY_ENERGY_001.json").read_text(encoding="utf-8")
+        )
+
+    def test_expected_joule_values(self):
+        rows = {row["id"]: row for row in self.data["results"]}
+        self.assertEqual(rows["F1"]["energy_J"], "5.21471720805e-31")
+        self.assertEqual(rows["F2"]["energy_J"], "5.21471720805e-19")
+
+    def test_supplied_ev_constant_results(self):
+        rows = {row["id"]: row for row in self.data["results"]}
+        self.assertEqual(rows["F1"]["energy_eV_using_supplied_h_eV_s"], "3.254770476752e-12")
+        self.assertEqual(rows["F2"]["energy_eV_using_supplied_h_eV_s"], "3.254770476752")
+
+    def test_thz_conversion_is_one_trillion(self):
+        inputs = {row["id"]: row for row in self.data["inputs"]}
+        self.assertEqual(
+            int(inputs["F2"]["frequency_Hz"]) // int(inputs["F1"]["frequency_Hz"]),
+            10**12,
+        )
+
+    def test_synthetic_firewall(self):
+        self.assertTrue(self.data["validation"]["synthetic_fixture"])
+        self.assertFalse(self.data["validation"]["measured_data"])
+
+    def test_validator(self):
+        result = subprocess.run(
+            [sys.executable, str(ROOT / "scripts/validate_planck_frequency_energy.py")],
+            cwd=ROOT,
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+
+
+if __name__ == "__main__":
+    unittest.main()
