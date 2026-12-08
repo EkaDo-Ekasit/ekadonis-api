@@ -46,8 +46,19 @@ class PlanckFrequencyEnergyTests(unittest.TestCase):
         self.assertEqual(parameter["symbol"], "t")
         self.assertEqual(parameter["raw_value"], "11.67")
         self.assertIsNone(parameter["unit"])
-        self.assertEqual(parameter["status"], "UNKNOWN_SOURCE_HOLD")
+        self.assertEqual(parameter["status"], "UNIT_UNKNOWN_HOLD")
         self.assertTrue(self.data["validation"]["time_parameter_requires_unit_and_semantic_definition"])
+
+    def test_application_gate_probe(self):
+        probe = self.data["application_gate_probe"]
+        self.assertEqual(probe["application_interval"], {"lower": "11.60", "upper": "11.70", "inclusive": True})
+        rows = {row["t"]: row for row in probe["evaluations"]}
+        self.assertTrue(rows["11.61"]["in_window"])
+        self.assertTrue(rows["11.67"]["in_window"])
+        self.assertFalse(rows["11.71"]["in_window"])
+        self.assertTrue(rows["11.67"]["role"] == "KNOWN_APPLICATION_DEFAULT_INTERIOR_POINT")
+        self.assertIsNone(probe["unit"])
+        self.assertFalse(probe["physical_time_confirmed"])
 
     def test_synthetic_firewall(self):
         self.assertTrue(self.data["validation"]["synthetic_fixture"])
@@ -70,7 +81,7 @@ class PlanckFrequencyEnergyTests(unittest.TestCase):
     def test_discussion_route_requires_review(self):
         route = self.data["discussion_routes"][0]
         self.assertEqual(route["channel"], "#n001-anomaly-validation")
-        self.assertEqual(route["message_state"], "DRAFT_PENDING_USER_REVIEW")
+        self.assertEqual(route["message_state"], "DRAFT_CREATED_PENDING_USER_REVIEW")
         self.assertFalse(route["automatic_post"])
 
     def test_validator(self):
