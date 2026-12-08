@@ -3,7 +3,7 @@ on:
   push:
     branches: [n001-bridge-live]
     paths:
-      - 'research/mitochondria-vesicle-cell-time/n001_data_validation_engine.py'
+      - '.github/workflows/n001-integrated-o2-co2-h2-validation.yml'\n      - 'research/mitochondria-vesicle-cell-time/n001_data_validation_engine.py'
       - 'research/mitochondria-vesicle-cell-time/n001_hydrogen_data_validation.py'
       - 'research/mitochondria-vesicle-cell-time/tests/**'
       - 'research/mitochondria-vesicle-cell-time/n001_hydrogen_validation_input.schema.json'
