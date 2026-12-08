@@ -82,3 +82,11 @@ All six rooms share a reference PEP contract, but no runtime route or repository
 - [Research and simulation note](../../../research/access/N001_DOOR_DIRECTION.md)
 
 All six rooms may record declared direction metadata, but this is documentation only. No runtime routing, room permission or physical door behavior is changed. Unknown direction remains HOLD; physical orientation never grants digital access.
+
+
+## N001 Door Surface — six-room routing reference
+
+- [Machine-readable specification](../../../research/access/N001_DOOR_SURFACE_SYSTEM.json)
+- [Research and screening note](../../../research/access/N001_DOOR_SURFACE.md)
+
+This is a shared material/tactile metadata reference only. It does not change room permissions or runtime behavior. Do not infer biological/material performance from appearance; unknown evidence remains HOLD.
