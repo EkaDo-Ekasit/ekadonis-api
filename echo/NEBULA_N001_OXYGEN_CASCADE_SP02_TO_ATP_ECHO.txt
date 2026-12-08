@@ -337,3 +337,37 @@ UNKNOWN_SOURCE=HOLD
 ADD_MORE_NEVER_ERASE
 SIMULATION_ONLY
 NO_VERSION
+
+
+[APPEND-ONLY RESEARCH UPDATE: DO2 / VO2 / MITOCHONDRIAL CAPACITY]
+See companion capsule:
+echo/NEBULA_N001_DO2_VO2_MITOCHONDRIAL_CAPACITY_ECHO.txt
+
+DISTINCTION:
+SpO2 is a saturation estimate; DO2 is systemic delivery; VO2 is oxygen
+consumption/extraction; mitochondrial capacity is measured in a defined
+cell/tissue assay. These are related but not interchangeable.
+UNIT-AUDIT:
+CaO2(mL/dL)=1.34*Hb(g/dL)*SaO2(fraction)+0.003*PaO2(mmHg)
+DO2(mL/min)=CO(L/min)*CaO2(mL/dL)*10
+VO2_Fick(mL/min)=CO(L/min)*(CaO2-CvO2)(mL/dL)*10
+ERO2=VO2/DO2. Mixed venous CvO2 and aligned CO/sample timing are required
+for whole-body Fick interpretation; central venous values are not identical
+by default.
+MICROCIRCULATION:
+Global delivery may conceal regional oxygen deficits caused by heterogeneous
+capillary flow/transit times, diffusion distances, endothelial regulation,
+and tissue metabolic demand.
+MITO:
+High-resolution respirometry/OCR evaluates defined OXPHOS/ETS capacities in
+prepared cells or tissues; results depend on sample, substrate, inhibitors,
+medium, oxygen regime, temperature and normalization. It is not a direct
+whole-body ATP measurement.
+SYMPHONY:
+Measured/calculated/inferred/simulated/user-provided/unknown records must be
+tagged separately; derived values retain parent event IDs and formulas.
+CELL_REQUEST:
+ECHO logs a simulated request only. No living-cell synthesis, stimulation,
+culture, genetic modification, wet-lab procedure, or biological runtime action
+was performed or authorized by this repository update.
+Sources and method notes: see companion capsule publication register.
