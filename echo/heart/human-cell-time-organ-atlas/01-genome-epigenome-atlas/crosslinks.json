@@ -757,6 +757,22 @@
       ],
       "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/21",
       "appended": true
+    },
+    {
+      "from": "N001_NOBLE_GAS_QC_GATE",
+      "to": "N001_HOLD_QUARANTINE",
+      "type": "N001_RESEARCH_QC_HOLD_PROPAGATION",
+      "evidence_status": "SIMULATION_TEST_ONLY_NOT_DOMAIN_EVIDENCE",
+      "validation_status": "APPEND_ONLY_CROSS_ROOM_GOVERNANCE_LINK",
+      "validation_notes": [
+        "isotope QC provenance metadata only; no genomic-origin inference",
+        "A HOLD receipt is metadata-only; no source data are copied or promoted automatically.",
+        "Release requires source verification, permission, evidence review, integrity pass, human reviewer and independent review."
+      ],
+      "source_id": [
+        "SRC_N001_SYNTHETIC_NOBLE_GAS_FIXTURE_2026"
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json"
     }
   ],
   "global_constraints": [
