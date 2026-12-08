@@ -1,0 +1,66 @@
+{
+  "record_id": "N001-REAL-EVENT-CENTRAL-LADPRAO-STARBUCKS",
+  "recorded_at": "2026-12-09",
+  "original_statement": "เหตุการณ์จริง เราไปประชุม ที่ เซ็นทรัลลาดพร้าว สตาร์บักส์",
+  "event_type": "in_person_meeting",
+  "event_reality": "user_confirmed_real_world_event",
+  "venue": {
+    "business": "Starbucks",
+    "site": "Central Ladprao",
+    "district": "Chatuchak",
+    "city": "Bangkok",
+    "country": "Thailand",
+    "exact_branch": null,
+    "floor": null,
+    "public_listing_candidate": {
+      "address": "1693, 2nd Floor, Central Ladprao, Phahonyothin Road, Chatuchak, Bangkok 10900, Thailand",
+      "source": "local business listing",
+      "is_user_confirmed_branch": false
+    }
+  },
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "attendees": [],
+  "meeting_subject": null,
+  "decisions": [],
+  "outcome": null,
+  "evidence": [
+    {
+      "type": "direct_user_statement",
+      "claim": "The user states they went to a meeting at Starbucks, Central Ladprao.",
+      "status": "user_confirmed",
+      "independent_verification": false
+    },
+    {
+      "type": "external_venue_listing",
+      "claim": "A Starbucks location is listed inside Central Ladprao.",
+      "status": "venue_existence_corroborated",
+      "independent_verification_of_attendance": false
+    }
+  ],
+  "internal_search": {
+    "gmail": "no matching exact venue/meeting records found",
+    "outlook": "no matching records found",
+    "google_calendar": "no matching events found",
+    "slack_public": "no matching messages found",
+    "slack_private_and_dms": "not_searched_consent_required",
+    "github_target_repo": "no prior matching issue or code hit found"
+  },
+  "classification": {
+    "event_occurrence": "USER_CONFIRMED",
+    "venue_existence": "EXTERNALLY_CORROBORATED",
+    "attendance_independent_evidence": "NOT_FOUND",
+    "date_time": "UNKNOWN_HOLD",
+    "exact_branch_floor": "UNKNOWN_HOLD",
+    "attendees_subject_decisions_outcome": "UNKNOWN_HOLD"
+  },
+  "handling": {
+    "append_only": true,
+    "overwrite_original": false,
+    "create_calendar_event": false,
+    "send_messages": false,
+    "contact_people": false,
+    "account_wide_update_claimed": false
+  }
+}
