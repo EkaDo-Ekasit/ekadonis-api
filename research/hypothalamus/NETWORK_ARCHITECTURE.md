@@ -34,3 +34,9 @@ M01 homeostasis/safety; M02 circadian timing; M03 neural network; M04 source lin
 
 ## Non-goals
 No diagnosis, treatment, dosing, patient-specific forecasting, hormone-level estimation, brain-scan interpretation or complete digital twin.
+
+## Additional integrated branches
+- GH/IGF-1: hypothalamic GHRH and somatostatin provide opposing pituitary somatotroph inputs; GH supports peripheral IGF-1 production, with feedback.
+- Prolactin: tuberoinfundibular dopamine is represented as tonic inhibitory input to pituitary lactotrophs.
+- Osmoregulation: OVLT/SFO osmosensory regions connect osmotic input to thirst and magnocellular AVP pathways; vasopressin connects to renal water reabsorption.
+These are high-level functional relations; cell populations, species, context and indirect pathways remain important.
