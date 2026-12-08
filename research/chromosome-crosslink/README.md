@@ -1,0 +1,42 @@
+# NEBULA N-001 — Chromosome Cross-Link Workspace
+
+Event: ECHO-CHROMOSOME-CROSSLINK-UPDATE-0004  
+Event time: 2026-12-08T17:42:20+07:00 (Asia/Bangkok)  
+Branch: n001-bridge-live  
+Mode: research-only / simulation-only / append-only
+
+## Purpose
+Index source-verifiable links among chromosome coordinates, gene/transcript
+annotations, regulatory peaks, expression, cell lineage, developmental time,
+and project research files.
+
+## Current state
+- Registry: `NEBULA_N001_CHROMOSOME_CROSSLINK_REGISTRY.json`
+- Per-room template: `CHROMOSOME_ROOM_TEMPLATE.txt`
+- Actual chromosome-room IDs and paths: NOT INVENTORIED / HOLD.
+- Species and assembly are dataset-specific; no universal assembly is assumed.
+- Historical public GEO coordinate audit in project context used mm9 bounds.
+  Its exact assembly accession and source-file lineage must be recovered before
+  treating it as a newly reproduced audit.
+- Human GRCh38 is an external reference option, not a default for mouse data.
+
+## Cross-link types
+SAME_LOCUS; GENE_ANNOTATION; REGULATORY_OVERLAP; EXPRESSION_SUPPORT;
+LINEAGE_CONTEXT; CROSS_STUDY; TEMPORAL_CONTEXT.
+
+## Coordinate safety
+BED is 0-based, half-open. GFF/GTF are 1-based, closed. Preserve original
+files and coordinate conventions. Convert only with an explicit, tested
+transformation. Liftover requires exact source and target assemblies; unmapped
+or ambiguous intervals remain HOLD.
+
+## Update order
+SOURCE → PERMISSION → KNOWLEDGE → EXCHANGE → INTEGRITY → HOLD/ACCEPT.
+For each committed file, GitHub commit metadata is the authoritative write
+time. Event time records the initiating request, not the commit timestamp.
+No backdating or causal inference from temporal order alone.
+
+## Boundary
+This workspace creates a schema and controlled cross-link method. It does not
+invent chromosome-room names, gene coordinates, cell identities, or regulatory
+relationships. Missing source data remain UNKNOWN_HOLD.
