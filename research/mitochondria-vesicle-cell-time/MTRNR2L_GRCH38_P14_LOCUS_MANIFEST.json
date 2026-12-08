@@ -1,0 +1,198 @@
+{
+  "manifest_id": "N001-MTRNR2L-GRCH38-P14-LOCUS-MANIFEST",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "generated_on": "2026-12-08",
+  "assembly": {
+    "name": "GRCh38.p14",
+    "accession": "GCF_000001405.40",
+    "annotation_release": "GCF_000001405.40-RS_2025_08",
+    "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001405.40/"
+  },
+  "target_family": "MTRNR2L1-MTRNR2L13",
+  "scope": "NCBI-annotated primary assembly loci; MTRNR2L6 alternate reference locus is separately recorded. This is a coordinate manifest, not a sequence alignment result.",
+  "coordinate_system": "1-based inclusive; reverse-complement required for minus-strand extraction",
+  "loci": [
+    {
+      "symbol": "MTRNR2L1",
+      "gene_id": 100462977,
+      "chromosome": "17",
+      "accession": "NC_000017.11",
+      "start": 22523415,
+      "end": 22524663,
+      "strand": "+",
+      "status": "NCBI_GRCh38.p14_ANNOTATED",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/100462977"
+    },
+    {
+      "symbol": "MTRNR2L2",
+      "gene_id": 100462981,
+      "chromosome": "5",
+      "accession": "NC_000005.10",
+      "start": 80650420,
+      "end": 80651030,
+      "strand": "-",
+      "status": "NCBI_GRCh38.p14_ANNOTATED",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/100462981"
+    },
+    {
+      "symbol": "MTRNR2L3",
+      "gene_id": 100462983,
+      "chromosome": "20",
+      "accession": "NC_000020.11",
+      "start": 57358433,
+      "end": 57359039,
+      "strand": "-",
+      "status": "NCBI_GRCh38.p14_ANNOTATED",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/100462983"
+    },
+    {
+      "symbol": "MTRNR2L4",
+      "gene_id": 100463285,
+      "chromosome": "16",
+      "accession": "NC_000016.10",
+      "start": 3371053,
+      "end": 3372283,
+      "strand": "-",
+      "status": "NCBI_GRCh38.p14_ANNOTATED",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/100463285"
+    },
+    {
+      "symbol": "MTRNR2L5",
+      "gene_id": 100463289,
+      "chromosome": "10",
+      "accession": "NC_000010.11",
+      "start": 55599042,
+      "end": 55600728,
+      "strand": "+",
+      "status": "NCBI_GRCh38.p14_ANNOTATED",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/100463289"
+    },
+    {
+      "symbol": "MTRNR2L6",
+      "gene_id": 100463482,
+      "chromosome": "7",
+      "accession": "NC_000007.14",
+      "start": 142667017,
+      "end": 142667685,
+      "strand": "+",
+      "status": "NCBI_GRCh38.p14_ANNOTATED; ALT_REF_LOCUS_ALSO_REPORTED",
+      "alt_locus": {
+        "accession": "NT_187562.1",
+        "start": 669570,
+        "end": 670238,
+        "strand": "+"
+      },
+      "url": "https://www.ncbi.nlm.nih.gov/gene/100463482"
+    },
+    {
+      "symbol": "MTRNR2L7",
+      "gene_id": 100288485,
+      "chromosome": "10",
+      "accession": "NC_000010.11",
+      "start": 37601438,
+      "end": 37602974,
+      "strand": "-",
+      "status": "NCBI_GRCh38.p14_ANNOTATED",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/100288485"
+    },
+    {
+      "symbol": "MTRNR2L8",
+      "gene_id": 100463486,
+      "chromosome": "11",
+      "accession": "NC_000011.10",
+      "start": 10507887,
+      "end": 10509176,
+      "strand": "-",
+      "status": "NCBI_GRCh38.p14_ANNOTATED",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/100463486"
+    },
+    {
+      "symbol": "MTRNR2L9",
+      "gene_id": 100463487,
+      "chromosome": "6",
+      "accession": "NC_000006.12",
+      "start": 61574103,
+      "end": 61574550,
+      "strand": "+",
+      "status": "NCBI_GRCh38.p14_ANNOTATED",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/100463487"
+    },
+    {
+      "symbol": "MTRNR2L10",
+      "gene_id": 100463488,
+      "chromosome": "X",
+      "accession": "NC_000023.11",
+      "start": 55181392,
+      "end": 55182442,
+      "strand": "-",
+      "status": "NCBI_GRCh38.p14_ANNOTATED",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/100463488"
+    },
+    {
+      "symbol": "MTRNR2L11",
+      "gene_id": 100463489,
+      "chromosome": "1",
+      "accession": "NC_000001.11",
+      "start": 237943724,
+      "end": 237945213,
+      "strand": "-",
+      "status": "NCBI_GRCh38.p14_ANNOTATED",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/100463489"
+    },
+    {
+      "symbol": "MTRNR2L12",
+      "gene_id": 100463498,
+      "chromosome": "3",
+      "accession": "NC_000003.12",
+      "start": 96617186,
+      "end": 96618223,
+      "strand": "-",
+      "status": "NCBI_GRCh38.p14_ANNOTATED",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/100463498"
+    },
+    {
+      "symbol": "MTRNR2L13",
+      "gene_id": 100463500,
+      "chromosome": "4",
+      "accession": "NC_000004.12",
+      "start": 116298860,
+      "end": 116300322,
+      "strand": "+",
+      "status": "NCBI_GRCh38.p14_ANNOTATED",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/100463500"
+    }
+  ],
+  "alignment_status": "NOT_RUN",
+  "alignment_note": "Locus coordinates are source annotations only. No target nucleotide sequence was downloaded or aligned in this turn.",
+  "numt_context": {
+    "catalogue": "RHNumtS.2",
+    "published_build": "hg18",
+    "assembled_numts": 585,
+    "hsp_fragments": 766,
+    "covered_bases": 627410,
+    "grch38_liftover_status": "NOT_RUN",
+    "candidate_specific_overlap": "NOT_RUN",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3228558/",
+    "warning": "Do not compare hg18 RHNumtS.2 coordinates directly to GRCh38.p14. Obtain the original supplementary table, map its nuclear intervals to GRCh38.p14 with a versioned chain, and retain unmapped/ambiguous intervals."
+  },
+  "sources": {
+    "NCBI_GRCH38_P14": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001405.40/",
+    "RHNumtS2": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3228558/",
+    "NCBI_MTRNR2L1": "https://www.ncbi.nlm.nih.gov/gene/100462977",
+    "NCBI_MTRNR2L2": "https://www.ncbi.nlm.nih.gov/gene/100462981",
+    "NCBI_MTRNR2L3": "https://www.ncbi.nlm.nih.gov/gene/100462983",
+    "NCBI_MTRNR2L4": "https://www.ncbi.nlm.nih.gov/gene/100463285",
+    "NCBI_MTRNR2L5": "https://www.ncbi.nlm.nih.gov/gene/100463289",
+    "NCBI_MTRNR2L6": "https://www.ncbi.nlm.nih.gov/gene/100463482",
+    "NCBI_MTRNR2L7": "https://www.ncbi.nlm.nih.gov/gene/100288485",
+    "NCBI_MTRNR2L8": "https://www.ncbi.nlm.nih.gov/gene/100463486",
+    "NCBI_MTRNR2L9": "https://www.ncbi.nlm.nih.gov/gene/100463487",
+    "NCBI_MTRNR2L10": "https://www.ncbi.nlm.nih.gov/gene/100463488",
+    "NCBI_MTRNR2L11": "https://www.ncbi.nlm.nih.gov/gene/100463489",
+    "NCBI_MTRNR2L12": "https://www.ncbi.nlm.nih.gov/gene/100463498",
+    "NCBI_MTRNR2L13": "https://www.ncbi.nlm.nih.gov/gene/100463500"
+  },
+  "evidence_decision": "U_HOLD"
+}
