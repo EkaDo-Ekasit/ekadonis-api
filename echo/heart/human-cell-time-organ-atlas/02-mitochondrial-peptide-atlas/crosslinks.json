@@ -392,6 +392,29 @@
         "SRC_H2_GC_MS_2026"
       ],
       "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/14"
+    },
+    {
+      "from": "MDP_CANDIDATES",
+      "to": "HYDROGENASE_EVIDENCE",
+      "type": "SPECIES_AND_MECHANISM_FIREWALL",
+      "from_node_id": "N001:NODE:HUMANIN",
+      "to_node_ids": [
+        "N001:NODE:HYDROGENASE_EVIDENCE"
+      ],
+      "evidence_status": "NO_DIRECT_LINK_CLAIM; FIREWALL_ONLY",
+      "validation_status": "HOLD_NO_MDP_TO_H2_INFERENCE",
+      "source_id": [
+        "SRC_H2_GC_HYDROGENASE_NATIVE_2026",
+        "SRC_GUT_HYDROGENASE_GC_2025",
+        "SRC_BIOH2_ANALYTICAL_PROCEDURES_2021",
+        "SRC_BIOH2_STANDARDIZED_PROTOCOL_2020",
+        "SRC_H2_GAS_QUANTIFICATION_REVIEW_2023",
+        "SRC_ISO7383_2_2024"
+      ],
+      "validation_notes": [
+        "No evidence is asserted that Humanin, SHLPs or MOTS-c generate molecular H2.",
+        "Do not transfer microbial hydrogenase mechanisms to human mitochondrial peptides."
+      ]
     }
   ],
   "global_constraints": [
@@ -510,6 +533,24 @@
         "SRC_H2_GC_MS_2026"
       ],
       "semantic_limit": "Research architecture only; no H2 production, storage or handling procedure; gut microbial H2 is not host biosynthesis."
+    },
+    {
+      "cycle_id": "N001-HYDROGEN-DATA-VALIDATION-2026-12-08",
+      "date": "2026-12-08",
+      "review_status": "APPENDED; ENGINE_CODE_SCHEMA_TESTS_AND_WORKFLOW_AUTHORED",
+      "master_map": "research/mitochondria-vesicle-cell-time/HUMAN_MITO_ORGAN_CELLTIME_MASTER_MAP_2026-12-08.json",
+      "hydrogen_atlas": "research/mitochondria-vesicle-cell-time/HYDROGEN_RESEARCH_ATLAS_2026-12-08.json",
+      "engine": "research/mitochondria-vesicle-cell-time/n001_hydrogen_data_validation.py",
+      "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/15",
+      "source_ids": [
+        "SRC_H2_GC_HYDROGENASE_NATIVE_2026",
+        "SRC_GUT_HYDROGENASE_GC_2025",
+        "SRC_BIOH2_ANALYTICAL_PROCEDURES_2021",
+        "SRC_BIOH2_STANDARDIZED_PROTOCOL_2020",
+        "SRC_H2_GAS_QUANTIFICATION_REVIEW_2023",
+        "SRC_ISO7383_2_2024"
+      ],
+      "semantic_limit": "Offline QC architecture only; gross H2 production/uptake are separate streams; molecular hydrogenase evidence is not gas flux; no local experimental validation."
     }
   ]
 }
