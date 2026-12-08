@@ -5,7 +5,9 @@ on:
     branches: [n001-bridge-live]
     paths:
       - '.github/workflows/n001-nucleotide-audit-run034.yml'
-      - 'echo/heart/isl1-epigenetic-regulatory-mechanism/nucleotide-audit-run034/**'
+      - 'echo/heart/isl1-epigenetic-regulatory-mechanism/nucleotide-audit-run034/nucleotide_audit_run034.py'
+      - 'echo/heart/isl1-epigenetic-regulatory-mechanism/nucleotide-audit-run034/test_nucleotide_audit_run034.py'
+      - 'echo/heart/isl1-epigenetic-regulatory-mechanism/nucleotide-audit-run034/extract_fantom5_enhancers_run034.R'
   workflow_dispatch:
 
 permissions:
