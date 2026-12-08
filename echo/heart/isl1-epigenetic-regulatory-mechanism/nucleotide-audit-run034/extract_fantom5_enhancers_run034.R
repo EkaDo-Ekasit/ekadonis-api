@@ -19,6 +19,8 @@ for (nm in loaded_names) {
   if (!all(required %in% names(df))) next
   keep <- intersect(c("seqnames", "start", "end", "width", "strand", "score", "name", "id"), names(df))
   x <- df[, keep, drop = FALSE]
+  x$range_name <- names(obj)
+  if (is.null(x$range_name)) x$range_name <- rep("", nrow(x))
   x$object_name <- nm
   out[[length(out) + 1L]] <- x
 }
