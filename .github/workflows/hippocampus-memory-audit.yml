@@ -3,7 +3,7 @@ name: Hippocampus Memory Record Audit
 on:
   workflow_dispatch:
   pull_request:
-    branches: [n001-bridge-live]
+    branches: [n001-desi-synthesis-20261209]
     paths:
       - 'tools/hippocampus_memory_audit.py'
       - 'tests/test_hippocampus_memory_audit.py'
