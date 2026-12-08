@@ -124,5 +124,15 @@
       "url": "https://periodic-table.rsc.org/element/30/zin"
     }
   ],
-  "validation": "Source-attributed general reference only. Clinical interpretation requires appropriate context and qualified professional judgment."
+  "validation": "Source-attributed general reference only. Clinical interpretation requires appropriate context and qualified professional judgment.",
+  "cross_links": [
+    {
+      "record": "N001-ION-MATRIX-001",
+      "path": "research/ion-matrix/ION_TRACE_MATRIX.json",
+      "pull_request": 34,
+      "url": "https://github.com/EkaDo-Ekasit/ekadonis-api/pull/34",
+      "relationship": "bidirectional_reference_index",
+      "status": "CROSS_LINK_PENDING_MERGE"
+    }
+  ]
 }
