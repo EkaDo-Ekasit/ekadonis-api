@@ -26,19 +26,33 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          primary='https://link.springer.com/content/supplementary/10.1186/1471-2164-12-517/MediaObjects/12864_2011_3668_MOESM1_ESM.XLS'
-          fallback='https://bmcgenomics.biomedcentral.com/counter/download/10.1186/1471-2164-12-517-s1.xls'
-          if ! curl --fail --location --retry 3 --retry-delay 3 "$primary" -o staging/original/12864_2011_3668_MOESM1_ESM.XLS; then
-            curl --fail --location --retry 3 --retry-delay 3 "$fallback" -o staging/original/12864_2011_3668_MOESM1_ESM.XLS
-          fi
-          python - <<'PY'
+          urls=(
+            'https://static-content.springer.com/esm/art%3A10.1186%2F1471-2164-12-517/MediaObjects/12864_2011_3668_MOESM1_ESM.XLS'
+            'https://pmc.ncbi.nlm.nih.gov/articles/PMC3228558/bin/1471-2164-12-517-S1.XLS'
+            'https://link.springer.com/content/supplementary/10.1186/1471-2164-12-517/MediaObjects/12864_2011_3668_MOESM1_ESM.XLS'
+          )
+          target='staging/original/12864_2011_3668_MOESM1_ESM.XLS'
+          valid=0
+          for url in "${urls[@]}"; do
+            echo "Trying publisher/PMC source: $url"
+            rm -f "$target"
+            if curl --fail --location --retry 2 --retry-delay 2 "$url" -o "$target"; then
+              if python - <<'PY'
           from pathlib import Path
           p=Path('staging/original/12864_2011_3668_MOESM1_ESM.XLS')
           sig=p.read_bytes()[:8]
-          assert sig == bytes.fromhex('D0CF11E0A1B11AE1'), f'Not an XLS OLE workbook: {sig.hex()}'
-          assert p.stat().st_size > 100_000, 'Unexpectedly small supplementary workbook'
+          if sig != bytes.fromhex('D0CF11E0A1B11AE1') or p.stat().st_size < 100_000:
+              raise SystemExit(1)
           print('XLS_SIGNATURE_OK', p.stat().st_size)
           PY
+              then
+                valid=1
+                break
+              fi
+              echo "Downloaded payload was not a valid OLE XLS; trying next source."
+            fi
+          done
+          test "$valid" -eq 1
 
       - name: Install NCBI Datasets CLI
         run: |
