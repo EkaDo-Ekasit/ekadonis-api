@@ -1,0 +1,48 @@
+{
+  "room": "Mitochondrial Peptide Atlas",
+  "link_semantics": "DOCUMENTED_RELATIONSHIP_OR_RESEARCH_HYPOTHESIS; NOT AUTOMATIC_CAUSATION",
+  "links": [
+    {
+      "from": "MT-RNR2",
+      "to": "HUMANIN",
+      "type": "OVERLAPPING_MDP_ORF_REPORTED",
+      "evidence_status": "PENDING_REVIEW"
+    },
+    {
+      "from": "MT-RNR2",
+      "to": "SHLP1-SHLP6",
+      "type": "OVERLAPPING_MDP_ORFS_REPORTED",
+      "evidence_status": "PENDING_REVIEW"
+    },
+    {
+      "from": "MT-RNR1",
+      "to": "MOTS-c",
+      "type": "OVERLAPPING_MDP_ORF_REPORTED",
+      "evidence_status": "PENDING_REVIEW"
+    },
+    {
+      "from": "MITOCHONDRIAL_GENETIC_CODE",
+      "to": "PEPTIDE_SEQUENCE",
+      "type": "TRANSLATION_INTERPRETATION",
+      "evidence_status": "PENDING_REVIEW"
+    },
+    {
+      "from": "PEPTIDE_ASSAY",
+      "to": "TISSUE_CONTEXT",
+      "type": "MEASUREMENT_CONTEXT",
+      "evidence_status": "PENDING_REVIEW"
+    },
+    {
+      "from": "SPECIES_CONSERVATION",
+      "to": "HUMANIN",
+      "type": "COMPARATIVE_EVIDENCE",
+      "evidence_status": "PENDING_REVIEW"
+    }
+  ],
+  "global_constraints": [
+    "Association is not causation.",
+    "Preclinical is not clinical.",
+    "Simulation is not biological execution.",
+    "Preserve species boundaries."
+  ]
+}
