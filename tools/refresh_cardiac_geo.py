@@ -94,7 +94,7 @@ def audit_bed(p,stage,assay):
 
 def audit_xls_gz(p):
     raw=gzip.open(p,"rb").read()
-    wb=xlrd.open_workbook(file_contents=raw)
+    wb=xlrd.open_workbook(file_contents=raw, encoding_override="gbk")
     sh=wb.sheet_by_index(0)
     headers=[str(sh.cell_value(0,c)) for c in range(sh.ncols)]
     preview=[]
