@@ -5,11 +5,11 @@ s=importlib.util.spec_from_file_location("n001_cho",P); m=importlib.util.module_
 class CHOTests(unittest.TestCase):
  def test_paired_gross_fluxes_produce_net_diagnostics(self):
   rows=[]
-  for typ,val,species in [("co2_gross_fixation",10,"CO2"),("co2_respiration",3,"CO2"),("o2_gross_evolution",12,"O2"),("o2_gross_uptake",2,"O2"),("h2_gross_production",4,"H2"),("h2_gross_uptake",1,"H2")]:
+  for typ,val,species in [("co2_gross_fixation",10,"CO2"),("co2_respiration",3,"CO2"),("co2_photorespiration",1,"CO2"),("o2_gross_evolution",12,"O2"),("o2_gross_uptake",2,"O2"),("h2_gross_production",4,"H2"),("h2_gross_uptake",1,"H2")]:
    rows.append({"timestamp":"2026-12-08T10:00:00Z","sample_id":"s","window_id":"w","compartment_id":"stroma","flux_type":typ,"species":species,"value":val,"unit":"umol_m2_s","method":"direct","interval_seconds":60,"gross_or_net":"gross"})
   out=[]; d=m.check_fluxes(rows,{"stroma"},out)
   got={x["derived_quantity"]:x["value"] for x in d}
-  self.assertEqual(got["net_co2_uptake"],7); self.assertEqual(got["net_o2_evolution"],10); self.assertEqual(got["net_h2_production"],3)
+  self.assertEqual(got["net_co2_assimilation_after_respiration_and_photorespiration"],6); self.assertEqual(got["net_o2_evolution"],10); self.assertEqual(got["net_h2_production"],3)
  def test_hplus_is_not_h2(self):
   out=[]; m.check_protons([{"hplus_mol_s":1e-6,"from_compartment":"lumen","to_compartment":"stroma","method":"electrode","converted_to_h2":True}],out)
   self.assertIn("CHO_HPLUS_H2_CONFLATION",[x["code"] for x in out])
