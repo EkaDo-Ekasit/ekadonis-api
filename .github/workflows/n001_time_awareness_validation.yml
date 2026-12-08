@@ -1,0 +1,35 @@
+name: N001 Time Awareness Validation
+
+on:
+  pull_request:
+    paths:
+      - "research/time-awareness/**"
+      - "scripts/validate_time_awareness.py"
+      - "tests/test_time_awareness.py"
+      - ".github/workflows/n001_time_awareness_validation.yml"
+  push:
+    branches:
+      - "n001-time-awareness-philosophy-20261209"
+    paths:
+      - "research/time-awareness/**"
+      - "scripts/validate_time_awareness.py"
+      - "tests/test_time_awareness.py"
+      - ".github/workflows/n001_time_awareness_validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate-time-awareness:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: "3.12"
+      - name: Validate canonical manifest
+        run: python scripts/validate_time_awareness.py
+      - name: Run focused regression tests
+        run: python -m unittest discover -s tests -p "test_time_awareness.py" -v
