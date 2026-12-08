@@ -94,3 +94,8 @@ Documentation pointer only. This register does not alter biological timing or ag
 Documentation pointer only. Transport timestamps are logistics metadata, not biological clocks or aging measurements.
 
 - [Transport asset intake register](../../../../research/transport/N001_TRANSPORT_ASSET_REGISTER.json) — empty template for logistics evidence; biological data and permissions remain separate.
+
+
+## N001 Roof Leak Repair — external service reference
+- [Service workflow](../../../../research/roof-repair/N001_ROOF_LEAK_REPAIR.md)
+- Documentation pointer only; this is not biological evidence and does not alter room permissions.
