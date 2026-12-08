@@ -151,3 +151,7 @@ See the governance charter for the complete action matrix and current observed s
 ## N001 Time Gate synthetic test matrix
 - [Synthetic test matrix](research/time/N001_TIME_GATE_TEST_MATRIX.json) — 42 explicit cases plus a deterministic 121-point Decimal sweep around the canonical [11.60, 11.70] interval.
 - [Expanded regression tests](tests/test_time_gate.py) — boundary, precision, input/configuration HOLD, repeatability and order-independence checks. Unit remains UNKNOWN; synthetic fixtures only.
+
+
+## N001 Transport System
+- [Vehicle / container / house transport model](research/transport/N001_TRANSPORT_SYSTEM.md) — simulation-only evidence workflow for vehicle compatibility, container handling, house-module lifting, route and site gates.
