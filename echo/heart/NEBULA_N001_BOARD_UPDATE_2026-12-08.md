@@ -357,3 +357,14 @@ Reference: NCBI GCF_000001635.18 / NCBI37 / MGSCv37 / mm9
 - Mouse RUN034 remains SUCCESS: 41,063 peaks, 26,812 gene intervals and 44,459 FANTOM5 enhancers exact-slice PASS; 4,194 peak-enhancer positional overlaps; FOCS 47,971 candidate links, 0 exact enhancer-ID matches (HOLD/non-causal).
 - Supabase cost quote remains USD 0/month for the selected organization and proposed `NEBULA-N001` / `ap-southeast-1`; project creation still awaits owner acknowledgement of the quote. No project created.
 - Board thread posted to Vercel Board `General / dev`; this is not a Slack post. Slack has no accessible workspace or channel. Main branch untouched.
+
+
+## Additive Echo update — external source reconciliation + route intake (2026-12-08T18:32:00+07:00)
+
+- Re-read internal branch baseline; latest branch head before this new append was `539b59f6920e149fe0562b377333821ef10bab63`. New external evidence delta added at `research/chromosome-crosslink/EXTERNAL_EVIDENCE_DELTA_2026-12-08T1832.md` (commit `1d7efcbccd1ec0dec59e157f02d00b160ee6e8b8`).
+- External primary-source checks corroborate GEO GSM9629291 as human CS12-13 Embryo1 Section2 aligned to GRCh38.p12, and GSE326326 as a 77-section / 13-embryo spatial transcriptome series with raw reads unavailable due to privacy. FOCS lists mouse mm9 and human hg19 FANTOM5 genomic-position resources; official FANTOM5 index lists mm9/mm10 and GRCh37/GRCh38 resources. No coordinate inference added from metadata alone.
+- Species firewall unchanged: mouse mm9 and human GRCh38.p12 remain isolated; no liftover or cross-species joins. RUN034 exact-slice counts unchanged; RUN035 remains reproducible partial (19,236 PASS / 16,185 HOLD).
+- Route/time/place workflow created as intake contract in the external evidence delta. Origin context: Nakhon Pathom, Mueang Nakhon Pathom, Thailand. Destination and travel date remain NOT PROVIDED, so no travel times, routes, flight results or venue opening hours are invented. Playlist selection waits for route duration and destination context.
+- Supabase quote refreshed: selected organization `ekasit.emmaline@gmail.com's Org` (ID `iyqftrwqojsksexxttdr`), project `NEBULA-N001`, region `ap-southeast-1`, current quoted price **USD 0/month**; project count remains 0. No project created pending user acknowledgement of the quoted price.
+- Slack workspace listing returned no accessible workspace; no Slack post sent. Data settings read returned an internal tool error; no Data settings changed. Apple Music can create a verified draft track list via catalog metadata, not save it automatically; Spotify connector is not exposed. Binance is public market-data only; no trade. Flight Network search awaits destination/date.
+- No email sent, playlist modified, trade executed, project created, biological operation or runtime activation. `main` untouched.
