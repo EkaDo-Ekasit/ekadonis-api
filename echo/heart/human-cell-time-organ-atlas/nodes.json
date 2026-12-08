@@ -1,0 +1,154 @@
+{
+  "atlas_id": "N001-HUMAN-CELL-TIME-ORGAN-ATLAS",
+  "event": "ADDITIONAL_RESEARCH_NODES_RECEIVED",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "verify_before_integration": true,
+  "owner_payload_status": "USER_REPORTED_PRESERVED",
+  "evidence_status": "MIXED_PENDING_SOURCE_AUDIT",
+  "node_groups": {
+    "genome": [
+      "HUMAN_NUCLEAR_GENOME",
+      "MITOCHONDRIAL_GENOME",
+      "MT-RNR2",
+      "MT-RNR1"
+    ],
+    "mitochondrial_derived_peptides": [
+      {
+        "id": "HUMANIN",
+        "source_locus": "MT-RNR2",
+        "state": "SOURCE_SUPPORTED_MAPPING"
+      },
+      {
+        "id": "SHLP1",
+        "source_locus": "MT-RNR2",
+        "state": "SOURCE_SUPPORTED_MAPPING"
+      },
+      {
+        "id": "SHLP2",
+        "source_locus": "MT-RNR2",
+        "state": "SOURCE_SUPPORTED_MAPPING"
+      },
+      {
+        "id": "SHLP3",
+        "source_locus": "MT-RNR2",
+        "state": "SOURCE_SUPPORTED_MAPPING"
+      },
+      {
+        "id": "SHLP4",
+        "source_locus": "MT-RNR2",
+        "state": "SOURCE_SUPPORTED_MAPPING"
+      },
+      {
+        "id": "SHLP5",
+        "source_locus": "MT-RNR2",
+        "state": "SOURCE_SUPPORTED_MAPPING"
+      },
+      {
+        "id": "SHLP6",
+        "source_locus": "MT-RNR2",
+        "state": "SOURCE_SUPPORTED_MAPPING"
+      },
+      {
+        "id": "MOTS-c",
+        "source_locus": "MT-RNR1",
+        "state": "SOURCE_SUPPORTED_MAPPING"
+      }
+    ],
+    "epigenetic": [
+      "DNA_METHYLATION",
+      "HISTONE_MODIFICATION",
+      "CHROMATIN_ACCESSIBILITY",
+      "NONCODING_RNA"
+    ],
+    "energy": [
+      "GLUCOSE",
+      "O2",
+      "NAD_PLUS",
+      "NADH",
+      "ATP",
+      "ADP",
+      "AMP",
+      "PHOSPHATE",
+      "H_PLUS",
+      "PH_BALANCE"
+    ],
+    "ion_homeostasis": [
+      "NA_PLUS",
+      "K_PLUS",
+      "NA_K_ATPASE",
+      "CA2_PLUS_BALANCE"
+    ],
+    "organelles": [
+      "MITOCHONDRIA",
+      "ER",
+      "MAM",
+      "GOLGI_COMPLEX",
+      "VESICLE",
+      "ENDOSOME",
+      "LYSOSOME",
+      "EXTRACELLULAR_VESICLE",
+      "EXOSOME"
+    ],
+    "signaling": [
+      "RECEPTOR_SIGNAL_TRANSDUCTION",
+      "SEROTONIN",
+      "GROWTH_HORMONE",
+      "FT3",
+      "IGF1",
+      "KLOTHO",
+      "FGF23",
+      "VITAMIN_D",
+      "IFN_ALPHA",
+      "HS_CRP",
+      "PRP"
+    ],
+    "organs": [
+      "GUT",
+      "LIVER",
+      "KIDNEY",
+      "HEART",
+      "HIPPOCAMPUS"
+    ],
+    "lab_and_function": [
+      "CBC",
+      "GLUCOSE_LEVELS",
+      "MITOCHONDRIAL_FUNCTION",
+      "CARDIAC_FUNCTION",
+      "RENAL_FUNCTION",
+      "HEPATIC_FUNCTION",
+      "INTESTINAL_FUNCTION",
+      "NEURAL_FUNCTION"
+    ],
+    "cell_time": [
+      "DEVELOPMENTAL_TIME",
+      "CIRCADIAN_TIME",
+      "METABOLIC_TIME",
+      "IMMUNE_TIME",
+      "REPAIR_TIME",
+      "AGING_TIME"
+    ]
+  },
+  "epigenetic_context": "Regulatory states are cell-type-, tissue-, species- and time-dependent; do not infer a single universal epigenome.",
+  "evidence_rules": [
+    "USER_PROVIDED != VERIFIED",
+    "ASSOCIATION != CAUSATION",
+    "PRECLINICAL != CLINICAL",
+    "BIOMARKER != ORGAN_FUNCTION",
+    "SIMULATION != BIOLOGICAL_EXECUTION",
+    "UNKNOWN_SOURCE = HOLD"
+  ],
+  "preserved_unknowns": [
+    "EXOSOMES_QUINN",
+    "AMPS_MEANING"
+  ],
+  "preservation": {
+    "original": "PRESERVE",
+    "lineage": "PRESERVE",
+    "add_more_never_erase": true,
+    "no_version_assignment": true,
+    "no_execution_claim": true,
+    "no_therapeutic_claim": true
+  }
+}
