@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "DRAFT_SHARED_REGISTRY; NOT_ALL_NODES_OR_EDGES_VERIFIED",
+  "status": "APPEND_ONLY_REGISTRY_WITH_PROVIDER_INTEGRATION_NODE; STRUCTURAL_LINKS_ONLY",
   "generated_on": "2026-12-08",
   "repository": {
     "name": "EkaDo-Ekasit/ekadonis-api",
@@ -420,6 +420,14 @@
       "source_type": "authoritative_reference",
       "url": "https://www.ncbi.nlm.nih.gov/datasets/docs/v2/reference-docs/data-packages/genome/",
       "scope": "Full genomic FASTA, sequence_report.jsonl, md5sum.txt and assembly metadata; download pending workflow execution"
+    },
+    {
+      "source_id": "SRC_N001_PROVIDER_CONNECTOR_CAPABILITY_AUDIT",
+      "title": "N001 provider capability audit and repository integration blueprint",
+      "year": 2026,
+      "source_type": "project_architecture_record",
+      "url": "https://github.com/EkaDo-Ekasit/ekadonis-api/blob/n001-bridge-live/reference/PLUGIN_INTEGRATION_REGISTRY.json",
+      "scope": "Tool namespace availability, missing project states, safe integration boundaries and six-room intake architecture; not evidence of external account authorization."
     }
   ],
   "nodes": [
@@ -4077,6 +4085,43 @@
       "evidence_grade": "B",
       "evidence_status": "SOURCE_IDENTIFIED; ACQUISITION_PENDING; LIFTOVER_AND_ALIGNMENT_NOT_RUN; NUMT_EXCLUSION_NOT_PASSED; GENOMIC_ORIGIN_U_HOLD",
       "reference_context": "Canonical status ledger. It explicitly separates original RHNumtS.2 hg18 workbook, full GRCh38.p14 package, derived liftover and candidate alignment outputs."
+    },
+    {
+      "node_id": "N001:NODE:PLUGIN_INTEGRATION_REGISTRY_20261208",
+      "canonical_label": "PLUGIN_INTEGRATION_REGISTRY",
+      "legacy_local_id": "PLUGIN_INTEGRATION_REGISTRY_20261208",
+      "room_codes": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_N001_PROVIDER_CONNECTOR_CAPABILITY_AUDIT"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "REPOSITORY_ARCHITECTURE_COMMITTED_PROVIDER_CONNECTIONS_NOT_ALL_VERIFIED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "notes": "Repository-side provider capability registry and cross-room intake blueprint. Structural integration only; does not imply live Supabase/Vercel/Spotify connections or external account writes.",
+      "resource_paths": [
+        "reference/PLUGIN_INTEGRATION_REGISTRY.json",
+        "reference/PLUGIN_INTEGRATION_BLUEPRINT.md",
+        "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/8"
+      ]
     }
   ],
   "relationships": [
@@ -5161,6 +5206,46 @@
         "Original RHNumtS.2 XLS is hg18 and must remain immutable.",
         "NCBI GCF_000001405.40 is the full GRCh38.p14 target assembly.",
         "No artifact receipt, checksum verification, liftover or candidate alignment has been confirmed."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:GLOBAL:PLUGIN_INTEGRATION_CROSS_ROOM_001",
+      "source_room": "GLOBAL",
+      "from": "PLUGIN_INTEGRATION_REGISTRY",
+      "to": [
+        "GENOME_EPIGENOME_ATLAS",
+        "MITOCHONDRIAL_PEPTIDE_ATLAS",
+        "ENERGY_ION_HOMEOSTASIS",
+        "ORGANELLE_VESICLE_NETWORK",
+        "ORGAN_SIGNAL_NETWORK",
+        "CELL_TIME_AGING_ATLAS"
+      ],
+      "from_node_id": "N001:NODE:PLUGIN_INTEGRATION_REGISTRY_20261208",
+      "to_node_ids": [
+        "N001:NODE:HUMAN_NUCLEAR_GENOME",
+        "N001:NODE:MITOCHONDRIAL_DERIVED_PEPTIDES",
+        "N001:NODE:ENERGY_ION_HOMEOSTASIS",
+        "N001:NODE:ORGANELLE_VESICLE_NETWORK",
+        "N001:NODE:ORGAN_SIGNAL_NETWORK",
+        "N001:NODE:CELL_TIME_AGING"
+      ],
+      "relation_type": "PROVIDER_INTAKE_AND_STRUCTURAL_CROSS_ROOM_INDEX",
+      "normalized_relation_type": "PROVIDER_INTAKE_AND_STRUCTURAL_CROSS_ROOM_INDEX",
+      "source_id": [
+        "SRC_N001_PROVIDER_CONNECTOR_CAPABILITY_AUDIT"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "STRUCTURAL_LINK_ONLY",
+      "validation_notes": [
+        "Provider registry is repository architecture, not live connector authorization.",
+        "Room-specific semantic relevance must be assessed per research request.",
+        "No causal relationship is asserted."
+      ],
+      "resource_paths": [
+        "reference/PLUGIN_INTEGRATION_REGISTRY.json",
+        "reference/PLUGIN_INTEGRATION_BLUEPRINT.md",
+        "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/8"
       ],
       "preserved_original": true
     }
