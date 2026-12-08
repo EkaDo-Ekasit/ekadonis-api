@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; FUZZ_MUTATION_PROPERTY_SUITE_CI_SUCCESS; 32_NOBLE_GAS_TESTS_PASS; 3_OF_3_SEEDED_MUTANTS_KILLED; ATHERIS_5000_RUNS; 24_UPSTREAM_TESTS_PASS",
+  "status": "APPEND_ONLY; ER68_REFERENCE_DATASET_ADDED; SIX_ROOM_CROSSLINKS_ADDED; CI_PENDING",
   "generated_on": "2026-12-08",
   "repository": {
     "name": "EkaDo-Ekasit/ekadonis-api",
@@ -1158,6 +1158,38 @@
       "source_type": "internal_synthetic_software_test_fixture",
       "url": "research/mitochondria-vesicle-cell-time/NOBLE_GAS_REFERENCE_DATASET_SYNTHETIC_2026-12-08.json",
       "scope": "Deterministic synthetic-only fixture for software testing; not a real sample or certified reference material."
+    },
+    {
+      "source_id": "SRC_RSC_ERBIUM_68",
+      "title": "Royal Society of Chemistry — Erbium element 68",
+      "year": null,
+      "source_type": "authoritative_element_reference",
+      "url": "https://periodic-table.rsc.org/element/68/erbium",
+      "scope": "Element identity, electron configuration, physical properties and natural isotope abundance."
+    },
+    {
+      "source_id": "SRC_PUBCHEM_ERBIUM_68",
+      "title": "PubChem Element 68 — Erbium",
+      "year": null,
+      "source_type": "curated_chemical_reference",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/element/68",
+      "scope": "Element identity, atomic weight and selected physical properties; includes linked CIAAW/NIST provenance."
+    },
+    {
+      "source_id": "SRC_NIST_ERBIUM_ATOMIC_DATA",
+      "title": "NIST Physical Measurement Laboratory — Atomic Data for Erbium",
+      "year": null,
+      "source_type": "government_atomic_reference",
+      "url": "https://physics.nist.gov/PhysRefData/Handbook/Tables/erbiumtable1.htm",
+      "scope": "Isotope masses, natural abundance, spin and magnetic moment tabulation."
+    },
+    {
+      "source_id": "SRC_NIST_CHEMISTRY_WEBBOOK_ER",
+      "title": "NIST Chemistry WebBook — Erbium",
+      "year": null,
+      "source_type": "government_chemical_reference",
+      "url": "https://webbook.nist.gov/cgi/cbook.cgi?Name=Erbium",
+      "scope": "Formula, molecular weight, CAS and chemical identifiers."
     }
   ],
   "nodes": [
@@ -14268,6 +14300,12 @@
       "event": "N001-NOBLE-GAS-FUZZ-MUTATION-PROPERTY-CI-SUCCESS-2026-12-08",
       "status": "32_TESTS_PASS; 3_OF_3_MUTANTS_KILLED; ATHERIS_5000_RUNS; 24_UPSTREAM_TESTS_PASS",
       "workflow_run_id": 48110135436
+    },
+    {
+      "event": "N001-ER68-REFERENCE-DATASET-2026-12-08",
+      "status": "DATASET_VALIDATOR_TESTS_WORKFLOW_AND_SIX_ROOM_CROSSLINKS_ADDED; CI_PENDING",
+      "branch": "n001-bridge-live",
+      "policy": "ADD_MORE_NEVER_ERASE"
     }
   ],
   "noble_gas_fuzz_mutation_property_suite": {
@@ -14333,5 +14371,52 @@
       "atheris_final_features": 71,
       "upstream_validation_tests_passed": 24
     }
+  },
+  "er68_reference_dataset_module": {
+    "module_id": "N001-ER68-REFERENCE-DATASET",
+    "mode": "SIMULATION_ONLY",
+    "version": "NO_VERSION",
+    "status": "REFERENCE_DATA_AND_SYNTHETIC_QC_FILES_ADDED; CI_PENDING",
+    "dataset_class": "PUBLIC_REFERENCE_METADATA_PLUS_SEPARATE_SYNTHETIC_FIXTURES",
+    "repository_branch": "n001-bridge-live",
+    "dataset_path": "research/erbium/ER68_REFERENCE_DATASET.json",
+    "validator_path": "research/erbium/n001_er68_validator.py",
+    "tests_path": "research/erbium/tests/test_n001_er68_validator.py",
+    "documentation_path": "research/erbium/README_ER68_REFERENCE_DATASET.md",
+    "workflow_path": ".github/workflows/n001-er68-reference.yml",
+    "source_ids": [
+      "SRC_RSC_ERBIUM_68",
+      "SRC_PUBCHEM_ERBIUM_68",
+      "SRC_NIST_ERBIUM_ATOMIC_DATA",
+      "SRC_NIST_CHEMISTRY_WEBBOOK_ER"
+    ],
+    "room_crosslinks": [
+      "echo/heart/human-cell-time-organ-atlas/01-genome-epigenome-atlas/crosslinks.json",
+      "echo/heart/human-cell-time-organ-atlas/02-mitochondrial-peptide-atlas/crosslinks.json",
+      "echo/heart/human-cell-time-organ-atlas/03-energy-ion-homeostasis/crosslinks.json",
+      "echo/heart/human-cell-time-organ-atlas/04-organelle-vesicle-network/crosslinks.json",
+      "echo/heart/human-cell-time-organ-atlas/05-organ-signal-network/crosslinks.json",
+      "echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas/crosslinks.json"
+    ],
+    "natural_isotopes": [
+      162,
+      164,
+      166,
+      167,
+      168,
+      170
+    ],
+    "synthetic_fixtures": [
+      "SYNTH-ER68-ABUNDANCE-CONTROL",
+      "SYNTH-ER68-ABUNDANCE-OVERFLOW",
+      "SYNTH-ER68-MISSING-ISOTOPE",
+      "SYNTH-ER68-MASS-ORDER-FAULT"
+    ],
+    "scientific_scope": "Element reference metadata and software QC only; no biological role or physiological effect inferred.",
+    "limitations": [
+      "Not a certified reference material.",
+      "No physical erbium synthesis or laboratory measurement.",
+      "Isotope values retain source-specific precision and rounding."
+    ]
   }
 }
