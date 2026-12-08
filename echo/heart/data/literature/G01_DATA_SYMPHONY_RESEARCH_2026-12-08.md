@@ -61,3 +61,14 @@ Do not insert guessed timestamps or fabricated checksums. Event time must be obs
 - GATA6 eLife supplements: https://elifesciences.org/articles/107748/figures
 
 Status: PUBLIC SOURCE DISCOVERY AND LITERATURE SYNTHESIS ARCHIVED; NO LARGE DATA BYTES INGESTED.
+
+## F. HESTA SAN, MELA PEtracer and maternal–fetal circadian timing (additive)
+See the full [G01 integrated evidence capsule](G01_HESTA_MELA_MATERNAL_FETAL_CLOCK_2026-12-08.md).
+
+Key evidence corrections:
+- HESTA CS17 SAN localization and RNA-scope support RORA/KIAA1324L association with HCN4; CRISPR perturbation of orthologues was conducted in zebrafish, not human embryos.
+- MELA PEtracer covers 16 mouse embryos E7.5–E10.0 and resolves about 75% of cell divisions across >1.4M cells. Project subtype IDs remain unverified until mapped to original annotation tables.
+- The 2025 fetal clock-gene ontogeny study reports developmental transcript-abundance changes in fetal heart (Per2 at E15.5; Clock at E18.5), not a demonstrated onset of self-sustained circadian oscillation at E15.5.
+- Maternal melatonin/cortisol and environmental timing cues support a maternal–fetal entrainment model, but direct cardiac-clock entrainment and deterministic offspring cardiac remodeling require stronger stage- and tissue-specific evidence.
+
+References: https://doi.org/10.1038/s41586-026-10545-0 ; https://doi.org/10.1016/j.cell.2026.09.050 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12409321/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9109407/ ; https://doi.org/10.3389/fcell.2026.1879135
