@@ -76,6 +76,8 @@ Required next gates:
 - MDP antidiabetic functions/evolutionary perspectives (2024): https://pmc.ncbi.nlm.nih.gov/articles/PMC10838678/
 - Humanin and SHLP6 natural selection study (2023): https://pmc.ncbi.nlm.nih.gov/articles/PMC10465549/
 - RHNumtS.2 reference human NUMT catalogue: https://pmc.ncbi.nlm.nih.gov/articles/PMC3228558/
+- Nuclear-embedded mitochondrial DNA in 66,083 human genomes (2022): https://pmc.ncbi.nlm.nih.gov/articles/PMC9630118/
+- The Mighty NUMT review (2023): https://pmc.ncbi.nlm.nih.gov/articles/PMC10216076/
 - MOTS-c primary study (2015): https://pmc.ncbi.nlm.nih.gov/articles/PMC4350682/
 - SHLP primary study (2016): https://pmc.ncbi.nlm.nih.gov/articles/PMC4925829/
 
