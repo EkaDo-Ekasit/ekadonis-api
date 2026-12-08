@@ -1,0 +1,87 @@
+{
+  "record_id": "AIR-TRAVEL-RULES-TH-2026-001",
+  "jurisdiction": "Thailand",
+  "status": "REFERENCE_ONLY_RECHECK_BEFORE_EACH_TRIP",
+  "reviewed_at": "2026-12-09",
+  "rules": [
+    {
+      "rule_id": "TH-CABIN-ALLOWANCE-001",
+      "topic": "cabin_baggage_dimensions_and_mass",
+      "rule": "Carrier-specific; check each operating airline, cabin/class, aircraft and segment. Include wheels, handles, feet and side pockets in measurement.",
+      "state": "SOURCE_VERIFIED",
+      "source_ids": [
+        "IATA-PASSENGER-BAGGAGE",
+        "IATA-INTERLINE-GUIDANCE"
+      ],
+      "recheck_required": true
+    },
+    {
+      "rule_id": "TH-POWERBANK-001",
+      "topic": "power_bank",
+      "rule": "CAAT listing: max 2 per person; up to 100 Wh; >100 Wh and <=160 Wh requires operator approval; not permitted in checked baggage; Wh rating must be clearly marked; protect terminals against short circuit.",
+      "state": "SOURCE_VERIFIED",
+      "source_ids": [
+        "CAAT-DG-PASSENGER"
+      ],
+      "recheck_required": true
+    },
+    {
+      "rule_id": "TH-POWERBANK-INFLIGHT-001",
+      "topic": "power_bank_on_aircraft",
+      "rule": "CAAT listing states do not charge a power bank from any power source on board and do not use it to charge another portable device on board; keep readily accessible and not in overhead compartment.",
+      "state": "SOURCE_VERIFIED",
+      "source_ids": [
+        "CAAT-DG-PASSENGER"
+      ],
+      "recheck_required": true
+    },
+    {
+      "rule_id": "TH-SPARE-LI-001",
+      "topic": "spare_lithium_batteries",
+      "rule": "Spare/loose lithium batteries are carry-on only, not checked; protect terminals from short circuit. Gate-checking a carry-on requires removal and keeping spare batteries with passenger in cabin.",
+      "state": "SOURCE_VERIFIED",
+      "source_ids": [
+        "CAAT-DG-PASSENGER"
+      ],
+      "recheck_required": true
+    },
+    {
+      "rule_id": "TH-SMART-BAG-001",
+      "topic": "installed_smart_luggage_battery",
+      "rule": "CAAT listing: non-removable battery must not exceed 0.3 g lithium metal or 2.7 Wh lithium-ion. Removable battery must be removed before bag is checked and carried in cabin. Non-removable installed battery above limits is forbidden.",
+      "state": "SOURCE_VERIFIED",
+      "source_ids": [
+        "CAAT-DG-PASSENGER"
+      ],
+      "recheck_required": true
+    },
+    {
+      "rule_id": "TH-RECALLED-BATTERY-001",
+      "topic": "recalled_batteries",
+      "rule": "Recalled lithium batteries/devices affected by safety recall must not be carried unless repaired/replaced or otherwise made safe under manufacturer instructions.",
+      "state": "SOURCE_VERIFIED",
+      "source_ids": [
+        "CAAT-DG-PASSENGER"
+      ],
+      "recheck_required": true
+    },
+    {
+      "rule_id": "TH-CLAIM-EVIDENCE-001",
+      "topic": "baggage_claim_evidence",
+      "rule": "CAAT recommends checking airline prohibited-item rules before packing and photographing bag exterior and contents before travel; keep such images private, not in public GitHub.",
+      "state": "SOURCE_VERIFIED",
+      "source_ids": [
+        "CAAT-NEWS-33-2569"
+      ],
+      "recheck_required": true
+    }
+  ],
+  "operational_note": "This register is not a flight-specific clearance. Carrier and transit rules may be stricter or change; recheck official sources for the exact itinerary and date.",
+  "source_ids": [
+    "CAAT-DG-PASSENGER",
+    "CAAT-NEWS-33-2569",
+    "CAAT-FAQ-LITHIUM-2026",
+    "IATA-PASSENGER-BAGGAGE",
+    "IATA-SMART-BAGGAGE-2026"
+  ]
+}
