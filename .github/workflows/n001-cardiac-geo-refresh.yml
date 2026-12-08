@@ -5,6 +5,9 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: n001-cardiac-geo-refresh
+  cancel-in-progress: true
 jobs:
   refresh-public-geo:
     runs-on: ubuntu-latest
@@ -32,6 +35,8 @@ jobs:
           git add reports/cardiac_genomics/
           if ! git diff --cached --quiet; then
             git commit -m "data: refresh stage-separated cardiac genomic coordinates and RNA links"
+            git fetch origin n001-bridge-live
+            git rebase origin/n001-bridge-live
             git push origin "HEAD:n001-bridge-live"
           else
             echo "No report changes to commit"
