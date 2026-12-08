@@ -1,0 +1,240 @@
+{
+  "record_id": "N001-PLUGIN-INTEGRATION-REGISTRY-2026-12-08",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "repository": "EkaDo-Ekasit/ekadonis-api",
+  "branch": "n001-bridge-live",
+  "purpose": "Provider capability inventory and safe integration blueprint for every registered room and the GitHub discussion board.",
+  "status": "SCAFFOLD_COMMITTED; PROVIDER_ACTIONS_NOT_RUN_UNLESS_EXPLICITLY_NOTED",
+  "architecture": {
+    "stages": [
+      "INTERNAL_ARCHIVE_DISCOVERY",
+      "EXTERNAL_SOURCE_DISCOVERY",
+      "SOURCE_AND_PERMISSION_VALIDATION",
+      "NORMALIZATION",
+      "EVIDENCE_GRADING",
+      "CROSS_ROOM_LINKING",
+      "APPEND_ONLY_GITHUB_COMMIT",
+      "DISCUSSION_BOARD_RECEIPT"
+    ],
+    "evidence_states": [
+      "VERIFIED",
+      "SUPPORTED_BUT_NOT_VERIFIED",
+      "USER_PROVIDED",
+      "DISPUTED",
+      "UNKNOWN_HOLD",
+      "NOT_RUN"
+    ],
+    "default_permission": "READ_ONLY",
+    "outbound_actions": "Require explicit user intent and confirmation for sending, publishing, scheduling, trading, purchasing, deploying, or modifying external data.",
+    "secrets": "Never store API keys, OAuth tokens, passwords, private email contents, calendar event payloads, or financial account identifiers in Git."
+  },
+  "providers": [
+    {
+      "id": "GITHUB",
+      "state": "CONNECTED_TOOL_AVAILABLE",
+      "role": "Canonical repository, issues/discussion board, workflow and evidence archive",
+      "actions": [
+        "read repository files",
+        "append/update files on n001-bridge-live",
+        "create issue discussion",
+        "inspect Actions"
+      ],
+      "limits": [
+        "No merge to main",
+        "No claims of deployment without verified run"
+      ]
+    },
+    {
+      "id": "GMAIL",
+      "state": "CONNECTED_TOOL_AVAILABLE",
+      "role": "Email source and draft/send adapter",
+      "actions": [
+        "search/read where authorized",
+        "create draft",
+        "send only with explicit instruction"
+      ],
+      "limits": [
+        "No inbox-wide import by default",
+        "No email sent in this setup pass"
+      ]
+    },
+    {
+      "id": "OUTLOOK_EMAIL",
+      "state": "CONNECTED_TOOL_AVAILABLE",
+      "role": "Email source and draft/send adapter",
+      "actions": [
+        "search/read where authorized",
+        "draft/update/send where authorized"
+      ],
+      "limits": [
+        "No mailbox-wide import by default",
+        "No email sent in this setup pass"
+      ]
+    },
+    {
+      "id": "SLACK",
+      "state": "CONNECTED_TOOL_AVAILABLE",
+      "role": "Workspace search and discussion reference adapter",
+      "actions": [
+        "search accessible messages/channels",
+        "summarize relevant threads"
+      ],
+      "limits": [
+        "No message posted in this setup pass"
+      ]
+    },
+    {
+      "id": "GOOGLE_CALENDAR",
+      "state": "CONNECTED_TOOL_AVAILABLE",
+      "role": "Calendar availability and event context adapter",
+      "actions": [
+        "search events",
+        "inspect availability"
+      ],
+      "limits": [
+        "No event created or modified in this setup pass"
+      ]
+    },
+    {
+      "id": "BINANCE",
+      "state": "CONNECTED_TOOL_AVAILABLE_READ_ONLY",
+      "role": "Public market data adapter",
+      "actions": [
+        "market prices",
+        "candles",
+        "order-book and exchange metadata"
+      ],
+      "limits": [
+        "Read-only market data; no trading or account actions"
+      ]
+    },
+    {
+      "id": "SKYSCANNER",
+      "state": "CONNECTED_TOOL_AVAILABLE",
+      "role": "Flight search and comparison adapter",
+      "actions": [
+        "search and compare flight options"
+      ],
+      "limits": [
+        "No booking or payment action in this setup pass"
+      ]
+    },
+    {
+      "id": "FLIGHT_NETWORK",
+      "state": "CONNECTED_TOOL_AVAILABLE",
+      "role": "Flight search and comparison adapter",
+      "actions": [
+        "search real-time flight options"
+      ],
+      "limits": [
+        "No booking or payment action in this setup pass"
+      ]
+    },
+    {
+      "id": "APPLE_MUSIC",
+      "state": "CONNECTED_TOOL_AVAILABLE_SKELETON",
+      "role": "Music discovery/playlist adapter",
+      "actions": [
+        "capability discovery only until service instructions configured"
+      ],
+      "limits": [
+        "No playlist changes made"
+      ]
+    },
+    {
+      "id": "SPOTIFY",
+      "state": "NOT_AVAILABLE_IN_CURRENT_TOOL_CATALOG",
+      "role": "Reserved adapter slot",
+      "actions": [],
+      "limits": [
+        "No Spotify connector action surfaced; do not claim connection or access"
+      ]
+    },
+    {
+      "id": "DATA",
+      "state": "CONNECTED_TOOL_AVAILABLE",
+      "role": "Structured data analysis, validation and report adapter",
+      "actions": [
+        "analyze metrics and datasets",
+        "validate data quality",
+        "build reports"
+      ],
+      "limits": [
+        "No private dataset imported in this setup pass"
+      ]
+    },
+    {
+      "id": "SUPABASE",
+      "state": "TOOLS_AVAILABLE_NO_CONNECTED_PROJECT",
+      "role": "Future database/auth/storage/vector backend",
+      "actions": [
+        "project discovery and docs-guided scaffolding"
+      ],
+      "limits": [
+        "No connected project; no database, schema, auth or storage provisioned"
+      ]
+    },
+    {
+      "id": "VERCEL",
+      "state": "TOOLS_AVAILABLE_NO_MATCHING_PROJECT",
+      "role": "Future deployment/hosting adapter",
+      "actions": [
+        "project discovery and deployment inspection"
+      ],
+      "limits": [
+        "No project matching ekadonis; no deployment created"
+      ]
+    }
+  ],
+  "integration_contract": {
+    "source_record_fields": [
+      "source_id",
+      "provider_id",
+      "source_uri_or_reference",
+      "retrieved_at",
+      "retrieval_scope",
+      "permission_basis",
+      "content_hash_if_computed",
+      "evidence_state",
+      "limitations",
+      "room_targets"
+    ],
+    "no_source_policy": "UNKNOWN_SOURCE=HOLD",
+    "identity_policy": "USER_PROVIDED != VERIFIED",
+    "preservation_policy": "Keep original payload/reference and lineage; normalized derivatives are separate records.",
+    "room_policy": "Cross-link all six rooms structurally; semantic relevance must be explicitly stated, not inferred as causation."
+  },
+  "room_targets": [
+    "echo/heart/human-cell-time-organ-atlas/01-genome-epigenome-atlas/crosslinks.json",
+    "echo/heart/human-cell-time-organ-atlas/02-mitochondrial-peptide-atlas/crosslinks.json",
+    "echo/heart/human-cell-time-organ-atlas/03-energy-ion-homeostasis/crosslinks.json",
+    "echo/heart/human-cell-time-organ-atlas/04-organelle-vesicle-network/crosslinks.json",
+    "echo/heart/human-cell-time-organ-atlas/05-organ-signal-network/crosslinks.json",
+    "echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas/crosslinks.json"
+  ],
+  "board": {
+    "type": "GitHub Issue discussion board",
+    "issue_title": "N001 Provider Integration Registry — Connectors, Missing Services, and Cross-Room Intake",
+    "issue_number": 9,
+    "purpose": "Track connector states, intake requests, validation gates, and append-only integration changes."
+  },
+  "related_resources": [
+    "reference/ACQUISITION_MANIFEST.json",
+    "research/mitochondria-vesicle-cell-time/REFERENCE_ACQUISITION_AND_ALIGNMENT_STATUS_2026-12-08.md",
+    "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json",
+    "echo/heart/human-cell-time-organ-atlas/01-genome-epigenome-atlas/crosslinks.json",
+    "echo/heart/human-cell-time-organ-atlas/02-mitochondrial-peptide-atlas/crosslinks.json",
+    "echo/heart/human-cell-time-organ-atlas/03-energy-ion-homeostasis/crosslinks.json",
+    "echo/heart/human-cell-time-organ-atlas/04-organelle-vesicle-network/crosslinks.json",
+    "echo/heart/human-cell-time-organ-atlas/05-organ-signal-network/crosslinks.json",
+    "echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas/crosslinks.json"
+  ],
+  "status_notes": [
+    "This commit creates repository-side integration metadata and workflow design, not external account connections.",
+    "Supabase and Vercel remain unprovisioned because no matching project was found.",
+    "Spotify adapter remains unavailable in the current tool catalog.",
+    "No email, Slack message, calendar event, trade, flight booking, Supabase mutation, or Vercel deployment was executed."
+  ]
+}
