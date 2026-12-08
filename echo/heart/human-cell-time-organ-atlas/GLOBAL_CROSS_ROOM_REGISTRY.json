@@ -790,6 +790,54 @@
       "source_type": "technical_standard",
       "url": "https://www.iso.org/standard/7383-2.html",
       "scope": "GC calibration curve and headspace/pressure/temperature/solution-volume reporting context; scope is nanobubble dispersions, not a universal biological assay standard."
+    },
+    {
+      "source_id": "SRC_ARGON_USGS_ISOTOPES",
+      "title": "USGS Resources on Isotopes: Argon",
+      "year": null,
+      "source_type": "authoritative_reference",
+      "url": "https://wwwrcamnl.wr.usgs.gov/isoig/period/ar_iig.html",
+      "scope": "Terrestrial argon isotopes and 40K to 40Ar decay"
+    },
+    {
+      "source_id": "SRC_ARGON_USGS_40AR39AR",
+      "title": "USGS Neutron Irradiations for Argon Isotopic Dating",
+      "year": null,
+      "source_type": "authoritative_reference",
+      "url": "https://www.usgs.gov/usgs-triga-reactor/neutron-irradiations-argon-isotopic-dating",
+      "scope": "40Ar/39Ar irradiation, standards and mass spectrometry"
+    },
+    {
+      "source_id": "SRC_ARGON_INDUSTRIAL_AIR_SEPARATION",
+      "title": "METI Industrial Gases Manufacturing Process Roadmap",
+      "year": 2022,
+      "source_type": "government_technical_roadmap",
+      "url": "https://www.meti.go.jp/policy/energy_environment/global_warming/transition/transition_finance_technology_roadmap_chemistry_eng.pdf",
+      "scope": "Cryogenic separation of oxygen, nitrogen and argon from air"
+    },
+    {
+      "source_id": "SRC_ARGON_GEOCHRONOLOGY_REVIEW_2025",
+      "title": "Argon-based geochronology: advances, limitations and perspectives",
+      "year": 2025,
+      "source_type": "peer_reviewed_review",
+      "url": "https://academic.oup.com/nsr/article/12/9/nwaf277/8193693",
+      "scope": "Modern Ar isotope mass spectrometry and geochronology limitations"
+    },
+    {
+      "source_id": "SRC_ARGON_USGS_REFERENCE_STANDARDS",
+      "title": "Development of Argon Isotope Reference Standards for the USGS",
+      "year": 2015,
+      "source_type": "peer_reviewed_methods",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4657784/",
+      "scope": "Reference standards and atmospheric correction"
+    },
+    {
+      "source_id": "SRC_ARGON_CLINICAL_SYSTEMATIC_REVIEW_2024",
+      "title": "Treatment with inhaled Argon: systematic review and meta-analysis",
+      "year": 2024,
+      "source_type": "systematic_review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38691938/",
+      "scope": "Experimental evidence base; clinical evidence remains limited"
     }
   ],
   "nodes": [
@@ -7729,6 +7777,237 @@
         "biological_age": null
       },
       "metadata_completeness": "PARTIAL_BY_DESIGN; NO_EXPERIMENTAL_SAMPLE"
+    },
+    {
+      "node_id": "N001:NODE:ARGON_ELEMENT",
+      "canonical_label": "ARGON_ELEMENT",
+      "legacy_local_id": "ARGON_ELEMENT",
+      "room_codes": [
+        "01",
+        "03"
+      ],
+      "source_id": [
+        "SRC_ARGON_USGS_ISOTOPES",
+        "SRC_ARGON_USGS_40AR39AR",
+        "SRC_ARGON_INDUSTRIAL_AIR_SEPARATION",
+        "SRC_ARGON_GEOCHRONOLOGY_REVIEW_2025",
+        "SRC_ARGON_USGS_REFERENCE_STANDARDS",
+        "SRC_ARGON_CLINICAL_SYSTEMATIC_REVIEW_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_RESEARCH_CONTEXT; NO_LOCAL_AR_DATA",
+      "description": "Argon, noble element Ar; distinct from O2, CO2 and H2 molecular gas cycles.",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_EXPERIMENTAL_SAMPLE"
+    },
+    {
+      "node_id": "N001:NODE:ARGON_INDUSTRIAL_RECOVERY",
+      "canonical_label": "ARGON_INDUSTRIAL_RECOVERY",
+      "legacy_local_id": "ARGON_INDUSTRIAL_RECOVERY",
+      "room_codes": [
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_ARGON_USGS_ISOTOPES",
+        "SRC_ARGON_USGS_40AR39AR",
+        "SRC_ARGON_INDUSTRIAL_AIR_SEPARATION",
+        "SRC_ARGON_GEOCHRONOLOGY_REVIEW_2025",
+        "SRC_ARGON_USGS_REFERENCE_STANDARDS",
+        "SRC_ARGON_CLINICAL_SYSTEMATIC_REVIEW_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_RESEARCH_CONTEXT; NO_LOCAL_AR_DATA",
+      "description": "Industrial recovery by air separation and rectification; separation is not chemical synthesis.",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_EXPERIMENTAL_SAMPLE"
+    },
+    {
+      "node_id": "N001:NODE:ARGON_GAS_COMPOSITION",
+      "canonical_label": "ARGON_GAS_COMPOSITION",
+      "legacy_local_id": "ARGON_GAS_COMPOSITION",
+      "room_codes": [
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_ARGON_USGS_ISOTOPES",
+        "SRC_ARGON_USGS_40AR39AR",
+        "SRC_ARGON_INDUSTRIAL_AIR_SEPARATION",
+        "SRC_ARGON_GEOCHRONOLOGY_REVIEW_2025",
+        "SRC_ARGON_USGS_REFERENCE_STANDARDS",
+        "SRC_ARGON_CLINICAL_SYSTEMATIC_REVIEW_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_RESEARCH_CONTEXT; NO_LOCAL_AR_DATA",
+      "description": "Bulk Ar mole fraction with explicit wet/dry basis and calibrated detector.",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_EXPERIMENTAL_SAMPLE"
+    },
+    {
+      "node_id": "N001:NODE:ARGON_INVENTORY",
+      "canonical_label": "ARGON_INVENTORY",
+      "legacy_local_id": "ARGON_INVENTORY",
+      "room_codes": [
+        "03",
+        "04",
+        "06"
+      ],
+      "source_id": [
+        "SRC_ARGON_USGS_ISOTOPES",
+        "SRC_ARGON_USGS_40AR39AR",
+        "SRC_ARGON_INDUSTRIAL_AIR_SEPARATION",
+        "SRC_ARGON_GEOCHRONOLOGY_REVIEW_2025",
+        "SRC_ARGON_USGS_REFERENCE_STANDARDS",
+        "SRC_ARGON_CLINICAL_SYSTEMATIC_REVIEW_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_RESEARCH_CONTEXT; NO_LOCAL_AR_DATA",
+      "description": "Time-resolved Ar inventory from gas composition, absolute pressure, volume and temperature.",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_EXPERIMENTAL_SAMPLE"
+    },
+    {
+      "node_id": "N001:NODE:ARGON_ISOTOPE_ANALYSIS",
+      "canonical_label": "ARGON_ISOTOPE_ANALYSIS",
+      "legacy_local_id": "ARGON_ISOTOPE_ANALYSIS",
+      "room_codes": [
+        "01",
+        "03"
+      ],
+      "source_id": [
+        "SRC_ARGON_USGS_ISOTOPES",
+        "SRC_ARGON_USGS_40AR39AR",
+        "SRC_ARGON_INDUSTRIAL_AIR_SEPARATION",
+        "SRC_ARGON_GEOCHRONOLOGY_REVIEW_2025",
+        "SRC_ARGON_USGS_REFERENCE_STANDARDS",
+        "SRC_ARGON_CLINICAL_SYSTEMATIC_REVIEW_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_RESEARCH_CONTEXT; NO_LOCAL_AR_DATA",
+      "description": "Isotope ratios and geochronology metadata kept separate from bulk concentration.",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_EXPERIMENTAL_SAMPLE"
+    },
+    {
+      "node_id": "N001:NODE:ARGON_MASS_BALANCE",
+      "canonical_label": "ARGON_MASS_BALANCE",
+      "legacy_local_id": "ARGON_MASS_BALANCE",
+      "room_codes": [
+        "03"
+      ],
+      "source_id": [
+        "SRC_ARGON_USGS_ISOTOPES",
+        "SRC_ARGON_USGS_40AR39AR",
+        "SRC_ARGON_INDUSTRIAL_AIR_SEPARATION",
+        "SRC_ARGON_GEOCHRONOLOGY_REVIEW_2025",
+        "SRC_ARGON_USGS_REFERENCE_STANDARDS",
+        "SRC_ARGON_CLINICAL_SYSTEMATIC_REVIEW_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_RESEARCH_CONTEXT; NO_LOCAL_AR_DATA",
+      "description": "Complete-boundary argon input, output and accumulation accounting.",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_EXPERIMENTAL_SAMPLE"
+    },
+    {
+      "node_id": "N001:NODE:ARGON_BIOLOGICAL_EVIDENCE",
+      "canonical_label": "ARGON_BIOLOGICAL_EVIDENCE",
+      "legacy_local_id": "ARGON_BIOLOGICAL_EVIDENCE",
+      "room_codes": [
+        "02",
+        "05"
+      ],
+      "source_id": [
+        "SRC_ARGON_USGS_ISOTOPES",
+        "SRC_ARGON_USGS_40AR39AR",
+        "SRC_ARGON_INDUSTRIAL_AIR_SEPARATION",
+        "SRC_ARGON_GEOCHRONOLOGY_REVIEW_2025",
+        "SRC_ARGON_USGS_REFERENCE_STANDARDS",
+        "SRC_ARGON_CLINICAL_SYSTEMATIC_REVIEW_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_RESEARCH_CONTEXT; NO_LOCAL_AR_DATA",
+      "description": "Investigational biological/medical literature firewall; no endogenous human synthesis or treatment claim.",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_EXPERIMENTAL_SAMPLE"
     }
   ],
   "relationships": [
@@ -10664,6 +10943,202 @@
         "Hydrogenase molecular evidence is not a substitute for measured H2 flux.",
         "Species and host/microbe boundaries must remain explicit."
       ]
+    },
+    {
+      "relationship_id": "N001:REL:ARGON:01",
+      "source_room": "03",
+      "from": "ARGON_ELEMENT",
+      "to": "ARGON_INDUSTRIAL_RECOVERY",
+      "relation_type": "INDUSTRIAL_SEPARATION_NOT_ELEMENTAL_SYNTHESIS",
+      "normalized_relation_type": "INDUSTRIAL_SEPARATION_NOT_ELEMENTAL_SYNTHESIS",
+      "from_node_id": "N001:NODE:ARGON_ELEMENT",
+      "to_node_ids": [
+        "N001:NODE:ARGON_INDUSTRIAL_RECOVERY"
+      ],
+      "source_id": [
+        "SRC_ARGON_USGS_ISOTOPES",
+        "SRC_ARGON_USGS_40AR39AR",
+        "SRC_ARGON_INDUSTRIAL_AIR_SEPARATION",
+        "SRC_ARGON_GEOCHRONOLOGY_REVIEW_2025",
+        "SRC_ARGON_USGS_REFERENCE_STANDARDS",
+        "SRC_ARGON_CLINICAL_SYSTEMATIC_REVIEW_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_MEASUREMENT",
+      "validation_status": "STRUCTURAL_LINK_ONLY",
+      "validation_notes": [
+        "No local Ar measurement or instrument calibration supplied.",
+        "Bulk gas concentration, isotope ratios and source/sink flux are distinct data types.",
+        "No human biological synthesis or therapeutic efficacy is inferred."
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:ARGON:02",
+      "source_room": "03",
+      "from": "ARGON_INDUSTRIAL_RECOVERY",
+      "to": "ARGON_GAS_COMPOSITION",
+      "relation_type": "RECOVERY_STREAM_TO_BULK_GAS_QC",
+      "normalized_relation_type": "RECOVERY_STREAM_TO_BULK_GAS_QC",
+      "from_node_id": "N001:NODE:ARGON_INDUSTRIAL_RECOVERY",
+      "to_node_ids": [
+        "N001:NODE:ARGON_GAS_COMPOSITION"
+      ],
+      "source_id": [
+        "SRC_ARGON_USGS_ISOTOPES",
+        "SRC_ARGON_USGS_40AR39AR",
+        "SRC_ARGON_INDUSTRIAL_AIR_SEPARATION",
+        "SRC_ARGON_GEOCHRONOLOGY_REVIEW_2025",
+        "SRC_ARGON_USGS_REFERENCE_STANDARDS",
+        "SRC_ARGON_CLINICAL_SYSTEMATIC_REVIEW_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_MEASUREMENT",
+      "validation_status": "STRUCTURAL_LINK_ONLY",
+      "validation_notes": [
+        "No local Ar measurement or instrument calibration supplied.",
+        "Bulk gas concentration, isotope ratios and source/sink flux are distinct data types.",
+        "No human biological synthesis or therapeutic efficacy is inferred."
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:ARGON:03",
+      "source_room": "03",
+      "from": "ARGON_GAS_COMPOSITION",
+      "to": "ARGON_INVENTORY",
+      "relation_type": "MOLE_FRACTION_TO_GAS_INVENTORY",
+      "normalized_relation_type": "MOLE_FRACTION_TO_GAS_INVENTORY",
+      "from_node_id": "N001:NODE:ARGON_GAS_COMPOSITION",
+      "to_node_ids": [
+        "N001:NODE:ARGON_INVENTORY"
+      ],
+      "source_id": [
+        "SRC_ARGON_USGS_ISOTOPES",
+        "SRC_ARGON_USGS_40AR39AR",
+        "SRC_ARGON_INDUSTRIAL_AIR_SEPARATION",
+        "SRC_ARGON_GEOCHRONOLOGY_REVIEW_2025",
+        "SRC_ARGON_USGS_REFERENCE_STANDARDS",
+        "SRC_ARGON_CLINICAL_SYSTEMATIC_REVIEW_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_MEASUREMENT",
+      "validation_status": "STRUCTURAL_LINK_ONLY",
+      "validation_notes": [
+        "No local Ar measurement or instrument calibration supplied.",
+        "Bulk gas concentration, isotope ratios and source/sink flux are distinct data types.",
+        "No human biological synthesis or therapeutic efficacy is inferred."
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:ARGON:04",
+      "source_room": "03",
+      "from": "ARGON_INVENTORY",
+      "to": "ARGON_MASS_BALANCE",
+      "relation_type": "INVENTORY_TO_SYSTEM_BALANCE",
+      "normalized_relation_type": "INVENTORY_TO_SYSTEM_BALANCE",
+      "from_node_id": "N001:NODE:ARGON_INVENTORY",
+      "to_node_ids": [
+        "N001:NODE:ARGON_MASS_BALANCE"
+      ],
+      "source_id": [
+        "SRC_ARGON_USGS_ISOTOPES",
+        "SRC_ARGON_USGS_40AR39AR",
+        "SRC_ARGON_INDUSTRIAL_AIR_SEPARATION",
+        "SRC_ARGON_GEOCHRONOLOGY_REVIEW_2025",
+        "SRC_ARGON_USGS_REFERENCE_STANDARDS",
+        "SRC_ARGON_CLINICAL_SYSTEMATIC_REVIEW_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_MEASUREMENT",
+      "validation_status": "STRUCTURAL_LINK_ONLY",
+      "validation_notes": [
+        "No local Ar measurement or instrument calibration supplied.",
+        "Bulk gas concentration, isotope ratios and source/sink flux are distinct data types.",
+        "No human biological synthesis or therapeutic efficacy is inferred."
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:ARGON:05",
+      "source_room": "01",
+      "from": "ARGON_ELEMENT",
+      "to": "ARGON_ISOTOPE_ANALYSIS",
+      "relation_type": "ISOTOPE_SIGNATURE_DISTINCT_FROM_BULK_CONCENTRATION",
+      "normalized_relation_type": "ISOTOPE_SIGNATURE_DISTINCT_FROM_BULK_CONCENTRATION",
+      "from_node_id": "N001:NODE:ARGON_ELEMENT",
+      "to_node_ids": [
+        "N001:NODE:ARGON_ISOTOPE_ANALYSIS"
+      ],
+      "source_id": [
+        "SRC_ARGON_USGS_ISOTOPES",
+        "SRC_ARGON_USGS_40AR39AR",
+        "SRC_ARGON_INDUSTRIAL_AIR_SEPARATION",
+        "SRC_ARGON_GEOCHRONOLOGY_REVIEW_2025",
+        "SRC_ARGON_USGS_REFERENCE_STANDARDS",
+        "SRC_ARGON_CLINICAL_SYSTEMATIC_REVIEW_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_MEASUREMENT",
+      "validation_status": "STRUCTURAL_LINK_ONLY",
+      "validation_notes": [
+        "No local Ar measurement or instrument calibration supplied.",
+        "Bulk gas concentration, isotope ratios and source/sink flux are distinct data types.",
+        "No human biological synthesis or therapeutic efficacy is inferred."
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:ARGON:06",
+      "source_room": "03",
+      "from": "ARGON_ISOTOPE_ANALYSIS",
+      "to": "ARGON_MASS_BALANCE",
+      "relation_type": "ISOTOPE_AND_BULK_BALANCE_PARALLEL_EVIDENCE",
+      "normalized_relation_type": "ISOTOPE_AND_BULK_BALANCE_PARALLEL_EVIDENCE",
+      "from_node_id": "N001:NODE:ARGON_ISOTOPE_ANALYSIS",
+      "to_node_ids": [
+        "N001:NODE:ARGON_MASS_BALANCE"
+      ],
+      "source_id": [
+        "SRC_ARGON_USGS_ISOTOPES",
+        "SRC_ARGON_USGS_40AR39AR",
+        "SRC_ARGON_INDUSTRIAL_AIR_SEPARATION",
+        "SRC_ARGON_GEOCHRONOLOGY_REVIEW_2025",
+        "SRC_ARGON_USGS_REFERENCE_STANDARDS",
+        "SRC_ARGON_CLINICAL_SYSTEMATIC_REVIEW_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_MEASUREMENT",
+      "validation_status": "STRUCTURAL_LINK_ONLY",
+      "validation_notes": [
+        "No local Ar measurement or instrument calibration supplied.",
+        "Bulk gas concentration, isotope ratios and source/sink flux are distinct data types.",
+        "No human biological synthesis or therapeutic efficacy is inferred."
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:ARGON:07",
+      "source_room": "05",
+      "from": "ARGON_ELEMENT",
+      "to": "ARGON_BIOLOGICAL_EVIDENCE",
+      "relation_type": "BIOLOGICAL_EVIDENCE_FIREWALL_NO_HUMAN_ARGON_SYNTHESIS",
+      "normalized_relation_type": "BIOLOGICAL_EVIDENCE_FIREWALL_NO_HUMAN_ARGON_SYNTHESIS",
+      "from_node_id": "N001:NODE:ARGON_ELEMENT",
+      "to_node_ids": [
+        "N001:NODE:ARGON_BIOLOGICAL_EVIDENCE"
+      ],
+      "source_id": [
+        "SRC_ARGON_USGS_ISOTOPES",
+        "SRC_ARGON_USGS_40AR39AR",
+        "SRC_ARGON_INDUSTRIAL_AIR_SEPARATION",
+        "SRC_ARGON_GEOCHRONOLOGY_REVIEW_2025",
+        "SRC_ARGON_USGS_REFERENCE_STANDARDS",
+        "SRC_ARGON_CLINICAL_SYSTEMATIC_REVIEW_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_MEASUREMENT",
+      "validation_status": "STRUCTURAL_LINK_ONLY",
+      "validation_notes": [
+        "No local Ar measurement or instrument calibration supplied.",
+        "Bulk gas concentration, isotope ratios and source/sink flux are distinct data types.",
+        "No human biological synthesis or therapeutic efficacy is inferred."
+      ]
     }
   ],
   "audit_summary": {
@@ -10729,7 +11204,10 @@
       "The original workbook is hg18. Liftover, MDP sequence alignment, NUMT exclusion and genomic-origin promotion remain NOT_RUN / U_HOLD.",
       "Integrated H2 extension authored; no experimental H2 measurements or instrument calibrations supplied.",
       "Hydrogenase molecular evidence does not establish H2 production/uptake flux; direct H2 measurements remain separate.",
-      "Hydrogen atom balance requires a complete system boundary and uncertainty-derived tolerance."
+      "Hydrogen atom balance requires a complete system boundary and uncertainty-derived tolerance.",
+      "Argon module authored; no local Ar gas data, isotope measurements, detector calibration or industrial purity results supplied.",
+      "Argon is an element recovered from feed streams; it is not synthesized by ordinary human metabolism or ordinary chemistry.",
+      "Bulk Ar concentration, isotope ratios and net inventory change are separate evidence classes."
     ],
     "mdp_orf_coordinate_audit": {
       "audit_file": "MDP_ORF_NUMT_COORDINATE_AUDIT.json",
@@ -10740,11 +11218,11 @@
       "numt_exclusion": "NOT_RUN",
       "genomic_origin_grade": "U_HOLD"
     },
-    "node_count": 222,
-    "relationship_count": 132,
-    "source_count": 85,
+    "node_count": 229,
+    "relationship_count": 139,
+    "source_count": 91,
     "generated_on": "2026-12-08",
-    "status": "APPEND_ONLY; H2_VALIDATION_ENGINE_ADDED; TEST_EXECUTION_PENDING; NO_EXPERIMENTAL_DATA",
+    "status": "APPEND_ONLY; ARGON_RESEARCH_AND_VALIDATION_ENGINE_ADDED; CI_PENDING; NO_LOCAL_AR_DATA",
     "latest_research_cycle": {
       "cycle_id": "N001-RESEARCH-CYCLE-2026-12-08-02",
       "date": "2026-12-08",
@@ -10830,5 +11308,28 @@
     ],
     "rooms_updated": 6,
     "status": "CODE_AUTHORED; CI_NOT_YET_VERIFIED; NO_EXPERIMENTAL_DATA"
+  },
+  "node_count": 229,
+  "relationship_count": 139,
+  "source_count": 91,
+  "argon_validation_module": {
+    "cycle_id": "N001-ARGON-RESEARCH-2026-12-08",
+    "engine": "research/mitochondria-vesicle-cell-time/n001_argon_data_validation.py",
+    "schema": "research/mitochondria-vesicle-cell-time/n001_argon_validation_input.schema.json",
+    "tests": "research/mitochondria-vesicle-cell-time/tests/test_n001_argon_data_validation.py",
+    "workflow": ".github/workflows/n001-integrated-argon-validation.yml",
+    "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/16",
+    "new_nodes": 7,
+    "new_relationships": 7,
+    "new_sources": [
+      "SRC_ARGON_USGS_ISOTOPES",
+      "SRC_ARGON_USGS_40AR39AR",
+      "SRC_ARGON_INDUSTRIAL_AIR_SEPARATION",
+      "SRC_ARGON_GEOCHRONOLOGY_REVIEW_2025",
+      "SRC_ARGON_USGS_REFERENCE_STANDARDS",
+      "SRC_ARGON_CLINICAL_SYSTEMATIC_REVIEW_2024"
+    ],
+    "rooms_updated": 6,
+    "status": "CODE_AUTHORED; CI_NOT_VERIFIED; NO_LOCAL_AR_DATA"
   }
 }
