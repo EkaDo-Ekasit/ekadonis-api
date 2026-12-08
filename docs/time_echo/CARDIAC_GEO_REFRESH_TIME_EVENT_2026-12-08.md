@@ -28,3 +28,22 @@ Dobreva Day-5 CPC: GSE81815 ATAC + GSE126400 ChIP + GSE126401 RNA.
 - No liftover or pooled cross-stage model.
 - GEO files are public research data; preserve original files and SHA-256 in the run artifact.
 - CI output is a reproducibility/audit artifact, not a wet-lab experiment or clinical result.
+
+
+## Verified GitHub Actions receipt — final persisted run
+
+workflow_run_id=47962915887
+job_id=147129580190
+branch=n001-bridge-live
+head_commit_at_run_start=0742633f93461f056e8cb9b0ddbb3b372e67d80d
+workflow_created_at=2026-12-08T01:29:00Z
+workflow_started_at=2026-12-08T01:29:00Z
+source_download_and_parse_log_window=2026-12-08T01:29:05Z..2026-12-08T01:29:08Z
+generated_data_commit=e6f135d152f500c6ca02413c2fd807fe9a32f613
+generated_data_commit_at=2026-12-08T01:29:09Z
+artifact_id=16123288560
+artifact_finalized_at=2026-12-08T01:29:12Z
+workflow_completed_at=2026-12-08T01:29:15Z
+artifact_sha256=3e151d130a74b287a4d298247e71631a360de689c838d2245e933d5f5993635f
+
+All eight public GEO download entries were marked DOWNLOADED and their byte sizes and SHA-256 values were written to the manifest. The workflow committed the generated coordinate and gene-link TSV/JSON reports to reports/cardiac_genomics/ on n001-bridge-live. The run and artifact are receipts for this data refresh, not biological validation.
