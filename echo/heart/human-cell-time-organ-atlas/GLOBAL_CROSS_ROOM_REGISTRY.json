@@ -340,6 +340,14 @@
       "source_type": "patent_document_not_peer_reviewed_genomic_validation",
       "url": "https://patents.google.com/patent/US20110039771A1/en",
       "scope": "Earlier reported SHLP candidate coordinate intervals."
+    },
+    {
+      "source_id": "SRC_NC012920_GENBANK_MIRROR",
+      "title": "NC_012920.1 GenBank flatfile mirror (16,569 bp)",
+      "year": null,
+      "source_type": "reference_sequence_mirror",
+      "url": "https://github.com/lmtani/wf-human-mito/blob/main/NC_012920.1.gb",
+      "scope": "Sequence used for in-silico interval extraction; accession.version header checked, but no byte-for-byte NCBI checksum comparison."
     }
   ],
   "nodes": [
@@ -942,14 +950,16 @@
       "species_context": [
         "human-derived cDNA/sequence; experimental cell systems"
       ],
-      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_REFERENCE_ALIGNMENT_AND_NUMT_EXCLUSION",
+      "genomic_origin_status": "HOLD_PENDING_NUMT_EXCLUSION_AND_SAMPLE_SOURCE_PROVENANCE",
       "coordinate_audit_ref": "MDP_ORF_NUMT_COORDINATE_AUDIT.json",
-      "coordinate_validation_grade": "U",
+      "coordinate_validation_grade": "B_IN_SILICO_REFERENCE_SEQUENCE_MATCH",
       "numt_exclusion_status": "NOT_RUN",
       "genomic_origin_grade": "U",
       "validation_notes": [
-        "Candidate coordinates and peptide sequences are catalogued in MDP_ORF_NUMT_COORDINATE_AUDIT.json; direct nucleotide extraction/alignment and NUMT exclusion remain pending. Existing evidence_grade is preserved and is not a genomic-origin grade."
-      ]
+        "Candidate coordinates and peptide sequences are catalogued in MDP_ORF_NUMT_COORDINATE_AUDIT.json; direct nucleotide extraction/alignment and NUMT exclusion remain pending. Existing evidence_grade is preserved and is not a genomic-origin grade.",
+        "Selected NC_012920.1 candidate interval reproduces the reported peptide under standard code (Humanin additionally has a 21-aa table-2 form); NUMT exclusion remains NOT_RUN, so genomic origin stays U/HOLD."
+      ],
+      "coordinate_validation_status": "STRAND_AWARE_EXTRACTION_AND_STANDARD_CODE_TRANSLATION_MATCHED_REPORTED_PEPTIDE"
     },
     {
       "node_id": "N001:NODE:MOTS_C",
@@ -1039,14 +1049,16 @@
       "species_context": [
         "mouse tissue expression assays; in-silico human mtDNA sORF candidates"
       ],
-      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_REFERENCE_ALIGNMENT_AND_NUMT_EXCLUSION",
+      "genomic_origin_status": "HOLD_PENDING_NUMT_EXCLUSION_AND_SAMPLE_SOURCE_PROVENANCE",
       "coordinate_audit_ref": "MDP_ORF_NUMT_COORDINATE_AUDIT.json",
-      "coordinate_validation_grade": "U",
+      "coordinate_validation_grade": "B_IN_SILICO_REFERENCE_SEQUENCE_MATCH",
       "numt_exclusion_status": "NOT_RUN",
       "genomic_origin_grade": "U",
       "validation_notes": [
-        "Candidate coordinates and peptide sequences are catalogued in MDP_ORF_NUMT_COORDINATE_AUDIT.json; direct nucleotide extraction/alignment and NUMT exclusion remain pending. Existing evidence_grade is preserved and is not a genomic-origin grade."
-      ]
+        "Candidate coordinates and peptide sequences are catalogued in MDP_ORF_NUMT_COORDINATE_AUDIT.json; direct nucleotide extraction/alignment and NUMT exclusion remain pending. Existing evidence_grade is preserved and is not a genomic-origin grade.",
+        "Selected NC_012920.1 candidate interval reproduces the reported peptide under standard code (Humanin additionally has a 21-aa table-2 form); NUMT exclusion remains NOT_RUN, so genomic origin stays U/HOLD."
+      ],
+      "coordinate_validation_status": "STRAND_AWARE_EXTRACTION_AND_STANDARD_CODE_TRANSLATION_MATCHED_REPORTED_PEPTIDE"
     },
     {
       "node_id": "N001:NODE:SHLP2",
@@ -1091,14 +1103,16 @@
       "species_context": [
         "mouse tissue expression assays; in-silico human mtDNA sORF candidates"
       ],
-      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_REFERENCE_ALIGNMENT_AND_NUMT_EXCLUSION",
+      "genomic_origin_status": "HOLD_PENDING_NUMT_EXCLUSION_AND_SAMPLE_SOURCE_PROVENANCE",
       "coordinate_audit_ref": "MDP_ORF_NUMT_COORDINATE_AUDIT.json",
-      "coordinate_validation_grade": "U",
+      "coordinate_validation_grade": "B_IN_SILICO_REFERENCE_SEQUENCE_MATCH",
       "numt_exclusion_status": "NOT_RUN",
       "genomic_origin_grade": "U",
       "validation_notes": [
-        "Candidate coordinates and peptide sequences are catalogued in MDP_ORF_NUMT_COORDINATE_AUDIT.json; direct nucleotide extraction/alignment and NUMT exclusion remain pending. Existing evidence_grade is preserved and is not a genomic-origin grade."
-      ]
+        "Candidate coordinates and peptide sequences are catalogued in MDP_ORF_NUMT_COORDINATE_AUDIT.json; direct nucleotide extraction/alignment and NUMT exclusion remain pending. Existing evidence_grade is preserved and is not a genomic-origin grade.",
+        "Selected NC_012920.1 candidate interval reproduces the reported peptide under standard code (Humanin additionally has a 21-aa table-2 form); NUMT exclusion remains NOT_RUN, so genomic origin stays U/HOLD."
+      ],
+      "coordinate_validation_status": "STRAND_AWARE_EXTRACTION_AND_STANDARD_CODE_TRANSLATION_MATCHED_REPORTED_PEPTIDE"
     },
     {
       "node_id": "N001:NODE:SHLP3",
@@ -1142,14 +1156,16 @@
       "species_context": [
         "mouse tissue expression assays; in-silico human mtDNA sORF candidates"
       ],
-      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_REFERENCE_ALIGNMENT_AND_NUMT_EXCLUSION",
+      "genomic_origin_status": "HOLD_PENDING_NUMT_EXCLUSION_AND_SAMPLE_SOURCE_PROVENANCE",
       "coordinate_audit_ref": "MDP_ORF_NUMT_COORDINATE_AUDIT.json",
-      "coordinate_validation_grade": "U",
+      "coordinate_validation_grade": "B_IN_SILICO_REFERENCE_SEQUENCE_MATCH",
       "numt_exclusion_status": "NOT_RUN",
       "genomic_origin_grade": "U",
       "validation_notes": [
-        "Candidate coordinates and peptide sequences are catalogued in MDP_ORF_NUMT_COORDINATE_AUDIT.json; direct nucleotide extraction/alignment and NUMT exclusion remain pending. Existing evidence_grade is preserved and is not a genomic-origin grade."
-      ]
+        "Candidate coordinates and peptide sequences are catalogued in MDP_ORF_NUMT_COORDINATE_AUDIT.json; direct nucleotide extraction/alignment and NUMT exclusion remain pending. Existing evidence_grade is preserved and is not a genomic-origin grade.",
+        "Selected NC_012920.1 candidate interval reproduces the reported peptide under standard code (Humanin additionally has a 21-aa table-2 form); NUMT exclusion remains NOT_RUN, so genomic origin stays U/HOLD."
+      ],
+      "coordinate_validation_status": "STRAND_AWARE_EXTRACTION_AND_STANDARD_CODE_TRANSLATION_MATCHED_REPORTED_PEPTIDE"
     },
     {
       "node_id": "N001:NODE:SHLP4",
@@ -1193,14 +1209,16 @@
       "species_context": [
         "mouse tissue expression assays; in-silico human mtDNA sORF candidates"
       ],
-      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_REFERENCE_ALIGNMENT_AND_NUMT_EXCLUSION",
+      "genomic_origin_status": "HOLD_PENDING_NUMT_EXCLUSION_AND_SAMPLE_SOURCE_PROVENANCE",
       "coordinate_audit_ref": "MDP_ORF_NUMT_COORDINATE_AUDIT.json",
-      "coordinate_validation_grade": "U",
+      "coordinate_validation_grade": "B_IN_SILICO_REFERENCE_SEQUENCE_MATCH",
       "numt_exclusion_status": "NOT_RUN",
       "genomic_origin_grade": "U",
       "validation_notes": [
-        "Candidate coordinates and peptide sequences are catalogued in MDP_ORF_NUMT_COORDINATE_AUDIT.json; direct nucleotide extraction/alignment and NUMT exclusion remain pending. Existing evidence_grade is preserved and is not a genomic-origin grade."
-      ]
+        "Candidate coordinates and peptide sequences are catalogued in MDP_ORF_NUMT_COORDINATE_AUDIT.json; direct nucleotide extraction/alignment and NUMT exclusion remain pending. Existing evidence_grade is preserved and is not a genomic-origin grade.",
+        "Selected NC_012920.1 candidate interval reproduces the reported peptide under standard code (Humanin additionally has a 21-aa table-2 form); NUMT exclusion remains NOT_RUN, so genomic origin stays U/HOLD."
+      ],
+      "coordinate_validation_status": "STRAND_AWARE_EXTRACTION_AND_STANDARD_CODE_TRANSLATION_MATCHED_REPORTED_PEPTIDE"
     },
     {
       "node_id": "N001:NODE:SHLP5",
@@ -1241,14 +1259,16 @@
       "species_context": [
         "mouse tissue expression assays; in-silico human mtDNA sORF candidates"
       ],
-      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_REFERENCE_ALIGNMENT_AND_NUMT_EXCLUSION",
+      "genomic_origin_status": "HOLD_PENDING_NUMT_EXCLUSION_AND_SAMPLE_SOURCE_PROVENANCE",
       "coordinate_audit_ref": "MDP_ORF_NUMT_COORDINATE_AUDIT.json",
-      "coordinate_validation_grade": "U",
+      "coordinate_validation_grade": "B_IN_SILICO_REFERENCE_SEQUENCE_MATCH",
       "numt_exclusion_status": "NOT_RUN",
       "genomic_origin_grade": "U",
       "validation_notes": [
-        "Candidate coordinates and peptide sequences are catalogued in MDP_ORF_NUMT_COORDINATE_AUDIT.json; direct nucleotide extraction/alignment and NUMT exclusion remain pending. Existing evidence_grade is preserved and is not a genomic-origin grade."
-      ]
+        "Candidate coordinates and peptide sequences are catalogued in MDP_ORF_NUMT_COORDINATE_AUDIT.json; direct nucleotide extraction/alignment and NUMT exclusion remain pending. Existing evidence_grade is preserved and is not a genomic-origin grade.",
+        "Selected NC_012920.1 candidate interval reproduces the reported peptide under standard code (Humanin additionally has a 21-aa table-2 form); NUMT exclusion remains NOT_RUN, so genomic origin stays U/HOLD."
+      ],
+      "coordinate_validation_status": "STRAND_AWARE_EXTRACTION_AND_STANDARD_CODE_TRANSLATION_MATCHED_REPORTED_PEPTIDE"
     },
     {
       "node_id": "N001:NODE:SHLP6",
@@ -1292,14 +1312,16 @@
       "species_context": [
         "mouse tissue expression assays; in-silico human mtDNA sORF candidates"
       ],
-      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_REFERENCE_ALIGNMENT_AND_NUMT_EXCLUSION",
+      "genomic_origin_status": "HOLD_PENDING_NUMT_EXCLUSION_AND_SAMPLE_SOURCE_PROVENANCE",
       "coordinate_audit_ref": "MDP_ORF_NUMT_COORDINATE_AUDIT.json",
-      "coordinate_validation_grade": "U",
+      "coordinate_validation_grade": "B_IN_SILICO_REFERENCE_SEQUENCE_MATCH",
       "numt_exclusion_status": "NOT_RUN",
       "genomic_origin_grade": "U",
       "validation_notes": [
-        "Candidate coordinates and peptide sequences are catalogued in MDP_ORF_NUMT_COORDINATE_AUDIT.json; direct nucleotide extraction/alignment and NUMT exclusion remain pending. Existing evidence_grade is preserved and is not a genomic-origin grade."
-      ]
+        "Candidate coordinates and peptide sequences are catalogued in MDP_ORF_NUMT_COORDINATE_AUDIT.json; direct nucleotide extraction/alignment and NUMT exclusion remain pending. Existing evidence_grade is preserved and is not a genomic-origin grade.",
+        "Selected NC_012920.1 candidate interval reproduces the reported peptide under standard code (Humanin additionally has a 21-aa table-2 form); NUMT exclusion remains NOT_RUN, so genomic origin stays U/HOLD."
+      ],
+      "coordinate_validation_status": "STRAND_AWARE_EXTRACTION_AND_STANDARD_CODE_TRANSLATION_MATCHED_REPORTED_PEPTIDE"
     },
     {
       "node_id": "N001:NODE:SHORT_OPEN_READING_FRAME",
@@ -4799,8 +4821,9 @@
     "mdp_orf_coordinate_audit": {
       "audit_file": "MDP_ORF_NUMT_COORDINATE_AUDIT.json",
       "candidates": 8,
-      "coordinate_variants_preserved": true,
-      "direct_sequence_extraction": false,
+      "reference_sequence_extraction": true,
+      "strand_aware_translation": true,
+      "coordinate_validation_grade": "B_IN_SILICO_REFERENCE_SEQUENCE_MATCH",
       "numt_exclusion": "NOT_RUN",
       "genomic_origin_grade": "U_HOLD"
     }
