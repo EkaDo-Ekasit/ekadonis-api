@@ -79,10 +79,20 @@
         "SRC_MOTS_C_2015"
       ],
       "primary_evidence": "16-aa peptide; mitochondrial origin supported by mtDNA/RNA perturbation experiments; tissue/circulating detection reported in model systems.",
-      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_REFERENCE_ALIGNMENT_AND_NUMT_EXCLUSION",
+      "genomic_origin_status": "U_HOLD_PENDING_NUMT_EXCLUSION_AND_SAMPLE_SOURCE_PROVENANCE",
       "coordinate_audit_ref": "../MDP_ORF_NUMT_COORDINATE_AUDIT.json",
       "coordinate_validation_grade": "U",
-      "numt_exclusion_status": "NOT_RUN"
+      "numt_exclusion_status": "NOT_RUN",
+      "sequence_audit_status": "STRAND_AWARE_REFERENCE_EXTRACTION_AND_STANDARD_CODE_TRANSLATION_MATCH",
+      "selected_orf_coordinates": {
+        "start": 1343,
+        "end": 1393,
+        "strand": "+",
+        "coordinate_system": "1-based closed"
+      },
+      "coding_dna_sequence": "ATGAGGTGGCAAGAAATGGGCTACATTTTCTACCCCAGAAAACTACGATAG",
+      "standard_code_translation": "MRWQEMGYIFYPRKLR*",
+      "vertebrate_mitochondrial_code_translation": "M*WQEMGYIFYP*KLR*"
     },
     {
       "id": "SHLP1",
@@ -98,10 +108,20 @@
         "SRC_SHLP_2016"
       ],
       "primary_evidence": "Candidate sORF reported in MT-RNR2; evidence differs by peptide and model; do not transfer SHLP2/3 functional findings to all SHLPs.",
-      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_REFERENCE_ALIGNMENT_AND_NUMT_EXCLUSION",
+      "genomic_origin_status": "U_HOLD_PENDING_NUMT_EXCLUSION_AND_SAMPLE_SOURCE_PROVENANCE",
       "coordinate_audit_ref": "../MDP_ORF_NUMT_COORDINATE_AUDIT.json",
       "coordinate_validation_grade": "U",
-      "numt_exclusion_status": "NOT_RUN"
+      "numt_exclusion_status": "NOT_RUN",
+      "sequence_audit_status": "STRAND_AWARE_REFERENCE_EXTRACTION_AND_STANDARD_CODE_TRANSLATION_MATCH",
+      "selected_orf_coordinates": {
+        "start": 2485,
+        "end": 2559,
+        "strand": "-",
+        "coordinate_system": "1-based closed"
+      },
+      "coding_dna_sequence": "ATGTGTCACTGGGCAGGCGGTGCCTCTAATACTGGTGATGCTAGAGGTGATGTTTTTGGTAAACAGGCGGGGTAA",
+      "standard_code_translation": "MCHWAGGASNTGDARGDVFGKQAG*",
+      "vertebrate_mitochondrial_code_translation": "MCHWAGGASNTGDA*GDVFGKQAG*"
     },
     {
       "id": "SHLP2",
@@ -117,10 +137,20 @@
         "SRC_SHLP_2016"
       ],
       "primary_evidence": "Candidate sORF reported in MT-RNR2; evidence differs by peptide and model; do not transfer SHLP2/3 functional findings to all SHLPs.",
-      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_REFERENCE_ALIGNMENT_AND_NUMT_EXCLUSION",
+      "genomic_origin_status": "U_HOLD_PENDING_NUMT_EXCLUSION_AND_SAMPLE_SOURCE_PROVENANCE",
       "coordinate_audit_ref": "../MDP_ORF_NUMT_COORDINATE_AUDIT.json",
       "coordinate_validation_grade": "U",
-      "numt_exclusion_status": "NOT_RUN"
+      "numt_exclusion_status": "NOT_RUN",
+      "sequence_audit_status": "STRAND_AWARE_REFERENCE_EXTRACTION_AND_STANDARD_CODE_TRANSLATION_MATCH",
+      "selected_orf_coordinates": {
+        "start": 2088,
+        "end": 2168,
+        "strand": "-",
+        "coordinate_system": "1-based closed"
+      },
+      "coding_dna_sequence": "ATGGGTGTTAAATTTTTTACTCTCTCTACAAGGTTTTTTCCTAGTGTCCAAAGAGCTGTTCCTCTTTGGACTAACAGTTAA",
+      "standard_code_translation": "MGVKFFTLSTRFFPSVQRAVPLWTNS*",
+      "vertebrate_mitochondrial_code_translation": "MGVKFFTLST*FFPSVQ*AVPLWTNS*"
     },
     {
       "id": "SHLP3",
@@ -136,10 +166,20 @@
         "SRC_SHLP_2016"
       ],
       "primary_evidence": "Candidate sORF reported in MT-RNR2; evidence differs by peptide and model; do not transfer SHLP2/3 functional findings to all SHLPs.",
-      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_REFERENCE_ALIGNMENT_AND_NUMT_EXCLUSION",
+      "genomic_origin_status": "U_HOLD_PENDING_NUMT_EXCLUSION_AND_SAMPLE_SOURCE_PROVENANCE",
       "coordinate_audit_ref": "../MDP_ORF_NUMT_COORDINATE_AUDIT.json",
       "coordinate_validation_grade": "U",
-      "numt_exclusion_status": "NOT_RUN"
+      "numt_exclusion_status": "NOT_RUN",
+      "sequence_audit_status": "STRAND_AWARE_REFERENCE_EXTRACTION_AND_STANDARD_CODE_TRANSLATION_MATCH",
+      "selected_orf_coordinates": {
+        "start": 1703,
+        "end": 1819,
+        "strand": "-",
+        "coordinate_system": "1-based closed"
+      },
+      "coding_dna_sequence": "ATGCTTGGTTATAATTTTTCATCTTTCCCTTGCGGTACTATATCTATTGCGCCAGGTTTCAATTTCTATCGCCTATACTTTATTTGGGTAAATGGTTTGGCTAAGGTTGTCTGGTAG",
+      "standard_code_translation": "MLGYNFSSFPCGTISIAPGFNFYRLYFIWVNGLAKVVW*",
+      "vertebrate_mitochondrial_code_translation": "MLGYNFSSFPCGTMSIAPGFNFYRLYFIWVNGLAKVVW*"
     },
     {
       "id": "SHLP4",
@@ -155,10 +195,20 @@
         "SRC_SHLP_2016"
       ],
       "primary_evidence": "Candidate sORF reported in MT-RNR2; evidence differs by peptide and model; do not transfer SHLP2/3 functional findings to all SHLPs.",
-      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_REFERENCE_ALIGNMENT_AND_NUMT_EXCLUSION",
+      "genomic_origin_status": "U_HOLD_PENDING_NUMT_EXCLUSION_AND_SAMPLE_SOURCE_PROVENANCE",
       "coordinate_audit_ref": "../MDP_ORF_NUMT_COORDINATE_AUDIT.json",
       "coordinate_validation_grade": "U",
-      "numt_exclusion_status": "NOT_RUN"
+      "numt_exclusion_status": "NOT_RUN",
+      "sequence_audit_status": "STRAND_AWARE_REFERENCE_EXTRACTION_AND_STANDARD_CODE_TRANSLATION_MATCH",
+      "selected_orf_coordinates": {
+        "start": 2442,
+        "end": 2522,
+        "strand": "-",
+        "coordinate_system": "1-based closed"
+      },
+      "coding_dna_sequence": "ATGCTAGAGGTGATGTTTTTGGTAAACAGGCGGGGTAAGATTTGCCGAGTTCCTTTTACTTTTTTTAACCTTTCCTTATGA",
+      "standard_code_translation": "MLEVMFLVNRRGKICRVPFTFFNLSL*",
+      "vertebrate_mitochondrial_code_translation": "MLEVMFLVN*RGKICRVPFTFFNLSLW"
     },
     {
       "id": "SHLP5",
@@ -174,10 +224,20 @@
         "SRC_SHLP_2016"
       ],
       "primary_evidence": "Candidate sORF reported in MT-RNR2; authors could not obtain a specific antibody for SHLP5, so endogenous protein validation remains limited.",
-      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_REFERENCE_ALIGNMENT_AND_NUMT_EXCLUSION",
+      "genomic_origin_status": "U_HOLD_PENDING_NUMT_EXCLUSION_AND_SAMPLE_SOURCE_PROVENANCE",
       "coordinate_audit_ref": "../MDP_ORF_NUMT_COORDINATE_AUDIT.json",
       "coordinate_validation_grade": "U",
-      "numt_exclusion_status": "NOT_RUN"
+      "numt_exclusion_status": "NOT_RUN",
+      "sequence_audit_status": "STRAND_AWARE_REFERENCE_EXTRACTION_AND_STANDARD_CODE_TRANSLATION_MATCH",
+      "selected_orf_coordinates": {
+        "start": 2780,
+        "end": 2854,
+        "strand": "-",
+        "coordinate_system": "1-based closed"
+      },
+      "coding_dna_sequence": "ATGTACTGCTCGGAGGTTGGGTTCTGCTCCGAGGTCGCCCCAACCGAAATTTTTAATGCAGGTTTGGTAGTTTAG",
+      "standard_code_translation": "MYCSEVGFCSEVAPTEIFNAGLVV*",
+      "vertebrate_mitochondrial_code_translation": "MYCSEVGFCSEVAPTEIFNAGLVV*"
     },
     {
       "id": "SHLP6",
@@ -193,10 +253,20 @@
         "SRC_SHLP_2016"
       ],
       "primary_evidence": "Candidate sORF reported in MT-RNR2; evidence differs by peptide and model; do not transfer SHLP2/3 functional findings to all SHLPs.",
-      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_REFERENCE_ALIGNMENT_AND_NUMT_EXCLUSION",
+      "genomic_origin_status": "U_HOLD_PENDING_NUMT_EXCLUSION_AND_SAMPLE_SOURCE_PROVENANCE",
       "coordinate_audit_ref": "../MDP_ORF_NUMT_COORDINATE_AUDIT.json",
       "coordinate_validation_grade": "U",
-      "numt_exclusion_status": "NOT_RUN"
+      "numt_exclusion_status": "NOT_RUN",
+      "sequence_audit_status": "STRAND_AWARE_REFERENCE_EXTRACTION_AND_STANDARD_CODE_TRANSLATION_MATCH",
+      "selected_orf_coordinates": {
+        "start": 2990,
+        "end": 3052,
+        "strand": "+",
+        "coordinate_system": "1-based closed"
+      },
+      "coding_dna_sequence": "ATGTTGGATCAGGACATCCCGATGGTGCAGCCGCTATTAAAGGTTCGTTTGTTCAACGATTAA",
+      "standard_code_translation": "MLDQDIPMVQPLLKVRLFND*",
+      "vertebrate_mitochondrial_code_translation": "MLDQDIPMVQPLLKVRLFND*"
     },
     {
       "id": "SHORT_OPEN_READING_FRAME",
