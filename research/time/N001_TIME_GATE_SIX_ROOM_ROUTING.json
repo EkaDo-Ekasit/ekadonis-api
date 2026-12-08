@@ -1,0 +1,116 @@
+{
+  "schema": "N001_TIME_GATE_SIX_ROOM_ROUTING",
+  "record_id": "N001-TIME-GATE-SIX-ROOM-ROUTING-001",
+  "canonical_version": "NO_VERSION",
+  "mode": "SIMULATION_ONLY",
+  "scope": "Documentation cross-reference only; not a biological integration or runtime deployment.",
+  "canonical_gate": {
+    "symbol": "t",
+    "default": "11.67",
+    "lower": "11.60",
+    "upper": "11.70",
+    "boundary": "CLOSED",
+    "unit": null,
+    "unit_status": "UNKNOWN"
+  },
+  "matrix_path": "research/time/N001_TIME_GATE_TEST_MATRIX.json",
+  "engine_path": "scripts/time_gate.py",
+  "atlas_rooms": [
+    {
+      "id": "ATLAS-01",
+      "name": "Genome & Epigenome Atlas",
+      "path": "echo/heart/human-cell-time-organ-atlas/01-genome-epigenome-atlas/README.md",
+      "reference_role": "separate scalar gate from genomic coordinates, sample time and epigenetic age",
+      "write_scope": "APPEND_ONLY_DOCUMENT_REFERENCE",
+      "biological_crosslink": false
+    },
+    {
+      "id": "ATLAS-02",
+      "name": "Mitochondrial Peptide Atlas",
+      "path": "echo/heart/human-cell-time-organ-atlas/02-mitochondrial-peptide-atlas/README.md",
+      "reference_role": "separate scalar gate from MDP sequence, mtDNA coordinates, ORF and assay timing",
+      "write_scope": "APPEND_ONLY_DOCUMENT_REFERENCE",
+      "biological_crosslink": false
+    },
+    {
+      "id": "ATLAS-03",
+      "name": "Energy & Ion Homeostasis",
+      "path": "echo/heart/human-cell-time-organ-atlas/03-energy-ion-homeostasis/README.md",
+      "reference_role": "separate scalar gate from ATP, redox, ion gradients and physical energy units",
+      "write_scope": "APPEND_ONLY_DOCUMENT_REFERENCE",
+      "biological_crosslink": false
+    },
+    {
+      "id": "ATLAS-04",
+      "name": "Organelle & Vesicle Network",
+      "path": "echo/heart/human-cell-time-organ-atlas/04-organelle-vesicle-network/README.md",
+      "reference_role": "separate scalar gate from trafficking latency and vesicle kinetics",
+      "write_scope": "APPEND_ONLY_DOCUMENT_REFERENCE",
+      "biological_crosslink": false
+    },
+    {
+      "id": "ATLAS-05",
+      "name": "Organ–Signal Network",
+      "path": "echo/heart/human-cell-time-organ-atlas/05-organ-signal-network/README.md",
+      "reference_role": "separate scalar gate from endocrine, neural, immune and metabolic signal timing",
+      "write_scope": "APPEND_ONLY_DOCUMENT_REFERENCE",
+      "biological_crosslink": false
+    },
+    {
+      "id": "ATLAS-06",
+      "name": "Cell Time & Aging Atlas",
+      "path": "echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas/README.md",
+      "reference_role": "explicitly prevent unitless application t from being conflated with biological clocks",
+      "write_scope": "APPEND_ONLY_DOCUMENT_REFERENCE",
+      "biological_crosslink": false
+    }
+  ],
+  "project_rooms": [
+    {
+      "id": "M01",
+      "name": "Space Station Survival",
+      "status": "REFERENCE_ROUTE_ONLY"
+    },
+    {
+      "id": "M02",
+      "name": "STARLIGHT ONE",
+      "status": "REFERENCE_ROUTE_ONLY"
+    },
+    {
+      "id": "M03",
+      "name": "NEBULA BRAIN",
+      "status": "REFERENCE_ROUTE_ONLY"
+    },
+    {
+      "id": "M04",
+      "name": "ERA LOST ARCHIVE",
+      "status": "REFERENCE_ROUTE_ONLY"
+    },
+    {
+      "id": "M05",
+      "name": "Science Lab",
+      "status": "REFERENCE_ROUTE_ONLY"
+    },
+    {
+      "id": "M06",
+      "name": "Cosmic Exploration",
+      "status": "REFERENCE_ROUTE_ONLY"
+    }
+  ],
+  "exclusions": {
+    "biological_crosslink": false,
+    "clinical_claim": false,
+    "physical_time_claim": false,
+    "seconds_assigned": false,
+    "real_time_scheduler": false,
+    "automatic_fanout": false,
+    "room_runtime_installation": false
+  },
+  "governance": {
+    "ADD_MORE_NEVER_ERASE": true,
+    "VERIFY_BEFORE_INTEGRATION": true,
+    "UNKNOWN_SOURCE_HOLD": true,
+    "SIMULATION_ONLY": true,
+    "NO_VERSION": true
+  }
+}
