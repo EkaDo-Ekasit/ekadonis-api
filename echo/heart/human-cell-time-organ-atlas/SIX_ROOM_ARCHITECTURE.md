@@ -66,3 +66,11 @@ Each room README contains a room-specific distinction note. These links are docu
 - [Machine-readable key policy](../../../research/keys/N001_MASTER_KEY_SYSTEM.json)
 
 All six rooms share a least-privilege key reference contract; no global master key, implicit wildcard, or cross-room bypass is permitted. The current module validates metadata only and always stops at `HOLD_CRYPTOGRAPHIC_VERIFICATION_REQUIRED`; production cryptographic verification and runtime room enforcement are not implemented.
+
+
+## N001 Door Latch — additive PEP reference
+
+- [N001 Door Latch specification](../../../research/access/README.md)
+- [Machine-readable policy](../../../research/access/N001_DOOR_LATCH_SYSTEM.json)
+
+All six rooms share a reference PEP contract, but no runtime route or repository permission is changed by this documentation. The current module is simulation-only and never actuates a real resource.
