@@ -52,6 +52,27 @@ class IonMatrixValidationTests(unittest.TestCase):
         with self.assertRaises(ValidationError):
             validate(data)
 
+    def test_lanthanide_extension_has_eight_elements(self):
+        self.assertEqual(len(self.data["lanthanide_extension"]["elements"]), 8)
+
+    def test_promethium_has_no_standard_atomic_weight(self):
+        profile = json.loads((MATRIX.parent / "LANTHANIDE_59_66_REFERENCE.json").read_text(encoding="utf-8"))
+        pm = next(item for item in profile["elements"] if item["atomic_number"] == 61)
+        self.assertIsNone(pm["standard_atomic_weight"])
+        self.assertIn("no stable isotope", pm["isotope_summary"].lower())
+
+    def test_lanthanide_edges_require_materials_only_status_and_hold(self):
+        data = copy.deepcopy(self.data)
+        data["lanthanide_material_edges"][0]["evidence_status"] = "BIOLOGICAL_COFACTOR"
+        with self.assertRaises(ValidationError):
+            validate(data)
+
+    def test_synthetic_fixture_is_firewalled(self):
+        fixture = json.loads((MATRIX.parent / "LANTHANIDE_SYNTHETIC_TEST_FIXTURES.json").read_text(encoding="utf-8"))
+        self.assertEqual(fixture["data_class"], "SYNTHETIC")
+        self.assertFalse(fixture["real_world_observation"])
+        self.assertTrue(fixture["not_for_scientific_inference"])
+
     def test_wrong_version_is_rejected(self):
         data = copy.deepcopy(self.data)
         data["version"] = "1.0"
