@@ -59,3 +59,13 @@ Every claim must record source URL/DOI, publication year, primary/secondary stat
 - [Time Gate specification](../../../research/time/README.md)
 
 Each room README contains a room-specific distinction note. These links are documentation-only: no biological cross-link, causal claim, clinical interpretation or runtime installation is created. The scalar `t` remains unitless/UNKNOWN.
+
+## HIPPOCAMPUS shared memory reference — 2026-12-09
+
+This room is connected to the NEBULA HIPPOCAMPUS conceptual memory layer for source discovery, context, association, provenance, conflict handling and human-reviewed consolidation.
+
+The six-room atlas uses HIPPOCAMPUS as a shared provenance and retrieval design layer, not as a biological model. Each room retains its own domain-specific evidence rules, species/context boundaries and review authority.
+
+Canonical design and connector contract are maintained in [Draft PR #85](https://github.com/EkaDo-Ekasit/ekadonis-api/pull/85) and [Draft PR #86](https://github.com/EkaDo-Ekasit/ekadonis-api/pull/86). These links are review references until merged. Routing is metadata-only; no automatic fanout, clinical validation, biological simulation or private-data export is implied.
+
+Governance: ADD_MORE_NEVER_ERASE; VERIFY_BEFORE_INTEGRATION; USER_PROVIDED != VERIFIED; UNKNOWN_SOURCE = HOLD.
