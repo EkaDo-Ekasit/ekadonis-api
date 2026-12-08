@@ -286,8 +286,23 @@
     },
     {
       "workflow": "N001 Time Gate Validation",
-      "status": "PENDING_AFTER_ROOM_CI_RECEIPT_APPEND",
-      "note": "Manifest receipt appended after run #25; exact-head CI required for the new manifest commit."
+      "status": "SUCCESS",
+      "resolved_by_run_id": 48142240196,
+      "head_commit": "cd1b2856e22141d15b6cfa88c5f1d3a88c66b7a7",
+      "note": "The manifest receipt append was validated successfully by exact-head CI run #27."
+    },
+    {
+      "workflow": "N001 Time Gate Validation",
+      "run_id": 48142240196,
+      "run_number": 27,
+      "result": "SUCCESS",
+      "head_commit": "cd1b2856e22141d15b6cfa88c5f1d3a88c66b7a7",
+      "job": "validate-time-gate",
+      "steps": {
+        "Run time-gate regression tests": "success",
+        "Verify canonical gate probes": "success"
+      },
+      "scope": "42 explicit synthetic cases, 121-point Decimal sweep and six-room documentation cross-references."
     }
   ],
   "account_rollout_checkpoint": {
@@ -386,10 +401,10 @@
     "automatic_fanout": false,
     "ci": {
       "workflow": "N001 Time Gate Validation",
-      "run_id": 48142127305,
-      "run_number": 25,
+      "run_id": 48142240196,
+      "run_number": 27,
       "result": "SUCCESS",
-      "head_commit": "cb7b9b7c7eeaf2523e694f13297579434c3fbad4",
+      "head_commit": "cd1b2856e22141d15b6cfa88c5f1d3a88c66b7a7",
       "job": "validate-time-gate"
     }
   }
