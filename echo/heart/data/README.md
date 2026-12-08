@@ -36,3 +36,10 @@ Species firewall: HESTA Homo sapiens != MELA Mus musculus
 No H5AD/CSV/GEF bytes have been downloaded or validated by this commit. This room is a source register and reproducible intake specification, not a data payload.
 
 - [GitHub write and verification receipt](receipts/G01_DATA_INTAKE_RECEIPT_2026-12-08.md) — file/manifest/index checks and explicit data-download/Actions limitations.
+
+## New evidence capsule — HESTA SAN × MELA × maternal–fetal clock
+- [Integrated evidence capsule](literature/G01_HESTA_MELA_MATERNAL_FETAL_CLOCK_2026-12-08.md) — includes primary-source links, evidence matrix and corrections.
+- HESTA: CS17 SAN spatial evidence; zebrafish-orthologue CRISPR functional tests are not human-embryo edits.
+- MELA: PEtracer lineage dataset is a TreeData/H5TD resource; do not assume H5AD/CSV. Project subtype IDs remain USER_REPORTED pending original annotation mapping.
+- Circadian: fetal-heart Per2/Clock developmental abundance data are not equivalent to a measured 24-hour oscillation. Maternal entrainment and offspring cardiometabolic risk are evidence-qualified separately.
+- No external payload bytes downloaded or biological analysis run by this update.
