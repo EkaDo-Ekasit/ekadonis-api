@@ -2,7 +2,7 @@
 
 Mode: SIMULATION_ONLY | Version: NO_VERSION | Rule: ADD_MORE_NEVER_ERASE
 
-This add-on tests four injected fault classes against isolated synthetic fixtures:
+This add-on is now called by `n001_noble_gas_unified_engine.py` when an `anomaly_suite` object is supplied. The unified result includes the anomaly-suite receipt and emits each detected anomaly into the engine issue list. It tests four injected fault classes against isolated synthetic fixtures:
 1. Isotope interference: unresolved interfering species / affected m/z / unvalidated correction.
 2. Calibration drift: regression slope of QC residual (observed minus reference) over sequence position exceeds an explicitly configured limit.
 3. Inventory leakage: unexplained species-balance residual. This is a diagnostic flag, **not proof of a physical leak**.
