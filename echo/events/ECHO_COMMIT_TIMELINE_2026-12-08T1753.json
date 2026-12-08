@@ -1,0 +1,101 @@
+{
+  "schema": "NEBULA_N001_ECHO_COMMIT_TIMELINE",
+  "event_id": "ECHO-COMMIT-TIMELINE-20261208-1753",
+  "recorded_at": "2026-12-08T17:53:44+07:00",
+  "timezone": "Asia/Bangkok",
+  "repository": "EkaDo-Ekasit/ekadonis-api",
+  "branch": "n001-bridge-live",
+  "timestamp_semantics": "Actual GitHub commit created_at timestamps, ordered by commit time. These apply to the commits/files listed, not to pre-existing unmodified files.",
+  "entries": [
+    {
+      "commit_sha": "05db1993e5f5ec4292e6028e3b72cee17f8d720b",
+      "committed_at_utc": "2026-12-08T10:53:13Z",
+      "committed_at_bangkok": "2026-12-08T17:53:13.000+07:00",
+      "message": "echo: register deterministic full repository tree traversal",
+      "files": [
+        "echo/events/ECHO_PROPAGATION_LEDGER_V2_2026-12-08T175241.json"
+      ]
+    },
+    {
+      "commit_sha": "0db9b1cd3fb4c60f7267fd19928fd4c4f1fc27de",
+      "committed_at_utc": "2026-12-08T10:53:16Z",
+      "committed_at_bangkok": "2026-12-08T17:53:16.000+07:00",
+      "message": "research: index observed chromosome and lineage research paths",
+      "files": [
+        "research/chromosome-crosslink/CHROMOSOME_REPOSITORY_FILE_INDEX_2026-12-08T175241.json"
+      ]
+    },
+    {
+      "commit_sha": "8816c45ae27536c036ae390bbc35a8fd12b6fd3a",
+      "committed_at_utc": "2026-12-08T10:54:04Z",
+      "committed_at_bangkok": "2026-12-08T17:54:04.000+07:00",
+      "message": "research: link GEO datasets to verified species and assembly context",
+      "files": [
+        "research/chromosome-crosslink/CHROMOSOME_DATASET_ASSEMBLY_LINKS_2026-12-08T175344.tsv"
+      ]
+    },
+    {
+      "commit_sha": "caf13f0af6bfeb3908a478b3cbf47d3993486425",
+      "committed_at_utc": "2026-12-08T10:54:07Z",
+      "committed_at_bangkok": "2026-12-08T17:54:07.000+07:00",
+      "message": "research: append repository inventory and dataset assembly links",
+      "files": [
+        "research/chromosome-crosslink/NEBULA_N001_CHROMOSOME_CROSSLINK_REGISTRY.json"
+      ]
+    },
+    {
+      "commit_sha": "830965d8d756459f550905331fbe9c338797339a",
+      "committed_at_utc": "2026-12-08T10:54:10Z",
+      "committed_at_bangkok": "2026-12-08T17:54:10.000+07:00",
+      "message": "research: append mouse and human assembly crosswalk evidence",
+      "files": [
+        "research/chromosome-crosslink/EXTERNAL_ASSEMBLY_METADATA_EVIDENCE_20261208.md"
+      ]
+    },
+    {
+      "commit_sha": "8d74fa5d3a42af7ade7381e5fa9450a9d6442484",
+      "committed_at_utc": "2026-12-08T10:54:13Z",
+      "committed_at_bangkok": "2026-12-08T17:54:13.000+07:00",
+      "message": "docs: link full-tree and dataset assembly Echo artifacts",
+      "files": [
+        "research/chromosome-crosslink/README.md"
+      ]
+    },
+    {
+      "commit_sha": "bf6aa8a2c072e0b7e97fd7586b9b73a0ec488cfb",
+      "committed_at_utc": "2026-12-08T10:54:32Z",
+      "committed_at_bangkok": "2026-12-08T17:54:32.000+07:00",
+      "message": "echo: record expanded multi-plugin audit and assembly cross-links",
+      "files": [
+        "echo/events/N001-PLUGIN-SYMPHONY-AUDIT-2026-12-08T175344.md"
+      ]
+    },
+    {
+      "commit_sha": "7f4fce88601f6d93d24a87c72dcae0447a96b886",
+      "committed_at_utc": "2026-12-08T10:54:35Z",
+      "committed_at_bangkok": "2026-12-08T17:54:35.000+07:00",
+      "message": "docs: append current multi-plugin connector audit statuses",
+      "files": [
+        "docs/portable/nebula_multi_platform_manifest.json"
+      ]
+    },
+    {
+      "commit_sha": "c2caae4b588d9b9d16a18d63433254521aeb38ef",
+      "committed_at_utc": "2026-12-08T10:54:38Z",
+      "committed_at_bangkok": "2026-12-08T17:54:38.000+07:00",
+      "message": "board: append full-tree Echo and assembly cross-link receipt",
+      "files": [
+        "echo/heart/NEBULA_N001_BOARD_UPDATE_2026-12-08.md"
+      ]
+    },
+    {
+      "commit_sha": "c980f2688bfd03a0ec39945a943b20b6228ce6f0",
+      "committed_at_utc": "2026-12-08T10:54:41Z",
+      "committed_at_bangkok": "2026-12-08T17:54:41.000+07:00",
+      "message": "echo: append expanded multi-plugin audit receipt",
+      "files": [
+        "echo/events/PLUGIN-SYMPHONY-UPDATE.md"
+      ]
+    }
+  ]
+}
