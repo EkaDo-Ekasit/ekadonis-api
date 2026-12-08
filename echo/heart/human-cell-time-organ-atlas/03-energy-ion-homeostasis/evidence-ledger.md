@@ -1,0 +1,40 @@
+# Evidence ledger — Energy & Ion Homeostasis
+
+Review date: 2026-12-08
+Status: focused initial public-source scan, not a systematic review.
+
+## E1 — Biochemistry / oxidative phosphorylation overview
+
+**Source:** NCBI Bookshelf
+
+Foundational reference collection; individual chapter-level citations should be attached when specific mechanisms are asserted.
+
+https://www.ncbi.nlm.nih.gov/books/
+
+## E2 — Biology 2e — Cellular respiration
+
+**Source:** OpenStax
+
+Educational reference for glycolysis, citric acid cycle and oxidative phosphorylation.
+
+https://openstax.org/books/biology-2e/pages/7-introduction
+
+## E3 — Channels, Transporters, and Receptors at Membrane Contact Sites
+
+**Source:** Review (2024)
+
+Reviews ion channels, transporters and calcium signaling at membrane contact sites.
+
+https://journals.sagepub.com/doi/full/10.1177/25152564241305593
+
+
+## Room-specific limitations
+
+The node map is a conceptual pathway scaffold, not a quantitative flux model. ATP/ADP/AMP, NAD+/NADH, pH, phosphate, membrane potential and ion gradients require compartment, assay, sampling time and cell type. A blood concentration is not a direct readout of intracellular organelle function.
+
+## Required next audit
+- Retrieve the full source and verify the exact claim and cited primary references.
+- Record species, tissue/cell type, assay, sample timing and limitations.
+- Prefer primary data for mechanistic or sequence-level claims.
+- Keep conflicting annotations as additive discrepancy records.
+- Do not infer clinical utility, diagnosis or causality from review-level associations.
