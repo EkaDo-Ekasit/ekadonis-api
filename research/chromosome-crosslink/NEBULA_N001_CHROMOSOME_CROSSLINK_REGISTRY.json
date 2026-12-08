@@ -328,6 +328,18 @@
       "to": "GitHub Actions RUN034 #9 artifact 16162886927",
       "relation": "ASSEMBLY_SEQUENCE_ACCESSION_TO_FEATURE_LEVEL_NUCLEOTIDE_AUDIT",
       "status": "22_ASSEMBLED_MOLECULES_SUMMARIZED; DETAILED_FEATURE_ROWS_IN_ARTIFACT"
+    },
+    {
+      "from": "research/development/NEBULA_N001_SLPM_CARDIAC_VASCULAR_TIME_SPACE_ECHO_2026-12-08.md",
+      "to": "research/development/NEBULA_N001_LINEAGE_TIME_SPACE_CROSSLINK_MAP_2026-12-08.tsv",
+      "relation": "DEVELOPMENTAL_EVIDENCE_TO_DOCUMENTARY_CROSSLINK_MATRIX",
+      "status": "DOCUMENTARY_LINK_NO_FEATURE_COORDINATES"
+    },
+    {
+      "from": "research/development/NEBULA_N001_SLPM_CARDIAC_VASCULAR_TIME_SPACE_ECHO_2026-12-08.md",
+      "to": "research/chromosome-crosslink/NEBULA_N001_CHROMOSOME_CROSSLINK_REGISTRY.json",
+      "relation": "LINEAGE_TIME_SPACE_EVIDENCE_TO_SPECIES_LOCKED_CHROMOSOME_REGISTRY",
+      "status": "DOCUMENTARY_LINK; NO_CROSS_SPECIES_JOIN"
     }
   ],
   "audit_history": [
@@ -388,7 +400,11 @@
     "Sample-level biosample, replicate, cell identity and developmental-time metadata for each data file.",
     "Coordinate-validated peak-to-gene, regulatory-overlap and lineage cross-links.",
     "Independent reviewer receipts for every biological cross-link.",
-    "repository-native per-feature crosslink row materialization for all 4,194 peak-enhancer overlaps and 26,646 peak-gene-body overlaps; detailed rows remain in the verified RUN034 artifact"
+    "repository-native per-feature crosslink row materialization for all 4,194 peak-enhancer overlaps and 26,646 peak-gene-body overlaps; detailed rows remain in the verified RUN034 artifact",
+    "Feature-level links from WNT2+ CPP lineage evidence to species- and assembly-matched gene/peak/enhancer intervals.",
+    "Sample-matched time/space metadata for sLPM, cardiac progenitor, vascular and cardiomyocyte contexts.",
+    "Human assembly-matched enhancer and peak source files for HESTA-derived contexts.",
+    "Feature-level chromosome-room IDs remain NOT_INVENTORIED; do not infer."
   ],
   "nucleotide_audit_run034": {
     "workflow_name": "N001 species-locked nucleotide audit RUN034",
@@ -566,5 +582,33 @@
     },
     "policy": "NO_CROSS_SPECIES_COORDINATE_JOIN_OR_LIFTOVER"
   },
-  "artifact_readback_path": "research/chromosome-crosslink/RUN034_RUN035_NUCLEOTIDE_ARTIFACT_READBACK_2026-12-08.md"
+  "artifact_readback_path": "research/chromosome-crosslink/RUN034_RUN035_NUCLEOTIDE_ARTIFACT_READBACK_2026-12-08.md",
+  "research_evidence_records": [
+    {
+      "event_id": "N001-SLPM-CARDIAC-VASCULAR-TIME-SPACE-001",
+      "recorded_at": "2026-12-08T18:47:16.058+07:00",
+      "report_path": "research/development/NEBULA_N001_SLPM_CARDIAC_VASCULAR_TIME_SPACE_ECHO_2026-12-08.md",
+      "documentary_matrix_path": "research/development/NEBULA_N001_LINEAGE_TIME_SPACE_CROSSLINK_MAP_2026-12-08.tsv",
+      "mode": "RESEARCH_ONLY_SIMULATION_ONLY",
+      "source_topics": [
+        "WNT2+ cardiopulmonary progenitor lineage tracing",
+        "NKX2-5+ lateral plate mesoderm vasculogenesis",
+        "human cardiac spatial transcriptomics",
+        "perinatal mitochondrial maturation"
+      ],
+      "evidence_scope": "DOCUMENTARY_LINEAGE_TIME_SPACE_LINKS_ONLY",
+      "new_nucleotide_coordinates_asserted": false,
+      "cross_species_join": false,
+      "status": "ADDITIVE_RESEARCH_EVIDENCE; FEATURE_LEVEL_LINKS_REMAIN_GATED"
+    }
+  ],
+  "latest_lineage_time_space_echo": {
+    "event_id": "N001-SLPM-CARDIAC-VASCULAR-TIME-SPACE-001",
+    "recorded_at": "2026-12-08T18:47:16.058+07:00",
+    "report_path": "research/development/NEBULA_N001_SLPM_CARDIAC_VASCULAR_TIME_SPACE_ECHO_2026-12-08.md",
+    "matrix_path": "research/development/NEBULA_N001_LINEAGE_TIME_SPACE_CROSSLINK_MAP_2026-12-08.tsv",
+    "species_firewall": "PRESERVED",
+    "feature_coordinate_claims": "NONE_NEW",
+    "room_ids": "NOT_INVENTORIED_HOLD"
+  }
 }
