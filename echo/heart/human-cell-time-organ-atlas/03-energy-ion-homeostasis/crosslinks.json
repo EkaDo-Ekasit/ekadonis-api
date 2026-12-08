@@ -1159,6 +1159,32 @@
       "hold_router": "research/mitochondria-vesicle-cell-time/n001_noble_gas_hold_router.py",
       "test_suite": "research/mitochondria-vesicle-cell-time/tests/test_n001_noble_gas_fp_fn_boundary_hold.py",
       "cross_room_policy": "RECEIVE_HOLD_ONLY; NO_AUTO_PROMOTION; ORIGINAL_SOURCE_LINEAGE_PRESERVED"
+    },
+    {
+      "relation_id": "N001:REL:ROBUSTNESS:FUZZ_MUTATION_PROPERTY:03",
+      "from": "N001_NOBLE_GAS_SYNTHETIC_QC",
+      "to": "FUZZ_MUTATION_RANDOMIZED_PROPERTY_TESTS",
+      "type": "SYNTHETIC_SOFTWARE_VALIDATION_CROSS_LINK",
+      "from_node_id": "N001:NODE:NOBLE_GAS_VALIDATION_ENGINE",
+      "to_node_ids": [
+        "N001:NODE:FUZZ_TESTING",
+        "N001:NODE:MUTATION_TESTING",
+        "N001:NODE:RANDOMIZED_PROPERTY_TESTING"
+      ],
+      "evidence_status": "SYNTHETIC_TEST_CODE_ADDED; CI_EXECUTION_PENDING",
+      "validation_status": "NOT_YET_RUN_ON_THIS_COMMIT",
+      "validation_notes": [
+        "Software-test metadata only; not physical noble-gas, instrument, biological or clinical validation.",
+        "Randomized properties assert HOLD non-promotion and balance invariants; fuzzing explores malformed and generated input.",
+        "Mutation score applies only to the three explicit seeded mutants."
+      ],
+      "resource_paths": [
+        "research/mitochondria-vesicle-cell-time/n001_noble_gas_fuzz_target.py",
+        "research/mitochondria-vesicle-cell-time/n001_noble_gas_mutation_runner.py",
+        "research/mitochondria-vesicle-cell-time/tests/test_n001_noble_gas_fuzz_property.py"
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "appended": true
     }
   ],
   "global_constraints": [
