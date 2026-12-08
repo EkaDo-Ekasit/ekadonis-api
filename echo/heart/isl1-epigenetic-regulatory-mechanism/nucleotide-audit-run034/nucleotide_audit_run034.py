@@ -231,6 +231,119 @@ def main():
             held_sources.append({"source_id": key, "status": "HOLD_DOWNLOAD_FAILURE",
                                  "error": str(exc)})
 
+    # FANTOM5 mm9 enhancer positions are supplied as a Bioconductor GRanges object.
+    # The R extractor exports native 1-based closed coordinates; no convention is guessed.
+    fantom_rdata = WORK / "fantom.enh.pos.mm9.RData"
+    fantom_tsv = WORK / "fantom5_enhancer_positions.tsv"
+    focs_url = "https://acgt.cs.tau.ac.il/focs/data/fantom_mm9_interactions.txt"
+    focs_path = WORK / "fantom_mm9_interactions.txt"
+    enhancer_rows = []
+    focs_links = []
+    fantom_receipt = None
+    focs_receipt = None
+    if fantom_rdata.exists() and fantom_tsv.exists():
+        fantom_receipt = {
+            "source_id": "FANTOM5_MOUSE_MM9_ENHANCER_GRANGES",
+            "url": "https://acgt.cs.tau.ac.il/focs/data/fantom.enh.pos.mm9.RData",
+            "path": str(fantom_rdata), "bytes": fantom_rdata.stat().st_size,
+            "sha256": sha256_file(fantom_rdata),
+            "format": "RData_GRanges", "coordinate_convention": "1-based_closed",
+            "assembly": "mm9", "species": MOUSE["species"],
+        }
+        source_receipts.append(fantom_receipt)
+        with fantom_tsv.open(encoding="utf-8", newline="") as f:
+            for line_no, rec in enumerate(csv.DictReader(f, delimiter="\t"), 2):
+                try:
+                    chrom = rec["seqnames"]
+                    start1, end1 = int(rec["start"]), int(rec["end"])
+                except (KeyError, ValueError):
+                    continue
+                accession = alias.get(chrom)
+                row = {
+                    "source_id": "FANTOM5_MOUSE_MM9_ENHANCER_GRANGES",
+                    "species": MOUSE["species"], "taxid": MOUSE["taxid"],
+                    "assembly_accession": MOUSE["assembly_accession"],
+                    "chromosome_label": chrom, "sequence_accession": accession or "",
+                    "source_line": line_no, "range_name": rec.get("range_name", ""),
+                    "feature_name": rec.get("name", "") or rec.get("id", ""),
+                    "object_name": rec.get("object_name", ""),
+                    "start_1based": start1, "end_1based_inclusive": end1,
+                    "start_0based": start1 - 1, "end_exclusive": end1,
+                    "coordinate_convention": "GRANGES_1_BASED_CLOSED",
+                    "strand": rec.get("strand", ""), "score": rec.get("score", ""),
+                }
+                if not accession:
+                    row.update({"status": "HOLD_UNKNOWN_SEQUENCE", "sequence_length": "",
+                                "sequence_sha256": "", "gc_percent": "", "ambiguous_bases": ""})
+                elif start1 < 1 or end1 < start1 or end1 > seq_lengths.get(accession, 0):
+                    row.update({"status": "HOLD_OUT_OF_BOUNDS", "sequence_length": "",
+                                "sequence_sha256": "", "gc_percent": "", "ambiguous_bases": ""})
+                else:
+                    seq = fasta[accession][start1 - 1:end1]
+                    metrics = sequence_metrics(seq)
+                    if metrics["sequence_length"] != end1 - start1 + 1:
+                        row.update({"status": "HOLD_SEQUENCE_LENGTH_MISMATCH", **metrics})
+                    else:
+                        row.update({"status": "PASS_EXACT_REFERENCE_SLICE", **metrics})
+                enhancer_rows.append(row)
+    else:
+        held_sources.append({
+            "source_id": "FANTOM5_MOUSE_MM9_ENHANCER_GRANGES",
+            "status": "HOLD_ENHANCER_SOURCE_OR_GRANGES_EXPORT_MISSING",
+            "rdata_exists": fantom_rdata.exists(), "export_exists": fantom_tsv.exists(),
+        })
+
+    # FOCS interaction rows are joined to GRanges enhancer IDs only; raw text
+    # coordinates are retained but not reinterpreted. Links are inferred candidates.
+    try:
+        focs_receipt = download(focs_url, focs_path)
+        focs_receipt.update({
+            "source_id": "FOCS_FANTOM5_MOUSE_MM9_ENHANCER_PROMOTER_LINKS",
+            "species": MOUSE["species"], "assembly": "mm9",
+            "format": "TAB_DELIMITED_15_FIELD_INTERACTION_TABLE",
+            "coordinate_policy": "raw_interaction_coordinates_not_used_for_sequence_slicing",
+        })
+        source_receipts.append(focs_receipt)
+        id_map = {}
+        for e in enhancer_rows:
+            for ident in (e.get("range_name"), e.get("feature_name")):
+                if ident:
+                    id_map[ident] = e
+        focs_fields = ["p_chr","p_start","p_end","p_strand","e_chr","e_start","e_end",
+                       "e_strand","prom_id","enh_id","ep_dist","sym_id","ent_id","ens_id","ref_id"]
+        with focs_path.open(encoding="utf-8", errors="replace") as f:
+            for line_no, line in enumerate(f, 1):
+                if not line.strip() or line.lstrip().startswith("#"):
+                    continue
+                cols = line.rstrip("\r\n").split("\t")
+                if len(cols) < 15 or cols[0].strip().lower() == "p_chr":
+                    continue
+                raw = dict(zip(focs_fields, cols[:15]))
+                matched = id_map.get(raw["enh_id"])
+                focs_links.append({
+                    "source_id": "FOCS_FANTOM5_MOUSE_MM9_ENHANCER_PROMOTER_LINKS",
+                    "source_line": line_no, "species": MOUSE["species"],
+                    "assembly_accession": MOUSE["assembly_accession"],
+                    "promoter_id": raw["prom_id"], "enhancer_id": raw["enh_id"],
+                    "promoter_chromosome_raw": raw["p_chr"],
+                    "promoter_start_raw": raw["p_start"], "promoter_end_raw": raw["p_end"],
+                    "enhancer_chromosome_raw": raw["e_chr"],
+                    "enhancer_start_raw": raw["e_start"], "enhancer_end_raw": raw["e_end"],
+                    "distance_raw": raw["ep_dist"], "gene_symbols": raw["sym_id"],
+                    "entrez_ids": raw["ent_id"], "ensembl_ids": raw["ens_id"],
+                    "refseq_ids": raw["ref_id"],
+                    "enhancer_id_match_status": "MATCHED_TO_FANTOM5_GRANGES_ID" if matched else "ID_MATCH_NOT_FOUND",
+                    "validated_enhancer_sequence_sha256": matched.get("sequence_sha256", "") if matched else "",
+                    "enhancer_sequence_status": matched.get("status", "HOLD") if matched else "HOLD",
+                    "evidence_class": "INFERRED_CANDIDATE_LINK",
+                    "causal_status": "NOT_ESTABLISHED",
+                })
+    except Exception as exc:
+        held_sources.append({
+            "source_id": "FOCS_FANTOM5_MOUSE_MM9_ENHANCER_PROMOTER_LINKS",
+            "status": "HOLD_DOWNLOAD_FAILURE", "error": str(exc),
+        })
+
     # Parse NCBI GFF3 gene features (1-based closed) and explicitly convert to BED-like
     # 0-based half-open only for reference slicing; source coordinates remain recorded.
     gene_rows = []
@@ -263,48 +376,77 @@ def main():
             "gff_sha256": gff_sha, **metrics,
         })
 
-    # Gene-body overlaps are positional only. They do not identify enhancers or causal targets.
-    genes_by_seq = {}
-    for g in gene_rows:
-        if g["status"].startswith("PASS"):
-            genes_by_seq.setdefault(g["sequence_accession"], []).append(g)
-    gene_indexes = {}
-    for accession, items in genes_by_seq.items():
-        items.sort(key=lambda x: x["start_0based"])
-        starts = [x["start_0based"] for x in items]
-        prefix_max_end = []
-        current = 0
-        for item in items:
-            current = max(current, item["end_exclusive"])
-            prefix_max_end.append(current)
-        gene_indexes[accession] = (items, starts, prefix_max_end)
-    overlap_rows = []
+    # Build interval indexes for exact positional overlaps. These are not causal links.
+    def build_interval_indexes(records):
+        by_seq = {}
+        for record in records:
+            if record["status"] == "PASS_EXACT_REFERENCE_SLICE":
+                by_seq.setdefault(record["sequence_accession"], []).append(record)
+        indexes = {}
+        for accession, items in by_seq.items():
+            items.sort(key=lambda x: x["start_0based"])
+            starts = [x["start_0based"] for x in items]
+            prefix_max_end = []
+            current = 0
+            for item in items:
+                current = max(current, item["end_exclusive"])
+                prefix_max_end.append(current)
+            indexes[accession] = (items, starts, prefix_max_end)
+        return indexes
+
+    def find_overlaps(query, indexes):
+        indexed = indexes.get(query["sequence_accession"])
+        if not indexed:
+            return []
+        items, starts, prefix_max_end = indexed
+        stop = bisect_left(starts, query["end_exclusive"])
+        found = []
+        j = stop - 1
+        while j >= 0 and prefix_max_end[j] > query["start_0based"]:
+            item = items[j]
+            ov_start = max(query["start_0based"], item["start_0based"])
+            ov_end = min(query["end_exclusive"], item["end_exclusive"])
+            if ov_start < ov_end:
+                found.append((item, ov_start, ov_end))
+            j -= 1
+        return found
+
+    gene_indexes = build_interval_indexes(gene_rows)
+    gene_overlap_rows = []
     for p in peak_rows:
         if p["status"] != "PASS_EXACT_REFERENCE_SLICE":
             continue
-        indexed = gene_indexes.get(p["sequence_accession"])
-        if not indexed:
+        for g, ov_start, ov_end in find_overlaps(p, gene_indexes):
+            gene_overlap_rows.append({
+                "source_id": p["source_id"], "context": p["context"],
+                "peak_sequence_accession": p["sequence_accession"],
+                "peak_start_0based": p["start_0based"], "peak_end_exclusive": p["end_exclusive"],
+                "gene_id": g["gene_id"], "gene_name": g["gene_name"],
+                "gene_start_0based": g["start_0based"], "gene_end_exclusive": g["end_exclusive"],
+                "overlap_start_0based": ov_start, "overlap_end_exclusive": ov_end,
+                "overlap_bp": ov_end - ov_start,
+                "link_type": "GENE_BODY_OVERLAP_POSITIONAL_ONLY",
+                "causal_or_enhancer_claim": "NOT_ESTABLISHED",
+            })
+
+    enhancer_indexes = build_interval_indexes(enhancer_rows)
+    peak_enhancer_rows = []
+    for p in peak_rows:
+        if p["status"] != "PASS_EXACT_REFERENCE_SLICE":
             continue
-        items, starts, prefix_max_end = indexed
-        stop = bisect_left(starts, p["end_exclusive"])
-        j = stop - 1
-        while j >= 0 and prefix_max_end[j] > p["start_0based"]:
-            g = items[j]
-            ov_start = max(p["start_0based"], g["start_0based"])
-            ov_end = min(p["end_exclusive"], g["end_exclusive"])
-            if ov_start < ov_end:
-                overlap_rows.append({
-                    "source_id": p["source_id"], "context": p["context"],
-                    "peak_sequence_accession": p["sequence_accession"],
-                    "peak_start_0based": p["start_0based"], "peak_end_exclusive": p["end_exclusive"],
-                    "gene_id": g["gene_id"], "gene_name": g["gene_name"],
-                    "gene_start_0based": g["start_0based"], "gene_end_exclusive": g["end_exclusive"],
-                    "overlap_start_0based": ov_start, "overlap_end_exclusive": ov_end,
-                    "overlap_bp": ov_end - ov_start,
-                    "link_type": "GENE_BODY_OVERLAP_POSITIONAL_ONLY",
-                    "causal_or_enhancer_claim": "NOT_ESTABLISHED",
-                })
-            j -= 1
+        for e, ov_start, ov_end in find_overlaps(p, enhancer_indexes):
+            peak_enhancer_rows.append({
+                "peak_source_id": p["source_id"], "context": p["context"],
+                "peak_sequence_accession": p["sequence_accession"],
+                "peak_start_0based": p["start_0based"], "peak_end_exclusive": p["end_exclusive"],
+                "enhancer_source_id": e["source_id"], "enhancer_id": e.get("range_name", "") or e.get("feature_name", ""),
+                "enhancer_start_0based": e["start_0based"], "enhancer_end_exclusive": e["end_exclusive"],
+                "overlap_start_0based": ov_start, "overlap_end_exclusive": ov_end,
+                "overlap_bp": ov_end - ov_start,
+                "link_type": "PEAK_TO_FANTOM5_ENHANCER_POSITIONAL_OVERLAP",
+                "evidence_class": "CALCULATED_POSITIONAL",
+                "causal_status": "NOT_ESTABLISHED",
+            })
 
     write_tsv(OUT / "SEQUENCE_ACCESSION_INVENTORY_RUN034.tsv", sequence_rows,
               ["refseq_accession","genbank_accession","ucsc_style_name","sequence_name",
