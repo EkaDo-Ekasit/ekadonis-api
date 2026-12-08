@@ -14473,7 +14473,10 @@
         "06-cell-time-aging-atlas"
       ],
       "evidence_policy": "VERIFIED_SOURCE_FIELDS; SYNTHETIC_FIXTURES_SEPARATE; ROOM_LINKS_CONTEXT_ONLY; BIOLOGICAL_CAUSALITY_HOLD",
-      "physical_synthesis": false
+      "physical_synthesis": false,
+      "engine_bridge_path": "research/mitochondria-vesicle-cell-time/N001_RN_REFERENCE_BRIDGE.json",
+      "engine_integration": "REFERENCE_ONLY_NOT_PROCESS_GAS",
+      "engine_bridge_test": "research/mitochondria-vesicle-cell-time/tests/test_n001_noble_gas_radon_reference.py"
     }
   ]
 }
