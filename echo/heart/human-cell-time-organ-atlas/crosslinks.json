@@ -1,0 +1,139 @@
+{
+  "atlas_id": "N001-HUMAN-CELL-TIME-ORGAN-ATLAS",
+  "mode": "SIMULATION_ONLY",
+  "link_semantics": "RESEARCH_ASSOCIATION_OR_KNOWN_PHYSIOLOGICAL_RELATIONSHIP; NOT AUTOMATIC_CAUSATION",
+  "links": [
+    {
+      "from": "MT-RNR2",
+      "to": "HUMANIN",
+      "type": "ENCODES_WITHIN_MITOCHONDRIAL_RRNA_LOCUS",
+      "evidence_ref": "EVIDENCE-001",
+      "scope": "literature-described MDP ORF"
+    },
+    {
+      "from": "MT-RNR2",
+      "to": "SHLP1-SHLP6",
+      "type": "ENCODES_WITHIN_MITOCHONDRIAL_RRNA_LOCUS",
+      "evidence_ref": "EVIDENCE-001",
+      "scope": "literature-described MDP ORFs"
+    },
+    {
+      "from": "MT-RNR1",
+      "to": "MOTS-c",
+      "type": "ENCODES_WITHIN_MITOCHONDRIAL_RRNA_LOCUS",
+      "evidence_ref": "EVIDENCE-001",
+      "scope": "literature-described MDP ORF"
+    },
+    {
+      "from": "GLUCOSE",
+      "to": "MITOCHONDRIA",
+      "type": "SUBSTRATE_AND_ENERGY_METABOLISM_CONTEXT",
+      "evidence_ref": "GENERAL_PHYSIOLOGY",
+      "state": "FOUNDATIONAL_CONTEXT"
+    },
+    {
+      "from": "O2",
+      "to": "MITOCHONDRIA",
+      "type": "OXIDATIVE_PHOSPHORYLATION_REQUIREMENT",
+      "evidence_ref": "GENERAL_PHYSIOLOGY",
+      "state": "FOUNDATIONAL_CONTEXT"
+    },
+    {
+      "from": "NAD_PLUS",
+      "to": "NADH",
+      "type": "REDOX_COFACTOR_PAIR",
+      "evidence_ref": "GENERAL_PHYSIOLOGY",
+      "state": "FOUNDATIONAL_CONTEXT"
+    },
+    {
+      "from": "ATP",
+      "to": "NA_K_ATPASE",
+      "type": "ATP_DEPENDENT_ION_TRANSPORT",
+      "evidence_ref": "GENERAL_PHYSIOLOGY",
+      "state": "FOUNDATIONAL_CONTEXT"
+    },
+    {
+      "from": "ER",
+      "to": "MAM",
+      "type": "ORGanelle_CONTACT_SITE",
+      "evidence_ref": "PENDING",
+      "state": "PENDING_SOURCE_EXPANSION"
+    },
+    {
+      "from": "ER",
+      "to": "GOLGI_COMPLEX",
+      "type": "SECRETORY_PATHWAY_CONTINUITY",
+      "evidence_ref": "GENERAL_CELL_BIOLOGY",
+      "state": "FOUNDATIONAL_CONTEXT"
+    },
+    {
+      "from": "ENDOSOME",
+      "to": "LYSOSOME",
+      "type": "ENDOLYSOSOMAL_TRAFFICKING",
+      "evidence_ref": "GENERAL_CELL_BIOLOGY",
+      "state": "FOUNDATIONAL_CONTEXT"
+    },
+    {
+      "from": "EXTRACELLULAR_VESICLE",
+      "to": "EXOSOME",
+      "type": "SUBTYPE_RELATIONSHIP",
+      "evidence_ref": "PENDING",
+      "state": "TERMINOLOGY_REQUIRES_MISE"
+    },
+    {
+      "from": "FGF23",
+      "to": "KLOTHO",
+      "type": "CO_RECEPTOR_DEPENDENT_ENDOCRINE_SIGNALING",
+      "evidence_ref": "EVIDENCE-002",
+      "state": "SOURCE_SUPPORTED"
+    },
+    {
+      "from": "FGF23",
+      "to": "KIDNEY",
+      "type": "PHOSPHATE_HANDLING_AND_VITAMIN_D_REGULATION",
+      "evidence_ref": "EVIDENCE-002",
+      "state": "SOURCE_SUPPORTED"
+    },
+    {
+      "from": "VITAMIN_D",
+      "to": "GUT",
+      "type": "CALCIUM_AND_PHOSPHATE_ABSORPTION_REGULATION",
+      "evidence_ref": "EVIDENCE-002",
+      "state": "SOURCE_SUPPORTED"
+    },
+    {
+      "from": "KIDNEY",
+      "to": "PHOSPHATE",
+      "type": "RENAL_REABSORPTION_AND_EXCRETION",
+      "evidence_ref": "EVIDENCE-002",
+      "state": "SOURCE_SUPPORTED"
+    },
+    {
+      "from": "CIRCADIAN_TIME",
+      "to": "METABOLIC_TIME",
+      "type": "TEMPORAL_INTERACTION",
+      "evidence_ref": "PENDING",
+      "state": "PENDING_SOURCE_EXPANSION"
+    },
+    {
+      "from": "IMMUNE_TIME",
+      "to": "REPAIR_TIME",
+      "type": "TEMPORAL_INTERACTION",
+      "evidence_ref": "PENDING",
+      "state": "PENDING_SOURCE_EXPANSION"
+    },
+    {
+      "from": "AGING_TIME",
+      "to": "MITOCHONDRIAL_FUNCTION",
+      "type": "RESEARCH_ASSOCIATION",
+      "evidence_ref": "PENDING",
+      "state": "PENDING_SOURCE_EXPANSION"
+    }
+  ],
+  "constraints": [
+    "No cross-species merge without explicit species labels.",
+    "No genome-coordinate claim without reference assembly, accession/version, strand and feature definition.",
+    "No causal edge inferred from co-expression or correlation.",
+    "No clinical inference from preclinical studies."
+  ]
+}
