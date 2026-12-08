@@ -61,3 +61,11 @@ relationships. Missing source data remain UNKNOWN_HOLD.
 - GSE126400 ISL1 ChIP coordinates remain HOLD because the coordinate convention is unresolved.
 - ATAC and ChIP peaks are not automatically enhancer annotations. Enhancer feature links remain HOLD until an assembly-matched enhancer source is validated.
 - Chromosome-room IDs are not inferred from chromosome labels; the feature-level room matrix remains unpopulated until source evidence and actual room IDs are available.
+
+
+## Exact chromosome-sequence crosslink summary — RUN034 base artifact
+- Summary matrix: CHROMOSOME_FEATURE_CROSSLINK_SUMMARY_RUN034.tsv
+- It aggregates the 41,063 sequence-validated BED peak intervals by NCBI RefSeq sequence accession and mm9 chromosome label, with per-assay gene-body overlap counts.
+- The matrix covers the 21 nuclear assembled chromosomes represented in the audited BED sets. The broader 305-sequence inventory separately retains mitochondrial, alternate, unlocalized and unplaced sequences.
+- These are accession-based chromosome/contig links, not fabricated chromosome-room IDs. Detailed interval rows and per-feature sequence SHA-256 values remain in the RUN034 Actions artifact.
+- The base audit passed 41,063 peak slices and 26,812 gene feature slices; enhancer layer is being extended with FANTOM5 mm9 GRanges and FOCS candidate E-P links.
