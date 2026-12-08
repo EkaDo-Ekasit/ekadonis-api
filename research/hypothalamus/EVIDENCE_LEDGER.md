@@ -42,3 +42,8 @@
 - Tadross JA et al. A comprehensive spatio-cellular map of the human hypothalamus. Nature 639, 708–716 (2025): https://www.nature.com/articles/s41586-024-08504-8
 - PubMed PMID 39910307: https://pubmed.ncbi.nlm.nih.gov/39910307/
 - GEO GSE278848, Visium Spatial Transcriptomics of the Human Hypothalamus: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE278848
+
+
+## Linked module — Pituitary–Pineal–Melatonin
+
+See [pituitary-pineal-melatonin/EVIDENCE_LEDGER.md](pituitary-pineal-melatonin/EVIDENCE_LEDGER.md) for claim-level evidence. Endotext confirms the SCN → PVN → sympathetic superior cervical ganglion → pineal relay; pinealocyte synthesis from tryptophan through serotonin, NAS and melatonin; and reported MT1/MT2 receptor expression in pituitary-related tissues. Pituitary receptor expression is not evidence that the pituitary is the principal source of circulating melatonin. Source: Arendt & Aulinas, Endotext, updated 2022-10-30: https://www.ncbi.nlm.nih.gov/books/NBK550972/
