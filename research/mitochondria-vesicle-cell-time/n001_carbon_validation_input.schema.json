@@ -1,0 +1,343 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "N001 Integrated Carbon Validation Input",
+  "type": "object",
+  "required": [
+    "o2_flux",
+    "co2_flux",
+    "oxygen_isotopes",
+    "calibrations",
+    "mass_balance",
+    "hydrogen",
+    "argon",
+    "carbon"
+  ],
+  "properties": {
+    "o2_flux": {
+      "type": "array"
+    },
+    "co2_flux": {
+      "type": "array"
+    },
+    "oxygen_isotopes": {
+      "type": "array"
+    },
+    "calibrations": {
+      "type": "object"
+    },
+    "mass_balance": {
+      "type": "array"
+    },
+    "hydrogen": {
+      "type": "object"
+    },
+    "argon": {
+      "type": "object"
+    },
+    "carbon": {
+      "type": "object",
+      "required": [
+        "flux_timeseries",
+        "inventory_timeseries",
+        "isotope_tracing",
+        "mass_balance"
+      ],
+      "properties": {
+        "policy": {
+          "type": "object",
+          "properties": {
+            "max_gap_seconds": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            }
+          }
+        },
+        "flux_timeseries": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "timestamp",
+              "sample_id",
+              "flux_type",
+              "value",
+              "unit",
+              "method",
+              "calibration_id",
+              "carbon_basis",
+              "gross_or_net"
+            ],
+            "properties": {
+              "timestamp": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "sample_id": {
+                "type": "string"
+              },
+              "flux_type": {
+                "enum": [
+                  "gross_fixation",
+                  "net_exchange",
+                  "respiration",
+                  "dissolved_inorganic_carbon_change",
+                  "organic_carbon_accumulation",
+                  "carbon_export"
+                ]
+              },
+              "value": {
+                "type": "number"
+              },
+              "unit": {
+                "type": "string"
+              },
+              "method": {
+                "type": "string"
+              },
+              "calibration_id": {
+                "type": "string"
+              },
+              "carbon_basis": {
+                "enum": [
+                  "mol_C",
+                  "mol_CO2_equivalent",
+                  "g_C",
+                  "kg_C",
+                  "umol_C"
+                ]
+              },
+              "gross_or_net": {
+                "enum": [
+                  "gross",
+                  "net",
+                  "not_applicable"
+                ]
+              },
+              "calibration_status": {
+                "enum": [
+                  "valid",
+                  "not_required_with_justification"
+                ]
+              }
+            }
+          }
+        },
+        "inventory_timeseries": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "timestamp",
+              "system_id",
+              "carbon_inventory_mol_atoms",
+              "carbon_basis"
+            ],
+            "properties": {
+              "timestamp": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "system_id": {
+                "type": "string"
+              },
+              "carbon_inventory_mol_atoms": {
+                "type": "number",
+                "minimum": 0
+              },
+              "carbon_basis": {
+                "const": "mol_C_atoms"
+              }
+            }
+          }
+        },
+        "isotope_tracing": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "sample_id",
+              "timestamp",
+              "method",
+              "instrument_id",
+              "reference_material",
+              "tracer_species"
+            ],
+            "properties": {
+              "sample_id": {
+                "type": "string"
+              },
+              "timestamp": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "method": {
+                "type": "string"
+              },
+              "instrument_id": {
+                "type": "string"
+              },
+              "reference_material": {
+                "type": "string"
+              },
+              "tracer_species": {
+                "enum": [
+                  "13CO2",
+                  "13C_bicarbonate",
+                  "13C_substrate",
+                  "natural_abundance"
+                ]
+              },
+              "atom_fraction_13C": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "baseline_atom_fraction_13C": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "delta13C_permil": {
+                "type": "number"
+              },
+              "mass_bias_correction_applied": {
+                "type": "boolean"
+              },
+              "blank_correction_applied": {
+                "type": "boolean"
+              }
+            }
+          }
+        },
+        "material_characterization": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "sample_id",
+              "method",
+              "product_form"
+            ],
+            "properties": {
+              "sample_id": {
+                "type": "string"
+              },
+              "method": {
+                "type": "string"
+              },
+              "product_form": {
+                "enum": [
+                  "graphite",
+                  "carbon_black",
+                  "graphene",
+                  "diamond",
+                  "biochar",
+                  "carbonate_mineral",
+                  "organic_biomass",
+                  "other"
+                ]
+              },
+              "carbon_mass_fraction": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "basis": {
+                "enum": [
+                  "dry",
+                  "wet"
+                ]
+              }
+            }
+          }
+        },
+        "mass_balance": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "system_boundary_defined",
+              "all_carbon_streams_accounted",
+              "carbon_in_mol_atoms",
+              "carbon_out_mol_atoms",
+              "carbon_accumulation_mol_atoms",
+              "tolerance_mol_atoms"
+            ],
+            "properties": {
+              "system_boundary_defined": {
+                "type": "boolean"
+              },
+              "all_carbon_streams_accounted": {
+                "type": "boolean"
+              },
+              "carbon_in_mol_atoms": {
+                "type": "number",
+                "minimum": 0
+              },
+              "carbon_out_mol_atoms": {
+                "type": "number",
+                "minimum": 0
+              },
+              "carbon_accumulation_mol_atoms": {
+                "type": "number"
+              },
+              "tolerance_mol_atoms": {
+                "type": "number",
+                "minimum": 0
+              }
+            }
+          }
+        },
+        "removal_accounting": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "project_id",
+              "system_boundary_defined",
+              "baseline_method",
+              "gross_co2_removed_t",
+              "lifecycle_emissions_co2e_t",
+              "leakage_co2e_t",
+              "storage_pathway",
+              "monitoring_plan"
+            ],
+            "properties": {
+              "project_id": {
+                "type": "string"
+              },
+              "system_boundary_defined": {
+                "type": "boolean"
+              },
+              "baseline_method": {
+                "type": "string"
+              },
+              "gross_co2_removed_t": {
+                "type": "number",
+                "minimum": 0
+              },
+              "lifecycle_emissions_co2e_t": {
+                "type": "number",
+                "minimum": 0
+              },
+              "leakage_co2e_t": {
+                "type": "number",
+                "minimum": 0
+              },
+              "storage_pathway": {
+                "type": "string"
+              },
+              "monitoring_plan": {
+                "type": "string"
+              },
+              "permanence_monitoring_confirmed": {
+                "type": "boolean"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": true
+}
