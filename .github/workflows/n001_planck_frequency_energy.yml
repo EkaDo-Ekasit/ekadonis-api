@@ -1,4 +1,5 @@
 name: N001 Planck Frequency Energy Validation
+# Re-run the reciprocal-period regression suite on scoped branch updates.
 
 on:
   pull_request:
