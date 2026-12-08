@@ -176,8 +176,8 @@
     "rule": "ADD_MORE_NEVER_ERASE",
     "field_level_source_ids_required": true,
     "synthetic_data_separate": true,
-    "no_physical_synthesis_or_isotope_separation": false,
-    "no_radioactive_material_handling_or_generation": false,
+    "no_physical_synthesis_or_isotope_separation": true,
+    "no_radioactive_material_handling_or_generation": true,
     "no_individual_health_assessment_or_local_measurement_claim": false,
     "exposure_reference_levels_are_not_personal_diagnostic_thresholds": true
   }
