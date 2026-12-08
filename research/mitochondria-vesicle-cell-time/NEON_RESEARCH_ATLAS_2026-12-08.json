@@ -1,0 +1,19 @@
+{
+  "module":"N001_NEON_RESEARCH_ATLAS",
+  "cycle_id":"N001-NEON-2026-12-08",
+  "mode":"SIMULATION_ONLY",
+  "version":"NO_VERSION",
+  "element":{"symbol":"Ne","atomic_number":10,"classification":"noble_gas","ordinary_form":"monatomic gas","chemical_biological_synthesis":"not an ordinary chemical or biological synthesis product"},
+  "industrial":{"primary_source":"atmospheric air","process_class":"cryogenic air separation and dedicated purification","semantic_rule":"RECOVERY_AND_SEPARATION_NOT_ELEMENTAL_SYNTHESIS"},
+  "stable_isotopes":[{"isotope":"20Ne","reference_mole_fraction":0.9048},{"isotope":"21Ne","reference_mole_fraction":0.0027},{"isotope":"22Ne","reference_mole_fraction":0.0925}],
+  "isotope_origins":{"primordial_solar":"reference context","nucleogenic":"nuclear reactions in minerals associated with U/Th decay products","cosmogenic":"cosmic-ray spallation on heavier target elements"},
+  "measurements":["bulk Ne mole fraction","wet/dry gas composition","pressure-volume-temperature inventory","trace impurity profile","20Ne/21Ne ratio","20Ne/22Ne ratio","mass-bias blank and interference corrections","traceable calibration","Ne material balance"],
+  "firewalls":["bulk concentration is not isotope ratio","net inventory change is not gross source/sink flux","industrial recovery is not nuclear synthesis","nuclear isotope production is not covered by this engine","PASS is configured data QC only"],
+  "engine":"research/mitochondria-vesicle-cell-time/n001_neon_data_validation.py",
+  "schema":"research/mitochondria-vesicle-cell-time/n001_neon_validation_input.schema.json",
+  "tests":"research/mitochondria-vesicle-cell-time/tests/test_n001_neon_data_validation.py",
+  "workflow":".github/workflows/n001-neon-validation.yml",
+  "readme":"research/mitochondria-vesicle-cell-time/README_NEON_RESEARCH_AND_VALIDATION.md",
+  "sources":["SRC_NEON_PUBCHEM_IUPAC","SRC_NEON_USGS_ISOTOPES","SRC_NEON_LINDE_ASU","SRC_NEON_TNSC_PURIFICATION_2025","SRC_NEON_GC_TRACE_IMPURITIES","SRC_NEON_NIST_CALIBRATION"],
+  "status":"CODE_AUTHORED; CI_PENDING; NO_LOCAL_NEON_DATA"
+}
