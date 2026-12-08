@@ -171,5 +171,15 @@
       "url": "https://lpi.oregonstate.edu/mic/minerals/manganese"
     }
   ],
-  "validation": "Source-attributed general reference only. Biomarker interpretation and exposure assessment require matrix-, method-, and context-specific professional judgment."
+  "validation": "Source-attributed general reference only. Biomarker interpretation and exposure assessment require matrix-, method-, and context-specific professional judgment.",
+  "cross_links": [
+    {
+      "record": "N001-ION-MATRIX-001",
+      "path": "research/ion-matrix/ION_TRACE_MATRIX.json",
+      "pull_request": 34,
+      "url": "https://github.com/EkaDo-Ekasit/ekadonis-api/pull/34",
+      "relationship": "bidirectional_reference_index",
+      "status": "CROSS_LINK_PENDING_MERGE"
+    }
+  ]
 }
