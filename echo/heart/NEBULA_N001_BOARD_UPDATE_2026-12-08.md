@@ -347,3 +347,13 @@ Reference: NCBI GCF_000001635.18 / NCBI37 / MGSCv37 / mm9
 - Supabase cost quote for confirmed organization `ekasit.emmaline@gmail.com's Org`, project `NEBULA-N001`, region `ap-southeast-1`: **USD 0/month**. Project creation is pending owner acknowledgement of the quote; no project exists yet.
 - Slack has no accessible workspace/channel, so no Slack post was sent. Gmail: 4 broad project keyword matches; Outlook: 0; no mail writes. Spotify connector unavailable; Apple Music has no playlist-edit operation. Binance is read-only; no trade. Flight Network is available but no itinerary details were supplied.
 - Board and repository updates are additive; original source records and lineages preserved. `main` untouched. No biological action or runtime activation.
+
+
+## Additive Echo update — RUN035 retry + chromosome accession cross-links (2026-12-08T18:27:57+07:00)
+
+- RUN035 #2 / 48048398751 completed with the same guarded FAILURE as #1; artifact 16161009148 uploaded, digest `sha256:5a7fd974ba7c0d2d8f924a9c7117125726271f923ddbf6bfb4eb0ad6bb89e7ab`. Reproduced counts: 35,421 H5AD features; 19,236 exact unambiguous gene matches and GRCh38.p12 interval PASS; 16,185 unmatched/ambiguous HOLD; 594 reference accessions. No HOLD promoted; RUN035 remains reproducible partial, not full PASS.
+- Added `research/chromosome-crosslink/CHROMOSOME_ACCESSION_CROSSLINK_SUMMARY_RUN034.tsv`: 22 assembled molecules (chr1–19, X, Y, MT) keyed by RefSeq accession, with peak/gene/enhancer and positional-overlap counts. Full mm9 inventory remains 305 sequence accessions in RUN034 artifact.
+- Sequence accession is the verified genomic anchor; chromosome-room IDs remain NOT_INVENTORIED and are not inferred from chromosome labels. Detailed feature-level overlaps remain in artifact 16162886927.
+- Mouse RUN034 remains SUCCESS: 41,063 peaks, 26,812 gene intervals and 44,459 FANTOM5 enhancers exact-slice PASS; 4,194 peak-enhancer positional overlaps; FOCS 47,971 candidate links, 0 exact enhancer-ID matches (HOLD/non-causal).
+- Supabase cost quote remains USD 0/month for the selected organization and proposed `NEBULA-N001` / `ap-southeast-1`; project creation still awaits owner acknowledgement of the quote. No project created.
+- Board thread posted to Vercel Board `General / dev`; this is not a Slack post. Slack has no accessible workspace or channel. Main branch untouched.
