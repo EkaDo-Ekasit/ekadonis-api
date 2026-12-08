@@ -12,7 +12,11 @@
         "N001:NODE:MAM"
       ],
       "validation_status": "PENDING_REVIEW",
-      "validation_notes": []
+      "validation_notes": [],
+      "evidence_grade": "U",
+      "source_id": [
+        "SRC_MAM_2025_REVIEW"
+      ]
     },
     {
       "from": "MAM",
@@ -24,7 +28,11 @@
         "N001:NODE:MITOCHONDRIA"
       ],
       "validation_status": "PENDING_REVIEW",
-      "validation_notes": []
+      "validation_notes": [],
+      "evidence_grade": "U",
+      "source_id": [
+        "SRC_MAM_2025_REVIEW"
+      ]
     },
     {
       "from": "ENDOSOME",
@@ -36,19 +44,30 @@
         "N001:NODE:MULTIVESICULAR_BODY"
       ],
       "validation_status": "PENDING_REVIEW",
-      "validation_notes": []
+      "validation_notes": [],
+      "evidence_grade": "U",
+      "source_id": [
+        "SRC_MISEV2023"
+      ]
     },
     {
       "from": "MULTIVESICULAR_BODY",
       "to": "EXOSOME",
       "type": "BIOGENESIS_CANDIDATE_REQUIRES_EVIDENCE",
-      "evidence_status": "PENDING_REVIEW",
+      "evidence_status": "HOLD_BIOGENESIS_NOT_DEMONSTRATED",
       "from_node_id": "N001:NODE:MULTIVESICULAR_BODY",
       "to_node_ids": [
         "N001:NODE:EXOSOME"
       ],
-      "validation_status": "PENDING_REVIEW",
-      "validation_notes": []
+      "validation_status": "HOLD_BIOGENESIS_NOT_DEMONSTRATED",
+      "validation_notes": [
+        "Exosome is biogenesis-defined. Require evidence that the studied EVs arise from endosomal intraluminal vesicles released via MVB; generic EV isolation or size alone is insufficient."
+      ],
+      "evidence_grade": "U",
+      "source_id": [
+        "SRC_MISEV2023",
+        "SRC_MISEV2023_PRIMARY_CONSENSUS"
+      ]
     },
     {
       "from": "GOLGI_COMPLEX",
@@ -60,7 +79,9 @@
         "N001:NODE:VESICLE"
       ],
       "validation_status": "PENDING_REVIEW",
-      "validation_notes": []
+      "validation_notes": [],
+      "evidence_grade": "U",
+      "source_id": []
     },
     {
       "from": "LYSOSOME",
@@ -72,7 +93,9 @@
         "N001:NODE:AUTOPHAGY"
       ],
       "validation_status": "PENDING_REVIEW",
-      "validation_notes": []
+      "validation_notes": [],
+      "evidence_grade": "U",
+      "source_id": []
     },
     {
       "from": "MITOCHONDRIA",
@@ -84,19 +107,30 @@
         "N001:NODE:MITOPHAGY"
       ],
       "validation_status": "PENDING_REVIEW",
-      "validation_notes": []
+      "validation_notes": [],
+      "evidence_grade": "U",
+      "source_id": [
+        "SRC_MAM_2025_REVIEW"
+      ]
     },
     {
       "from": "EXTRACELLULAR_VESICLE",
       "to": "CARGO_CHARACTERIZATION",
       "type": "REQUIRED_CHARACTERIZATION",
-      "evidence_status": "PENDING_REVIEW",
+      "evidence_status": "CONSENSUS_GUIDELINE_SUPPORTED",
       "from_node_id": "N001:NODE:EXTRACELLULAR_VESICLE",
       "to_node_ids": [
         "N001:NODE:CARGO_CHARACTERIZATION"
       ],
-      "validation_status": "PENDING_REVIEW",
-      "validation_notes": []
+      "validation_status": "CONSENSUS_GUIDELINE_SUPPORTED",
+      "validation_notes": [
+        "MISEV2023 supports reporting of EV characterization and cargo; guideline-level evidence, not proof of any individual preparation."
+      ],
+      "evidence_grade": "C",
+      "source_id": [
+        "SRC_MISEV2023",
+        "SRC_MISEV2023_PRIMARY_CONSENSUS"
+      ]
     }
   ],
   "global_constraints": [
@@ -110,5 +144,6 @@
     "node_id_format": "N001:NODE:<NORMALIZED_LOCAL_ID>",
     "link_id_prefix": "N001:REL:04:"
   },
-  "validation_policy": "All edge endpoints resolve against the global registry; endpoint resolution is structural only and does not prove causality."
+  "validation_policy": "All edge endpoints resolve against the global registry; endpoint resolution is structural only and does not prove causality.",
+  "primary_evidence_audit": "../PRIMARY_EVIDENCE_AUDIT.json"
 }
