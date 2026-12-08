@@ -262,3 +262,12 @@ Reference: NCBI GCF_000001635.18 / NCBI37 / MGSCv37 / mm9
 - Enhanced workflow run #7 / ID 48046607782 was PENDING at this board snapshot.
 - Its planned outputs include enhancer-to-reference nucleotide hashes, peak-to-enhancer positional overlaps, and FOCS candidate enhancer-promoter links.
 - FOCS associations remain INFERRED_CANDIDATE_LINK, not causal proof.
+
+
+## CHROMOSOME CROSS-LINK SUMMARY — RUN034
+- Added research/chromosome-crosslink/CHROMOSOME_FEATURE_CROSSLINK_SUMMARY_RUN034.tsv.
+- Uses NCBI RefSeq sequence accessions, not chromosome labels alone, for 21 nuclear chromosomes.
+- Per chromosome, records exact-reference-validated peak interval counts for GSE81815 Day-5 CPC ATAC and GSE79699 Day-7 EB ISL1/JMJD3 ChIP, plus gene-body overlap counts.
+- Overall positional gene-body overlap rows: 26,646.
+- The broader assembly sequence inventory retains 305 accessions, including mitochondrion, unlocalized, unplaced and alternate scaffolds.
+- This is an accession-based genomic crosslink, not a claim that room IDs exist. No chromosome-room IDs were invented; detailed coordinates and per-feature sequence hashes remain in the workflow artifact.
