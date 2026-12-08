@@ -285,7 +285,7 @@
       "type": "PROVIDER_INTAKE_AND_DISCUSSION_BOARD_CROSS_LINK",
       "from_node_id": "N001:NODE:PLUGIN_INTEGRATION_REGISTRY_20261208",
       "to_node_ids": [
-        "N001:NODE:ORGANELLE_VESICLE_NETWORK"
+        "N001:NODE:MITOCHONDRIA"
       ],
       "resource_paths": [
         "reference/PLUGIN_INTEGRATION_REGISTRY.json",
