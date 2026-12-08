@@ -124,3 +124,8 @@ All six rooms share a pointer to the Nonthaburi/Bangkok/Nakhon Pathom door-test 
 All six rooms share a documentation pointer for road vehicles, freight containers and prefabricated/container-house modules. It does not create biological cross-links, alter room permissions or authorize dispatch, lifting, construction or utility work. Actual dimensions, mass, axle loads, route clearance, lift points, ground capacity and permits remain HOLD until independently evidenced.
 
 - [Transport asset intake register](../../../research/transport/N001_TRANSPORT_ASSET_REGISTER.json) — empty logistics evidence template; no biological cross-link or permission change.
+
+
+## N001 Roof Leak Repair — service reference
+- [Workflow and research](../../../research/roof-repair/N001_ROOF_LEAK_REPAIR.md)
+- External building-maintenance documentation only; no biological data or room permissions are changed.
