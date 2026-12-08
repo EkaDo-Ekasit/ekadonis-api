@@ -1,0 +1,114 @@
+{
+  "record_id": "N001-ARGON-RESEARCH-ATLAS-2026-12-08",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "status": "RESEARCH_ATLAS_APPENDED; NO_LOCAL_AR_DATA",
+  "scope": "Argon element, industrial recovery, atmospheric and radiogenic isotopes, measurement QC, mass balance and cautious biological context.",
+  "definitions": {
+    "element": "Ar; noble gas, atomic number 18",
+    "molecular_form": "Monatomic gas under ordinary conditions; not H2/O2 diatomic chemistry",
+    "industrial_recovery": "Recovered from air-separation streams, commonly by cryogenic separation and rectification",
+    "isotope": "Naturally occurring terrestrial isotopes include 40Ar, 36Ar and 38Ar; ratios depend on sample and source history"
+  },
+  "scientific_boundaries": [
+    "Argon is an element and is not synthesized by ordinary human metabolism or ordinary chemical reaction from O2, CO2 or H2.",
+    "Industrial argon production means separation and purification from feed streams, not elemental synthesis.",
+    "Bulk Ar mole fraction, total inventory, source/sink flux and isotope ratios are distinct observables.",
+    "40K decay produces radiogenic 40Ar; K-Ar and 40Ar/39Ar geochronology require standards, corrections and closed-system assumptions.",
+    "Biological and medical studies of argon remain a separate evidence domain; experimental neuroprotection is not established clinical treatment."
+  ],
+  "research_domains": {
+    "atmosphere_and_industry": [
+      "Atmospheric abundance and feed gas characterization",
+      "Air separation and cryogenic rectification as industrial recovery context",
+      "Purity grades and contaminant panels must be tied to a named specification"
+    ],
+    "analytical": [
+      "GC with suitable detector configuration for bulk gas composition",
+      "Mass spectrometry for isotope ratios with standards, blanks, mass-bias and interference correction",
+      "Record instrument, calibration, sample matrix, pressure/temperature basis, LOD/LOQ and uncertainty"
+    ],
+    "isotope_geochemistry": [
+      "40K to 40Ar radiogenic decay",
+      "K-Ar and 40Ar/39Ar age calculations are distinct from bulk gas concentration",
+      "Assess atmospheric Ar, excess Ar, radiogenic Ar, Ar loss, alteration, irradiation and interference corrections"
+    ],
+    "biology": [
+      "No endogenous human argon biosynthesis pathway is asserted",
+      "Argon effects reported in preclinical and limited clinical literature remain investigational",
+      "No inhalation, therapeutic or dosing recommendation"
+    ]
+  },
+  "validation_engine": {
+    "path": "research/mitochondria-vesicle-cell-time/n001_argon_data_validation.py",
+    "schema": "research/mitochondria-vesicle-cell-time/n001_argon_validation_input.schema.json",
+    "tests": "research/mitochondria-vesicle-cell-time/tests/test_n001_argon_data_validation.py",
+    "readme": "research/mitochondria-vesicle-cell-time/README_ARGON_DATA_VALIDATION_ENGINE.md",
+    "workflow": ".github/workflows/n001-integrated-argon-validation.yml",
+    "composes": [
+      "n001_data_validation_engine.py",
+      "n001_hydrogen_data_validation.py"
+    ],
+    "domains": [
+      "timestamp QC",
+      "wet/dry gas composition",
+      "Ar headspace inventory",
+      "traceable Ar calibration",
+      "isotope ratio metadata and corrections",
+      "Ar mass balance",
+      "upstream O2/CO2/H2 QC"
+    ],
+    "limitations": [
+      "Net inventory change is not gross source/sink flux",
+      "Bulk concentration is not isotope ratio",
+      "Age inference requires full geochronology assumptions and corrections",
+      "PASS is data QC only"
+    ]
+  },
+  "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/16",
+  "sources": [
+    {
+      "id": "SRC_ARGON_USGS_ISOTOPES",
+      "title": "USGS Resources on Isotopes: Argon",
+      "url": "https://wwwrcamnl.wr.usgs.gov/isoig/period/ar_iig.html",
+      "year": "reference",
+      "scope": "Terrestrial isotope abundance and 40K to 40Ar decay"
+    },
+    {
+      "id": "SRC_ARGON_USGS_40AR39AR",
+      "title": "USGS Neutron Irradiations for Argon Isotopic Dating",
+      "url": "https://www.usgs.gov/usgs-triga-reactor/neutron-irradiations-argon-isotopic-dating",
+      "year": "reference",
+      "scope": "40Ar/39Ar method, irradiation, standards and mass spectrometry"
+    },
+    {
+      "id": "SRC_ARGON_INDUSTRIAL_AIR_SEPARATION",
+      "title": "METI Industrial Gases Manufacturing Process Roadmap",
+      "url": "https://www.meti.go.jp/policy/energy_environment/global_warming/transition/transition_finance_technology_roadmap_chemistry_eng.pdf",
+      "year": "2022",
+      "scope": "Cryogenic separation of oxygen, nitrogen and argon from air"
+    },
+    {
+      "id": "SRC_ARGON_GEOCHRONOLOGY_REVIEW_2025",
+      "title": "Argon-based geochronology: advances, limitations and perspectives",
+      "url": "https://academic.oup.com/nsr/article/12/9/nwaf277/8193693",
+      "year": 2025,
+      "scope": "Modern Ar isotope mass spectrometry, geochronology advances and limitations"
+    },
+    {
+      "id": "SRC_ARGON_USGS_REFERENCE_STANDARDS",
+      "title": "Development of Argon Isotope Reference Standards for the USGS",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4657784/",
+      "year": 2015,
+      "scope": "Reference standards, atmospheric correction and isotope measurement"
+    },
+    {
+      "id": "SRC_ARGON_CLINICAL_SYSTEMATIC_REVIEW_2024",
+      "title": "Treatment with inhaled Argon: systematic review and meta-analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38691938/",
+      "year": 2024,
+      "scope": "60 experimental studies and only one clinical study; evidence remains investigational"
+    }
+  ]
+}
