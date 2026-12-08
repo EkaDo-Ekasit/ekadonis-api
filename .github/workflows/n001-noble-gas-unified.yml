@@ -1,0 +1,25 @@
+name: N001 Noble Gas Unified Engine
+on:
+  push:
+    branches: [n001-bridge-live]
+    paths:
+      - '.github/workflows/n001-noble-gas-unified.yml'
+      - 'research/mitochondria-vesicle-cell-time/n001_noble_gas_unified_engine.py'
+      - 'research/mitochondria-vesicle-cell-time/n001_neon_data_validation.py'
+      - 'research/mitochondria-vesicle-cell-time/n001_argon_data_validation.py'
+      - 'research/mitochondria-vesicle-cell-time/n001_hydrogen_data_validation.py'
+      - 'research/mitochondria-vesicle-cell-time/n001_data_validation_engine.py'
+      - 'research/mitochondria-vesicle-cell-time/tests/test_n001_noble_gas_unified_engine.py'
+  pull_request:
+    branches: [n001-bridge-live]
+  workflow_dispatch:
+jobs:
+  noble-gas-unit-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s research/mitochondria-vesicle-cell-time/tests -p 'test_n001_noble_gas_unified_engine.py' -v
+      - run: python -m unittest discover -s research/mitochondria-vesicle-cell-time/tests -p 'test_n001_*validation.py' -v
