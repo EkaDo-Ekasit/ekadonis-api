@@ -3,7 +3,7 @@
   "record_id": "N001-TIME-GATE-SYSTEM-001",
   "canonical_version": "NO_VERSION",
   "mode": "SIMULATION_ONLY",
-  "status": "CI_PASS_FOR_TIME_GATE_ENGINE_AND_TESTS",
+  "status": "CI_PENDING_FOR_EXPANDED_SYNTHETIC_TEST_MATRIX",
   "purpose": "Evaluate a scalar input against a configured numeric interval without claiming a physical clock or real-time scheduler.",
   "canonical_gate": {
     "gate_id": "N001-APPLICATION-TIME-WINDOW-001",
@@ -175,6 +175,11 @@
       "id": "NIST_TIMEKEEPING_CLOCKS_FAQ",
       "url": "https://www.nist.gov/pml/time-and-frequency-division/timekeeping-and-clocks-faqs",
       "supports": "SI second realization, clock frequency and timekeeping distinction."
+    },
+    {
+      "id": "PYTHON_DECIMAL_DOCUMENTATION",
+      "url": "https://docs.python.org/3/library/decimal.html",
+      "supports": "Exact decimal representation, finite checks, and decimal arithmetic behavior."
     }
   ],
   "governance": {
@@ -185,7 +190,8 @@
     "NO_VERSION": true,
     "default_branch_main_modified": false,
     "deployment_performed": false,
-    "automatic_room_fanout": false
+    "automatic_room_fanout": false,
+    "expanded_test_matrix_requires_exact_head_ci": true
   },
   "validation_receipt": {
     "workflow": "N001 Time Gate Validation",
@@ -225,6 +231,14 @@
         "Verify canonical gate probes": "success"
       },
       "scope": "Exact Decimal interval predicate and synthetic test vectors only; no physical-time validation."
+    },
+    {
+      "workflow": "N001 Time Gate Validation",
+      "status": "PENDING_AFTER_SYNTHETIC_MATRIX_EXPANSION",
+      "matrix_path": "research/time/N001_TIME_GATE_TEST_MATRIX.json",
+      "explicit_case_count": 42,
+      "deterministic_sweep_points": 121,
+      "note": "Do not mark the expanded suite CI_PASS until a successful workflow is observed on the exact final head."
     }
   ],
   "account_rollout_checkpoint": {
@@ -254,6 +268,47 @@
     },
     "no_mass_edit": true,
     "no_default_branch_write": true,
-    "no_deployment": true
+    "no_deployment": true,
+    "latest_test_expansion": {
+      "date": "2026-12-09",
+      "explicit_cases": 42,
+      "deterministic_sweep_points": 121,
+      "repository": "EkaDo-Ekasit/ekadonis-api",
+      "branch": "n001-planck-frequency-energy-20261209",
+      "all_account_repositories_updated": false,
+      "room_writes": "REFERENCE_ONLY",
+      "discussion_posts": "PENDING_POST_VALIDATION"
+    }
+  },
+  "synthetic_test_matrix": {
+    "record_id": "N001-TIME-GATE-TEST-MATRIX-001",
+    "path": "research/time/N001_TIME_GATE_TEST_MATRIX.json",
+    "mode": "SYNTHETIC_TEST_ONLY",
+    "explicit_case_count": 42,
+    "deterministic_sweep": {
+      "start": "11.590",
+      "step": "0.001",
+      "count": 121,
+      "end": "11.710"
+    },
+    "coverage": [
+      "closed boundaries",
+      "open boundaries",
+      "high-precision near-boundary values",
+      "decimal/scientific notation",
+      "whitespace and signs",
+      "negative values",
+      "NaN and infinities",
+      "null and boolean inputs",
+      "custom intervals",
+      "zero-width intervals",
+      "invalid configurations",
+      "repeatability",
+      "order independence"
+    ],
+    "test_file": "tests/test_time_gate.py",
+    "validation_state": "IMPLEMENTED_CI_PENDING",
+    "unit_status": "UNKNOWN",
+    "physical_measurement": false
   }
 }
