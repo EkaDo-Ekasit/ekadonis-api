@@ -78,3 +78,13 @@ Record substrate, texture, tactile profile, finish, location and tested performa
 - Tests: `tests/test_door_ring.py`
 
 Record ring function, construction, mounting, material, geometry, fastener evidence and product-specific tests separately. Screen pinch/entrapment, snagging, projection, egress and accessibility. A ring fitting is not a lock or access credential. Unknown evidence remains HOLD; no physical installation or certification is claimed.
+
+
+## N001 Door Roof — additive entrance-canopy reference
+
+- [Machine-readable specification](N001_DOOR_ROOF_SYSTEM.json)
+- [Research and screening note](N001_DOOR_ROOF.md)
+- Validator: `scripts/door_roof.py`
+- Tests: `tests/test_door_roof.py`
+
+Record canopy form, support, cover/frame material, dimensions, wind/load basis, anchors, drainage and overflow, headroom, egress, glazing retention and approval evidence. Unknowns remain HOLD. No structural approval, permit determination or installation is claimed.

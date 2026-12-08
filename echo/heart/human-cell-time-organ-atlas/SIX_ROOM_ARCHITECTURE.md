@@ -98,3 +98,11 @@ This is a shared material/tactile metadata reference only. It does not change ro
 - [Research and screening note](../../../research/access/N001_DOOR_RING.md)
 
 All six rooms share this hardware-reference pointer only. It does not change room permissions, biological evidence, runtime routing or physical door behavior. A ring fitting is not an authentication or authorization mechanism; unknown hardware evidence remains HOLD.
+
+
+## N001 Door Roof — six-room building-envelope reference
+
+- [Machine-readable specification](../../../research/access/N001_DOOR_ROOF_SYSTEM.json)
+- [Research and screening note](../../../research/access/N001_DOOR_ROOF.md)
+
+All six rooms share this entrance-canopy documentation pointer only. It does not change room permissions, biological evidence, runtime routing or physical building state. Structural, drainage, egress, glazing and local approval evidence remain HOLD until independently verified.

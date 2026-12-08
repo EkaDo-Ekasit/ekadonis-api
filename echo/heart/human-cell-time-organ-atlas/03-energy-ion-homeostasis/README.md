@@ -70,3 +70,11 @@ Record surface substrate, texture, finish, tactile profile and evidence separate
 - [Research and screening note](../../../../research/access/N001_DOOR_RING.md)
 
 This is a documentation-only reference. Ring fittings do not grant access to energy, redox, ion or assay records and do not change room permissions. Unknown hardware provenance remains HOLD.
+
+
+## N001 Door Roof — additive building-envelope reference
+
+- [Machine-readable specification](../../../../research/access/N001_DOOR_ROOF_SYSTEM.json)
+- [Research and screening note](../../../../research/access/N001_DOOR_ROOF.md)
+
+Documentation pointer only. This entrance-canopy record does not grant access to energy, redox, ion or assay records and does not change room permissions. No building work is authorized; unknown structural or site evidence remains HOLD.
