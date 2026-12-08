@@ -156,3 +156,13 @@ DISCOVER -> PERMISSION -> CAPTURE -> PRESERVE -> NORMALIZE -> VALIDATE -> ANALYZ
 - Biology crosswalk: intestinal SGLT1/GLUT2 -> portal/liver -> tissue GLUTs (GLUT1/3 brain, GLUT4 muscle/adipose, GLUT1/4 heart) -> glycolysis -> MPC/PDH -> TCA -> ETC Complex IV consumes O2 -> ATP synthase. Separate O2 path: ventilation -> alveolar diffusion -> Hb -> cardiac output -> microcirculation -> tissue diffusion.
 - Evidence controls: SpO2 != CaO2/DO2/VO2/ATP; glucose availability and oxygen delivery are coupled but not interchangeable. Mature RBCs lack mitochondria. Candidate gene symbols remain functional labels only; no genomic coordinate claim.
 - Other connectors were not invoked because this task required no mail, trading, playlist, flight, database provisioning or external posting. No side-effect actions taken in those apps. No Slack post, email, trade, playlist mutation, Supabase project, wet-lab action or runtime activation.
+
+
+## Plugin Symphony Echo — sLPM / cardiac / vascular / mitochondrial time-space (2026-12-08T18:47:16.058+07:00)
+- GitHub: added research report and documentary cross-link TSV on `n001-bridge-live`; appended species-locked registry, board and manifest. `main` untouched.
+- Research evidence: WNT2+ CPP lineage tracing, NKX2.5+ lateral plate vasculogenesis, human cardiac spatial atlases, and perinatal mitochondrial maturation. Documentary links only; no new nucleotide coordinates asserted.
+- Nucleotide status carried forward without promotion: mouse mm9 RUN034 exact-slice PASS (41,063 peaks / 26,812 genes / 44,459 enhancers); 4,194 positional peak-enhancer overlaps; FOCS 0 exact enhancer-ID matches among 47,971 candidates (HOLD). Human HESTA RUN035 19,236 gene-feature PASS / 16,185 HOLD; no human enhancer/peak inference. GSE126400 coordinate convention and 1,004 JMJD3 MACS-only rows remain HOLD.
+- Species firewall strict; no cross-species coordinate joins or liftover. Chromosome-room IDs NOT_INVENTORIED.
+- Supabase organization, project and region preserved; refreshed quote USD 0/month, project not created pending explicit price acknowledgement.
+- Slack: no accessible workspace. Gmail: 4 keyword threads found, search only; Outlook: 0. Data settings read error. Apple Music metadata only; no playlist editing. Spotify connector unavailable. Binance read-only; no trade. Flight Network search awaits destination/date.
+- No side effects on mail, playlists, trades, bookings, database creation, wet-lab or runtime. Human approval gates retained.
