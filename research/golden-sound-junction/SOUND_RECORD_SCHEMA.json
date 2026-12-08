@@ -1,0 +1,110 @@
+{
+  "title": "Golden Sound Junction Audio Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "source_id",
+    "source_class",
+    "capture_time_utc_or_unknown",
+    "duration_s",
+    "sample_rate_hz",
+    "channels",
+    "encoding_or_codec",
+    "provenance",
+    "rights_status",
+    "evidence_state",
+    "processing_history"
+  ],
+  "properties": {
+    "source_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_class": {
+      "enum": [
+        "RECORDED_AUDIO",
+        "MEASURED_SENSOR_DATA",
+        "PUBLISHED_REFERENCE",
+        "SYNTHETIC_AUDIO",
+        "ILLUSTRATIVE_FIXTURE"
+      ]
+    },
+    "capture_time_utc_or_unknown": {
+      "type": "string"
+    },
+    "duration_s": {
+      "type": "number",
+      "minimum": 0
+    },
+    "sample_rate_hz": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "channels": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "encoding_or_codec": {
+      "type": "string"
+    },
+    "bit_depth": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "provenance": {
+      "type": "string",
+      "minLength": 1
+    },
+    "rights_status": {
+      "enum": [
+        "CLEARED",
+        "USER_OWNED_CLAIMED",
+        "LICENSE_REVIEW_REQUIRED",
+        "UNKNOWN",
+        "HOLD"
+      ]
+    },
+    "evidence_state": {
+      "enum": [
+        "VERIFIED",
+        "DISPUTED",
+        "UNKNOWN",
+        "HOLD"
+      ]
+    },
+    "amplitude_unit": {
+      "enum": [
+        "DIGITAL_FULL_SCALE",
+        "VOLT",
+        "PA",
+        "DB_SPL_CALIBRATED"
+      ]
+    },
+    "calibration_reference": {
+      "type": "string"
+    },
+    "location_precision": {
+      "type": "string"
+    },
+    "processing_history": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "labels": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "RECORDED",
+          "MEASURED",
+          "DERIVED",
+          "SIMULATED",
+          "ILLUSTRATIVE",
+          "NOT_CALIBRATED",
+          "RIGHTS_UNVERIFIED"
+        ]
+      }
+    }
+  }
+}

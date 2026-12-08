@@ -1,0 +1,23 @@
+name: Hypothalamus network validation
+on:
+  pull_request:
+    paths:
+      - "research/hypothalamus/**"
+      - "scripts/hypothalamus_network.py"
+      - "tests/test_hypothalamus_network.py"
+      - ".github/workflows/hypothalamus-network-validate.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Validate graph and run tests
+        run: |
+          python -m unittest tests/test_hypothalamus_network.py
+          python scripts/hypothalamus_network.py --self-test
