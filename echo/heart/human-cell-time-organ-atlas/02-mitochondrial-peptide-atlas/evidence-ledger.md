@@ -1,0 +1,40 @@
+# Evidence ledger — Mitochondrial Peptide Atlas
+
+Review date: 2026-12-08
+Status: focused initial public-source scan, not a systematic review.
+
+## E1 — MDPs: Antidiabetic functions and evolutionary perspectives
+
+**Source:** Kal et al. (2024)
+
+Review places MOTS-c in MT-RNR1 and Humanin/SHLP1-6 in MT-RNR2; discusses mitochondrial-specific codon interpretation.
+
+https://pmc.ncbi.nlm.nih.gov/articles/PMC10838678/
+
+## E2 — Mitochondria-derived peptides in healthy ageing and therapy of age-related diseases
+
+**Source:** PubMed
+
+Review describes eight MDPs and the same broad locus mapping.
+
+https://pubmed.ncbi.nlm.nih.gov/37437978/
+
+## E3 — Small peptides: could they have a big role in metabolism and the response to exercise?
+
+**Source:** Physiological Society review
+
+Provides a table with rCRS NC_012920 coordinates and accession mappings; use as secondary reference pending primary-sequence audit.
+
+https://physoc.onlinelibrary.wiley.com/doi/full/10.1113/JP283214
+
+
+## Room-specific limitations
+
+Do not equate a short ORF within an rRNA annotation with a conventional nuclear protein-coding gene. Mitochondrial genetic code differs from nuclear code. Coordinates and sequence must be checked against NC_012920.1 and primary references. Preclinical findings are not clinical efficacy. Preserve any conflicting source annotation as a discrepancy, not as a silent correction.
+
+## Required next audit
+- Retrieve the full source and verify the exact claim and cited primary references.
+- Record species, tissue/cell type, assay, sample timing and limitations.
+- Prefer primary data for mechanistic or sequence-level claims.
+- Keep conflicting annotations as additive discrepancy records.
+- Do not infer clinical utility, diagnosis or causality from review-level associations.
