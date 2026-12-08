@@ -1,0 +1,21 @@
+name: N001 cardiac evidence integrity
+on:
+  push:
+    branches: [n001-bridge-live]
+  pull_request:
+    branches: [n001-bridge-live]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  evidence-integrity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate stage separation and provenance schema
+        run: python tools/validate_cardiac_evidence_register.py
+      - name: Verify Python syntax without executing service code
+        run: python -m py_compile tools/validate_cardiac_evidence_register.py
