@@ -1,0 +1,104 @@
+{
+  "manifest_id": "N001_REFERENCE_SEQUENCE_RHNUMTS2_RESOURCE_MANIFEST",
+  "project": "NEBULA N-001",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "generated_on": "2026-12-08",
+  "branch": "n001-bridge-live",
+  "resources": {
+    "NC_012920_1": {
+      "file": "reference/NC_012920.1.fasta",
+      "accession": "NC_012920.1",
+      "organism": "Homo sapiens",
+      "molecule": "mitochondrial DNA",
+      "topology": "circular",
+      "length_bp": 16569,
+      "sequence_sha256_lf": "9ede2956ae872de50546b0f2ad7969d3fa0a61ee451aff3b50e5cfd7413d458a",
+      "base_counts": {
+        "A": 5124,
+        "C": 5181,
+        "G": 2169,
+        "T": 4094,
+        "N": 1
+      },
+      "ambiguous_placeholder": {
+        "position_1based": 3107,
+        "meaning": "historical 3107del placeholder retained as N to preserve rCRS numbering"
+      },
+      "primary_reference_url": "https://www.ncbi.nlm.nih.gov/nuccore/NC_012920.1?report=fasta",
+      "downloaded_copy_source": "https://github.com/mcelrjo/AgInformatics/blob/e114d2455ddbf439bfcca9328fd1c6dd1fcca8fe/otherFiles/NC_012920.1.fasta",
+      "source_blob_sha": "a26f10bc1da55a70c03fc03fd8dabf2b441349c1",
+      "validation": "LENGTH_AND_ALPHABET_CHECKED; first/last sequence blocks match NCBI FASTA search preview; full byte-for-byte comparison against direct NCBI download NOT_RUN",
+      "grade": "B_REFERENCE_MIRROR_WITH_NCBI_METADATA_CHECK; OFFICIAL_FULL_SEQUENCE_CHECKSUM_PENDING"
+    },
+    "RHNumtS2_hg19": {
+      "file": "reference/RHNUMTS2_hg19_refNumts.bed",
+      "build": "hg19/GRCh37",
+      "format": "BED, 0-based half-open",
+      "hsa_hsp_records": 766,
+      "unique_hsa_loci": 585,
+      "additional_non_catalogue_records": 1,
+      "additional_record_ids": [
+        "custom_Y_1"
+      ],
+      "sha256_lf": "87c6a5ee2cc0cc49fd40de593a2c58b998de20e6656f1e8af911600976811b0b",
+      "upstream_url": "https://github.com/mills-lab/dinumt/blob/abc25790072848b21adfdd3ff1823dabd7af10af/refNumts.bed",
+      "source_blob_sha": "490c4dde9d04caa0ce85c81cdd45ff9534dc42a2",
+      "source_readme": "https://github.com/mills-lab/dinumt",
+      "note": "Preserved upstream BED verbatim after LF line-ending normalization. Upstream README identifies refNumts.bed as the hg19 annotation. It is an RHNumtS-derived BED resource, not the original RHNumtS.2 XLS workbook."
+    },
+    "RHNumtS2_GRCh38_candidate": {
+      "file": "reference/RHNUMTS2_GRCh38_candidate_refNumts.38.bed",
+      "build": "GRCh38-labelled resource (upstream filename refNumts.38.bed)",
+      "format": "BED, 0-based half-open",
+      "hsa_hsp_records": 751,
+      "unique_hsa_loci": 571,
+      "sha256_lf": "13242b57a16042904dfbec1cf0ee991805294bd1f91c022adcf588a0770bf0aa",
+      "upstream_url": "https://github.com/mills-lab/dinumt/blob/abc25790072848b21adfdd3ff1823dabd7af10af/refNumts.38.bed",
+      "source_blob_sha": "b337e5606c4fccdac2e1c370eb611fac980045c7",
+      "loci_missing_relative_to_hg19_hsa_id_list": [
+        "HSA_NumtS_009",
+        "HSA_NumtS_018",
+        "HSA_NumtS_019",
+        "HSA_NumtS_020",
+        "HSA_NumtS_021",
+        "HSA_NumtS_022",
+        "HSA_NumtS_023",
+        "HSA_NumtS_024",
+        "HSA_NumtS_025",
+        "HSA_NumtS_026",
+        "HSA_NumtS_027",
+        "HSA_NumtS_028",
+        "HSA_NumtS_029",
+        "HSA_NumtS_558"
+      ],
+      "note": "Upstream GRCh38-labelled derivative is incomplete relative to the hg19 BED: fewer HSP records and 14 HSA_NumtS IDs absent. Preserve as a candidate comparison resource only; do not treat as complete RHNumtS.2 conversion."
+    },
+    "RHNumtS2_original_hg18_workbook": {
+      "status": "NOT_DOWNLOADED",
+      "official_supplementary_landing_page": "https://link.springer.com/article/10.1186/1471-2164-12-517",
+      "expected_file": "12864_2011_3668_MOESM1_ESM.XLS",
+      "original_build": "hg18",
+      "note": "Original workbook retrieval was blocked by current external download access. Do not represent the BED derivatives as the original workbook."
+    },
+    "GRCh38_p14_full_assembly": {
+      "accession": "GCF_000001405.40",
+      "assembly": "GRCh38.p14",
+      "official_download_instructions": "https://www.ncbi.nlm.nih.gov/datasets/docs/v2/how-tos/genomes/download-genome/",
+      "package_reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001405.40/",
+      "expected_genomic_fasta": "GCF_000001405.40_GRCh38.p14_genomic.fna",
+      "status": "OFFICIAL_REMOTE_REFERENCE_IDENTIFIED; FULL_ASSEMBLY_FASTA_NOT_DOWNLOADED",
+      "note": "Full nuclear assembly is a multi-gigabyte-scale resource and should remain an external versioned reference package, not be copied into the Git repository through text contents API."
+    }
+  },
+  "downstream_gate": {
+    "sequence_ready": "NC_012920.1 FASTA mirror placed in repository; official full-sequence checksum pending",
+    "RHNumtS2_ready": "hg19 BED placed; GRCh38-labelled candidate BED placed with missing-locus warning",
+    "GRCh38_full_reference": "NOT_DOWNLOADED",
+    "MTRNR2L_locus_sequence_extraction": "NOT_RUN",
+    "alignment": "NOT_RUN",
+    "numt_exclusion": "NOT_PASSED",
+    "genomic_origin": "U_HOLD"
+  }
+}
