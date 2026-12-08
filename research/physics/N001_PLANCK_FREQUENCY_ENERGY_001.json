@@ -534,5 +534,23 @@
     "runtime_code_changed": false,
     "deployment_performed": false,
     "direct_room_writes_performed": false
+  },
+  "time_gate_system_cross_reference": {
+    "record_id": "N001-TIME-GATE-SYSTEM-001",
+    "manifest": "research/time/N001_TIME_GATE_SYSTEM.json",
+    "specification": "research/time/README.md",
+    "engine": "scripts/time_gate.py",
+    "tests": "tests/test_time_gate.py",
+    "workflow": ".github/workflows/n001_time_gate_validation.yml",
+    "default_t": "11.67",
+    "interval": {
+      "lower": "11.60",
+      "upper": "11.70",
+      "inclusive": true
+    },
+    "status": "IMPLEMENTED_OFFLINE_PENDING_CI",
+    "unit": null,
+    "physical_clock_claimed": false,
+    "direct_room_fanout": false
   }
 }
