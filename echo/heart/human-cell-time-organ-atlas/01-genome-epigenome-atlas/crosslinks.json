@@ -632,6 +632,28 @@
         "Gene annotation is not enzyme activity or H2 flux.",
         "Keep microbial genomes separate from the human genome."
       ]
+    },
+    {
+      "from": "ARGON_ISOTOPE_ANALYSIS",
+      "to": "ARGON_ELEMENT",
+      "type": "ISOTOPE_IDENTITY_AND_GENOMIC_SPECIES_FIREWALL",
+      "from_node_id": "N001:NODE:ARGON_ISOTOPE_ANALYSIS",
+      "to_node_ids": [
+        "N001:NODE:ARGON_ELEMENT"
+      ],
+      "source_id": [
+        "SRC_ARGON_USGS_ISOTOPES",
+        "SRC_ARGON_USGS_40AR39AR",
+        "SRC_ARGON_INDUSTRIAL_AIR_SEPARATION",
+        "SRC_ARGON_GEOCHRONOLOGY_REVIEW_2025",
+        "SRC_ARGON_USGS_REFERENCE_STANDARDS",
+        "SRC_ARGON_CLINICAL_SYSTEMATIC_REVIEW_2024"
+      ],
+      "evidence_status": "REFERENCE_SUPPORTED",
+      "validation_status": "STRUCTURAL_LINK_ONLY",
+      "validation_notes": [
+        "Isotope ratios describe Ar isotopes, not human genome sequence or gene expression."
+      ]
     }
   ],
   "global_constraints": [
@@ -767,6 +789,23 @@
         "SRC_ISO7383_2_2024"
       ],
       "semantic_limit": "Offline QC architecture only; gross H2 production/uptake are separate streams; molecular hydrogenase evidence is not gas flux; no local experimental validation."
+    },
+    {
+      "cycle_id": "N001-ARGON-RESEARCH-2026-12-08",
+      "date": "2026-12-08",
+      "review_status": "APPENDED; ARGON_ATLAS_ENGINE_SCHEMA_TESTS_AND_WORKFLOW_AUTHORED",
+      "engine": "research/mitochondria-vesicle-cell-time/n001_argon_data_validation.py",
+      "atlas": "research/mitochondria-vesicle-cell-time/ARGON_RESEARCH_ATLAS_2026-12-08.json",
+      "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/16",
+      "source_ids": [
+        "SRC_ARGON_USGS_ISOTOPES",
+        "SRC_ARGON_USGS_40AR39AR",
+        "SRC_ARGON_INDUSTRIAL_AIR_SEPARATION",
+        "SRC_ARGON_GEOCHRONOLOGY_REVIEW_2025",
+        "SRC_ARGON_USGS_REFERENCE_STANDARDS",
+        "SRC_ARGON_CLINICAL_SYSTEMATIC_REVIEW_2024"
+      ],
+      "interpretation": "Argon is a noble element recovered from air streams; bulk gas, inventory, isotope ratios and biological evidence remain separate."
     }
   ]
 }
