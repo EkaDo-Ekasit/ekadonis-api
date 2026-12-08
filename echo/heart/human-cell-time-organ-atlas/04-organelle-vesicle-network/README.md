@@ -18,3 +18,8 @@ Use stable uppercase IDs. Each relationship must state its type, evidence refere
 
 ## Parent index
 [Six-room architecture](../SIX_ROOM_ARCHITECTURE.md)
+
+## BTC HAGFISH cross-domain boundary — 2026-12-09
+- [NEBULA BTC HAGFISH specification](../../../../research/btc/NEBULA_BTC_HAGFISH_001.md)
+- Relation: EVENT_ROUTING_ANALOGY_ONLY. A blockchain block is not a biological vesicle, organelle or vesicle-transport event.
+- Reuse only abstract event-provenance patterns; preserve the domain boundary.

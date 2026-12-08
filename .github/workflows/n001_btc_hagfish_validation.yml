@@ -1,0 +1,35 @@
+name: N001 BTC HAGFISH Validation
+
+on:
+  pull_request:
+    branches:
+      - n001-bridge-live
+    paths:
+      - "research/btc/**"
+      - "scripts/validate_btc_hagfish.py"
+      - "tests/test_btc_hagfish.py"
+      - ".github/workflows/n001_btc_hagfish_validation.yml"
+  push:
+    branches:
+      - n001-btc-hagfish-20261209
+    paths:
+      - "research/btc/**"
+      - "scripts/validate_btc_hagfish.py"
+      - "tests/test_btc_hagfish.py"
+      - ".github/workflows/n001_btc_hagfish_validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run BTC HAGFISH tests
+        run: python -m unittest discover -s tests -p 'test_btc_hagfish.py' -v
+      - name: Validate canonical metadata
+        run: python scripts/validate_btc_hagfish.py

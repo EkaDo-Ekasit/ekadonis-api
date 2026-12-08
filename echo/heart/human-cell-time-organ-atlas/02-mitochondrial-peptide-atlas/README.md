@@ -18,3 +18,8 @@ Use stable uppercase IDs. Each relationship must state its type, evidence refere
 
 ## Parent index
 [Six-room architecture](../SIX_ROOM_ARCHITECTURE.md)
+
+## BTC HAGFISH cross-domain boundary — 2026-12-09
+- [NEBULA BTC HAGFISH specification](../../../../research/btc/NEBULA_BTC_HAGFISH_001.md)
+- Relation: NO_DIRECT_BIOLOGICAL_LINK. BTC is not a mitochondrial-derived peptide, peptide sequence, mtDNA product, or mitochondrial metabolite.
+- Keep all BTC observations outside the biological peptide dataset. Analogy is not equivalence.

@@ -1,0 +1,103 @@
+{
+  "routing_id": "NEBULA-BTC-HAGFISH-ROOM-ROUTING-001",
+  "mode": "SIMULATION_ONLY",
+  "routing_type": "METADATA_ONLY",
+  "project_rooms": [
+    {
+      "room_id": "M01",
+      "name": "SPACE_STATION_SURVIVAL",
+      "routes": [
+        "node_availability",
+        "offline_online_continuity",
+        "resilience",
+        "storage_recovery"
+      ],
+      "biological_equivalence": false
+    },
+    {
+      "room_id": "M02",
+      "name": "STARLIGHT_ONE",
+      "routes": [
+        "public_market_observations",
+        "price_visualization",
+        "venue_comparison"
+      ],
+      "trade_signals": false
+    },
+    {
+      "room_id": "M03",
+      "name": "NEBULA_BRAIN",
+      "routes": [
+        "normalization",
+        "entity_resolution",
+        "typed_crosslinks",
+        "anomaly_triage"
+      ]
+    },
+    {
+      "room_id": "M04",
+      "name": "ERA_LOST_ARCHIVE",
+      "routes": [
+        "append_only_events",
+        "lineage",
+        "snapshots",
+        "hold_records"
+      ]
+    },
+    {
+      "room_id": "M05",
+      "name": "SCIENCE_LAB",
+      "routes": [
+        "protocol_research",
+        "reproducible_calculations",
+        "synthetic_fixtures",
+        "validators"
+      ]
+    },
+    {
+      "room_id": "M06",
+      "name": "COSMIC_EXPLORATION",
+      "routes": [
+        "public_p2p_topology",
+        "public_lightning_topology",
+        "network_observations"
+      ]
+    }
+  ],
+  "atlas_rooms": [
+    {
+      "path": "echo/heart/human-cell-time-organ-atlas/01-genome-epigenome-atlas/README.md",
+      "relation": "PROVENANCE_METADATA_ONLY",
+      "note": "No BTC-to-genome biological claim."
+    },
+    {
+      "path": "echo/heart/human-cell-time-organ-atlas/02-mitochondrial-peptide-atlas/README.md",
+      "relation": "NO_DIRECT_BIOLOGICAL_LINK",
+      "note": "BTC is not an MDP or mitochondrial peptide."
+    },
+    {
+      "path": "echo/heart/human-cell-time-organ-atlas/03-energy-ion-homeostasis/README.md",
+      "relation": "ANALOGY_ONLY_HOLD",
+      "note": "Do not equate BTC with ATP, cellular energy, ions or metabolism."
+    },
+    {
+      "path": "echo/heart/human-cell-time-organ-atlas/04-organelle-vesicle-network/README.md",
+      "relation": "EVENT_ROUTING_ANALOGY_ONLY",
+      "note": "Do not equate blockchain blocks with biological vesicles or organelles."
+    },
+    {
+      "path": "echo/heart/human-cell-time-organ-atlas/05-organ-signal-network/README.md",
+      "relation": "DATA_PROVENANCE_ONLY",
+      "note": "Market/network events are not hormones, cytokines or neural signals."
+    },
+    {
+      "path": "echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas/README.md",
+      "relation": "TIMESTAMP_METADATA_ONLY",
+      "note": "Keep observation time distinct from biological clock measurements."
+    }
+  ],
+  "account_wide_status": "PARTIAL_CANONICAL_REPOSITORY_UPDATE_ONLY",
+  "direct_writes_to_M01_M06": "NOT_PERFORMED",
+  "direct_writes_to_other_repositories": "NOT_PERFORMED",
+  "slack_private_channels_and_dms": "NOT_QUERIED"
+}

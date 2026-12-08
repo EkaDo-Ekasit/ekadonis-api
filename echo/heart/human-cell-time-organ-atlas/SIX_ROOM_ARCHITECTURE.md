@@ -50,3 +50,10 @@ Every claim must record source URL/DOI, publication year, primary/secondary stat
 ## MDP ORF / NUMT follow-up audit
 - [MDP_ORF_NUMT_COORDINATE_AUDIT.json](./MDP_ORF_NUMT_COORDINATE_AUDIT.json)
 - Candidate coordinates are literature-derived and conflicting; direct nucleotide extraction/alignment and NUMT exclusion remain pending. Genomic origin remains `U/HOLD`.
+
+## BTC HAGFISH cross-domain routing — 2026-12-09
+- [NEBULA BTC HAGFISH specification](../../../research/btc/NEBULA_BTC_HAGFISH_001.md)
+- [Machine-readable BTC room routing](../../../research/btc/NEBULA_BTC_ROOM_ROUTING.json)
+- All six Atlas rooms now carry a BTC boundary pointer. This is a provenance/timestamp and abstract event-routing cross-link only.
+- BTC is not a biological substrate, ATP, a peptide, an organelle, a hormone or a causal physiological signal.
+- Project rooms M01–M06 are listed separately in the routing manifest; this repository update does not claim direct writes to their separate stores.

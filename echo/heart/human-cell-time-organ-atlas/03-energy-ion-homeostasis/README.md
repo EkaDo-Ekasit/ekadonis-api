@@ -18,3 +18,8 @@ Use stable uppercase IDs. Each relationship must state its type, evidence refere
 
 ## Parent index
 [Six-room architecture](../SIX_ROOM_ARCHITECTURE.md)
+
+## BTC HAGFISH cross-domain boundary — 2026-12-09
+- [NEBULA BTC HAGFISH specification](../../../../research/btc/NEBULA_BTC_HAGFISH_001.md)
+- Relation: ANALOGY_ONLY_HOLD. BTC is not ATP, cellular energy, an ion, a metabolite, a redox cofactor or a measure of bioenergetic state.
+- Do not convert BTC prices, satoshis, hash rate or transaction counts into biological units.
