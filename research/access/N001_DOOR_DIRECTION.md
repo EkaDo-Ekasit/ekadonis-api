@@ -35,3 +35,10 @@ python -m py_compile scripts/door_direction.py
 ```
 
 Governance: `ADD_MORE_NEVER_ERASE`; `VERIFY_BEFORE_INTEGRATION`; `UNKNOWN_SOURCE=HOLD`; `SIMULATION_ONLY`; `NO_VERSION`.
+
+
+## Thailand-specific reference layer (research addition)
+
+- Ministerial Regulation No. 55 B.E. 2543, clause 31: fire-exit doors in the scope of this regulation are specified as outward-pushing swing doors, with fire-resistant construction, minimum clear dimensions and self-closing hardware.
+- Ministerial Regulation on Occupational Safety, Health and Environment for Fire Prevention and Suppression B.E. 2555, clause 8: workplace escape-route doors must open in the direction of escape, remain unobstructed and must not be locked or otherwise made unusable while employees are working.
+- Applicability is not universal to every door or every building. Confirm building classification, use, applicable amendments, the official legal text and local authority interpretation before any physical design decision. This software does not certify compliance.
