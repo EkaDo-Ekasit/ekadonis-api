@@ -2,8 +2,10 @@ import json
 import subprocess
 import sys
 import unittest
-from decimal import Decimal
+from decimal import Decimal, getcontext
 from pathlib import Path
+
+getcontext().prec = 50
 
 ROOT = Path(__file__).resolve().parents[1]
 
