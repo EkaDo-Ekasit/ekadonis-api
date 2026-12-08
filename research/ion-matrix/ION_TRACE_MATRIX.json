@@ -730,7 +730,46 @@
       }
     ],
     "synthetic_fixture_path": "research/ion-matrix/LANTHANIDE_SYNTHETIC_TEST_FIXTURES.json",
-    "integration_note": "Eight lanthanides form a separate chemical/materials subgraph. Existing MN/FE2/ZN2/CA2 physiological axes remain unchanged; no lanthanide is added as a human nutrient node."
+    "integration_note": "Eight lanthanides form a separate chemical/materials subgraph. Existing MN/FE2/ZN2/CA2 physiological axes remain unchanged; no lanthanide is added as a human nutrient node.",
+    "room_route_policy": "CONCEPTUAL_METADATA_ONLY_NO_AUTOMATIC_FANOUT",
+    "room_routes": [
+      {
+        "room": "M01",
+        "name": "SPACE_STATION_SURVIVAL",
+        "route": "ELEMENT_IDENTITY_AND_CHEMISTRY_REFERENCE_ONLY",
+        "allowed": "Periodic identity and non-operational chemistry reference."
+      },
+      {
+        "room": "M02",
+        "name": "STARLIGHT_ONE",
+        "route": "MAGNETIC_OPTICAL_AND_LASER_MATERIALS_REFERENCE_ONLY",
+        "allowed": "Nd-Fe-B, Sm-Co, phosphor, magnetostrictive and laser-material context."
+      },
+      {
+        "room": "M03",
+        "name": "NEBULA_BRAIN",
+        "route": "KNOWLEDGE_GRAPH_AND_TYPED_CROSSLINK_INDEX",
+        "allowed": "Element nodes, source IDs, matrix links and evidence labels."
+      },
+      {
+        "room": "M04",
+        "name": "ERA_LOST_ARCHIVE",
+        "route": "SOURCE_LINEAGE_AND_APPEND_ONLY_ARCHIVE",
+        "allowed": "Preserve source records, PR references and versionless lineage."
+      },
+      {
+        "room": "M05",
+        "name": "SCIENCE_LAB",
+        "route": "CHEMISTRY_ISOTOPE_AND_SAFETY_REFERENCE_ONLY",
+        "allowed": "Non-operational chemistry, Pm isotope boundary and compound-specific cautions."
+      },
+      {
+        "room": "M06",
+        "name": "COSMIC_EXPLORATION",
+        "route": "RARE_EARTH_TECHNOLOGY_AND_SUPPLY_CHAIN_CONTEXT",
+        "allowed": "High-level material applications, lifecycle and supply-chain research."
+      }
+    ]
   },
   "lanthanide_material_edges": [
     {
