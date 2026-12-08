@@ -277,7 +277,8 @@
     "index_path": "research/chromosome-crosslink/CHROMOSOME_REPOSITORY_FILE_INDEX_2026-12-08T175241.json",
     "observed_related_path_count": 176,
     "scope": "Observed repository paths related to chromosome, lineage, cardiac research, GEO and genomics; path inventory only, not chromosome-room IDs.",
-    "review_status": "PATHS_INDEXED_CONTENT_REVIEW_PARTIAL"
+    "review_status": "PATHS_INDEXED_CONTENT_REVIEW_PARTIAL",
+    "chromosome_accession_summary": "research/chromosome-crosslink/CHROMOSOME_ACCESSION_CROSSLINK_SUMMARY_RUN034.tsv"
   },
   "crosslink_graph_documentary_edges": [
     {
@@ -321,6 +322,12 @@
       "to": "tests/test_chromosome_crosslinks.py",
       "relation": "VALIDATOR_TO_TESTS",
       "status": "DOCUMENTARY_LINK"
+    },
+    {
+      "from": "research/chromosome-crosslink/CHROMOSOME_ACCESSION_CROSSLINK_SUMMARY_RUN034.tsv",
+      "to": "GitHub Actions RUN034 #9 artifact 16162886927",
+      "relation": "ASSEMBLY_SEQUENCE_ACCESSION_TO_FEATURE_LEVEL_NUCLEOTIDE_AUDIT",
+      "status": "22_ASSEMBLED_MOLECULES_SUMMARIZED; DETAILED_FEATURE_ROWS_IN_ARTIFACT"
     }
   ],
   "audit_history": [
@@ -376,12 +383,12 @@
     "Dataset-to-species and dataset-to-assembly context links populated for seven mouse mm9 datasets and one human GRCh38.p12 HESTA series."
   ],
   "missing_components_current": [
-    "Sequence-level chromosome/contig accession inventory per assembly (including unlocalized and unplaced sequences).",
     "Exact source data bytes and computed SHA-256 for each GEO peak/RNA/spatial file.",
     "Feature-level gene/transcript/peak coordinates and source coordinate conventions per file.",
     "Sample-level biosample, replicate, cell identity and developmental-time metadata for each data file.",
     "Coordinate-validated peak-to-gene, regulatory-overlap and lineage cross-links.",
-    "Independent reviewer receipts for every biological cross-link."
+    "Independent reviewer receipts for every biological cross-link.",
+    "repository-native per-feature crosslink row materialization for all 4,194 peak-enhancer overlaps and 26,646 peak-gene-body overlaps; detailed rows remain in the verified RUN034 artifact"
   ],
   "nucleotide_audit_run034": {
     "workflow_name": "N001 species-locked nucleotide audit RUN034",
@@ -471,13 +478,17 @@
     "echo/heart/isl1-epigenetic-regulatory-mechanism/nucleotide-audit-run034/extract_fantom5_enhancers_run034.R"
   ],
   "chromosome_sequence_crosslink_summary": {
-    "path": "research/chromosome-crosslink/CHROMOSOME_FEATURE_CROSSLINK_SUMMARY_RUN034.tsv",
+    "path": "research/chromosome-crosslink/CHROMOSOME_ACCESSION_CROSSLINK_SUMMARY_RUN034.tsv",
     "basis": "NCBI RefSeq sequence accession + exact interval overlaps",
     "nuclear_chromosomes_in_summary": 21,
     "source_peak_intervals": 41063,
     "gene_body_overlap_rows": 26646,
     "room_ids": "NOT_INVENTORIED; DO_NOT_INFER",
-    "detailed_interval_records": "GitHub Actions artifact n001-nucleotide-audit-run034 from run 48047050790; includes RefSeq sequence accession and per-feature interval/hash"
+    "detailed_interval_records": "GitHub Actions artifact n001-nucleotide-audit-run034 from run 48047050790; includes RefSeq sequence accession and per-feature interval/hash",
+    "assembled_molecule_rows": 22,
+    "sequence_accessions_in_reference_inventory": 305,
+    "feature_level_overlap_artifact": "GitHub Actions RUN034 #9 artifact 16162886927",
+    "status": "ASSEMBLY_SEQUENCE_ACCESSION_CROSSLINKED; ROOM_ID_MAPPING_HOLD"
   },
   "last_action_snapshot": {
     "branch_head_before_snapshot_commit": "02df69eb578dea957341575c51f20cf8ff21e6a5",
