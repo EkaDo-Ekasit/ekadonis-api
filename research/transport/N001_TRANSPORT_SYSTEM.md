@@ -100,3 +100,8 @@ Use `N001_TRANSPORT_ASSET_REGISTER.json` to enter each real truck/trailer, carri
 - Until the minimum fields and provenance exist, keep the record at `HOLD_MISSING_DATA`.
 - `REVIEWED_NOT_AUTHORIZED` means evidence reviewed only; it does not authorize dispatch, lifting or construction.
 
+
+
+## 10. Forklift and load-handling interface
+
+The [N001 Forklift & Load Handling system](../forklift/N001_FORKLIFT_LOAD_HANDLING.md) records the lifting machine separately from the vehicle/container/house-module cargo. Use the exact OEM capacity chart, attachment configuration, load centre, lift height, actual load mass/centre of gravity and floor/site evidence. The associated [asset register](../forklift/N001_FORKLIFT_ASSET_REGISTER.json) starts empty. A valid record is not a lift plan approval or authorization; all missing or mismatched evidence remains HOLD.
