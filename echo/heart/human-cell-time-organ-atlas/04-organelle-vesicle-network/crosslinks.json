@@ -977,6 +977,34 @@
       ],
       "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
       "appended": true
+    },
+    {
+      "relation_id": "N001:REL:ER68:REFERENCE-CATALOG:04",
+      "from": "ERBIUM_68_REFERENCE_DATASET",
+      "to": "N001_SHARED_REFERENCE_DATA_CATALOG",
+      "type": "SHARED_ELEMENT_REFERENCE_AND_DATA_PROVENANCE_LINK",
+      "from_node_id": "N001:NODE:ERBIUM_68_REFERENCE_DATASET",
+      "to_node_ids": [
+        "N001:NODE:REFERENCE_DATA_PROVENANCE",
+        "N001:NODE:SYNTHETIC_QC_FIXTURES"
+      ],
+      "evidence_status": "PUBLIC_REFERENCE_METADATA_WITH_FIELD_LEVEL_SOURCES; SYNTHETIC_QC_FIXTURES_SEPARATE",
+      "validation_status": "SOFTWARE_VALIDATION_PENDING_CI",
+      "validation_notes": [
+        "Catalog crosslink only; not a claim that erbium is a biological component, mitochondrial metabolite, vesicle cargo or organ signal.",
+        "Natural isotope reference values are sourced to NIST; element properties are attributed to public reference sources.",
+        "Synthetic records are clearly prefixed SYNTH- and are not empirical measurements.",
+        "No physical erbium synthesis, instrument operation or laboratory measurement was performed."
+      ],
+      "resource_paths": [
+        "research/erbium/ER68_REFERENCE_DATASET.json",
+        "research/erbium/n001_er68_validator.py",
+        "research/erbium/tests/test_n001_er68_validator.py"
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "mode": "SIMULATION_ONLY",
+      "version": "NO_VERSION",
+      "appended": true
     }
   ],
   "global_constraints": [
