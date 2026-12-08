@@ -1,0 +1,110 @@
+{
+  "event_id": "N001-ECHO-SLPM-CARDIAC-METABOLIC-20261208-02",
+  "recorded_at": "2026-12-08T19:01:25.013+07:00",
+  "timezone": "Asia/Bangkok",
+  "branch": "n001-bridge-live",
+  "main": "UNTOUCHED",
+  "mode": "RESEARCH_ONLY_SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "policy": [
+    "ADD_MORE_NEVER_ERASE",
+    "VERIFY_BEFORE_INTEGRATION",
+    "UNKNOWN_SOURCE_HOLD"
+  ],
+  "propagation_order": [
+    {
+      "order": 1,
+      "path": "research/development/NEBULA_N001_SLPM_CARDIAC_METABOLIC_ECHO_2026-12-08_02.md",
+      "commit": "1135ed993ab2c66a0d7609574cdabe9c538f4883",
+      "committed_at": "2026-12-08T18:59:22+07:00"
+    },
+    {
+      "order": 2,
+      "path": "research/development/NEBULA_N001_EXTERNAL_DATASET_INTAKE_2026-12-08.tsv",
+      "commit": "c9d8cdc376520417c5186596cee91f163eddd89a",
+      "committed_at": "2026-12-08T18:59:25+07:00"
+    },
+    {
+      "order": 3,
+      "path": "research/development/NEBULA_N001_NUCLEOTIDE_COORDINATE_VALIDATION_GATE_2026-12-08.md",
+      "commit": "a4ac65f32b3c0c385741a23f238e112433a4231e",
+      "committed_at": "2026-12-08T18:59:28+07:00"
+    },
+    {
+      "order": 4,
+      "path": "research/chromosome-crosslink/NEBULA_N001_CHROMOSOME_CROSSLINK_REGISTRY.json",
+      "commit": "62e6c31528500f11689d616465b66f8c6543ac3e",
+      "committed_at": "2026-12-08T18:59:54+07:00"
+    },
+    {
+      "order": 5,
+      "path": "research/development/NEBULA_N001_LINEAGE_TIME_SPACE_CROSSLINK_MAP_2026-12-08.tsv",
+      "commit": "5151b08980945e298e3e2e8b22898b79b41b65a1",
+      "committed_at": "2026-12-08T18:59:58+07:00"
+    },
+    {
+      "order": 6,
+      "path": "research/development/README.md",
+      "commit": "1ee18f41840f4ceee917b31faef2eb18d5ebab1b",
+      "committed_at": "2026-12-08T19:00:01+07:00"
+    },
+    {
+      "order": 7,
+      "path": "research/development/NEBULA_N001_SLPM_CARDIAC_VASCULAR_TIME_SPACE_ECHO_2026-12-08.md",
+      "commit": "3fc218d4818a47f5b7a2f669cdce18cb1a757147",
+      "committed_at": "2026-12-08T19:00:05+07:00"
+    },
+    {
+      "order": 8,
+      "path": "echo/NEBULA_N001_MITO_MDP_VESICLE_CELL_TIME_ECHO.txt",
+      "commit": "d403da4c36d23dbb71f8baea6b39a76cea1f4340",
+      "committed_at": "2026-12-08T19:00:09+07:00"
+    },
+    {
+      "order": 9,
+      "path": "docs/portable/nebula_multi_platform_manifest.json",
+      "commit": "4ce7830232b8cb5f51b702fdfb4234a1105a70ac",
+      "committed_at": "2026-12-08T19:00:24+07:00"
+    },
+    {
+      "order": 10,
+      "path": "echo/heart/NEBULA_N001_BOARD_UPDATE_2026-12-08.md",
+      "commit": "f1f91326c2b90f43a418b1f504a552742118a7ce",
+      "committed_at": "2026-12-08T19:00:31+07:00"
+    },
+    {
+      "order": 11,
+      "path": "echo/events/PLUGIN-SYMPHONY-UPDATE.md",
+      "commit": "f8ea58a219ebbf86d327cf4063918ea088f3234e",
+      "committed_at": "2026-12-08T19:00:36+07:00"
+    }
+  ],
+  "scientific_status": {
+    "new_datasets": [
+      "GSE267719",
+      "PRJNA1112451",
+      "PRJEB121250",
+      "PRJEB76689",
+      "E-MTAB-17440",
+      "GSE240137"
+    ],
+    "new_nucleotide_coordinates_validated": false,
+    "published_human_peak_union": 508040,
+    "published_human_atac_qc_nuclei": 167022,
+    "mouse_mm9_and_mm10_separate": true,
+    "human_grch38_reference_packages_not_equated": true,
+    "cross_species_join": false,
+    "blood_flow_glucose_oxygen_atp_flux_measured_by_new_atlases": false,
+    "chromosome_room_ids": "NOT_INVENTORIED_HOLD"
+  },
+  "external_actions": {
+    "supabase_project_created": false,
+    "slack_post_sent": false,
+    "email_sent": false,
+    "playlist_changed": false,
+    "binance_trade_executed": false,
+    "flight_booked": false,
+    "biological_action": false,
+    "runtime_activated": false
+  }
+}
