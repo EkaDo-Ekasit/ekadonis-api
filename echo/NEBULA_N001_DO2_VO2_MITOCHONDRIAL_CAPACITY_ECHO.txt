@@ -1,0 +1,152 @@
+NEBULA N-001
+DO2 / VO2 / OXYGEN EXTRACTION / MITOCHONDRIAL CAPACITY
+ECHO RESEARCH CAPSULE
+MODE=RESEARCH_ONLY;SIMULATION_ONLY;NO_VERSION
+ROOT=1co-TGPSC-Hold
+BRANCH=n001-bridge-live
+POLICY=ADD_MORE_NEVER_ERASE;VERIFY_BEFORE_INTEGRATION
+USER_PROVIDED!=VERIFIED;UNKNOWN_SOURCE=HOLD
+
+[SCOPE]
+Separate four non-interchangeable levels:
+1. SpO2: peripheral pulse-oximeter estimate of arterial Hb oxygen saturation.
+2. DO2: systemic oxygen delivery to tissues per unit time.
+3. VO2: whole-body/systemic oxygen consumption, or pulmonary oxygen uptake when
+   measured by expired-gas analysis; specify which domain is meant.
+4. Mitochondrial respiratory capacity: ex-vivo/in-vitro or cellular OCR/OXPHOS
+   measurements under defined assay conditions.
+No direct conversion SpO2 -> ATP. SpO2 alone cannot determine DO2, VO2, ERO2,
+microregional oxygenation, mitochondrial capacity, or ATP production.
+
+[CORE EQUATIONS]
+CaO2_mL_dL = 1.34 * Hb_g_dL * SaO2_fraction
+             + 0.003 * PaO2_mmHg
+DO2_mL_min = CO_L_min * CaO2_mL_dL * 10
+VO2_Fick_mL_min = CO_L_min * (CaO2_mL_dL - CvO2_mL_dL) * 10
+ERO2_fraction = VO2_Fick / DO2
+              = (CaO2 - CvO2) / CaO2, when measurements and units align.
+Fick equations require a suitable steady-state interpretation and paired
+measurements. The factor 10 converts L to dL. Do not omit it when CO is L/min
+and oxygen content is mL/dL.
+CaO2 uses SaO2 from arterial blood/co-oximetry where available; SpO2 is not a
+drop-in replacement in every context. Dissolved oxygen is the small 0.003*PaO2
+term; Hb-bound oxygen dominates under usual conditions.
+
+[INTERPRETATION]
+- DO2 is a convective delivery term: cardiac output times arterial O2 content.
+- CaO2 is strongly influenced by Hb and SaO2; anemia can lower CaO2/DO2 while
+  SpO2 remains near normal.
+- Low cardiac output can lower DO2 despite normal CaO2 and SpO2.
+- VO2 depends on delivery, extraction, metabolic demand, and cellular use.
+- ERO2 is the fraction of delivered oxygen extracted; extraction may rise to
+  compensate for falling DO2, until compensation is insufficient.
+- CvO2 for whole-body Fick calculation conventionally uses mixed venous blood
+  (pulmonary artery); central venous values are not automatically equivalent.
+- Global DO2/VO2 does not describe regional distribution or capillary-level
+  oxygen heterogeneity.
+- Microvascular flow heterogeneity, capillary transit-time heterogeneity,
+  diffusion distance, endothelial regulation, and local demand can cause
+  regional hypoxia despite apparently adequate global delivery.
+- VO2peak from CPET is integrated pulmonary, cardiovascular, peripheral
+  extraction, and skeletal-muscle metabolic performance; it is not a
+  mitochondria-only test.
+
+[MITOCHONDRIAL CAPACITY: MEASUREMENT DOMAIN]
+High-resolution respirometry / oxygen-consumption-rate assays can assess
+mitochondrial respiration in defined preparations, including permeabilized
+skeletal-muscle fibers, isolated mitochondria, tissue homogenates, or cells.
+Depending on protocol, report:
+- basal/non-phosphorylating LEAK respiration;
+- ADP-stimulated OXPHOS capacity, with substrate pathway stated;
+- electron-transfer-system (ETS) capacity under uncoupled conditions;
+- substrate-specific complex I- and/or complex II-linked flux;
+- coupling/control indices and normalization basis;
+- assay temperature, oxygen regime, buffer/media, tissue preparation,
+  substrate/inhibitor sequence, sample quality, and instrument calibration.
+These are assay-dependent capacities, not direct in-vivo ATP output.
+Different preparation methods, oxygen levels, media, tissue fiber composition,
+and normalization can materially alter results. OCR should be interpreted
+with complementary measures of ATP production, membrane potential, viability,
+mitochondrial content, and/or enzyme activity when the research question
+requires them. A single OCR value is not a complete mitochondrial phenotype.
+
+[MEASUREMENT MAP]
+A. Pulse oximetry: SpO2, waveform/signal quality, perfusion context, device/site.
+B. Arterial blood/co-oximetry: Hb, SaO2, PaO2; calculate CaO2.
+C. Hemodynamics: cardiac output (method/time); calculate DO2 with unit audit.
+D. Venous sampling: specify mixed venous vs central venous site; calculate
+   CvO2 and Fick VO2 only with method and sampling-time alignment.
+E. Expired-gas indirect calorimetry: measured pulmonary VO2/VCO2; report protocol.
+F. Tissue/microcirculation: NIRS or validated local methods; specify tissue,
+   depth, site, temporal resolution, and limitations.
+G. Mitochondria: ex-vivo/cellular respirometry and complementary assays;
+   record tissue/cell source, protocol, substrate/inhibitor sequence and QC.
+Do not combine A-G as if they were one measurement or one interchangeable
+surrogate. Record measured, calculated, inferred, and simulated values separately.
+
+[SYMPHONY TIME DATA EVENT CONTRACT]
+Required fields:
+timestamp_iso8601, sample_id, event_id, variable, value, unit, method,
+source, evidence_class, measurement_domain, anatomical_site, context,
+quality_flag, derivation, parent_event_ids, status.
+Evidence classes:
+MEASURED | CALCULATED | INFERRED | SIMULATED | USER_PROVIDED | UNKNOWN_HOLD.
+Each derived event must point to its parent events and formula. Each measured
+event must identify method, site, sample, and time. Never backfill unknown
+values; retain UNKNOWN/HOLD. Align arterial/venous/CO measurements in time.
+Do not calculate a patient-specific DO2/VO2 without actual compatible inputs.
+
+[PUBLICATION REGISTER]
+- Demir et al. 2025. Foundations and Advancements in Hemodynamic Monitoring:
+  Part I—Elements of Hemodynamics. DOI: 10.4274/TJAR.2025.251925.
+  PMCID: PMC12123657.
+- Oxygen transport—1. Basic principles. PMCID: PMC1114207.
+- Partial Pressure of Oxygen. NCBI Bookshelf NBK493219.
+- Tissue hypoxia review. Anaesth Crit Care Pain Med. 2022;41(4):101087.
+  DOI: 10.1016/j.accpm.2022.101087.
+- Effects of impaired microvascular flow regulation on metabolism-perfusion
+  matching and organ function. PMCID: PMC9119019.
+- Roy TK et al. Functional implications of microvascular heterogeneity for
+  oxygen uptake and utilization. Physiol Rep. 2022. DOI: 10.14814/phy2.15303.
+- Measurement of Mitochondrial Respiration in Human and Mouse Skeletal Muscle
+  Fibers by High-Resolution Respirometry. PMCID: PMC11803922.
+- Doerrier et al. Harmonization of experimental procedures to assess
+  mitochondrial respiration in human permeabilized skeletal muscle fibers.
+  Free Radic Biol Med. 2024;223:384-397. DOI: 10.1016/j.freeradbiomed.2024.07.039.
+- Timón-Gómez et al. Bioenergetic profiles and respiratory control in
+  mitochondrial physiology. Exp Physiol. 2026;111(1):179-211.
+  DOI: 10.1113/EP092792; PMCID: PMC12756878.
+- Ball et al. Considerations and best practices for respirometry. Cell Metab.
+  2026;38(6):1093-1096. DOI: 10.1016/j.cmet.2026.05.001; PMID: 42229405.
+- CPET knowledge gaps and controversies in pulmonary vascular disease.
+  PMCID: PMC12824459.
+
+[INTERNAL NEBULA CROSS-LINKS]
+NEBULA_N001_OXYGEN_CASCADE_SP02_TO_ATP_ECHO
+NEBULA_N001_SYSTEM_TIME_DATA_ECHO_SP02_ATP
+NEBULA_N001_MITO_MDP_VESICLE_CELL_TIME_ECHO
+CELLULAR_RESPIRATION_SIM
+MITO
+BRD-15_ATP_AND_MITOCHONDRIA
+CARDIAC_AUTO_ECHO=RESEARCH_ONLY_HOLD
+Internal retrieval is limited to accessible project context and identified
+GitHub records; this is not a full export of all internal rooms or accounts.
+
+[CELL SYNTHESIS REQUEST / SAFETY BOUNDARY]
+ECHO_ACTION=DOCUMENTATION_AND_SIMULATION_EVENT_ONLY
+CELL_SYNTHESIS_REQUEST=LOG_AS_SIMULATED_REQUEST
+BIOLOGICAL_CELL_SYNTHESIS=NOT_PERFORMED
+CELL_CULTURE_OR_DIFFERENTIATION=NOT_AUTHORIZED_OR_EXECUTED
+BIOLOGICAL_STIMULATION=NOT_PERFORMED
+WET_LAB=NOT_EXECUTED
+GENETIC_ENGINEERING=NOT_PERFORMED
+RUNTIME_ACTIVATION=NOT_CLAIMED
+Any future real cell experiment requires a separately reviewed scientific
+protocol, ethics/biosafety approval as applicable, qualified personnel,
+validated materials, and explicit authorization. A software simulator cannot
+create, stimulate, culture, or verify living cells.
+
+[INTEGRITY]
+No patient data; no invented measurements; no fabricated accession IDs.
+SIMULATION_ONLY; RESEARCH_ONLY; NO_VERSION.
+ADD_MORE_NEVER_ERASE; VERIFY_BEFORE_INTEGRATION.
