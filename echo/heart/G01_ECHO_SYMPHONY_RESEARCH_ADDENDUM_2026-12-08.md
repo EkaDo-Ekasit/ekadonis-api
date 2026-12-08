@@ -118,3 +118,19 @@ Next evidence needed:
 - External propagation: NOT PERFORMED
 - Main branch: NOT MODIFIED
 - Final state: ARCHIVED / SOURCE-BOUNDED / VERIFICATION_PENDING
+
+
+## 7. GATA6 publication detail — follow-up source review
+
+Additional SOURCE_VERIFIED review of the published eLife article (25 June 2026; DOI 10.7554/eLife.107748) and its reviewed-preprint response refines Section 1.5:
+- The study reports a 400-gene GATA6 regulon associated with arterial/pulmonary valve morphogenesis; its spatial transcriptomic map at 12 post-conception weeks places regulon activity mainly in aortic and pulmonary valves.
+- The authors pruned TF–target links using GATA6 genomic occupancy measured in mouse OFT/posterior pharyngeal arches, and report enrichment of the human regulon for mouse GATA6-occupied genes (hypergeometric p=1.2×10^-33). This is cross-species supporting evidence, not direct human GATA6 ChIP-seq.
+- MECOM, NOTCH2 and LTBP1 have described GATA6 occupancy at their loci in the mouse OFT context in the paper. Do not automatically classify SEMA3C or PLXNA2 as direct GATA6 targets from the evidence reviewed here; PLXNA2 is discussed in a neural-crest-associated cluster context. Their status requires checking the exact regulon/supplementary tables.
+- Peer-review responses state that GATA6 expression is broadly detected across CS16–17 embryonic clusters, while GATA6 regulon activity is enriched in the valve-precursor cluster; expression and inferred regulatory activity are not interchangeable. The authors also acknowledge the lack of public GATA6 regulatory-network data in the specific human OFT cell types, using related mouse OFT occupancy as validation.
+
+References:
+- https://doi.org/10.7554/eLife.107748
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC13299597/
+- https://elifesciences.org/reviewed-preprints/107748v2/reviews
+
+Interpretation update: retain the Board Update's five-gene list as USER_REPORTED/CANDIDATE until exact per-gene evidence is checked. The currently reviewed publication supports MECOM, NOTCH2 and LTBP1 more directly than SEMA3C and PLXNA2; do not imply all five have equivalent direct-target support.
