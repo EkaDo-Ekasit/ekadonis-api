@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; CARBON_HYDROGEN_OXYGEN_ARGON_NEON_RESEARCH_AND_VALIDATION_CHAIN_AUTHORED; NEON_CI_PENDING",
+  "status": "APPEND_ONLY; CARBON_HYDROGEN_OXYGEN_ARGON_NEON_RESEARCH_AND_VALIDATION_CHAIN_AUTHORED; NEON_CI_SUCCESS",
   "original_terms_preserved": [
     "Humanin",
     "SHLP1–6",
@@ -1073,6 +1073,17 @@
       "ISOTOPE_CORRECTIONS_AND_REFERENCE_REQUIRED",
       "NO_NUCLEAR_PRODUCTION_WORKFLOW",
       "QC_PASS_NOT_PURITY_OR_SAFETY_CERTIFICATION"
-    ]
+    ],
+    "status": "CI_SUCCESS; NEON_TESTS_6_PASS; UPSTREAM_TESTS_18_PASS; NO_LOCAL_NEON_DATA",
+    "workflow_run": {
+      "run_id": 48103140833,
+      "run_number": 1,
+      "conclusion": "success",
+      "head_sha": "359e9d3cc601db1536ca73840ef14ef196531802",
+      "url": "https://github.com/EkaDo-Ekasit/ekadonis-api/actions/runs/48103140833",
+      "neon_tests": 6,
+      "upstream_validation_tests": 18,
+      "total_tests": 24
+    }
   }
 }
