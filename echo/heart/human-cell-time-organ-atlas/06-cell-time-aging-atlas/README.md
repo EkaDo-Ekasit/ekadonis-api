@@ -36,3 +36,11 @@ This is an additive documentation pointer only. It creates no biological cross-l
 - [Machine-readable key policy](../../../../research/keys/N001_MASTER_KEY_SYSTEM.json)
 
 Temporal and aging datasets require explicit scoped access; metadata validity is not proof of possession and cannot grant access. This is a documentation pointer only; no credential is enrolled and no room access is activated.
+
+
+## N001 Door Latch — additive PEP reference
+
+- [N001 Door Latch specification](../../../../research/access/README.md)
+- [Machine-readable policy](../../../../research/access/N001_DOOR_LATCH_SYSTEM.json)
+
+Temporal and aging datasets require request-by-request policy enforcement; this module does not alter runtime access. The current module is simulation-only and never actuates a real resource.
