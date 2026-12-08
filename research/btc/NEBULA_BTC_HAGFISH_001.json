@@ -1,0 +1,89 @@
+{
+  "record_id": "NEBULA-BTC-HAGFISH-001",
+  "project": "NEBULA N-001 / ARAYA AUTO ECHO",
+  "root": "1co-TGPSC-Hold",
+  "user_concept": "BTC is My E",
+  "interpretation": "User-defined system/data polarity feeding a NEBULA event-and-Echo cycle; E is intentionally not redefined.",
+  "status": "REFERENCE_ONLY",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "change_policy": "ADD_MORE_NEVER_ERASE",
+  "governance": [
+    "VERIFY_BEFORE_INTEGRATION",
+    "USER_PROVIDED_NOT_VERIFIED",
+    "UNKNOWN_SOURCE_HOLD",
+    "SIMULATION_ONLY"
+  ],
+  "domains": [
+    "BITCOIN_NETWORK",
+    "BTC_ASSET",
+    "BTC_MARKET",
+    "LIGHTNING_PUBLIC_METADATA",
+    "NEBULA_ECHO"
+  ],
+  "separation_rules": {
+    "btc_asset_is_bitcoin_network": false,
+    "btc_market_is_bitcoin_network": false,
+    "nebula_echo_is_bitcoin_node": false,
+    "data_ingestion_is_asset_transfer": false,
+    "analogy_is_biological_equivalence": false
+  },
+  "allowed_scope": [
+    "public_documentation",
+    "public_read_only_market_data",
+    "public_chain_metadata_if_authorized_source_available",
+    "synthetic_fixtures",
+    "offline_validation"
+  ],
+  "excluded_scope": [
+    "private_keys",
+    "seed_phrases",
+    "wallet_custody",
+    "personal_wallet_balances",
+    "transaction_signing",
+    "transaction_broadcast",
+    "lightning_payments",
+    "trading",
+    "orders",
+    "leverage",
+    "private_rpc",
+    "credential_storage",
+    "autonomous_external_writes"
+  ],
+  "networks": [
+    "mainnet",
+    "testnet",
+    "signet",
+    "regtest",
+    "UNKNOWN"
+  ],
+  "evidence_states": [
+    "SOURCE_VERIFIED",
+    "EXCHANGE_OBSERVED",
+    "GITHUB_OBSERVED",
+    "USER_REPORTED",
+    "SYNTHETIC",
+    "NOT_QUERIED",
+    "NOT_FOUND_IN_SCOPE",
+    "HOLD"
+  ],
+  "pipeline": [
+    "SOURCE",
+    "PERMISSION",
+    "KNOWLEDGE",
+    "EXCHANGE",
+    "INTEGRITY",
+    "HOLD"
+  ],
+  "room_routes": [
+    "M01_SPACE_STATION_SURVIVAL",
+    "M02_STARLIGHT_ONE",
+    "M03_NEBULA_BRAIN",
+    "M04_ERA_LOST_ARCHIVE",
+    "M05_SCIENCE_LAB",
+    "M06_COSMIC_EXPLORATION"
+  ],
+  "runtime_activation": false,
+  "account_wide_fanout": false,
+  "external_writes": false
+}
