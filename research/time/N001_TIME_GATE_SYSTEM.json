@@ -3,7 +3,7 @@
   "record_id": "N001-TIME-GATE-SYSTEM-001",
   "canonical_version": "NO_VERSION",
   "mode": "SIMULATION_ONLY",
-  "status": "CI_PENDING_FOR_EXPANDED_SYNTHETIC_TEST_MATRIX",
+  "status": "CI_PASS_FOR_EXPANDED_SYNTHETIC_TEST_MATRIX",
   "purpose": "Evaluate a scalar input against a configured numeric interval without claiming a physical clock or real-time scheduler.",
   "canonical_gate": {
     "gate_id": "N001-APPLICATION-TIME-WINDOW-001",
@@ -239,6 +239,19 @@
       "explicit_case_count": 42,
       "deterministic_sweep_points": 121,
       "note": "Do not mark the expanded suite CI_PASS until a successful workflow is observed on the exact final head."
+    },
+    {
+      "workflow": "N001 Time Gate Validation",
+      "run_id": 48141608507,
+      "run_number": 15,
+      "result": "SUCCESS",
+      "head_commit": "f1f1114671eaea4232a37ef30bd268291d26d050",
+      "job": "validate-time-gate",
+      "steps": {
+        "Run time-gate regression tests": "success",
+        "Verify canonical gate probes": "success"
+      },
+      "scope": "42 explicit synthetic cases and 121-point deterministic Decimal sweep; software predicate only."
     }
   ],
   "account_rollout_checkpoint": {
@@ -277,7 +290,10 @@
       "branch": "n001-planck-frequency-energy-20261209",
       "all_account_repositories_updated": false,
       "room_writes": "REFERENCE_ONLY",
-      "discussion_posts": "PENDING_POST_VALIDATION"
+      "discussion_posts": "PENDING_POST_VALIDATION",
+      "validation_state": "CI_PASS",
+      "validation_run_id": 48141608507,
+      "validated_head": "f1f1114671eaea4232a37ef30bd268291d26d050"
     }
   },
   "synthetic_test_matrix": {
@@ -307,8 +323,21 @@
       "order independence"
     ],
     "test_file": "tests/test_time_gate.py",
-    "validation_state": "IMPLEMENTED_CI_PENDING",
+    "validation_state": "CI_PASS",
     "unit_status": "UNKNOWN",
-    "physical_measurement": false
+    "physical_measurement": false,
+    "latest_validation": {
+      "workflow": "N001 Time Gate Validation",
+      "run_id": 48141608507,
+      "run_number": 15,
+      "result": "SUCCESS",
+      "head_commit": "f1f1114671eaea4232a37ef30bd268291d26d050",
+      "job": "validate-time-gate",
+      "successful_steps": [
+        "Run time-gate regression tests",
+        "Verify canonical gate probes"
+      ],
+      "scope": "42 explicit synthetic cases and 121-point deterministic Decimal sweep; software predicate only."
+    }
   }
 }
