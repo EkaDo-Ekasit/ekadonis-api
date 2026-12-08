@@ -1,0 +1,165 @@
+{
+  "schema": "nebula.g01.public-dataset-register/1",
+  "project": "NEBULA N-001",
+  "record_date": "2026-12-08",
+  "branch": "n001-bridge-live",
+  "mode": "RESEARCH_ONLY",
+  "species_firewall": {
+    "HESTA": "Homo sapiens",
+    "MELA": "Mus musculus",
+    "cross_species": "HYPOTHESIS_ONLY"
+  },
+  "datasets": [
+    {
+      "accession": "GSE326326",
+      "organism": "Homo sapiens",
+      "assay": "Stereo-seq spatial transcriptomics",
+      "scope": "77 sagittal sections from 13 embryos, CS12-23",
+      "processed_files": [
+        "H5AD",
+        "GEF",
+        "H&E TIFF"
+      ],
+      "aggregate_geo_raw_tar": "2.2 TB",
+      "raw_data_accession": "HRA017263",
+      "status": "SOURCE_VERIFIED_METADATA; FILE_BYTES_NOT_DOWNLOADED",
+      "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE326326",
+      "publication": "https://doi.org/10.1038/s41586-026-10545-0"
+    },
+    {
+      "accession": "GSM9629291",
+      "parent": "GSE326326",
+      "organism": "Homo sapiens",
+      "stage": "CS12-13",
+      "sex": "male",
+      "sample": "Embryo1 Section2",
+      "h5ad": "GSM9629291_CS12-13_E1S2_HESTA.h5ad",
+      "reported_size": "199.0 MB",
+      "gef": "GSM9629291_CS12-13_E1S2.gef",
+      "reported_gef_size": "5.1 GB",
+      "status": "SOURCE_VERIFIED_METADATA; FILE_BYTES_NOT_DOWNLOADED",
+      "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9629291"
+    },
+    {
+      "accession": "GSM9629316",
+      "parent": "GSE326326",
+      "organism": "Homo sapiens",
+      "stage": "CS14-15",
+      "sex": "male",
+      "sample": "Embryo3 Section1",
+      "h5ad": "GSM9629316_CS14-15_E3S1_HESTA.h5ad",
+      "reported_size": "785.3 MB",
+      "gef": "GSM9629316_CS14-15_E3S1.gef",
+      "reported_gef_size": "7.5 GB",
+      "status": "SOURCE_VERIFIED_METADATA; FILE_BYTES_NOT_DOWNLOADED",
+      "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9629316"
+    },
+    {
+      "accession": "GSM9629329",
+      "parent": "GSE326326",
+      "organism": "Homo sapiens",
+      "stage": "CS17",
+      "sample": "Embryo1 Section9",
+      "sex": "PENDING_SAMPLE_PAGE_VERIFICATION",
+      "h5ad": "H5AD supplement listed by series/sample convention; exact filename and byte size pending sample page",
+      "status": "SERIES_MEMBERSHIP_VERIFIED; SAMPLE_METADATA_AND_FILE_DETAILS_PENDING",
+      "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9629329"
+    },
+    {
+      "accession": "GSE325829",
+      "organism": "Homo sapiens",
+      "assay": "single-nucleus RNA-seq",
+      "scope": "snRNA-seq companion series for HESTA atlas",
+      "raw_data_accession": "HRA017541",
+      "status": "SOURCE_VERIFIED_PUBLICATION_DATA_AVAILABILITY",
+      "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE325829"
+    },
+    {
+      "accession": "GSE126398",
+      "organism": "Mus musculus",
+      "assay": "Isl1 ChIP-seq",
+      "scope": "E8.25-E9.0 anterior embryo",
+      "samples": [
+        "GSM3597759",
+        "GSM3597760"
+      ],
+      "status": "SOURCE_VERIFIED_METADATA",
+      "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE126398"
+    },
+    {
+      "accession": "GSE126400",
+      "organism": "Mus musculus",
+      "assay": "Isl1 ChIP-seq",
+      "scope": "Day-5 cardiac progenitor cells",
+      "samples": [
+        "GSM3597783",
+        "GSM3597784",
+        "GSM3597785"
+      ],
+      "status": "SOURCE_VERIFIED_METADATA",
+      "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE126400"
+    },
+    {
+      "accession": "GSE81815",
+      "organism": "Mus musculus",
+      "assay": "ATAC-seq",
+      "scope": "CPC ATAC context in Gao et al. project",
+      "status": "PRIOR_REPOSITORY_SOURCE_REGISTER; RECONFIRM_SAMPLE_MAP_BEFORE_DOWNLOAD",
+      "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE81815"
+    },
+    {
+      "accession": "GSE110436",
+      "organism": "Mus musculus",
+      "assay": "ATAC-seq",
+      "scope": "Embryo ATAC context in Gao et al. project",
+      "status": "PRIOR_REPOSITORY_SOURCE_REGISTER; RECONFIRM_SAMPLE_MAP_BEFORE_DOWNLOAD",
+      "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE110436"
+    },
+    {
+      "accession": "GSE108879",
+      "organism": "Mus musculus",
+      "assay": "single-cell RNA-seq",
+      "scope": "SHF lineage deployment and CPC differentiation",
+      "status": "SOURCE_VERIFIED_SERIES_METADATA",
+      "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE108879"
+    },
+    {
+      "accession": "GSE59033",
+      "organism": "Mus musculus",
+      "assay": "microarray and single-cell RT-PCR lineage analysis",
+      "scope": "early FHF/SHF lineage restriction",
+      "status": "SOURCE_VERIFIED_SERIES_METADATA",
+      "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE59033"
+    },
+    {
+      "accession": "GSE267719",
+      "organism": "Mus musculus",
+      "assay": "single-cell RNA-seq",
+      "scope": "Wnt2-CreERT2 cardiopulmonary progenitor allocation",
+      "status": "SOURCE_VERIFIED_SAMPLE_METADATA; SUPPLEMENTARY_FILE_AVAILABILITY_CHECK_REQUIRED",
+      "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE267719"
+    },
+    {
+      "accession": "GSE216019",
+      "organism": "Homo sapiens",
+      "assay": "single-cell RNA-seq",
+      "scope": "fetal/adult epicardium comparison",
+      "status": "PUBLIC_PROCESSED_H5AD_EXPLORER_REPORTED; EXACT_FILE_PROVENANCE_PENDING",
+      "source": "https://sinha.stemcells.cam.ac.uk/"
+    },
+    {
+      "accession": "HESTA-CODE",
+      "type": "analysis code",
+      "organism": "Homo sapiens",
+      "scope": "published HESTA analysis scripts",
+      "status": "PUBLIC_GITHUB_REPOSITORY_OBSERVED",
+      "source": "https://github.com/Yuejiao2025/HESTA"
+    }
+  ],
+  "limitations": [
+    "No H5AD, CSV, GEF, FASTQ or supplementary XLSX bytes downloaded in this intake commit.",
+    "GSM9629329 sample-level sex, exact file name and size are not asserted.",
+    "GSE326326 aggregate 2.2 TB archive must not be downloaded wholesale.",
+    "GSE325829 is snRNA-seq, not spatial Stereo-seq; keep modalities distinct."
+  ]
+}
