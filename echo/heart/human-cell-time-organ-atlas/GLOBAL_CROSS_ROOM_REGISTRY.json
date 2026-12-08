@@ -742,6 +742,54 @@
       "year": 2026,
       "url": "https://doi.org/10.1021/acs.analchem.6c00257",
       "source_type": "primary_methods"
+    },
+    {
+      "source_id": "SRC_H2_GC_HYDROGENASE_NATIVE_2026",
+      "title": "A Gas Chromatography-Based Workflow Leads to the Detection of Hydrogenase Activity in Native Bacteria",
+      "year": 2026,
+      "source_type": "peer_reviewed_primary_research",
+      "url": "https://doi.org/10.1002/cbic.70545",
+      "scope": "Direct GC measurement of H2 conversion in native bacterial fractions; molecular evidence and flux remain separate."
+    },
+    {
+      "source_id": "SRC_GUT_HYDROGENASE_GC_2025",
+      "title": "A widespread hydrogenase supports fermentative growth of gut bacteria in healthy people",
+      "year": 2025,
+      "source_type": "peer_reviewed_primary_research",
+      "url": "https://www.nature.com/articles/s41564-025-02154-w",
+      "scope": "Gut microbial hydrogenase and GC-based H2 measurement; does not establish host clinical benefit."
+    },
+    {
+      "source_id": "SRC_BIOH2_ANALYTICAL_PROCEDURES_2021",
+      "title": "Analytical procedures, data reporting and selected reference values for biological hydrogen production",
+      "year": 2021,
+      "source_type": "peer_reviewed_review",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0961953421000519",
+      "scope": "Biological H2 reporting, substrate/product measurements and analytical metadata."
+    },
+    {
+      "source_id": "SRC_BIOH2_STANDARDIZED_PROTOCOL_2020",
+      "title": "Standardized protocol for determination of biohydrogen potential",
+      "year": 2020,
+      "source_type": "peer_reviewed_methods",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6993000/",
+      "scope": "Cumulative H2, calibration and substrate/product balance methods."
+    },
+    {
+      "source_id": "SRC_H2_GAS_QUANTIFICATION_REVIEW_2023",
+      "title": "Monitoring, analysis, and quantification of hydrogen from biomass and biowaste: A review",
+      "year": 2023,
+      "source_type": "peer_reviewed_review",
+      "url": "https://doi.org/10.1016/j.ijhydene.2023.03.071",
+      "scope": "Gas mixture composition, standards, calibration and analytical selection."
+    },
+    {
+      "source_id": "SRC_ISO7383_2_2024",
+      "title": "ISO 7383-2:2024 Hydrogen nanobubble dispersion — Measurement methods",
+      "year": 2024,
+      "source_type": "technical_standard",
+      "url": "https://www.iso.org/standard/7383-2.html",
+      "scope": "GC calibration curve and headspace/pressure/temperature/solution-volume reporting context; scope is nanobubble dispersions, not a universal biological assay standard."
     }
   ],
   "nodes": [
@@ -7446,6 +7494,241 @@
         "Microbial H2 production is not human host biosynthesis.",
         "Gene abundance/transcripts do not prove gas flux or clinical benefit."
       ]
+    },
+    {
+      "node_id": "N001:NODE:H2_DATA_VALIDATION_ENGINE",
+      "canonical_label": "H2_DATA_VALIDATION_ENGINE",
+      "legacy_local_id": "H2_DATA_VALIDATION_ENGINE",
+      "room_codes": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_H2_GC_HYDROGENASE_NATIVE_2026",
+        "SRC_GUT_HYDROGENASE_GC_2025",
+        "SRC_BIOH2_ANALYTICAL_PROCEDURES_2021",
+        "SRC_BIOH2_STANDARDIZED_PROTOCOL_2020",
+        "SRC_H2_GAS_QUANTIFICATION_REVIEW_2023",
+        "SRC_ISO7383_2_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "METHOD_SUPPORTED_SOFTWARE_SPECIFICATION; NO_LOCAL_DATA",
+      "description": "Offline integrated O2/CO2/H2 QC engine; software specification only.",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_EXPERIMENTAL_SAMPLE"
+    },
+    {
+      "node_id": "N001:NODE:H2_INVENTORY_TIME_SERIES",
+      "canonical_label": "H2_INVENTORY_TIME_SERIES",
+      "legacy_local_id": "H2_INVENTORY_TIME_SERIES",
+      "room_codes": [
+        "03",
+        "04",
+        "06"
+      ],
+      "source_id": [
+        "SRC_H2_GC_HYDROGENASE_NATIVE_2026",
+        "SRC_GUT_HYDROGENASE_GC_2025",
+        "SRC_BIOH2_ANALYTICAL_PROCEDURES_2021",
+        "SRC_BIOH2_STANDARDIZED_PROTOCOL_2020",
+        "SRC_H2_GAS_QUANTIFICATION_REVIEW_2023",
+        "SRC_ISO7383_2_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "METHOD_SUPPORTED_SOFTWARE_SPECIFICATION; NO_LOCAL_DATA",
+      "description": "Time-resolved H2 gas and optional measured dissolved inventory.",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_EXPERIMENTAL_SAMPLE"
+    },
+    {
+      "node_id": "N001:NODE:H2_GAS_COMPOSITION",
+      "canonical_label": "H2_GAS_COMPOSITION",
+      "legacy_local_id": "H2_GAS_COMPOSITION",
+      "room_codes": [
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_H2_GC_HYDROGENASE_NATIVE_2026",
+        "SRC_GUT_HYDROGENASE_GC_2025",
+        "SRC_BIOH2_ANALYTICAL_PROCEDURES_2021",
+        "SRC_BIOH2_STANDARDIZED_PROTOCOL_2020",
+        "SRC_H2_GAS_QUANTIFICATION_REVIEW_2023",
+        "SRC_ISO7383_2_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "METHOD_SUPPORTED_SOFTWARE_SPECIFICATION; NO_LOCAL_DATA",
+      "description": "Named gas component mole fractions with explicit wet/dry basis.",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_EXPERIMENTAL_SAMPLE"
+    },
+    {
+      "node_id": "N001:NODE:H2_PRODUCTION_FLUX",
+      "canonical_label": "H2_PRODUCTION_FLUX",
+      "legacy_local_id": "H2_PRODUCTION_FLUX",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_H2_GC_HYDROGENASE_NATIVE_2026",
+        "SRC_GUT_HYDROGENASE_GC_2025",
+        "SRC_BIOH2_ANALYTICAL_PROCEDURES_2021",
+        "SRC_BIOH2_STANDARDIZED_PROTOCOL_2020",
+        "SRC_H2_GAS_QUANTIFICATION_REVIEW_2023",
+        "SRC_ISO7383_2_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "METHOD_SUPPORTED_SOFTWARE_SPECIFICATION; NO_LOCAL_DATA",
+      "description": "Method-backed gross H2 production stream.",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_EXPERIMENTAL_SAMPLE"
+    },
+    {
+      "node_id": "N001:NODE:H2_UPTAKE_FLUX",
+      "canonical_label": "H2_UPTAKE_FLUX",
+      "legacy_local_id": "H2_UPTAKE_FLUX",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_H2_GC_HYDROGENASE_NATIVE_2026",
+        "SRC_GUT_HYDROGENASE_GC_2025",
+        "SRC_BIOH2_ANALYTICAL_PROCEDURES_2021",
+        "SRC_BIOH2_STANDARDIZED_PROTOCOL_2020",
+        "SRC_H2_GAS_QUANTIFICATION_REVIEW_2023",
+        "SRC_ISO7383_2_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "METHOD_SUPPORTED_SOFTWARE_SPECIFICATION; NO_LOCAL_DATA",
+      "description": "Method-backed gross H2 uptake/consumption stream.",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_EXPERIMENTAL_SAMPLE"
+    },
+    {
+      "node_id": "N001:NODE:HYDROGENASE_EVIDENCE",
+      "canonical_label": "HYDROGENASE_EVIDENCE",
+      "legacy_local_id": "HYDROGENASE_EVIDENCE",
+      "room_codes": [
+        "01",
+        "05"
+      ],
+      "source_id": [
+        "SRC_H2_GC_HYDROGENASE_NATIVE_2026",
+        "SRC_GUT_HYDROGENASE_GC_2025",
+        "SRC_BIOH2_ANALYTICAL_PROCEDURES_2021",
+        "SRC_BIOH2_STANDARDIZED_PROTOCOL_2020",
+        "SRC_H2_GAS_QUANTIFICATION_REVIEW_2023",
+        "SRC_ISO7383_2_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "METHOD_SUPPORTED_SOFTWARE_SPECIFICATION; NO_LOCAL_DATA",
+      "description": "Gene, transcript, protein and activity evidence kept as distinct levels.",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_EXPERIMENTAL_SAMPLE"
+    },
+    {
+      "node_id": "N001:NODE:HYDROGEN_ATOM_BALANCE",
+      "canonical_label": "HYDROGEN_ATOM_BALANCE",
+      "legacy_local_id": "HYDROGEN_ATOM_BALANCE",
+      "room_codes": [
+        "03"
+      ],
+      "source_id": [
+        "SRC_H2_GC_HYDROGENASE_NATIVE_2026",
+        "SRC_GUT_HYDROGENASE_GC_2025",
+        "SRC_BIOH2_ANALYTICAL_PROCEDURES_2021",
+        "SRC_BIOH2_STANDARDIZED_PROTOCOL_2020",
+        "SRC_H2_GAS_QUANTIFICATION_REVIEW_2023",
+        "SRC_ISO7383_2_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "METHOD_SUPPORTED_SOFTWARE_SPECIFICATION; NO_LOCAL_DATA",
+      "description": "Hydrogen atom molar input/output/accumulation balance.",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_EXPERIMENTAL_SAMPLE"
     }
   ],
   "relationships": [
@@ -10178,6 +10461,209 @@
         "Do not infer clinical benefit or production yield from pathway presence alone."
       ],
       "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:H2_VALIDATION:01",
+      "source_room": "01",
+      "from": "H2_DATA_VALIDATION_ENGINE",
+      "to": "H2_INVENTORY_TIME_SERIES",
+      "relation_type": "H2_INVENTORY_QC_GATE",
+      "normalized_relation_type": "H2_INVENTORY_QC_GATE",
+      "from_node_id": "N001:NODE:H2_DATA_VALIDATION_ENGINE",
+      "to_node_ids": [
+        "N001:NODE:H2_INVENTORY_TIME_SERIES"
+      ],
+      "source_id": [
+        "SRC_H2_GC_HYDROGENASE_NATIVE_2026",
+        "SRC_GUT_HYDROGENASE_GC_2025",
+        "SRC_BIOH2_ANALYTICAL_PROCEDURES_2021",
+        "SRC_BIOH2_STANDARDIZED_PROTOCOL_2020",
+        "SRC_H2_GAS_QUANTIFICATION_REVIEW_2023",
+        "SRC_ISO7383_2_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "METHOD_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_EXPERIMENTAL_VALIDATION",
+      "validation_status": "CODE_AUTHORED; TESTS_NOT_YET_RUN",
+      "validation_notes": [
+        "Structural/software cross-link only; no biological causality inferred.",
+        "Gross H2 production and uptake require separate method-backed streams.",
+        "Hydrogenase molecular evidence is not a substitute for measured H2 flux.",
+        "Species and host/microbe boundaries must remain explicit."
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:H2_VALIDATION:02",
+      "source_room": "03",
+      "from": "H2_INVENTORY_TIME_SERIES",
+      "to": "H2_GAS_COMPOSITION",
+      "relation_type": "GAS_PHASE_COMPOSITION_AND_INVENTORY",
+      "normalized_relation_type": "GAS_PHASE_COMPOSITION_AND_INVENTORY",
+      "from_node_id": "N001:NODE:H2_INVENTORY_TIME_SERIES",
+      "to_node_ids": [
+        "N001:NODE:H2_GAS_COMPOSITION"
+      ],
+      "source_id": [
+        "SRC_H2_GC_HYDROGENASE_NATIVE_2026",
+        "SRC_GUT_HYDROGENASE_GC_2025",
+        "SRC_BIOH2_ANALYTICAL_PROCEDURES_2021",
+        "SRC_BIOH2_STANDARDIZED_PROTOCOL_2020",
+        "SRC_H2_GAS_QUANTIFICATION_REVIEW_2023",
+        "SRC_ISO7383_2_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "METHOD_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_EXPERIMENTAL_VALIDATION",
+      "validation_status": "CODE_AUTHORED; TESTS_NOT_YET_RUN",
+      "validation_notes": [
+        "Structural/software cross-link only; no biological causality inferred.",
+        "Gross H2 production and uptake require separate method-backed streams.",
+        "Hydrogenase molecular evidence is not a substitute for measured H2 flux.",
+        "Species and host/microbe boundaries must remain explicit."
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:H2_VALIDATION:03",
+      "source_room": "03",
+      "from": "H2_PRODUCTION_FLUX",
+      "to": "H2_UPTAKE_FLUX",
+      "relation_type": "GROSS_PRODUCTION_AND_UPTAKE_SEPARATE_STREAMS",
+      "normalized_relation_type": "GROSS_PRODUCTION_AND_UPTAKE_SEPARATE_STREAMS",
+      "from_node_id": "N001:NODE:H2_PRODUCTION_FLUX",
+      "to_node_ids": [
+        "N001:NODE:H2_UPTAKE_FLUX"
+      ],
+      "source_id": [
+        "SRC_H2_GC_HYDROGENASE_NATIVE_2026",
+        "SRC_GUT_HYDROGENASE_GC_2025",
+        "SRC_BIOH2_ANALYTICAL_PROCEDURES_2021",
+        "SRC_BIOH2_STANDARDIZED_PROTOCOL_2020",
+        "SRC_H2_GAS_QUANTIFICATION_REVIEW_2023",
+        "SRC_ISO7383_2_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "METHOD_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_EXPERIMENTAL_VALIDATION",
+      "validation_status": "CODE_AUTHORED; TESTS_NOT_YET_RUN",
+      "validation_notes": [
+        "Structural/software cross-link only; no biological causality inferred.",
+        "Gross H2 production and uptake require separate method-backed streams.",
+        "Hydrogenase molecular evidence is not a substitute for measured H2 flux.",
+        "Species and host/microbe boundaries must remain explicit."
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:H2_VALIDATION:04",
+      "source_room": "01",
+      "from": "HYDROGENASE_EVIDENCE",
+      "to": "H2_PRODUCTION_FLUX",
+      "relation_type": "MOLECULAR_EVIDENCE_NOT_FLUX",
+      "normalized_relation_type": "MOLECULAR_EVIDENCE_NOT_FLUX",
+      "from_node_id": "N001:NODE:HYDROGENASE_EVIDENCE",
+      "to_node_ids": [
+        "N001:NODE:H2_PRODUCTION_FLUX"
+      ],
+      "source_id": [
+        "SRC_H2_GC_HYDROGENASE_NATIVE_2026",
+        "SRC_GUT_HYDROGENASE_GC_2025",
+        "SRC_BIOH2_ANALYTICAL_PROCEDURES_2021",
+        "SRC_BIOH2_STANDARDIZED_PROTOCOL_2020",
+        "SRC_H2_GAS_QUANTIFICATION_REVIEW_2023",
+        "SRC_ISO7383_2_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "METHOD_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_EXPERIMENTAL_VALIDATION",
+      "validation_status": "CODE_AUTHORED; TESTS_NOT_YET_RUN",
+      "validation_notes": [
+        "Structural/software cross-link only; no biological causality inferred.",
+        "Gross H2 production and uptake require separate method-backed streams.",
+        "Hydrogenase molecular evidence is not a substitute for measured H2 flux.",
+        "Species and host/microbe boundaries must remain explicit."
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:H2_VALIDATION:05",
+      "source_room": "03",
+      "from": "H2_INVENTORY_TIME_SERIES",
+      "to": "HYDROGEN_ATOM_BALANCE",
+      "relation_type": "TIME_RESOLVED_HYDROGEN_ATOM_ACCOUNTING",
+      "normalized_relation_type": "TIME_RESOLVED_HYDROGEN_ATOM_ACCOUNTING",
+      "from_node_id": "N001:NODE:H2_INVENTORY_TIME_SERIES",
+      "to_node_ids": [
+        "N001:NODE:HYDROGEN_ATOM_BALANCE"
+      ],
+      "source_id": [
+        "SRC_H2_GC_HYDROGENASE_NATIVE_2026",
+        "SRC_GUT_HYDROGENASE_GC_2025",
+        "SRC_BIOH2_ANALYTICAL_PROCEDURES_2021",
+        "SRC_BIOH2_STANDARDIZED_PROTOCOL_2020",
+        "SRC_H2_GAS_QUANTIFICATION_REVIEW_2023",
+        "SRC_ISO7383_2_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "METHOD_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_EXPERIMENTAL_VALIDATION",
+      "validation_status": "CODE_AUTHORED; TESTS_NOT_YET_RUN",
+      "validation_notes": [
+        "Structural/software cross-link only; no biological causality inferred.",
+        "Gross H2 production and uptake require separate method-backed streams.",
+        "Hydrogenase molecular evidence is not a substitute for measured H2 flux.",
+        "Species and host/microbe boundaries must remain explicit."
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:H2_VALIDATION:06",
+      "source_room": "01",
+      "from": "H2_DATA_VALIDATION_ENGINE",
+      "to": "H2_DATA_VALIDATION_ENGINE",
+      "relation_type": "O2_CO2_H2_INTEGRATED_QC_COMPOSITION",
+      "normalized_relation_type": "O2_CO2_H2_INTEGRATED_QC_COMPOSITION",
+      "from_node_id": "N001:NODE:H2_DATA_VALIDATION_ENGINE",
+      "to_node_ids": [
+        "N001:NODE:H2_DATA_VALIDATION_ENGINE"
+      ],
+      "source_id": [
+        "SRC_H2_GC_HYDROGENASE_NATIVE_2026",
+        "SRC_GUT_HYDROGENASE_GC_2025",
+        "SRC_BIOH2_ANALYTICAL_PROCEDURES_2021",
+        "SRC_BIOH2_STANDARDIZED_PROTOCOL_2020",
+        "SRC_H2_GAS_QUANTIFICATION_REVIEW_2023",
+        "SRC_ISO7383_2_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "METHOD_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_EXPERIMENTAL_VALIDATION",
+      "validation_status": "CODE_AUTHORED; TESTS_NOT_YET_RUN",
+      "validation_notes": [
+        "Structural/software cross-link only; no biological causality inferred.",
+        "Gross H2 production and uptake require separate method-backed streams.",
+        "Hydrogenase molecular evidence is not a substitute for measured H2 flux.",
+        "Species and host/microbe boundaries must remain explicit."
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:H2_VALIDATION:07",
+      "source_room": "02",
+      "from": "HUMANIN",
+      "to": "HYDROGENASE_EVIDENCE",
+      "relation_type": "SPECIES_AND_MECHANISM_FIREWALL_NO_MDP_TO_H2_INFERENCE",
+      "normalized_relation_type": "SPECIES_AND_MECHANISM_FIREWALL_NO_MDP_TO_H2_INFERENCE",
+      "from_node_id": "N001:NODE:HUMANIN",
+      "to_node_ids": [
+        "N001:NODE:HYDROGENASE_EVIDENCE"
+      ],
+      "source_id": [
+        "SRC_H2_GC_HYDROGENASE_NATIVE_2026",
+        "SRC_GUT_HYDROGENASE_GC_2025",
+        "SRC_BIOH2_ANALYTICAL_PROCEDURES_2021",
+        "SRC_BIOH2_STANDARDIZED_PROTOCOL_2020",
+        "SRC_H2_GAS_QUANTIFICATION_REVIEW_2023",
+        "SRC_ISO7383_2_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "METHOD_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_EXPERIMENTAL_VALIDATION",
+      "validation_status": "CODE_AUTHORED; TESTS_NOT_YET_RUN",
+      "validation_notes": [
+        "Structural/software cross-link only; no biological causality inferred.",
+        "Gross H2 production and uptake require separate method-backed streams.",
+        "Hydrogenase molecular evidence is not a substitute for measured H2 flux.",
+        "Species and host/microbe boundaries must remain explicit."
+      ]
     }
   ],
   "audit_summary": {
@@ -10240,7 +10726,10 @@
       "GRCh38.p14 × RHNumtS.2 × MTRNR2L sequence alignment work package created; actual alignment NOT_RUN because exact assembly FASTA and RHNumtS.2 supplementary workbook were not retrieved and verified.",
       "Reference assets appended: NC_012920.1 FASTA mirror; RHNumtS-derived hg19 BED; partial GRCh38-labelled BED derivative. Official NCBI full-byte verification, original RHNumtS.2 XLS retrieval and full GRCh38.p14 FASTA download remain pending.",
       "Original RHNumtS.2 XLS and full GRCh38.p14 FASTA have a manual GitHub Actions acquisition workflow authored; workflow has not yet been executed, so both downloads remain pending.",
-      "The original workbook is hg18. Liftover, MDP sequence alignment, NUMT exclusion and genomic-origin promotion remain NOT_RUN / U_HOLD."
+      "The original workbook is hg18. Liftover, MDP sequence alignment, NUMT exclusion and genomic-origin promotion remain NOT_RUN / U_HOLD.",
+      "Integrated H2 extension authored; no experimental H2 measurements or instrument calibrations supplied.",
+      "Hydrogenase molecular evidence does not establish H2 production/uptake flux; direct H2 measurements remain separate.",
+      "Hydrogen atom balance requires a complete system boundary and uncertainty-derived tolerance."
     ],
     "mdp_orf_coordinate_audit": {
       "audit_file": "MDP_ORF_NUMT_COORDINATE_AUDIT.json",
@@ -10251,11 +10740,11 @@
       "numt_exclusion": "NOT_RUN",
       "genomic_origin_grade": "U_HOLD"
     },
-    "node_count": 215,
-    "relationship_count": 125,
-    "source_count": 79,
+    "node_count": 222,
+    "relationship_count": 132,
+    "source_count": 85,
     "generated_on": "2026-12-08",
-    "status": "APPEND_ONLY; ACQUISITION_PENDING; BIOLOGICAL_ORIGIN_HOLD",
+    "status": "APPEND_ONLY; H2_VALIDATION_ENGINE_ADDED; TEST_EXECUTION_PENDING; NO_EXPERIMENTAL_DATA",
     "latest_research_cycle": {
       "cycle_id": "N001-RESEARCH-CYCLE-2026-12-08-02",
       "date": "2026-12-08",
@@ -10320,5 +10809,26 @@
       "scientific_correction": "O2 originates from water oxidation; CO2 fixation is a distinct reaction network."
     },
     "last_cycle": "N001-HYDROGEN-RESEARCH-SYSTEM-2026-12-08"
+  },
+  "hydrogen_validation_module": {
+    "cycle_id": "N001-HYDROGEN-DATA-VALIDATION-2026-12-08",
+    "date": "2026-12-08",
+    "engine": "research/mitochondria-vesicle-cell-time/n001_hydrogen_data_validation.py",
+    "schema": "research/mitochondria-vesicle-cell-time/n001_hydrogen_validation_input.schema.json",
+    "tests": "research/mitochondria-vesicle-cell-time/tests/test_n001_hydrogen_data_validation.py",
+    "workflow": ".github/workflows/n001-integrated-o2-co2-h2-validation.yml",
+    "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/15",
+    "new_nodes": 7,
+    "new_relationships": 7,
+    "new_sources": [
+      "SRC_H2_GC_HYDROGENASE_NATIVE_2026",
+      "SRC_GUT_HYDROGENASE_GC_2025",
+      "SRC_BIOH2_ANALYTICAL_PROCEDURES_2021",
+      "SRC_BIOH2_STANDARDIZED_PROTOCOL_2020",
+      "SRC_H2_GAS_QUANTIFICATION_REVIEW_2023",
+      "SRC_ISO7383_2_2024"
+    ],
+    "rooms_updated": 6,
+    "status": "CODE_AUTHORED; CI_NOT_YET_VERIFIED; NO_EXPERIMENTAL_DATA"
   }
 }
