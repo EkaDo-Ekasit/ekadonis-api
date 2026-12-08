@@ -1,0 +1,175 @@
+{
+  "schema": "N001_COMPOUND_REFERENCE",
+  "record_id": "N001-KMNO4-REF-001",
+  "title": "Potassium Permanganate — Compound, Redox Context and Safety Reference",
+  "status": "REFERENCE_ONLY",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "identity": {
+    "name": "potassium permanganate",
+    "formula": "KMnO4",
+    "cas_number": "7722-64-7",
+    "pubchem_cid": 516875,
+    "molecular_weight_g_mol": 158.034,
+    "classification": "inorganic potassium salt / strong oxidizing agent"
+  },
+  "species_firewall": [
+    {
+      "formula": "KMnO4",
+      "name": "potassium permanganate",
+      "distinction": "ionic compound comprising K+ and MnO4−; not elemental manganese or a nutritional manganese salt"
+    },
+    {
+      "formula": "K+",
+      "name": "potassium cation",
+      "distinction": "counterion in the compound; not a source of biological potassium status by itself"
+    },
+    {
+      "formula": "MnO4−",
+      "name": "permanganate anion",
+      "manganese_oxidation_state": "+7",
+      "distinction": "strong oxidizing species; distinct from biologically relevant Mn2+/Mn3+"
+    },
+    {
+      "formula": "Mn2+",
+      "name": "manganese(II)",
+      "distinction": "biologically relevant manganese species; not interchangeable with permanganate"
+    },
+    {
+      "formula": "Mn3+",
+      "name": "manganese(III)",
+      "distinction": "redox-active manganese state; ligand and protein environment matter"
+    },
+    {
+      "formula": "MnSOD/SOD2",
+      "name": "manganese superoxide dismutase",
+      "distinction": "mitochondrial enzyme with manganese active site; not KMnO4 and not a free manganese pool"
+    }
+  ],
+  "chemistry": {
+    "structure": "Ionic salt: K+ and tetrahedral MnO4−.",
+    "oxidation_state": "Manganese is +7 in MnO4−.",
+    "redox": "Permanganate is a strong oxidant. Reduction products/speciation depend on chemical environment and pH; this record intentionally omits reaction recipes, reagent pairings, concentrations and procedures.",
+    "physical_description": "Dark purple crystalline solid; water solubility is reported by ILO/WHO ICSC.",
+    "identity_boundary": "A compound-level record. Do not infer the biological behavior of Mn2+, Mn3+, MnSOD, or dietary manganese from KMnO4 properties."
+  },
+  "hazards": {
+    "primary": [
+      "strong oxidizer; can intensify fire",
+      "harmful if swallowed",
+      "corrosive/serious eye and skin injury classifications are reported by authoritative chemical registries",
+      "dust may harm respiratory tract",
+      "very toxic to aquatic life with long-lasting effects"
+    ],
+    "classification_reference": [
+      "Oxidizing solid, Category 2 (ECHA classification as represented by PubChem)",
+      "Acute oral toxicity Category 4",
+      "Aquatic Acute 1 and Aquatic Chronic 1"
+    ],
+    "exposure_routes": [
+      "ingestion",
+      "skin or eye contact",
+      "inhalation of dust or aerosol"
+    ],
+    "response_boundary": "For actual exposure, contact local emergency services or a poison center and follow the current product SDS and professional medical advice. This record is not an emergency treatment guide.",
+    "environmental_boundary": "Do not discharge KMnO4 or KMnO4-containing waste to drains, soil, or waterways; follow applicable hazardous-waste requirements and institutional procedures."
+  },
+  "applications_context": {
+    "broad_uses": [
+      "oxidation reagent in controlled industrial/laboratory settings",
+      "disinfection and water-treatment contexts"
+    ],
+    "boundary": "Applications are listed for identification only. No synthesis, purification, dosing, water-treatment recipe, mixing, storage optimization, or reaction instructions are provided."
+  },
+  "biology_firewall": {
+    "nutritional_status": "KMnO4 is not a nutritional manganese supplement and must never be used to meet manganese requirements.",
+    "MnSOD": "MnSOD/SOD2 uses a manganese center in a regulated enzyme environment; this does not imply permanganate can support, activate, or replenish the enzyme.",
+    "mitochondrial_redox": "No direct biological benefit or mitochondrial performance effect is inferred from the oxidizing property of permanganate.",
+    "homeostasis": "Manganese homeostasis concerns regulated uptake, transport, binding and excretion of biologically available manganese species; KMnO4 is a chemically distinct oxidant.",
+    "evidence_boundary": "No claims are made about therapeutic, systemic, cellular, vesicular, peptide, or organ-level benefit."
+  },
+  "governance": [
+    "ADD_MORE_NEVER_ERASE",
+    "VERIFY_BEFORE_INTEGRATION",
+    "USER_PROVIDED_NOT_EQUAL_VERIFIED",
+    "UNKNOWN_SOURCE_HOLD",
+    "SIMULATION_ONLY",
+    "SYNTHETIC_DATA_SEPARATE_FROM_MEASURED_DATA"
+  ],
+  "safety_exclusions": [
+    "NO_KMNO4_SYNTHESIS",
+    "NO_PREPARATION_OR_PURIFICATION",
+    "NO_REACTION_RECIPES_OR_REAGENT_PAIRINGS",
+    "NO_CONCENTRATION_OR_DOSE_INSTRUCTIONS",
+    "NO_MIXING_OR_COMPATIBILITY_PROCEDURES",
+    "NO_HOME_WATER_TREATMENT_PROTOCOL",
+    "NO_EXPOSURE_GENERATION",
+    "NO_MEDICAL_OR_NUTRITIONAL_USE",
+    "NO_WASTE_DISPOSAL_HOWTO_BEYOND_REGULATORY_REFERRAL"
+  ],
+  "source_register": [
+    {
+      "id": "PUBCHEM-KMNO4",
+      "organization": "NIH PubChem",
+      "title": "Potassium Permanganate, CID 516875",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/516875",
+      "supports": [
+        "formula",
+        "molecular weight",
+        "CAS",
+        "compound identity",
+        "hazard summary",
+        "GHS hazard classifications"
+      ]
+    },
+    {
+      "id": "ILO-ICSC-0672",
+      "organization": "ILO / WHO",
+      "title": "International Chemical Safety Card 0672 — Potassium Permanganate",
+      "url": "https://www.ilo.org/dyn/icsc/showcard.display?p_card_id=0672&p_lang=en&p_version=2",
+      "supports": [
+        "physical description",
+        "strong oxidant classification",
+        "exposure routes",
+        "acute effects"
+      ]
+    },
+    {
+      "id": "ECHA-KMNO4",
+      "organization": "European Chemicals Agency",
+      "title": "Potassium permanganate classification and obligations",
+      "url": "https://echa.europa.eu/legislation-obligation/-/obligations/100.028.874",
+      "supports": [
+        "EU CLP hazard classes",
+        "oxidizing and environmental hazard classification"
+      ]
+    },
+    {
+      "id": "N001-MN-REF-001",
+      "organization": "NEBULA N-001 internal reference",
+      "title": "Manganese element reference",
+      "url": "",
+      "supports": [
+        "Mn/Mn2+/Mn3+/MnO2/MnSO4/MnSOD species separation"
+      ],
+      "status": "INTERNAL_CROSS_REFERENCE"
+    }
+  ],
+  "crosslinks": [
+    {
+      "target": "N001-MN-REF-001",
+      "relationship": "compound-to-element species firewall",
+      "status": "STRUCTURAL_ONLY"
+    },
+    {
+      "target": "N001-ION-MATRIX-001",
+      "relationship": "Mn node; prohibit treating permanganate as nutritional Mn2+",
+      "status": "STRUCTURAL_ONLY"
+    },
+    {
+      "target": "N001-MITOCHONDRIAL-REDOX",
+      "relationship": "MnSOD contextual link only; no causal or therapeutic inference",
+      "status": "HOLD_FOR_EVIDENCE"
+    }
+  ]
+}
