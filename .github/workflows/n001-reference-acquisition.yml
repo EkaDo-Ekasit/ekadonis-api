@@ -2,6 +2,10 @@ name: N001 reference acquisition (RHNumtS.2 + GRCh38.p14)
 
 on:
   workflow_dispatch:
+  push:
+    branches: [n001-bridge-live]
+    paths:
+      - '.github/workflows/n001-reference-acquisition.yml'
 
 permissions:
   contents: read
