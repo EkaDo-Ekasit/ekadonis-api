@@ -66,3 +66,28 @@ External crosswalk references:
 - Mouse mm9 / GCF_000001635.18: https://epd.expasy.org/mga/AssemblyTable.html
 - Human GRCh38.p12 / GCF_000001405.38: https://rdrr.io/bioc/GenomeInfoDb/src/inst/registered/NCBI_assemblies/Homo_sapiens.R
 - NCBI assembly and sequence report fields: https://www.ncbi.nlm.nih.gov/datasets/docs/v2/reference-docs/data-reports/genome-assembly/ and https://ncbi.nlm.nih.gov/datasets/docs/v2/reference-docs/data-reports/genome-sequence/
+
+
+## RUN034 external evidence addendum — nucleotide-level reference checks
+Recorded: 2026-12-08
+
+### NCBI assembly package and sequence report
+NCBI Datasets genome packages can include the genomic FASTA, GFF3/GTF annotation, assembly data report, and per-sequence JSONL report. The sequence report provides sequence accession, UCSC-style name, chromosome label, molecule type, assembly unit, role, and sequence length. The package includes checksums. RUN034 requests the historical mouse assembly accession GCF_000001635.18 and retains the assembly accession as the controlling identifier.
+
+References:
+- https://www.ncbi.nlm.nih.gov/datasets/docs/v2/reference-docs/data-packages/genome/
+- https://www.ncbi.nlm.nih.gov/datasets/docs/v2/reference-docs/data-reports/genome-sequence/
+- https://www.ncbi.nlm.nih.gov/datasets/docs/v2/reference-docs/file-formats/annotation-files/about-ncbi-gff3/
+- https://ncbi.nlm.nih.gov/datasets/docs/v2/data-processing/policies-annotation/genomeftp/
+
+### Coordinate and sequence interpretation
+- BED source intervals: 0-based, half-open [start,end).
+- GFF3 source features: 1-based, closed; convert to [start-1,end) only when slicing a 0-based FASTA representation.
+- Sequence-level validation requires the sequence accession and interval to resolve to the exact assembly FASTA, with extracted length equal to the expected interval length.
+- Per-interval SHA-256 is a reproducibility fingerprint for the extracted reference sequence; it is not a biological activity score or proof of regulatory function.
+- A coordinate label such as chr1 is not sufficient on its own when an assembly sequence accession is available.
+
+### RUN034 scope guard
+RUN034 performs reference-slice checks for explicitly declared mm9 BED peak sources and NCBI GFF3 gene features. GSE126400 ISL1 peak coordinates remain HOLD until their source convention is independently resolved. Human HESTA GRCh38.p12 is maintained in a separate species/assembly firewall. No direct mouse-human coordinate join or liftover is allowed.
+
+ATAC accessibility and transcription-factor occupancy are not synonymous with enhancer annotation. Enhancer labels and enhancer-to-gene links remain HOLD until a source catalogue for the same species and assembly is independently validated.
