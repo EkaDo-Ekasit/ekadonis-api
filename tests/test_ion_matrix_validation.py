@@ -55,6 +55,11 @@ class IonMatrixValidationTests(unittest.TestCase):
     def test_lanthanide_extension_has_eight_elements(self):
         self.assertEqual(len(self.data["lanthanide_extension"]["elements"]), 8)
 
+    def test_lanthanide_routes_cover_m01_to_m06_without_fanout(self):
+        routes = self.data["lanthanide_extension"]["room_routes"]
+        self.assertEqual({item["room"] for item in routes}, {"M01", "M02", "M03", "M04", "M05", "M06"})
+        self.assertEqual(self.data["lanthanide_extension"]["room_route_policy"], "CONCEPTUAL_METADATA_ONLY_NO_AUTOMATIC_FANOUT")
+
     def test_promethium_reuses_existing_reference_pr(self):
         profile = json.loads((MATRIX.parent / "LANTHANIDE_59_66_REFERENCE.json").read_text(encoding="utf-8"))
         pm = next(item for item in profile["elements"] if item["atomic_number"] == 61)
