@@ -460,15 +460,40 @@ def main():
               ["source","source_line","sequence_accession","gene_id","gene_name","start_1based",
                "end_1based_inclusive","start_0based","end_exclusive","strand","status",
                "gff_sha256","sequence_length","sequence_sha256","gc_percent","ambiguous_bases"])
-    write_tsv(OUT / "PEAK_GENE_BODY_OVERLAPS_RUN034.tsv", overlap_rows,
+    write_tsv(OUT / "PEAK_GENE_BODY_OVERLAPS_RUN034.tsv", gene_overlap_rows,
               ["source_id","context","peak_sequence_accession","peak_start_0based",
                "peak_end_exclusive","gene_id","gene_name","gene_start_0based","gene_end_exclusive",
                "overlap_start_0based","overlap_end_exclusive","overlap_bp","link_type",
                "causal_or_enhancer_claim"])
+    write_tsv(OUT / "ENHANCER_NUCLEOTIDE_AUDIT_RUN034.tsv", enhancer_rows,
+              ["source_id","species","taxid","assembly_accession","chromosome_label",
+               "sequence_accession","source_line","range_name","feature_name","object_name",
+               "start_1based","end_1based_inclusive","start_0based","end_exclusive",
+               "coordinate_convention","strand","score","status","sequence_length",
+               "sequence_sha256","gc_percent","ambiguous_bases"])
+    write_tsv(OUT / "PEAK_ENHANCER_OVERLAPS_RUN034.tsv", peak_enhancer_rows,
+              ["peak_source_id","context","peak_sequence_accession","peak_start_0based",
+               "peak_end_exclusive","enhancer_source_id","enhancer_id","enhancer_start_0based",
+               "enhancer_end_exclusive","overlap_start_0based","overlap_end_exclusive",
+               "overlap_bp","link_type","evidence_class","causal_status"])
+    write_tsv(OUT / "FOCS_ENHANCER_PROMOTER_CANDIDATE_LINKS_RUN034.tsv", focs_links,
+              ["source_id","source_line","species","assembly_accession","promoter_id","enhancer_id",
+               "promoter_chromosome_raw","promoter_start_raw","promoter_end_raw",
+               "enhancer_chromosome_raw","enhancer_start_raw","enhancer_end_raw","distance_raw",
+               "gene_symbols","entrez_ids","ensembl_ids","refseq_ids","enhancer_id_match_status",
+               "validated_enhancer_sequence_sha256","enhancer_sequence_status","evidence_class","causal_status"])
+    enhancer_pass = sum(x["status"] == "PASS_EXACT_REFERENCE_SLICE" for x in enhancer_rows)
+    enhancer_held = sum(x["status"] != "PASS_EXACT_REFERENCE_SLICE" for x in enhancer_rows)
     write_tsv(OUT / "ENHANCER_ANNOTATION_STATUS_RUN034.tsv", [{
         "species": MOUSE["species"], "assembly_accession": MOUSE["assembly_accession"],
-        "status": "HOLD_NO_ASSEMBLY_MATCHED_ENHANCER_CATALOGUE_VALIDATED",
-        "rule": "ATAC accessibility and TF binding peaks are not relabelled as enhancers",
+        "status": "FANTOM5_MM9_ENHANCER_SOURCE_CAPTURED_AND_SEQUENCE_AUDITED" if enhancer_rows and enhancer_held == 0 else "HOLD_ENHANCER_COORDINATE_OR_SOURCE_VALIDATION",
+        "source": "FANTOM5 mm9 enhancer GRanges; FOCS mouse mm9 E-P map",
+        "enhancer_intervals": len(enhancer_rows),
+        "exact_reference_slice_pass": enhancer_pass,
+        "held_intervals": enhancer_held,
+        "focs_candidate_links": len(focs_links),
+        "focs_id_matches_to_fantom_granges": sum(x["enhancer_id_match_status"] == "MATCHED_TO_FANTOM5_GRANGES_ID" for x in focs_links),
+        "rule": "FANTOM5 coordinates are putative enhancer positions; FOCS links are inferred candidates, not causal proof",
     }], ["species","assembly_accession","status","rule"])
 
     audit = {
@@ -500,17 +525,25 @@ def main():
             "gene_records": len(gene_rows),
             "gene_pass_exact_reference_slice": sum(x["status"] == "PASS_EXACT_REFERENCE_SLICE" for x in gene_rows),
             "gene_held": sum(not x["status"].startswith("PASS") for x in gene_rows),
-            "positional_gene_body_overlaps": len(overlap_rows),
+            "positional_gene_body_overlaps": len(gene_overlap_rows),
+            "enhancer_records": len(enhancer_rows),
+            "enhancer_pass_exact_reference_slice": enhancer_pass,
+            "enhancer_held": enhancer_held,
+            "peak_enhancer_positional_overlaps": len(peak_enhancer_rows),
+            "focs_candidate_links": len(focs_links),
+            "focs_enhancer_id_matches": sum(x["enhancer_id_match_status"] == "MATCHED_TO_FANTOM5_GRANGES_ID" for x in focs_links),
         },
         "coordinate_policy": {
             "BED": "0-based half-open [start,end)",
             "GFF3": "1-based closed; converted to [start-1,end) only for sequence slicing",
             "GSE126400": "HOLD; source convention unresolved; no coordinates interpreted",
         },
-        "enhancer_status": "HOLD_NO_MATCHED_ENHANCER_CATALOGUE",
+        "enhancer_status": "FANTOM5_MM9_SEQUENCE_AUDITED; FOCS_LINKS_INFERRED_NOT_CAUSAL" if enhancer_rows and enhancer_held == 0 else "HOLD_ENHANCER_COORDINATE_OR_SOURCE_VALIDATION",
         "interpretation_limits": [
             "Exact sequence extraction validates interval-to-reference consistency, not biological function.",
             "Gene-body overlap is positional only and is not an enhancer-to-gene link.",
+            "FANTOM5 enhancer coordinates are putative enhancer annotations; FOCS enhancer-promoter links are inferred candidates, not causal proof.",
+            "FOCS raw interaction coordinates are retained as source fields and are not used for sequence slicing.",
             "Nearest-TSS association is not causal evidence.",
             "Day5 CPC and Day7 EB contexts remain separate.",
             "The 1,004 historical JMJD3 MACS-only intervals remain HOLD until reconciled.",
@@ -518,7 +551,7 @@ def main():
     }
     (OUT / "NUCLEOTIDE_AUDIT_RUN034.json").write_text(json.dumps(audit, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(audit["counts"], sort_keys=True))
-    if audit["counts"]["peak_held"] or audit["counts"]["gene_held"]:
+    if audit["counts"]["peak_held"] or audit["counts"]["gene_held"] or audit["counts"]["enhancer_held"]:
         raise SystemExit("Audit completed with HOLD records; inspect output artifact. No records were promoted.")
     print("RUN034_SEQUENCE_AUDIT_PASS")
 
