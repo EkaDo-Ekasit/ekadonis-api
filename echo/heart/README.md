@@ -69,3 +69,8 @@ The heartbeat has `execution_authorized: false` and cannot authorize device acti
 - GEO correction: GSE126398=embryo Isl1 ChIP-seq; GSE126400=CPC Isl1 ChIP-seq; CPC ATAC=GSE81815; embryo ATAC=GSE110436.
 - Baf60c is not required for Isl1–Brg1 association in the reported co-IP experiment.
 - RESEARCH_ONLY; no raw-data reanalysis, execution, clinical validation, workflow activation, or live sync claimed.
+
+
+## NEBULA N-001 Board Update — 2026-12-08
+
+- [NEBULA N-001 Board Update — Cardiac Biology & Architecture (2026-12-08)](echo/heart/NEBULA_N001_BOARD_UPDATE_2026-12-08.md) — owner-submitted snapshot; 36-source list and gate claims remain pending independent audit.
