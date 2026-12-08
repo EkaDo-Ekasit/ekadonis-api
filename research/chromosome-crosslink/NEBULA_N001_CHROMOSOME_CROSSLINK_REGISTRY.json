@@ -3,8 +3,8 @@
   "project": "NEBULA N-001",
   "root": "1co-TGPSC-Hold",
   "branch": "n001-bridge-live",
-  "event_id": "ECHO-CHROMOSOME-CROSSLINK-RUN034-FINAL-SNAPSHOT",
-  "event_time": "2026-12-08T18:09:13+07:00",
+  "event_id": "ECHO-CHROMOSOME-CROSSLINK-RUN034-ENHANCED-PIPELINE",
+  "event_time": "2026-12-08T18:10:06+07:00",
   "timezone": "Asia/Bangkok",
   "mode": [
     "RESEARCH_ONLY",
@@ -119,7 +119,7 @@
     "biological_action": false,
     "runtime_activation": false,
     "cross_room_propagation": false,
-    "current_event_timestamp": "2026-12-08T18:09:13+07:00",
+    "current_event_timestamp": "2026-12-08T18:10:06+07:00",
     "timestamp_semantics": "Current operation timestamp only; source file timestamps are not overwritten or inferred."
   },
   "external_references": [
@@ -352,7 +352,7 @@
     "workflow_run_id": 48045900876,
     "workflow_run_url": "https://github.com/EkaDo-Ekasit/ekadonis-api/actions/runs/48045900876",
     "head_commit": "41750ba2630e0d9a855b1577e905c8941c4c6cc7",
-    "status": "BASE_GENE_AND_PEAK_NUCLEOTIDE_AUDIT_SUCCESS; FANTOM5_ENHANCER_LAYER_QUEUED",
+    "status": "BASE_GENE_AND_PEAK_NUCLEOTIDE_AUDIT_PASS; FANTOM5_ENHANCER_AUDIT_IN_PROGRESS",
     "mouse_species": "Mus musculus",
     "mouse_assembly_accession": "GCF_000001635.18",
     "human_species": "Homo sapiens",
@@ -400,10 +400,10 @@
       "chromosome_summary_path": "research/chromosome-crosslink/CHROMOSOME_FEATURE_CROSSLINK_SUMMARY_RUN034.tsv"
     },
     "enhanced_run": {
-      "workflow_run_id": 48046607782,
-      "workflow_run_url": "https://github.com/EkaDo-Ekasit/ekadonis-api/actions/runs/48046607782",
-      "status": "PENDING",
-      "head_commit": "b2b597cdba6ccf05e0bab2aa203b4018b2ce83a7",
+      "workflow_run_id": 48047050790,
+      "workflow_run_url": "https://github.com/EkaDo-Ekasit/ekadonis-api/actions/runs/48047050790",
+      "status": "IN_PROGRESS_REFERENCE_PACKAGE_DOWNLOAD",
+      "head_commit": "ee28794a88c1d13fb08391d022aa0f4924ddcdee",
       "additional_sources": [
         "FANTOM5 mm9 enhancer GRanges",
         "FOCS FANTOM5 mouse mm9 enhancer-promoter candidate links"
