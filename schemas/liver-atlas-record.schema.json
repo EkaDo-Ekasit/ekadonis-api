@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://example.invalid/n001/liver-atlas-record.schema.json",
+  "$id": "urn:n001:liver-atlas-record:1",
   "title": "N001 Liver Atlas Record",
   "type": "object",
   "additionalProperties": false,
