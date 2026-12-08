@@ -123,3 +123,25 @@ Original terms remain preserved; normalized records are derivatives. Cross-links
 
 ### Plugin boundary
 GitHub repository and Issue #9 are used for persistence; public web research supplies evidence anchors. Private Gmail, Outlook, Slack, Calendar, Binance, travel and music account data were not accessed because they are not needed for this biology index. No messages, bookings, trades or playlists were created. No Data analysis was run because no structured assay dataset was supplied/connected. Supabase/Vercel are not treated as connected projects.
+
+
+## Append-only research cycle 02 — six-room re-audit (2026-12-08)
+
+### New evidence anchors
+- [Mitochondrial calcium signalling review (2025)](https://www.nature.com/articles/s41580-024-00820-1): mitochondrial Ca2+ uptake/release participates in local and global calcium signals; this is general cell biology, not evidence that MDPs directly control Ca2+.
+- [Mitochondria–lysosome crosstalk review (17 Nov 2026)](https://link.springer.com/article/10.1038/s44321-026-00556-9): reviews contact sites, signaling and selective vesicular trafficking; it does not demonstrate MDP cargo transfer.
+- [MDP review (2024)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10838678/) and [conservation analysis (2023)](https://www.nature.com/articles/s41598-023-41053-0) remain the anchors for locus mapping and peptide-specific evolutionary evidence.
+
+### Six-room review
+1. **Room 01 — Genome & Epigenome:** keep mtDNA, nuclear genome, NUMTs and MTRNR2L paralogs as separate sequence-origin hypotheses; no sample-specific NUMT exclusion has passed.
+2. **Room 02 — Mitochondrial Peptides:** Humanin/SHLP1–6 → MT-RNR2; MOTS-c → MT-RNR1. Translation, tissue expression, peptide detection and genomic origin remain separate gates.
+3. **Room 03 — Energy & Ions:** glucose, O2, NAD+/NADH, ATP/ADP/AMP, phosphate, H+, Na+/K+-ATPase and Ca2+ require compartment, assay, units, flux/concentration distinction and timestamp.
+4. **Room 04 — Organelle & Vesicles:** add lysosome contact/signaling and selective vesicular trafficking; general MAM/MERC and mitochondria–lysosome crosstalk do not prove MDP loading into EVs/exosomes.
+5. **Room 05 — Organ & Signals:** retain liver, kidney, heart, gut, hippocampus, retina, auditory system, adrenal gland, placenta and umbilical cord as distinct tissue contexts. Do not conflate placenta, fetal/maternal sides and cord blood.
+6. **Room 06 — Cell Time & Aging:** capture gestational/developmental age, circadian phase, feeding/exercise/stress, collection timestamp/timezone, tissue and cell type; one timepoint cannot establish a rhythm.
+
+### Preserved ambiguity / holds
+AMPs (adenosine monophosphate vs antimicrobial peptides), Exosomes Quinn (Quinn unresolved), PRP, Function, Na+-k+plum, bird species and Auditury anatomical subregion remain HOLD. Original terms remain intact; normalized labels are derivatives only.
+
+### Gate status
+Full MDP alignment NOT_RUN; RHNumtS.2 original hg18 workbook and complete GRCh38.p14 package DOWNLOAD_PENDING; liftover NOT_RUN; NUMT exclusion NOT_PASSED; sample-specific genomic origin U/HOLD. Latest artifact query for workflow run 48090425531 returned zero artifacts. No clinical efficacy, diagnostic use or treatment conclusion is established by this atlas.
