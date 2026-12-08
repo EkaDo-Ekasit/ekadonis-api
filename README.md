@@ -167,3 +167,11 @@ Documentation and record validation only. No motor, relay, PLC, live sensor or r
 - [Empty synthetic-only register](research/dental-care/N001_DENTAL_SYNTHETIC_REGISTER.json)
 
 Research reference: Bangkok Hospital Dental Center, Soi Soonvijai. Generic simulation-only architecture; no BDMS authorization, EMR integration, patient data or clinical decision capability.
+
+
+## N001 Cabinet Secretariat Public Information System
+- [Research and workflow architecture](research/cabinet-secretariat/N001_CABINET_SECRETARIAT_SYSTEM.md)
+- [Machine-readable specification](research/cabinet-secretariat/N001_CABINET_SECRETARIAT_SYSTEM.json)
+- [Official public source register](research/cabinet-secretariat/N001_CABINET_SECRETARIAT_SOURCE_REGISTER.json)
+
+Public-source research only. No government authorization, internal access, political persuasion, personal data or official publication. Siri Wannari identity remains UNKNOWN_SOURCE/HOLD.
