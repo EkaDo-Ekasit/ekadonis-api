@@ -443,5 +443,21 @@
     "link_id_prefix": "N001:REL:05:"
   },
   "validation_policy": "All edge endpoints resolve against the global registry; endpoint resolution is structural only and does not prove causality.",
-  "primary_evidence_audit": "../PRIMARY_EVIDENCE_AUDIT.json"
+  "primary_evidence_audit": "../PRIMARY_EVIDENCE_AUDIT.json",
+  "research_cycles": [
+    {
+      "cycle_id": "N001-RESEARCH-CYCLE-2026-12-08-02",
+      "date": "2026-12-08",
+      "review_status": "APPENDED",
+      "source_ids": [
+        "SRC_MITO_CA2_SIGNAL_NATURE_2025",
+        "SRC_MITO_LYSOSOME_CROSSTALK_2026"
+      ],
+      "master_map": "research/mitochondria-vesicle-cell-time/HUMAN_MITO_ORGAN_CELLTIME_MASTER_MAP_2026-12-08.json",
+      "research_atlas": "research/mitochondria-vesicle-cell-time/HUMAN_MITO_ORGAN_CELLTIME_RESEARCH_ATLAS_2026-12-08.md",
+      "cycle_record": "research/mitochondria-vesicle-cell-time/RESEARCH_CYCLE_2026-12-08_02.md",
+      "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/9",
+      "semantic_limit": "Structural cross-room indexing only; no causal or clinical claim."
+    }
+  ]
 }
