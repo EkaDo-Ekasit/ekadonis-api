@@ -40,8 +40,17 @@ def main() -> int:
     assert time_parameter["symbol"] == "t"
     assert time_parameter["raw_value"] == "11.67"
     assert time_parameter["unit"] is None
-    assert time_parameter["status"] == "UNKNOWN_SOURCE_HOLD"
+    assert time_parameter["status"] == "UNIT_UNKNOWN_HOLD"
     assert data["validation"]["time_parameter_requires_unit_and_semantic_definition"] is True
+
+    probe = data["application_gate_probe"]
+    assert probe["application_interval"] == {"lower": "11.60", "upper": "11.70", "inclusive": True}
+    probe_rows = {row["t"]: row for row in probe["evaluations"]}
+    assert probe_rows["11.61"]["in_window"] is True
+    assert probe_rows["11.67"]["in_window"] is True
+    assert probe_rows["11.71"]["in_window"] is False
+    assert probe["unit"] is None
+    assert probe["physical_time_confirmed"] is False
 
     assert data["validation"]["synthetic_fixture"] is True
     assert data["validation"]["measured_data"] is False
@@ -55,7 +64,7 @@ def main() -> int:
     routes = data["room_routes"]
     assert {item["room"] for item in routes} == {"M01", "M02", "M03", "M04", "M05", "M06"}
     assert all(item["automatic_write"] is False for item in routes)
-    assert data["discussion_routes"][0]["message_state"] == "DRAFT_PENDING_USER_REVIEW"
+    assert data["discussion_routes"][0]["message_state"] == "DRAFT_CREATED_PENDING_USER_REVIEW"
     assert data["discussion_routes"][0]["automatic_post"] is False
     print("PASS: Planck energy, Hz/THz conversion, reciprocal period, unknown-series hold, and routing boundaries")
     return 0
