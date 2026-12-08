@@ -5122,8 +5122,8 @@
   ],
   "audit_summary": {
     "rooms": 6,
-    "global_nodes": 121,
-    "relationships": 51,
+    "global_nodes": 124,
+    "relationships": 52,
     "structurally_resolved_relationships": 51,
     "unresolved_relationships": 0,
     "source_assignments": {
@@ -5132,29 +5132,39 @@
       "SRC_NCBI_MT_REF": 15,
       "SRC_MDP_2020_REVIEW": 15,
       "SRC_MDP_2024_REVIEW": 15,
-      "SRC_MOTS_C_2015": 2,
-      "SRC_HUMANIN_PNAS_2001": 2,
-      "SRC_HUMANIN_MTRNR2_2002": 2,
-      "SRC_SHLP_2016": 7,
-      "SRC_NA_K_ION_REVIEW": 5,
-      "SRC_MAM_2025_REVIEW": 6,
       "SRC_MISEV2023": 8,
-      "SRC_MISEV2023_PRIMARY_CONSENSUS": 3,
+      "SRC_MAM_2025_REVIEW": 6,
       "SRC_FGF23_2023_REVIEW": 7,
-      "SRC_KLOTHO_FGFR1_FGF23_2006": 3,
-      "SRC_FGF23_RENAL_TUBULE_2012": 3,
-      "SRC_FGF23_ADHR_2000": 1,
-      "SRC_FGF23_OSTEOCYTE_2011": 2,
-      "SRC_FGF23_VITD_2003": 2,
+      "SRC_NA_K_ION_REVIEW": 5,
       "SRC_CIRCADIAN_2025_REVIEW": 12,
       "SRC_CIRCADIAN_2026_REVIEW": 12,
+      "SRC_HUMANIN_PNAS_2001": 2,
+      "SRC_HUMANIN_MTRNR2_2002": 2,
+      "SRC_MOTS_C_2015": 2,
+      "SRC_SHLP_2016": 7,
+      "SRC_FGF23_ADHR_2000": 1,
+      "SRC_KLOTHO_FGFR1_FGF23_2006": 3,
+      "SRC_FGF23_RENAL_TUBULE_2012": 3,
+      "SRC_FGF23_OSTEOCYTE_2011": 2,
+      "SRC_MISEV2023_PRIMARY_CONSENSUS": 3,
+      "SRC_FGF23_VITD_2003": 2,
+      "SRC_NCBI_TRANSL_TABLE_2": 0,
+      "SRC_MDP_2023_CODE_REVIEW": 0,
+      "SRC_NUMT_RHNUMTS2": 0,
+      "SRC_NUMT_REVIEW_2023": 0,
+      "SRC_MDP_RIBOSEQ_2025": 0,
+      "SRC_HUMANIN_FINDER_COORDS": 0,
+      "SRC_SHLP_PATENT_COORDS": 0,
+      "SRC_NC012920_GENBANK_MIRROR": 0,
       "SRC_RHNUMTS2_HG18": 2,
       "SRC_NCBI_MTRNR2L1_13": 2,
       "SRC_NCBI_RCRS_NC_012920_1": 1,
       "SRC_RHNUMTS2_ORIGINAL_2011": 2,
       "SRC_MILLS_DINUMT_BED_HG19": 1,
       "SRC_MILLS_DINUMT_BED_GRCH38": 1,
-      "SRC_NCBI_DATASETS_GRCH38_P14": 1
+      "SRC_NCBI_DATASETS_GRCH38_P14": 1,
+      "SRC_RHNUMTS2_ORIGINAL_WORKBOOK_2011": 2,
+      "SRC_NCBI_GRCH38_P14_GENOME_PACKAGE": 2
     },
     "known_holds": [
       "KIDNEY -> FGF23 directionality",
@@ -5168,7 +5178,9 @@
       "Node evidence grades remain U pending node-level primary-source audit.",
       "No nucleotide alignment, wet-lab validation or clinical validation performed.",
       "GRCh38.p14 × RHNumtS.2 × MTRNR2L sequence alignment work package created; actual alignment NOT_RUN because exact assembly FASTA and RHNumtS.2 supplementary workbook were not retrieved and verified.",
-      "Reference assets appended: NC_012920.1 FASTA mirror; RHNumtS-derived hg19 BED; partial GRCh38-labelled BED derivative. Official NCBI full-byte verification, original RHNumtS.2 XLS retrieval and full GRCh38.p14 FASTA download remain pending."
+      "Reference assets appended: NC_012920.1 FASTA mirror; RHNumtS-derived hg19 BED; partial GRCh38-labelled BED derivative. Official NCBI full-byte verification, original RHNumtS.2 XLS retrieval and full GRCh38.p14 FASTA download remain pending.",
+      "Original RHNumtS.2 XLS and full GRCh38.p14 FASTA have a manual GitHub Actions acquisition workflow authored; workflow has not yet been executed, so both downloads remain pending.",
+      "The original workbook is hg18. Liftover, MDP sequence alignment, NUMT exclusion and genomic-origin promotion remain NOT_RUN / U_HOLD."
     ],
     "mdp_orf_coordinate_audit": {
       "audit_file": "MDP_ORF_NUMT_COORDINATE_AUDIT.json",
@@ -5183,6 +5195,6 @@
     "relationship_count": 52,
     "source_count": 38,
     "generated_on": "2026-12-08",
-    "status": "STRUCTURAL_APPEND_ONLY; RELATIONSHIP_ENDPOINTS_TO_BE_REVALIDATED"
+    "status": "APPEND_ONLY; NEW_ACQUISITION_EDGE_ENDPOINTS_RESOLVE_STRUCTURALLY"
   }
 }
