@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; AMINO_ACID_BIOSYNTHESIS_ATLAS_APPENDED",
+  "status": "APPEND_ONLY; CO2_WATER_O2_PHOTOSYNTHESIS_ATLAS_APPENDED",
   "generated_on": "2026-12-08",
   "repository": {
     "name": "EkaDo-Ekasit/ekadonis-api",
@@ -556,6 +556,62 @@
       "source_type": "peer_reviewed_review",
       "url": "https://www.sciencedirect.com/science/article/pii/S0968000425001859",
       "scope": "Comparative plant pathway: shikimate/chorismate routes for tryptophan, phenylalanine and tyrosine; not a human de novo pathway."
+    },
+    {
+      "source_id": "SRC_PHOTOSYNTHESIS_OXYGEN_WATER_2020",
+      "title": "Photosynthesis: basics, history and modelling",
+      "year": 2020,
+      "source_type": "peer_reviewed_review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7489092/",
+      "scope": "Oxygenic photosynthesis overall equation; isotope-labelled water demonstrates released O2 originates from water, not CO2."
+    },
+    {
+      "source_id": "SRC_PSII_WATER_OXIDATION_2025",
+      "title": "Photosystem II: commonality and diversity with emphasis on the extrinsic subunits",
+      "year": 2025,
+      "source_type": "peer_reviewed_review",
+      "url": "https://academic.oup.com/pcp/article/66/11/1536/8182122",
+      "scope": "PSII Mn4CaO5 oxygen-evolving complex; Kok S-state cycle; 2H2O oxidation to O2, four protons and four electrons."
+    },
+    {
+      "source_id": "SRC_PSII_WATER_OXIDATION_ANNUAL_2020",
+      "title": "Current Understanding of the Mechanism of Water Oxidation in Photosystem II and Its Relation to XFEL Data",
+      "year": 2020,
+      "source_type": "peer_reviewed_review",
+      "url": "https://doi.org/10.1146/ANNUREV-BIOCHEM-011520-104801",
+      "scope": "Molecular mechanism and structural evidence for PSII water oxidation and oxygen formation."
+    },
+    {
+      "source_id": "SRC_CALVIN_BENSON_CYCLE_2019",
+      "title": "Variations in the Calvin–Benson cycle: selection pressures and optimization?",
+      "year": 2019,
+      "source_type": "peer_reviewed_review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6436154/",
+      "scope": "CO2 fixation by Rubisco; phases of Calvin–Benson cycle; ATP and NADPH requirements."
+    },
+    {
+      "source_id": "SRC_PHOTOSYNTHETIC_ETC_NATURE_2025",
+      "title": "Structure, regulation and assembly of the photosynthetic electron transport chain",
+      "year": 2025,
+      "source_type": "peer_reviewed_review",
+      "url": "https://www.nature.com/articles/s41580-025-00847-y",
+      "scope": "Thylakoid electron transport, water splitting, proton gradients, ATP/NADPH generation and CO2 fixation."
+    },
+    {
+      "source_id": "SRC_ARTIFICIAL_PHOTOSYNTHESIS_DECOUPLED_2023",
+      "title": "Decoupled Artificial Photosynthesis",
+      "year": 2023,
+      "source_type": "peer_reviewed_review",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/anie.202219076",
+      "scope": "Artificial photosynthesis and photoelectrochemical systems; distinguish water oxidation/O2 evolution from CO2 reduction and fuel synthesis."
+    },
+    {
+      "source_id": "SRC_PSII_WATER_OXIDATION_FRONTIERS_2017",
+      "title": "Progress Toward a Molecular Mechanism of Water Oxidation in Photosystem II",
+      "year": 2017,
+      "source_type": "peer_reviewed_review",
+      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-physchem-052516-044820",
+      "scope": "Oxygen-evolving complex, Mn4CaO5 cluster and S-state mechanism."
     }
   ],
   "nodes": [
@@ -5637,6 +5693,875 @@
       "validation_notes": [
         "Concept/pathway node added to resolve cross-room references; does not imply sample-level measurement."
       ]
+    },
+    {
+      "node_id": "N001:NODE:OXYGENIC_PHOTOSYNTHESIS",
+      "canonical_label": "OXYGENIC_PHOTOSYNTHESIS",
+      "legacy_local_id": "OXYGENIC_PHOTOSYNTHESIS",
+      "room_codes": [
+        "01",
+        "03",
+        "04",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_PHOTOSYNTHESIS_OXYGEN_WATER_2020",
+        "SRC_PHOTOSYNTHETIC_ETC_NATURE_2025"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PHOTOSYNTHETIC_MECHANISM; NO_LOCAL_EXPERIMENT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": [
+        "plants",
+        "algae",
+        "cyanobacteria"
+      ],
+      "validation_notes": [
+        "Photosynthetic mechanism indexed as comparative biology; not a human-cell pathway."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:WATER_OXIDATION",
+      "canonical_label": "WATER_OXIDATION",
+      "legacy_local_id": "WATER_OXIDATION",
+      "room_codes": [
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_PSII_WATER_OXIDATION_2025",
+        "SRC_PSII_WATER_OXIDATION_ANNUAL_2020"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PHOTOSYNTHETIC_MECHANISM; NO_LOCAL_EXPERIMENT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": [
+        "plants",
+        "algae",
+        "cyanobacteria"
+      ],
+      "validation_notes": [
+        "Photosynthetic mechanism indexed as comparative biology; not a human-cell pathway."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:PHOTOSYSTEM_II",
+      "canonical_label": "PHOTOSYSTEM_II",
+      "legacy_local_id": "PHOTOSYSTEM_II",
+      "room_codes": [
+        "01",
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_PSII_WATER_OXIDATION_2025",
+        "SRC_PSII_WATER_OXIDATION_ANNUAL_2020"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PHOTOSYNTHETIC_MECHANISM; NO_LOCAL_EXPERIMENT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": [
+        "plants",
+        "algae",
+        "cyanobacteria"
+      ],
+      "validation_notes": [
+        "Photosynthetic mechanism indexed as comparative biology; not a human-cell pathway."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:OXYGEN_EVOLVING_COMPLEX",
+      "canonical_label": "OXYGEN_EVOLVING_COMPLEX_MN4CAO5",
+      "legacy_local_id": "OXYGEN_EVOLVING_COMPLEX",
+      "room_codes": [
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_PSII_WATER_OXIDATION_2025",
+        "SRC_PSII_WATER_OXIDATION_FRONTIERS_2017"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PHOTOSYNTHETIC_MECHANISM; NO_LOCAL_EXPERIMENT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": [
+        "plants",
+        "algae",
+        "cyanobacteria"
+      ],
+      "validation_notes": [
+        "Photosynthetic mechanism indexed as comparative biology; not a human-cell pathway."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:KOK_S_STATE_CYCLE",
+      "canonical_label": "KOK_S_STATE_CYCLE_S0_TO_S4",
+      "legacy_local_id": "KOK_S_STATE_CYCLE",
+      "room_codes": [
+        "03",
+        "04",
+        "06"
+      ],
+      "source_id": [
+        "SRC_PSII_WATER_OXIDATION_2025",
+        "SRC_PSII_WATER_OXIDATION_FRONTIERS_2017"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PHOTOSYNTHETIC_MECHANISM; NO_LOCAL_EXPERIMENT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": [
+        "plants",
+        "algae",
+        "cyanobacteria"
+      ],
+      "validation_notes": [
+        "Photosynthetic mechanism indexed as comparative biology; not a human-cell pathway."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:THYLAKOID_MEMBRANE",
+      "canonical_label": "THYLAKOID_MEMBRANE",
+      "legacy_local_id": "THYLAKOID_MEMBRANE",
+      "room_codes": [
+        "04"
+      ],
+      "source_id": [
+        "SRC_PHOTOSYNTHETIC_ETC_NATURE_2025"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PHOTOSYNTHETIC_MECHANISM; NO_LOCAL_EXPERIMENT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": [
+        "plants",
+        "algae",
+        "cyanobacteria"
+      ],
+      "validation_notes": [
+        "Photosynthetic mechanism indexed as comparative biology; not a human-cell pathway."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:CHLOROPLAST",
+      "canonical_label": "CHLOROPLAST",
+      "legacy_local_id": "CHLOROPLAST",
+      "room_codes": [
+        "01",
+        "03",
+        "04",
+        "05"
+      ],
+      "source_id": [
+        "SRC_PHOTOSYNTHETIC_ETC_NATURE_2025",
+        "SRC_CALVIN_BENSON_CYCLE_2019"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PHOTOSYNTHETIC_MECHANISM; NO_LOCAL_EXPERIMENT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": [
+        "plants",
+        "algae",
+        "cyanobacteria"
+      ],
+      "validation_notes": [
+        "Photosynthetic mechanism indexed as comparative biology; not a human-cell pathway."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:CYANOBACTERIA",
+      "canonical_label": "CYANOBACTERIA",
+      "legacy_local_id": "CYANOBACTERIA",
+      "room_codes": [
+        "01",
+        "03",
+        "04",
+        "05"
+      ],
+      "source_id": [
+        "SRC_PHOTOSYNTHESIS_OXYGEN_WATER_2020"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PHOTOSYNTHETIC_MECHANISM; NO_LOCAL_EXPERIMENT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": [
+        "plants",
+        "algae",
+        "cyanobacteria"
+      ],
+      "validation_notes": [
+        "Photosynthetic mechanism indexed as comparative biology; not a human-cell pathway."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:ALGAE",
+      "canonical_label": "ALGAE",
+      "legacy_local_id": "ALGAE",
+      "room_codes": [
+        "01",
+        "03",
+        "04",
+        "05"
+      ],
+      "source_id": [
+        "SRC_PHOTOSYNTHESIS_OXYGEN_WATER_2020"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PHOTOSYNTHETIC_MECHANISM; NO_LOCAL_EXPERIMENT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": [
+        "plants",
+        "algae",
+        "cyanobacteria"
+      ],
+      "validation_notes": [
+        "Photosynthetic mechanism indexed as comparative biology; not a human-cell pathway."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:WATER_SUBSTRATE_H2O",
+      "canonical_label": "WATER_SUBSTRATE_H2O",
+      "legacy_local_id": "WATER_SUBSTRATE_H2O",
+      "room_codes": [
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_PSII_WATER_OXIDATION_2025"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PHOTOSYNTHETIC_MECHANISM; NO_LOCAL_EXPERIMENT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": [
+        "plants",
+        "algae",
+        "cyanobacteria"
+      ],
+      "validation_notes": [
+        "Photosynthetic mechanism indexed as comparative biology; not a human-cell pathway."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:OXYGEN_MOLECULE_O2",
+      "canonical_label": "OXYGEN_MOLECULE_O2",
+      "legacy_local_id": "OXYGEN_MOLECULE_O2",
+      "room_codes": [
+        "03",
+        "04",
+        "05"
+      ],
+      "source_id": [
+        "SRC_PHOTOSYNTHESIS_OXYGEN_WATER_2020",
+        "SRC_PSII_WATER_OXIDATION_2025"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PHOTOSYNTHETIC_MECHANISM; NO_LOCAL_EXPERIMENT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": [
+        "plants",
+        "algae",
+        "cyanobacteria"
+      ],
+      "validation_notes": [
+        "Photosynthetic mechanism indexed as comparative biology; not a human-cell pathway."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:PROTON_H_PLUS",
+      "canonical_label": "PROTON_H_PLUS",
+      "legacy_local_id": "PROTON_H_PLUS",
+      "room_codes": [
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_PSII_WATER_OXIDATION_2025",
+        "SRC_PHOTOSYNTHETIC_ETC_NATURE_2025"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PHOTOSYNTHETIC_MECHANISM; NO_LOCAL_EXPERIMENT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": [
+        "plants",
+        "algae",
+        "cyanobacteria"
+      ],
+      "validation_notes": [
+        "Photosynthetic mechanism indexed as comparative biology; not a human-cell pathway."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:ELECTRON_E_MINUS",
+      "canonical_label": "ELECTRON_E_MINUS",
+      "legacy_local_id": "ELECTRON_E_MINUS",
+      "room_codes": [
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_PSII_WATER_OXIDATION_2025"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PHOTOSYNTHETIC_MECHANISM; NO_LOCAL_EXPERIMENT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": [
+        "plants",
+        "algae",
+        "cyanobacteria"
+      ],
+      "validation_notes": [
+        "Photosynthetic mechanism indexed as comparative biology; not a human-cell pathway."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:CO2_FIXATION",
+      "canonical_label": "CO2_FIXATION",
+      "legacy_local_id": "CO2_FIXATION",
+      "room_codes": [
+        "01",
+        "03",
+        "04",
+        "05"
+      ],
+      "source_id": [
+        "SRC_CALVIN_BENSON_CYCLE_2019",
+        "SRC_PHOTOSYNTHETIC_ETC_NATURE_2025"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PHOTOSYNTHETIC_MECHANISM; NO_LOCAL_EXPERIMENT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": [
+        "plants",
+        "algae",
+        "cyanobacteria"
+      ],
+      "validation_notes": [
+        "Photosynthetic mechanism indexed as comparative biology; not a human-cell pathway."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:CALVIN_BENSON_CYCLE",
+      "canonical_label": "CALVIN_BENSON_CYCLE",
+      "legacy_local_id": "CALVIN_BENSON_CYCLE",
+      "room_codes": [
+        "01",
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_CALVIN_BENSON_CYCLE_2019"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PHOTOSYNTHETIC_MECHANISM; NO_LOCAL_EXPERIMENT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": [
+        "plants",
+        "algae",
+        "cyanobacteria"
+      ],
+      "validation_notes": [
+        "Photosynthetic mechanism indexed as comparative biology; not a human-cell pathway."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:RUBISCO",
+      "canonical_label": "RUBISCO",
+      "legacy_local_id": "RUBISCO",
+      "room_codes": [
+        "01",
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_CALVIN_BENSON_CYCLE_2019"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PHOTOSYNTHETIC_MECHANISM; NO_LOCAL_EXPERIMENT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": [
+        "plants",
+        "algae",
+        "cyanobacteria"
+      ],
+      "validation_notes": [
+        "Photosynthetic mechanism indexed as comparative biology; not a human-cell pathway."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:RIBULOSE_BISPHOSPHATE_RUBP",
+      "canonical_label": "RIBULOSE_1_5_BISPHOSPHATE_RUBP",
+      "legacy_local_id": "RIBULOSE_BISPHOSPHATE_RUBP",
+      "room_codes": [
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_CALVIN_BENSON_CYCLE_2019"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PHOTOSYNTHETIC_MECHANISM; NO_LOCAL_EXPERIMENT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": [
+        "plants",
+        "algae",
+        "cyanobacteria"
+      ],
+      "validation_notes": [
+        "Photosynthetic mechanism indexed as comparative biology; not a human-cell pathway."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:ATP_PHOTOSYNTHESIS",
+      "canonical_label": "PHOTOSYNTHETIC_ATP_PRODUCTION",
+      "legacy_local_id": "ATP_PHOTOSYNTHESIS",
+      "room_codes": [
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_PHOTOSYNTHETIC_ETC_NATURE_2025"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PHOTOSYNTHETIC_MECHANISM; NO_LOCAL_EXPERIMENT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": [
+        "plants",
+        "algae",
+        "cyanobacteria"
+      ],
+      "validation_notes": [
+        "Photosynthetic mechanism indexed as comparative biology; not a human-cell pathway."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:NADPH_PHOTOSYNTHESIS",
+      "canonical_label": "PHOTOSYNTHETIC_NADPH_PRODUCTION",
+      "legacy_local_id": "NADPH_PHOTOSYNTHESIS",
+      "room_codes": [
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_PHOTOSYNTHETIC_ETC_NATURE_2025",
+        "SRC_CALVIN_BENSON_CYCLE_2019"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PHOTOSYNTHETIC_MECHANISM; NO_LOCAL_EXPERIMENT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": [
+        "plants",
+        "algae",
+        "cyanobacteria"
+      ],
+      "validation_notes": [
+        "Photosynthetic mechanism indexed as comparative biology; not a human-cell pathway."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:PHOTON_LIGHT_INPUT",
+      "canonical_label": "PHOTON_LIGHT_INPUT",
+      "legacy_local_id": "PHOTON_LIGHT_INPUT",
+      "room_codes": [
+        "03",
+        "04",
+        "06"
+      ],
+      "source_id": [
+        "SRC_PHOTOSYNTHETIC_ETC_NATURE_2025"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PHOTOSYNTHETIC_MECHANISM; NO_LOCAL_EXPERIMENT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": [
+        "plants",
+        "algae",
+        "cyanobacteria"
+      ],
+      "validation_notes": [
+        "Photosynthetic mechanism indexed as comparative biology; not a human-cell pathway."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:ARTIFICIAL_PHOTOSYNTHESIS",
+      "canonical_label": "ARTIFICIAL_PHOTOSYNTHESIS",
+      "legacy_local_id": "ARTIFICIAL_PHOTOSYNTHESIS",
+      "room_codes": [
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_ARTIFICIAL_PHOTOSYNTHESIS_DECOUPLED_2023"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PHOTOSYNTHETIC_MECHANISM; NO_LOCAL_EXPERIMENT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": [
+        "plants",
+        "algae",
+        "cyanobacteria"
+      ],
+      "validation_notes": [
+        "Photosynthetic mechanism indexed as comparative biology; not a human-cell pathway."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:CO2_REDUCTION",
+      "canonical_label": "CO2_REDUCTION_TO_CARBON_PRODUCTS",
+      "legacy_local_id": "CO2_REDUCTION",
+      "room_codes": [
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_ARTIFICIAL_PHOTOSYNTHESIS_DECOUPLED_2023"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PHOTOSYNTHETIC_MECHANISM; NO_LOCAL_EXPERIMENT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": [
+        "plants",
+        "algae",
+        "cyanobacteria"
+      ],
+      "validation_notes": [
+        "Photosynthetic mechanism indexed as comparative biology; not a human-cell pathway."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:OXYGEN_ISOTOPE_TRACING",
+      "canonical_label": "OXYGEN_ISOTOPE_TRACING_18O",
+      "legacy_local_id": "OXYGEN_ISOTOPE_TRACING",
+      "room_codes": [
+        "01",
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_PHOTOSYNTHESIS_OXYGEN_WATER_2020"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PHOTOSYNTHETIC_MECHANISM; NO_LOCAL_EXPERIMENT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": [
+        "plants",
+        "algae",
+        "cyanobacteria"
+      ],
+      "validation_notes": [
+        "Photosynthetic mechanism indexed as comparative biology; not a human-cell pathway."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:ANOXYGENIC_PHOTOSYNTHESIS",
+      "canonical_label": "ANOXYGENIC_PHOTOSYNTHESIS_SPECIES_FIREWALL",
+      "legacy_local_id": "ANOXYGENIC_PHOTOSYNTHESIS",
+      "room_codes": [
+        "01",
+        "03",
+        "04",
+        "05"
+      ],
+      "source_id": [
+        "SRC_PHOTOSYNTHESIS_OXYGEN_WATER_2020"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PHOTOSYNTHETIC_MECHANISM; NO_LOCAL_EXPERIMENT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": [
+        "plants",
+        "algae",
+        "cyanobacteria"
+      ],
+      "validation_notes": [
+        "Photosynthetic mechanism indexed as comparative biology; not a human-cell pathway."
+      ]
     }
   ],
   "relationships": [
@@ -7370,6 +8295,512 @@
         "Does not establish flux, expression or causal activity in a particular sample."
       ],
       "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:O2CO2:001",
+      "source_room": "04",
+      "from": "WATER_SUBSTRATE_H2O",
+      "to": "OXYGEN_EVOLVING_COMPLEX",
+      "from_node_id": "N001:NODE:WATER_SUBSTRATE_H2O",
+      "to_node_ids": [
+        "N001:NODE:OXYGEN_EVOLVING_COMPLEX"
+      ],
+      "relation_type": "SUBSTRATE_OXIDIZED_AT_PHOTOSYSTEM_II",
+      "normalized_relation_type": "SUBSTRATE_OXIDIZED_AT_PHOTOSYSTEM_II",
+      "source_id": [
+        "SRC_PSII_WATER_OXIDATION_2025"
+      ],
+      "evidence_grade": "A",
+      "evidence_status": "LITERATURE_SUPPORTED_MECHANISM",
+      "validation_notes": [
+        "Do not infer that O2 atoms originate from CO2; oxygenic photosynthesis releases O2 from water oxidation."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:O2CO2:002",
+      "source_room": "04",
+      "from": "OXYGEN_EVOLVING_COMPLEX",
+      "to": "OXYGEN_MOLECULE_O2",
+      "from_node_id": "N001:NODE:OXYGEN_EVOLVING_COMPLEX",
+      "to_node_ids": [
+        "N001:NODE:OXYGEN_MOLECULE_O2"
+      ],
+      "relation_type": "CATALYZES_O2_EVOLUTION",
+      "normalized_relation_type": "CATALYZES_O2_EVOLUTION",
+      "source_id": [
+        "SRC_PSII_WATER_OXIDATION_2025",
+        "SRC_PSII_WATER_OXIDATION_ANNUAL_2020"
+      ],
+      "evidence_grade": "A",
+      "evidence_status": "LITERATURE_SUPPORTED_MECHANISM",
+      "validation_notes": [
+        "Do not infer that O2 atoms originate from CO2; oxygenic photosynthesis releases O2 from water oxidation."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:O2CO2:003",
+      "source_room": "04",
+      "from": "WATER_SUBSTRATE_H2O",
+      "to": "PROTON_H_PLUS",
+      "from_node_id": "N001:NODE:WATER_SUBSTRATE_H2O",
+      "to_node_ids": [
+        "N001:NODE:PROTON_H_PLUS"
+      ],
+      "relation_type": "WATER_OXIDATION_RELEASES_PROTONS",
+      "normalized_relation_type": "WATER_OXIDATION_RELEASES_PROTONS",
+      "source_id": [
+        "SRC_PSII_WATER_OXIDATION_2025"
+      ],
+      "evidence_grade": "A",
+      "evidence_status": "LITERATURE_SUPPORTED_MECHANISM",
+      "validation_notes": [
+        "Do not infer that O2 atoms originate from CO2; oxygenic photosynthesis releases O2 from water oxidation."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:O2CO2:004",
+      "source_room": "04",
+      "from": "WATER_SUBSTRATE_H2O",
+      "to": "ELECTRON_E_MINUS",
+      "from_node_id": "N001:NODE:WATER_SUBSTRATE_H2O",
+      "to_node_ids": [
+        "N001:NODE:ELECTRON_E_MINUS"
+      ],
+      "relation_type": "WATER_OXIDATION_RELEASES_ELECTRONS",
+      "normalized_relation_type": "WATER_OXIDATION_RELEASES_ELECTRONS",
+      "source_id": [
+        "SRC_PSII_WATER_OXIDATION_2025"
+      ],
+      "evidence_grade": "A",
+      "evidence_status": "LITERATURE_SUPPORTED_MECHANISM",
+      "validation_notes": [
+        "Do not infer that O2 atoms originate from CO2; oxygenic photosynthesis releases O2 from water oxidation."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:O2CO2:005",
+      "source_room": "04",
+      "from": "PHOTOSYSTEM_II",
+      "to": "OXYGEN_EVOLVING_COMPLEX",
+      "from_node_id": "N001:NODE:PHOTOSYSTEM_II",
+      "to_node_ids": [
+        "N001:NODE:OXYGEN_EVOLVING_COMPLEX"
+      ],
+      "relation_type": "CONTAINS_CATALYTIC_COMPLEX",
+      "normalized_relation_type": "CONTAINS_CATALYTIC_COMPLEX",
+      "source_id": [
+        "SRC_PSII_WATER_OXIDATION_2025"
+      ],
+      "evidence_grade": "A",
+      "evidence_status": "LITERATURE_SUPPORTED_MECHANISM",
+      "validation_notes": [
+        "Do not infer that O2 atoms originate from CO2; oxygenic photosynthesis releases O2 from water oxidation."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:O2CO2:006",
+      "source_room": "04",
+      "from": "OXYGEN_EVOLVING_COMPLEX",
+      "to": "KOK_S_STATE_CYCLE",
+      "from_node_id": "N001:NODE:OXYGEN_EVOLVING_COMPLEX",
+      "to_node_ids": [
+        "N001:NODE:KOK_S_STATE_CYCLE"
+      ],
+      "relation_type": "OPERATES_THROUGH_CHARGE_ACCUMULATION_STATES",
+      "normalized_relation_type": "OPERATES_THROUGH_CHARGE_ACCUMULATION_STATES",
+      "source_id": [
+        "SRC_PSII_WATER_OXIDATION_2025",
+        "SRC_PSII_WATER_OXIDATION_FRONTIERS_2017"
+      ],
+      "evidence_grade": "A",
+      "evidence_status": "LITERATURE_SUPPORTED_MECHANISM",
+      "validation_notes": [
+        "Do not infer that O2 atoms originate from CO2; oxygenic photosynthesis releases O2 from water oxidation."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:O2CO2:007",
+      "source_room": "04",
+      "from": "PHOTOSYSTEM_II",
+      "to": "THYLAKOID_MEMBRANE",
+      "from_node_id": "N001:NODE:PHOTOSYSTEM_II",
+      "to_node_ids": [
+        "N001:NODE:THYLAKOID_MEMBRANE"
+      ],
+      "relation_type": "EMBEDDED_IN",
+      "normalized_relation_type": "EMBEDDED_IN",
+      "source_id": [
+        "SRC_PHOTOSYNTHETIC_ETC_NATURE_2025"
+      ],
+      "evidence_grade": "A",
+      "evidence_status": "LITERATURE_SUPPORTED_MECHANISM",
+      "validation_notes": [
+        "Do not infer that O2 atoms originate from CO2; oxygenic photosynthesis releases O2 from water oxidation."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:O2CO2:008",
+      "source_room": "04",
+      "from": "CHLOROPLAST",
+      "to": "THYLAKOID_MEMBRANE",
+      "from_node_id": "N001:NODE:CHLOROPLAST",
+      "to_node_ids": [
+        "N001:NODE:THYLAKOID_MEMBRANE"
+      ],
+      "relation_type": "CONTAINS",
+      "normalized_relation_type": "CONTAINS",
+      "source_id": [
+        "SRC_PHOTOSYNTHETIC_ETC_NATURE_2025"
+      ],
+      "evidence_grade": "A",
+      "evidence_status": "LITERATURE_SUPPORTED_MECHANISM",
+      "validation_notes": [
+        "Do not infer that O2 atoms originate from CO2; oxygenic photosynthesis releases O2 from water oxidation."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:O2CO2:009",
+      "source_room": "04",
+      "from": "PHOTOSYSTEM_II",
+      "to": "PHOTON_LIGHT_INPUT",
+      "from_node_id": "N001:NODE:PHOTOSYSTEM_II",
+      "to_node_ids": [
+        "N001:NODE:PHOTON_LIGHT_INPUT"
+      ],
+      "relation_type": "LIGHT_DRIVEN_CHARGE_SEPARATION",
+      "normalized_relation_type": "LIGHT_DRIVEN_CHARGE_SEPARATION",
+      "source_id": [
+        "SRC_PHOTOSYNTHETIC_ETC_NATURE_2025"
+      ],
+      "evidence_grade": "A",
+      "evidence_status": "LITERATURE_SUPPORTED_MECHANISM",
+      "validation_notes": [
+        "Do not infer that O2 atoms originate from CO2; oxygenic photosynthesis releases O2 from water oxidation."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:O2CO2:010",
+      "source_room": "04",
+      "from": "CO2_FIXATION",
+      "to": "CALVIN_BENSON_CYCLE",
+      "from_node_id": "N001:NODE:CO2_FIXATION",
+      "to_node_ids": [
+        "N001:NODE:CALVIN_BENSON_CYCLE"
+      ],
+      "relation_type": "CARRIED_OUT_BY",
+      "normalized_relation_type": "CARRIED_OUT_BY",
+      "source_id": [
+        "SRC_CALVIN_BENSON_CYCLE_2019"
+      ],
+      "evidence_grade": "A",
+      "evidence_status": "LITERATURE_SUPPORTED_MECHANISM",
+      "validation_notes": [
+        "Do not infer that O2 atoms originate from CO2; oxygenic photosynthesis releases O2 from water oxidation."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:O2CO2:011",
+      "source_room": "04",
+      "from": "CALVIN_BENSON_CYCLE",
+      "to": "RUBISCO",
+      "from_node_id": "N001:NODE:CALVIN_BENSON_CYCLE",
+      "to_node_ids": [
+        "N001:NODE:RUBISCO"
+      ],
+      "relation_type": "INITIAL_CARBOXYLATION_CATALYST",
+      "normalized_relation_type": "INITIAL_CARBOXYLATION_CATALYST",
+      "source_id": [
+        "SRC_CALVIN_BENSON_CYCLE_2019"
+      ],
+      "evidence_grade": "A",
+      "evidence_status": "LITERATURE_SUPPORTED_MECHANISM",
+      "validation_notes": [
+        "Do not infer that O2 atoms originate from CO2; oxygenic photosynthesis releases O2 from water oxidation."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:O2CO2:012",
+      "source_room": "04",
+      "from": "RUBISCO",
+      "to": "RIBULOSE_BISPHOSPHATE_RUBP",
+      "from_node_id": "N001:NODE:RUBISCO",
+      "to_node_ids": [
+        "N001:NODE:RIBULOSE_BISPHOSPHATE_RUBP"
+      ],
+      "relation_type": "FIXES_CO2_ON_ACCEPTOR",
+      "normalized_relation_type": "FIXES_CO2_ON_ACCEPTOR",
+      "source_id": [
+        "SRC_CALVIN_BENSON_CYCLE_2019"
+      ],
+      "evidence_grade": "A",
+      "evidence_status": "LITERATURE_SUPPORTED_MECHANISM",
+      "validation_notes": [
+        "Do not infer that O2 atoms originate from CO2; oxygenic photosynthesis releases O2 from water oxidation."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:O2CO2:013",
+      "source_room": "04",
+      "from": "CALVIN_BENSON_CYCLE",
+      "to": "THREE_PHOSPHOGLYCERATE",
+      "from_node_id": "N001:NODE:CALVIN_BENSON_CYCLE",
+      "to_node_ids": [
+        "N001:NODE:THREE_PHOSPHOGLYCERATE"
+      ],
+      "relation_type": "PRODUCES_AFTER_CARBOXYLATION",
+      "normalized_relation_type": "PRODUCES_AFTER_CARBOXYLATION",
+      "source_id": [
+        "SRC_CALVIN_BENSON_CYCLE_2019"
+      ],
+      "evidence_grade": "A",
+      "evidence_status": "LITERATURE_SUPPORTED_MECHANISM",
+      "validation_notes": [
+        "Do not infer that O2 atoms originate from CO2; oxygenic photosynthesis releases O2 from water oxidation."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:O2CO2:014",
+      "source_room": "04",
+      "from": "PHOTOSYSTEM_II",
+      "to": "ATP_PHOTOSYNTHESIS",
+      "from_node_id": "N001:NODE:PHOTOSYSTEM_II",
+      "to_node_ids": [
+        "N001:NODE:ATP_PHOTOSYNTHESIS"
+      ],
+      "relation_type": "ELECTRON_TRANSPORT_SUPPORTS_PROTON_GRADIENT_AND_ATP",
+      "normalized_relation_type": "ELECTRON_TRANSPORT_SUPPORTS_PROTON_GRADIENT_AND_ATP",
+      "source_id": [
+        "SRC_PHOTOSYNTHETIC_ETC_NATURE_2025"
+      ],
+      "evidence_grade": "A",
+      "evidence_status": "LITERATURE_SUPPORTED_MECHANISM",
+      "validation_notes": [
+        "Do not infer that O2 atoms originate from CO2; oxygenic photosynthesis releases O2 from water oxidation."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:O2CO2:015",
+      "source_room": "04",
+      "from": "PHOTOSYSTEM_II",
+      "to": "NADPH_PHOTOSYNTHESIS",
+      "from_node_id": "N001:NODE:PHOTOSYSTEM_II",
+      "to_node_ids": [
+        "N001:NODE:NADPH_PHOTOSYNTHESIS"
+      ],
+      "relation_type": "LINEAR_ELECTRON_FLOW_SUPPORTS_NADPH_PRODUCTION",
+      "normalized_relation_type": "LINEAR_ELECTRON_FLOW_SUPPORTS_NADPH_PRODUCTION",
+      "source_id": [
+        "SRC_PHOTOSYNTHETIC_ETC_NATURE_2025"
+      ],
+      "evidence_grade": "A",
+      "evidence_status": "LITERATURE_SUPPORTED_MECHANISM",
+      "validation_notes": [
+        "Do not infer that O2 atoms originate from CO2; oxygenic photosynthesis releases O2 from water oxidation."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:O2CO2:016",
+      "source_room": "04",
+      "from": "ATP_PHOTOSYNTHESIS",
+      "to": "CALVIN_BENSON_CYCLE",
+      "from_node_id": "N001:NODE:ATP_PHOTOSYNTHESIS",
+      "to_node_ids": [
+        "N001:NODE:CALVIN_BENSON_CYCLE"
+      ],
+      "relation_type": "ENERGY_INPUT",
+      "normalized_relation_type": "ENERGY_INPUT",
+      "source_id": [
+        "SRC_CALVIN_BENSON_CYCLE_2019"
+      ],
+      "evidence_grade": "A",
+      "evidence_status": "LITERATURE_SUPPORTED_MECHANISM",
+      "validation_notes": [
+        "Do not infer that O2 atoms originate from CO2; oxygenic photosynthesis releases O2 from water oxidation."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:O2CO2:017",
+      "source_room": "04",
+      "from": "NADPH_PHOTOSYNTHESIS",
+      "to": "CALVIN_BENSON_CYCLE",
+      "from_node_id": "N001:NODE:NADPH_PHOTOSYNTHESIS",
+      "to_node_ids": [
+        "N001:NODE:CALVIN_BENSON_CYCLE"
+      ],
+      "relation_type": "REDUCTANT_INPUT",
+      "normalized_relation_type": "REDUCTANT_INPUT",
+      "source_id": [
+        "SRC_CALVIN_BENSON_CYCLE_2019"
+      ],
+      "evidence_grade": "A",
+      "evidence_status": "LITERATURE_SUPPORTED_MECHANISM",
+      "validation_notes": [
+        "Do not infer that O2 atoms originate from CO2; oxygenic photosynthesis releases O2 from water oxidation."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:O2CO2:018",
+      "source_room": "04",
+      "from": "OXYGENIC_PHOTOSYNTHESIS",
+      "to": "CHLOROPLAST",
+      "from_node_id": "N001:NODE:OXYGENIC_PHOTOSYNTHESIS",
+      "to_node_ids": [
+        "N001:NODE:CHLOROPLAST"
+      ],
+      "relation_type": "EUKARYOTIC_PHOTOSYNTHESIS_CONTEXT",
+      "normalized_relation_type": "EUKARYOTIC_PHOTOSYNTHESIS_CONTEXT",
+      "source_id": [
+        "SRC_PHOTOSYNTHESIS_OXYGEN_WATER_2020"
+      ],
+      "evidence_grade": "A",
+      "evidence_status": "LITERATURE_SUPPORTED_MECHANISM",
+      "validation_notes": [
+        "Do not infer that O2 atoms originate from CO2; oxygenic photosynthesis releases O2 from water oxidation."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:O2CO2:019",
+      "source_room": "04",
+      "from": "OXYGENIC_PHOTOSYNTHESIS",
+      "to": "CYANOBACTERIA",
+      "from_node_id": "N001:NODE:OXYGENIC_PHOTOSYNTHESIS",
+      "to_node_ids": [
+        "N001:NODE:CYANOBACTERIA"
+      ],
+      "relation_type": "PROKARYOTIC_PHOTOSYNTHESIS_CONTEXT",
+      "normalized_relation_type": "PROKARYOTIC_PHOTOSYNTHESIS_CONTEXT",
+      "source_id": [
+        "SRC_PHOTOSYNTHESIS_OXYGEN_WATER_2020"
+      ],
+      "evidence_grade": "A",
+      "evidence_status": "LITERATURE_SUPPORTED_MECHANISM",
+      "validation_notes": [
+        "Do not infer that O2 atoms originate from CO2; oxygenic photosynthesis releases O2 from water oxidation."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:O2CO2:020",
+      "source_room": "04",
+      "from": "OXYGENIC_PHOTOSYNTHESIS",
+      "to": "ALGAE",
+      "from_node_id": "N001:NODE:OXYGENIC_PHOTOSYNTHESIS",
+      "to_node_ids": [
+        "N001:NODE:ALGAE"
+      ],
+      "relation_type": "PHOTOSYNTHESIS_CONTEXT",
+      "normalized_relation_type": "PHOTOSYNTHESIS_CONTEXT",
+      "source_id": [
+        "SRC_PHOTOSYNTHESIS_OXYGEN_WATER_2020"
+      ],
+      "evidence_grade": "A",
+      "evidence_status": "LITERATURE_SUPPORTED_MECHANISM",
+      "validation_notes": [
+        "Do not infer that O2 atoms originate from CO2; oxygenic photosynthesis releases O2 from water oxidation."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:O2CO2:021",
+      "source_room": "04",
+      "from": "OXYGEN_ISOTOPE_TRACING",
+      "to": "WATER_SUBSTRATE_H2O",
+      "from_node_id": "N001:NODE:OXYGEN_ISOTOPE_TRACING",
+      "to_node_ids": [
+        "N001:NODE:WATER_SUBSTRATE_H2O"
+      ],
+      "relation_type": "LABELLED_WATER_IDENTIFIES_OXYGEN_SOURCE",
+      "normalized_relation_type": "LABELLED_WATER_IDENTIFIES_OXYGEN_SOURCE",
+      "source_id": [
+        "SRC_PHOTOSYNTHESIS_OXYGEN_WATER_2020"
+      ],
+      "evidence_grade": "A",
+      "evidence_status": "LITERATURE_SUPPORTED_MECHANISM",
+      "validation_notes": [
+        "Do not infer that O2 atoms originate from CO2; oxygenic photosynthesis releases O2 from water oxidation."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:O2CO2:022",
+      "source_room": "04",
+      "from": "CO2_REDUCTION",
+      "to": "ARTIFICIAL_PHOTOSYNTHESIS",
+      "from_node_id": "N001:NODE:CO2_REDUCTION",
+      "to_node_ids": [
+        "N001:NODE:ARTIFICIAL_PHOTOSYNTHESIS"
+      ],
+      "relation_type": "CARBON_PRODUCT_FORMATION",
+      "normalized_relation_type": "CARBON_PRODUCT_FORMATION",
+      "source_id": [
+        "SRC_ARTIFICIAL_PHOTOSYNTHESIS_DECOUPLED_2023"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_MECHANISM",
+      "validation_notes": [
+        "Do not infer that O2 atoms originate from CO2; oxygenic photosynthesis releases O2 from water oxidation."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:O2CO2:023",
+      "source_room": "04",
+      "from": "ARTIFICIAL_PHOTOSYNTHESIS",
+      "to": "WATER_OXIDATION",
+      "from_node_id": "N001:NODE:ARTIFICIAL_PHOTOSYNTHESIS",
+      "to_node_ids": [
+        "N001:NODE:WATER_OXIDATION"
+      ],
+      "relation_type": "OXYGEN_EVOLUTION_HALF_REACTION_CAN_BE_COUPLED_OR_DECOUPLED",
+      "normalized_relation_type": "OXYGEN_EVOLUTION_HALF_REACTION_CAN_BE_COUPLED_OR_DECOUPLED",
+      "source_id": [
+        "SRC_ARTIFICIAL_PHOTOSYNTHESIS_DECOUPLED_2023"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_MECHANISM",
+      "validation_notes": [
+        "Do not infer that O2 atoms originate from CO2; oxygenic photosynthesis releases O2 from water oxidation."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:O2CO2:024",
+      "source_room": "04",
+      "from": "ANOXYGENIC_PHOTOSYNTHESIS",
+      "to": "OXYGEN_MOLECULE_O2",
+      "from_node_id": "N001:NODE:ANOXYGENIC_PHOTOSYNTHESIS",
+      "to_node_ids": [
+        "N001:NODE:OXYGEN_MOLECULE_O2"
+      ],
+      "relation_type": "DOES_NOT_RELEASE_O2_BY_WATER_OXIDATION",
+      "normalized_relation_type": "DOES_NOT_RELEASE_O2_BY_WATER_OXIDATION",
+      "source_id": [
+        "SRC_PHOTOSYNTHESIS_OXYGEN_WATER_2020"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_MECHANISM",
+      "validation_notes": [
+        "Do not infer that O2 atoms originate from CO2; oxygenic photosynthesis releases O2 from water oxidation."
+      ],
+      "preserved_original": true
     }
   ],
   "audit_summary": {
@@ -7493,6 +8924,23 @@
       "rooms_updated": 6,
       "interpretation": "Human endogenous nonessential AA synthesis is distinguished from dietary essential AAs and plant/microbial de novo pathways; no sample-level flux claimed.",
       "new_support_nodes": 9
+    },
+    "co2_water_o2_module": {
+      "cycle_id": "N001-CO2-WATER-O2-PHOTOSYNTHESIS-2026-12-08",
+      "date": "2026-12-08",
+      "new_nodes": 25,
+      "new_relationships": 24,
+      "new_sources": [
+        "SRC_PHOTOSYNTHESIS_OXYGEN_WATER_2020",
+        "SRC_PSII_WATER_OXIDATION_2025",
+        "SRC_PSII_WATER_OXIDATION_ANNUAL_2020",
+        "SRC_CALVIN_BENSON_CYCLE_2019",
+        "SRC_PHOTOSYNTHETIC_ETC_NATURE_2025",
+        "SRC_ARTIFICIAL_PHOTOSYNTHESIS_DECOUPLED_2023",
+        "SRC_PSII_WATER_OXIDATION_FRONTIERS_2017"
+      ],
+      "rooms_updated": 6,
+      "scientific_correction": "O2 originates from water oxidation; CO2 fixation is a distinct reaction network."
     }
   }
 }
