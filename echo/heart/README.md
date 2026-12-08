@@ -79,3 +79,15 @@ The heartbeat has `execution_authorized: false` and cannot authorize device acti
 ## Echo Symphony research append — 2026-12-08
 
 - [G01 Echo Symphony Research Addendum](G01_ECHO_SYMPHONY_RESEARCH_ADDENDUM_2026-12-08.md) — external published literature, GEO/public datasets, heart-field/JCF and GATA6 findings; explicit HESTA/MELA and raw-data verification boundaries.
+
+
+## G01 Echo Data Symphony — public H5AD/CSV source intake (2026-12-08)
+
+- [G01 Cardiac Data Intake room](data/README.md)
+- [HESTА human Stereo-seq H5AD intake/QC](data/hesta/README.md)
+- [MELA mouse lineage and S2–S4 CSV intake/QC](data/mela/README.md)
+- [Machine-readable public dataset register](data/manifests/G01_PUBLIC_DATASET_REGISTER_2026-12-08.json)
+- [G01 Data Symphony literature synthesis](data/literature/G01_DATA_SYMPHONY_RESEARCH_2026-12-08.md)
+- [Offline manifest validator](data/tools/validate_g01_manifest.py)
+- [Manual GitHub Actions manifest audit](../../../.github/workflows/g01-data-manifest-audit.yml)
+- State: SOURCE DISCOVERY RECORDED; H5AD/CSV/GEF/FASTQ bytes not downloaded; SHA-256 not computed; biological reanalysis not run.
