@@ -62,3 +62,8 @@ GitHub integration or an explicitly invoked retrieval step is needed to bring ev
 conversation. Likewise, this room cannot automatically broadcast to every API, Plugin,
 search provider, or device. Each destination needs a supported adapter, credentials where
 required, and its own permission gate.
+
+
+## N001 Roof Leak Repair — service-system reference
+- [Workflow and safety note](../research/roof-repair/N001_ROOF_LEAK_REPAIR.md)
+- This is an external service-workflow documentation pointer, not an Echo biological subsystem.
