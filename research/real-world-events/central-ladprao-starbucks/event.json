@@ -37,6 +37,12 @@
       "claim": "A Starbucks location is listed inside Central Ladprao.",
       "status": "venue_existence_corroborated",
       "independent_verification_of_attendance": false
+    },
+    {
+      "type": "direct_user_clarification",
+      "claim": "The user says the meeting took place during October 2026 (the previous October relative to 2026-12-09).",
+      "status": "user_confirmed_approximate_period",
+      "exact_date_established": false
     }
   ],
   "internal_search": {
@@ -45,7 +51,14 @@
     "google_calendar": "no matching events found",
     "slack_public": "no matching messages found",
     "slack_private_and_dms": "not_searched_consent_required",
-    "github_target_repo": "no prior matching issue or code hit found"
+    "github_target_repo": "no prior matching issue or code hit found",
+    "october_2026": {
+      "gmail": "No results for targeted October 2026 searches: Starbucks, exact Central Ladprao, Thai Ladprao, and Thai meeting terms. Broad month listing returned unrelated mail; no matching candidate surfaced.",
+      "outlook": "No results for targeted October 2026 searches: Starbucks, exact Central Ladprao, Thai Ladprao, and Thai meeting terms. Broad date-only listing is paginated and was not fully exhausted.",
+      "google_calendar": "No events returned by primary calendar list for 2026-10-01 through 2026-11-01 Asia/Bangkok.",
+      "slack_public": "No results for public-channel searches for Central Ladprao, Starbucks + meeting, and Thai Ladprao + meeting during October 2026.",
+      "slack_private_and_dms": "not_searched_consent_required"
+    }
   },
   "classification": {
     "event_occurrence": "USER_CONFIRMED",
@@ -62,5 +75,14 @@
     "send_messages": false,
     "contact_people": false,
     "account_wide_update_claimed": false
+  },
+  "approximate_period": {
+    "value": "2026-10",
+    "label": "October 2026",
+    "precision": "month_only",
+    "source": "direct_user_clarification_in_conversation",
+    "exact_day": null,
+    "start_time": null,
+    "end_time": null
   }
 }
