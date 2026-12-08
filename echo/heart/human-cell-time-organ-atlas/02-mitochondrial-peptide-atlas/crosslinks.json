@@ -30,7 +30,9 @@
         "N001:NODE:SHLP6"
       ],
       "validation_status": "PENDING_SOURCE_AUDIT",
-      "validation_notes": [],
+      "validation_notes": [
+        "Range alias resolved to six individual SHLP global node IDs."
+      ],
       "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json"
     },
     {
@@ -95,8 +97,7 @@
   "global_registry": {
     "path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
     "node_id_format": "N001:NODE:<NORMALIZED_LOCAL_ID>",
-    "link_id_prefix": "N001:REL:02:",
-    "metadata_contract": "GLOBAL_CROSS_ROOM_REGISTRY.json#/metadata_contract"
+    "link_id_prefix": "N001:REL:02:"
   },
-  "validation_policy": "Unresolved, directionally inconsistent, or biogenesis-unproven links remain HOLD; relation does not imply causation."
+  "validation_policy": "All edge endpoints resolve against the global registry; endpoint resolution is structural only and does not prove causality."
 }
