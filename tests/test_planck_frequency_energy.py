@@ -35,6 +35,18 @@ class PlanckFrequencyEnergyTests(unittest.TestCase):
         self.assertTrue(self.data["validation"]["synthetic_fixture"])
         self.assertFalse(self.data["validation"]["measured_data"])
 
+    def test_room_routes_are_complete_and_metadata_only(self):
+        self.assertEqual(self.data["room_route_policy"], "CONCEPTUAL_METADATA_ONLY_NO_AUTOMATIC_FANOUT")
+        routes = self.data["room_routes"]
+        self.assertEqual({item["room"] for item in routes}, {"M01", "M02", "M03", "M04", "M05", "M06"})
+        self.assertTrue(all(item["automatic_write"] is False for item in routes))
+
+    def test_discussion_route_requires_review(self):
+        route = self.data["discussion_routes"][0]
+        self.assertEqual(route["channel"], "#n001-anomaly-validation")
+        self.assertEqual(route["message_state"], "DRAFT_PENDING_USER_REVIEW")
+        self.assertFalse(route["automatic_post"])
+
     def test_validator(self):
         result = subprocess.run(
             [sys.executable, str(ROOT / "scripts/validate_planck_frequency_energy.py")],
