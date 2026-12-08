@@ -83,3 +83,21 @@ NO_CAUSAL_CLAIM=TRUE
 
 
 Coordinate cross-check: the next GEO refresh run exports MACS XLS intervals separately and compares exact (chrom,start,end) tuples against PeakAnalyzer BED intervals. Different file-generation pipelines are retained separately; no forced one-to-one mapping or coordinate normalization.
+
+
+## MACS XLS ↔ PeakAnalyzer BED reconciliation
+
+The raw exact tuple comparison initially returned zero because the two exported formats use different start-coordinate conventions. An explicit per-peak comparison showed a systematic transformation:
+
+BED_start = MACS_XLS_start - 1
+BED_end   = MACS_XLS_end
+
+This is consistent with converting 1-based closed MACS coordinates to 0-based half-open BED coordinates. We preserve both original source coordinates and record this as an observed, evidence-backed conversion rather than silently shifting values.
+
+- Day-7 EB ISL1: 2,499/2,499 MACS intervals match PeakAnalyzer BED after the start-minus-one conversion; no unmatched intervals.
+- Day-7 EB JMJD3: 12,135/13,139 MACS intervals match BED after conversion; 1,004 MACS XLS intervals have no BED match; no BED-only intervals.
+- The 1,004 unmatched JMJD3 intervals remain in the MACS coordinate export and are not discarded or imputed.
+- macs_bed_reconciliation.tsv records each MACS interval and its match status.
+- macs_peak_coordinates.tsv retains all MACS XLS coordinates unchanged.
+
+This pattern is strongly consistent with the standard BED coordinate convention, but the source files remain preserved and the transform is explicitly logged. No coordinate liftOver was performed.
