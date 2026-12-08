@@ -1,0 +1,77 @@
+{
+  "room": "Genome & Epigenome Atlas",
+  "atlas_id": "N001-HUMAN-CELL-TIME-ORGAN-ATLAS",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "nodes": [
+    {
+      "id": "HUMAN_NUCLEAR_GENOME",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "MITOCHONDRIAL_GENOME",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "REFERENCE_ASSEMBLY",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "MITOCHONDRIAL_REFERENCE_NC_012920_1",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "GENE_ANNOTATION",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "TRANSCRIPT_ANNOTATION",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "DNA_METHYLATION",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "HISTONE_MODIFICATION",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "CHROMATIN_ACCESSIBILITY",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "CHROMATIN_STATE",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "NONCODING_RNA",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "CIS_REGULATORY_ELEMENTS",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "CELL_TYPE_SPECIFIC_EPIGENOME",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "NUMT_SCREENING",
+      "status": "PENDING_SOURCE_AUDIT"
+    }
+  ],
+  "scope": "Nuclear and mitochondrial reference genomes, genome annotation, regulatory elements, DNA methylation, histone modifications, chromatin accessibility and noncoding RNA.",
+  "required_metadata": [
+    "species",
+    "reference_assembly_or_accession",
+    "tissue",
+    "cell_type",
+    "assay",
+    "sample_time",
+    "source_id",
+    "evidence_grade"
+  ],
+  "unknown_policy": "UNKNOWN_SOURCE=HOLD"
+}
