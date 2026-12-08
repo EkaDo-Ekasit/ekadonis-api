@@ -70,3 +70,12 @@ The most direct proof-of-concept for vesicle-contained timekeeping is the 2025 K
 
 ---
 **Project status:** conceptual research capsule only. No biological sample, wet-lab procedure, molecular docking, genome coordinate validation, or clinical use is claimed.
+
+
+## Related NEBULA philosophy and identity records
+
+- Cross-system philosophy register: `../../archive/account-echo/NEBULA-CROSS-SYSTEM-PHILOSOPHY-ECHO-2026-12-08.md`
+- Mintra symbolic identity (Mercury / 5): `identity/mintra-mercury-05.md`
+- Canon index: `../../docs/NEBULA_CANON_INDEX.md`
+
+These are conceptual and archival cross-links only. Buddhist terminology is not treated as a biological mechanism, and the Time-Cell research remains distinct from project metaphors about spirit, wisdom, or consciousness.
