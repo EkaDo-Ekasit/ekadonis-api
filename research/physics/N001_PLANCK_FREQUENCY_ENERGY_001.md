@@ -194,3 +194,7 @@ This is strong evidence that **11.61 is an application wavelength coordinate in 
 - `11.71`: outside the time-gate interval; no exact `11.71` match found in the account code search
 
 No application runtime code was changed. This cross-link is a source-level numeric/field match plus an independent dimensional calculation, not a claim that the three values are interchangeable.
+
+
+## Corrective CI verification — 2026-12-09
+Planck workflow run #48138256548 (run #60) on corrective head `f5fe58f965087d34f036637c05d9b33d523f0824` completed successfully. Both `Run focused regression tests` and `Validate reference dataset` passed. This confirms the regression suite and reference-data validator for the recorded three-value gate matrix and 11.61 µm coordinate cross-check. It does not validate physical elapsed time, biological effects, or runtime app behavior. Other workflows on the same commit are separate checks.
