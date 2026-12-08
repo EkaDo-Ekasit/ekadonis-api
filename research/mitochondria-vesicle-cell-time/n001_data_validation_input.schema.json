@@ -1,0 +1,15 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"N001 Data Validation Engine Input Contract",
+  "type":"object",
+  "required":["o2_flux","co2_flux","oxygen_isotopes","calibrations","mass_balance"],
+  "properties":{
+    "policy":{"type":"object","properties":{"max_gap_seconds":{"type":"number","exclusiveMinimum":0},"calibration":{"type":"object"}}},
+    "o2_flux":{"type":"array","items":{"$ref":"#/$defs/timeRow"}},
+    "co2_flux":{"type":"array","items":{"$ref":"#/$defs/timeRow"}},
+    "oxygen_isotopes":{"type":"array","items":{"type":"object","required":["timestamp","sample_id","observed_m32_m34_m36","background_m32_m34_m36","natural_abundance_m32_m34_m36","instrument_response_matrix","water_18o_enrichment_fraction"],"properties":{"timestamp":{"type":"string","format":"date-time"},"sample_id":{"type":"string"},"observed_m32_m34_m36":{"$ref":"#/$defs/vector3"},"background_m32_m34_m36":{"$ref":"#/$defs/vector3"},"natural_abundance_m32_m34_m36":{"$ref":"#/$defs/vector3"},"instrument_response_matrix":{"type":"array","minItems":3,"maxItems":3,"items":{"$ref":"#/$defs/vector3"}},"water_18o_enrichment_fraction":{"type":"number","minimum":0,"maximum":1}}}},
+    "calibrations":{"type":"object","additionalProperties":{"type":"object","required":["instrument_id","standard_id","calibrated_at","points"],"properties":{"instrument_id":{"type":"string"},"standard_id":{"type":"string"},"calibrated_at":{"type":"string","format":"date-time"},"points":{"type":"array","minItems":2,"items":{"type":"object","required":["reference","observed"],"properties":{"reference":{"type":"number"},"observed":{"type":"number"}}}}}}},
+    "mass_balance":{"type":"array","items":{"type":"object","required":["system_boundary_defined","all_fluxes_accounted","carbon_in_mol","carbon_out_mol","carbon_accumulation_mol","oxygen_in_mol","oxygen_out_mol","oxygen_accumulation_mol","carbon_tolerance_mol","oxygen_tolerance_mol"],"properties":{"system_boundary_defined":{"type":"boolean"},"all_fluxes_accounted":{"type":"boolean"},"carbon_in_mol":{"type":"number"},"carbon_out_mol":{"type":"number"},"carbon_accumulation_mol":{"type":"number"},"oxygen_in_mol":{"type":"number"},"oxygen_out_mol":{"type":"number"},"oxygen_accumulation_mol":{"type":"number"},"carbon_tolerance_mol":{"type":"number","minimum":0},"oxygen_tolerance_mol":{"type":"number","minimum":0}}}}}
+  },
+  "$defs":{"vector3":{"type":"array","minItems":3,"maxItems":3,"items":{"type":"number"}},"timeRow":{"type":"object","required":["timestamp","sample_id"],"properties":{"timestamp":{"type":"string","format":"date-time"},"sample_id":{"type":"string"}},"additionalProperties":true}}
+}
