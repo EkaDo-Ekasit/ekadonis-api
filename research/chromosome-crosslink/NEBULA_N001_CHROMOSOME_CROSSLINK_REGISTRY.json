@@ -3,8 +3,8 @@
   "project": "NEBULA N-001",
   "root": "1co-TGPSC-Hold",
   "branch": "n001-bridge-live",
-  "event_id": "ECHO-CHROMOSOME-CROSSLINK-UPDATE-0004",
-  "event_time": "2026-12-08T17:42:20+07:00",
+  "event_id": "ECHO-CHROMOSOME-CROSSLINK-RUN034",
+  "event_time": "2026-12-08T18:03:20+07:00",
   "timezone": "Asia/Bangkok",
   "mode": [
     "RESEARCH_ONLY",
@@ -103,7 +103,10 @@
     "source-file checksums",
     "gene/transcript/peak coordinate records",
     "sample and cell-lineage identifiers",
-    "per-link review receipts"
+    "per-link review receipts",
+    "RUN034 workflow result and sequence-level feature audit artifact",
+    "assembly-matched enhancer annotation source and validated enhancer-to-gene evidence",
+    "feature-level chromosome-room identifiers; do not infer room IDs from chromosome labels"
   ],
   "integrity": {
     "lineage": "PRESERVE_ALL",
@@ -116,7 +119,7 @@
     "biological_action": false,
     "runtime_activation": false,
     "cross_room_propagation": false,
-    "current_event_timestamp": "2026-12-08T17:53:44+07:00",
+    "current_event_timestamp": "2026-12-08T18:03:20+07:00",
     "timestamp_semantics": "Current operation timestamp only; source file timestamps are not overwritten or inferred."
   },
   "external_references": [
@@ -146,7 +149,7 @@
       "use": "Processed file metadata, traceable feature identifiers, and genome assembly declaration."
     }
   ],
-  "status": "REPOSITORY_PATHS_INDEXED; DATASET_ASSEMBLY_CONTEXT_LINKS_CREATED; CHROMOSOME_COORDINATE_MAPPING_HOLD",
+  "status": "SPECIES_FIREWALL_DATASET_LINKS_CREATED; NUCLEOTIDE_AUDIT_QUEUED; FEATURE_CROSSLINKS_HOLD",
   "dataset_assembly_links": [
     {
       "link_id": "DATASET_ASSEMBLY_GSE126400",
@@ -343,5 +346,37 @@
     "Sample-level biosample, replicate, cell identity and developmental-time metadata for each data file.",
     "Coordinate-validated peak-to-gene, regulatory-overlap and lineage cross-links.",
     "Independent reviewer receipts for every biological cross-link."
+  ],
+  "nucleotide_audit_run034": {
+    "workflow_name": "N001 species-locked nucleotide audit RUN034",
+    "workflow_run_id": 48045900876,
+    "workflow_run_url": "https://github.com/EkaDo-Ekasit/ekadonis-api/actions/runs/48045900876",
+    "head_commit": "41750ba2630e0d9a855b1577e905c8941c4c6cc7",
+    "status": "QUEUED_AT_REGISTRY_UPDATE",
+    "mouse_species": "Mus musculus",
+    "mouse_assembly_accession": "GCF_000001635.18",
+    "human_species": "Homo sapiens",
+    "human_assembly_accession": "GCF_000001405.38",
+    "human_firewall": "SEPARATE; NO_CROSS_SPECIES_COORDINATE_JOIN",
+    "source_coordinate_holds": [
+      "GSE126400_ISL1_DAY5_CPC"
+    ],
+    "enhancer_status": "HOLD_NO_ASSEMBLY_MATCHED_ENHANCER_CATALOGUE",
+    "feature_level_crosslink_records_created": 0,
+    "outputs_expected": [
+      "SEQUENCE_ACCESSION_INVENTORY_RUN034.tsv",
+      "PEAK_NUCLEOTIDE_AUDIT_RUN034.tsv",
+      "GENE_NUCLEOTIDE_AUDIT_RUN034.tsv",
+      "PEAK_GENE_BODY_OVERLAPS_RUN034.tsv",
+      "ENHANCER_ANNOTATION_STATUS_RUN034.tsv",
+      "NUCLEOTIDE_AUDIT_RUN034.json"
+    ]
+  },
+  "dataset_link_matrix": "research/chromosome-crosslink/SPECIES_FIREWALL_DATASET_LINKS_RUN034.tsv",
+  "new_pipeline_files": [
+    ".github/workflows/n001-nucleotide-audit-run034.yml",
+    "echo/heart/isl1-epigenetic-regulatory-mechanism/nucleotide-audit-run034/nucleotide_audit_run034.py",
+    "echo/heart/isl1-epigenetic-regulatory-mechanism/nucleotide-audit-run034/test_nucleotide_audit_run034.py",
+    "echo/heart/isl1-epigenetic-regulatory-mechanism/nucleotide-audit-run034/README_RUN034.md"
   ]
 }
