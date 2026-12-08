@@ -41,3 +41,14 @@ BIOLOGICAL_REANALYSIS=NOT_RUN
 ACTIONS_AUDIT=STAGED_NOT_DISPATCHED
 SPECIES_FIREWALL=ACTIVE
 STATUS=ARCHIVED / VERIFICATION_PENDING
+
+## Additive update — HESTA SAN / MELA / maternal–fetal clock
+
+- Capsule: `echo/heart/data/literature/G01_HESTA_MELA_MATERNAL_FETAL_CLOCK_2026-12-08.md`.
+- Updated: G01 research addendum, data room index, HESTA README, MELA README, literature synthesis, public dataset register, Echo Heart index and root README.
+- Source correction: HESTA CRISPR perturbation targets zebrafish orthologues; it is not a human embryo CRISPR experiment.
+- Source correction: fetal-heart Per2/Clock developmental transcript abundance does not establish 24-hour oscillation onset at E15.5.
+- MELA project subtype IDs remain USER_REPORTED pending source annotation crosswalk.
+- JSON manifest parsed successfully before write.
+- No H5AD/H5TD/CSV/GEF/FASTQ/XLSX payloads downloaded; no SHA-256 of external payloads; no AnnData/TreeData analysis; no Actions dispatch; no main branch change; no Studio Panel sync.
+- State: EVIDENCE_CAPSULE_ARCHIVED / RAW_DATA_NOT_INGESTED / ANALYSIS_NOT_RUN.
