@@ -1,0 +1,85 @@
+name: N001 human HESTA GRCh38.p12 gene nucleotide audit RUN035
+
+on:
+  push:
+    branches: [n001-bridge-live]
+    paths:
+      - '.github/workflows/n001-hesta-human-nucleotide-audit-run035.yml'
+      - 'research/chromosome-crosslink/hesta-human-run035/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: n001-hesta-human-nucleotide-audit-run035
+  cancel-in-progress: false
+
+jobs:
+  hesta-human-gene-audit:
+    name: Human HESTA feature-to-gene exact reference audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: n001-bridge-live
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install pinned H5AD and sequence readers
+        run: |
+          python -m pip install --disable-pip-version-check h5py==3.12.1 numpy==2.1.3 pyfaidx==0.8.1.3
+
+      - name: Install NCBI Datasets CLI
+        run: |
+          curl --fail --location --retry 5 --retry-all-errors \
+            https://ftp.ncbi.nlm.nih.gov/pub/datasets/command-line/LATEST/linux-amd64/datasets \
+            --output /usr/local/bin/datasets
+          chmod +x /usr/local/bin/datasets
+          datasets version
+
+      - name: Download exact GRCh38.p12 reference and NCBI annotation
+        run: |
+          mkdir -p work/human
+          datasets download genome accession GCF_000001405.38 \
+            --include genome,gff3,seq-report \
+            --filename work/human/GCF_000001405.38.zip \
+            --no-progressbar
+          unzip -q work/human/GCF_000001405.38.zip -d work/human/package
+          cd work/human/package
+          md5sum --check md5sum.txt
+
+      - name: Download public processed HESTA sample feature table
+        run: |
+          mkdir -p work/hesta-run035
+          curl --fail --location --retry 5 --retry-all-errors \
+            'https://www.ncbi.nlm.nih.gov/geo/download/?acc=GSM9629291&file=GSM9629291_CS12-13_E1S2_HESTA.h5ad&format=file' \
+            --output work/hesta-run035/GSM9629291_CS12-13_E1S2_HESTA.h5ad
+          test -s work/hesta-run035/GSM9629291_CS12-13_E1S2_HESTA.h5ad
+
+      - name: Run unit tests
+        run: |
+          python -m unittest discover \
+            -s research/chromosome-crosslink/hesta-human-run035 \
+            -p 'test_*.py' -v
+
+      - name: Match HESTA feature IDs to NCBI genes and verify nucleotide sequence
+        run: |
+          python research/chromosome-crosslink/hesta-human-run035/hesta_gene_nucleotide_audit_run035.py
+        env:
+          N001_HUMAN_DATA_DIR: work/human/package/ncbi_dataset/data/GCF_000001405.38
+
+      - name: Upload HESTA nucleotide audit artifact and provenance
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: n001-hesta-human-nucleotide-audit-run035
+          path: |
+            results/hesta-run035/
+            work/hesta-run035/
+            work/human/package/md5sum.txt
+          if-no-files-found: warn
+          retention-days: 90
