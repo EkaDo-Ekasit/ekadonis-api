@@ -334,3 +334,16 @@ Reference: NCBI GCF_000001635.18 / NCBI37 / MGSCv37 / mm9
 - Human HESTA RUN035 #1 / 48048390929: IN_PROGRESS; GRCh38.p12 reference/annotation download in progress; H5AD download, unit tests and feature mapping not yet reached.
 - Human HESTA RUN035 #2 / 48048398751: PENDING.
 - No RUN035 human gene or RUN034 enhancer nucleotide PASS counts are available at this snapshot.
+
+
+## Additive Echo update — RUN034/RUN035 artifact readback (2026-12-08T18:24:12+07:00)
+
+- Mouse mm9 RUN034 #9 / 48047050790: **SUCCESS**. Exact reference-slice PASS: 41,063/41,063 BED peaks; 26,812/26,812 NCBI GFF3 gene intervals; 44,459/44,459 FANTOM5 mm9 GRanges enhancer intervals; 305 sequence accessions verified.
+- Calculated positional peak-to-FANTOM5 overlaps: 4,194. FOCS candidate enhancer-promoter rows: 47,971, with 0 exact enhancer-ID matches to the validated FANTOM5 IDs; candidate edges remain HOLD and are not causal evidence.
+- GSE126400 Day5 CPC ISL1 coordinate convention remains unresolved (0 intervals interpreted). Historical 1,004 JMJD3 MACS-only intervals remain HOLD.
+- Human HESTA RUN035 #1 / 48048390929 uploaded artifact 16162616795 but concluded FAILURE due to HOLD rows: 35,421 features; 19,236 exact unambiguous feature-to-gene matches and gene intervals passed against GRCh38.p12; 16,185 unmatched/ambiguous features remain HOLD. This sample contains spatial RNA features only; no enhancer/peak positions inferred. RUN035 #2 / 48048398751 was IN_PROGRESS at the snapshot.
+- Species firewall remains strict: Mus musculus / mm9 / GCF_000001635.18 and Homo sapiens / GRCh38.p12 / GCF_000001405.38 are separate. No cross-species joins or liftover.
+- Detailed evidence and limitations: `research/chromosome-crosslink/RUN034_RUN035_NUCLEOTIDE_ARTIFACT_READBACK_2026-12-08.md`.
+- Supabase cost quote for confirmed organization `ekasit.emmaline@gmail.com's Org`, project `NEBULA-N001`, region `ap-southeast-1`: **USD 0/month**. Project creation is pending owner acknowledgement of the quote; no project exists yet.
+- Slack has no accessible workspace/channel, so no Slack post was sent. Gmail: 4 broad project keyword matches; Outlook: 0; no mail writes. Spotify connector unavailable; Apple Music has no playlist-edit operation. Binance is read-only; no trade. Flight Network is available but no itinerary details were supplied.
+- Board and repository updates are additive; original source records and lineages preserved. `main` untouched. No biological action or runtime activation.
