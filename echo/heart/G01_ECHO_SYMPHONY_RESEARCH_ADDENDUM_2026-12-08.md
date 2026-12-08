@@ -145,7 +145,7 @@ Interpretation update: retain the Board Update's five-gene list as USER_REPORTED
 - Public HESTA analysis code located: https://github.com/Yuejiao2025/HESTA. It documents use of cell2location and spatial bin aggregation; use it as a reproducibility reference, not as proof that this repository ran those methods.
 - MELA register separates GSE126398 embryo Isl1 ChIP-seq, GSE126400 Day-5 CPC Isl1 ChIP-seq, GSE81815 CPC ATAC context, GSE110436 embryo ATAC context, GSE108879 SHF single-cell lineage, GSE59033 early FHF/SHF lineage and GSE267719 Wnt2-CreERT2 cardiopulmonary lineage.
 - GATA6 supplements: eLife Supplementary file 1 (accessions), file 2 (cluster markers), file 3 (GATA6 regulon genes associated with mouse E11.5 OFT/pharyngeal-arch occupancy). The supplement is cross-species support; it is not direct human OFT ChIP-seq.
-- GitHub Actions workflow `.github/workflows/g01-data-manifest-audit.yml` is staged for manual invocation and validates manifest structure only. It does not download data or execute biological analysis. It was not dispatched in this operation.
+- GitHub Actions workflow `.github/workflows/g01-data-manifest-audit.yml` is staged on `n001-bridge-live` and validates manifest structure only. It does not download data or execute biological analysis. GitHub manual dispatch generally requires the workflow file on the default branch; `main` was intentionally left untouched, so no dispatch was attempted.
 - No H5AD, CSV, GEF, FASTQ or XLSX payload bytes were downloaded; no exact-byte SHA-256 values were computed; no biological analysis was run. The repository contains source manifests and methods only.
 
 Primary references:
