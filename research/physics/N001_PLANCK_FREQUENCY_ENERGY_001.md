@@ -62,3 +62,12 @@ Metadata-only routes cover the six registered N001 rooms:
 - M06 Cosmic Exploration — conceptual cross-reference
 
 All routes are reference metadata only; no room write or automatic fanout is performed. The related Slack destination is `#n001-anomaly-validation`; any message remains a draft pending user review.
+
+
+## Unclassified numeric series — source hold
+
+The following user-supplied values are preserved verbatim:
+
+`11.61, 11.67, 11.71, 11.76`
+
+No unit, variable, measurement context, source, or timestamp accompanied them. They are stored as `UNKNOWN_SOURCE_HOLD`, without treating them as Hz, THz, eV, wavelengths, observed measurements, or outputs of the Planck formula. No conversion or energy calculation is permitted until their meaning is established.
