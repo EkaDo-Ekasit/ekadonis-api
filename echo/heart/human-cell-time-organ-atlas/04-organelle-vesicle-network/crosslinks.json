@@ -131,6 +131,35 @@
         "SRC_MISEV2023",
         "SRC_MISEV2023_PRIMARY_CONSENSUS"
       ]
+    },
+    {
+      "from": "MITOCHONDRIA",
+      "to": "HUMANIN;MOTS-c;SHLP1-SHLP6",
+      "type": "MDP_POTENTIAL_VESICLE_CARGO_REQUIRES_DIRECT_ASSAY",
+      "evidence_status": "RESEARCH_HYPOTHESIS; CARGO_ENCAPSULATION_NOT_ESTABLISHED",
+      "from_node_id": "N001:NODE:MITOCHONDRIA",
+      "to_node_ids": [
+        "N001:NODE:HUMANIN",
+        "N001:NODE:MOTS_C",
+        "N001:NODE:SHLP1",
+        "N001:NODE:SHLP2",
+        "N001:NODE:SHLP3",
+        "N001:NODE:SHLP4",
+        "N001:NODE:SHLP5",
+        "N001:NODE:SHLP6"
+      ],
+      "validation_status": "HOLD_PENDING_DIRECT_CARGO_AND_TOPOLOGY_ASSAYS",
+      "validation_notes": [
+        "MDP biological activity does not prove vesicle encapsulation, secretion route, uptake or functional delivery.",
+        "Require EV/MDV class definition, protected-cargo assay, vesicle characterization and recipient-cell functional evidence."
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "U",
+      "source_id": [
+        "SRC_MDP_2020_REVIEW",
+        "SRC_MISEV2023",
+        "SRC_MISEV2023_PRIMARY_CONSENSUS"
+      ]
     }
   ],
   "global_constraints": [
