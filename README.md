@@ -150,6 +150,7 @@ See the governance charter for the complete action matrix and current observed s
 - [Room inventory tool](tools/nebula_discovery.py) — inventories paths and file counts in the current checkout only.
 - [Source register schema](schemas/nebula-source-register.schema.json) — provenance and evidence-state fields.
 - [Official GitHub platform research](research/platform/github/NEBULA_GITHUB_PLATFORM_RESEARCH_2026-12-09.md) and [machine-readable source register](research/platform/github/NEBULA_GITHUB_PLATFORM_SOURCES_2026-12-09.json).
+- [Observed connector capability register](integrations/connector-capability-register.json) — session-level evidence and per-provider limits; not a persistent integration claim.
 - [Discovery tests](tests/test_nebula_discovery.py)
 - [GitHub Actions workflow](.github/workflows/nebula-discovery.yml) — manual / pull-request run; uploads a read-only room inventory report.
 
