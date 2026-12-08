@@ -115,3 +115,18 @@ DISCOVER -> PERMISSION -> CAPTURE -> PRESERVE -> NORMALIZE -> VALIDATE -> ANALYZ
 - Spotify: exact plugin search returned no Spotify integration. Apple Music actions support catalog search and track metadata only, not playlist creation/editing.
 - Binance: connector exposes read-only public market data only; no order-placement action available.
 - No playlist changes, trades, mail sends, Slack posts, Supabase project creation, biological operations or main-branch writes.
+
+
+## Nucleotide artifact readback + Supabase cost quote — 2026-12-08T18:24:12+07:00
+- GitHub branch head at start of this update: `6e48f2cbd5f5e8cc97244354692d986c5e3672cd`; branch-only changes; `main` untouched.
+- RUN034 enhanced mouse mm9 #9 / 48047050790: SUCCESS. Artifact 16162886927, ZIP digest `sha256:86e51337b8192315f5fbb300a0c037256dcc27b7916dbe5763f58612f6e149ea`.
+- Exact reference-slice checks: 41,063/41,063 peaks; 26,812/26,812 NCBI GFF3 gene intervals; 44,459/44,459 FANTOM5 mm9 GRanges enhancer intervals; 305 sequence accessions.
+- Calculated positional peak-to-FANTOM5 overlaps: 4,194. FOCS candidate table: 47,971 rows, 0 exact enhancer-ID matches; candidate links remain HOLD, not causal proof. GSE126400 coordinate convention unresolved (0 interpreted); 1,004 historical JMJD3 MACS-only intervals remain HOLD.
+- RUN035 human HESTA #1 / 48048390929: audit emitted artifact 16162616795 but workflow conclusion FAILURE because 16,185 of 35,421 feature IDs were unmatched/ambiguous and are HOLD. Exact unambiguous matches and GRCh38.p12 gene intervals passed: 19,236. This is gene-feature mapping only; no human enhancer/peak coordinates inferred. #2 / 48048398751 was IN_PROGRESS at snapshot.
+- Species firewall maintained: mouse `Mus musculus` / mm9 / `GCF_000001635.18`; human `Homo sapiens` / GRCh38.p12 / `GCF_000001405.38`; no cross-species coordinate join.
+- Supabase organization lookup returned `ekasit.emmaline@gmail.com's Org` (organization ID `iyqftrwqojsksexxttdr`). Project cost quote for this organization: USD 0 monthly. Proposed project remains `NEBULA-N001`, region `ap-southeast-1` (Singapore). Cost was surfaced to owner; project creation is WAITING for owner acknowledgement of the $0/month quote before proceeding. No project created.
+- Slack workspace list: 0 available; conversations: 0; no Slack post sent. Gmail search: 4 threads matched broad project-keyword query; no messages modified or sent. Outlook search: 0 matching messages.
+- Spotify connector unavailable. Apple Music supports catalog search and track metadata only; no playlist-edit action. No playlist changed. Binance connector is read-only public market data; no trade/order action. Flight Network is available, but no origin/destination/date/passenger request was supplied; no flight search was run.
+- Vercel board identity verified; board post is being used as the available board channel, not as a substitute Slack post.
+- Detailed readback: `research/chromosome-crosslink/RUN034_RUN035_NUCLEOTIDE_ARTIFACT_READBACK_2026-12-08.md`.
+- No email, Slack message, playlist edit, trade, autonomous deployment, biological action, or main-branch write occurred.
