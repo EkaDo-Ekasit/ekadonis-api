@@ -150,3 +150,8 @@ Full MDP alignment NOT_RUN; RHNumtS.2 original hg18 workbook and complete GRCh38
 ## Append-only module: Amino Acid Biosynthesis
 
 The dedicated module is [AMINO_ACID_BIOSYNTHESIS_ATLAS_2026-12-08.md](AMINO_ACID_BIOSYNTHESIS_ATLAS_2026-12-08.md), with a machine-readable companion JSON. Human essential amino acids (nine) are diet-dependent; endogenous pathways make selected nonessential amino acids from glycolysis/TCA intermediates and nitrogen donors. Plant/microbial shikimate, branched-chain and aspartate-family pathways are kept behind the species firewall. Amino-acid substrate supply for MDP translation is distinct from MDP translation itself. No sample-specific metabolomics or isotope-tracing flux data were supplied, so flux/activity remains unmeasured.
+
+
+## Append-only module: CO2 × Water Oxidation × O2 Evolution
+
+See [CO2_WATER_O2_PHOTOSYNTHESIS_ATLAS_2026-12-08.md](CO2_WATER_O2_PHOTOSYNTHESIS_ATLAS_2026-12-08.md) and its machine-readable JSON. Core correction: oxygenic photosynthesis releases O2 from water oxidation at PSII; CO2 is fixed by the Calvin–Benson cycle. These are distinct but energy-coupled reaction modules. This is a plant/algae/cyanobacteria branch, not a human-cell pathway.
