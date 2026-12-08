@@ -335,6 +335,32 @@
         "SRC_NCBI_GRCH38_P14_GENOME_PACKAGE"
       ],
       "appended": true
+    },
+    {
+      "relation_id": "N001:REL:REFERENCE_STATUS_REFRESH:05",
+      "from": "RHNUMTS2_ORIGINAL_HG18_WORKBOOK_AND_GRCH38_P14_FULL_FASTA",
+      "to": "MDP_LIFTOVER_ALIGNMENT_NUMT_EXCLUSION_EVIDENCE_GATES",
+      "type": "EVIDENCE_STATUS_AND_REPRODUCIBLE_RUNBOOK",
+      "resource_paths": [
+        "reference/ACQUISITION_MANIFEST.json",
+        "research/mitochondria-vesicle-cell-time/REFERENCE_ACQUISITION_AND_ALIGNMENT_STATUS_2026-12-08.md",
+        ".github/workflows/n001-reference-acquisition.yml"
+      ],
+      "status": {
+        "original_rhnumts2_workbook": "DOWNLOAD_PENDING",
+        "full_grch38_p14": "DOWNLOAD_PENDING",
+        "hg18_to_grch38_p14_liftover": "NOT_RUN",
+        "mdp_alignment": "NOT_RUN",
+        "numt_exclusion": "NOT_PASSED",
+        "genomic_origin": "U/HOLD"
+      },
+      "evidence_guard": "NO DOWNLOAD, LIFTOVER, ALIGNMENT OR ORIGIN-PROMOTION CLAIM WITHOUT RUN ARTIFACTS AND CHECKSUMS",
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "source_ids": [
+        "SRC_RHNUMTS2_ORIGINAL_WORKBOOK_2011",
+        "SRC_NCBI_GRCH38_P14_GENOME_PACKAGE"
+      ],
+      "appended": true
     }
   ],
   "global_constraints": [
