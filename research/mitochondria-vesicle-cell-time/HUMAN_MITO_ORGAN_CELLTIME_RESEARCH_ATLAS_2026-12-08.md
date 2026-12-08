@@ -145,3 +145,8 @@ AMPs (adenosine monophosphate vs antimicrobial peptides), Exosomes Quinn (Quinn 
 
 ### Gate status
 Full MDP alignment NOT_RUN; RHNumtS.2 original hg18 workbook and complete GRCh38.p14 package DOWNLOAD_PENDING; liftover NOT_RUN; NUMT exclusion NOT_PASSED; sample-specific genomic origin U/HOLD. Latest artifact query for workflow run 48090425531 returned zero artifacts. No clinical efficacy, diagnostic use or treatment conclusion is established by this atlas.
+
+
+## Append-only module: Amino Acid Biosynthesis
+
+The dedicated module is [AMINO_ACID_BIOSYNTHESIS_ATLAS_2026-12-08.md](AMINO_ACID_BIOSYNTHESIS_ATLAS_2026-12-08.md), with a machine-readable companion JSON. Human essential amino acids (nine) are diet-dependent; endogenous pathways make selected nonessential amino acids from glycolysis/TCA intermediates and nitrogen donors. Plant/microbial shikimate, branched-chain and aspartate-family pathways are kept behind the species firewall. Amino-acid substrate supply for MDP translation is distinct from MDP translation itself. No sample-specific metabolomics or isotope-tracing flux data were supplied, so flux/activity remains unmeasured.
