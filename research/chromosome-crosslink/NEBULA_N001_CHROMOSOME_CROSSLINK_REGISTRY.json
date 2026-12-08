@@ -3,8 +3,8 @@
   "project": "NEBULA N-001",
   "root": "1co-TGPSC-Hold",
   "branch": "n001-bridge-live",
-  "event_id": "ECHO-CHROMOSOME-CROSSLINK-RUN034-BASE-RESULT",
-  "event_time": "2026-12-08T18:07:27+07:00",
+  "event_id": "ECHO-CHROMOSOME-CROSSLINK-RUN034-FINAL-SNAPSHOT",
+  "event_time": "2026-12-08T18:09:13+07:00",
   "timezone": "Asia/Bangkok",
   "mode": [
     "RESEARCH_ONLY",
@@ -119,7 +119,7 @@
     "biological_action": false,
     "runtime_activation": false,
     "cross_room_propagation": false,
-    "current_event_timestamp": "2026-12-08T18:07:27+07:00",
+    "current_event_timestamp": "2026-12-08T18:09:13+07:00",
     "timestamp_semantics": "Current operation timestamp only; source file timestamps are not overwritten or inferred."
   },
   "external_references": [
@@ -431,5 +431,35 @@
     "gene_body_overlap_rows": 26646,
     "room_ids": "NOT_PRESENT; NOT_INFERRED",
     "detailed_interval_records": "GitHub Actions artifact n001-nucleotide-audit-run034 from run 48045900876"
+  },
+  "last_action_snapshot": {
+    "branch_head_before_snapshot_commit": "02df69eb578dea957341575c51f20cf8ff21e6a5",
+    "branch_audit": {
+      "run_number": 1270,
+      "run_id": 48046833054,
+      "status": "IN_PROGRESS",
+      "esp32_firmware_build": "IN_PROGRESS",
+      "chromosome_registry_audit": "PENDING"
+    },
+    "cardiac_evidence_integrity": {
+      "run_number": 182,
+      "run_id": 48046832966,
+      "status": "SUCCESS"
+    },
+    "retrospective_integrity": {
+      "run_number": 188,
+      "run_id": 48046832974,
+      "status": "SUCCESS"
+    },
+    "nucleotide_base": {
+      "run_number": 1,
+      "run_id": 48045900876,
+      "status": "SUCCESS"
+    },
+    "nucleotide_enhanced": {
+      "run_number": 7,
+      "run_id": 48046607782,
+      "status": "PENDING"
+    }
   }
 }
