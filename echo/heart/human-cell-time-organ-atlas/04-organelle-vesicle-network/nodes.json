@@ -7,79 +7,117 @@
   "nodes": [
     {
       "id": "MITOCHONDRIA",
-      "status": "PENDING_SOURCE_AUDIT"
+      "status": "PENDING_SOURCE_AUDIT",
+      "global_node_id": "N001:NODE:MITOCHONDRIA",
+      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:MITOCHONDRIA"
     },
     {
       "id": "ENDOPLASMIC_RETICULUM",
-      "status": "PENDING_SOURCE_AUDIT"
+      "status": "PENDING_SOURCE_AUDIT",
+      "global_node_id": "N001:NODE:ENDOPLASMIC_RETICULUM",
+      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:ENDOPLASMIC_RETICULUM"
     },
     {
       "id": "MAM",
-      "status": "PENDING_SOURCE_AUDIT"
+      "status": "PENDING_SOURCE_AUDIT",
+      "global_node_id": "N001:NODE:MAM",
+      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:MAM"
     },
     {
       "id": "MEMBRANE_CONTACT_SITE",
-      "status": "PENDING_SOURCE_AUDIT"
+      "status": "PENDING_SOURCE_AUDIT",
+      "global_node_id": "N001:NODE:MEMBRANE_CONTACT_SITE",
+      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:MEMBRANE_CONTACT_SITE"
     },
     {
       "id": "GOLGI_COMPLEX",
-      "status": "PENDING_SOURCE_AUDIT"
+      "status": "PENDING_SOURCE_AUDIT",
+      "global_node_id": "N001:NODE:GOLGI_COMPLEX",
+      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:GOLGI_COMPLEX"
     },
     {
       "id": "VESICLE",
-      "status": "PENDING_SOURCE_AUDIT"
+      "status": "PENDING_SOURCE_AUDIT",
+      "global_node_id": "N001:NODE:VESICLE",
+      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:VESICLE"
     },
     {
       "id": "ENDOSOME",
-      "status": "PENDING_SOURCE_AUDIT"
+      "status": "PENDING_SOURCE_AUDIT",
+      "global_node_id": "N001:NODE:ENDOSOME",
+      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:ENDOSOME"
     },
     {
       "id": "LYSOSOME",
-      "status": "PENDING_SOURCE_AUDIT"
+      "status": "PENDING_SOURCE_AUDIT",
+      "global_node_id": "N001:NODE:LYSOSOME",
+      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:LYSOSOME"
     },
     {
       "id": "MULTIVESICULAR_BODY",
-      "status": "PENDING_SOURCE_AUDIT"
+      "status": "PENDING_SOURCE_AUDIT",
+      "global_node_id": "N001:NODE:MULTIVESICULAR_BODY",
+      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:MULTIVESICULAR_BODY"
     },
     {
       "id": "EXTRACELLULAR_VESICLE",
-      "status": "PENDING_SOURCE_AUDIT"
+      "status": "PENDING_SOURCE_AUDIT",
+      "global_node_id": "N001:NODE:EXTRACELLULAR_VESICLE",
+      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:EXTRACELLULAR_VESICLE"
     },
     {
       "id": "SMALL_EV",
-      "status": "PENDING_SOURCE_AUDIT"
+      "status": "PENDING_SOURCE_AUDIT",
+      "global_node_id": "N001:NODE:SMALL_EV",
+      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:SMALL_EV"
     },
     {
       "id": "LARGE_EV",
-      "status": "PENDING_SOURCE_AUDIT"
+      "status": "PENDING_SOURCE_AUDIT",
+      "global_node_id": "N001:NODE:LARGE_EV",
+      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:LARGE_EV"
     },
     {
       "id": "EXOSOME",
-      "status": "PENDING_SOURCE_AUDIT"
+      "status": "PENDING_SOURCE_AUDIT",
+      "global_node_id": "N001:NODE:EXOSOME",
+      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:EXOSOME"
     },
     {
       "id": "ECTOSOME",
-      "status": "PENDING_SOURCE_AUDIT"
+      "status": "PENDING_SOURCE_AUDIT",
+      "global_node_id": "N001:NODE:ECTOSOME",
+      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:ECTOSOME"
     },
     {
       "id": "AUTOPHAGY",
-      "status": "PENDING_SOURCE_AUDIT"
+      "status": "PENDING_SOURCE_AUDIT",
+      "global_node_id": "N001:NODE:AUTOPHAGY",
+      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:AUTOPHAGY"
     },
     {
       "id": "MITOPHAGY",
-      "status": "PENDING_SOURCE_AUDIT"
+      "status": "PENDING_SOURCE_AUDIT",
+      "global_node_id": "N001:NODE:MITOPHAGY",
+      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:MITOPHAGY"
     },
     {
       "id": "CALCIUM_TRANSFER",
-      "status": "PENDING_SOURCE_AUDIT"
+      "status": "PENDING_SOURCE_AUDIT",
+      "global_node_id": "N001:NODE:CALCIUM_TRANSFER",
+      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:CALCIUM_TRANSFER"
     },
     {
       "id": "LIPID_TRANSFER",
-      "status": "PENDING_SOURCE_AUDIT"
+      "status": "PENDING_SOURCE_AUDIT",
+      "global_node_id": "N001:NODE:LIPID_TRANSFER",
+      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:LIPID_TRANSFER"
     },
     {
       "id": "CARGO_CHARACTERIZATION",
-      "status": "PENDING_SOURCE_AUDIT"
+      "status": "PENDING_SOURCE_AUDIT",
+      "global_node_id": "N001:NODE:CARGO_CHARACTERIZATION",
+      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:CARGO_CHARACTERIZATION"
     }
   ],
   "scope": "Mitochondria, ER, MAM/contact sites, Golgi, endosome, lysosome, extracellular vesicles and vesicle trafficking; distinguish vesicles from organelles and EV subtypes.",
@@ -93,5 +131,17 @@
     "source_id",
     "evidence_grade"
   ],
-  "unknown_policy": "UNKNOWN_SOURCE=HOLD"
+  "unknown_policy": "UNKNOWN_SOURCE=HOLD",
+  "global_registry": {
+    "path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+    "id_format": "N001:NODE:<NORMALIZED_LOCAL_ID>",
+    "metadata_fields": [
+      "source_id",
+      "reference_genome",
+      "evidence_grade",
+      "tissue",
+      "cell_type",
+      "cell_time"
+    ]
+  }
 }
