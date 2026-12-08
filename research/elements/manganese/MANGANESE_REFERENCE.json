@@ -1,0 +1,175 @@
+{
+  "schema": "N001_ELEMENT_REFERENCE",
+  "record_id": "N001-MN-REF-001",
+  "status": "REFERENCE_ONLY",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "subject": {
+    "element": "Manganese",
+    "symbol": "Mn",
+    "atomic_number": 25,
+    "standard_atomic_weight": "54.938",
+    "category": "transition metal",
+    "biological_trace_element": true,
+    "scope": "Elemental manganese and biologically relevant manganese species; not a synthesis or materials-processing protocol."
+  },
+  "species_firewall": [
+    {
+      "formula": "Mn",
+      "name": "elemental manganese",
+      "distinction": "neutral metal; distinct from dissolved or protein-bound manganese species"
+    },
+    {
+      "formula": "Mn2+",
+      "name": "manganese(II) cation",
+      "distinction": "important biologically relevant oxidation state; enzyme cofactor/activator in multiple systems"
+    },
+    {
+      "formula": "Mn3+",
+      "name": "manganese(III)",
+      "distinction": "redox-active state; biological occurrence often depends on complexation and protein/ligand environment"
+    },
+    {
+      "formula": "MnO2",
+      "name": "manganese dioxide",
+      "distinction": "inorganic oxide; not equivalent to nutritional or intracellular Mn2+"
+    },
+    {
+      "formula": "MnSO4",
+      "name": "manganese sulfate",
+      "distinction": "a manganese salt; chemical form does not make it interchangeable with free Mn2+"
+    },
+    {
+      "formula": "MnSOD",
+      "name": "manganese superoxide dismutase",
+      "distinction": "mitochondrial enzyme containing a manganese active site; not free manganese or a supplement"
+    }
+  ],
+  "chemistry_reference": {
+    "oxidation_states": "Manganese can occur in multiple oxidation states; Mn(II) and Mn(III) are relevant in biological systems. Speciation, ligands, redox conditions, and compartment determine behavior.",
+    "biological_species": "Most mammalian biological manganese is present in protein-bound or otherwise complexed forms; do not treat total manganese as free Mn2+ concentration.",
+    "species_warning": "Elemental Mn, Mn2+, Mn3+, oxides, salts, and enzyme-bound manganese must not be used interchangeably."
+  },
+  "biological_roles": {
+    "enzyme_cofactors": [
+      "manganese superoxide dismutase (MnSOD)",
+      "arginase",
+      "pyruvate carboxylase",
+      "other manganese-dependent or manganese-activated enzymes"
+    ],
+    "metabolism": "Enzyme systems involving manganese contribute to amino acid, carbohydrate/glucose, and cholesterol metabolism, as well as urea-cycle function.",
+    "mitochondria": "MnSOD is a mitochondrial antioxidant enzyme that converts superoxide to hydrogen peroxide; downstream peroxide removal is performed by other antioxidant systems. This does not mean increasing free manganese increases mitochondrial performance.",
+    "bone": "Manganese-dependent enzymes contribute to normal bone/cartilage formation and extracellular matrix processes.",
+    "other_roles": [
+      "immune function",
+      "reproduction",
+      "wound healing",
+      "hemostasis in conjunction with vitamin K"
+    ],
+    "evidence_boundary": "These general roles do not establish a specific effect on any individual N001 peptide, mitochondrial pathway, vesicle, organ, or disease."
+  },
+  "homeostasis": {
+    "absorption": "Dietary manganese is absorbed in the small intestine; the fraction absorbed is limited and regulated.",
+    "transport": "In blood, manganese can associate with transferrin, albumin, and alpha-2-macroglobulin.",
+    "distribution": "Liver and other tissues participate in manganese distribution and handling; brain exposure is a key toxicological concern.",
+    "elimination": "Biliary excretion into feces is the major route of elimination; urinary excretion is comparatively small.",
+    "transporters": "Transport proteins including SLC30A10, SLC39A8, SLC39A14, and related pathways are relevant to manganese homeostasis; roles are context- and tissue-dependent.",
+    "evidence_boundary": "Do not infer a specific intracellular or organelle transport route without direct evidence for the cell type and transporter."
+  },
+  "laboratory_context": {
+    "biomarker": "Manganese status is difficult to assess; no single routinely accepted biomarker reliably represents whole-body or tissue manganese status in all contexts.",
+    "matrices": [
+      "whole blood",
+      "serum",
+      "plasma",
+      "urine",
+      "environmental/occupational samples"
+    ],
+    "interpretation": "Blood manganese measurements are context-sensitive and do not directly measure free intracellular Mn2+, mitochondrial manganese, or enzyme activity. Occupational exposure assessment differs from nutritional-status assessment.",
+    "quality_fields": [
+      "specimen_type",
+      "collection_time",
+      "collection_material_and_contamination_control",
+      "method",
+      "units",
+      "reference_interval",
+      "exposure_context",
+      "occupational_history",
+      "calibration_QA_QC",
+      "uncertainty",
+      "laboratory"
+    ],
+    "boundary": "No diagnostic algorithm, patient-specific interpretation, or treatment recommendation."
+  },
+  "safety": {
+    "essentiality": "Manganese is an essential trace element at appropriate exposure levels.",
+    "excess": "Excessive exposure can cause neurotoxicity. Occupational inhalation of manganese-containing dusts/fumes and certain environmental exposures require exposure-specific assessment.",
+    "neurological": "Chronic excessive exposure has been associated with neurological effects, including movement and cognitive disturbances.",
+    "deficiency": "Clinically established manganese deficiency in humans is rare; evidence and reliable biomarkers are limited.",
+    "boundary": "No exposure limits, handling instructions, chemical preparation, remediation, or treatment protocols are supplied; follow official occupational-health and public-health guidance."
+  },
+  "evidence_governance": {
+    "source_priority": "Official health agencies and NIH fact sheets, systematic reviews, peer-reviewed primary research, validated laboratory methods.",
+    "measured_vs_synthetic": "Measured observations and SYNTHETIC test fixtures must remain separate. Synthetic values are test-only and must never be presented as patient or laboratory observations.",
+    "provenance_fields": [
+      "source",
+      "retrieval_date",
+      "chemical_species",
+      "oxidation_state",
+      "matrix_or_compartment",
+      "units",
+      "method",
+      "reference_conditions",
+      "uncertainty",
+      "lineage"
+    ],
+    "unknown_source": "HOLD"
+  },
+  "crosslink_policy": {
+    "permitted": "Evidence-linked conceptual references to mitochondria/MnSOD, amino-acid and carbohydrate metabolism, urea cycle, bone/cartilage, liver, intestine, brain, immune function, and cell-time rooms.",
+    "prohibited": "No inferred Mn delivery to mitochondria, vesicle cargo transport, direct peptide binding, causal signaling, therapeutic benefit, or disease mechanism without direct evidence."
+  },
+  "safety_exclusions": [
+    "NO_MANGANESE_METAL_OR_SALT_SYNTHESIS_OR_PREPARATION",
+    "NO_EXTRACTION_PURIFICATION_OR_CONCENTRATION_PROCEDURES",
+    "NO_REACTIVE_MANGANESE_CHEMISTRY_PROTOCOLS",
+    "NO_INDUSTRIAL_OR_LAB_PROCESS_PARAMETERS",
+    "NO_UNVERIFIED_SUPPLEMENT_DOSING_OR_TREATMENT",
+    "NO_DIAGNOSIS_FROM_SINGLE_BIOMARKER",
+    "NO_PHYSICAL_LAB_EXECUTION"
+  ],
+  "lineage": "ADD_MORE_NEVER_ERASE",
+  "provenance": [
+    {
+      "organization": "NIH Office of Dietary Supplements",
+      "title": "Manganese — Health Professional Fact Sheet",
+      "url": "https://ods.od.nih.gov/factsheets/Manganese-HealthProfessional/"
+    },
+    {
+      "organization": "ATSDR",
+      "title": "Toxicological Profile for Manganese",
+      "url": "https://www.atsdr.cdc.gov/ToxProfiles/tp151.pdf"
+    },
+    {
+      "organization": "ATSDR",
+      "title": "Manganese ToxFAQs",
+      "url": "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=101&toxid=23"
+    },
+    {
+      "organization": "PubChem",
+      "title": "Manganese(II) cation",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/manganese%20%28II%29"
+    },
+    {
+      "organization": "Nordic Nutrition Recommendations",
+      "title": "Manganese: a scoping review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10845892/"
+    },
+    {
+      "organization": "Linus Pauling Institute, Oregon State University",
+      "title": "Manganese",
+      "url": "https://lpi.oregonstate.edu/mic/minerals/manganese"
+    }
+  ],
+  "validation": "Source-attributed general reference only. Biomarker interpretation and exposure assessment require matrix-, method-, and context-specific professional judgment."
+}
