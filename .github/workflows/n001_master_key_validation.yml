@@ -1,0 +1,33 @@
+name: N001 Master Key Validation
+
+on:
+  pull_request:
+    paths:
+      - "research/keys/**"
+      - "scripts/master_key.py"
+      - "tests/test_master_key.py"
+      - ".github/workflows/n001_master_key_validation.yml"
+  push:
+    branches:
+      - "n001-master-key-20261209"
+    paths:
+      - "research/keys/**"
+      - "scripts/master_key.py"
+      - "tests/test_master_key.py"
+      - ".github/workflows/n001_master_key_validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate-master-key:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run master-key metadata tests
+        run: python -m unittest discover -s tests -p "test_master_key.py" -v
+      - name: Verify module compiles
+        run: python -m py_compile scripts/master_key.py
