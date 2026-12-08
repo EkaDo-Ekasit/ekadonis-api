@@ -9,97 +9,97 @@
       "id": "MT-RNR1",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:MT_RNR1",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:MT_RNR1"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:MT_RNR1"
     },
     {
       "id": "MT-RNR2",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:MT_RNR2",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:MT_RNR2"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:MT_RNR2"
     },
     {
       "id": "HUMANIN",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:HUMANIN",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:HUMANIN"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:HUMANIN"
     },
     {
       "id": "MOTS-c",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:MOTS_C",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:MOTS_C"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:MOTS_C"
     },
     {
       "id": "SHLP1",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:SHLP1",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:SHLP1"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:SHLP1"
     },
     {
       "id": "SHLP2",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:SHLP2",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:SHLP2"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:SHLP2"
     },
     {
       "id": "SHLP3",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:SHLP3",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:SHLP3"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:SHLP3"
     },
     {
       "id": "SHLP4",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:SHLP4",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:SHLP4"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:SHLP4"
     },
     {
       "id": "SHLP5",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:SHLP5",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:SHLP5"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:SHLP5"
     },
     {
       "id": "SHLP6",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:SHLP6",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:SHLP6"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:SHLP6"
     },
     {
       "id": "SHORT_OPEN_READING_FRAME",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:SHORT_OPEN_READING_FRAME",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:SHORT_OPEN_READING_FRAME"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:SHORT_OPEN_READING_FRAME"
     },
     {
       "id": "MITOCHONDRIAL_GENETIC_CODE",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:MITOCHONDRIAL_GENETIC_CODE",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:MITOCHONDRIAL_GENETIC_CODE"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:MITOCHONDRIAL_GENETIC_CODE"
     },
     {
       "id": "PEPTIDE_SEQUENCE",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:PEPTIDE_SEQUENCE",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:PEPTIDE_SEQUENCE"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:PEPTIDE_SEQUENCE"
     },
     {
       "id": "PEPTIDE_ASSAY",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:PEPTIDE_ASSAY",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:PEPTIDE_ASSAY"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:PEPTIDE_ASSAY"
     },
     {
       "id": "SPECIES_CONSERVATION",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:SPECIES_CONSERVATION",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:SPECIES_CONSERVATION"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:SPECIES_CONSERVATION"
     },
     {
       "id": "NUMT_EXCLUSION",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:NUMT_EXCLUSION",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:NUMT_EXCLUSION"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:NUMT_EXCLUSION"
     }
   ],
   "scope": "Mitochondrial-derived peptides (MDPs), short ORFs, peptide sequence provenance, mtDNA translation code, tissue distribution, assay and evidence grade.",
