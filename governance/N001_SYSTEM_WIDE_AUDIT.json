@@ -1,0 +1,672 @@
+{
+  "record_id": "N001-SYSTEM-WIDE-AUDIT",
+  "version": "NO_VERSION",
+  "observed_date": "2026-12-09",
+  "governance": [
+    "ADD_MORE_NEVER_ERASE",
+    "VERIFY_BEFORE_INTEGRATION",
+    "UNKNOWN_SOURCE=HOLD",
+    "SIMULATION_ONLY"
+  ],
+  "scope": {
+    "github_owner_filter": "EkaDo-Ekasit",
+    "connector_page_size": 100,
+    "page_offset": 0,
+    "returned_repository_count": 100,
+    "second_page_offset": 100,
+    "second_page_returned_count": 0,
+    "completeness": "UNVERIFIED",
+    "note": "Access-scoped connector snapshot; earlier reported totals differ. Reconcile against authoritative account export before claiming completeness."
+  },
+  "repositories": [
+    {
+      "name": "ekadonis-api",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "ForyouMyson",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "aellergy-mf-communications-system",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "-",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Allergy-",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "MyLOVE",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "E.33",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Co.-ltd",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Remix.ekad",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Remix-quntum",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Netconect",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Simsync",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "-os",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Mustang-",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "1-umc",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Peanya.ekadonis",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Quantum-lege",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Neurex",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Emergency-log",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Era-Luna",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Omnistudio",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Nod708",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Ekadonis-v7",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Hypervers-",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "L.A.NA.E.D.P",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Master-nexus",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Hypervers-LIS",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "D.BD.P.",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Ekadonis-clinical-LIS",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "907",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Node-907",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "P-anya",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Audit-Log-",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Mustang-4D",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Mustang-ex",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Wizard-",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Phone-",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Room",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "WHO",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Era.peanya",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "MF-",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "P.anay.Ekad",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Vault-",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Biosync-",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Radio-",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Meta-Jason-",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Firestone-",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "U.app",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "U.N.App",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "UN",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Metro",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Notebook-duo",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "-.peanya",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Android-",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Soul-",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "UN.wHO.PEAnYa",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Peanya.UN.WHO",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Box",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Ekado",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Copy-Box",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "E2",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Lockpost-",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Cryptography-verify-",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Track",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Apple-",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "E",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Stamp-",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "EKAD-A2A",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Update-Hub",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "HashAudit",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Glitchterm",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Terminlput",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Toy-Box",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Desk",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Thai",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Era",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Luna",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Suit",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "B3-Allergy-",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "TGPSC_HD_CC",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "TGPSC_Era",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Calculus-Era",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Era-L.U.N.A-E.D",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Trojan",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Cancer",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Era-Cancer",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Era-tummachart----",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Land",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Era-mind",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Era-Holistic-",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Era-Earth",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Era-Hold",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Ledger",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Era-Megargon",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Era-Hervel",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Era-mitrochondial",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Nuclear-",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Era-ward-cystal-miden",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "Supernova-Era-Hold",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "name": "O",
+      "default_branch": "main",
+      "archived": false
+    }
+  ],
+  "target_repository_observations": {
+    "repository": "EkaDo-Ekasit/ekadonis-api",
+    "default_branch": "main",
+    "observed_main_sha": "32afd12e86abd2885793f0051ce876e47b827525",
+    "discussions_enabled": false,
+    "branch_protection_enabled": false,
+    "root_entries_observed": [
+      "index.js",
+      "package.json"
+    ],
+    "package_script": "node index.js",
+    "index_js_observed_language": "Python syntax",
+    "runtime_integrity": "HOLD - package start invokes Node on Python-syntax index.js; no runtime test executed",
+    "note": "Only root listing, package.json, index.js opening section, branch metadata and listed PR metadata were inspected."
+  },
+  "pull_requests_rechecked": [
+    {
+      "number": 44,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "verification": "current fetch_pr response"
+    },
+    {
+      "number": 45,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "verification": "current fetch_pr response"
+    },
+    {
+      "number": 46,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "verification": "current fetch_pr response"
+    },
+    {
+      "number": 47,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "verification": "current fetch_pr response"
+    },
+    {
+      "number": 49,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "verification": "current fetch_pr response"
+    },
+    {
+      "number": 50,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "verification": "current fetch_pr response"
+    },
+    {
+      "number": 51,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "verification": "current fetch_pr response"
+    },
+    {
+      "number": 53,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "verification": "current fetch_pr response"
+    },
+    {
+      "number": 54,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "verification": "current fetch_pr response"
+    },
+    {
+      "number": 55,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "verification": "current fetch_pr response"
+    },
+    {
+      "number": 56,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "verification": "current fetch_pr response"
+    },
+    {
+      "number": 57,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "verification": "current fetch_pr response"
+    },
+    {
+      "number": 59,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "verification": "current fetch_pr response"
+    },
+    {
+      "number": 60,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "verification": "current fetch_pr response"
+    }
+  ],
+  "discussion_board": {
+    "github_discussions": "DISABLED_ON_TARGET_REPOSITORY",
+    "posting": "NOT_PERFORMED",
+    "reason": "No Discussions write action exposed by the available connector."
+  },
+  "external_platforms": {
+    "researched": [
+      "GitHub REST repository pagination",
+      "GitHub GraphQL Discussions API"
+    ],
+    "used_for_mutations": [
+      "GitHub"
+    ],
+    "not_used": [
+      "Gmail",
+      "Outlook Email",
+      "Spotify",
+      "Slack",
+      "Data",
+      "Binance",
+      "Skyscanner Flight Network",
+      "Supabase",
+      "Vercel",
+      "Google Calendar"
+    ]
+  },
+  "next_gates": [
+    "Reconcile authoritative full repository inventory",
+    "Classify each repository by system, owner, risk, room and evidence state",
+    "Inspect each in-scope repository tree, workflows, tests and permissions",
+    "Create append-only repo-specific changes through branches and PRs",
+    "Establish discussion surface only after confirming repository and permissions",
+    "Do not merge, deploy or change permissions without explicit approval"
+  ]
+}
