@@ -129,3 +129,10 @@ All six rooms share a documentation pointer for road vehicles, freight container
 ## N001 Roof Leak Repair — service reference
 - [Workflow and research](../../../research/roof-repair/N001_ROOF_LEAK_REPAIR.md)
 - External building-maintenance documentation only; no biological data or room permissions are changed.
+
+
+## N001 Forklift & Load Handling — six-room reference
+- [System specification](../../../research/forklift/N001_FORKLIFT_LOAD_HANDLING.md)
+- [Machine-readable system](../../../research/forklift/N001_FORKLIFT_LOAD_HANDLING_SYSTEM.json)
+
+Documentation-only cross-room pointer; no biological cross-link, data change, room permission change or runtime installation is created.
