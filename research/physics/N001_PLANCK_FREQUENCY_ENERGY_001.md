@@ -129,3 +129,19 @@ Read-only source references (blob SHAs recorded in the JSON addendum):
 ### Separate implementation review finding
 
 The app initializes `state.t` to `11.67`, while `ExecutionVerificationLayer` initializes its separate local `selectedT` to `0`. The header therefore evaluates the state-based gate at 11.67, while the verification panel initially builds its payload with 0 until the corridor option is selected. This is a potential UI/state consistency mismatch, recorded for review only; no runtime code was modified.
+
+
+## M01–M06 research routing addendum
+
+The application time-gate discovery and the NIST time-evolution reference are cross-linked in the canonical room-route metadata:
+
+- M01 Space Station Survival — energy/unit literacy and distinction between period and gate scalar
+- M02 STARLIGHT ONE — photon frequency/energy; do not treat gate scalar as optical frequency
+- M03 NEBULA BRAIN — dimensional analysis and unknown-unit hold
+- M04 ERA LOST ARCHIVE — append-only source lineage
+- M05 Science Lab — validation and review-only UI/state mismatch
+- M06 Cosmic Exploration — conceptual cross-reference
+
+These are **reference routes only**. No direct room writes or automatic fanout were performed. A Slack draft was created in `#n001-anomaly-validation` and is awaiting user review; it was not posted.
+
+A GitHub issue was attempted for the potential UI/state mismatch in `ForyouMyson`, but the repository has Issues disabled (GitHub API HTTP 410). No issue was created and no runtime code was changed.
