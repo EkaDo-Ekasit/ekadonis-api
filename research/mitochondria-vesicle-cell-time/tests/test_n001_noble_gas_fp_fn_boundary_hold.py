@@ -78,6 +78,22 @@ class NobleGasBoundaryTests(unittest.TestCase):
    self.assertIn("NG_INVENTORY_BALANCE_INPUT_INVALID",
     [x["code"] for x in check_inventory_balance(row)])
 
+class UnifiedEngineHoldIntegrationTests(unittest.TestCase):
+ def test_high_severity_engine_result_propagates_hold_to_six_rooms(self):
+  import importlib.util
+  p=ROOT/"n001_noble_gas_unified_engine.py"
+  spec=importlib.util.spec_from_file_location("n001_engine_hold_test",p)
+  engine=importlib.util.module_from_spec(spec); spec.loader.exec_module(engine)
+  result=engine.validate({"run_upstream_validation":False,"calibrations":{},
+   "noble_gases":{"bulk_composition":[],"isotope_signature":[],
+   "inventory_timeseries":[],"recovery_performance":[]}})
+  self.assertEqual(result["status"],"HOLD")
+  receipt=result["hold_propagation"]
+  self.assertEqual(receipt["status"],"HOLD")
+  self.assertEqual(receipt["room_count"],6)
+  self.assertTrue(all(x["state"]=="HOLD" and x["quarantined"] and
+   not x["promotion_allowed"] for x in receipt["hold_receipts"]))
+
 class NobleGasHoldPropagationTests(unittest.TestCase):
  def test_hold_propagates_to_all_six_rooms_without_promotion(self):
   event={"event_id":"SYNTH-HOLD-001","origin_room":"03","reason_code":"SOURCE_UNVERIFIED",
