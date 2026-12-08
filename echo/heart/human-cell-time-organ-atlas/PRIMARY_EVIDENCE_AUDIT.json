@@ -322,6 +322,34 @@
       ],
       "scope": "MISEV2023 supplies nomenclature guidance but is not a primary MVB biogenesis experiment.",
       "limitations": []
+    },
+    {
+      "node_id": "N001:NODE:PHOSPHATE_BALANCE",
+      "label": "PHOSPHATE_BALANCE",
+      "grade": "B",
+      "status": "PRIMARY_STUDY_SUPPORTED_IN_PRECLINICAL_MODELS",
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW",
+        "SRC_FGF23_VITD_2003"
+      ],
+      "scope": "Experimental FGF23 administration in rodent models altered phosphate handling and vitamin D metabolism; retain species/model context.",
+      "tissue": [],
+      "cell_type": [],
+      "limitations": []
+    },
+    {
+      "node_id": "N001:NODE:VITAMIN_D",
+      "label": "VITAMIN_D",
+      "grade": "B",
+      "status": "PRIMARY_STUDY_SUPPORTED_IN_PRECLINICAL_MODELS",
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW",
+        "SRC_FGF23_VITD_2003"
+      ],
+      "scope": "Experimental FGF23 administration in rodent models altered phosphate handling and vitamin D metabolism; retain species/model context.",
+      "tissue": [],
+      "cell_type": [],
+      "limitations": []
     }
   ],
   "relationship_decisions": [
@@ -570,6 +598,14 @@
       "source_type": "international_consensus_guideline",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10850029/",
       "scope": "Consensus definitions, nomenclature, separation, characterization and functional study requirements; not an individual primary experiment."
+    },
+    {
+      "source_id": "SRC_FGF23_VITD_2003",
+      "title": "FGF-23 is a potent regulator of vitamin D metabolism and phosphate homeostasis",
+      "year": 2003,
+      "source_type": "primary_research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15040831/",
+      "scope": "FGF23 administration in rodent models altered serum phosphate, renal NaPi-2a, renal 1α-hydroxylase and 24-hydroxylase expression and circulating 1,25(OH)2D."
     }
   ],
   "methodology": [
@@ -585,5 +621,9 @@
     "Do not transfer SHLP2/3 function to SHLP1/4/5/6.",
     "SHLP5 endogenous peptide detection was limited in the 2016 discovery paper.",
     "No blanket promotion of the six-room atlas; only selected nodes and relationships were graded."
-  ]
+  ],
+  "scope": {
+    "audited_nodes": 19,
+    "audited_relationships": 12
+  }
 }
