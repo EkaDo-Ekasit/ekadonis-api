@@ -1,0 +1,82 @@
+{
+  "atlas_id": "N001-HUMAN-CELL-TIME-ORGAN-ATLAS",
+  "model": "MULTI_CLOCK_CELL_TIME",
+  "version": "NO_VERSION",
+  "dimensions": [
+    {
+      "id": "DEVELOPMENTAL_TIME",
+      "unit": "stage_or_age_context",
+      "required_context": [
+        "species",
+        "tissue",
+        "developmental_stage",
+        "sample_age"
+      ]
+    },
+    {
+      "id": "CIRCADIAN_TIME",
+      "unit": "zeitgeber_or_clock_time",
+      "required_context": [
+        "light_dark_schedule",
+        "sampling_time",
+        "timezone",
+        "clock_phase"
+      ]
+    },
+    {
+      "id": "METABOLIC_TIME",
+      "unit": "state_or_elapsed_time",
+      "required_context": [
+        "feeding_fasting_state",
+        "glucose_context",
+        "oxygen_context",
+        "energy_state"
+      ]
+    },
+    {
+      "id": "IMMUNE_TIME",
+      "unit": "challenge_or_response_phase",
+      "required_context": [
+        "immune_stimulus",
+        "sampling_time",
+        "cell_population",
+        "cytokine_context"
+      ]
+    },
+    {
+      "id": "REPAIR_TIME",
+      "unit": "time_since_injury_or_stimulus",
+      "required_context": [
+        "injury_or_stimulus",
+        "time_since_event",
+        "tissue",
+        "repair_phase"
+      ]
+    },
+    {
+      "id": "AGING_TIME",
+      "unit": "chronological_and_biological_context",
+      "required_context": [
+        "species",
+        "chronological_age",
+        "tissue",
+        "biological_age_measure_if_available"
+      ]
+    }
+  ],
+  "event_fields": [
+    "event_id",
+    "observed_at",
+    "collected_at",
+    "published_at",
+    "ingested_at",
+    "timezone",
+    "species",
+    "tissue",
+    "cell_type",
+    "assay",
+    "source_id",
+    "evidence_state"
+  ],
+  "rule": "Never collapse the six clocks into one scalar age. Missing temporal context remains UNKNOWN_HOLD."
+}
