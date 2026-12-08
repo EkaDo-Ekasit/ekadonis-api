@@ -2,15 +2,15 @@
 
 ## Verified run
 
-GitHub Actions: https://github.com/EkaDo-Ekasit/ekadonis-api/actions/runs/47962915887
-Run ID: 47962915887
-Job ID: 147129580190
-Artifact ID: 16123288560
-Artifact: n001-cardiac-geo-refresh-20
-Artifact SHA-256: 3e151d130a74b287a4d298247e71631a360de689c838d2245e933d5f5993635f
-Generated report commit: e6f135d152f500c6ca02413c2fd807fe9a32f613
-Run started: 2026-12-08T01:29:00Z
-Artifact finalized: 2026-12-08T01:29:12Z
+GitHub Actions: https://github.com/EkaDo-Ekasit/ekadonis-api/actions/runs/47963409494
+Run ID: 47963409494
+Job ID: 147131253170
+Artifact ID: 16122924732
+Artifact: n001-cardiac-geo-refresh-31
+Artifact SHA-256: 4d5433892abc2f8808a51a0ad5572a75992c235636a95f15486d9481ae959977
+Generated report commit: 9a06d423f10e63852a7d10aca10a869a54012e2f
+Run started: 2026-12-08T01:32:27Z
+Artifact finalized: 2026-12-08T01:32:41Z
 
 All eight declared GEO downloads succeeded. The artifact retains original compressed source supplements, family SOFT metadata, file SHA-256 values, raw coordinate files, generated tables and JSON audit.
 
@@ -61,6 +61,7 @@ These are candidate peak-to-gene/expression associations, not causal proof. The 
 
 - peak_coordinates.tsv — 41,063 per-peak raw coordinate records from BED sources.
 - macs_peak_coordinates.tsv — MACS XLS coordinate rows for Day-7 ISL1/JMJD3 peaks, preserved separately from PeakAnalyzer BED.
+- macs_bed_reconciliation.tsv — per-peak comparison and observed coordinate conversion/match status.
 - day5_cpc_atac_to_rna_gene_link.tsv — 13,712 matched genes with per-replicate Day-5 CPC raw counts and RPKM.
 - day7_eb_chip_to_rna_gene_link.tsv — 3,321 matched genes with Day-7 control vs shIsl1 Cuffdiff fields.
 - cardiac_geo_refresh_audit.json — downloads, checksums, sample metadata, coordinate counts and limitations.
