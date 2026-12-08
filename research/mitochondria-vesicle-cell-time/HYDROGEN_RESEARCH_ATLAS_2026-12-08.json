@@ -1,0 +1,243 @@
+{
+  "record_id": "N001-HYDROGEN-RESEARCH-SYSTEM-2026-12-08",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "status": "RESEARCH_ATLAS_APPENDED; NO_EXPERIMENTAL_H2_DATA",
+  "scope": "Hydrogen element and molecular H2 research, separating production routes, endogenous microbial H2 cycling, measurement, lifecycle accounting and safety.",
+  "definitions": {
+    "hydrogen_atom": "H; chemical element, not interchangeable with molecular hydrogen",
+    "molecular_hydrogen": "H2; diatomic molecule",
+    "hydrogen_ion": "H+; proton, not H2 gas",
+    "hydride": "H-; distinct chemical species",
+    "hydrogenase": "Enzyme family catalyzing reversible H2 oxidation/evolution; metal cofactor class and physiological direction depend on enzyme/context"
+  },
+  "pathways": [
+    {
+      "id": "WATER_ELECTROLYSIS",
+      "name": "Water electrolysis",
+      "classes": [
+        "AWE",
+        "PEMWE",
+        "AEMWE",
+        "SOEC"
+      ],
+      "overall_reaction": "2 H2O -> 2 H2 + O2",
+      "status": "Established technology family; route performance and lifecycle impact depend on electricity, heat, stack and balance-of-plant boundary."
+    },
+    {
+      "id": "PHOTOELECTROCHEMICAL",
+      "name": "Photoelectrochemical water splitting",
+      "overall_reaction": "2 H2O + light energy -> 2 H2 + O2 (overall idealized)",
+      "status": "Research/development; stability, efficiency, separation and scale-up remain constraints."
+    },
+    {
+      "id": "PHOTOCATALYTIC",
+      "name": "Photocatalytic water splitting",
+      "status": "Research pathway; distinguish sacrificial-agent-assisted H2 evolution from unbiased overall water splitting."
+    },
+    {
+      "id": "BIOPHOTOLYSIS",
+      "name": "Biological photolysis",
+      "status": "Photosynthetic microorganisms and hydrogenases; oxygen sensitivity and low productivity are key constraints."
+    },
+    {
+      "id": "DARK_FERMENTATION",
+      "name": "Dark fermentation",
+      "status": "Microbial conversion of organic substrates; yields depend on substrate, community, products and reactor boundary."
+    },
+    {
+      "id": "THERMOCHEMICAL",
+      "name": "Thermochemical/fossil-derived routes",
+      "classes": [
+        "SMR",
+        "gasification",
+        "methane pyrolysis",
+        "thermochemical cycles"
+      ],
+      "status": "Feedstock and carbon-management dependent; report process emissions and upstream methane/energy."
+    },
+    {
+      "id": "BIO_MASS",
+      "name": "Biomass and waste conversion",
+      "status": "Feedstock-dependent thermochemical/biological routes; include digestate, char, wastewater and residual carbon flows where relevant."
+    },
+    {
+      "id": "BYPRODUCT_RECOVERY",
+      "name": "Industrial by-product recovery",
+      "status": "Account for source process allocation and purification energy."
+    }
+  ],
+  "biology": {
+    "human_host": "Human cells do not generally generate molecular H2 as a canonical host metabolic product; distinguish host redox/proton chemistry from microbial hydrogenase-mediated gas production.",
+    "gut_microbiome": {
+      "production": "Fermentative gut bacteria produce H2 through hydrogenases; 2025 primary study identifies group B [FeFe]-hydrogenase as a major contributor in studied healthy gut communities.",
+      "consumption": "Hydrogenotrophic microbes consume H2; include methanogenesis, acetogenesis, sulfate reduction and respiratory hydrogenotrophs as distinct routes.",
+      "evidence_caution": "Microbial gene abundance or transcript abundance alone does not equal measured H2 flux or host benefit."
+    }
+  },
+  "measurement": {
+    "streams": [
+      "H2 concentration/time series",
+      "H2 production and uptake flux",
+      "gas composition and dry/wet basis",
+      "temperature/pressure/flow and headspace volume",
+      "substrate/product and electron balance",
+      "energy input and efficiency"
+    ],
+    "methods": [
+      "GC with suitable detector/column separation",
+      "GC-MS where method validated",
+      "MIMS or other membrane-inlet methods where appropriate",
+      "calibrated gas sensors for monitoring, not automatically reference quantification"
+    ],
+    "requirements": [
+      "traceable calibration standards and range",
+      "blank/background and matrix effects",
+      "sampling-line recovery and leak checks",
+      "instrument response, detection and quantification limits",
+      "temperature, pressure, humidity and flow corrections",
+      "replicates and uncertainty budget"
+    ]
+  },
+  "accounting": {
+    "stoichiometry": "Use balanced reaction specific to route and system boundary; never apply one universal H2 yield to all pathways.",
+    "energy": "Report LHV or HHV explicitly; distinguish cell/stack from system efficiency and include compression, purification, drying and auxiliaries.",
+    "carbon": "Report feedstock, electricity mix, upstream emissions, process emissions, capture rate, methane leakage and allocation method.",
+    "mass_balance": "Track hydrogen atoms, carbon, oxygen, water, substrate, products, gas/liquid phases and accumulation; account for all inflows/outflows."
+  },
+  "safety": {
+    "hazards": [
+      "wide flammability range and low ignition energy",
+      "leakage and permeation",
+      "nearly invisible flame",
+      "asphyxiation by displacement of oxygen in confined spaces",
+      "hydrogen embrittlement/material compatibility",
+      "pressure and cryogenic hazards where applicable"
+    ],
+    "design_principles": [
+      "qualified engineering design and applicable codes",
+      "ventilation and validated leak detection",
+      "appropriate flame detection",
+      "compatible materials and certified components",
+      "formal hazard analysis and trained operators"
+    ],
+    "boundary": "This repository module is research documentation and offline data architecture, not a hydrogen production, storage, or handling procedure."
+  },
+  "rooms": [
+    {
+      "room": "01",
+      "name": "Genome & Epigenome",
+      "links": [
+        "hydrogenase gene families",
+        "gene annotation and phylogeny",
+        "metagenome/metatranscriptome evidence",
+        "species and strain provenance"
+      ]
+    },
+    {
+      "room": "02",
+      "name": "Mitochondrial Peptide",
+      "links": [
+        "separate molecular H2 research from MDP translation",
+        "redox and mitochondrial signaling hypotheses remain distinct evidence streams",
+        "no claim that Humanin/SHLP/MOTS-c produce H2"
+      ]
+    },
+    {
+      "room": "03",
+      "name": "Energy & Ion",
+      "links": [
+        "proton/electron transfer",
+        "redox couples and ferredoxin",
+        "electrolysis energy input",
+        "H2 oxidation/evolution and energy accounting"
+      ]
+    },
+    {
+      "room": "04",
+      "name": "Organelle & Vesicle",
+      "links": [
+        "gas diffusion and membrane transport as separate physical questions",
+        "no assumption that vesicles are H2 carriers",
+        "compartment-specific evidence required"
+      ]
+    },
+    {
+      "room": "05",
+      "name": "Organ & Signal",
+      "links": [
+        "gut microbial H2 production/consumption",
+        "host-microbe interaction",
+        "liver and systemic signaling hypotheses separated from direct evidence"
+      ]
+    },
+    {
+      "room": "06",
+      "name": "Cell Time & Aging",
+      "links": [
+        "time-resolved H2 flux",
+        "circadian/feeding/antibiotic/diet covariates",
+        "longitudinal microbiome and gas measurements"
+      ]
+    }
+  ],
+  "evidence_rules": [
+    "USER_PROVIDED != VERIFIED",
+    "UNKNOWN_SOURCE = HOLD",
+    "Gene presence != expression != enzyme activity != H2 flux != host effect",
+    "Do not merge microbial H2 evidence into human host biosynthesis",
+    "Do not infer therapeutic benefit from association or preclinical studies",
+    "Preserve raw records and provenance; append derived records separately"
+  ],
+  "sources": [
+    {
+      "source_id": "SRC_H2_PRODUCTION_REVIEW_2026",
+      "title": "Hydrogen production for a decarbonized future: a review of production technologies",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.jiec.2025.07.047",
+      "type": "review",
+      "scope": "Fossil, electrolysis, photolytic, biological routes; TEA/LCA and readiness."
+    },
+    {
+      "source_id": "SRC_WATER_SPLITTING_COMPARISON_2025",
+      "title": "Multi-criteria comparative review of renewable energy driven water-splitting hydrogen production technologies",
+      "year": 2025,
+      "url": "https://doi.org/10.1016/j.ijhydene.2025.03.103",
+      "type": "review",
+      "scope": "Water splitting routes and maturity comparison."
+    },
+    {
+      "source_id": "SRC_RENEWABLE_H2_REVIEW_2025",
+      "title": "Comprehensive review of hydrogen production technologies, pathways, and applications for advancing global sustainable energy goals",
+      "year": 2025,
+      "url": "https://doi.org/10.1016/j.ecmx.2025.101319",
+      "type": "review",
+      "scope": "Thermal, electrochemical, biological, photo and waste pathways."
+    },
+    {
+      "source_id": "SRC_GUT_HYDROGENASE_2025",
+      "title": "A widespread hydrogenase supports fermentative growth of gut bacteria in healthy people",
+      "year": 2025,
+      "url": "https://doi.org/10.1038/s41564-025-02154-w",
+      "type": "primary_research",
+      "scope": "Human gut microbial H2 production and consumption; group B [FeFe]-hydrogenases."
+    },
+    {
+      "source_id": "SRC_HYDROGEN_SAFETY_DOE_2026",
+      "title": "Safe Use of Hydrogen",
+      "year": 2026,
+      "url": "https://www.energy.gov/cmei/fuels/safe-use-hydrogen",
+      "type": "government_guidance",
+      "scope": "Ignition, ventilation, leak detection, flame detection and material compatibility."
+    },
+    {
+      "source_id": "SRC_H2_GC_MS_2026",
+      "title": "Hydrogen Analysis by Gas Chromatography–Mass Spectrometry",
+      "year": 2026,
+      "url": "https://doi.org/10.1021/acs.analchem.6c00257",
+      "type": "primary_methods",
+      "scope": "Hydrogen detection in complex gas mixtures and GC method limitations."
+    }
+  ]
+}
