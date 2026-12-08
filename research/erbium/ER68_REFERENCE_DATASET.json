@@ -1,0 +1,169 @@
+{
+  "dataset_id": "N001-ER68-REFERENCE-DATASET",
+  "element": {
+    "name": "Erbium",
+    "symbol": "Er",
+    "atomic_number": 68,
+    "series": "Lanthanide",
+    "period": 6,
+    "block": "f",
+    "standard_atomic_weight": "167.259(3)",
+    "electron_configuration": "[Xe] 4f12 6s2",
+    "common_oxidation_state": "+3",
+    "state_at_20C": "solid",
+    "density_g_cm3": 9.07,
+    "melting_point_K": 1802,
+    "melting_point_C": 1529,
+    "boiling_point_K": 3141,
+    "boiling_point_C": 2868,
+    "cas": "7440-52-0"
+  },
+  "natural_isotopes": [
+    {
+      "mass_number": 162,
+      "atomic_mass_u": 161.928775,
+      "abundance_percent": 0.14,
+      "stable": true,
+      "source_id": "NIST_ERBIUM_ATOMIC_DATA"
+    },
+    {
+      "mass_number": 164,
+      "atomic_mass_u": 163.929198,
+      "abundance_percent": 1.61,
+      "stable": true,
+      "source_id": "NIST_ERBIUM_ATOMIC_DATA"
+    },
+    {
+      "mass_number": 166,
+      "atomic_mass_u": 165.93029,
+      "abundance_percent": 33.6,
+      "stable": true,
+      "source_id": "NIST_ERBIUM_ATOMIC_DATA"
+    },
+    {
+      "mass_number": 167,
+      "atomic_mass_u": 166.932046,
+      "abundance_percent": 22.95,
+      "stable": true,
+      "source_id": "NIST_ERBIUM_ATOMIC_DATA"
+    },
+    {
+      "mass_number": 168,
+      "atomic_mass_u": 167.932368,
+      "abundance_percent": 26.8,
+      "stable": true,
+      "source_id": "NIST_ERBIUM_ATOMIC_DATA"
+    },
+    {
+      "mass_number": 170,
+      "atomic_mass_u": 169.935461,
+      "abundance_percent": 14.9,
+      "stable": true,
+      "source_id": "NIST_ERBIUM_ATOMIC_DATA"
+    }
+  ],
+  "source_registry": [
+    {
+      "source_id": "RSC_ERBIUM_ELEMENT_68",
+      "authority": "Royal Society of Chemistry",
+      "url": "https://periodic-table.rsc.org/element/68/erbium",
+      "scope": "Element classification, standard atomic weight, electron configuration, physical properties and isotope abundance table."
+    },
+    {
+      "source_id": "PUBCHEM_ELEMENT_68",
+      "authority": "PubChem / IUPAC CIAAW / NIST PML",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/element/68",
+      "scope": "Element identity, standard atomic weight, electron configuration and selected physical properties."
+    },
+    {
+      "source_id": "NIST_ERBIUM_ATOMIC_DATA",
+      "authority": "NIST Physical Measurement Laboratory",
+      "url": "https://physics.nist.gov/PhysRefData/Handbook/Tables/erbiumtable1.htm",
+      "scope": "Isotope masses and natural abundance values as tabulated in NIST atomic data."
+    },
+    {
+      "source_id": "NIST_CHEMISTRY_WEBBOOK_ER",
+      "authority": "NIST Chemistry WebBook SRD 69",
+      "url": "https://webbook.nist.gov/cgi/cbook.cgi?Name=Erbium",
+      "scope": "Element formula, molecular weight, CAS number and InChI identifiers."
+    }
+  ],
+  "provenance_policy": {
+    "real_reference_data": true,
+    "synthetic_test_data_separate": true,
+    "field_level_source_ids_required": true,
+    "source_values_are_not_certified_reference_material": true,
+    "do_not_infer_sample_composition_or_purity": true
+  },
+  "synthetic_test_data": [
+    {
+      "id": "SYNTH-ER68-ABUNDANCE-CONTROL",
+      "abundance_percent": [
+        0.14,
+        1.61,
+        33.6,
+        22.95,
+        26.8,
+        14.9
+      ],
+      "expected_sum_percent": 100,
+      "expected_status": "PASS",
+      "is_synthetic": true
+    },
+    {
+      "id": "SYNTH-ER68-ABUNDANCE-OVERFLOW",
+      "abundance_percent": [
+        0.14,
+        1.61,
+        33.6,
+        22.95,
+        26.8,
+        15.9
+      ],
+      "expected_status": "HOLD",
+      "is_synthetic": true
+    },
+    {
+      "id": "SYNTH-ER68-MISSING-ISOTOPE",
+      "abundance_percent": [
+        0.14,
+        1.61,
+        33.6,
+        22.95,
+        26.8
+      ],
+      "expected_status": "HOLD",
+      "is_synthetic": true
+    },
+    {
+      "id": "SYNTH-ER68-MASS-ORDER-FAULT",
+      "mass_numbers": [
+        162,
+        164,
+        166,
+        167,
+        168,
+        170
+      ],
+      "atomic_masses_u": [
+        161.928775,
+        163.929198,
+        165.93029,
+        166.932046,
+        167.932368,
+        167.5
+      ],
+      "expected_status": "HOLD",
+      "is_synthetic": true
+    }
+  ],
+  "metadata": {
+    "mode": "SIMULATION_ONLY",
+    "version": "NO_VERSION",
+    "rule": "ADD_MORE_NEVER_ERASE",
+    "dataset_class": "MIXED_REFERENCE_METADATA_AND_SEPARATE_SYNTHETIC_TEST_FIXTURES",
+    "physical_synthesis_performed": false,
+    "lab_measurement_performed": false,
+    "certified_reference_material": false
+  }
+}
