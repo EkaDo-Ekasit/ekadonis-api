@@ -285,3 +285,12 @@ Reference: NCBI GCF_000001635.18 / NCBI37 / MGSCv37 / mm9
 - Spotify connector: unavailable in this session; Apple Music not substituted.
 - Binance: not queried; out of scope for genomic research.
 - No cross-species coordinate join, no chromosome-room ID fabrication, no biological execution, no autonomous runtime, and no main-branch write.
+
+
+## FANTOM5 ENHANCED AUDIT — RUN034 #9
+- Earlier queued enhanced run #7 was superseded/cancelled by the newer pipeline commit.
+- Current enhanced run: 48047050790.
+- URL: https://github.com/EkaDo-Ekasit/ekadonis-api/actions/runs/48047050790
+- Status at this update: IN_PROGRESS, NCBI mm9 reference package download step.
+- This run adds FANTOM5 mm9 enhancer GRanges extraction and FOCS enhancer-promoter candidate-ID links.
+- No enhancer nucleotide PASS result is claimed until the run finishes and the artifact is read back.
