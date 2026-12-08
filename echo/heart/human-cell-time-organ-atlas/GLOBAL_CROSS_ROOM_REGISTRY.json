@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; NOBLE_GAS_SYNTHETIC_REFERENCE_DATASET_ADDED; FOUR_LAYERS_AND_FULL_UPSTREAM_CI_SUCCESS; FP_FN_BOUNDARY_HOLD_SUITE_ADDED; FUZZ_MUTATION_PROPERTY_SUITE_WIRED; CI_PENDING",
+  "status": "APPEND_ONLY; FUZZ_MUTATION_PROPERTY_SUITE_WIRED; INITIAL_CI_COUNTEREXAMPLE_CORRECTED; FINAL_CI_PENDING",
   "generated_on": "2026-12-08",
   "repository": {
     "name": "EkaDo-Ekasit/ekadonis-api",
@@ -14253,6 +14253,11 @@
       "status": "CODE_AND_CI_WIRING_ADDED; EXECUTION_PENDING",
       "branch": "n001-bridge-live",
       "policy": "ADD_MORE_NEVER_ERASE"
+    },
+    {
+      "event": "N001-PROPERTY-GENERATOR-COUNTEREXAMPLE-FIX-2026-12-08",
+      "status": "FIX_COMMITTED; FINAL_CI_PENDING",
+      "commit": "9663cef35db799e3f9a1c4b0c8b8b35cf9c99f8f"
     }
   ],
   "noble_gas_fuzz_mutation_property_suite": {
@@ -14260,7 +14265,7 @@
     "mode": "SIMULATION_ONLY",
     "version": "NO_VERSION",
     "dataset_class": "SYNTHETIC_ONLY",
-    "status": "CODE_AND_CI_WIRING_ADDED; EXECUTION_PENDING",
+    "status": "INITIAL_CI_FOUND_PROPERTY_FIXTURE_GENERATOR_ERROR; FIX_COMMITTED; RE_RUN_NOT_YET_CONFIRMED",
     "branch": "n001-bridge-live",
     "fuzz_target": "research/mitochondria-vesicle-cell-time/n001_noble_gas_fuzz_target.py",
     "mutation_runner": "research/mitochondria-vesicle-cell-time/n001_noble_gas_mutation_runner.py",
@@ -14291,6 +14296,7 @@
       "Bounded fuzz run is not exhaustive.",
       "Mutation score covers only three explicit seeded mutants.",
       "No physical, instrument, biological or clinical validation claim."
-    ]
+    ],
+    "last_fix_commit": "9663cef35db799e3f9a1c4b0c8b8b35cf9c99f8f"
   }
 }
