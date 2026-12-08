@@ -875,6 +875,17 @@
       "validation_notes": [
         "O2 released by oxygenic photosynthesis originates from water oxidation."
       ]
+    },
+    {
+      "from": "NEON_AIR_SEPARATION_RECOVERY",
+      "to": "NEON_INVENTORY_AND_BALANCE",
+      "type": "INDUSTRIAL_RECOVERY_MATERIAL_ACCOUNTING",
+      "evidence_status": "INDUSTRIAL_REFERENCE_SUPPORTED",
+      "validation_status": "NO_PLANT_DATA",
+      "validation_notes": [
+        "Recovery and purification are distinct from synthesis.",
+        "No operating procedure is encoded."
+      ]
     }
   ],
   "global_constraints": [
@@ -1068,6 +1079,23 @@
       "tests": "research/mitochondria-vesicle-cell-time/tests/test_n001_cho_coupled_flux_engine.py",
       "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/18",
       "semantic_limit": "Compartment and flux relationships are structural QC; no local experimental data, causal claim or pathway activity is inferred."
+    },
+    {
+      "cycle_id": "N001-NEON-2026-12-08",
+      "date": "2026-12-08",
+      "review_status": "APPENDED; ATLAS_ENGINE_SCHEMA_TESTS_WORKFLOW_AUTHORED; CI_PENDING",
+      "source_ids": [
+        "SRC_NEON_PUBCHEM_IUPAC",
+        "SRC_NEON_IUPAC_IPTEI",
+        "SRC_NEON_USGS_ISOTOPES",
+        "SRC_NEON_LINDE_ASU",
+        "SRC_NEON_TNSC_PURIFICATION_2025",
+        "SRC_NEON_GC_TRACE_IMPURITIES",
+        "SRC_NEON_NIST_CALIBRATION"
+      ],
+      "engine": "research/mitochondria-vesicle-cell-time/n001_neon_data_validation.py",
+      "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/19",
+      "semantic_limit": "Neon industrial recovery, stable isotope source interpretation and measured inventory are distinct. No local sample, purity or isotope result is claimed."
     }
   ]
 }
