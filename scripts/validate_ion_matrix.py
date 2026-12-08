@@ -98,7 +98,7 @@ def validate(data: dict[str, Any], root: Path = ROOT, require_source_files: bool
     cuzn = by_enzyme.get("Cu/Zn-SOD / SOD1")
     require(cuzn is not None and "Cu" in cuzn.get("metal", "") and "Zn" in cuzn.get("metal", ""),
             "SOD1 must identify both Cu and Zn")
-    require("catalytic" in cuzn.get("critical_caveat", "").lower(), "SOD1 catalytic/structural distinction missing")
+    require("Cu catalytic" in cuzn.get("function", "") and "Zn structural" in cuzn.get("function", ""), "SOD1 catalytic/structural distinction missing")
     require("Fe-SOD" in by_enzyme, "distinct Fe-SOD family entry missing")
     checks.append("enzyme cofactor specificity (MnSOD, Fe-SOD, Cu/Zn-SOD)")
 
