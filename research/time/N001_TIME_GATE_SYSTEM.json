@@ -265,6 +265,11 @@
         "Verify canonical gate probes": "success"
       },
       "scope": "42 explicit synthetic cases and 121-point deterministic Decimal sweep; software predicate only."
+    },
+    {
+      "workflow": "N001 Time Gate Validation",
+      "status": "PENDING_AFTER_SIX_ROOM_DOCUMENTATION_APPEND",
+      "note": "Six room README files and architecture index updated with software-only pointers; exact-head CI required."
     }
   ],
   "account_rollout_checkpoint": {
@@ -352,5 +357,14 @@
       ],
       "scope": "42 explicit synthetic cases and 121-point deterministic Decimal sweep; software predicate only."
     }
+  },
+  "six_room_routing": {
+    "path": "research/time/N001_TIME_GATE_SIX_ROOM_ROUTING.json",
+    "atlas_rooms": 6,
+    "project_rooms": 6,
+    "write_scope": "APPEND_ONLY_DOCUMENT_REFERENCE",
+    "biological_crosslink": false,
+    "runtime_installation": false,
+    "automatic_fanout": false
   }
 }
