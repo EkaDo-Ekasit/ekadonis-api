@@ -73,3 +73,11 @@ Repeat against extracted RHNumtS.2 genomic intervals and MTRNR2L1–13 sequences
 - Checked GitHub Actions artifacts for run 48090425531: zero artifacts returned at this check. RHNumtS.2 original workbook and complete GRCh38.p14 package remain DOWNLOAD_PENDING.
 - Full MDP alignment NOT_RUN; hg18→GRCh38 liftover NOT_RUN; NUMT exclusion NOT_PASSED; genomic origin U/HOLD.
 - Discussion board remains Issue #9; this cycle is appended as a new conversation comment.
+
+
+## Append-only update — six-room research cycle 02 (2026-12-08)
+- Added mitochondrial Ca2+ signaling review (2025) and mitochondria–lysosome crosstalk review (published 2026-11-17).
+- Re-audited all six room scopes. General Ca2+ and mitochondria–lysosome mechanisms do not prove MDP-specific signaling or cargo loading into EVs/exosomes.
+- GitHub Actions artifact query for run 48090425531 returned zero artifacts. RHNumtS.2 original workbook and complete GRCh38.p14 package remain DOWNLOAD_PENDING.
+- Full MDP alignment NOT_RUN; hg18→GRCh38 liftover NOT_RUN; NUMT exclusion NOT_PASSED; genomic origin U/HOLD.
+- Discussion board update is appended to Issue #9.
