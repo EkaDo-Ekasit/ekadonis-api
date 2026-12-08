@@ -18,3 +18,8 @@ Use stable uppercase IDs. Each relationship must state its type, evidence refere
 
 ## Parent index
 [Six-room architecture](../SIX_ROOM_ARCHITECTURE.md)
+
+## BTC HAGFISH cross-domain boundary — 2026-12-09
+- [NEBULA BTC HAGFISH specification](../../../../research/btc/NEBULA_BTC_HAGFISH_001.md)
+- Relation: provenance metadata only. Bitcoin/BTC data is not a genome, sequence, epigenetic mark, or biological cause.
+- Any cross-domain reference must remain typed, source-linked and non-causal. Unknown mapping = HOLD.
