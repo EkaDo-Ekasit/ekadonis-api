@@ -1,4 +1,6 @@
+import json
 import unittest
+from pathlib import Path
 
 from scripts.transport_system import validate_transport_manifest
 
@@ -46,6 +48,15 @@ class TransportSystemTests(unittest.TestCase):
         self.manifest["assets"][0]["state"] = "REVIEWED_NOT_AUTHORIZED"
         result = validate_transport_manifest(self.manifest)
         self.assertIn("EVIDENCE_PROVENANCE_INCOMPLETE", result["errors"])
+
+    def test_real_asset_register_starts_empty_and_separates_routes_sites(self):
+        path = Path("research/transport/N001_TRANSPORT_ASSET_REGISTER.json")
+        register = json.loads(path.read_text(encoding="utf-8"))
+        self.assertEqual(register["assets"], [])
+        self.assertEqual(register["routes"], [])
+        self.assertEqual(register["delivery_sites"], [])
+        self.assertIn("VEHICLE_CARGO", register["asset_types"])
+        self.assertIn("HOUSE_MODULE", register["asset_types"])
 
 
 if __name__ == "__main__":
