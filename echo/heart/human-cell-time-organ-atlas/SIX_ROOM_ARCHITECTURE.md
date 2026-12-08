@@ -128,3 +128,10 @@ Documentation-only pointer. This is a powered pedestrian door safety record syst
 - [Machine-readable specification](../../../research/dental-care/N001_DENTAL_CARE_SYSTEM.json)
 
 External healthcare workflow reference only; no biological data mutation or clinical integration.
+
+
+## N001 Cabinet Secretariat — six-room public-information reference
+- [Research and workflow architecture](../../../research/cabinet-secretariat/N001_CABINET_SECRETARIAT_SYSTEM.md)
+- [Machine-readable specification](../../../research/cabinet-secretariat/N001_CABINET_SECRETARIAT_SYSTEM.json)
+
+Shared documentation pointer only; no room permission, government access, political profiling or runtime behavior changes. Siri Wannari identity remains UNKNOWN_SOURCE/HOLD.

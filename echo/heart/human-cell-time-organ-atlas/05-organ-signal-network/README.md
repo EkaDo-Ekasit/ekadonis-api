@@ -100,3 +100,10 @@ Documentation pointer only. This room receives no door-control capability, no bi
 - [Machine-readable specification](../../../../research/dental-care/N001_DENTAL_CARE_SYSTEM.json)
 
 Documentation pointer only. No dental patient data or clinical claims are imported into this biological atlas room; no cross-domain clinical inference is authorized.
+
+
+## N001 Cabinet Secretariat — external public-information reference
+- [Research and workflow architecture](../../../../research/cabinet-secretariat/N001_CABINET_SECRETARIAT_SYSTEM.md)
+- [Machine-readable specification](../../../../research/cabinet-secretariat/N001_CABINET_SECRETARIAT_SYSTEM.json)
+
+Cross-domain documentation pointer only. No biological inference, government access, political targeting or runtime capability is added. Siri Wannari identity remains UNKNOWN_SOURCE/HOLD.
