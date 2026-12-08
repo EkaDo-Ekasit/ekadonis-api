@@ -67,13 +67,12 @@ class NobleGasMutationGateTests(unittest.TestCase):
 class NobleGasPropertyBasedTests(unittest.TestCase):
     @settings(max_examples=250, deadline=None, derandomize=True)
     @given(
-        inflow=st.integers(min_value=0, max_value=10**9),
         outflow=st.integers(min_value=0, max_value=10**9),
         accumulation=st.integers(min_value=0, max_value=10**9),
     )
-    def test_balanced_inventory_is_never_flagged(self, inflow, outflow, accumulation):
+    def test_balanced_inventory_is_never_flagged(self, outflow, accumulation):
         record = {"boundary_defined": True, "all_streams_accounted": True,
-                  "measured_inflow_mol": inflow + outflow + accumulation,
+                  "measured_inflow_mol": outflow + accumulation,
                   "measured_outflow_mol": outflow,
                   "measured_accumulation_mol": accumulation, "tolerance_mol": 0}
         self.assertEqual(check_inventory_balance(record), [])
