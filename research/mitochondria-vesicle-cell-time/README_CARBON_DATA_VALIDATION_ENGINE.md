@@ -22,3 +22,7 @@ Integrated carbon extension: Carbon -> Argon -> H2 -> O2/CO2/isotope QC.
 `python n001_carbon_data_validation.py input.json --output report.json`
 
 Offline research QC only. No instrument control, industrial process recipe, carbon credit issuance, clinical claim or permanence certification.
+
+
+## 13C scale and calibration traceability
+Carbon flux rows must reference a carbon calibration record with instrument, method, standard, timestamp and at least two reference/observed points. Delta-13C records must declare the scale (VPDB or VPDB-LSVEC); do not silently combine scales within one calibration batch. IAEA-603 is an example certified reference material. Consult the current IAEA/CIAAW guidance for appropriate materials and scale traceability.
