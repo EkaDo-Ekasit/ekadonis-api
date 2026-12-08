@@ -3,7 +3,7 @@
 No cross-stage pooling, liftover, or causal inference.
 """
 from __future__ import annotations
-import csv, gzip, hashlib, json, tarfile, time
+import codecs, csv, gzip, hashlib, json, tarfile, time
 from pathlib import Path
 from urllib.request import Request, urlopen
 import xlrd
@@ -93,6 +93,7 @@ def audit_bed(p,stage,assay):
     return r
 
 def open_geo_xls(p):
+    codecs.register(lambda name: codecs.lookup("gbk") if name=="unknown_codepage_10008" else None)
     raw=gzip.open(p,"rb").read()
     # BIFF CODEPAGE record 10008 is not mapped by xlrd; normalize metadata
     # to Windows-936 (GBK) for decoding only. Original source file is untouched.
