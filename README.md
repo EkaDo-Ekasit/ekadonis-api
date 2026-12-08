@@ -194,3 +194,5 @@ Default mode is DISCOVERY_ONLY. No persistent cross-provider synchronization, sc
 - [HIPPOCAMPUS room routing](docs/HIPPOCAMPUS_ROOM_ROUTING_2026-12-09.json) — conceptual M01–M06 mapping.
 - [HIPPOCAMPUS account-wide integration scope](docs/HIPPOCAMPUS_ACCOUNT_WIDE_INTEGRATION_SCOPE_2026-12-09.md) — discovery status, limits and staged rollout.
 - [HIPPOCAMPUS connector capability refresh](research/hippocampus/HIPPOCAMPUS_CONNECTOR_CAPABILITY_REFRESH_2026-12-09.json) — corrected provider observations.
+
+- [HIPPOCAMPUS external research synthesis](research/hippocampus/HIPPOCAMPUS_EXTERNAL_RESEARCH_SYNTHESIS_2026-12-09.md) — neuroscience-informed memory design with W3C provenance requirements and explicit analogy boundaries.
