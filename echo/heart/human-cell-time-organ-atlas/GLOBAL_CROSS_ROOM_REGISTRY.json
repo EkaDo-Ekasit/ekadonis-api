@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY_REGISTRY_WITH_PROVIDER_INTEGRATION_NODE; STRUCTURAL_LINKS_ONLY",
+  "status": "APPEND_ONLY_BIOLOGY_SYSTEM_MAP_AND_EXTERNAL_RESEARCH_INTAKE",
   "generated_on": "2026-12-08",
   "repository": {
     "name": "EkaDo-Ekasit/ekadonis-api",
@@ -428,6 +428,70 @@
       "source_type": "project_architecture_record",
       "url": "https://github.com/EkaDo-Ekasit/ekadonis-api/blob/n001-bridge-live/reference/PLUGIN_INTEGRATION_REGISTRY.json",
       "scope": "Tool namespace availability, missing project states, safe integration boundaries and six-room intake architecture; not evidence of external account authorization."
+    },
+    {
+      "source_id": "SRC_MDP_2024_PMC10838678",
+      "title": "Mitochondrial-derived peptides: Antidiabetic functions and evolutionary perspectives",
+      "year": 2024,
+      "source_type": "peer_reviewed_review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10838678/",
+      "scope": "MDP candidate gene-region mapping, peptide sequences and mitochondrial genetic code; review-level synthesis, not genomic-origin validation."
+    },
+    {
+      "source_id": "SRC_MDP_CONSERVATION_2023",
+      "title": "Evidence of natural selection in the mitochondrial-derived peptides humanin and SHLP6",
+      "year": 2023,
+      "source_type": "peer_reviewed_primary_research",
+      "url": "https://www.nature.com/articles/s41598-023-41053-0",
+      "scope": "Comparative evolutionary analysis; stronger conservation signal for Humanin and SHLP6 than several other SHLP candidates."
+    },
+    {
+      "source_id": "SRC_NCBI_MTRNR2_GENE",
+      "title": "NCBI Gene: MT-RNR2 mitochondrially encoded 16S RNA",
+      "year": 2026,
+      "source_type": "authoritative_gene_record",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/4550",
+      "scope": "Gene identity, rRNA gene type and GRCh38.p14 mitochondrial reference coordinates."
+    },
+    {
+      "source_id": "SRC_HCA_PORTAL",
+      "title": "Human Cell Atlas Data Portal",
+      "year": 2026,
+      "source_type": "public_research_data_portal",
+      "url": "https://data.humancellatlas.org/",
+      "scope": "Public single-cell/multi-omic datasets and organ atlases; dataset metadata must be evaluated individually."
+    },
+    {
+      "source_id": "SRC_RETINA_ATLAS_PRJNA1104225",
+      "title": "Single cell atlas of the human retina",
+      "year": 2026,
+      "source_type": "public_bioproject_and_primary_study",
+      "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1104225",
+      "scope": "Human retina single-cell and chromatin accessibility atlas; dataset-specific population and assay limits apply."
+    },
+    {
+      "source_id": "SRC_NCBI_CALCIUM_PHOSPHATE",
+      "title": "Calcium and Phosphate Homeostasis",
+      "year": 2023,
+      "source_type": "NCBI_Books_reference",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK279023/",
+      "scope": "FGF23-alphaKlotho signaling, renal phosphate transport and active vitamin D regulation."
+    },
+    {
+      "source_id": "SRC_MAM_REVIEW_2025",
+      "title": "Mitochondria-associated membranes: molecular organization, cellular functions, and role in health and disease",
+      "year": 2025,
+      "source_type": "peer_reviewed_review",
+      "url": "https://febs.onlinelibrary.wiley.com/doi/full/10.1002/2211-5463.70121",
+      "scope": "ER-mitochondria contact sites, calcium/lipid transfer and organelle homeostasis; not proof of a specific user's pathway."
+    },
+    {
+      "source_id": "SRC_MITO_ORGANELLE_CROSSTALK_2026",
+      "title": "Mitochondria in the middle of inter-organellar cross talk: insights from yeast to humans",
+      "year": 2026,
+      "source_type": "peer_reviewed_review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13319017/",
+      "scope": "Mitochondrial retrograde signaling and inter-organelle contact-site context across species."
     }
   ],
   "nodes": [
@@ -4122,6 +4186,238 @@
         "reference/PLUGIN_INTEGRATION_BLUEPRINT.md",
         "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/8"
       ]
+    },
+    {
+      "node_id": "N001:NODE:UMBILICAL_CORD",
+      "canonical_label": "UMBILICAL_CORD",
+      "legacy_local_id": "UMBILICAL_CORD",
+      "room_codes": [
+        5,
+        6
+      ],
+      "source_id": [
+        "SRC_HCA_PORTAL"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "INDEXED_NOT_FULLY_VALIDATED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "notes": "Developmental tissue context; preserve fetal, maternal and cord-blood sample provenance separately.",
+      "resource_paths": []
+    },
+    {
+      "node_id": "N001:NODE:RETINA",
+      "canonical_label": "RETINA",
+      "legacy_local_id": "RETINA",
+      "room_codes": [
+        5,
+        6
+      ],
+      "source_id": [
+        "SRC_RETINA_ATLAS_PRJNA1104225",
+        "SRC_HCA_PORTAL"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_CONTEXT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "notes": "Visual-system tissue; human retina single-cell atlas is a dataset anchor. Distinguish retina from optic nerve and visual cortex.",
+      "resource_paths": []
+    },
+    {
+      "node_id": "N001:NODE:AUDITORY_SYSTEM",
+      "canonical_label": "AUDITORY_SYSTEM",
+      "legacy_local_id": "AUDITORY_SYSTEM",
+      "room_codes": [
+        5,
+        6
+      ],
+      "source_id": [
+        "SRC_HCA_PORTAL"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "INDEXED_NOT_FULLY_VALIDATED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "notes": "Auditory pathway context; specify cochlea, hair cells, spiral ganglion, auditory nerve or central auditory regions before assigning data.",
+      "resource_paths": []
+    },
+    {
+      "node_id": "N001:NODE:ADRENAL_GLAND",
+      "canonical_label": "ADRENAL_GLAND",
+      "legacy_local_id": "ADRENAL_GLAND",
+      "room_codes": [
+        5,
+        6
+      ],
+      "source_id": [
+        "SRC_HCA_PORTAL"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "INDEXED_NOT_FULLY_VALIDATED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "notes": "Endocrine organ context; distinguish cortex/medulla, zonation, cell type, hormone and sampling time.",
+      "resource_paths": []
+    },
+    {
+      "node_id": "N001:NODE:BIRD_SPECIES_CONTEXT",
+      "canonical_label": "BIRD_SPECIES_CONTEXT",
+      "legacy_local_id": "BIRD_SPECIES_CONTEXT",
+      "room_codes": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "INDEXED_NOT_FULLY_VALIDATED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "notes": "Non-human comparative species context. Species firewall: do not merge avian sequences, physiology or expression into human evidence without explicit orthology and species-specific validation.",
+      "resource_paths": []
+    },
+    {
+      "node_id": "N001:NODE:AMP_TERM_AMBIGUITY",
+      "canonical_label": "AMP_TERM_AMBIGUITY",
+      "legacy_local_id": "AMP_TERM_AMBIGUITY",
+      "room_codes": [
+        2,
+        3,
+        5
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "INDEXED_NOT_FULLY_VALIDATED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "notes": "User supplied term 'AMPs' is ambiguous between adenosine monophosphate (AMP) and antimicrobial peptides (AMPs). Keep both interpretations unresolved until specified.",
+      "resource_paths": []
+    },
+    {
+      "node_id": "N001:NODE:EXOSOMES_QUINN_UNRESOLVED",
+      "canonical_label": "EXOSOMES_QUINN_UNRESOLVED",
+      "legacy_local_id": "EXOSOMES_QUINN_UNRESOLVED",
+      "room_codes": [
+        4,
+        5
+      ],
+      "source_id": [
+        "SRC_MITO_ORGANELLE_CROSSTALK_2026"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "INDEXED_NOT_FULLY_VALIDATED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "notes": "Original phrase 'Exosomes Quinn' preserved verbatim. 'Exosomes' maps provisionally to EXOSOME; 'Quinn' is unresolved and must not be interpreted as a cargo, person, assay or source.",
+      "resource_paths": []
+    },
+    {
+      "node_id": "N001:NODE:FUNCTIONAL_ASSAY_CONTEXT",
+      "canonical_label": "FUNCTIONAL_ASSAY_CONTEXT",
+      "legacy_local_id": "FUNCTIONAL_ASSAY_CONTEXT",
+      "room_codes": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "INDEXED_NOT_FULLY_VALIDATED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "notes": "Original term 'Function' is underspecified; requires endpoint, assay, model, controls and measurement units.",
+      "resource_paths": []
     }
   ],
   "relationships": [
@@ -5246,6 +5542,170 @@
         "reference/PLUGIN_INTEGRATION_REGISTRY.json",
         "reference/PLUGIN_INTEGRATION_BLUEPRINT.md",
         "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/8"
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:05:UMBILICAL_CORD_DEVELOPMENTAL_CONTEXT",
+      "source_room": "05",
+      "from": "UMBILICAL_CORD",
+      "to": [
+        "N001:NODE:DEVELOPMENTAL_TIME"
+      ],
+      "from_node_id": "N001:NODE:UMBILICAL_CORD",
+      "to_node_ids": [
+        "N001:NODE:DEVELOPMENTAL_TIME"
+      ],
+      "relation_type": "DEVELOPMENTAL_TISSUE_AND_SAMPLE_PROVENANCE",
+      "normalized_relation_type": "DEVELOPMENTAL_TISSUE_AND_SAMPLE_PROVENANCE",
+      "source_id": [
+        "SRC_HCA_PORTAL"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "STRUCTURAL_INDEX_OR_HOLD; NOT_CAUSAL",
+      "validation_notes": [
+        "This relationship is an indexing or research-context link only.",
+        "Do not infer a causal pathway or transfer findings across species/tissues without direct evidence."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:05:RETINA_VISUAL_SYSTEM_CONTEXT",
+      "source_room": "05",
+      "from": "RETINA",
+      "to": [
+        "N001:NODE:HIPPOCAMPUS"
+      ],
+      "from_node_id": "N001:NODE:RETINA",
+      "to_node_ids": [
+        "N001:NODE:HIPPOCAMPUS"
+      ],
+      "relation_type": "VISUAL_SYSTEM_TISSUE_CONTEXT",
+      "normalized_relation_type": "VISUAL_SYSTEM_TISSUE_CONTEXT",
+      "source_id": [
+        "SRC_RETINA_ATLAS_PRJNA1104225"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "STRUCTURAL_INDEX_OR_HOLD; NOT_CAUSAL",
+      "validation_notes": [
+        "This relationship is an indexing or research-context link only.",
+        "Do not infer a causal pathway or transfer findings across species/tissues without direct evidence."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:05:AUDITORY_SYSTEM_CONTEXT",
+      "source_room": "05",
+      "from": "AUDITORY_SYSTEM",
+      "to": [
+        "N001:NODE:RECEPTOR_SIGNAL_TRANSDUCTION"
+      ],
+      "from_node_id": "N001:NODE:AUDITORY_SYSTEM",
+      "to_node_ids": [
+        "N001:NODE:RECEPTOR_SIGNAL_TRANSDUCTION"
+      ],
+      "relation_type": "AUDITORY_TISSUE_AND_SIGNAL_CONTEXT",
+      "normalized_relation_type": "AUDITORY_TISSUE_AND_SIGNAL_CONTEXT",
+      "source_id": [
+        "SRC_HCA_PORTAL"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "STRUCTURAL_INDEX_OR_HOLD; NOT_CAUSAL",
+      "validation_notes": [
+        "This relationship is an indexing or research-context link only.",
+        "Do not infer a causal pathway or transfer findings across species/tissues without direct evidence."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:05:ADRENAL_ENDOCRINE_CONTEXT",
+      "source_room": "05",
+      "from": "ADRENAL_GLAND",
+      "to": [
+        "N001:NODE:RECEPTOR_SIGNAL_TRANSDUCTION"
+      ],
+      "from_node_id": "N001:NODE:ADRENAL_GLAND",
+      "to_node_ids": [
+        "N001:NODE:RECEPTOR_SIGNAL_TRANSDUCTION"
+      ],
+      "relation_type": "ENDOCRINE_ORGAN_CONTEXT",
+      "normalized_relation_type": "ENDOCRINE_ORGAN_CONTEXT",
+      "source_id": [
+        "SRC_HCA_PORTAL"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "STRUCTURAL_INDEX_OR_HOLD; NOT_CAUSAL",
+      "validation_notes": [
+        "This relationship is an indexing or research-context link only.",
+        "Do not infer a causal pathway or transfer findings across species/tissues without direct evidence."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:01:BIRD_SPECIES_FIREWALL",
+      "source_room": "01",
+      "from": "BIRD_SPECIES_CONTEXT",
+      "to": [
+        "N001:NODE:HUMAN_NUCLEAR_GENOME"
+      ],
+      "from_node_id": "N001:NODE:BIRD_SPECIES_CONTEXT",
+      "to_node_ids": [
+        "N001:NODE:HUMAN_NUCLEAR_GENOME"
+      ],
+      "relation_type": "SPECIES_FIREWALL",
+      "normalized_relation_type": "SPECIES_FIREWALL",
+      "source_id": [],
+      "evidence_grade": "U",
+      "evidence_status": "STRUCTURAL_INDEX_OR_HOLD; NOT_CAUSAL",
+      "validation_notes": [
+        "This relationship is an indexing or research-context link only.",
+        "Do not infer a causal pathway or transfer findings across species/tissues without direct evidence."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:02:AMP_TERM_HOLD",
+      "source_room": "02",
+      "from": "AMP_TERM_AMBIGUITY",
+      "to": [
+        "N001:NODE:AMP"
+      ],
+      "from_node_id": "N001:NODE:AMP_TERM_AMBIGUITY",
+      "to_node_ids": [
+        "N001:NODE:AMP"
+      ],
+      "relation_type": "AMBIGUOUS_TERM_HOLD",
+      "normalized_relation_type": "AMBIGUOUS_TERM_HOLD",
+      "source_id": [],
+      "evidence_grade": "U",
+      "evidence_status": "STRUCTURAL_INDEX_OR_HOLD; NOT_CAUSAL",
+      "validation_notes": [
+        "This relationship is an indexing or research-context link only.",
+        "Do not infer a causal pathway or transfer findings across species/tissues without direct evidence."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:04:EXOSOMES_QUINN_HOLD",
+      "source_room": "04",
+      "from": "EXOSOMES_QUINN_UNRESOLVED",
+      "to": [
+        "N001:NODE:EXOSOME"
+      ],
+      "from_node_id": "N001:NODE:EXOSOMES_QUINN_UNRESOLVED",
+      "to_node_ids": [
+        "N001:NODE:EXOSOME"
+      ],
+      "relation_type": "UNRESOLVED_ORIGINAL_TERM",
+      "normalized_relation_type": "UNRESOLVED_ORIGINAL_TERM",
+      "source_id": [
+        "SRC_MITO_ORGANELLE_CROSSTALK_2026"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "STRUCTURAL_INDEX_OR_HOLD; NOT_CAUSAL",
+      "validation_notes": [
+        "This relationship is an indexing or research-context link only.",
+        "Do not infer a causal pathway or transfer findings across species/tissues without direct evidence."
       ],
       "preserved_original": true
     }
