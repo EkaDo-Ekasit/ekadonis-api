@@ -37,6 +37,8 @@ def check_carbon_flux(rows,out,policy):
         if not finite(r.get("value")): issue(out,"C_FLUX_VALUE_INVALID","HIGH","Flux value must be finite numeric",{"row":i})
         if r.get("gross_or_net") not in ("gross","net","not_applicable"):
             issue(out,"C_GROSS_NET_UNDECLARED","HIGH","Declare gross/net basis; gross fixation is not net ecosystem removal",{"row":i})
+        elif r.get("flux_type")=="gross_fixation" and r.get("gross_or_net")!="gross":
+            issue(out,"C_GROSS_NET_MISMATCH","HIGH","gross_fixation must be explicitly labelled gross, not net",{"row":i})
         if r.get("carbon_basis") not in ("mol_C","mol_CO2_equivalent","g_C","kg_C","umol_C"):
             issue(out,"C_FLUX_BASIS_INVALID","HIGH","Declare an explicit carbon amount basis",{"row":i})
         if r.get("calibration_status") not in ("valid","not_required_with_justification"):
