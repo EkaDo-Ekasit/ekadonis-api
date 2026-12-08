@@ -1,0 +1,61 @@
+{
+  "schema": "nebula-hippocampus-source-register/1",
+  "observed_at": "2026-12-09",
+  "scope": "Neuroscience research literature only; no patient data",
+  "sources": [
+    {
+      "source_id": "HPC-EPISODIC-2023",
+      "title": "Episodic Memory formation: A review of complex Hippocampus input pathways",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37086812/",
+      "publisher": "PubMed",
+      "source_type": "peer_reviewed_review",
+      "year": 2023,
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "source_id": "HPC-PATTERN-2025",
+      "title": "Pattern Separation and Pattern Completion Within the Hippocampal Circuit During Naturalistic Stimuli",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11775762/",
+      "publisher": "PubMed Central",
+      "source_type": "research_article",
+      "year": 2025,
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "source_id": "HPC-CORTICAL-2026",
+      "title": "Hippocampal–Cortical Circuits and Memory",
+      "url": "https://journals.sagepub.com/doi/10.1177/10738584261469147",
+      "publisher": "Brain and Neuroscience Advances",
+      "source_type": "peer_reviewed_review",
+      "year": 2026,
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "source_id": "HPC-ENGRAM-2025",
+      "title": "Long-Term Memory Engrams From Development to Adulthood",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/hipo.70032",
+      "publisher": "Hippocampus",
+      "source_type": "peer_reviewed_review",
+      "year": 2025,
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "source_id": "HPC-UPDATING-2025",
+      "title": "Memory Updating and the Structure of Event Representations",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12103877/",
+      "publisher": "PubMed Central",
+      "source_type": "review_article",
+      "year": 2025,
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "source_id": "HPC-SEPARATION-2013",
+      "title": "The mechanisms for pattern completion and pattern separation in the hippocampus",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3812781/",
+      "publisher": "PubMed Central",
+      "source_type": "review_article",
+      "year": 2013,
+      "evidence_status": "SOURCE_VERIFIED"
+    }
+  ]
+}
