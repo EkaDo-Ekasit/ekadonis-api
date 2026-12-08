@@ -13,8 +13,8 @@
     "circular": true,
     "url": "https://www.ncbi.nlm.nih.gov/nuccore/NC_012920.1/"
   },
-  "status": "REFERENCE_SEQUENCE_EXTRACTION_AND_TRANSLATION_CHECK_COMPLETE_FOR_CANDIDATES; NUMT_EXCLUSION_NOT_RUN; GENOMIC_ORIGIN_REMAINS_U_HOLD",
-  "key_decision": "Do not promote genomic-origin evidence grade. Existing B grades remain scoped to previously cited primary-study peptide/functional evidence, not to completed coordinate validation or NUMT exclusion. genomic_origin_status remains U/HOLD.",
+  "status": "SELECTED_INTERVALS_EXTRACTED_FROM_PUBLIC_NC_012920_1_GENBANK_MIRROR_AND_TRANSLATED_UNDER_TABLE_1_AND_TABLE_2; NUMT_EXCLUSION_NOT_RUN; GENOMIC_ORIGIN_REMAINS_U_HOLD",
+  "key_decision": "Preserve the selected candidate coordinates and coding-oriented sequences as reference-derived in-silico results. Do not promote genomic origin: NUMT and MTRNR2L paralog exclusion remains NOT_RUN, and official NCBI byte-for-byte checksum comparison remains NOT_PERFORMED.",
   "translation_model": {
     "known_MDP_ORF_prediction": "Standard genetic code (NCBI transl_table=1) is the literature-reported model for known MDP sORFs; several are proposed to be translated by cytosolic ribosomes after mitochondrial transcript export.",
     "mitochondrial_alternative": "Vertebrate mitochondrial code (NCBI transl_table=2) must be evaluated as a separate alternative, not assumed to be the translation code for all MDPs.",
@@ -54,10 +54,14 @@
         "MAPRGFSCLLLLTSEIDLPVK"
       ],
       "orf_status": "CONFLICTING_TRANSLATIONAL_CONTEXTS_AND_STOP_BOUNDARIES",
-      "nucleotide_sequence": null,
-      "nucleotide_sequence_status": "NOT_EXTRACTED_FROM_NC_012920.1",
+      "nucleotide_sequence": "ATGGCTCCACGAGGGTTCAGCTGTCTCTTACTTTTAACCAGTGAAATTGACCTGCCCGTGAAGAGGCGGGCATAA",
+      "nucleotide_sequence_status": "EXTRACTED_FROM_NC_012920_1_ACCESSION_HEADERED_PUBLIC_GENBANK_MIRROR; OFFICIAL_NCBI_BYTE_CHECKSUM_NOT_COMPARED",
       "numt_exclusion_status": "NOT_RUN; MTRNR2L NUCLEAR PARALOGS ARE A KNOWN CONFOUND",
-      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_ALIGNMENT_AND_NUMT_AWARE_EVIDENCE"
+      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_ALIGNMENT_AND_NUMT_AWARE_EVIDENCE",
+      "sequence_orientation": "5_TO_3_CODING_ORIENTATION; NEGATIVE_STRAND_INTERVAL_REVERSE_COMPLEMENTED",
+      "standard_code_translation": "MAPRGFSCLLLLTSEIDLPVKRRA*",
+      "vertebrate_mitochondrial_code_translation": "MAPRGFSCLLLLTSEIDLPVK*RA*",
+      "coordinate_validation_status": "B_IN_SILICO_MATCH_TO_SELECTED_REPORTED_PEPTIDE_INTERVAL"
     },
     {
       "name": "MOTS-c",
@@ -75,10 +79,14 @@
         "MRWQEMGYIFYPRKLR"
       ],
       "orf_status": "LITERATURE_REPORTED_SORF; NOT_INDEPENDENTLY_EXTRACTED",
-      "nucleotide_sequence": null,
-      "nucleotide_sequence_status": "NOT_EXTRACTED_FROM_NC_012920.1",
+      "nucleotide_sequence": "ATGAGGTGGCAAGAAATGGGCTACATTTTCTACCCCAGAAAACTACGATAG",
+      "nucleotide_sequence_status": "EXTRACTED_FROM_NC_012920_1_ACCESSION_HEADERED_PUBLIC_GENBANK_MIRROR; OFFICIAL_NCBI_BYTE_CHECKSUM_NOT_COMPARED",
       "numt_exclusion_status": "NOT_RUN",
-      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_ALIGNMENT_AND_NUMT_AWARE_EVIDENCE"
+      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_ALIGNMENT_AND_NUMT_AWARE_EVIDENCE",
+      "sequence_orientation": "5_TO_3_CODING_ORIENTATION; NEGATIVE_STRAND_INTERVAL_REVERSE_COMPLEMENTED",
+      "standard_code_translation": "MRWQEMGYIFYPRKLR*",
+      "vertebrate_mitochondrial_code_translation": "M*WQEMGYIFYP*KLR*",
+      "coordinate_validation_status": "B_IN_SILICO_MATCH_TO_SELECTED_REPORTED_PEPTIDE_INTERVAL"
     },
     {
       "name": "SHLP1",
@@ -100,10 +108,14 @@
         "MCHWAGGASNTGDARGDVFGKQAG"
       ],
       "orf_status": "COORDINATE_CONFLICT_REQUIRES_REFERENCE_REEXTRACTION",
-      "nucleotide_sequence": null,
-      "nucleotide_sequence_status": "NOT_EXTRACTED_FROM_NC_012920.1",
+      "nucleotide_sequence": "ATGTGTCACTGGGCAGGCGGTGCCTCTAATACTGGTGATGCTAGAGGTGATGTTTTTGGTAAACAGGCGGGGTAA",
+      "nucleotide_sequence_status": "EXTRACTED_FROM_NC_012920_1_ACCESSION_HEADERED_PUBLIC_GENBANK_MIRROR; OFFICIAL_NCBI_BYTE_CHECKSUM_NOT_COMPARED",
       "numt_exclusion_status": "NOT_RUN",
-      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_ALIGNMENT_AND_NUMT_AWARE_EVIDENCE"
+      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_ALIGNMENT_AND_NUMT_AWARE_EVIDENCE",
+      "sequence_orientation": "5_TO_3_CODING_ORIENTATION; NEGATIVE_STRAND_INTERVAL_REVERSE_COMPLEMENTED",
+      "standard_code_translation": "MCHWAGGASNTGDARGDVFGKQAG*",
+      "vertebrate_mitochondrial_code_translation": "MCHWAGGASNTGDA*GDVFGKQAG*",
+      "coordinate_validation_status": "B_IN_SILICO_MATCH_TO_SELECTED_REPORTED_PEPTIDE_INTERVAL"
     },
     {
       "name": "SHLP2",
@@ -125,10 +137,14 @@
         "MGVKFFTLSTRFFPSVQRAVPLWTNS"
       ],
       "orf_status": "COORDINATE_CONFLICT_REQUIRES_REFERENCE_REEXTRACTION",
-      "nucleotide_sequence": null,
-      "nucleotide_sequence_status": "NOT_EXTRACTED_FROM_NC_012920.1",
+      "nucleotide_sequence": "ATGGGTGTTAAATTTTTTACTCTCTCTACAAGGTTTTTTCCTAGTGTCCAAAGAGCTGTTCCTCTTTGGACTAACAGTTAA",
+      "nucleotide_sequence_status": "EXTRACTED_FROM_NC_012920_1_ACCESSION_HEADERED_PUBLIC_GENBANK_MIRROR; OFFICIAL_NCBI_BYTE_CHECKSUM_NOT_COMPARED",
       "numt_exclusion_status": "NOT_RUN",
-      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_ALIGNMENT_AND_NUMT_AWARE_EVIDENCE"
+      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_ALIGNMENT_AND_NUMT_AWARE_EVIDENCE",
+      "sequence_orientation": "5_TO_3_CODING_ORIENTATION; NEGATIVE_STRAND_INTERVAL_REVERSE_COMPLEMENTED",
+      "standard_code_translation": "MGVKFFTLSTRFFPSVQRAVPLWTNS*",
+      "vertebrate_mitochondrial_code_translation": "MGVKFFTLST*FFPSVQ*AVPLWTNS*",
+      "coordinate_validation_status": "B_IN_SILICO_MATCH_TO_SELECTED_REPORTED_PEPTIDE_INTERVAL"
     },
     {
       "name": "SHLP3",
@@ -150,10 +166,14 @@
         "MLGYNFSSFPCGTISIAPGFNFYRLYFIWVNGLAKVVW"
       ],
       "orf_status": "COORDINATE_CONFLICT_REQUIRES_REFERENCE_REEXTRACTION",
-      "nucleotide_sequence": null,
-      "nucleotide_sequence_status": "NOT_EXTRACTED_FROM_NC_012920.1",
+      "nucleotide_sequence": "ATGCTTGGTTATAATTTTTCATCTTTCCCTTGCGGTACTATATCTATTGCGCCAGGTTTCAATTTCTATCGCCTATACTTTATTTGGGTAAATGGTTTGGCTAAGGTTGTCTGGTAG",
+      "nucleotide_sequence_status": "EXTRACTED_FROM_NC_012920_1_ACCESSION_HEADERED_PUBLIC_GENBANK_MIRROR; OFFICIAL_NCBI_BYTE_CHECKSUM_NOT_COMPARED",
       "numt_exclusion_status": "NOT_RUN",
-      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_ALIGNMENT_AND_NUMT_AWARE_EVIDENCE"
+      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_ALIGNMENT_AND_NUMT_AWARE_EVIDENCE",
+      "sequence_orientation": "5_TO_3_CODING_ORIENTATION; NEGATIVE_STRAND_INTERVAL_REVERSE_COMPLEMENTED",
+      "standard_code_translation": "MLGYNFSSFPCGTISIAPGFNFYRLYFIWVNGLAKVVW*",
+      "vertebrate_mitochondrial_code_translation": "MLGYNFSSFPCGTMSIAPGFNFYRLYFIWVNGLAKVVW*",
+      "coordinate_validation_status": "B_IN_SILICO_MATCH_TO_SELECTED_REPORTED_PEPTIDE_INTERVAL"
     },
     {
       "name": "SHLP4",
@@ -175,10 +195,14 @@
         "MLEVMFLVNRRGKICRVPFTFFNLSL"
       ],
       "orf_status": "COORDINATE_CONFLICT_REQUIRES_REFERENCE_REEXTRACTION",
-      "nucleotide_sequence": null,
-      "nucleotide_sequence_status": "NOT_EXTRACTED_FROM_NC_012920.1",
+      "nucleotide_sequence": "ATGCTAGAGGTGATGTTTTTGGTAAACAGGCGGGGTAAGATTTGCCGAGTTCCTTTTACTTTTTTTAACCTTTCCTTATGA",
+      "nucleotide_sequence_status": "EXTRACTED_FROM_NC_012920_1_ACCESSION_HEADERED_PUBLIC_GENBANK_MIRROR; OFFICIAL_NCBI_BYTE_CHECKSUM_NOT_COMPARED",
       "numt_exclusion_status": "NOT_RUN",
-      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_ALIGNMENT_AND_NUMT_AWARE_EVIDENCE"
+      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_ALIGNMENT_AND_NUMT_AWARE_EVIDENCE",
+      "sequence_orientation": "5_TO_3_CODING_ORIENTATION; NEGATIVE_STRAND_INTERVAL_REVERSE_COMPLEMENTED",
+      "standard_code_translation": "MLEVMFLVNRRGKICRVPFTFFNLSL*",
+      "vertebrate_mitochondrial_code_translation": "MLEVMFLVN*RGKICRVPFTFFNLSLW",
+      "coordinate_validation_status": "B_IN_SILICO_MATCH_TO_SELECTED_REPORTED_PEPTIDE_INTERVAL"
     },
     {
       "name": "SHLP5",
@@ -205,13 +229,17 @@
         "MYCSEVGFCSEVAPTEIFNAGLVV"
       ],
       "orf_status": "MULTIPLE_COORDINATE_VARIANTS_REQUIRES_REFERENCE_REEXTRACTION",
-      "nucleotide_sequence": null,
-      "nucleotide_sequence_status": "NOT_EXTRACTED_FROM_NC_012920.1",
+      "nucleotide_sequence": "ATGTACTGCTCGGAGGTTGGGTTCTGCTCCGAGGTCGCCCCAACCGAAATTTTTAATGCAGGTTTGGTAGTTTAG",
+      "nucleotide_sequence_status": "EXTRACTED_FROM_NC_012920_1_ACCESSION_HEADERED_PUBLIC_GENBANK_MIRROR; OFFICIAL_NCBI_BYTE_CHECKSUM_NOT_COMPARED",
       "numt_exclusion_status": "NOT_RUN",
       "genomic_origin_status": "U_HOLD_PENDING_DIRECT_ALIGNMENT_AND_NUMT_AWARE_EVIDENCE",
       "notes": [
         "2016 primary SHLP study reported limited endogenous SHLP5 detection; retain this assay limitation."
-      ]
+      ],
+      "sequence_orientation": "5_TO_3_CODING_ORIENTATION; NEGATIVE_STRAND_INTERVAL_REVERSE_COMPLEMENTED",
+      "standard_code_translation": "MYCSEVGFCSEVAPTEIFNAGLVV*",
+      "vertebrate_mitochondrial_code_translation": "MYCSEVGFCSEVAPTEIFNAGLVV*",
+      "coordinate_validation_status": "B_IN_SILICO_MATCH_TO_SELECTED_REPORTED_PEPTIDE_INTERVAL"
     },
     {
       "name": "SHLP6",
@@ -233,10 +261,14 @@
         "MLDQDIPMVQPLLKVRLFND"
       ],
       "orf_status": "COORDINATE_CONFLICT_REQUIRES_REFERENCE_REEXTRACTION",
-      "nucleotide_sequence": null,
-      "nucleotide_sequence_status": "NOT_EXTRACTED_FROM_NC_012920.1",
+      "nucleotide_sequence": "ATGTTGGATCAGGACATCCCGATGGTGCAGCCGCTATTAAAGGTTCGTTTGTTCAACGATTAA",
+      "nucleotide_sequence_status": "EXTRACTED_FROM_NC_012920_1_ACCESSION_HEADERED_PUBLIC_GENBANK_MIRROR; OFFICIAL_NCBI_BYTE_CHECKSUM_NOT_COMPARED",
       "numt_exclusion_status": "NOT_RUN",
-      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_ALIGNMENT_AND_NUMT_AWARE_EVIDENCE"
+      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_ALIGNMENT_AND_NUMT_AWARE_EVIDENCE",
+      "sequence_orientation": "5_TO_3_CODING_ORIENTATION; NEGATIVE_STRAND_INTERVAL_REVERSE_COMPLEMENTED",
+      "standard_code_translation": "MLDQDIPMVQPLLKVRLFND*",
+      "vertebrate_mitochondrial_code_translation": "MLDQDIPMVQPLLKVRLFND*",
+      "coordinate_validation_status": "B_IN_SILICO_MATCH_TO_SELECTED_REPORTED_PEPTIDE_INTERVAL"
     }
   ],
   "numt_exclusion": {
@@ -463,5 +495,7 @@
     ],
     "validation": "All selected candidate intervals translate under standard code to the reported peptide followed by a stop codon, except Humanin's separately represented 21-aa table-2 form. Table-2 internal stops or altered amino acids are observed for MOTS-c and SHLP1-4; Humanin has a distinct 21-aa table-2 stop. SHLP5 and SHLP6 happen to translate identically under both tables in these selected intervals.",
     "coordinate_selection": "Selected coordinates are the intervals whose extracted strand-oriented nucleotide sequence reproduces the reported peptide under standard code (and Humanin's 21-aa variant under table 2). Conflicting historical intervals remain preserved in each candidate's reported_coordinates list."
-  }
+  },
+  "updated_on": "2026-12-08",
+  "coordinate_validation_scope": "In-silico extraction of selected intervals and translation match to reported peptide under the literature-associated standard-code model; not proof of sample origin or NUMT exclusion."
 }
