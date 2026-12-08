@@ -106,3 +106,11 @@ All six rooms share this hardware-reference pointer only. It does not change roo
 - [Research and screening note](../../../research/access/N001_DOOR_ROOF.md)
 
 All six rooms share this entrance-canopy documentation pointer only. It does not change room permissions, biological evidence, runtime routing or physical building state. Structural, drainage, egress, glazing and local approval evidence remain HOLD until independently verified.
+
+
+## N001 Door Test Values — six-room engineering-data reference
+
+- [Three-province test matrix](../../../research/access/N001_DOOR_TEST_VALUES.json)
+- [Test-field guide](../../../research/access/N001_DOOR_TEST_VALUES.md)
+
+All six rooms share a pointer to the Nonthaburi/Bangkok/Nakhon Pathom door-test register. This does not create biological cross-links or alter room permissions. Province is not a substitute for site-specific exposure or acceptance criteria; all unmeasured results remain HOLD.

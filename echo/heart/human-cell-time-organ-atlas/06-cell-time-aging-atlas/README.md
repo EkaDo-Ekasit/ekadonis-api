@@ -76,3 +76,11 @@ This is a documentation-only reference. Ring fittings do not grant access to tem
 - [Research and screening note](../../../../research/access/N001_DOOR_ROOF.md)
 
 Documentation pointer only. This entrance-canopy record does not grant access to temporal or aging records and does not change room permissions or biological timing/evidence. No building work is authorized; unknown structural or site evidence remains HOLD.
+
+
+## N001 Door Test Values — additive cross-room reference
+
+- [Three-province test matrix](../../../../research/access/N001_DOOR_TEST_VALUES.json)
+- [Test-field guide](../../../../research/access/N001_DOOR_TEST_VALUES.md)
+
+Documentation pointer only. This register does not alter biological timing or aging records. Door-test timestamps and values are engineering test metadata, not biological clocks.

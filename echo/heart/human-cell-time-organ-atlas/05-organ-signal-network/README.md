@@ -78,3 +78,11 @@ This is a documentation-only reference. Ring fittings do not authorize cross-org
 - [Research and screening note](../../../../research/access/N001_DOOR_ROOF.md)
 
 Documentation pointer only. This entrance-canopy record does not authorize cross-organ signal records or change room permissions, subject context or evidence status. No building work is authorized; unknown structural or site evidence remains HOLD.
+
+
+## N001 Door Test Values — additive cross-room reference
+
+- [Three-province test matrix](../../../../research/access/N001_DOOR_TEST_VALUES.json)
+- [Test-field guide](../../../../research/access/N001_DOOR_TEST_VALUES.md)
+
+Documentation pointer only. This register does not alter cross-organ signal evidence or room permissions. Door-test values are engineering measurements, not biological signals.

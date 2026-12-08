@@ -88,3 +88,13 @@ Record ring function, construction, mounting, material, geometry, fastener evide
 - Tests: `tests/test_door_roof.py`
 
 Record canopy form, support, cover/frame material, dimensions, wind/load basis, anchors, drainage and overflow, headroom, egress, glazing retention and approval evidence. Unknowns remain HOLD. No structural approval, permit determination or installation is claimed.
+
+
+## N001 Door Test Values — three-province test register
+
+- [Machine-readable test matrix and site register](N001_DOOR_TEST_VALUES.json)
+- [Research and test-field guide](N001_DOOR_TEST_VALUES.md)
+- Validator: `scripts/door_test_values.py`
+- Tests: `tests/test_door_test_values.py`
+
+Seven test families are registered for Nonthaburi, Bangkok and Nakhon Pathom. Province labels do not assign test classes or thresholds. All 21 site rows remain HOLD until real laboratory measurements, acceptance criteria and provenance are supplied.

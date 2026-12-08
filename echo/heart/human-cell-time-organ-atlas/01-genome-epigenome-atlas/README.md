@@ -78,3 +78,11 @@ This is a documentation-only reference. Ring fittings do not grant access to gen
 - [Research and screening note](../../../../research/access/N001_DOOR_ROOF.md)
 
 Documentation pointer only. This entrance-canopy record does not change genomic/epigenomic access, room permissions or biological evidence. No building work is authorized; unknown structural or site evidence remains HOLD.
+
+
+## N001 Door Test Values — additive cross-room reference
+
+- [Three-province test matrix](../../../../research/access/N001_DOOR_TEST_VALUES.json)
+- [Test-field guide](../../../../research/access/N001_DOOR_TEST_VALUES.md)
+
+Documentation pointer only. This register does not alter genomic/epigenomic evidence, biological measurements or room permissions. The provincial door-test values are external engineering records, not genomic data.

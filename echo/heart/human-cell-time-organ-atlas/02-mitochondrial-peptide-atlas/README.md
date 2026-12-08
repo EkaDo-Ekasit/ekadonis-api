@@ -78,3 +78,11 @@ This is a documentation-only reference. Ring fittings do not authorize peptide, 
 - [Research and screening note](../../../../research/access/N001_DOOR_ROOF.md)
 
 Documentation pointer only. This entrance-canopy record does not authorize peptide, mtDNA or ORF access and does not change sequence evidence or room permissions. No building work is authorized; unknown structural or site evidence remains HOLD.
+
+
+## N001 Door Test Values — additive cross-room reference
+
+- [Three-province test matrix](../../../../research/access/N001_DOOR_TEST_VALUES.json)
+- [Test-field guide](../../../../research/access/N001_DOOR_TEST_VALUES.md)
+
+Documentation pointer only. This register does not alter peptide, mtDNA or ORF evidence or room permissions. Door-test values are external engineering records, not biological assay measurements.
