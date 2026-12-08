@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; SIX_ROOM_REAUDIT_APPENDED; ACQUISITION_PENDING; BIOLOGICAL_ORIGIN_HOLD",
+  "status": "APPEND_ONLY; AMINO_ACID_BIOSYNTHESIS_ATLAS_APPENDED",
   "generated_on": "2026-12-08",
   "repository": {
     "name": "EkaDo-Ekasit/ekadonis-api",
@@ -508,6 +508,54 @@
       "source_type": "peer_reviewed_review",
       "url": "https://link.springer.com/article/10.1038/s44321-026-00556-9",
       "scope": "Published 17 November 2026; reviews contact sites, signaling and selective vesicular trafficking between mitochondria and lysosomes; does not prove MDP cargo transport."
+    },
+    {
+      "source_id": "SRC_AA_NCBI_BOOKSHELF_SYNTHESIS",
+      "title": "Biochemistry, Amino Acid Synthesis and Degradation",
+      "year": 2022,
+      "source_type": "NCBI_Bookshelf_reference",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK559250/",
+      "scope": "Human amino-acid synthesis/degradation; transamination and carbon-skeleton precursors."
+    },
+    {
+      "source_id": "SRC_AA_NCBI_ESSENTIAL",
+      "title": "Biochemistry, Essential Amino Acids",
+      "year": 2023,
+      "source_type": "NCBI_Bookshelf_reference",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK557845/",
+      "scope": "Nine essential amino acids in healthy adults; conditional essentiality context."
+    },
+    {
+      "source_id": "SRC_AA_REACTOME_71291",
+      "title": "Amino acid and derivative metabolism — Reactome R-HSA-71291",
+      "year": 2026,
+      "source_type": "curated_pathway_database",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/pathway/REACTOME:R-HSA-71291",
+      "scope": "Human amino-acid/derivative metabolism, nonessential amino-acid biosynthesis, urea cycle and related pathways; database modified 2026-07-01."
+    },
+    {
+      "source_id": "SRC_AA_CSH_PERSPECTIVES_2021",
+      "title": "Amino Acid Metabolism",
+      "year": 2021,
+      "source_type": "peer_reviewed_review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8015690/",
+      "scope": "Human amino-acid metabolism; TCA/glycolytic precursors, nitrogen transfer, neurotransmitters, glutathione and epigenetic links."
+    },
+    {
+      "source_id": "SRC_AA_HEALTH_DISEASE_2026",
+      "title": "Amino Acid Metabolism in Health and Disease",
+      "year": 2026,
+      "source_type": "peer_reviewed_review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13522846/",
+      "scope": "Amino-acid homeostasis, BCAA catabolism, one-carbon metabolism, mTORC1/GCN2 sensing, glutathione/redox and gut microbiome links; first published 2026-08-28."
+    },
+    {
+      "source_id": "SRC_AA_PLANT_AROMATIC_2025",
+      "title": "The multilayered regulation of aromatic amino acid biosynthesis in plants",
+      "year": 2025,
+      "source_type": "peer_reviewed_review",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0968000425001859",
+      "scope": "Comparative plant pathway: shikimate/chorismate routes for tryptophan, phenylalanine and tyrosine; not a human de novo pathway."
     }
   ],
   "nodes": [
@@ -4434,6 +4482,880 @@
       },
       "notes": "Original term 'Function' is underspecified; requires endpoint, assay, model, controls and measurement units.",
       "resource_paths": []
+    },
+    {
+      "node_id": "N001:NODE:AMINO_ACID_POOL",
+      "canonical_label": "AMINO_ACID_POOL",
+      "legacy_local_id": "AMINO_ACID_POOL",
+      "room_codes": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_AA_NCBI_BOOKSHELF_SYNTHESIS",
+        "SRC_AA_REACTOME_71291"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT; SAMPLE_LEVEL_ACTIVITY_NOT_ESTABLISHED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens",
+      "validation_notes": [
+        "Pathway-level literature/database context; not evidence of flux or enzyme activity in a specific person/sample."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:AMINO_ACID_BIOSYNTHESIS",
+      "canonical_label": "AMINO_ACID_BIOSYNTHESIS",
+      "legacy_local_id": "AMINO_ACID_BIOSYNTHESIS",
+      "room_codes": [
+        "01",
+        "03",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_AA_NCBI_BOOKSHELF_SYNTHESIS",
+        "SRC_AA_REACTOME_71291"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT; SAMPLE_LEVEL_ACTIVITY_NOT_ESTABLISHED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens",
+      "validation_notes": [
+        "Pathway-level literature/database context; not evidence of flux or enzyme activity in a specific person/sample."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:ESSENTIAL_AMINO_ACIDS",
+      "canonical_label": "ESSENTIAL_AMINO_ACIDS_DIETARY_REQUIREMENT",
+      "legacy_local_id": "ESSENTIAL_AMINO_ACIDS",
+      "room_codes": [
+        "03",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_AA_NCBI_ESSENTIAL",
+        "SRC_AA_CSH_PERSPECTIVES_2021"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT; SAMPLE_LEVEL_ACTIVITY_NOT_ESTABLISHED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens",
+      "validation_notes": [
+        "Pathway-level literature/database context; not evidence of flux or enzyme activity in a specific person/sample."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:NONESSENTIAL_AMINO_ACID_BIOSYNTHESIS",
+      "canonical_label": "NONESSENTIAL_AMINO_ACID_BIOSYNTHESIS",
+      "legacy_local_id": "NONESSENTIAL_AMINO_ACID_BIOSYNTHESIS",
+      "room_codes": [
+        "01",
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_AA_NCBI_BOOKSHELF_SYNTHESIS",
+        "SRC_AA_REACTOME_71291"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT; SAMPLE_LEVEL_ACTIVITY_NOT_ESTABLISHED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens",
+      "validation_notes": [
+        "Pathway-level literature/database context; not evidence of flux or enzyme activity in a specific person/sample."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:CONDITIONALLY_ESSENTIAL_AMINO_ACIDS",
+      "canonical_label": "CONDITIONALLY_ESSENTIAL_AMINO_ACIDS",
+      "legacy_local_id": "CONDITIONALLY_ESSENTIAL_AMINO_ACIDS",
+      "room_codes": [
+        "03",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_AA_NCBI_ESSENTIAL",
+        "SRC_AA_HEALTH_DISEASE_2026"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT; SAMPLE_LEVEL_ACTIVITY_NOT_ESTABLISHED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens",
+      "validation_notes": [
+        "Pathway-level literature/database context; not evidence of flux or enzyme activity in a specific person/sample."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:TRANSAMINATION",
+      "canonical_label": "TRANSAMINATION",
+      "legacy_local_id": "TRANSAMINATION",
+      "room_codes": [
+        "01",
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_AA_NCBI_BOOKSHELF_SYNTHESIS",
+        "SRC_AA_CSH_PERSPECTIVES_2021"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT; SAMPLE_LEVEL_ACTIVITY_NOT_ESTABLISHED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens",
+      "validation_notes": [
+        "Pathway-level literature/database context; not evidence of flux or enzyme activity in a specific person/sample."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:NITROGEN_BALANCE",
+      "canonical_label": "NITROGEN_BALANCE",
+      "legacy_local_id": "NITROGEN_BALANCE",
+      "room_codes": [
+        "03",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_AA_CSH_PERSPECTIVES_2021",
+        "SRC_AA_HEALTH_DISEASE_2026"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT; SAMPLE_LEVEL_ACTIVITY_NOT_ESTABLISHED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens",
+      "validation_notes": [
+        "Pathway-level literature/database context; not evidence of flux or enzyme activity in a specific person/sample."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:UREA_CYCLE",
+      "canonical_label": "UREA_CYCLE",
+      "legacy_local_id": "UREA_CYCLE",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_AA_REACTOME_71291",
+        "SRC_AA_CSH_PERSPECTIVES_2021"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT; SAMPLE_LEVEL_ACTIVITY_NOT_ESTABLISHED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens",
+      "validation_notes": [
+        "Pathway-level literature/database context; not evidence of flux or enzyme activity in a specific person/sample."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:GLUTAMATE",
+      "canonical_label": "GLUTAMATE",
+      "legacy_local_id": "GLUTAMATE",
+      "room_codes": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "source_id": [
+        "SRC_AA_NCBI_BOOKSHELF_SYNTHESIS",
+        "SRC_AA_CSH_PERSPECTIVES_2021"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT; SAMPLE_LEVEL_ACTIVITY_NOT_ESTABLISHED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens",
+      "validation_notes": [
+        "Pathway-level literature/database context; not evidence of flux or enzyme activity in a specific person/sample."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:GLUTAMINE",
+      "canonical_label": "GLUTAMINE",
+      "legacy_local_id": "GLUTAMINE",
+      "room_codes": [
+        "03",
+        "04",
+        "05"
+      ],
+      "source_id": [
+        "SRC_AA_REACTOME_71291",
+        "SRC_AA_CSH_PERSPECTIVES_2021"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT; SAMPLE_LEVEL_ACTIVITY_NOT_ESTABLISHED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens",
+      "validation_notes": [
+        "Pathway-level literature/database context; not evidence of flux or enzyme activity in a specific person/sample."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:PROLINE",
+      "canonical_label": "PROLINE",
+      "legacy_local_id": "PROLINE",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_AA_NCBI_BOOKSHELF_SYNTHESIS"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT; SAMPLE_LEVEL_ACTIVITY_NOT_ESTABLISHED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens",
+      "validation_notes": [
+        "Pathway-level literature/database context; not evidence of flux or enzyme activity in a specific person/sample."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:ARGININE",
+      "canonical_label": "ARGININE",
+      "legacy_local_id": "ARGININE",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_AA_NCBI_BOOKSHELF_SYNTHESIS",
+        "SRC_AA_REACTOME_71291"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT; SAMPLE_LEVEL_ACTIVITY_NOT_ESTABLISHED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens",
+      "validation_notes": [
+        "Pathway-level literature/database context; not evidence of flux or enzyme activity in a specific person/sample."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:ASPARTATE",
+      "canonical_label": "ASPARTATE",
+      "legacy_local_id": "ASPARTATE",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_AA_NCBI_BOOKSHELF_SYNTHESIS"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT; SAMPLE_LEVEL_ACTIVITY_NOT_ESTABLISHED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens",
+      "validation_notes": [
+        "Pathway-level literature/database context; not evidence of flux or enzyme activity in a specific person/sample."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:ASPARAGINE",
+      "canonical_label": "ASPARAGINE",
+      "legacy_local_id": "ASPARAGINE",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_AA_NCBI_BOOKSHELF_SYNTHESIS",
+        "SRC_AA_REACTOME_71291"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT; SAMPLE_LEVEL_ACTIVITY_NOT_ESTABLISHED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens",
+      "validation_notes": [
+        "Pathway-level literature/database context; not evidence of flux or enzyme activity in a specific person/sample."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:ALANINE",
+      "canonical_label": "ALANINE",
+      "legacy_local_id": "ALANINE",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_AA_NCBI_BOOKSHELF_SYNTHESIS"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT; SAMPLE_LEVEL_ACTIVITY_NOT_ESTABLISHED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens",
+      "validation_notes": [
+        "Pathway-level literature/database context; not evidence of flux or enzyme activity in a specific person/sample."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:SERINE",
+      "canonical_label": "SERINE",
+      "legacy_local_id": "SERINE",
+      "room_codes": [
+        "03",
+        "04",
+        "05"
+      ],
+      "source_id": [
+        "SRC_AA_CSH_PERSPECTIVES_2021",
+        "SRC_AA_HEALTH_DISEASE_2026"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT; SAMPLE_LEVEL_ACTIVITY_NOT_ESTABLISHED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens",
+      "validation_notes": [
+        "Pathway-level literature/database context; not evidence of flux or enzyme activity in a specific person/sample."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:GLYCINE",
+      "canonical_label": "GLYCINE",
+      "legacy_local_id": "GLYCINE",
+      "room_codes": [
+        "03",
+        "04",
+        "05"
+      ],
+      "source_id": [
+        "SRC_AA_CSH_PERSPECTIVES_2021"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT; SAMPLE_LEVEL_ACTIVITY_NOT_ESTABLISHED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens",
+      "validation_notes": [
+        "Pathway-level literature/database context; not evidence of flux or enzyme activity in a specific person/sample."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:CYSTEINE",
+      "canonical_label": "CYSTEINE",
+      "legacy_local_id": "CYSTEINE",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_AA_NCBI_BOOKSHELF_SYNTHESIS",
+        "SRC_AA_CSH_PERSPECTIVES_2021"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT; SAMPLE_LEVEL_ACTIVITY_NOT_ESTABLISHED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens",
+      "validation_notes": [
+        "Pathway-level literature/database context; not evidence of flux or enzyme activity in a specific person/sample."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:TYROSINE",
+      "canonical_label": "TYROSINE",
+      "legacy_local_id": "TYROSINE",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_AA_NCBI_BOOKSHELF_SYNTHESIS",
+        "SRC_AA_CSH_PERSPECTIVES_2021"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT; SAMPLE_LEVEL_ACTIVITY_NOT_ESTABLISHED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens",
+      "validation_notes": [
+        "Pathway-level literature/database context; not evidence of flux or enzyme activity in a specific person/sample."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:PYRUVATE",
+      "canonical_label": "PYRUVATE",
+      "legacy_local_id": "PYRUVATE",
+      "room_codes": [
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_AA_CSH_PERSPECTIVES_2021"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT; SAMPLE_LEVEL_ACTIVITY_NOT_ESTABLISHED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens",
+      "validation_notes": [
+        "Pathway-level literature/database context; not evidence of flux or enzyme activity in a specific person/sample."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:OXALOACETATE",
+      "canonical_label": "OXALOACETATE",
+      "legacy_local_id": "OXALOACETATE",
+      "room_codes": [
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_AA_NCBI_BOOKSHELF_SYNTHESIS"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT; SAMPLE_LEVEL_ACTIVITY_NOT_ESTABLISHED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens",
+      "validation_notes": [
+        "Pathway-level literature/database context; not evidence of flux or enzyme activity in a specific person/sample."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:ALPHA_KETOGLUTARATE",
+      "canonical_label": "ALPHA_KETOGLUTARATE",
+      "legacy_local_id": "ALPHA_KETOGLUTARATE",
+      "room_codes": [
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_AA_NCBI_BOOKSHELF_SYNTHESIS",
+        "SRC_AA_CSH_PERSPECTIVES_2021"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT; SAMPLE_LEVEL_ACTIVITY_NOT_ESTABLISHED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens",
+      "validation_notes": [
+        "Pathway-level literature/database context; not evidence of flux or enzyme activity in a specific person/sample."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:THREE_PHOSPHOGLYCERATE",
+      "canonical_label": "THREE_PHOSPHOGLYCERATE",
+      "legacy_local_id": "THREE_PHOSPHOGLYCERATE",
+      "room_codes": [
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_AA_CSH_PERSPECTIVES_2021"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT; SAMPLE_LEVEL_ACTIVITY_NOT_ESTABLISHED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens",
+      "validation_notes": [
+        "Pathway-level literature/database context; not evidence of flux or enzyme activity in a specific person/sample."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:ONE_CARBON_METABOLISM",
+      "canonical_label": "ONE_CARBON_METABOLISM",
+      "legacy_local_id": "ONE_CARBON_METABOLISM",
+      "room_codes": [
+        "01",
+        "03",
+        "04",
+        "05"
+      ],
+      "source_id": [
+        "SRC_AA_CSH_PERSPECTIVES_2021",
+        "SRC_AA_HEALTH_DISEASE_2026"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT; SAMPLE_LEVEL_ACTIVITY_NOT_ESTABLISHED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens",
+      "validation_notes": [
+        "Pathway-level literature/database context; not evidence of flux or enzyme activity in a specific person/sample."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:AMINO_ACID_TRANSPORT",
+      "canonical_label": "AMINO_ACID_TRANSPORT",
+      "legacy_local_id": "AMINO_ACID_TRANSPORT",
+      "room_codes": [
+        "03",
+        "04",
+        "05"
+      ],
+      "source_id": [
+        "SRC_AA_REACTOME_71291"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT; SAMPLE_LEVEL_ACTIVITY_NOT_ESTABLISHED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens",
+      "validation_notes": [
+        "Pathway-level literature/database context; not evidence of flux or enzyme activity in a specific person/sample."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:AMINO_ACID_SENSING_MTOR_GCN2",
+      "canonical_label": "AMINO_ACID_SENSING_MTORC1_GCN2",
+      "legacy_local_id": "AMINO_ACID_SENSING_MTOR_GCN2",
+      "room_codes": [
+        "03",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_AA_HEALTH_DISEASE_2026"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT; SAMPLE_LEVEL_ACTIVITY_NOT_ESTABLISHED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens",
+      "validation_notes": [
+        "Pathway-level literature/database context; not evidence of flux or enzyme activity in a specific person/sample."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:MICROBIAL_PLANT_AA_BIOSYNTHESIS",
+      "canonical_label": "PLANT_MICROBIAL_AMINO_ACID_BIOSYNTHESIS_SPECIES_FIREWALL",
+      "legacy_local_id": "MICROBIAL_PLANT_AA_BIOSYNTHESIS",
+      "room_codes": [
+        "01",
+        "03"
+      ],
+      "source_id": [
+        "SRC_AA_PLANT_AROMATIC_2025"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT; SAMPLE_LEVEL_ACTIVITY_NOT_ESTABLISHED",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens",
+      "validation_notes": [
+        "Pathway-level literature/database context; not evidence of flux or enzyme activity in a specific person/sample."
+      ]
     }
   ],
   "relationships": [
@@ -5724,6 +6646,449 @@
         "Do not infer a causal pathway or transfer findings across species/tissues without direct evidence."
       ],
       "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:AA:001",
+      "source_room": "03",
+      "from": "AMINO_ACID_BIOSYNTHESIS",
+      "to": "AMINO_ACID_POOL",
+      "from_node_id": "N001:NODE:AMINO_ACID_BIOSYNTHESIS",
+      "to_node_ids": [
+        "N001:NODE:AMINO_ACID_POOL"
+      ],
+      "relation_type": "PRODUCES_OR_SUPPORTS_POOL",
+      "normalized_relation_type": "PRODUCES_OR_SUPPORTS_POOL",
+      "source_id": [
+        "SRC_AA_NCBI_BOOKSHELF_SYNTHESIS",
+        "SRC_AA_REACTOME_71291"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT",
+      "validation_notes": [
+        "Does not establish flux, expression or causal activity in a particular sample."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:AA:002",
+      "source_room": "03",
+      "from": "ESSENTIAL_AMINO_ACIDS",
+      "to": "AMINO_ACID_POOL",
+      "from_node_id": "N001:NODE:ESSENTIAL_AMINO_ACIDS",
+      "to_node_ids": [
+        "N001:NODE:AMINO_ACID_POOL"
+      ],
+      "relation_type": "DIETARY_INPUT_TO_POOL",
+      "normalized_relation_type": "DIETARY_INPUT_TO_POOL",
+      "source_id": [
+        "SRC_AA_NCBI_ESSENTIAL"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT",
+      "validation_notes": [
+        "Does not establish flux, expression or causal activity in a particular sample."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:AA:003",
+      "source_room": "03",
+      "from": "NONESSENTIAL_AMINO_ACID_BIOSYNTHESIS",
+      "to": "AMINO_ACID_POOL",
+      "from_node_id": "N001:NODE:NONESSENTIAL_AMINO_ACID_BIOSYNTHESIS",
+      "to_node_ids": [
+        "N001:NODE:AMINO_ACID_POOL"
+      ],
+      "relation_type": "ENDOGENOUS_SYNTHESIS_CONTRIBUTES_TO_POOL",
+      "normalized_relation_type": "ENDOGENOUS_SYNTHESIS_CONTRIBUTES_TO_POOL",
+      "source_id": [
+        "SRC_AA_REACTOME_71291"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT",
+      "validation_notes": [
+        "Does not establish flux, expression or causal activity in a particular sample."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:AA:004",
+      "source_room": "03",
+      "from": "TRANSAMINATION",
+      "to": "GLUTAMATE",
+      "from_node_id": "N001:NODE:TRANSAMINATION",
+      "to_node_ids": [
+        "N001:NODE:GLUTAMATE"
+      ],
+      "relation_type": "NITROGEN_DONOR_ACCEPTOR_CENTRALITY",
+      "normalized_relation_type": "NITROGEN_DONOR_ACCEPTOR_CENTRALITY",
+      "source_id": [
+        "SRC_AA_NCBI_BOOKSHELF_SYNTHESIS",
+        "SRC_AA_CSH_PERSPECTIVES_2021"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT",
+      "validation_notes": [
+        "Does not establish flux, expression or causal activity in a particular sample."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:AA:005",
+      "source_room": "03",
+      "from": "ALPHA_KETOGLUTARATE",
+      "to": "GLUTAMATE",
+      "from_node_id": "N001:NODE:ALPHA_KETOGLUTARATE",
+      "to_node_ids": [
+        "N001:NODE:GLUTAMATE"
+      ],
+      "relation_type": "CARBON_SKELETON_TO_AMINO_GROUP",
+      "normalized_relation_type": "CARBON_SKELETON_TO_AMINO_GROUP",
+      "source_id": [
+        "SRC_AA_NCBI_BOOKSHELF_SYNTHESIS"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT",
+      "validation_notes": [
+        "Does not establish flux, expression or causal activity in a particular sample."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:AA:006",
+      "source_room": "03",
+      "from": "OXALOACETATE",
+      "to": "ASPARTATE",
+      "from_node_id": "N001:NODE:OXALOACETATE",
+      "to_node_ids": [
+        "N001:NODE:ASPARTATE"
+      ],
+      "relation_type": "TRANSAMINATION_PRECURSOR",
+      "normalized_relation_type": "TRANSAMINATION_PRECURSOR",
+      "source_id": [
+        "SRC_AA_NCBI_BOOKSHELF_SYNTHESIS"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT",
+      "validation_notes": [
+        "Does not establish flux, expression or causal activity in a particular sample."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:AA:007",
+      "source_room": "03",
+      "from": "PYRUVATE",
+      "to": "ALANINE",
+      "from_node_id": "N001:NODE:PYRUVATE",
+      "to_node_ids": [
+        "N001:NODE:ALANINE"
+      ],
+      "relation_type": "TRANSAMINATION_PRECURSOR",
+      "normalized_relation_type": "TRANSAMINATION_PRECURSOR",
+      "source_id": [
+        "SRC_AA_NCBI_BOOKSHELF_SYNTHESIS"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT",
+      "validation_notes": [
+        "Does not establish flux, expression or causal activity in a particular sample."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:AA:008",
+      "source_room": "03",
+      "from": "THREE_PHOSPHOGLYCERATE",
+      "to": "SERINE",
+      "from_node_id": "N001:NODE:THREE_PHOSPHOGLYCERATE",
+      "to_node_ids": [
+        "N001:NODE:SERINE"
+      ],
+      "relation_type": "GLYCOLYTIC_PRECURSOR",
+      "normalized_relation_type": "GLYCOLYTIC_PRECURSOR",
+      "source_id": [
+        "SRC_AA_CSH_PERSPECTIVES_2021"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT",
+      "validation_notes": [
+        "Does not establish flux, expression or causal activity in a particular sample."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:AA:009",
+      "source_room": "03",
+      "from": "SERINE",
+      "to": "GLYCINE",
+      "from_node_id": "N001:NODE:SERINE",
+      "to_node_ids": [
+        "N001:NODE:GLYCINE"
+      ],
+      "relation_type": "SHMT_ONE_CARBON_INTERCONVERSION",
+      "normalized_relation_type": "SHMT_ONE_CARBON_INTERCONVERSION",
+      "source_id": [
+        "SRC_AA_CSH_PERSPECTIVES_2021"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT",
+      "validation_notes": [
+        "Does not establish flux, expression or causal activity in a particular sample."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:AA:010",
+      "source_room": "03",
+      "from": "SERINE",
+      "to": "CYSTEINE",
+      "from_node_id": "N001:NODE:SERINE",
+      "to_node_ids": [
+        "N001:NODE:CYSTEINE"
+      ],
+      "relation_type": "TRANSSULFURATION_PRECURSOR_CONTEXT",
+      "normalized_relation_type": "TRANSSULFURATION_PRECURSOR_CONTEXT",
+      "source_id": [
+        "SRC_AA_NCBI_BOOKSHELF_SYNTHESIS"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT",
+      "validation_notes": [
+        "Does not establish flux, expression or causal activity in a particular sample."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:AA:011",
+      "source_room": "03",
+      "from": "PHENYLALANINE",
+      "to": "TYROSINE",
+      "from_node_id": "N001:NODE:PHENYLALANINE",
+      "to_node_ids": [
+        "N001:NODE:TYROSINE"
+      ],
+      "relation_type": "PAH_DEPENDENT_CONVERSION_CONDITIONAL",
+      "normalized_relation_type": "PAH_DEPENDENT_CONVERSION_CONDITIONAL",
+      "source_id": [
+        "SRC_AA_NCBI_BOOKSHELF_SYNTHESIS"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT",
+      "validation_notes": [
+        "Does not establish flux, expression or causal activity in a particular sample."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:AA:012",
+      "source_room": "03",
+      "from": "AMINO_ACID_POOL",
+      "to": "PROTEIN_SYNTHESIS",
+      "from_node_id": "N001:NODE:AMINO_ACID_POOL",
+      "to_node_ids": [
+        "N001:NODE:PROTEIN_SYNTHESIS"
+      ],
+      "relation_type": "TRANSLATION_SUBSTRATE_POOL",
+      "normalized_relation_type": "TRANSLATION_SUBSTRATE_POOL",
+      "source_id": [
+        "SRC_AA_REACTOME_71291"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT",
+      "validation_notes": [
+        "Does not establish flux, expression or causal activity in a particular sample."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:AA:013",
+      "source_room": "03",
+      "from": "AMINO_ACID_POOL",
+      "to": "MITOCHONDRIAL_DERIVED_PEPTIDES",
+      "from_node_id": "N001:NODE:AMINO_ACID_POOL",
+      "to_node_ids": [
+        "N001:NODE:MITOCHONDRIAL_DERIVED_PEPTIDES"
+      ],
+      "relation_type": "TRANSLATION_SUBSTRATE_POOL_NOT_BIOSYNTHESIS_OF_PEPTIDE",
+      "normalized_relation_type": "TRANSLATION_SUBSTRATE_POOL_NOT_BIOSYNTHESIS_OF_PEPTIDE",
+      "source_id": [
+        "SRC_AA_REACTOME_71291"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT",
+      "validation_notes": [
+        "Does not establish flux, expression or causal activity in a particular sample."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:AA:014",
+      "source_room": "03",
+      "from": "AMINO_ACID_POOL",
+      "to": "AMINO_ACID_SENSING_MTOR_GCN2",
+      "from_node_id": "N001:NODE:AMINO_ACID_POOL",
+      "to_node_ids": [
+        "N001:NODE:AMINO_ACID_SENSING_MTOR_GCN2"
+      ],
+      "relation_type": "NUTRIENT_SENSING_INPUT",
+      "normalized_relation_type": "NUTRIENT_SENSING_INPUT",
+      "source_id": [
+        "SRC_AA_HEALTH_DISEASE_2026"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT",
+      "validation_notes": [
+        "Does not establish flux, expression or causal activity in a particular sample."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:AA:015",
+      "source_room": "03",
+      "from": "GLUTAMATE",
+      "to": "GLUTATHIONE",
+      "from_node_id": "N001:NODE:GLUTAMATE",
+      "to_node_ids": [
+        "N001:NODE:GLUTATHIONE"
+      ],
+      "relation_type": "ANTIOXIDANT_PRECURSOR",
+      "normalized_relation_type": "ANTIOXIDANT_PRECURSOR",
+      "source_id": [
+        "SRC_AA_CSH_PERSPECTIVES_2021"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT",
+      "validation_notes": [
+        "Does not establish flux, expression or causal activity in a particular sample."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:AA:016",
+      "source_room": "03",
+      "from": "GLYCINE",
+      "to": "GLUTATHIONE",
+      "from_node_id": "N001:NODE:GLYCINE",
+      "to_node_ids": [
+        "N001:NODE:GLUTATHIONE"
+      ],
+      "relation_type": "ANTIOXIDANT_PRECURSOR",
+      "normalized_relation_type": "ANTIOXIDANT_PRECURSOR",
+      "source_id": [
+        "SRC_AA_CSH_PERSPECTIVES_2021"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT",
+      "validation_notes": [
+        "Does not establish flux, expression or causal activity in a particular sample."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:AA:017",
+      "source_room": "03",
+      "from": "CYSTEINE",
+      "to": "GLUTATHIONE",
+      "from_node_id": "N001:NODE:CYSTEINE",
+      "to_node_ids": [
+        "N001:NODE:GLUTATHIONE"
+      ],
+      "relation_type": "ANTIOXIDANT_PRECURSOR",
+      "normalized_relation_type": "ANTIOXIDANT_PRECURSOR",
+      "source_id": [
+        "SRC_AA_CSH_PERSPECTIVES_2021"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT",
+      "validation_notes": [
+        "Does not establish flux, expression or causal activity in a particular sample."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:AA:018",
+      "source_room": "03",
+      "from": "TRYPTOPHAN",
+      "to": "SEROTONIN",
+      "from_node_id": "N001:NODE:TRYPTOPHAN",
+      "to_node_ids": [
+        "N001:NODE:SEROTONIN"
+      ],
+      "relation_type": "NEUROTRANSMITTER_PRECURSOR_NOT_BIOSYNTHESIS_OF_TRYPTOPHAN",
+      "normalized_relation_type": "NEUROTRANSMITTER_PRECURSOR_NOT_BIOSYNTHESIS_OF_TRYPTOPHAN",
+      "source_id": [
+        "SRC_AA_CSH_PERSPECTIVES_2021"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT",
+      "validation_notes": [
+        "Does not establish flux, expression or causal activity in a particular sample."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:AA:019",
+      "source_room": "03",
+      "from": "TYROSINE",
+      "to": "CATECHOLAMINES",
+      "from_node_id": "N001:NODE:TYROSINE",
+      "to_node_ids": [
+        "N001:NODE:CATECHOLAMINES"
+      ],
+      "relation_type": "NEUROTRANSMITTER_HORMONE_PRECURSOR",
+      "normalized_relation_type": "NEUROTRANSMITTER_HORMONE_PRECURSOR",
+      "source_id": [
+        "SRC_AA_CSH_PERSPECTIVES_2021"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT",
+      "validation_notes": [
+        "Does not establish flux, expression or causal activity in a particular sample."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:AA:020",
+      "source_room": "03",
+      "from": "ARGININE",
+      "to": "NITRIC_OXIDE",
+      "from_node_id": "N001:NODE:ARGININE",
+      "to_node_ids": [
+        "N001:NODE:NITRIC_OXIDE"
+      ],
+      "relation_type": "NO_SYNTHASE_SUBSTRATE",
+      "normalized_relation_type": "NO_SYNTHASE_SUBSTRATE",
+      "source_id": [
+        "SRC_AA_CSH_PERSPECTIVES_2021"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT",
+      "validation_notes": [
+        "Does not establish flux, expression or causal activity in a particular sample."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:AA:021",
+      "source_room": "03",
+      "from": "MICROBIAL_PLANT_AA_BIOSYNTHESIS",
+      "to": "ESSENTIAL_AMINO_ACIDS",
+      "from_node_id": "N001:NODE:MICROBIAL_PLANT_AA_BIOSYNTHESIS",
+      "to_node_ids": [
+        "N001:NODE:ESSENTIAL_AMINO_ACIDS"
+      ],
+      "relation_type": "SPECIES_SPECIFIC_PATHWAY_NOT_HUMAN",
+      "normalized_relation_type": "SPECIES_SPECIFIC_PATHWAY_NOT_HUMAN",
+      "source_id": [
+        "SRC_AA_PLANT_AROMATIC_2025"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT",
+      "validation_notes": [
+        "Does not establish flux, expression or causal activity in a particular sample."
+      ],
+      "preserved_original": true
     }
   ],
   "audit_summary": {
@@ -5830,6 +7195,22 @@
       "nodes": 134,
       "relationships": 61,
       "sources": 49
+    },
+    "amino_acid_module": {
+      "cycle_id": "N001-AMINO-ACID-BIOSYNTHESIS-2026-12-08",
+      "date": "2026-12-08",
+      "new_nodes": 27,
+      "new_relationships": 21,
+      "new_sources": [
+        "SRC_AA_NCBI_BOOKSHELF_SYNTHESIS",
+        "SRC_AA_NCBI_ESSENTIAL",
+        "SRC_AA_REACTOME_71291",
+        "SRC_AA_CSH_PERSPECTIVES_2021",
+        "SRC_AA_HEALTH_DISEASE_2026",
+        "SRC_AA_PLANT_AROMATIC_2025"
+      ],
+      "rooms_updated": 6,
+      "interpretation": "Human endogenous nonessential AA synthesis is distinguished from dietary essential AAs and plant/microbial de novo pathways; no sample-level flux claimed."
     }
   }
 }
