@@ -71,3 +71,22 @@ The workflow records source URLs, retrieval time from the action run, byte count
 - UCSC mm9 is the July 2007 NCBI Build 37 mouse assembly: https://www.genome.ucsc.edu/FAQ/FAQreleases.html
 - NCBI GEO GSE126400: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE126400
 - NCBI GEO GSE80383 study family: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE80383
+
+
+## FANTOM5 enhancer layer — added 2026-12-08
+An assembly-matched mouse mm9 enhancer-position source was identified: FANTOM5 enhancer genomic positions distributed as a Bioconductor GRanges object, plus the FOCS FANTOM5 mouse mm9 enhancer-promoter interaction table.
+- FANTOM5 GRanges source: https://acgt.cs.tau.ac.il/focs/data/fantom.enh.pos.mm9.RData
+- FOCS interaction table: https://acgt.cs.tau.ac.il/focs/data/fantom_mm9_interactions.txt
+- FOCS data dictionary: https://acgt.cs.tau.ac.il/focs/data/README.txt
+- FOCS paper: Hait et al., Genome Biology 2018, DOI 10.1186/s13059-018-1432-2.
+
+The GRanges object retains its native 1-based closed coordinate semantics. The extractor exports seqnames, start, end, strand, score/name metadata and range identifiers; Python converts to 0-based half-open only for FASTA slicing. The FOCS interaction file is joined by enhancer identifier where possible. Its raw coordinate columns are retained but are not used for sequence slicing because the text-file coordinate convention is not independently established in this pipeline.
+
+FOCS links are inferred candidate enhancer-promoter associations, not proof of causal regulation. Peak-to-enhancer overlaps are exact positional overlaps against FANTOM5 mm9 intervals, not proof that the peak activates that enhancer in the same cell type or developmental stage.
+
+Additional outputs:
+- ENHANCER_NUCLEOTIDE_AUDIT_RUN034.tsv
+- PEAK_ENHANCER_OVERLAPS_RUN034.tsv
+- FOCS_ENHANCER_PROMOTER_CANDIDATE_LINKS_RUN034.tsv
+
+The first completed RUN034 artifact (workflow run 48045900876) validated 41,063 BED intervals and 26,812 NCBI GFF3 gene intervals against the exact mm9 assembly sequence. The enhanced FANTOM5/FOCS version is a later queued run; do not attribute its enhancer outputs to the first artifact.
