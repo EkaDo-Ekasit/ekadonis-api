@@ -7,59 +7,87 @@
   "nodes": [
     {
       "id": "HUMAN_NUCLEAR_GENOME",
-      "status": "PENDING_SOURCE_AUDIT"
+      "status": "PENDING_SOURCE_AUDIT",
+      "global_node_id": "N001:NODE:HUMAN_NUCLEAR_GENOME",
+      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:HUMAN_NUCLEAR_GENOME"
     },
     {
       "id": "MITOCHONDRIAL_GENOME",
-      "status": "PENDING_SOURCE_AUDIT"
+      "status": "PENDING_SOURCE_AUDIT",
+      "global_node_id": "N001:NODE:MITOCHONDRIAL_GENOME",
+      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:MITOCHONDRIAL_GENOME"
     },
     {
       "id": "REFERENCE_ASSEMBLY",
-      "status": "PENDING_SOURCE_AUDIT"
+      "status": "PENDING_SOURCE_AUDIT",
+      "global_node_id": "N001:NODE:REFERENCE_ASSEMBLY",
+      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:REFERENCE_ASSEMBLY"
     },
     {
       "id": "MITOCHONDRIAL_REFERENCE_NC_012920_1",
-      "status": "PENDING_SOURCE_AUDIT"
+      "status": "PENDING_SOURCE_AUDIT",
+      "global_node_id": "N001:NODE:MITOCHONDRIAL_REFERENCE_NC_012920_1",
+      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:MITOCHONDRIAL_REFERENCE_NC_012920_1"
     },
     {
       "id": "GENE_ANNOTATION",
-      "status": "PENDING_SOURCE_AUDIT"
+      "status": "PENDING_SOURCE_AUDIT",
+      "global_node_id": "N001:NODE:GENE_ANNOTATION",
+      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:GENE_ANNOTATION"
     },
     {
       "id": "TRANSCRIPT_ANNOTATION",
-      "status": "PENDING_SOURCE_AUDIT"
+      "status": "PENDING_SOURCE_AUDIT",
+      "global_node_id": "N001:NODE:TRANSCRIPT_ANNOTATION",
+      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:TRANSCRIPT_ANNOTATION"
     },
     {
       "id": "DNA_METHYLATION",
-      "status": "PENDING_SOURCE_AUDIT"
+      "status": "PENDING_SOURCE_AUDIT",
+      "global_node_id": "N001:NODE:DNA_METHYLATION",
+      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:DNA_METHYLATION"
     },
     {
       "id": "HISTONE_MODIFICATION",
-      "status": "PENDING_SOURCE_AUDIT"
+      "status": "PENDING_SOURCE_AUDIT",
+      "global_node_id": "N001:NODE:HISTONE_MODIFICATION",
+      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:HISTONE_MODIFICATION"
     },
     {
       "id": "CHROMATIN_ACCESSIBILITY",
-      "status": "PENDING_SOURCE_AUDIT"
+      "status": "PENDING_SOURCE_AUDIT",
+      "global_node_id": "N001:NODE:CHROMATIN_ACCESSIBILITY",
+      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:CHROMATIN_ACCESSIBILITY"
     },
     {
       "id": "CHROMATIN_STATE",
-      "status": "PENDING_SOURCE_AUDIT"
+      "status": "PENDING_SOURCE_AUDIT",
+      "global_node_id": "N001:NODE:CHROMATIN_STATE",
+      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:CHROMATIN_STATE"
     },
     {
       "id": "NONCODING_RNA",
-      "status": "PENDING_SOURCE_AUDIT"
+      "status": "PENDING_SOURCE_AUDIT",
+      "global_node_id": "N001:NODE:NONCODING_RNA",
+      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:NONCODING_RNA"
     },
     {
       "id": "CIS_REGULATORY_ELEMENTS",
-      "status": "PENDING_SOURCE_AUDIT"
+      "status": "PENDING_SOURCE_AUDIT",
+      "global_node_id": "N001:NODE:CIS_REGULATORY_ELEMENTS",
+      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:CIS_REGULATORY_ELEMENTS"
     },
     {
       "id": "CELL_TYPE_SPECIFIC_EPIGENOME",
-      "status": "PENDING_SOURCE_AUDIT"
+      "status": "PENDING_SOURCE_AUDIT",
+      "global_node_id": "N001:NODE:CELL_TYPE_SPECIFIC_EPIGENOME",
+      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:CELL_TYPE_SPECIFIC_EPIGENOME"
     },
     {
       "id": "NUMT_SCREENING",
-      "status": "PENDING_SOURCE_AUDIT"
+      "status": "PENDING_SOURCE_AUDIT",
+      "global_node_id": "N001:NODE:NUMT_SCREENING",
+      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:NUMT_SCREENING"
     }
   ],
   "scope": "Nuclear and mitochondrial reference genomes, genome annotation, regulatory elements, DNA methylation, histone modifications, chromatin accessibility and noncoding RNA.",
@@ -73,5 +101,17 @@
     "source_id",
     "evidence_grade"
   ],
-  "unknown_policy": "UNKNOWN_SOURCE=HOLD"
+  "unknown_policy": "UNKNOWN_SOURCE=HOLD",
+  "global_registry": {
+    "path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+    "id_format": "N001:NODE:<NORMALIZED_LOCAL_ID>",
+    "metadata_fields": [
+      "source_id",
+      "reference_genome",
+      "evidence_grade",
+      "tissue",
+      "cell_type",
+      "cell_time"
+    ]
+  }
 }
