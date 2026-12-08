@@ -96,3 +96,8 @@ Documentation pointer only. This register does not alter peptide, mtDNA or ORF e
 Documentation pointer only. Transport asset records do not authorize peptide, mtDNA or ORF access and are not biological assay data. Unknown lifting and cargo provenance remains HOLD.
 
 - [Transport asset intake register](../../../../research/transport/N001_TRANSPORT_ASSET_REGISTER.json) — empty template for logistics evidence; biological data and permissions remain separate.
+
+
+## N001 Roof Leak Repair — external service reference
+- [Service workflow](../../../../research/roof-repair/N001_ROOF_LEAK_REPAIR.md)
+- Documentation pointer only; this building-maintenance workflow is not biological evidence and does not change room permissions.
