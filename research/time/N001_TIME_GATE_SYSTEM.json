@@ -170,6 +170,11 @@
       "id": "NIST_CODATA_2018_PHASE_NOTE",
       "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=931443#page=3",
       "supports": "E=hν and quantum phase Et/ħ with t in seconds"
+    },
+    {
+      "id": "NIST_TIMEKEEPING_CLOCKS_FAQ",
+      "url": "https://www.nist.gov/pml/time-and-frequency-division/timekeeping-and-clocks-faqs",
+      "supports": "SI second realization, clock frequency and timekeeping distinction."
     }
   ],
   "governance": {
@@ -184,14 +189,71 @@
   },
   "validation_receipt": {
     "workflow": "N001 Time Gate Validation",
-    "run_id": 48140457179,
-    "run_number": 3,
+    "run_id": 48140554041,
+    "run_number": 4,
     "result": "SUCCESS",
+    "head_commit": "63ed7f2a56bb0c3dd5638d8e556871c2bb9d8c61",
     "job": "validate-time-gate",
     "steps": {
       "Run time-gate regression tests": "success",
       "Verify canonical gate probes": "success"
     },
     "scope": "Exact Decimal interval predicate and synthetic test vectors only; no physical-time validation."
+  },
+  "validation_history": [
+    {
+      "workflow": "N001 Time Gate Validation",
+      "run_id": 48140457179,
+      "run_number": 3,
+      "result": "SUCCESS",
+      "job": "validate-time-gate",
+      "steps": {
+        "Run time-gate regression tests": "success",
+        "Verify canonical gate probes": "success"
+      },
+      "scope": "Exact Decimal interval predicate and synthetic test vectors only; no physical-time validation."
+    },
+    {
+      "workflow": "N001 Time Gate Validation",
+      "run_id": 48140554041,
+      "run_number": 4,
+      "result": "SUCCESS",
+      "head_commit": "63ed7f2a56bb0c3dd5638d8e556871c2bb9d8c61",
+      "job": "validate-time-gate",
+      "steps": {
+        "Run time-gate regression tests": "success",
+        "Verify canonical gate probes": "success"
+      },
+      "scope": "Exact Decimal interval predicate and synthetic test vectors only; no physical-time validation."
+    }
+  ],
+  "account_rollout_checkpoint": {
+    "timestamp_date": "2026-12-09",
+    "owner": "EkaDo-Ekasit",
+    "current_connector_inventory": {
+      "page_size": 100,
+      "page_0_count": 100,
+      "page_100_count": 0,
+      "scope": "repositories returned by owner-filtered GitHub connector listing"
+    },
+    "prior_ledger_inventory_count": 176,
+    "reconciliation": "Current connector listing exposes 100 repositories while prior ledger records 176. Treat 176 as historical and 100 as current connector snapshot; reconcile before claiming exhaustive coverage.",
+    "code_search": {
+      "time_gate": 0,
+      "T_range_files": 6,
+      "concentrated_repository": "EkaDo-Ekasit/ForyouMyson"
+    },
+    "rollout_status": "CENTRAL_TIME_GATE_CREATED; ACCOUNT_WIDE_AUDIT_AND_FANOUT_INCOMPLETE",
+    "rooms": {
+      "M01": "REFERENCE_ROUTE_ONLY",
+      "M02": "REFERENCE_ROUTE_ONLY",
+      "M03": "REFERENCE_ROUTE_ONLY",
+      "M04": "REFERENCE_ROUTE_ONLY",
+      "M05": "REFERENCE_ROUTE_ONLY",
+      "M06": "REFERENCE_ROUTE_ONLY"
+    },
+    "no_mass_edit": true,
+    "no_default_branch_write": true,
+    "no_deployment": true
   }
 }
