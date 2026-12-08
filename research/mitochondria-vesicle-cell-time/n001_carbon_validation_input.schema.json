@@ -40,7 +40,8 @@
         "flux_timeseries",
         "inventory_timeseries",
         "isotope_tracing",
-        "mass_balance"
+        "mass_balance",
+        "calibrations"
       ],
       "properties": {
         "policy": {
@@ -332,6 +333,63 @@
               },
               "permanence_monitoring_confirmed": {
                 "type": "boolean"
+              }
+            }
+          }
+        },
+        "calibrations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "calibration_id",
+              "instrument_id",
+              "method",
+              "standard_id",
+              "calibrated_at",
+              "points"
+            ],
+            "properties": {
+              "calibration_id": {
+                "type": "string"
+              },
+              "instrument_id": {
+                "type": "string"
+              },
+              "method": {
+                "type": "string"
+              },
+              "standard_id": {
+                "type": "string"
+              },
+              "calibrated_at": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "delta_scale": {
+                "enum": [
+                  "VPDB",
+                  "VPDB-LSVEC"
+                ]
+              },
+              "points": {
+                "type": "array",
+                "minItems": 2,
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "reference",
+                    "observed"
+                  ],
+                  "properties": {
+                    "reference": {
+                      "type": "number"
+                    },
+                    "observed": {
+                      "type": "number"
+                    }
+                  }
+                }
               }
             }
           }
