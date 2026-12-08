@@ -1,0 +1,403 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "N001 Noble Gas Unified Engine Input",
+  "type": "object",
+  "required": [
+    "run_upstream_validation",
+    "noble_gases",
+    "calibrations"
+  ],
+  "properties": {
+    "run_upstream_validation": {
+      "type": "boolean"
+    },
+    "policy": {
+      "type": "object",
+      "properties": {
+        "gas_fraction_sum_tolerance": {
+          "type": "number",
+          "minimum": 0
+        },
+        "min_calibration_r_squared": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      }
+    },
+    "calibrations": {
+      "type": "object",
+      "properties": {
+        "He": {
+          "type": "object",
+          "required": [
+            "instrument_id",
+            "standard_id",
+            "calibrated_at",
+            "points"
+          ],
+          "properties": {
+            "instrument_id": {
+              "type": "string"
+            },
+            "standard_id": {
+              "type": "string"
+            },
+            "calibrated_at": {
+              "type": "string",
+              "format": "date-time"
+            },
+            "points": {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "type": "object",
+                "required": [
+                  "reference",
+                  "observed"
+                ],
+                "properties": {
+                  "reference": {
+                    "type": "number"
+                  },
+                  "observed": {
+                    "type": "number"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "Ne": {
+          "type": "object",
+          "required": [
+            "instrument_id",
+            "standard_id",
+            "calibrated_at",
+            "points"
+          ],
+          "properties": {
+            "instrument_id": {
+              "type": "string"
+            },
+            "standard_id": {
+              "type": "string"
+            },
+            "calibrated_at": {
+              "type": "string",
+              "format": "date-time"
+            },
+            "points": {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "type": "object",
+                "required": [
+                  "reference",
+                  "observed"
+                ],
+                "properties": {
+                  "reference": {
+                    "type": "number"
+                  },
+                  "observed": {
+                    "type": "number"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "Ar": {
+          "type": "object",
+          "required": [
+            "instrument_id",
+            "standard_id",
+            "calibrated_at",
+            "points"
+          ],
+          "properties": {
+            "instrument_id": {
+              "type": "string"
+            },
+            "standard_id": {
+              "type": "string"
+            },
+            "calibrated_at": {
+              "type": "string",
+              "format": "date-time"
+            },
+            "points": {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "type": "object",
+                "required": [
+                  "reference",
+                  "observed"
+                ],
+                "properties": {
+                  "reference": {
+                    "type": "number"
+                  },
+                  "observed": {
+                    "type": "number"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "noble_gases": {
+      "type": "object",
+      "required": [
+        "bulk_composition",
+        "isotope_signature",
+        "inventory_timeseries",
+        "recovery_performance"
+      ],
+      "properties": {
+        "policy": {
+          "type": "object"
+        },
+        "bulk_composition": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "sample_id",
+              "timestamp",
+              "basis",
+              "components"
+            ],
+            "properties": {
+              "sample_id": {
+                "type": "string"
+              },
+              "timestamp": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "basis": {
+                "enum": [
+                  "wet",
+                  "dry"
+                ]
+              },
+              "components": {
+                "type": "object",
+                "required": [
+                  "He",
+                  "Ne",
+                  "Ar"
+                ],
+                "additionalProperties": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                }
+              }
+            }
+          }
+        },
+        "isotope_signature": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "gas",
+              "sample_id",
+              "method",
+              "instrument_id",
+              "standard_id",
+              "timestamp",
+              "ratios"
+            ],
+            "properties": {
+              "gas": {
+                "enum": [
+                  "He",
+                  "Ne",
+                  "Ar"
+                ]
+              },
+              "sample_id": {
+                "type": "string"
+              },
+              "method": {
+                "type": "string"
+              },
+              "instrument_id": {
+                "type": "string"
+              },
+              "standard_id": {
+                "type": "string"
+              },
+              "timestamp": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "ratios": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                }
+              },
+              "mass_bias_correction_applied": {
+                "type": "boolean"
+              },
+              "blank_correction_applied": {
+                "type": "boolean"
+              },
+              "interference_correction_applied": {
+                "type": "boolean"
+              },
+              "reference_composition": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "inventory_timeseries": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "timestamp",
+              "sample_id",
+              "total_pressure_pa",
+              "pressure_basis",
+              "headspace_volume_m3",
+              "temperature_k",
+              "compressibility_factor",
+              "mole_fractions"
+            ],
+            "properties": {
+              "timestamp": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "sample_id": {
+                "type": "string"
+              },
+              "system_id": {
+                "type": "string"
+              },
+              "total_pressure_pa": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "pressure_basis": {
+                "const": "absolute"
+              },
+              "headspace_volume_m3": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "temperature_k": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "compressibility_factor": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "mole_fractions": {
+                "type": "object",
+                "required": [
+                  "He",
+                  "Ne",
+                  "Ar"
+                ],
+                "additionalProperties": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                }
+              },
+              "dissolved_mol_by_species": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "number",
+                  "minimum": 0
+                }
+              }
+            }
+          }
+        },
+        "recovery_performance": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "gas",
+              "system_boundary_defined",
+              "all_species_streams_accounted",
+              "feed_species_mol",
+              "product_species_mol",
+              "tail_species_mol",
+              "measured_loss_species_mol",
+              "species_accumulation_mol",
+              "tolerance_mol",
+              "product_mole_fraction"
+            ],
+            "properties": {
+              "gas": {
+                "enum": [
+                  "He",
+                  "Ne",
+                  "Ar"
+                ]
+              },
+              "sample_id": {
+                "type": "string"
+              },
+              "system_boundary_defined": {
+                "type": "boolean"
+              },
+              "all_species_streams_accounted": {
+                "type": "boolean"
+              },
+              "feed_species_mol": {
+                "type": "number",
+                "minimum": 0
+              },
+              "product_species_mol": {
+                "type": "number",
+                "minimum": 0
+              },
+              "tail_species_mol": {
+                "type": "number",
+                "minimum": 0
+              },
+              "measured_loss_species_mol": {
+                "type": "number",
+                "minimum": 0
+              },
+              "species_accumulation_mol": {
+                "type": "number",
+                "minimum": 0
+              },
+              "tolerance_mol": {
+                "type": "number",
+                "minimum": 0
+              },
+              "product_mole_fraction": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "energy_input_kwh": {
+                "type": "number",
+                "minimum": 0
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
