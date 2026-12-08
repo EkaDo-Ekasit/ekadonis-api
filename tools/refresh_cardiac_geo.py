@@ -93,7 +93,12 @@ def audit_bed(p,stage,assay):
     return r
 
 def open_geo_xls(p):
-    codecs.register(lambda name: codecs.lookup("gbk") if name=="unknown_codepage_10008" else None)
+    def geo_codec(name):
+        if name.startswith("unknown_codepage_"):
+            codepage=name.rsplit("_",1)[-1]
+            return codecs.lookup("gbk" if codepage=="10008" else "cp1252")
+        return None
+    codecs.register(geo_codec)
     raw=gzip.open(p,"rb").read()
     # BIFF CODEPAGE record 10008 is not mapped by xlrd; normalize metadata
     # to Windows-936 (GBK) for decoding only. Original source file is untouched.
