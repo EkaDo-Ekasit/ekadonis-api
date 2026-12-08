@@ -65,6 +65,10 @@ def audit() -> list[str]:
         errors.append("cross-room links must cover exactly the six existing rooms")
     if any(x.get("status") is None for x in links.get("links", [])):
         errors.append("each cross-link needs an evidence/status label")
+    if any(x.get("from") != "07-liver-atlas" or x.get("to") not in expected_rooms for x in links.get("links", [])):
+        errors.append("cross-link endpoints must resolve to the Liver Atlas and one existing room")
+    if not structure_ids.issubset({x.get("id") for x in flow.get("structures", [])}):
+        errors.append("invalid structure IDs")
     if cells.get("safeguards") is None or not flow.get("modeling_rules"):
         errors.append("required safeguard rules missing")
 
