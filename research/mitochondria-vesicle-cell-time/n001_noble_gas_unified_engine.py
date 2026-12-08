@@ -8,6 +8,8 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parent
 sp=importlib.util.spec_from_file_location("n001_neon",ROOT/"n001_neon_data_validation.py")
 neon=importlib.util.module_from_spec(sp); sp.loader.exec_module(neon)
+sp_guard=importlib.util.spec_from_file_location("n001_ng_anomaly_guard",ROOT/"n001_noble_gas_anomaly_guard.py")
+anomaly_guard=importlib.util.module_from_spec(sp_guard); sp_guard.loader.exec_module(anomaly_guard)
 GASES=("He","Ne","Ar")
 ISOTOPE_RATIOS={"He":("3He/4He",),"Ne":("20Ne/22Ne","21Ne/22Ne"),"Ar":("40Ar/36Ar","38Ar/36Ar")}
 R=8.31446261815324
@@ -118,6 +120,13 @@ def validate(data):
  isotopes=check_isotopes(n.get("isotope_signature",[]),issues)
  inventory=derive_inventory(n.get("inventory_timeseries",[]),issues)
  recovery=check_recovery(n.get("recovery_performance",[]),issues)
+ anomaly_result=None
+ if isinstance(d.get("anomaly_suite"),dict):
+  anomaly_result=anomaly_guard.validate_anomaly_suite(d["anomaly_suite"])
+  for result in anomaly_result.get("results",[]):
+   issues.extend(result.get("issues",[]))
+  if anomaly_result.get("status")!="PASS":
+   issue(issues,"NG_ANOMALY_SUITE_EXPECTATION_FAILED","HIGH","Injected anomaly suite did not detect every expected fault")
  upstream_result=None
  if d.get("run_upstream_validation") is True:
   upstream=neon.validate(d); upstream_result={"status":upstream.get("status"),"engine":upstream.get("engine"),"issue_count":len(upstream.get("issues",[]))}
@@ -126,7 +135,7 @@ def validate(data):
   issue(issues,"NG_UPSTREAM_FLAG_MISSING","HIGH","Set run_upstream_validation explicitly true or false")
  else: issue(issues,"NG_UPSTREAM_NOT_RUN","MEDIUM","Existing O2/CO2/H2/Argon/Neon chain not run for this isolated noble-gas QC invocation")
  high=any(x["severity"] in ("HIGH","CRITICAL") for x in issues); medium=any(x["severity"]=="MEDIUM" for x in issues)
- return {"engine":"N001_NOBLE_GAS_UNIFIED_ENGINE","status":"HOLD" if high else ("PASS_WITH_WARNINGS" if medium else "PASS"),"mode":"OFFLINE_RESEARCH_DATA_QC","gas_order":list(GASES),"layers":{"bulk_gas":{"records":len(n.get("bulk_composition",[]))},"isotope_signature":{"records":len(n.get("isotope_signature",[]))},"inventory":{"records":len(n.get("inventory_timeseries",[])),"derived_net_inventory_intervals":len(inventory)},"recovery_efficiency":{"records":len(n.get("recovery_performance",[])),"derived_recovery_results":len(recovery)}},"derived_net_inventory_change":inventory,"derived_recovery_efficiency":recovery,"upstream_chain":upstream_result,"issues":issues,"summary":{"issue_count":len(issues),"high":sum(x["severity"] in ("HIGH","CRITICAL") for x in issues),"medium":sum(x["severity"]=="MEDIUM" for x in issues)},"limitations":["He, Ne and Ar are distinct species with separate isotope systems and reference materials.","Reference isotope ratios are context-specific; natural, geological, cosmogenic, nucleogenic and processed samples may differ.","Bulk mole fraction, isotope signature, PVT inventory, molar recovery, product purity and energy intensity are distinct metrics.","PVT inventory uses n_i=y_i P V/(Z R T); Z must be supplied, and dissolved amounts are included only when measured.","Net inventory change is not gross source or sink flux.","Molar recovery is product target-species moles divided by feed target-species moles; it is not energy efficiency or product purity.","Upstream chain is composed only when run_upstream_validation=true and the complete upstream input contract is provided.","PASS means configured offline data QC only; it is not gas certification, process safety approval, isotope-source proof or geological age determination."]}
+ return {"engine":"N001_NOBLE_GAS_UNIFIED_ENGINE","status":"HOLD" if high else ("PASS_WITH_WARNINGS" if medium else "PASS"),"mode":"OFFLINE_RESEARCH_DATA_QC","gas_order":list(GASES),"layers":{"bulk_gas":{"records":len(n.get("bulk_composition",[]))},"isotope_signature":{"records":len(n.get("isotope_signature",[]))},"inventory":{"records":len(n.get("inventory_timeseries",[])),"derived_net_inventory_intervals":len(inventory)},"recovery_efficiency":{"records":len(n.get("recovery_performance",[])),"derived_recovery_results":len(recovery)}},"derived_net_inventory_change":inventory,"derived_recovery_efficiency":recovery,"upstream_chain":upstream_result,"anomaly_suite":anomaly_result,"issues":issues,"summary":{"issue_count":len(issues),"high":sum(x["severity"] in ("HIGH","CRITICAL") for x in issues),"medium":sum(x["severity"]=="MEDIUM" for x in issues)},"limitations":["He, Ne and Ar are distinct species with separate isotope systems and reference materials.","Reference isotope ratios are context-specific; natural, geological, cosmogenic, nucleogenic and processed samples may differ.","Bulk mole fraction, isotope signature, PVT inventory, molar recovery, product purity and energy intensity are distinct metrics.","PVT inventory uses n_i=y_i P V/(Z R T); Z must be supplied, and dissolved amounts are included only when measured.","Net inventory change is not gross source or sink flux.","Molar recovery is product target-species moles divided by feed target-species moles; it is not energy efficiency or product purity.","Upstream chain is composed only when run_upstream_validation=true and the complete upstream input contract is provided.","PASS means configured offline data QC only; it is not gas certification, process safety approval, isotope-source proof or geological age determination."]}
 def main():
  p=argparse.ArgumentParser(); p.add_argument("input",type=Path); p.add_argument("--output",type=Path); a=p.parse_args()
  result=validate(json.loads(a.input.read_text(encoding="utf-8"))); rendered=json.dumps(result,indent=2,ensure_ascii=False)
