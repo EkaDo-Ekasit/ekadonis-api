@@ -159,3 +159,11 @@ See the governance charter for the complete action matrix and current observed s
 - [Empty asset register](research/automatic-door/N001_AUTO_DOOR_ASSET_REGISTER.json)
 
 Documentation and record validation only. No motor, relay, PLC, live sensor or remote door actuation.
+
+
+## N001 Dental Care System
+- [Dental care safety and quality architecture](research/dental-care/N001_DENTAL_CARE_SYSTEM.md)
+- [Machine-readable specification](research/dental-care/N001_DENTAL_CARE_SYSTEM.json)
+- [Empty synthetic-only register](research/dental-care/N001_DENTAL_SYNTHETIC_REGISTER.json)
+
+Research reference: Bangkok Hospital Dental Center, Soi Soonvijai. Generic simulation-only architecture; no BDMS authorization, EMR integration, patient data or clinical decision capability.

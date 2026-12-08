@@ -121,3 +121,10 @@ All six rooms share a pointer to the Nonthaburi/Bangkok/Nakhon Pathom door-test 
 - [Machine-readable specification](../../../research/automatic-door/N001_FORCE_AUTO_DOOR_SYSTEM.json)
 
 Documentation-only pointer. This is a powered pedestrian door safety record system, not a biological subsystem or actuator integration.
+
+
+## N001 Dental Care — six-room architecture reference
+- [Dental care safety and quality architecture](../../../research/dental-care/N001_DENTAL_CARE_SYSTEM.md)
+- [Machine-readable specification](../../../research/dental-care/N001_DENTAL_CARE_SYSTEM.json)
+
+External healthcare workflow reference only; no biological data mutation or clinical integration.

@@ -93,3 +93,10 @@ Documentation pointer only. This register does not alter energy, redox, ion or a
 - [Machine-readable specification](../../../../research/automatic-door/N001_FORCE_AUTO_DOOR_SYSTEM.json)
 
 Documentation pointer only. This room receives no door-control capability, no biological evidence and no biological data changes. Hardware actuation is explicitly disabled.
+
+
+## N001 Dental Care — external cross-domain reference
+- [Dental care safety and quality architecture](../../../../research/dental-care/N001_DENTAL_CARE_SYSTEM.md)
+- [Machine-readable specification](../../../../research/dental-care/N001_DENTAL_CARE_SYSTEM.json)
+
+Documentation pointer only. No dental patient data or clinical claims are imported into this biological atlas room; no cross-domain clinical inference is authorized.
