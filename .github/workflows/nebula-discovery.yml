@@ -1,0 +1,52 @@
+name: NEBULA Discovery (read-only)
+
+on:
+  workflow_dispatch:
+  pull_request:
+    branches: [n001-bridge-live]
+    paths:
+      - "tools/nebula_discovery.py"
+      - "tests/test_nebula_discovery.py"
+      - "schemas/nebula-source-register.schema.json"
+      - ".github/workflows/nebula-discovery.yml"
+      - "docs/NEBULA_DISCOVERY_SYNTHESIS_V1.md"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: nebula-discovery-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  discovery:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run discovery unit tests
+        run: python -m unittest tests.test_nebula_discovery -v
+
+      - name: Build repository room inventory
+        run: |
+          mkdir -p reports/nebula
+          python tools/nebula_discovery.py \
+            --root . \
+            --output reports/nebula/room-inventory.json
+
+      - name: Upload read-only discovery report
+        uses: actions/upload-artifact@v4
+        with:
+          name: nebula-discovery-report
+          path: reports/nebula/room-inventory.json
+          if-no-files-found: error
+          retention-days: 14
