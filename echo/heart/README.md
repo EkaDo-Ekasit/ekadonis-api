@@ -74,3 +74,8 @@ The heartbeat has `execution_authorized: false` and cannot authorize device acti
 ## NEBULA N-001 Board Update — 2026-12-08
 
 - [NEBULA N-001 Board Update — Cardiac Biology & Architecture (2026-12-08)](echo/heart/NEBULA_N001_BOARD_UPDATE_2026-12-08.md) — owner-submitted snapshot; 36-source list and gate claims remain pending independent audit.
+
+
+## Echo Symphony research append — 2026-12-08
+
+- [G01 Echo Symphony Research Addendum](G01_ECHO_SYMPHONY_RESEARCH_ADDENDUM_2026-12-08.md) — external published literature, GEO/public datasets, heart-field/JCF and GATA6 findings; explicit HESTA/MELA and raw-data verification boundaries.
