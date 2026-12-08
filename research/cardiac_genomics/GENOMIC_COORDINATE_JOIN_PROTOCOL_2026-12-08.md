@@ -70,3 +70,22 @@ BED convention is generally 0-based, half-open, but this project must confirm th
 - Day-7 EB ChIP-to-Cuffdiff gene join: 3,321 matched genes; condition-level values for control and shIsl1, not per-replicate expression.
 - MACS XLS peak row counts: ISL1 2,499; JMJD3 13,139. The PeakAnalyzer BED for JMJD3 has 12,135 intervals; preserve both source representations and do not treat them as interchangeable.
 - Genome build is mm9 in the relevant GEO sample metadata. Coordinates remain raw as supplied; coordinate origin/interval convention is not independently certified. No liftover.
+
+
+## Observed MACS XLS to PeakAnalyzer BED coordinate conversion
+
+Per-peak exact comparison found that the BED intervals correspond to MACS XLS intervals under:
+- BED_start = MACS_start - 1
+- BED_end = MACS_end
+
+Results:
+- ISL1 Day-7 EB: 2,499/2,499 exact matches after this conversion.
+- JMJD3 Day-7 EB: 12,135/13,139 exact matches after conversion; 1,004 MACS XLS intervals are unmatched in the PeakAnalyzer BED; no BED-only intervals.
+
+This is consistent with 1-based closed MACS output converted to 0-based half-open BED output. The pipeline retains the original values and writes a per-peak reconciliation table. The 1,004 unmatched JMJD3 rows remain in the source-derived MACS export; no row is silently dropped.
+
+Generated outputs:
+- reports/cardiac_genomics/macs_peak_coordinates.tsv
+- reports/cardiac_genomics/macs_bed_reconciliation.tsv
+
+Day-5 CPC ATAC supplied file is control ATAC. The RNA table contains control and Isl1-KO replicate expression columns, so current links associate control ATAC peak-annotated genes with both RNA conditions; they do not represent a paired differential ATAC contrast.
