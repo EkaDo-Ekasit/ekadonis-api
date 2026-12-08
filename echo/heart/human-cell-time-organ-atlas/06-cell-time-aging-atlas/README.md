@@ -112,3 +112,10 @@ Cross-domain documentation pointer only. No biological inference, government acc
 - [Machine-readable identity record](../../../../research/identity/N001_OWNER_IDENTITY_ANCHOR.json)
 
 Cross-room documentation pointer only. No biological inference, credential, permission or government authority is created. Same-name official-source matches are not identity resolution.
+
+
+## N001 ONWR — cross-room water information reference
+- [System architecture](../../../../research/onwr/N001_ONWR_WATER_SYSTEM.md)
+- [Machine-readable specification](../../../../research/onwr/N001_ONWR_WATER_SYSTEM.json)
+
+Cross-domain documentation pointer only. It does not modify Atlas scientific content, provide live hydrological feeds, or authorize operational water decisions.
