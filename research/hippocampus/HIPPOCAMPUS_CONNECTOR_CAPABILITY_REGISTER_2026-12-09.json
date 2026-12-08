@@ -1,0 +1,134 @@
+{
+  "schema": "nebula-hippocampus-connector-capabilities/1",
+  "observed_at": "2026-12-09",
+  "scope": "Interactive connector capability snapshot in this ChatGPT session; not account-wide inventory",
+  "default_mode": "DISCOVERY_ONLY",
+  "providers": [
+    {
+      "provider": "GitHub",
+      "capability": "repo_search_read_and_scoped_repo_writes",
+      "observed": "PRs #83-#85 inspected; repo-scoped issue search returned related records; PR/branch/file tools exposed",
+      "limitations": [
+        "Only EkaDo-Ekasit/ekadonis-api was inspected in this task",
+        "GitHub Discussions enumeration not exposed in the available tools",
+        "No account-wide repository content scan",
+        "No merge to main; draft PRs remain unmerged"
+      ],
+      "mode": "DISCOVERY_ONLY"
+    },
+    {
+      "provider": "Gmail",
+      "capability": "thread_search_and_message_read",
+      "observed": "Hippocampus/NEBULA query returned four threads; returned subjects were automated task updates and two unrelated-looking personal project emails; no content imported",
+      "limitations": [
+        "No private email payload copied into GitHub",
+        "Search result is not evidence of project content"
+      ],
+      "mode": "DISCOVERY_ONLY"
+    },
+    {
+      "provider": "Microsoft Outlook",
+      "capability": "mailbox_search",
+      "observed": "Hippocampus/NEBULA/memory architecture query returned zero messages",
+      "limitations": [
+        "No mailbox content imported"
+      ],
+      "mode": "DISCOVERY_ONLY"
+    },
+    {
+      "provider": "Slack",
+      "capability": "public_and_private_message_search_tool_exposed",
+      "observed": "Hippocampus search returned no results",
+      "limitations": [
+        "No messages exported or posted",
+        "Search scope is limited to accessible workspace content"
+      ],
+      "mode": "DISCOVERY_ONLY"
+    },
+    {
+      "provider": "Vercel Board",
+      "capability": "board_tools_exposed_but_access_denied",
+      "observed": "Board channel listing returned HTTP 403 forbidden for known team ID",
+      "limitations": [
+        "No board identity/channel/thread read completed",
+        "No board post or edit performed"
+      ],
+      "mode": "HOLD"
+    },
+    {
+      "provider": "Supabase",
+      "capability": "project_inventory_read",
+      "observed": "Project list returned empty array",
+      "limitations": [
+        "No project/schema/database write performed",
+        "No durable memory store currently identified"
+      ],
+      "mode": "HOLD"
+    },
+    {
+      "provider": "Google Calendar",
+      "capability": "event_search",
+      "observed": "Hippocampus/NEBULA/memory query returned no matching events",
+      "limitations": [
+        "No event created or changed",
+        "Calendar contents not copied"
+      ],
+      "mode": "DISCOVERY_ONLY"
+    },
+    {
+      "provider": "Spotify",
+      "capability": "not_exposed_in_current_tool_session",
+      "observed": "No Spotify connector actions available",
+      "limitations": [
+        "Not a memory store; no access or sync claimed"
+      ],
+      "mode": "DISABLED"
+    },
+    {
+      "provider": "Data",
+      "capability": "analytics_plugin_settings_and_form_tools_only",
+      "observed": "No general-purpose persistent memory ingestion/storage action identified",
+      "limitations": [
+        "Do not treat analytics tools as a memory database"
+      ],
+      "mode": "DISABLED"
+    },
+    {
+      "provider": "Binance",
+      "capability": "public_read_only_market_data",
+      "observed": "Market-data tools are available in the session",
+      "limitations": [
+        "Not a personal account memory source or general document store",
+        "Financial data excluded from generic memory ingestion"
+      ],
+      "mode": "DISCOVERY_ONLY"
+    },
+    {
+      "provider": "Skyscanner",
+      "capability": "flight_search",
+      "observed": "Flight search tools exposed",
+      "limitations": [
+        "No booking-history ingestion or persistent memory store established",
+        "Travel records require explicit private scope"
+      ],
+      "mode": "DISCOVERY_ONLY"
+    },
+    {
+      "provider": "Flight Network",
+      "capability": "flight_search",
+      "observed": "Flight search tool exposed",
+      "limitations": [
+        "No booking-history ingestion or persistent memory store established",
+        "Travel records require explicit private scope"
+      ],
+      "mode": "DISCOVERY_ONLY"
+    }
+  ],
+  "explicit_non_claims": [
+    "No persistent cross-provider sync",
+    "No scheduled/background ingestion",
+    "No GitHub Actions access to ChatGPT connector credentials",
+    "No account-wide repository or discussion scan",
+    "No private email, calendar, financial, travel, or chat payloads copied into public GitHub"
+  ]
+}
