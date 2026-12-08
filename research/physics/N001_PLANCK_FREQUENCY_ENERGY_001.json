@@ -51,7 +51,8 @@
     "measured_data": false,
     "biological_or_clinical_claim": false,
     "period_is_reciprocal_frequency": true,
-    "period_is_separate_from_photon_energy": true
+    "period_is_separate_from_photon_energy": true,
+    "time_parameter_requires_unit_and_semantic_definition": true
   },
   "sources": [
     {
@@ -168,5 +169,27 @@
     "For 787 THz, first convert to 787000000000000 Hz; the period is approximately 1.270648 fs.",
     "Period is not a variable in E = h*f; this is a separate reciprocal-frequency calculation.",
     "If the supplied f denotes angular frequency in rad/s, use T = 2*pi/omega rather than 1/omega."
-  ]
+  ],
+  "time_parameter": {
+    "record_id": "N001-PLANCK-FREQUENCY-ENERGY-TIME-PARAMETER-001",
+    "symbol": "t",
+    "raw_value": "11.67",
+    "unit": null,
+    "semantic_role": "UNCONFIRMED_TIME_PARAMETER",
+    "source": "USER_SUPPLIED_IN_CURRENT_REQUEST",
+    "timestamp": null,
+    "status": "UNKNOWN_SOURCE_HOLD",
+    "processing": "PRESERVE_ONLY_NO_DERIVED_CALCULATION",
+    "allowed_operations": [
+      "preserve raw value",
+      "request unit and definition"
+    ],
+    "blocked_operations": [
+      "convert to seconds without unit",
+      "derive phase without time unit and physical model",
+      "derive energy from t alone",
+      "treat as measured period"
+    ],
+    "note": "The user explicitly supplied t=11.67. No unit or physical interpretation was specified. Keep this distinct from the earlier unclassified numeric series and from reciprocal period T=1/f."
+  }
 }
