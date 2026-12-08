@@ -142,3 +142,14 @@ See the governance charter for the complete action matrix and current observed s
 - [Assembly record](echo/heart/assembly/NEBULA_HEART_TIME_SYMPHONY_ASSEMBLED_2026-12-08.md) — six-layer research architecture and connector permission boundaries.
 - [Machine-readable system manifest](echo/heart/assembly/NEBULA_HEART_TIME_SYMPHONY_SYSTEM_MANIFEST_2026-12-08.json) — rooms, species firewall, temporal order, evidence classes and capability snapshot.
 - [Proposed species-firewall SQL addendum](supabase/schema/nebula_heart_echo_firewall_addendum_proposed.sql) — design only; not applied to Supabase.
+
+
+## NEBULA Discovery & Synthesis — read-only first pass
+
+- [Architecture, scope and connector matrix](docs/NEBULA_DISCOVERY_SYNTHESIS_V1.md)
+- [Room inventory tool](tools/nebula_discovery.py) — inventories paths and file counts in the current checkout only.
+- [Source register schema](schemas/nebula-source-register.schema.json) — provenance and evidence-state fields.
+- [Discovery tests](tests/test_nebula_discovery.py)
+- [GitHub Actions workflow](.github/workflows/nebula-discovery.yml) — manual / pull-request run; uploads a read-only room inventory report.
+
+Account-wide repository scanning and external-provider synchronization are NOT_CONNECTED until separately scoped read-only credentials and provider adapters are approved. No secrets, private message contents, personal records, or external writes are part of this workflow.
