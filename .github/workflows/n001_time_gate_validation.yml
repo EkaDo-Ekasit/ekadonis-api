@@ -6,6 +6,7 @@ on:
       - "research/time/**"
       - "scripts/time_gate.py"
       - "tests/test_time_gate.py"
+      - "research/time/N001_TIME_GATE_TEST_MATRIX.json"
       - ".github/workflows/n001_time_gate_validation.yml"
   push:
     branches:
