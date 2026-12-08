@@ -9,6 +9,8 @@ class TransportSystemTests(unittest.TestCase):
             "assets": [
                 {"asset_id": "TRUCK-SYN-01", "asset_type": "ROAD_VEHICLE",
                  "state": "HOLD_MISSING_DATA"},
+                {"asset_id": "CAR-SYN-01", "asset_type": "VEHICLE_CARGO",
+                 "state": "HOLD_MISSING_DATA"},
                 {"asset_id": "BOX-SYN-01", "asset_type": "FREIGHT_CONTAINER",
                  "state": "HOLD_MISSING_DATA"},
                 {"asset_id": "HOUSE-SYN-01", "asset_type": "HOUSE_MODULE",
@@ -20,7 +22,7 @@ class TransportSystemTests(unittest.TestCase):
     def test_three_asset_classes_validate_as_hold_only(self):
         result = validate_transport_manifest(self.manifest)
         self.assertEqual(result["state"], "MANIFEST_VALIDATION_ONLY")
-        self.assertEqual(result["asset_count"], 3)
+        self.assertEqual(result["asset_count"], 4)
         self.assertFalse(result["dispatch_authorized"])
         self.assertFalse(result["engineering_approval"])
 
