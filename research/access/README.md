@@ -122,3 +122,10 @@ Generic dental workflow reference only. Actual patient records remain in provide
 - [Official public source register](../cabinet-secretariat/N001_CABINET_SECRETARIAT_SOURCE_REGISTER.json)
 
 Documentation only; no government system access or authority is created. Person-name reference Siri Wannari remains UNKNOWN_SOURCE/HOLD.
+
+
+## N001 Owner Identity Anchor — project provenance
+- [Identity and provenance record](../identity/N001_OWNER_IDENTITY_ANCHOR.md)
+- [Machine-readable identity record](../identity/N001_OWNER_IDENTITY_ANCHOR.json)
+
+Documentation pointer only. It does not grant permissions or prove legal identity or government employment.
