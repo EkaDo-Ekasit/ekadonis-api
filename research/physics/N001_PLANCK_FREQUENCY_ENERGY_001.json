@@ -49,7 +49,9 @@
     "ratio_energy_F2_to_F1": "1e12",
     "synthetic_fixture": true,
     "measured_data": false,
-    "biological_or_clinical_claim": false
+    "biological_or_clinical_claim": false,
+    "period_is_reciprocal_frequency": true,
+    "period_is_separate_from_photon_energy": true
   },
   "sources": [
     {
@@ -146,5 +148,25 @@
     "processing": "PRESERVE_ONLY_NO_PHYSICAL_INTERPRETATION",
     "energy_calculation_permitted": false,
     "note": "Values supplied adjacent to the Planck-frequency-energy request. No unit or semantic role was specified; do not treat as Hz, THz, eV, wavelengths, measured observations, or calculated outputs until clarified."
-  }
+  },
+  "period_results": [
+    {
+      "id": "F1",
+      "frequency_Hz": "787",
+      "period_s": "0.0012706480304955527318932655654383735705209656925032",
+      "period_ms": "1.2706480304955527318932655654383735705209656925032"
+    },
+    {
+      "id": "F2",
+      "frequency_Hz": "787000000000000",
+      "period_s": "1.2706480304955527318932655654383735705209656925032e-15",
+      "period_fs": "1.2706480304955527318932655654383735705209656925032"
+    }
+  ],
+  "time_rules": [
+    "For a periodic signal, period T = 1/f when f is ordinary frequency in cycles per second (Hz).",
+    "For 787 THz, first convert to 787000000000000 Hz; the period is approximately 1.270648 fs.",
+    "Period is not a variable in E = h*f; this is a separate reciprocal-frequency calculation.",
+    "If the supplied f denotes angular frequency in rad/s, use T = 2*pi/omega rather than 1/omega."
+  ]
 }
