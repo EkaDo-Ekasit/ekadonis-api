@@ -1046,6 +1046,86 @@
       "source_type": "metrology_reference",
       "url": "https://www.nist.gov/programs-projects/traceable-calibration-gases-srms-ntrms-and-protocol-gases",
       "scope": "Traceability chain for gas calibration standards"
+    },
+    {
+      "source_id": "SRC_USGS_NOBLE_ISOTOPE_ABUNDANCE",
+      "title": "USGS Stable Isotope Abundances of Noble Gases",
+      "year": null,
+      "source_type": "government_reference",
+      "url": "https://pubs.usgs.gov/ds/2006/202/htdocs/Noble%20Isotope%20abundance.htm",
+      "scope": "He, Ne and Ar stable isotope abundance reference table"
+    },
+    {
+      "source_id": "SRC_USGS_HELIUM_RARE_GASES",
+      "title": "USGS Helium and Rare Gases Statistics and Information",
+      "year": 2026,
+      "source_type": "government_resource",
+      "url": "https://www.usgs.gov/centers/national-minerals-information-center/helium-and-rare-gases-statistics-and-information",
+      "scope": "Helium sources, supply and naturally occurring 3He and 4He"
+    },
+    {
+      "source_id": "SRC_CIAAW_ARGON_ISOTOPES",
+      "title": "CIAAW Argon Isotopic Composition",
+      "year": 2017,
+      "source_type": "metrology_isotope_reference",
+      "url": "https://www.ciaaw.org/argon.htm",
+      "scope": "Argon isotope abundance variability and atmospheric 40Ar/36Ar ratio"
+    },
+    {
+      "source_id": "SRC_USGS_GROUNDWATER_NOBLE_GAS_METHODS",
+      "title": "USGS Scientific Investigations Report 2010-5030",
+      "year": 2010,
+      "source_type": "government_method_reference",
+      "url": "https://pubs.usgs.gov/sir/2010/5030/pdf/sir2010-5030.pdf",
+      "scope": "Noble gas concentration and isotope measurement in groundwater"
+    },
+    {
+      "source_id": "SRC_STANLEY_2009_NOBLE_GAS_METHOD",
+      "title": "Stanley et al. Automated noble-gas and isotope measurement in water",
+      "year": 2009,
+      "source_type": "peer_reviewed_method",
+      "url": "https://doi.org/10.1029/2009GC002429",
+      "scope": "Cryogenic separation and quadrupole/magnetic-sector mass spectrometry"
+    },
+    {
+      "source_id": "SRC_RITTER_2021_COSMOGENIC_NE",
+      "title": "Ritter et al. Cosmogenic neon extraction and mass spectrometry",
+      "year": 2021,
+      "source_type": "peer_reviewed_method",
+      "url": "https://doi.org/10.5194/gchron-3-421-2021",
+      "scope": "Ne isotope standards, extraction, purification and interference correction"
+    },
+    {
+      "source_id": "SRC_GAO_2025_HELIUM_RECOVERY",
+      "title": "Gao et al. Cryogenic helium recovery integration",
+      "year": 2025,
+      "source_type": "peer_reviewed_process_study",
+      "url": "https://doi.org/10.1016/j.seppur.2025.131547",
+      "scope": "Helium recovery from natural gas and process optimization"
+    },
+    {
+      "source_id": "SRC_WU_2024_HELIUM_PURIFICATION",
+      "title": "Wu et al. Crude helium extraction and purification",
+      "year": 2024,
+      "source_type": "peer_reviewed_process_study",
+      "url": "https://doi.org/10.1016/j.jgsce.2024.205278",
+      "scope": "Cryogenic extraction and PSA purification; reported product purity and energy comparison"
+    },
+    {
+      "source_id": "SRC_ARGON_ASU_PROCESS_REVIEW",
+      "title": "Modeling and optimization of argon separation processes",
+      "year": 2022,
+      "source_type": "peer_reviewed_process_review",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0263876222002842",
+      "scope": "Argon recovery by cryogenic air separation and side-column separation"
+    },
+    {
+      "source_id": "SRC_CRYOGENIC_ASU_RARE_GAS_COPRODUCTS",
+      "title": "Michell Cryogenic Air Separation Application Note",
+      "year": 2015,
+      "source_type": "industrial_process_note",
+      "url": "https://www.michell.com/downloads/appnotes/Oxygen_measurements_in_air_separation_plants.pdf",
+      "scope": "Air separation co-production of argon, neon and helium"
     }
   ],
   "nodes": [
@@ -9096,6 +9176,263 @@
       },
       "metadata_completeness": "PARTIAL_BY_DESIGN; NO_LOCAL_SAMPLE",
       "description": "Trace impurity analysis, calibration provenance and correction records support gas-quality QC."
+    },
+    {
+      "node_id": "N001:NODE:NOBLE_GAS_HELIUM",
+      "canonical_label": "NOBLE_GAS_HELIUM",
+      "legacy_local_id": "NOBLE_GAS_HELIUM",
+      "room_codes": [
+        "01",
+        "03"
+      ],
+      "source_id": [
+        "SRC_USGS_NOBLE_ISOTOPE_ABUNDANCE",
+        "SRC_USGS_HELIUM_RARE_GASES",
+        "SRC_CIAAW_ARGON_ISOTOPES",
+        "SRC_USGS_GROUNDWATER_NOBLE_GAS_METHODS",
+        "SRC_STANLEY_2009_NOBLE_GAS_METHOD",
+        "SRC_RITTER_2021_COSMOGENIC_NE",
+        "SRC_GAO_2025_HELIUM_RECOVERY",
+        "SRC_WU_2024_HELIUM_PURIFICATION",
+        "SRC_ARGON_ASU_PROCESS_REVIEW",
+        "SRC_CRYOGENIC_ASU_RARE_GAS_COPRODUCTS"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_CONCEPTUAL_ARCHITECTURE; NO_LOCAL_SAMPLE_OR_PLANT_DATA",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_LOCAL_NOBLE_GAS_DATA",
+      "description": "Helium (He), atomic number 2; stable isotopes 3He and 4He; 3He/4He is used in source tracing."
+    },
+    {
+      "node_id": "N001:NODE:NOBLE_GAS_NEON",
+      "canonical_label": "NOBLE_GAS_NEON",
+      "legacy_local_id": "NOBLE_GAS_NEON",
+      "room_codes": [
+        "01",
+        "03"
+      ],
+      "source_id": [
+        "SRC_USGS_NOBLE_ISOTOPE_ABUNDANCE",
+        "SRC_USGS_HELIUM_RARE_GASES",
+        "SRC_CIAAW_ARGON_ISOTOPES",
+        "SRC_USGS_GROUNDWATER_NOBLE_GAS_METHODS",
+        "SRC_STANLEY_2009_NOBLE_GAS_METHOD",
+        "SRC_RITTER_2021_COSMOGENIC_NE",
+        "SRC_GAO_2025_HELIUM_RECOVERY",
+        "SRC_WU_2024_HELIUM_PURIFICATION",
+        "SRC_ARGON_ASU_PROCESS_REVIEW",
+        "SRC_CRYOGENIC_ASU_RARE_GAS_COPRODUCTS"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_CONCEPTUAL_ARCHITECTURE; NO_LOCAL_SAMPLE_OR_PLANT_DATA",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_LOCAL_NOBLE_GAS_DATA",
+      "description": "Neon (Ne), atomic number 10; stable isotopes 20Ne, 21Ne and 22Ne."
+    },
+    {
+      "node_id": "N001:NODE:NOBLE_GAS_ARGON",
+      "canonical_label": "NOBLE_GAS_ARGON",
+      "legacy_local_id": "NOBLE_GAS_ARGON",
+      "room_codes": [
+        "01",
+        "03"
+      ],
+      "source_id": [
+        "SRC_USGS_NOBLE_ISOTOPE_ABUNDANCE",
+        "SRC_USGS_HELIUM_RARE_GASES",
+        "SRC_CIAAW_ARGON_ISOTOPES",
+        "SRC_USGS_GROUNDWATER_NOBLE_GAS_METHODS",
+        "SRC_STANLEY_2009_NOBLE_GAS_METHOD",
+        "SRC_RITTER_2021_COSMOGENIC_NE",
+        "SRC_GAO_2025_HELIUM_RECOVERY",
+        "SRC_WU_2024_HELIUM_PURIFICATION",
+        "SRC_ARGON_ASU_PROCESS_REVIEW",
+        "SRC_CRYOGENIC_ASU_RARE_GAS_COPRODUCTS"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_CONCEPTUAL_ARCHITECTURE; NO_LOCAL_SAMPLE_OR_PLANT_DATA",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_LOCAL_NOBLE_GAS_DATA",
+      "description": "Argon (Ar), atomic number 18; stable isotopes 36Ar, 38Ar and 40Ar; 40Ar includes radiogenic contributions."
+    },
+    {
+      "node_id": "N001:NODE:NOBLE_GAS_BULK_LAYER",
+      "canonical_label": "NOBLE_GAS_BULK_LAYER",
+      "legacy_local_id": "NOBLE_GAS_BULK_LAYER",
+      "room_codes": [
+        "03"
+      ],
+      "source_id": [
+        "SRC_USGS_NOBLE_ISOTOPE_ABUNDANCE",
+        "SRC_USGS_HELIUM_RARE_GASES",
+        "SRC_CIAAW_ARGON_ISOTOPES",
+        "SRC_USGS_GROUNDWATER_NOBLE_GAS_METHODS",
+        "SRC_STANLEY_2009_NOBLE_GAS_METHOD",
+        "SRC_RITTER_2021_COSMOGENIC_NE",
+        "SRC_GAO_2025_HELIUM_RECOVERY",
+        "SRC_WU_2024_HELIUM_PURIFICATION",
+        "SRC_ARGON_ASU_PROCESS_REVIEW",
+        "SRC_CRYOGENIC_ASU_RARE_GAS_COPRODUCTS"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_CONCEPTUAL_ARCHITECTURE; NO_LOCAL_SAMPLE_OR_PLANT_DATA",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_LOCAL_NOBLE_GAS_DATA",
+      "description": "Bulk gas layer: species mole fractions, wet/dry basis, calibration and composition closure."
+    },
+    {
+      "node_id": "N001:NODE:NOBLE_GAS_ISOTOPE_LAYER",
+      "canonical_label": "NOBLE_GAS_ISOTOPE_LAYER",
+      "legacy_local_id": "NOBLE_GAS_ISOTOPE_LAYER",
+      "room_codes": [
+        "01",
+        "03"
+      ],
+      "source_id": [
+        "SRC_USGS_NOBLE_ISOTOPE_ABUNDANCE",
+        "SRC_USGS_HELIUM_RARE_GASES",
+        "SRC_CIAAW_ARGON_ISOTOPES",
+        "SRC_USGS_GROUNDWATER_NOBLE_GAS_METHODS",
+        "SRC_STANLEY_2009_NOBLE_GAS_METHOD",
+        "SRC_RITTER_2021_COSMOGENIC_NE",
+        "SRC_GAO_2025_HELIUM_RECOVERY",
+        "SRC_WU_2024_HELIUM_PURIFICATION",
+        "SRC_ARGON_ASU_PROCESS_REVIEW",
+        "SRC_CRYOGENIC_ASU_RARE_GAS_COPRODUCTS"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_CONCEPTUAL_ARCHITECTURE; NO_LOCAL_SAMPLE_OR_PLANT_DATA",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_LOCAL_NOBLE_GAS_DATA",
+      "description": "Isotope signature layer: gas-specific ratios, standards, mass-bias, blank and interference correction provenance."
+    },
+    {
+      "node_id": "N001:NODE:NOBLE_GAS_INVENTORY_LAYER",
+      "canonical_label": "NOBLE_GAS_INVENTORY_LAYER",
+      "legacy_local_id": "NOBLE_GAS_INVENTORY_LAYER",
+      "room_codes": [
+        "04",
+        "06"
+      ],
+      "source_id": [
+        "SRC_USGS_NOBLE_ISOTOPE_ABUNDANCE",
+        "SRC_USGS_HELIUM_RARE_GASES",
+        "SRC_CIAAW_ARGON_ISOTOPES",
+        "SRC_USGS_GROUNDWATER_NOBLE_GAS_METHODS",
+        "SRC_STANLEY_2009_NOBLE_GAS_METHOD",
+        "SRC_RITTER_2021_COSMOGENIC_NE",
+        "SRC_GAO_2025_HELIUM_RECOVERY",
+        "SRC_WU_2024_HELIUM_PURIFICATION",
+        "SRC_ARGON_ASU_PROCESS_REVIEW",
+        "SRC_CRYOGENIC_ASU_RARE_GAS_COPRODUCTS"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_CONCEPTUAL_ARCHITECTURE; NO_LOCAL_SAMPLE_OR_PLANT_DATA",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_LOCAL_NOBLE_GAS_DATA",
+      "description": "Inventory layer: PVTZ-derived species inventory and measured dissolved amount; net pool change is not gross flux."
+    },
+    {
+      "node_id": "N001:NODE:NOBLE_GAS_RECOVERY_LAYER",
+      "canonical_label": "NOBLE_GAS_RECOVERY_LAYER",
+      "legacy_local_id": "NOBLE_GAS_RECOVERY_LAYER",
+      "room_codes": [
+        "04"
+      ],
+      "source_id": [
+        "SRC_USGS_NOBLE_ISOTOPE_ABUNDANCE",
+        "SRC_USGS_HELIUM_RARE_GASES",
+        "SRC_CIAAW_ARGON_ISOTOPES",
+        "SRC_USGS_GROUNDWATER_NOBLE_GAS_METHODS",
+        "SRC_STANLEY_2009_NOBLE_GAS_METHOD",
+        "SRC_RITTER_2021_COSMOGENIC_NE",
+        "SRC_GAO_2025_HELIUM_RECOVERY",
+        "SRC_WU_2024_HELIUM_PURIFICATION",
+        "SRC_ARGON_ASU_PROCESS_REVIEW",
+        "SRC_CRYOGENIC_ASU_RARE_GAS_COPRODUCTS"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_CONCEPTUAL_ARCHITECTURE; NO_LOCAL_SAMPLE_OR_PLANT_DATA",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_LOCAL_NOBLE_GAS_DATA",
+      "description": "Recovery layer: product target-species moles divided by feed target-species moles; purity and energy intensity are separate."
     }
   ],
   "relationships": [
@@ -13035,6 +13372,270 @@
         "No local sample, calibration or isotope analysis supplied."
       ],
       "validation_status": "STRUCTURAL_LINK_ONLY"
+    },
+    {
+      "relationship_id": "N001:REL:NOBLE_GAS:01",
+      "source_room": "01",
+      "from": "NOBLE_GAS_HELIUM",
+      "to": "NOBLE_GAS_ISOTOPE_LAYER",
+      "from_node_id": "N001:NODE:NOBLE_GAS_HELIUM",
+      "to_node_ids": [
+        "N001:NODE:NOBLE_GAS_ISOTOPE_LAYER"
+      ],
+      "relation_type": "HELIUM_3HE_4HE_SOURCE_TRACING",
+      "normalized_relation_type": "HELIUM_3HE_4HE_SOURCE_TRACING",
+      "source_id": [
+        "SRC_USGS_NOBLE_ISOTOPE_ABUNDANCE",
+        "SRC_USGS_HELIUM_RARE_GASES",
+        "SRC_CIAAW_ARGON_ISOTOPES",
+        "SRC_USGS_GROUNDWATER_NOBLE_GAS_METHODS",
+        "SRC_STANLEY_2009_NOBLE_GAS_METHOD",
+        "SRC_RITTER_2021_COSMOGENIC_NE",
+        "SRC_GAO_2025_HELIUM_RECOVERY",
+        "SRC_WU_2024_HELIUM_PURIFICATION",
+        "SRC_ARGON_ASU_PROCESS_REVIEW",
+        "SRC_CRYOGENIC_ASU_RARE_GAS_COPRODUCTS"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_MEASUREMENT_ARCHITECTURE; NO_LOCAL_DATA",
+      "validation_notes": [
+        "Bulk gas, isotope signature, inventory, recovery efficiency, purity and energy intensity are distinct quantities.",
+        "Reference isotope ratios are contextual and not universal acceptance limits.",
+        "Net inventory change is not gross source or sink flux.",
+        "No local sample, calibration certificate or process stream data supplied."
+      ],
+      "validation_status": "STRUCTURAL_LINK_ONLY"
+    },
+    {
+      "relationship_id": "N001:REL:NOBLE_GAS:02",
+      "source_room": "01",
+      "from": "NOBLE_GAS_NEON",
+      "to": "NOBLE_GAS_ISOTOPE_LAYER",
+      "from_node_id": "N001:NODE:NOBLE_GAS_NEON",
+      "to_node_ids": [
+        "N001:NODE:NOBLE_GAS_ISOTOPE_LAYER"
+      ],
+      "relation_type": "NEON_20NE_21NE_22NE_ISOTOPE_SIGNATURE",
+      "normalized_relation_type": "NEON_20NE_21NE_22NE_ISOTOPE_SIGNATURE",
+      "source_id": [
+        "SRC_USGS_NOBLE_ISOTOPE_ABUNDANCE",
+        "SRC_USGS_HELIUM_RARE_GASES",
+        "SRC_CIAAW_ARGON_ISOTOPES",
+        "SRC_USGS_GROUNDWATER_NOBLE_GAS_METHODS",
+        "SRC_STANLEY_2009_NOBLE_GAS_METHOD",
+        "SRC_RITTER_2021_COSMOGENIC_NE",
+        "SRC_GAO_2025_HELIUM_RECOVERY",
+        "SRC_WU_2024_HELIUM_PURIFICATION",
+        "SRC_ARGON_ASU_PROCESS_REVIEW",
+        "SRC_CRYOGENIC_ASU_RARE_GAS_COPRODUCTS"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_MEASUREMENT_ARCHITECTURE; NO_LOCAL_DATA",
+      "validation_notes": [
+        "Bulk gas, isotope signature, inventory, recovery efficiency, purity and energy intensity are distinct quantities.",
+        "Reference isotope ratios are contextual and not universal acceptance limits.",
+        "Net inventory change is not gross source or sink flux.",
+        "No local sample, calibration certificate or process stream data supplied."
+      ],
+      "validation_status": "STRUCTURAL_LINK_ONLY"
+    },
+    {
+      "relationship_id": "N001:REL:NOBLE_GAS:03",
+      "source_room": "01",
+      "from": "NOBLE_GAS_ARGON",
+      "to": "NOBLE_GAS_ISOTOPE_LAYER",
+      "from_node_id": "N001:NODE:NOBLE_GAS_ARGON",
+      "to_node_ids": [
+        "N001:NODE:NOBLE_GAS_ISOTOPE_LAYER"
+      ],
+      "relation_type": "ARGON_40AR_36AR_AND_38AR_36AR_SIGNATURE",
+      "normalized_relation_type": "ARGON_40AR_36AR_AND_38AR_36AR_SIGNATURE",
+      "source_id": [
+        "SRC_USGS_NOBLE_ISOTOPE_ABUNDANCE",
+        "SRC_USGS_HELIUM_RARE_GASES",
+        "SRC_CIAAW_ARGON_ISOTOPES",
+        "SRC_USGS_GROUNDWATER_NOBLE_GAS_METHODS",
+        "SRC_STANLEY_2009_NOBLE_GAS_METHOD",
+        "SRC_RITTER_2021_COSMOGENIC_NE",
+        "SRC_GAO_2025_HELIUM_RECOVERY",
+        "SRC_WU_2024_HELIUM_PURIFICATION",
+        "SRC_ARGON_ASU_PROCESS_REVIEW",
+        "SRC_CRYOGENIC_ASU_RARE_GAS_COPRODUCTS"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_MEASUREMENT_ARCHITECTURE; NO_LOCAL_DATA",
+      "validation_notes": [
+        "Bulk gas, isotope signature, inventory, recovery efficiency, purity and energy intensity are distinct quantities.",
+        "Reference isotope ratios are contextual and not universal acceptance limits.",
+        "Net inventory change is not gross source or sink flux.",
+        "No local sample, calibration certificate or process stream data supplied."
+      ],
+      "validation_status": "STRUCTURAL_LINK_ONLY"
+    },
+    {
+      "relationship_id": "N001:REL:NOBLE_GAS:04",
+      "source_room": "03",
+      "from": "NOBLE_GAS_BULK_LAYER",
+      "to": "NOBLE_GAS_ISOTOPE_LAYER",
+      "from_node_id": "N001:NODE:NOBLE_GAS_BULK_LAYER",
+      "to_node_ids": [
+        "N001:NODE:NOBLE_GAS_ISOTOPE_LAYER"
+      ],
+      "relation_type": "BULK_COMPOSITION_DISTINCT_FROM_ISOTOPE_RATIO",
+      "normalized_relation_type": "BULK_COMPOSITION_DISTINCT_FROM_ISOTOPE_RATIO",
+      "source_id": [
+        "SRC_USGS_NOBLE_ISOTOPE_ABUNDANCE",
+        "SRC_USGS_HELIUM_RARE_GASES",
+        "SRC_CIAAW_ARGON_ISOTOPES",
+        "SRC_USGS_GROUNDWATER_NOBLE_GAS_METHODS",
+        "SRC_STANLEY_2009_NOBLE_GAS_METHOD",
+        "SRC_RITTER_2021_COSMOGENIC_NE",
+        "SRC_GAO_2025_HELIUM_RECOVERY",
+        "SRC_WU_2024_HELIUM_PURIFICATION",
+        "SRC_ARGON_ASU_PROCESS_REVIEW",
+        "SRC_CRYOGENIC_ASU_RARE_GAS_COPRODUCTS"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_MEASUREMENT_ARCHITECTURE; NO_LOCAL_DATA",
+      "validation_notes": [
+        "Bulk gas, isotope signature, inventory, recovery efficiency, purity and energy intensity are distinct quantities.",
+        "Reference isotope ratios are contextual and not universal acceptance limits.",
+        "Net inventory change is not gross source or sink flux.",
+        "No local sample, calibration certificate or process stream data supplied."
+      ],
+      "validation_status": "STRUCTURAL_LINK_ONLY"
+    },
+    {
+      "relationship_id": "N001:REL:NOBLE_GAS:05",
+      "source_room": "04",
+      "from": "NOBLE_GAS_BULK_LAYER",
+      "to": "NOBLE_GAS_INVENTORY_LAYER",
+      "from_node_id": "N001:NODE:NOBLE_GAS_BULK_LAYER",
+      "to_node_ids": [
+        "N001:NODE:NOBLE_GAS_INVENTORY_LAYER"
+      ],
+      "relation_type": "MEASURED_MOLE_FRACTION_INPUT_TO_PVT_INVENTORY",
+      "normalized_relation_type": "MEASURED_MOLE_FRACTION_INPUT_TO_PVT_INVENTORY",
+      "source_id": [
+        "SRC_USGS_NOBLE_ISOTOPE_ABUNDANCE",
+        "SRC_USGS_HELIUM_RARE_GASES",
+        "SRC_CIAAW_ARGON_ISOTOPES",
+        "SRC_USGS_GROUNDWATER_NOBLE_GAS_METHODS",
+        "SRC_STANLEY_2009_NOBLE_GAS_METHOD",
+        "SRC_RITTER_2021_COSMOGENIC_NE",
+        "SRC_GAO_2025_HELIUM_RECOVERY",
+        "SRC_WU_2024_HELIUM_PURIFICATION",
+        "SRC_ARGON_ASU_PROCESS_REVIEW",
+        "SRC_CRYOGENIC_ASU_RARE_GAS_COPRODUCTS"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_MEASUREMENT_ARCHITECTURE; NO_LOCAL_DATA",
+      "validation_notes": [
+        "Bulk gas, isotope signature, inventory, recovery efficiency, purity and energy intensity are distinct quantities.",
+        "Reference isotope ratios are contextual and not universal acceptance limits.",
+        "Net inventory change is not gross source or sink flux.",
+        "No local sample, calibration certificate or process stream data supplied."
+      ],
+      "validation_status": "STRUCTURAL_LINK_ONLY"
+    },
+    {
+      "relationship_id": "N001:REL:NOBLE_GAS:06",
+      "source_room": "04",
+      "from": "NOBLE_GAS_INVENTORY_LAYER",
+      "to": "NOBLE_GAS_RECOVERY_LAYER",
+      "from_node_id": "N001:NODE:NOBLE_GAS_INVENTORY_LAYER",
+      "to_node_ids": [
+        "N001:NODE:NOBLE_GAS_RECOVERY_LAYER"
+      ],
+      "relation_type": "INVENTORY_DISTINCT_FROM_PROCESS_RECOVERY",
+      "normalized_relation_type": "INVENTORY_DISTINCT_FROM_PROCESS_RECOVERY",
+      "source_id": [
+        "SRC_USGS_NOBLE_ISOTOPE_ABUNDANCE",
+        "SRC_USGS_HELIUM_RARE_GASES",
+        "SRC_CIAAW_ARGON_ISOTOPES",
+        "SRC_USGS_GROUNDWATER_NOBLE_GAS_METHODS",
+        "SRC_STANLEY_2009_NOBLE_GAS_METHOD",
+        "SRC_RITTER_2021_COSMOGENIC_NE",
+        "SRC_GAO_2025_HELIUM_RECOVERY",
+        "SRC_WU_2024_HELIUM_PURIFICATION",
+        "SRC_ARGON_ASU_PROCESS_REVIEW",
+        "SRC_CRYOGENIC_ASU_RARE_GAS_COPRODUCTS"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_MEASUREMENT_ARCHITECTURE; NO_LOCAL_DATA",
+      "validation_notes": [
+        "Bulk gas, isotope signature, inventory, recovery efficiency, purity and energy intensity are distinct quantities.",
+        "Reference isotope ratios are contextual and not universal acceptance limits.",
+        "Net inventory change is not gross source or sink flux.",
+        "No local sample, calibration certificate or process stream data supplied."
+      ],
+      "validation_status": "STRUCTURAL_LINK_ONLY"
+    },
+    {
+      "relationship_id": "N001:REL:NOBLE_GAS:07",
+      "source_room": "03",
+      "from": "NOBLE_GAS_RECOVERY_LAYER",
+      "to": "NOBLE_GAS_BULK_LAYER",
+      "from_node_id": "N001:NODE:NOBLE_GAS_RECOVERY_LAYER",
+      "to_node_ids": [
+        "N001:NODE:NOBLE_GAS_BULK_LAYER"
+      ],
+      "relation_type": "RECOVERY_RATIO_DISTINCT_FROM_PRODUCT_PURITY",
+      "normalized_relation_type": "RECOVERY_RATIO_DISTINCT_FROM_PRODUCT_PURITY",
+      "source_id": [
+        "SRC_USGS_NOBLE_ISOTOPE_ABUNDANCE",
+        "SRC_USGS_HELIUM_RARE_GASES",
+        "SRC_CIAAW_ARGON_ISOTOPES",
+        "SRC_USGS_GROUNDWATER_NOBLE_GAS_METHODS",
+        "SRC_STANLEY_2009_NOBLE_GAS_METHOD",
+        "SRC_RITTER_2021_COSMOGENIC_NE",
+        "SRC_GAO_2025_HELIUM_RECOVERY",
+        "SRC_WU_2024_HELIUM_PURIFICATION",
+        "SRC_ARGON_ASU_PROCESS_REVIEW",
+        "SRC_CRYOGENIC_ASU_RARE_GAS_COPRODUCTS"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_MEASUREMENT_ARCHITECTURE; NO_LOCAL_DATA",
+      "validation_notes": [
+        "Bulk gas, isotope signature, inventory, recovery efficiency, purity and energy intensity are distinct quantities.",
+        "Reference isotope ratios are contextual and not universal acceptance limits.",
+        "Net inventory change is not gross source or sink flux.",
+        "No local sample, calibration certificate or process stream data supplied."
+      ],
+      "validation_status": "STRUCTURAL_LINK_ONLY"
+    },
+    {
+      "relationship_id": "N001:REL:NOBLE_GAS:08",
+      "source_room": "03",
+      "from": "NOBLE_GAS_HELIUM",
+      "to": "NOBLE_GAS_BULK_LAYER",
+      "from_node_id": "N001:NODE:NOBLE_GAS_HELIUM",
+      "to_node_ids": [
+        "N001:NODE:NOBLE_GAS_BULK_LAYER"
+      ],
+      "relation_type": "SPECIES_IDENTITY_TO_BULK_MEASUREMENT",
+      "normalized_relation_type": "SPECIES_IDENTITY_TO_BULK_MEASUREMENT",
+      "source_id": [
+        "SRC_USGS_NOBLE_ISOTOPE_ABUNDANCE",
+        "SRC_USGS_HELIUM_RARE_GASES",
+        "SRC_CIAAW_ARGON_ISOTOPES",
+        "SRC_USGS_GROUNDWATER_NOBLE_GAS_METHODS",
+        "SRC_STANLEY_2009_NOBLE_GAS_METHOD",
+        "SRC_RITTER_2021_COSMOGENIC_NE",
+        "SRC_GAO_2025_HELIUM_RECOVERY",
+        "SRC_WU_2024_HELIUM_PURIFICATION",
+        "SRC_ARGON_ASU_PROCESS_REVIEW",
+        "SRC_CRYOGENIC_ASU_RARE_GAS_COPRODUCTS"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_MEASUREMENT_ARCHITECTURE; NO_LOCAL_DATA",
+      "validation_notes": [
+        "Bulk gas, isotope signature, inventory, recovery efficiency, purity and energy intensity are distinct quantities.",
+        "Reference isotope ratios are contextual and not universal acceptance limits.",
+        "Net inventory change is not gross source or sink flux.",
+        "No local sample, calibration certificate or process stream data supplied."
+      ],
+      "validation_status": "STRUCTURAL_LINK_ONLY"
     }
   ],
   "audit_summary": {
@@ -13117,7 +13718,10 @@
       "Neon research module appended: industrial air separation and purification are recovery operations, not elemental synthesis.",
       "Natural neon stable isotopes 20Ne, 21Ne and 22Ne have reference abundances, but geological, cosmogenic and processed samples can differ.",
       "No local neon gas composition, calibration, isotope-ratio or mass-balance dataset was supplied; CI validates software only.",
-      "Neon workflow run 48103140833 completed successfully: 6 Neon-specific tests and 18 upstream validation tests passed; this is software QC only, with no local Neon sample or isotope dataset."
+      "Neon workflow run 48103140833 completed successfully: 6 Neon-specific tests and 18 upstream validation tests passed; this is software QC only, with no local Neon sample or isotope dataset.",
+      "He-Ne-Ar unified engine appended with four distinct layers: bulk gas, isotope signature, PVT inventory and molar recovery.",
+      "Molar recovery is product target-species moles divided by feed target-species moles; it is not product purity or energy efficiency.",
+      "No local noble-gas samples, certified standards, isotope ratios or process stream data supplied."
     ],
     "mdp_orf_coordinate_audit": {
       "audit_file": "MDP_ORF_NUMT_COORDINATE_AUDIT.json",
@@ -13128,9 +13732,9 @@
       "numt_exclusion": "NOT_RUN",
       "genomic_origin_grade": "U_HOLD"
     },
-    "node_count": 254,
-    "relationship_count": 165,
-    "source_count": 117,
+    "node_count": 261,
+    "relationship_count": 173,
+    "source_count": 127,
     "generated_on": "2026-12-08",
     "status": "APPEND_ONLY; CARBON_RESEARCH_AND_VALIDATION_ENGINE_ADDED; CI_PENDING; NO_LOCAL_CARBON_DATA",
     "latest_research_cycle": {
@@ -13219,9 +13823,9 @@
     "rooms_updated": 6,
     "status": "CODE_AUTHORED; CI_NOT_YET_VERIFIED; NO_EXPERIMENTAL_DATA"
   },
-  "node_count": 254,
-  "relationship_count": 165,
-  "source_count": 117,
+  "node_count": 261,
+  "relationship_count": 173,
+  "source_count": 127,
   "argon_validation_module": {
     "cycle_id": "N001-ARGON-RESEARCH-2026-12-08",
     "engine": "research/mitochondria-vesicle-cell-time/n001_argon_data_validation.py",
@@ -13342,5 +13946,31 @@
       "upstream_validation_tests": 18,
       "total_tests": 24
     }
+  },
+  "noble_gas_unified_module": {
+    "cycle_id": "N001-NOBLE-GAS-2026-12-08",
+    "engine": "research/mitochondria-vesicle-cell-time/n001_noble_gas_unified_engine.py",
+    "schema": "research/mitochondria-vesicle-cell-time/n001_noble_gas_unified_input.schema.json",
+    "tests": "research/mitochondria-vesicle-cell-time/tests/test_n001_noble_gas_unified_engine.py",
+    "atlas": "research/mitochondria-vesicle-cell-time/NOBLE_GAS_UNIFIED_ATLAS_2026-12-08.json",
+    "readme": "research/mitochondria-vesicle-cell-time/README_NOBLE_GAS_UNIFIED_ENGINE.md",
+    "workflow": ".github/workflows/n001-noble-gas-unified.yml",
+    "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/20",
+    "source_ids": [
+      "SRC_USGS_NOBLE_ISOTOPE_ABUNDANCE",
+      "SRC_USGS_HELIUM_RARE_GASES",
+      "SRC_CIAAW_ARGON_ISOTOPES",
+      "SRC_USGS_GROUNDWATER_NOBLE_GAS_METHODS",
+      "SRC_STANLEY_2009_NOBLE_GAS_METHOD",
+      "SRC_RITTER_2021_COSMOGENIC_NE",
+      "SRC_GAO_2025_HELIUM_RECOVERY",
+      "SRC_WU_2024_HELIUM_PURIFICATION",
+      "SRC_ARGON_ASU_PROCESS_REVIEW",
+      "SRC_CRYOGENIC_ASU_RARE_GAS_COPRODUCTS"
+    ],
+    "new_nodes": 7,
+    "new_relationships": 8,
+    "rooms_updated": 6,
+    "status": "CODE_AUTHORED; CI_PENDING; NO_LOCAL_NOBLE_GAS_DATA"
   }
 }
