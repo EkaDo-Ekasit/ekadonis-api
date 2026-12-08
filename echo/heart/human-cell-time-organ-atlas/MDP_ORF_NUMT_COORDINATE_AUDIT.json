@@ -1,0 +1,342 @@
+{
+  "audit_id": "N001-MDP-ORF-NUMT-COORDINATE-AUDIT",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "generated_on": "2026-12-08",
+  "reference": {
+    "species": "Homo sapiens",
+    "accession": "NC_012920.1",
+    "name": "Revised Cambridge Reference Sequence (rCRS)",
+    "coordinate_system": "1-based closed intervals",
+    "genome_length_bp": 16569,
+    "circular": true,
+    "url": "https://www.ncbi.nlm.nih.gov/nuccore/NC_012920.1/"
+  },
+  "status": "COORDINATE_CANDIDATES_COMPILED; DIRECT_NUCLEOTIDE_EXTRACTION_AND_ALIGNMENT_NOT_COMPLETED; NUMT_EXCLUSION_NOT_RUN; GENOMIC_ORIGIN_UPGRADE_ON_HOLD",
+  "key_decision": "Do not promote genomic-origin evidence grade. Existing B grades remain scoped to previously cited primary-study peptide/functional evidence, not to completed coordinate validation or NUMT exclusion. genomic_origin_status remains U/HOLD.",
+  "translation_model": {
+    "known_MDP_ORF_prediction": "Standard genetic code (NCBI transl_table=1) is the literature-reported model for known MDP sORFs; several are proposed to be translated by cytosolic ribosomes after mitochondrial transcript export.",
+    "mitochondrial_alternative": "Vertebrate mitochondrial code (NCBI transl_table=2) must be evaluated as a separate alternative, not assumed to be the translation code for all MDPs.",
+    "table2_differences": [
+      "TGA=W (not stop)",
+      "ATA=M (not Ile)",
+      "AGA and AGG=stop"
+    ],
+    "conclusion": "MDP reviews describe known MDP ORFs as standard-code classes. MOTS-c is specifically proposed to require cytosolic translation because of mitochondrial-code-specific tandem start/stop context. Therefore table 2 alone is not a valid ORF gate.",
+    "source_ids": [
+      "SRC_NCBI_TRANSL_TABLE_2",
+      "SRC_MDP_2023_CODE_REVIEW",
+      "SRC_MDP_RIBOSEQ_2025"
+    ]
+  },
+  "candidates": [
+    {
+      "name": "Humanin",
+      "gene": "MT-RNR2",
+      "strand": "+",
+      "reported_coordinates": [
+        {
+          "start": 2633,
+          "end": 2707,
+          "source": "2024 MDP review",
+          "note": "75 nt; 24-aa standard/cytosolic form"
+        },
+        {
+          "start": 2633,
+          "end": 2698,
+          "source": "HumaninFinder computational report",
+          "note": "66 nt; 21-aa form under transl_table=2 option"
+        }
+      ],
+      "reported_peptide_sequences": [
+        "MAPRGFSCLLLLTSEIDLPVKRRA",
+        "MAPRGFSCLLLLTSEIDLPVK"
+      ],
+      "orf_status": "CONFLICTING_TRANSLATIONAL_CONTEXTS_AND_STOP_BOUNDARIES",
+      "nucleotide_sequence": null,
+      "nucleotide_sequence_status": "NOT_EXTRACTED_FROM_NC_012920.1",
+      "numt_exclusion_status": "NOT_RUN; MTRNR2L NUCLEAR PARALOGS ARE A KNOWN CONFOUND",
+      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_ALIGNMENT_AND_NUMT_AWARE_EVIDENCE"
+    },
+    {
+      "name": "MOTS-c",
+      "gene": "MT-RNR1",
+      "strand": "+",
+      "reported_coordinates": [
+        {
+          "start": 1343,
+          "end": 1393,
+          "source": "2024 MDP review",
+          "note": "51 nt; 16 aa plus stop under standard-code model"
+        }
+      ],
+      "reported_peptide_sequences": [
+        "MRWQEMGYIFYPRKLR"
+      ],
+      "orf_status": "LITERATURE_REPORTED_SORF; NOT_INDEPENDENTLY_EXTRACTED",
+      "nucleotide_sequence": null,
+      "nucleotide_sequence_status": "NOT_EXTRACTED_FROM_NC_012920.1",
+      "numt_exclusion_status": "NOT_RUN",
+      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_ALIGNMENT_AND_NUMT_AWARE_EVIDENCE"
+    },
+    {
+      "name": "SHLP1",
+      "gene": "MT-RNR2",
+      "strand": "-",
+      "reported_coordinates": [
+        {
+          "start": 2490,
+          "end": 2561,
+          "source": "2024 MDP review"
+        },
+        {
+          "start": 2485,
+          "end": 2559,
+          "source": "HumaninFinder computational report"
+        }
+      ],
+      "reported_peptide_sequences": [
+        "MCHWAGGASNTGDARGDVFGKQAG"
+      ],
+      "orf_status": "COORDINATE_CONFLICT_REQUIRES_REFERENCE_REEXTRACTION",
+      "nucleotide_sequence": null,
+      "nucleotide_sequence_status": "NOT_EXTRACTED_FROM_NC_012920.1",
+      "numt_exclusion_status": "NOT_RUN",
+      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_ALIGNMENT_AND_NUMT_AWARE_EVIDENCE"
+    },
+    {
+      "name": "SHLP2",
+      "gene": "MT-RNR2",
+      "strand": "-",
+      "reported_coordinates": [
+        {
+          "start": 2092,
+          "end": 2170,
+          "source": "2024 MDP review"
+        },
+        {
+          "start": 2088,
+          "end": 2168,
+          "source": "HumaninFinder computational report"
+        }
+      ],
+      "reported_peptide_sequences": [
+        "MGVKFFTLSTRFFPSVQRAVPLWTNS"
+      ],
+      "orf_status": "COORDINATE_CONFLICT_REQUIRES_REFERENCE_REEXTRACTION",
+      "nucleotide_sequence": null,
+      "nucleotide_sequence_status": "NOT_EXTRACTED_FROM_NC_012920.1",
+      "numt_exclusion_status": "NOT_RUN",
+      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_ALIGNMENT_AND_NUMT_AWARE_EVIDENCE"
+    },
+    {
+      "name": "SHLP3",
+      "gene": "MT-RNR2",
+      "strand": "-",
+      "reported_coordinates": [
+        {
+          "start": 1707,
+          "end": 1821,
+          "source": "2024 MDP review"
+        },
+        {
+          "start": 1703,
+          "end": 1819,
+          "source": "HumaninFinder computational report"
+        }
+      ],
+      "reported_peptide_sequences": [
+        "MLGYNFSSFPCGTISIAPGFNFYRLYFIWVNGLAKVVW"
+      ],
+      "orf_status": "COORDINATE_CONFLICT_REQUIRES_REFERENCE_REEXTRACTION",
+      "nucleotide_sequence": null,
+      "nucleotide_sequence_status": "NOT_EXTRACTED_FROM_NC_012920.1",
+      "numt_exclusion_status": "NOT_RUN",
+      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_ALIGNMENT_AND_NUMT_AWARE_EVIDENCE"
+    },
+    {
+      "name": "SHLP4",
+      "gene": "MT-RNR2",
+      "strand": "-",
+      "reported_coordinates": [
+        {
+          "start": 2446,
+          "end": 2524,
+          "source": "2024 MDP review"
+        },
+        {
+          "start": 2442,
+          "end": 2522,
+          "source": "HumaninFinder computational report"
+        }
+      ],
+      "reported_peptide_sequences": [
+        "MLEVMFLVNRRGKICRVPFTFFNLSL"
+      ],
+      "orf_status": "COORDINATE_CONFLICT_REQUIRES_REFERENCE_REEXTRACTION",
+      "nucleotide_sequence": null,
+      "nucleotide_sequence_status": "NOT_EXTRACTED_FROM_NC_012920.1",
+      "numt_exclusion_status": "NOT_RUN",
+      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_ALIGNMENT_AND_NUMT_AWARE_EVIDENCE"
+    },
+    {
+      "name": "SHLP5",
+      "gene": "MT-RNR2",
+      "strand": "-",
+      "reported_coordinates": [
+        {
+          "start": 2785,
+          "end": 2858,
+          "source": "2024 MDP review"
+        },
+        {
+          "start": 2785,
+          "end": 2856,
+          "source": "earlier review/patent-derived report"
+        },
+        {
+          "start": 2780,
+          "end": 2854,
+          "source": "HumaninFinder computational report"
+        }
+      ],
+      "reported_peptide_sequences": [
+        "MYCSEVGFCSEVAPTEIFNAGLVV"
+      ],
+      "orf_status": "MULTIPLE_COORDINATE_VARIANTS_REQUIRES_REFERENCE_REEXTRACTION",
+      "nucleotide_sequence": null,
+      "nucleotide_sequence_status": "NOT_EXTRACTED_FROM_NC_012920.1",
+      "numt_exclusion_status": "NOT_RUN",
+      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_ALIGNMENT_AND_NUMT_AWARE_EVIDENCE",
+      "notes": [
+        "2016 primary SHLP study reported limited endogenous SHLP5 detection; retain this assay limitation."
+      ]
+    },
+    {
+      "name": "SHLP6",
+      "gene": "MT-RNR2",
+      "strand": "+",
+      "reported_coordinates": [
+        {
+          "start": 2992,
+          "end": 3051,
+          "source": "2024 MDP review"
+        },
+        {
+          "start": 2990,
+          "end": 3052,
+          "source": "HumaninFinder computational report"
+        }
+      ],
+      "reported_peptide_sequences": [
+        "MLDQDIPMVQPLLKVRLFND"
+      ],
+      "orf_status": "COORDINATE_CONFLICT_REQUIRES_REFERENCE_REEXTRACTION",
+      "nucleotide_sequence": null,
+      "nucleotide_sequence_status": "NOT_EXTRACTED_FROM_NC_012920.1",
+      "numt_exclusion_status": "NOT_RUN",
+      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_ALIGNMENT_AND_NUMT_AWARE_EVIDENCE"
+    }
+  ],
+  "numt_exclusion": {
+    "status": "NOT_RUN",
+    "rationale": "Human nuclear genomes contain NUMTs; RHNumtS.2 catalogued 585 reference human NumtS, while rare/individual-specific insertions also occur. Humanin-like nuclear MTRNR2L1–MTRNR2L13 loci are an explicit confound. No GRCh38.p14 FASTA scan, BLAST/minimap2 comparison, alternate/decoy contig scan, individual callset scan or sample read-level NUMT-aware analysis was run.",
+    "required_steps": [
+      "Retrieve exact NC_012920.1 sequence and verify accession/version/checksum.",
+      "Extract each interval with strand-aware coordinate conversion; translate under both transl_table=1 and transl_table=2 as explicit alternatives.",
+      "Align nucleotide candidates to GRCh38.p14 primary, alternate and decoy sequences; report identity, coverage, loci, orientation and flanks.",
+      "Compare with RHNumtS.2 and population/individual NUMT evidence; include MTRNR2L paralogs separately.",
+      "For sample-level origin, add orthogonal mitochondrial enrichment/long-read or NUMT-aware read mapping; reference-only absence is not universal exclusion."
+    ]
+  },
+  "translational_evidence_caveat": {
+    "status": "LITERATURE_LIMITATION_RETAINED",
+    "detail": "A 2025 mitochondrial ribosome-profiling study reported evidence consistent with SHLP6 translation, while expected initiation-site/ribosome-density patterns for Humanin and MOTS-c did not support independent mitochondrial-ribosome initiation. This is compatible with proposed cytosolic translation but does not prove sample-specific mtDNA origin.",
+    "source_id": "SRC_MDP_RIBOSEQ_2025"
+  },
+  "evidence_policy": {
+    "prior_primary_evidence_grade": "Preserve prior B grades only for previously audited primary-study evidence domains.",
+    "genomic_origin_grade": "U",
+    "coordinate_validation_grade": "U",
+    "numt_exclusion_grade": "U",
+    "upgrade_gate": "No genomic-origin upgrade until direct reference extraction, strand/coordinate/translation validation, nuclear/NUMT comparison and sample/source provenance are documented.",
+    "unknown_policy": "UNKNOWN_SOURCE=HOLD"
+  },
+  "sources": [
+    {
+      "source_id": "SRC_NCBI_MT_REF",
+      "type": "authoritative_reference",
+      "title": "Homo sapiens mitochondrion, complete genome, NC_012920.1",
+      "url": "https://www.ncbi.nlm.nih.gov/nuccore/NC_012920.1/"
+    },
+    {
+      "source_id": "SRC_NCBI_TRANSL_TABLE_2",
+      "type": "authoritative_reference",
+      "title": "NCBI Genetic Codes: Vertebrate Mitochondrial Code (transl_table=2)",
+      "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi?chapter=tgencodes"
+    },
+    {
+      "source_id": "SRC_MDP_2024_REVIEW",
+      "type": "secondary_review",
+      "year": 2024,
+      "title": "Mitochondrial-derived peptides: Antidiabetic functions and evolutionary perspectives",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10838678/"
+    },
+    {
+      "source_id": "SRC_MDP_2023_CODE_REVIEW",
+      "type": "secondary_review",
+      "year": 2023,
+      "title": "Mitochondria-derived peptide MOTS-c: effects and mechanisms related to stress, metabolism and aging",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9854231/"
+    },
+    {
+      "source_id": "SRC_NUMT_RHNUMTS2",
+      "type": "primary_research",
+      "year": 2011,
+      "title": "The reference human nuclear mitochondrial sequences compilation validated and implemented on the UCSC genome browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3228558/"
+    },
+    {
+      "source_id": "SRC_NUMT_REVIEW_2023",
+      "type": "secondary_review",
+      "year": 2023,
+      "title": "The Mighty NUMT: Mitochondrial DNA Flexing Its Code in the Nuclear Genome",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37238623/"
+    },
+    {
+      "source_id": "SRC_MDP_RIBOSEQ_2025",
+      "type": "primary_research",
+      "year": 2025,
+      "title": "The functional importance of mitochondrial sequences with dual functions: overlapping protein–protein and protein–RNA gene sequences as test cases",
+      "url": "https://doi.org/10.1098/rstb.2025.0074"
+    },
+    {
+      "source_id": "SRC_HUMANIN_FINDER_COORDS",
+      "type": "computational_candidate_report_not_peer_reviewed",
+      "year": 2026,
+      "title": "HumaninFinder rCRS candidate ORF report",
+      "url": "https://pypi.org/project/humanin-finder/1.0.0b5/"
+    },
+    {
+      "source_id": "SRC_SHLP_PATENT_COORDS",
+      "type": "patent_document_not_peer_reviewed_genomic_validation",
+      "year": 2011,
+      "title": "Small humanin-like peptides, US20110039771A1",
+      "url": "https://patents.google.com/patent/US20110039771A1/en"
+    }
+  ],
+  "limitations": [
+    "Exact nucleotide strings were not extracted or independently aligned; no nucleotide sequence is fabricated or inferred from peptide sequence.",
+    "Published coordinate sets disagree; variants are preserved side-by-side rather than arbitrarily choosing one.",
+    "No NUMT exclusion was run; genomic origin remains U/HOLD.",
+    "Reference-coordinate overlap alone cannot assign the source of a measured peptide to mtDNA rather than a nuclear NUMT/paralog.",
+    "No wet-lab, patient-level or clinical validation."
+  ],
+  "lineage": {
+    "parent_audit": "PRIMARY_EVIDENCE_AUDIT.json",
+    "registry": "GLOBAL_CROSS_ROOM_REGISTRY.json",
+    "room": "02-mitochondrial-peptide-atlas",
+    "board_issue": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/4"
+  }
+}
