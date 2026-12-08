@@ -13,7 +13,7 @@
     "circular": true,
     "url": "https://www.ncbi.nlm.nih.gov/nuccore/NC_012920.1/"
   },
-  "status": "COORDINATE_CANDIDATES_COMPILED; DIRECT_NUCLEOTIDE_EXTRACTION_AND_ALIGNMENT_NOT_COMPLETED; NUMT_EXCLUSION_NOT_RUN; GENOMIC_ORIGIN_UPGRADE_ON_HOLD",
+  "status": "REFERENCE_SEQUENCE_EXTRACTION_AND_TRANSLATION_CHECK_COMPLETE_FOR_CANDIDATES; NUMT_EXCLUSION_NOT_RUN; GENOMIC_ORIGIN_REMAINS_U_HOLD",
   "key_decision": "Do not promote genomic-origin evidence grade. Existing B grades remain scoped to previously cited primary-study peptide/functional evidence, not to completed coordinate validation or NUMT exclusion. genomic_origin_status remains U/HOLD.",
   "translation_model": {
     "known_MDP_ORF_prediction": "Standard genetic code (NCBI transl_table=1) is the literature-reported model for known MDP sORFs; several are proposed to be translated by cytosolic ribosomes after mitochondrial transcript export.",
@@ -258,7 +258,7 @@
   "evidence_policy": {
     "prior_primary_evidence_grade": "Preserve prior B grades only for previously audited primary-study evidence domains.",
     "genomic_origin_grade": "U",
-    "coordinate_validation_grade": "U",
+    "coordinate_validation_grade": "B_IN_SILICO_REFERENCE_SEQUENCE_MATCH",
     "numt_exclusion_grade": "U",
     "upgrade_gate": "No genomic-origin upgrade until direct reference extraction, strand/coordinate/translation validation, nuclear/NUMT comparison and sample/source provenance are documented.",
     "unknown_policy": "UNKNOWN_SOURCE=HOLD"
@@ -324,19 +324,144 @@
       "year": 2011,
       "title": "Small humanin-like peptides, US20110039771A1",
       "url": "https://patents.google.com/patent/US20110039771A1/en"
+    },
+    {
+      "source_id": "SRC_NC012920_GENBANK_MIRROR",
+      "type": "reference_sequence_mirror",
+      "title": "NC_012920.1 GenBank flatfile mirror (16,569 bp)",
+      "url": "https://github.com/lmtani/wf-human-mito/blob/main/NC_012920.1.gb",
+      "scope": "Sequence used for in-silico interval extraction; accession.version header checked, but no byte-for-byte NCBI checksum comparison."
     }
   ],
   "limitations": [
-    "Exact nucleotide strings were not extracted or independently aligned; no nucleotide sequence is fabricated or inferred from peptide sequence.",
     "Published coordinate sets disagree; variants are preserved side-by-side rather than arbitrarily choosing one.",
     "No NUMT exclusion was run; genomic origin remains U/HOLD.",
     "Reference-coordinate overlap alone cannot assign the source of a measured peptide to mtDNA rather than a nuclear NUMT/paralog.",
-    "No wet-lab, patient-level or clinical validation."
+    "No wet-lab, patient-level or clinical validation.",
+    "Nucleotide sequences were extracted from a public GenBank flatfile mirror carrying the NC_012920.1 accession.version header; a byte-for-byte checksum comparison against a direct NCBI download was not performed.",
+    "NUMT exclusion remains not run; no nuclear reference alignment or sample-level NUMT-aware analysis has been completed."
   ],
   "lineage": {
     "parent_audit": "PRIMARY_EVIDENCE_AUDIT.json",
     "registry": "GLOBAL_CROSS_ROOM_REGISTRY.json",
     "room": "02-mitochondrial-peptide-atlas",
     "board_issue": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/4"
+  },
+  "sequence_extraction": {
+    "method": "Parsed the ORIGIN section of a public GenBank flatfile mirror whose header declares accession.version NC_012920.1 and length 16,569 bp; extracted 1-based closed intervals; reverse-complemented L-strand intervals; translated each sequence under standard code (table 1) and vertebrate mitochondrial code (table 2).",
+    "sequence_record": {
+      "accession": "NC_012920.1",
+      "length_bp": 16569,
+      "header_verified": true,
+      "official_ncbi_record": "https://www.ncbi.nlm.nih.gov/nuccore/NC_012920.1/",
+      "flatfile_mirror": "https://github.com/lmtani/wf-human-mito/blob/main/NC_012920.1.gb",
+      "byte_for_byte_official_ncbi_checksum_comparison": "NOT_PERFORMED"
+    },
+    "coordinate_convention": "1-based closed; negative strand sequence is reverse-complemented before translation.",
+    "candidate_results": [
+      {
+        "name": "Humanin",
+        "gene": "MT-RNR2",
+        "orf_variants": [
+          {
+            "start": 2633,
+            "end": 2707,
+            "strand": "+",
+            "coding_dna": "ATGGCTCCACGAGGGTTCAGCTGTCTCTTACTTTTAACCAGTGAAATTGACCTGCCCGTGAAGAGGCGGGCATAA",
+            "standard_code_translation": "MAPRGFSCLLLLTSEIDLPVKRRA*",
+            "transl_table_2_translation": "MAPRGFSCLLLLTSEIDLPVK*RA*",
+            "note": "24-aa standard/cytosolic form; table 2 terminates at internal TGA and yields the 21-aa form."
+          },
+          {
+            "start": 2633,
+            "end": 2698,
+            "strand": "+",
+            "coding_dna": "ATGGCTCCACGAGGGTTCAGCTGTCTCTTACTTTTAACCAGTGAAATTGACCTGCCCGTGAAGAGG",
+            "standard_code_translation": "MAPRGFSCLLLLTSEIDLPVKR",
+            "transl_table_2_translation": "MAPRGFSCLLLLTSEIDLPVK*",
+            "note": "21-aa table 2 form with terminal stop; standard code has no stop in this 66-nt interval."
+          }
+        ]
+      },
+      {
+        "name": "MOTS-c",
+        "gene": "MT-RNR1",
+        "start": 1343,
+        "end": 1393,
+        "strand": "+",
+        "coding_dna": "ATGAGGTGGCAAGAAATGGGCTACATTTTCTACCCCAGAAAACTACGATAG",
+        "standard_code_translation": "MRWQEMGYIFYPRKLR*",
+        "transl_table_2_translation": "M*WQEMGYIFYP*KLR*",
+        "reported_peptide": "MRWQEMGYIFYPRKLR"
+      },
+      {
+        "name": "SHLP1",
+        "gene": "MT-RNR2",
+        "start": 2485,
+        "end": 2559,
+        "strand": "-",
+        "coding_dna": "ATGTGTCACTGGGCAGGCGGTGCCTCTAATACTGGTGATGCTAGAGGTGATGTTTTTGGTAAACAGGCGGGGTAA",
+        "standard_code_translation": "MCHWAGGASNTGDARGDVFGKQAG*",
+        "transl_table_2_translation": "MCHWAGGASNTGDA*GDVFGKQAG*",
+        "reported_peptide": "MCHWAGGASNTGDARGDVFGKQAG"
+      },
+      {
+        "name": "SHLP2",
+        "gene": "MT-RNR2",
+        "start": 2088,
+        "end": 2168,
+        "strand": "-",
+        "coding_dna": "ATGGGTGTTAAATTTTTTACTCTCTCTACAAGGTTTTTTCCTAGTGTCCAAAGAGCTGTTCCTCTTTGGACTAACAGTTAA",
+        "standard_code_translation": "MGVKFFTLSTRFFPSVQRAVPLWTNS*",
+        "transl_table_2_translation": "MGVKFFTLST*FFPSVQ*AVPLWTNS*",
+        "reported_peptide": "MGVKFFTLSTRFFPSVQRAVPLWTNS"
+      },
+      {
+        "name": "SHLP3",
+        "gene": "MT-RNR2",
+        "start": 1703,
+        "end": 1819,
+        "strand": "-",
+        "coding_dna": "ATGCTTGGTTATAATTTTTCATCTTTCCCTTGCGGTACTATATCTATTGCGCCAGGTTTCAATTTCTATCGCCTATACTTTATTTGGGTAAATGGTTTGGCTAAGGTTGTCTGGTAG",
+        "standard_code_translation": "MLGYNFSSFPCGTISIAPGFNFYRLYFIWVNGLAKVVW*",
+        "transl_table_2_translation": "MLGYNFSSFPCGTMSIAPGFNFYRLYFIWVNGLAKVVW*",
+        "reported_peptide": "MLGYNFSSFPCGTISIAPGFNFYRLYFIWVNGLAKVVW"
+      },
+      {
+        "name": "SHLP4",
+        "gene": "MT-RNR2",
+        "start": 2442,
+        "end": 2522,
+        "strand": "-",
+        "coding_dna": "ATGCTAGAGGTGATGTTTTTGGTAAACAGGCGGGGTAAGATTTGCCGAGTTCCTTTTACTTTTTTTAACCTTTCCTTATGA",
+        "standard_code_translation": "MLEVMFLVNRRGKICRVPFTFFNLSL*",
+        "transl_table_2_translation": "MLEVMFLVN*RGKICRVPFTFFNLSLW",
+        "reported_peptide": "MLEVMFLVNRRGKICRVPFTFFNLSL"
+      },
+      {
+        "name": "SHLP5",
+        "gene": "MT-RNR2",
+        "start": 2780,
+        "end": 2854,
+        "strand": "-",
+        "coding_dna": "ATGTACTGCTCGGAGGTTGGGTTCTGCTCCGAGGTCGCCCCAACCGAAATTTTTAATGCAGGTTTGGTAGTTTAG",
+        "standard_code_translation": "MYCSEVGFCSEVAPTEIFNAGLVV*",
+        "transl_table_2_translation": "MYCSEVGFCSEVAPTEIFNAGLVV*",
+        "reported_peptide": "MYCSEVGFCSEVAPTEIFNAGLVV"
+      },
+      {
+        "name": "SHLP6",
+        "gene": "MT-RNR2",
+        "start": 2990,
+        "end": 3052,
+        "strand": "+",
+        "coding_dna": "ATGTTGGATCAGGACATCCCGATGGTGCAGCCGCTATTAAAGGTTCGTTTGTTCAACGATTAA",
+        "standard_code_translation": "MLDQDIPMVQPLLKVRLFND*",
+        "transl_table_2_translation": "MLDQDIPMVQPLLKVRLFND*",
+        "reported_peptide": "MLDQDIPMVQPLLKVRLFND"
+      }
+    ],
+    "validation": "All selected candidate intervals translate under standard code to the reported peptide followed by a stop codon, except Humanin's separately represented 21-aa table-2 form. Table-2 internal stops or altered amino acids are observed for MOTS-c and SHLP1-4; Humanin has a distinct 21-aa table-2 stop. SHLP5 and SHLP6 happen to translate identically under both tables in these selected intervals.",
+    "coordinate_selection": "Selected coordinates are the intervals whose extracted strand-oriented nucleotide sequence reproduces the reported peptide under standard code (and Humanin's 21-aa variant under table 2). Conflicting historical intervals remain preserved in each candidate's reported_coordinates list."
   }
 }
