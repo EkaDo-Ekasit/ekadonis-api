@@ -16,6 +16,7 @@ This layer supplements the existing false-positive/false-negative, boundary and 
 1. **Coverage-guided fuzzing — Atheris**
    - Target: `n001_noble_gas_fuzz_target.py`
    - Input: arbitrary byte strings, JSON payloads and malformed records.
+   - Seed corpus: `fuzz_corpus/` contains four synthetic seeds covering isotope interference, calibration drift, inventory residual and recovery residual.
    - Invalid UTF-8 and invalid JSON are expected rejects; unexpected exceptions or malformed guard outputs are findings.
    - CI budget: 5,000 fuzz iterations, maximum input length 4,096 bytes.
 
