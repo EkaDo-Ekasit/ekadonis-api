@@ -59,3 +59,10 @@ Every claim must record source URL/DOI, publication year, primary/secondary stat
 - [Time Gate specification](../../../research/time/README.md)
 
 Each room README contains a room-specific distinction note. These links are documentation-only: no biological cross-link, causal claim, clinical interpretation or runtime installation is created. The scalar `t` remains unitless/UNKNOWN.
+
+## N001 Master Key — additive security reference
+
+- [N001 Master Key specification](../../../research/keys/README.md)
+- [Machine-readable key policy](../../../research/keys/N001_MASTER_KEY_SYSTEM.json)
+
+All six rooms share a least-privilege key reference contract; no global master key, implicit wildcard, or cross-room bypass is permitted. The current module validates metadata only and always stops at `HOLD_CRYPTOGRAPHIC_VERIFICATION_REQUIRED`; production cryptographic verification and runtime room enforcement are not implemented.
