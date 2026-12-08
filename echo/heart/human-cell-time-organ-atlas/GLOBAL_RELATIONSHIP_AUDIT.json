@@ -8,8 +8,8 @@
     "global_nodes": 113,
     "relationships": 49,
     "primary_evidence_audit": "PRIMARY_EVIDENCE_AUDIT.json",
-    "audited_nodes": 17,
-    "audited_relationships": 6
+    "audited_nodes": 19,
+    "audited_relationships": 12
   },
   "structural_checks": {
     "all_original_nodes_have_global_id": true,
