@@ -437,6 +437,26 @@
       "validation_notes": [
         "Humanin, SHLPs and MOTS-c are not evidence of elemental argon biosynthesis."
       ]
+    },
+    {
+      "from": "CARBON_ELEMENT",
+      "to": "CARBON_CYCLE_RESERVOIRS",
+      "type": "CARBON_SUBSTRATE_AND_MDP_FIREWALL",
+      "evidence_status": "REFERENCE_SUPPORTED",
+      "validation_status": "FIREWALL_ONLY",
+      "validation_notes": [
+        "No claim that Humanin, SHLPs or MOTS-c create elemental carbon or establish autotrophic CO2 fixation."
+      ]
+    },
+    {
+      "from": "BIOLOGICAL_CARBON_FIXATION",
+      "to": "CARBON_ELEMENT",
+      "type": "HUMAN_AUTOTROPHY_FIREWALL",
+      "evidence_status": "LITERATURE_SUPPORTED",
+      "validation_status": "NO_HUMAN_PHOTOSYNTHESIS_CLAIM",
+      "validation_notes": [
+        "Human cells do not perform oxygenic photosynthesis or net autotrophic CO2 fixation."
+      ]
     }
   ],
   "global_constraints": [
@@ -590,6 +610,27 @@
         "SRC_ARGON_CLINICAL_SYSTEMATIC_REVIEW_2024"
       ],
       "interpretation": "Argon is a noble element recovered from air streams; bulk gas, inventory, isotope ratios and biological evidence remain separate."
+    },
+    {
+      "cycle_id": "N001-CARBON-RESEARCH-2026-12-08",
+      "date": "2026-12-08",
+      "review_status": "APPENDED; CARBON_ATLAS_ENGINE_SCHEMA_TESTS_AND_WORKFLOW_AUTHORED",
+      "engine": "research/mitochondria-vesicle-cell-time/n001_carbon_data_validation.py",
+      "atlas": "research/mitochondria-vesicle-cell-time/CARBON_RESEARCH_ATLAS_2026-12-08.json",
+      "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/17",
+      "source_ids": [
+        "SRC_CARBON_NOAA_CYCLE",
+        "SRC_CARBON_NASA_CYCLE",
+        "SRC_CARBON_CALVIN_CYCLE",
+        "SRC_CARBON_MINERALIZATION_2024",
+        "SRC_CARBON_MINERALIZATION_NATURE_2024",
+        "SRC_CARBON_GRAPHITE_NETL_2023",
+        "SRC_CARBON_GRAPHENE_REVIEW_2025",
+        "SRC_CARBON_MRV_IEAGHG_2024",
+        "SRC_CARBON_MRV_GHG_PROTOCOL",
+        "SRC_CARBON_BLACK_EPA_AP42"
+      ],
+      "interpretation": "Carbon fixation transfers CO2 carbon atoms into molecules; mineralization and carbon material production are separate pathways."
     }
   ]
 }
