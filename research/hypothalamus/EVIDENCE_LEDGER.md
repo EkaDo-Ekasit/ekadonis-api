@@ -30,3 +30,15 @@
 - Endotext — The Neurohypophysis: Endocrinology of Vasopressin and Oxytocin (updated 2025): https://www.ncbi.nlm.nih.gov/sites/books/NBK279157/
 - StatPearls — Hypothalamic Dysfunction (updated 2026): https://www.ncbi.nlm.nih.gov/sites/books/NBK560743/
 - Development of the hypothalamus: conservation, modification and innovation: https://pmc.ncbi.nlm.nih.gov/articles/PMC5450842/
+
+7. HYPOMAP provides a human hypothalamus spatio-cellular reference built from single-nucleus sequencing of 433,369 nuclei and spatial transcriptomics. It reports broad but not complete human–mouse neuronal cell-type conservation, including notable POMC and GPCR differences. This supports explicit species/evidence separation in the interactive viewer; it does not validate the viewer's simplified pathway graph. Source: Tadross et al., Nature (published 5 February 2025), DOI: 10.1038/s41586-024-08504-8.
+
+## Interactive visualization boundary
+- The viewer displays the repository's qualitative graph and source/evidence labels; it does not reproduce HYPOMAP cell-level data or spatial coordinates.
+- Search/filter/highlighting are interface operations. Perturbation output is generated only by the illustrative normalized update equation in NETWORK_MODEL.json.
+- The viewer does not download donor-level data, connect to patient records or infer clinical physiology.
+
+## Additional source register
+- Tadross JA et al. A comprehensive spatio-cellular map of the human hypothalamus. Nature 639, 708–716 (2025): https://www.nature.com/articles/s41586-024-08504-8
+- PubMed PMID 39910307: https://pubmed.ncbi.nlm.nih.gov/39910307/
+- GEO GSE278848, Visium Spatial Transcriptomics of the Human Hypothalamus: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE278848
