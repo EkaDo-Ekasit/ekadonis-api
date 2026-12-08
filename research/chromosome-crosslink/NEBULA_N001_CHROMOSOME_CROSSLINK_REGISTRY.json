@@ -1,0 +1,148 @@
+{
+  "registry_id": "NEBULA_N001_CHROMOSOME_CROSSLINK_REGISTRY",
+  "project": "NEBULA N-001",
+  "root": "1co-TGPSC-Hold",
+  "branch": "n001-bridge-live",
+  "event_id": "ECHO-CHROMOSOME-CROSSLINK-UPDATE-0004",
+  "event_time": "2026-12-08T17:42:20+07:00",
+  "timezone": "Asia/Bangkok",
+  "mode": [
+    "RESEARCH_ONLY",
+    "SIMULATION_ONLY",
+    "NO_VERSION"
+  ],
+  "policy": [
+    "ADD_MORE_NEVER_ERASE",
+    "VERIFY_BEFORE_INTEGRATION"
+  ],
+  "unknown_source": "HOLD",
+  "species": "DATASET_SPECIFIC_REQUIRED",
+  "assembly": {
+    "name": "REQUIRED_PER_DATASET",
+    "accession": "REQUIRED_PER_DATASET",
+    "provider": "REQUIRED_PER_DATASET",
+    "patch_or_release": "REQUIRED_WHEN_AVAILABLE",
+    "coordinate_system": "REQUIRED_PER_FILE",
+    "status": "UNKNOWN_HOLD_UNTIL_VERIFIED"
+  },
+  "chromosome_room_inventory": {
+    "status": "NOT_INVENTORIED_HOLD",
+    "room_ids": [],
+    "file_paths": [],
+    "note": "Do not infer chromosome-room IDs from chromosome labels. Populate only from repository inventory and source evidence."
+  },
+  "legacy_audit_reference": {
+    "workflow": "N001 public cardiac GEO refresh",
+    "run_number": 115,
+    "historical_reference_assembly": "mm9",
+    "historical_reported_coordinate_records_checked": 56701,
+    "historical_reported_bounds_passed": 56701,
+    "historical_reported_unknown_contig_or_out_of_bounds": 0,
+    "historical_isl1_exact_interval_matches": "2499/2499",
+    "historical_jmjd3_exact_matches": 12135,
+    "historical_jmjd3_macs_only": 1004,
+    "historical_jmjd3_unresolved_discrepancy_status": "HOLD",
+    "reproduction_status": "NOT_RERUN_IN_THIS_UPDATE",
+    "assembly_accession": "UNKNOWN_HOLD"
+  },
+  "coordinate_rules": {
+    "BED": "0-based half-open [start,end)",
+    "GFF_GTF": "1-based closed",
+    "conversion": "EXPLICIT_TESTED_TRANSFORM_ONLY",
+    "liftover": "SOURCE_AND_TARGET_ASSEMBLY_REQUIRED",
+    "unmapped_or_ambiguous": "HOLD",
+    "source_file": "IMMUTABLE_REFERENCE_REQUIRED"
+  },
+  "crosslink_types": [
+    "SAME_LOCUS",
+    "GENE_ANNOTATION",
+    "REGULATORY_OVERLAP",
+    "EXPRESSION_SUPPORT",
+    "LINEAGE_CONTEXT",
+    "CROSS_STUDY",
+    "TEMPORAL_CONTEXT"
+  ],
+  "required_link_fields": [
+    "link_id",
+    "parent_ids",
+    "source_accession_or_uri",
+    "source_file_path",
+    "source_file_sha256",
+    "species",
+    "assembly_name",
+    "assembly_accession",
+    "chromosome_accession_or_name",
+    "coordinate_system",
+    "start",
+    "end",
+    "strand",
+    "feature_type",
+    "gene_or_transcript_id",
+    "assay",
+    "biosample_or_cell_type",
+    "developmental_stage_or_timepoint",
+    "evidence_class",
+    "method",
+    "source_publication",
+    "retrieval_timestamp",
+    "review_status"
+  ],
+  "evidence_classes": [
+    "MEASURED",
+    "CALCULATED",
+    "INFERRED",
+    "SIMULATED",
+    "USER_PROVIDED",
+    "UNKNOWN_HOLD"
+  ],
+  "crosslink_records": [],
+  "missing_components": [
+    "repository-wide chromosome-room file inventory",
+    "dataset-to-species mapping",
+    "per-dataset assembly accessions",
+    "source-file checksums",
+    "gene/transcript/peak coordinate records",
+    "sample and cell-lineage identifiers",
+    "per-link review receipts"
+  ],
+  "integrity": {
+    "lineage": "PRESERVE_ALL",
+    "parent_id_required": true,
+    "timestamp_required": true,
+    "source_verified_before_integration": true,
+    "conflicting_evidence": "HOLD",
+    "failed_test": "HOLD",
+    "execution_authorized": false,
+    "biological_action": false,
+    "runtime_activation": false,
+    "cross_room_propagation": false
+  },
+  "external_references": [
+    {
+      "source": "Genome Reference Consortium FAQ",
+      "url": "https://www.ncbi.nlm.nih.gov/grc/help/faq/",
+      "use": "Assembly naming and accession identity; GRCh38 is human-specific."
+    },
+    {
+      "source": "NCBI Genome Assembly Report documentation",
+      "url": "https://ncbi.nlm.nih.gov/datasets/docs/v2/reference-docs/data-reports/genome-assembly/",
+      "use": "Assembly metadata and accession fields."
+    },
+    {
+      "source": "Ensembl REST assembly mapping",
+      "url": "https://rest.ensembl.org/documentation/info/assembly_map",
+      "use": "Coordinate conversion between explicitly named assemblies."
+    },
+    {
+      "source": "UCSC BED format FAQ",
+      "url": "https://genome.ucsc.edu/FAQ/FAQformat.html",
+      "use": "BED chromosome names and 0-based half-open interval convention."
+    },
+    {
+      "source": "NCBI GEO high-throughput sequence submission guidance",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/info/seq.html",
+      "use": "Processed file metadata, traceable feature identifiers, and genome assembly declaration."
+    }
+  ],
+  "status": "SCHEMA_CREATED; CHROMOSOME_ROOM_MAPPING_HOLD"
+}
