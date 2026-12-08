@@ -1,0 +1,90 @@
+{
+  "suite_id": "N001-NOBLE-GAS-ANOMALY-SUITE-SYNTH-001",
+  "dataset_class": "SYNTHETIC_TEST_DATA",
+  "evidence_status": "SYNTHETIC_NOT_REAL_MEASUREMENT",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "synthetic_notice": {
+    "is_synthetic": true,
+    "real_sample": false,
+    "instrument_observation": false,
+    "certified_reference_material": false,
+    "generated_for_software_test_only": true,
+    "all_ids_prefixed": "SYNTH-",
+    "not_for_geochemical_source_attribution_or_process_design": true
+  },
+  "cases": [
+    {
+      "case_id": "SYNTH-ANOM-ISO-001",
+      "anomaly_type": "isotope_interference",
+      "expected_issue": "NG_ISOTOPE_INTERFERENCE_UNRESOLVED",
+      "record": {
+        "gas": "Ne",
+        "interference_detected": true,
+        "interfering_species": "SYNTH-MOLECULAR_ION",
+        "affected_mz": 22,
+        "correction_method": null,
+        "correction_validated": false
+      }
+    },
+    {
+      "case_id": "SYNTH-ANOM-CAL-001",
+      "anomaly_type": "calibration_drift",
+      "expected_issue": "NG_CALIBRATION_DRIFT_DETECTED",
+      "record": {
+        "max_abs_drift_per_position": 0.002,
+        "qc_sequence": [
+          {
+            "position": 1,
+            "reference": 10,
+            "observed": 10.001
+          },
+          {
+            "position": 2,
+            "reference": 10,
+            "observed": 10.006
+          },
+          {
+            "position": 3,
+            "reference": 10,
+            "observed": 10.011
+          },
+          {
+            "position": 4,
+            "reference": 10,
+            "observed": 10.016
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "SYNTH-ANOM-INV-001",
+      "anomaly_type": "inventory_leakage",
+      "expected_issue": "NG_INVENTORY_BALANCE_RESIDUAL",
+      "record": {
+        "boundary_defined": true,
+        "all_streams_accounted": true,
+        "measured_inflow_mol": 100,
+        "measured_outflow_mol": 70,
+        "measured_accumulation_mol": 20,
+        "tolerance_mol": 0.1
+      }
+    },
+    {
+      "case_id": "SYNTH-ANOM-REC-001",
+      "anomaly_type": "recovery_balance_failure",
+      "expected_issue": "NG_RECOVERY_BALANCE_FAILURE",
+      "record": {
+        "boundary_defined": true,
+        "all_streams_accounted": true,
+        "feed_species_mol": 100,
+        "product_species_mol": 90,
+        "tail_species_mol": 5,
+        "measured_loss_species_mol": 0,
+        "accumulation_mol": 0,
+        "tolerance_mol": 0.1
+      }
+    }
+  ]
+}
