@@ -74,3 +74,11 @@ Run locally from the repository root:
 - python scripts/hypothalamus_network.py --steps 12 --input LIGHT_INPUT=1
 
 All node values are normalized illustrative states. They are not neural firing rates, hormone concentrations, clinical measurements or calibrated physiological parameters. The graph is a functional influence model; edges may be indirect or multisynaptic.
+
+## Interactive network explorer
+
+A dependency-free browser viewer is available at [interactive/index.html](interactive/index.html), with run instructions in [interactive/README.md](interactive/README.md).
+
+From the repository root, run `python -m http.server 8000` and open `http://localhost:8000/research/hypothalamus/interactive/`. The viewer reads the canonical `NETWORK_MODEL.json`, supports node inspection, pathway filtering, search, upstream/downstream highlighting and qualitative perturbation.
+
+A GitHub Actions workflow validates the viewer script and graph references. This source addition does not itself publish a GitHub Pages site or deploy a Vercel application.
