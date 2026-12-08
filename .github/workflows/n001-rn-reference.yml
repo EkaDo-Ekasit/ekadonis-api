@@ -4,6 +4,8 @@ on:
     branches: [n001-bridge-live]
     paths:
       - 'research/radon/**'
+      - 'research/mitochondria-vesicle-cell-time/N001_RN_REFERENCE_BRIDGE.json'
+      - 'research/mitochondria-vesicle-cell-time/tests/test_n001_noble_gas_radon_reference.py'
       - 'echo/heart/human-cell-time-organ-atlas/**/crosslinks.json'
       - 'echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json'
       - '.github/workflows/n001-rn-reference.yml'
