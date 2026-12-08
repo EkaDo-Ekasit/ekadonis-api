@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; CARBON_HYDROGEN_OXYGEN_ARGON_NEON_NOBLE_GAS_RESEARCH_CHAIN_AUTHORED; NOBLE_GAS_CI_SUCCESS",
+  "status": "APPEND_ONLY; NOBLE_GAS_SYNTHETIC_REFERENCE_DATASET_ADDED; FOUR_LAYERS_AND_FULL_UPSTREAM_CI_SUCCESS; NO_REAL_NOBLE_GAS_DATA",
   "original_terms_preserved": [
     "Humanin",
     "SHLP1–6",
@@ -469,6 +469,27 @@
       "title": "ISO 7383-2:2024 Hydrogen nanobubble dispersion — Measurement methods",
       "year": 2024,
       "scope": "GC calibration curve and headspace/pressure/temperature/solution-volume reporting context; scope is nanobubble dispersions, not a universal biological assay standard."
+    },
+    {
+      "id": "SRC_USGS_NOBLE_GAS_SOP_2015",
+      "url": "https://doi.org/10.3133/tm5A11",
+      "title": "USGS Noble Gas Laboratory Standard Operating Procedures for Dissolved Gas and Noble-Gas Isotope Measurement",
+      "year": 2015,
+      "scope": "Sample handling, extraction, purification, instrument measurement, standards and QA/QC."
+    },
+    {
+      "id": "SRC_CIAAW_BEST_ISOTOPE_MEASUREMENTS",
+      "url": "https://www.ciaaw.org/best-measurements.htm",
+      "title": "CIAAW Best Measurements of Isotopic Composition",
+      "year": null,
+      "scope": "Context for high-quality isotope-amount-ratio measurements and uncertainty reporting; not a guarantee of calibration."
+    },
+    {
+      "id": "SRC_GFZ_NOBLE_GAS_LAB_METHODS",
+      "url": "https://www.gfz.de/en/section/inorganic-and-isotope-geochemistry/infrastructure/noble-gas-lab",
+      "title": "GFZ Noble Gas Laboratory",
+      "year": null,
+      "scope": "Gas purification, cryogenic adsorption/separation, mass spectrometry and calibration with noble-gas standards."
     }
   ],
   "pending": {
@@ -1136,5 +1157,49 @@
       "upstream_existing_tests": 24,
       "total_tests": 31
     }
+  },
+  "noble_gas_synthetic_reference_dataset_module": {
+    "cycle_id": "N001-NOBLE-GAS-SYNTHETIC-REFERENCE-2026-12-08",
+    "date": "2026-12-08",
+    "classification": "SYNTHETIC_TEST_DATA",
+    "evidence_status": "SYNTHETIC_NOT_REAL_MEASUREMENT",
+    "dataset": "research/mitochondria-vesicle-cell-time/NOBLE_GAS_REFERENCE_DATASET_SYNTHETIC_2026-12-08.json",
+    "readme": "research/mitochondria-vesicle-cell-time/README_NOBLE_GAS_REFERENCE_DATASET_SYNTHETIC.md",
+    "tests": "research/mitochondria-vesicle-cell-time/tests/test_n001_noble_gas_reference_dataset.py",
+    "layers": {
+      "bulk_gas": 1,
+      "isotope_signature": 3,
+      "inventory_timeseries": 2,
+      "derived_net_inventory_intervals": 3,
+      "recovery_performance": 3
+    },
+    "upstream_chain": [
+      "O2_CO2_BASE",
+      "HYDROGEN",
+      "ARGON",
+      "NEON",
+      "NOBLE_GAS_UNIFIED"
+    ],
+    "guardrails": [
+      "All numeric values are synthetic; not empirical or certified.",
+      "Net inventory change is not gross flow.",
+      "Recovery is product/feed for each target species; purity and energy are separate.",
+      "CI success is software QC only."
+    ],
+    "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/21",
+    "workflow_run": {
+      "run_id": 48105227589,
+      "run_number": 3,
+      "conclusion": "success",
+      "url": "https://github.com/EkaDo-Ekasit/ekadonis-api/actions/runs/48105227589",
+      "tests_passed": 36
+    },
+    "rooms_updated": 6,
+    "registry_counts": {
+      "nodes": 263,
+      "relationships": 175,
+      "sources": 131
+    },
+    "status": "CI_SUCCESS; SYNTHETIC_ONLY; NO_REAL_SAMPLE_DATA"
   }
 }
