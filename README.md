@@ -28,6 +28,10 @@ This repository is the canonical, inspectable project record for NEBULA N-001: r
 
 It is the project's architectural "heart"; it is not by itself an always-on runtime, an autonomous agent, a universal credential, or a bridge to every external service or physical device.
 
+## Latest NEBULA board update
+
+- [NEBULA N-001 Board Update — Cardiac Biology & Architecture (2026-12-08)](echo/heart/NEBULA_N001_BOARD_UPDATE_2026-12-08.md) — owner-submitted snapshot; 36-source list and gate claims remain pending independent audit.
+
 ## ISL1 Gao 2019 raw-read reproduction — RUN033
 
 - [RUN033 protocol and provenance](echo/heart/isl1-epigenetic-regulatory-mechanism/symphony-run033/README_RUN033.md) — four-replicate FASTQ checksum, mm9 alignment, MACS14 peak calling, blacklist filtering, replicate consensus and coordinate-level audit. Raw reprocessing status is determined only by the GitHub Actions run and its artifacts; no forced 42% threshold.
