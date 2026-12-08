@@ -1,0 +1,58 @@
+{
+  "record_id": "NEBULA-TRAVEL-LUGGAGE-RED-001",
+  "parent_record": "NEBULA-TRAVEL-LUGGAGE-001",
+  "project": "NEBULA N-001 / ARAYA AUTO ECHO",
+  "root": "1co-TGPSC-Hold",
+  "status": "REFERENCE_ONLY",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "change_policy": "ADD_MORE_NEVER_ERASE",
+  "domain": "E-LIVING + E-MATERIALS",
+  "colorway": {
+    "selected_direction": "RED_SIGNAL",
+    "alternatives": [
+      "RED_CRIMSON",
+      "RED_BURGUNDY",
+      "RED_OXIDE",
+      "RED_PATTERN"
+    ],
+    "finish": "matte_or_fine_texture",
+    "trim": "dark_charcoal_or_black",
+    "reflective_accent": "optional_design_proposal",
+    "interior": "neutral_lining_with_red_repeat_detail",
+    "final_color_standard": "NOT_SET",
+    "hex_rgb_pantone": "NOT_ASSIGNED",
+    "physical_swatch": "REQUIRED_BEFORE_PRODUCTION"
+  },
+  "verification": [
+    "instrumental_color_measurement",
+    "uv_weathering_color_change",
+    "dry_wet_rub_transfer",
+    "abrasion_scratch_assessment",
+    "cleaning_agent_compatibility",
+    "multi_illuminant_visual_review",
+    "repair_part_color_match"
+  ],
+  "claims": {
+    "baggage_carousel_recognition": "POTENTIAL_BENEFIT_NOT_GUARANTEED",
+    "scratch_resistance": "NOT_ASSESSED",
+    "uv_fade_resistance": "NOT_ASSESSED",
+    "stain_resistance": "NOT_ASSESSED",
+    "material_durability": "NOT_ASSESSED"
+  },
+  "room_routes": [
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06"
+  ],
+  "evidence_state": "DESIGN_PROPOSAL",
+  "no_manufacture": true,
+  "no_purchase": true,
+  "no_certification_claim": true,
+  "no_airline_clearance": true,
+  "no_person_tracking": true,
+  "no_live_device_control": true
+}
