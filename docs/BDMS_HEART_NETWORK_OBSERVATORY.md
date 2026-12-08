@@ -62,3 +62,16 @@ The scheduled BDMS Heart Monitor is active with a daily flexible review target a
 
 ## Governance
 `ADD_MORE_NEVER_ERASE` · `VERIFY_BEFORE_INTEGRATION` · `USER_PROVIDED != VERIFIED` · `UNKNOWN_SOURCE = HOLD` · `PUBLIC_INFORMATION_ONLY` · `NO_PATIENT_DATA` · `NO_VERSION`
+
+
+## Network-wide review — 2026-12-08 08:24 +07
+
+The review was executed across official network-level entry points and facility heart pages in parallel, not sequentially. BDMS Investor Relations page currently states an August 2026 aggregate of 60 hospitals: Bangkok Hospital 32, Samitivej 7, Phyathai 8, Paolo 7, BNH 1, Royal International 2 and Local 3. The current page is the authoritative denominator for this pass: https://investor.bdms.co.th/en/general/bdms-network.
+
+Official facility-level pages rechecked in this pass include Bangkok Hospital Headquarter Cardiology Clinic, Bangkok Hospital Pattaya Heart Center, Phyathai 2 Heart Center, Phyathai Nawamin Heart Center, and the shared Samitivej Heart Center page naming Sukhumvit and Srinakarin. These are re-observations of existing registry facilities, not six new hospitals. Public hours are retained only where legible on official pages; Bangkok Hospital Headquarter's closing-time text is corrupted and remains HOLD.
+
+Additional source: BDMS 3Q26 Healthcare Business appendix (https://investor.bdms.co.th/storage/general-info/bdms-at-a-glance/20260226-bdms-healthcare-business-en.pdf) lists portfolio rows and an unnumbered Samitivej International Children row; its composition does not map cleanly to the current August 2026 brand totals. The BDMS hospital finder currently renders an empty result in the accessible page capture (https://www.bdms.co.th/find-hospital/), so it cannot be used as a complete machine-readable directory in this pass. Preserve the count/roster reconciliation as HOLD.
+
+Coverage denominator remains 60. Existing worklist status is 13 CONFIRMED_PUBLIC_HEART_SERVICE, 1 partial cardiac-diagnostic evidence (BNH; not a dedicated Heart Center claim), and 46 NOT_ASSESSED. NOT_ASSESSED is not NO_PUBLIC_PAGE_FOUND and never implies no service. The registry has 14 detailed facility records plus 27 named candidates; this is not a complete 60-site facility-page audit. This pass found no verified material change in services/hours/contact; snapshots below record source re-observation only.
+
+No individual doctor names, schedules, patient information, member-only appointment slots or movement data were collected. No BDMS API/EPMS access is connected. This is a dated public-source review, not continuous or real-time monitoring.
