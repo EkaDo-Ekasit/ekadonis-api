@@ -114,3 +114,11 @@ Powered pedestrian door safety is separate from vehicle gates/garage doors. No h
 - [Empty synthetic-only register](../dental-care/N001_DENTAL_SYNTHETIC_REGISTER.json)
 
 Generic dental workflow reference only. Actual patient records remain in provider-authorized secure systems.
+
+
+## N001 Cabinet Secretariat — public-information reference
+- [Research and workflow architecture](../cabinet-secretariat/N001_CABINET_SECRETARIAT_SYSTEM.md)
+- [Machine-readable specification](../cabinet-secretariat/N001_CABINET_SECRETARIAT_SYSTEM.json)
+- [Official public source register](../cabinet-secretariat/N001_CABINET_SECRETARIAT_SOURCE_REGISTER.json)
+
+Documentation only; no government system access or authority is created. Person-name reference Siri Wannari remains UNKNOWN_SOURCE/HOLD.
