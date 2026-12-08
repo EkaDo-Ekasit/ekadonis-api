@@ -120,3 +120,32 @@ VERIFY_BEFORE_INTEGRATION
 UNKNOWN_SOURCE=HOLD
 ADD_MORE_NEVER_ERASE
 SIMULATION_ONLY
+
+
+## User clarification — mitochondrial-derived peptides (MDPs)
+USER_TERM_AS_RECEIVED=Mito organelle mitochondria drive peptide
+INTERPRETED_TERM_FOR_RESEARCH=MITOCHONDRIA_DERIVED_PEPTIDES (MDPs)
+INTERPRETATION_STATUS=PROVISIONAL_TERM_MAPPING; confirm exact intended meaning if "drive peptide" means a different engineered peptide.
+
+MDPs are short bioactive microproteins encoded by short ORFs within mitochondrial DNA (mtDNA). Published MDPs commonly discussed are Humanin, MOTS-c, and SHLP1–6 (eight described peptides in the cited reviews). They are signaling/regulatory peptides associated with mitochondrial-to-cell and systemic communication; they are not MTS import sequences and should not be described as a proven mechanical "drive" for transporting an organelle.
+
+GENOMIC_ORIGIN:
+- MOTS-c: MT-RNR1 (mitochondrial 12S rRNA region)
+- Humanin and SHLP1–6: MT-RNR2 (mitochondrial 16S rRNA region)
+
+MDP_VESICLE_ASSOCIATION=RESEARCH_QUESTION; do not assume every MDP is vesicle-encapsulated or that MDP loading transports an intact mitochondrion.
+MDP_AS_CARGO=REQUIRES_DIRECT_ASSAY
+MDP_AS_SIGNAL=SUPPORTED_AS_RESEARCH_CONCEPT; physiological roles vary by peptide and model
+MTS=SEPARATE_PROTEIN_IMPORT_SIGNAL; NOT_SYNONYMOUS_WITH_MDP
+
+ADDED_REFERENCES:
+- Miller et al., J Clin Invest 2022;132(9):e158449. DOI:10.1172/JCI158449; PMID:35499074; PMCID:PMC9057581.
+- Kim et al., Am J Physiol Endocrinol Metab 2020;319:E659-E666. DOI:10.1152/ajpendo.00249.2020; PMID:32776825; PMCID:PMC7750512.
+- Mitochondrial-derived peptides: Antidiabetic functions and evolutionary perspectives. PMCID:PMC10838678 (2024).
+- Gruschus et al., Scientific Reports 2023;13:14110. DOI:10.1038/s41598-023-41053-0.
+
+EVIDENCE_LIMITS:
+- MDP biology does not establish a vesicle delivery platform by itself.
+- No complete cell-time oscillator transfer via MDPs or EVs is established here.
+- No therapeutic or clinical use is asserted.
+- Preserve "drive peptide" as the user's original wording; map to MDP provisionally, not as a verified synonym.
