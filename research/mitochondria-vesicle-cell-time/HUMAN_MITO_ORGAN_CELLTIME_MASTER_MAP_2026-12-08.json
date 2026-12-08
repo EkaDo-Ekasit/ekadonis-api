@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; CARBON_HYDROGEN_OXYGEN_ARGON_NEON_RESEARCH_AND_VALIDATION_CHAIN_AUTHORED; NEON_CI_SUCCESS",
+  "status": "APPEND_ONLY; CARBON_HYDROGEN_OXYGEN_ARGON_NEON_NOBLE_GAS_RESEARCH_CHAIN_AUTHORED; NOBLE_GAS_CI_PENDING",
   "original_terms_preserved": [
     "Humanin",
     "SHLP1–6",
@@ -1085,5 +1085,46 @@
       "upstream_validation_tests": 18,
       "total_tests": 24
     }
+  },
+  "noble_gas_unified_module": {
+    "cycle_id": "N001-NOBLE-GAS-2026-12-08",
+    "mode": "SIMULATION_ONLY",
+    "version": "NO_VERSION",
+    "engine": "research/mitochondria-vesicle-cell-time/n001_noble_gas_unified_engine.py",
+    "schema": "research/mitochondria-vesicle-cell-time/n001_noble_gas_unified_input.schema.json",
+    "tests": "research/mitochondria-vesicle-cell-time/tests/test_n001_noble_gas_unified_engine.py",
+    "atlas": "research/mitochondria-vesicle-cell-time/NOBLE_GAS_UNIFIED_ATLAS_2026-12-08.json",
+    "readme": "research/mitochondria-vesicle-cell-time/README_NOBLE_GAS_UNIFIED_ENGINE.md",
+    "workflow": ".github/workflows/n001-noble-gas-unified.yml",
+    "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/20",
+    "source_ids": [
+      "SRC_USGS_NOBLE_ISOTOPE_ABUNDANCE",
+      "SRC_USGS_HELIUM_RARE_GASES",
+      "SRC_CIAAW_ARGON_ISOTOPES",
+      "SRC_USGS_GROUNDWATER_NOBLE_GAS_METHODS",
+      "SRC_STANLEY_2009_NOBLE_GAS_METHOD",
+      "SRC_RITTER_2021_COSMOGENIC_NE",
+      "SRC_GAO_2025_HELIUM_RECOVERY",
+      "SRC_WU_2024_HELIUM_PURIFICATION",
+      "SRC_ARGON_ASU_PROCESS_REVIEW",
+      "SRC_CRYOGENIC_ASU_RARE_GAS_COPRODUCTS"
+    ],
+    "new_nodes": 7,
+    "new_relationships": 8,
+    "rooms_updated": 6,
+    "layer_separation": [
+      "BULK_GAS",
+      "ISOTOPE_SIGNATURE",
+      "INVENTORY",
+      "RECOVERY_EFFICIENCY"
+    ],
+    "guardrails": [
+      "BULK_NOT_ISOTOPE",
+      "NET_INVENTORY_NOT_GROSS_FLUX",
+      "MOLAR_RECOVERY_NOT_PURITY",
+      "MOLAR_RECOVERY_NOT_ENERGY_EFFICIENCY",
+      "NO_LOCAL_NOBLE_GAS_DATA"
+    ],
+    "status": "CODE_AUTHORED; CI_PENDING; NO_LOCAL_NOBLE_GAS_DATA"
   }
 }
