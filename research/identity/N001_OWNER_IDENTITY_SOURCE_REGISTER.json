@@ -1,0 +1,45 @@
+{
+  "record_id": "N001-OWNER-IDENTITY-SOURCES-001",
+  "state": "LIMITED_PUBLIC_SOURCE_OBSERVATIONS",
+  "sources": [
+    {
+      "id": "SOC-RECRUITMENT-2026-03-30",
+      "url": "https://www2.soc.go.th/wp-content/uploads/job-announcements/job-007.pdf",
+      "publisher": "Office of the Cabinet Secretariat",
+      "date": "2026-03-30",
+      "document_type": "recruitment applicant list",
+      "locator": "parsed lines 1402-1425",
+      "claim_scope": "exact name appears in the list",
+      "limitations": [
+        "does not establish identity equivalence to NEBULA owner",
+        "does not establish interview result or appointment"
+      ]
+    },
+    {
+      "id": "SOC-INTERVIEW-ELIGIBILITY-2026-05-25",
+      "url": "https://www2.soc.go.th/wp-content/uploads/job-announcements/job-003.pdf",
+      "publisher": "Office of the Cabinet Secretariat",
+      "date": "2026-05-25",
+      "document_type": "interview eligibility list",
+      "locator": "parsed lines 429-445",
+      "claim_scope": "exact name appears in list eligible for interview",
+      "limitations": [
+        "eligibility is not proof of interview attendance",
+        "eligibility is not proof of passing or appointment",
+        "does not establish identity equivalence to NEBULA owner"
+      ]
+    }
+  ],
+  "do_not_collect": [
+    "applicant number",
+    "national ID",
+    "date of birth",
+    "home address",
+    "phone or email",
+    "education documents",
+    "exam scores",
+    "interview scores",
+    "employment status beyond a direct authoritative source"
+  ],
+  "next_state": "HOLD for all claims beyond exact name appearance"
+}
