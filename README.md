@@ -190,3 +190,7 @@ This is a software knowledge-management analogy inspired by neuroscience, not a 
 Default mode is DISCOVERY_ONLY. No persistent cross-provider synchronization, scheduled ingestion, private payload export, or account-wide update is enabled by these files.
 
 - [Connector protocol research](research/hippocampus/HIPPOCAMPUS_CONNECTOR_PROTOCOL_RESEARCH_2026-12-09.md) — official webhook and notification lifecycle/security references.
+
+- [HIPPOCAMPUS room routing](docs/HIPPOCAMPUS_ROOM_ROUTING_2026-12-09.json) — conceptual M01–M06 mapping.
+- [HIPPOCAMPUS account-wide integration scope](docs/HIPPOCAMPUS_ACCOUNT_WIDE_INTEGRATION_SCOPE_2026-12-09.md) — discovery status, limits and staged rollout.
+- [HIPPOCAMPUS connector capability refresh](research/hippocampus/HIPPOCAMPUS_CONNECTOR_CAPABILITY_REFRESH_2026-12-09.json) — corrected provider observations.
