@@ -204,6 +204,78 @@
       "source_type": "peer_reviewed_review",
       "url": "https://www.nature.com/articles/s41576-026-00962-2",
       "scope": "Circadian timing as tissue-level regulatory network"
+    },
+    {
+      "source_id": "SRC_HUMANIN_PNAS_2001",
+      "title": "A rescue factor abolishing neuronal cell death by a wide spectrum of familial Alzheimer's disease genes and Aβ",
+      "year": 2001,
+      "source_type": "primary_research",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC33469/",
+      "scope": "Functional expression screen identified Humanin cDNA; neuronal cell protection and secretion in cultured medium."
+    },
+    {
+      "source_id": "SRC_HUMANIN_MTRNR2_2002",
+      "title": "Mitochondrial 16S rRNA gene encodes a functional peptide, a potential drug for Alzheimer's disease and target for cancer therapy",
+      "year": 2002,
+      "source_type": "primary_research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12445508/",
+      "scope": "Maps Humanin coding region to human mitochondrial 16S rRNA; translation interpreted as likely cytosolic."
+    },
+    {
+      "source_id": "SRC_MOTS_C_2015",
+      "title": "The mitochondrial-derived peptide MOTS-c promotes metabolic homeostasis and reduces obesity and insulin resistance",
+      "year": 2015,
+      "source_type": "primary_research",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4350682/",
+      "scope": "Reports 16-aa MOTS-c sORF within mitochondrial 12S rRNA (MT-RNR1), experimental mitochondrial-origin support, tissue and metabolic models."
+    },
+    {
+      "source_id": "SRC_SHLP_2016",
+      "title": "Naturally occurring mitochondrial-derived peptides are age-dependent regulators of apoptosis, insulin sensitivity, and inflammatory markers",
+      "year": 2016,
+      "source_type": "primary_research",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4925829/",
+      "scope": "In-silico discovery of six SHLP candidates in MT-RNR2, peptide assays and mouse tissue expression; SHLP5 antibody specificity could not be established."
+    },
+    {
+      "source_id": "SRC_FGF23_ADHR_2000",
+      "title": "Autosomal dominant hypophosphataemic rickets is associated with mutations in FGF23",
+      "year": 2000,
+      "source_type": "primary_research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11062477/",
+      "scope": "Positional cloning identified FGF23 mutations in ADHR; establishes human genetic association."
+    },
+    {
+      "source_id": "SRC_KLOTHO_FGFR1_FGF23_2006",
+      "title": "Klotho converts canonical FGF receptor into a specific receptor for FGF23",
+      "year": 2006,
+      "source_type": "primary_research",
+      "url": "https://www.nature.com/articles/nature05315",
+      "scope": "Renal homogenate binding, Klotho expression rescue, renal cell response and antibody inhibition; Klotho-FGFR1(IIIc) receptor complex."
+    },
+    {
+      "source_id": "SRC_FGF23_RENAL_TUBULE_2012",
+      "title": "FGF23 acts directly on renal proximal tubules to induce phosphaturia through activation of the ERK1/2-SGK1 signaling pathway",
+      "year": 2012,
+      "source_type": "primary_research",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3419258/",
+      "scope": "Renal proximal tubule αKlotho/FGFR expression and FGF23-mediated NaPi-2a downregulation."
+    },
+    {
+      "source_id": "SRC_FGF23_OSTEOCYTE_2011",
+      "title": "Parathyroid hormone receptor signaling in osteocytes increases the expression of fibroblast growth factor-23 in vitro and in vivo",
+      "year": 2011,
+      "source_type": "primary_research",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3167030/",
+      "scope": "Osteocyte-specific mouse models and osteocyte-containing cultures show regulation of FGF23 expression."
+    },
+    {
+      "source_id": "SRC_MISEV2023_PRIMARY_CONSENSUS",
+      "title": "Minimal information for studies of extracellular vesicles (MISEV2023): From basic to advanced approaches",
+      "year": 2024,
+      "source_type": "international_consensus_guideline",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10850029/",
+      "scope": "Consensus definitions, nomenclature, separation, characterization and functional study requirements; not an individual primary experiment."
     }
   ],
   "nodes": [
@@ -698,7 +770,8 @@
       "source_id": [
         "SRC_NCBI_MT_REF",
         "SRC_MDP_2020_REVIEW",
-        "SRC_MDP_2024_REVIEW"
+        "SRC_MDP_2024_REVIEW",
+        "SRC_MOTS_C_2015"
       ],
       "reference_genome": {
         "species": "Homo sapiens",
@@ -706,8 +779,8 @@
         "molecule": "mitochondrial genome",
         "status": "REFERENCE_SEQUENCE_ONLY; FEATURE_COORDINATES_REQUIRE_AUDIT"
       },
-      "evidence_grade": "U",
-      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "evidence_grade": "B",
+      "evidence_status": "PRIMARY_STUDY_SUPPORTS_MOTS_C_ORF_IN_12S_RRNA; COORDINATE_AUDIT_PENDING",
       "tissue": [],
       "cell_type": [],
       "cell_time": {
@@ -721,7 +794,8 @@
         "biological_age": null
       },
       "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
-      "species": "Homo sapiens"
+      "species": "Homo sapiens",
+      "primary_evidence": "MOTS-c 16-aa sORF reported in mitochondrial 12S rRNA; exact feature coordinates not independently aligned to NC_012920.1."
     },
     {
       "node_id": "N001:NODE:MT_RNR2",
@@ -733,7 +807,10 @@
       "source_id": [
         "SRC_NCBI_MT_REF",
         "SRC_MDP_2020_REVIEW",
-        "SRC_MDP_2024_REVIEW"
+        "SRC_MDP_2024_REVIEW",
+        "SRC_HUMANIN_PNAS_2001",
+        "SRC_HUMANIN_MTRNR2_2002",
+        "SRC_SHLP_2016"
       ],
       "reference_genome": {
         "species": "Homo sapiens",
@@ -741,8 +818,8 @@
         "molecule": "mitochondrial genome",
         "status": "REFERENCE_SEQUENCE_ONLY; FEATURE_COORDINATES_REQUIRE_AUDIT"
       },
-      "evidence_grade": "U",
-      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "evidence_grade": "B",
+      "evidence_status": "PRIMARY_STUDIES_SUPPORT_HUMANIN_AND_SHLP_CANDIDATE_ORFS; COORDINATE_AUDIT_PENDING",
       "tissue": [],
       "cell_type": [],
       "cell_time": {
@@ -756,7 +833,8 @@
         "biological_age": null
       },
       "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
-      "species": "Homo sapiens"
+      "species": "Homo sapiens",
+      "primary_evidence": "Humanin coding region mapped to mitochondrial 16S rRNA; SHLP1–6 candidate sORFs reported in same region. Exact feature coordinates not independently aligned."
     },
     {
       "node_id": "N001:NODE:HUMANIN",
@@ -768,7 +846,9 @@
       "source_id": [
         "SRC_NCBI_MT_REF",
         "SRC_MDP_2020_REVIEW",
-        "SRC_MDP_2024_REVIEW"
+        "SRC_MDP_2024_REVIEW",
+        "SRC_HUMANIN_PNAS_2001",
+        "SRC_HUMANIN_MTRNR2_2002"
       ],
       "reference_genome": {
         "species": "Homo sapiens",
@@ -776,10 +856,12 @@
         "molecule": "mitochondrial genome",
         "status": "REFERENCE_SEQUENCE_ONLY; FEATURE_COORDINATES_REQUIRE_AUDIT"
       },
-      "evidence_grade": "U",
-      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "evidence_grade": "B",
+      "evidence_status": "PRIMARY_STUDY_SUPPORTED; HUMANIN_CDNA_AND_MITOCHONDRIAL_16S_RRNA_ORIGIN_REPORTED",
       "tissue": [],
-      "cell_type": [],
+      "cell_type": [
+        "cultured neuronal cell models"
+      ],
       "cell_time": {
         "sample_collection_time": null,
         "timezone": null,
@@ -791,7 +873,11 @@
         "biological_age": null
       },
       "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
-      "species": "Homo sapiens"
+      "species": "Homo sapiens",
+      "primary_evidence": "Functional cDNA screen and independent mitochondrial 16S rRNA mapping. Do not infer clinical efficacy.",
+      "species_context": [
+        "human-derived cDNA/sequence; experimental cell systems"
+      ]
     },
     {
       "node_id": "N001:NODE:MOTS_C",
@@ -803,7 +889,8 @@
       "source_id": [
         "SRC_NCBI_MT_REF",
         "SRC_MDP_2020_REVIEW",
-        "SRC_MDP_2024_REVIEW"
+        "SRC_MDP_2024_REVIEW",
+        "SRC_MOTS_C_2015"
       ],
       "reference_genome": {
         "species": "Homo sapiens",
@@ -811,9 +898,14 @@
         "molecule": "mitochondrial genome",
         "status": "REFERENCE_SEQUENCE_ONLY; FEATURE_COORDINATES_REQUIRE_AUDIT"
       },
-      "evidence_grade": "U",
-      "evidence_status": "PENDING_SOURCE_AUDIT",
-      "tissue": [],
+      "evidence_grade": "B",
+      "evidence_status": "PRIMARY_STUDY_SUPPORTED; MT_RNR1_12S_RRNA_SORF_REPORTED",
+      "tissue": [
+        "skeletal muscle",
+        "testis",
+        "brain",
+        "heart (mouse/rat tissue panels)"
+      ],
       "cell_type": [],
       "cell_time": {
         "sample_collection_time": null,
@@ -826,7 +918,11 @@
         "biological_age": null
       },
       "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
-      "species": "Homo sapiens"
+      "species": "Homo sapiens",
+      "primary_evidence": "16-aa peptide; mitochondrial origin supported by mtDNA/RNA perturbation experiments; tissue/circulating detection reported in model systems.",
+      "species_context": [
+        "human and rodent samples; metabolic intervention experiments predominantly preclinical"
+      ]
     },
     {
       "node_id": "N001:NODE:SHLP1",
@@ -838,7 +934,8 @@
       "source_id": [
         "SRC_NCBI_MT_REF",
         "SRC_MDP_2020_REVIEW",
-        "SRC_MDP_2024_REVIEW"
+        "SRC_MDP_2024_REVIEW",
+        "SRC_SHLP_2016"
       ],
       "reference_genome": {
         "species": "Homo sapiens",
@@ -846,9 +943,13 @@
         "molecule": "mitochondrial genome",
         "status": "REFERENCE_SEQUENCE_ONLY; FEATURE_COORDINATES_REQUIRE_AUDIT"
       },
-      "evidence_grade": "U",
-      "evidence_status": "PENDING_SOURCE_AUDIT",
-      "tissue": [],
+      "evidence_grade": "B",
+      "evidence_status": "PRIMARY_STUDY_REPORTED_CANDIDATE_ORF; EXPRESSION_OR_FUNCTION_VARIES_BY_PEPTIDE",
+      "tissue": [
+        "heart",
+        "kidney",
+        "spleen (mouse)"
+      ],
       "cell_type": [],
       "cell_time": {
         "sample_collection_time": null,
@@ -861,7 +962,11 @@
         "biological_age": null
       },
       "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
-      "species": "Homo sapiens"
+      "species": "Homo sapiens",
+      "primary_evidence": "Candidate sORF reported in MT-RNR2; evidence differs by peptide and model; do not transfer SHLP2/3 functional findings to all SHLPs.",
+      "species_context": [
+        "mouse tissue expression assays; in-silico human mtDNA sORF candidates"
+      ]
     },
     {
       "node_id": "N001:NODE:SHLP2",
@@ -873,7 +978,8 @@
       "source_id": [
         "SRC_NCBI_MT_REF",
         "SRC_MDP_2020_REVIEW",
-        "SRC_MDP_2024_REVIEW"
+        "SRC_MDP_2024_REVIEW",
+        "SRC_SHLP_2016"
       ],
       "reference_genome": {
         "species": "Homo sapiens",
@@ -881,9 +987,13 @@
         "molecule": "mitochondrial genome",
         "status": "REFERENCE_SEQUENCE_ONLY; FEATURE_COORDINATES_REQUIRE_AUDIT"
       },
-      "evidence_grade": "U",
-      "evidence_status": "PENDING_SOURCE_AUDIT",
-      "tissue": [],
+      "evidence_grade": "B",
+      "evidence_status": "PRIMARY_STUDY_REPORTED_CANDIDATE_ORF; EXPRESSION_OR_FUNCTION_VARIES_BY_PEPTIDE",
+      "tissue": [
+        "liver",
+        "kidney",
+        "skeletal muscle (mouse)"
+      ],
       "cell_type": [],
       "cell_time": {
         "sample_collection_time": null,
@@ -896,7 +1006,11 @@
         "biological_age": null
       },
       "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
-      "species": "Homo sapiens"
+      "species": "Homo sapiens",
+      "primary_evidence": "Candidate sORF reported in MT-RNR2; evidence differs by peptide and model; do not transfer SHLP2/3 functional findings to all SHLPs.",
+      "species_context": [
+        "mouse tissue expression assays; in-silico human mtDNA sORF candidates"
+      ]
     },
     {
       "node_id": "N001:NODE:SHLP3",
@@ -908,7 +1022,8 @@
       "source_id": [
         "SRC_NCBI_MT_REF",
         "SRC_MDP_2020_REVIEW",
-        "SRC_MDP_2024_REVIEW"
+        "SRC_MDP_2024_REVIEW",
+        "SRC_SHLP_2016"
       ],
       "reference_genome": {
         "species": "Homo sapiens",
@@ -916,9 +1031,12 @@
         "molecule": "mitochondrial genome",
         "status": "REFERENCE_SEQUENCE_ONLY; FEATURE_COORDINATES_REQUIRE_AUDIT"
       },
-      "evidence_grade": "U",
-      "evidence_status": "PENDING_SOURCE_AUDIT",
-      "tissue": [],
+      "evidence_grade": "B",
+      "evidence_status": "PRIMARY_STUDY_REPORTED_CANDIDATE_ORF; EXPRESSION_OR_FUNCTION_VARIES_BY_PEPTIDE",
+      "tissue": [
+        "brain",
+        "spleen (mouse)"
+      ],
       "cell_type": [],
       "cell_time": {
         "sample_collection_time": null,
@@ -931,7 +1049,11 @@
         "biological_age": null
       },
       "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
-      "species": "Homo sapiens"
+      "species": "Homo sapiens",
+      "primary_evidence": "Candidate sORF reported in MT-RNR2; evidence differs by peptide and model; do not transfer SHLP2/3 functional findings to all SHLPs.",
+      "species_context": [
+        "mouse tissue expression assays; in-silico human mtDNA sORF candidates"
+      ]
     },
     {
       "node_id": "N001:NODE:SHLP4",
@@ -943,7 +1065,8 @@
       "source_id": [
         "SRC_NCBI_MT_REF",
         "SRC_MDP_2020_REVIEW",
-        "SRC_MDP_2024_REVIEW"
+        "SRC_MDP_2024_REVIEW",
+        "SRC_SHLP_2016"
       ],
       "reference_genome": {
         "species": "Homo sapiens",
@@ -951,9 +1074,12 @@
         "molecule": "mitochondrial genome",
         "status": "REFERENCE_SEQUENCE_ONLY; FEATURE_COORDINATES_REQUIRE_AUDIT"
       },
-      "evidence_grade": "U",
-      "evidence_status": "PENDING_SOURCE_AUDIT",
-      "tissue": [],
+      "evidence_grade": "B",
+      "evidence_status": "PRIMARY_STUDY_REPORTED_CANDIDATE_ORF; EXPRESSION_OR_FUNCTION_VARIES_BY_PEPTIDE",
+      "tissue": [
+        "liver",
+        "prostate (mouse)"
+      ],
       "cell_type": [],
       "cell_time": {
         "sample_collection_time": null,
@@ -966,7 +1092,11 @@
         "biological_age": null
       },
       "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
-      "species": "Homo sapiens"
+      "species": "Homo sapiens",
+      "primary_evidence": "Candidate sORF reported in MT-RNR2; evidence differs by peptide and model; do not transfer SHLP2/3 functional findings to all SHLPs.",
+      "species_context": [
+        "mouse tissue expression assays; in-silico human mtDNA sORF candidates"
+      ]
     },
     {
       "node_id": "N001:NODE:SHLP5",
@@ -978,7 +1108,8 @@
       "source_id": [
         "SRC_NCBI_MT_REF",
         "SRC_MDP_2020_REVIEW",
-        "SRC_MDP_2024_REVIEW"
+        "SRC_MDP_2024_REVIEW",
+        "SRC_SHLP_2016"
       ],
       "reference_genome": {
         "species": "Homo sapiens",
@@ -986,8 +1117,8 @@
         "molecule": "mitochondrial genome",
         "status": "REFERENCE_SEQUENCE_ONLY; FEATURE_COORDINATES_REQUIRE_AUDIT"
       },
-      "evidence_grade": "U",
-      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "evidence_grade": "B",
+      "evidence_status": "PRIMARY_STUDY_REPORTED_CANDIDATE_ORF; PEPTIDE_DETECTION_LIMITED",
       "tissue": [],
       "cell_type": [],
       "cell_time": {
@@ -1001,7 +1132,11 @@
         "biological_age": null
       },
       "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
-      "species": "Homo sapiens"
+      "species": "Homo sapiens",
+      "primary_evidence": "Candidate sORF reported in MT-RNR2; authors could not obtain a specific antibody for SHLP5, so endogenous protein validation remains limited.",
+      "species_context": [
+        "mouse tissue expression assays; in-silico human mtDNA sORF candidates"
+      ]
     },
     {
       "node_id": "N001:NODE:SHLP6",
@@ -1013,7 +1148,8 @@
       "source_id": [
         "SRC_NCBI_MT_REF",
         "SRC_MDP_2020_REVIEW",
-        "SRC_MDP_2024_REVIEW"
+        "SRC_MDP_2024_REVIEW",
+        "SRC_SHLP_2016"
       ],
       "reference_genome": {
         "species": "Homo sapiens",
@@ -1021,9 +1157,12 @@
         "molecule": "mitochondrial genome",
         "status": "REFERENCE_SEQUENCE_ONLY; FEATURE_COORDINATES_REQUIRE_AUDIT"
       },
-      "evidence_grade": "U",
-      "evidence_status": "PENDING_SOURCE_AUDIT",
-      "tissue": [],
+      "evidence_grade": "B",
+      "evidence_status": "PRIMARY_STUDY_REPORTED_CANDIDATE_ORF; EXPRESSION_OR_FUNCTION_VARIES_BY_PEPTIDE",
+      "tissue": [
+        "liver",
+        "kidney (mouse)"
+      ],
       "cell_type": [],
       "cell_time": {
         "sample_collection_time": null,
@@ -1036,7 +1175,11 @@
         "biological_age": null
       },
       "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
-      "species": "Homo sapiens"
+      "species": "Homo sapiens",
+      "primary_evidence": "Candidate sORF reported in MT-RNR2; evidence differs by peptide and model; do not transfer SHLP2/3 functional findings to all SHLPs.",
+      "species_context": [
+        "mouse tissue expression assays; in-silico human mtDNA sORF candidates"
+      ]
     },
     {
       "node_id": "N001:NODE:SHORT_OPEN_READING_FRAME",
@@ -2003,11 +2146,12 @@
         "04"
       ],
       "source_id": [
-        "SRC_MISEV2023"
+        "SRC_MISEV2023",
+        "SRC_MISEV2023_PRIMARY_CONSENSUS"
       ],
       "reference_genome": null,
       "evidence_grade": "U",
-      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "evidence_status": "PENDING_PRIMARY_BIOGENESIS_AUDIT",
       "tissue": [],
       "cell_type": [],
       "cell_time": {
@@ -2021,7 +2165,8 @@
         "biological_age": null
       },
       "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
-      "species": "Homo sapiens"
+      "species": "Homo sapiens",
+      "primary_evidence": "MISEV2023 supplies nomenclature guidance but is not a primary MVB biogenesis experiment."
     },
     {
       "node_id": "N001:NODE:EXTRACELLULAR_VESICLE",
@@ -2031,11 +2176,12 @@
         "04"
       ],
       "source_id": [
-        "SRC_MISEV2023"
+        "SRC_MISEV2023",
+        "SRC_MISEV2023_PRIMARY_CONSENSUS"
       ],
       "reference_genome": null,
-      "evidence_grade": "U",
-      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "evidence_grade": "C",
+      "evidence_status": "CONSENSUS_GUIDELINE_SUPPORTED_DEFINITION; NOT_PRIMARY_EXPERIMENT",
       "tissue": [],
       "cell_type": [],
       "cell_time": {
@@ -2049,7 +2195,11 @@
         "biological_age": null
       },
       "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
-      "species": "Homo sapiens"
+      "species": "Homo sapiens",
+      "primary_evidence": "MISEV2023 defines EVs as cell-released lipid-bilayer-delimited particles and provides research reporting standards.",
+      "limitations": [
+        "Grade C reflects consensus guidance under project rubric, not primary experimental proof of any specific EV preparation."
+      ]
     },
     {
       "node_id": "N001:NODE:SMALL_EV",
@@ -2115,11 +2265,12 @@
         "04"
       ],
       "source_id": [
-        "SRC_MISEV2023"
+        "SRC_MISEV2023",
+        "SRC_MISEV2023_PRIMARY_CONSENSUS"
       ],
       "reference_genome": null,
       "evidence_grade": "U",
-      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "evidence_status": "HOLD_BIOGENESIS_NOT_DEMONSTRATED",
       "tissue": [],
       "cell_type": [],
       "cell_time": {
@@ -2133,7 +2284,11 @@
         "biological_age": null
       },
       "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
-      "species": "Homo sapiens"
+      "species": "Homo sapiens",
+      "primary_evidence": "MISEV2023 states exosome is a biogenesis-related term requiring evidence for endosomal origin; no specific exosome preparation is audited here.",
+      "limitations": [
+        "Do not promote from U until endosomal/MVB origin is demonstrated in a defined sample."
+      ]
     },
     {
       "node_id": "N001:NODE:ECTOSOME",
@@ -2361,13 +2516,19 @@
         "05"
       ],
       "source_id": [
-        "SRC_FGF23_2023_REVIEW"
+        "SRC_FGF23_2023_REVIEW",
+        "SRC_KLOTHO_FGFR1_FGF23_2006",
+        "SRC_FGF23_RENAL_TUBULE_2012"
       ],
       "reference_genome": null,
-      "evidence_grade": "U",
-      "evidence_status": "PENDING_SOURCE_AUDIT",
-      "tissue": [],
-      "cell_type": [],
+      "evidence_grade": "B",
+      "evidence_status": "PRIMARY_STUDY_SUPPORTS_RENAL_PROXIMAL_TUBULE_FGF23_RESPONSE",
+      "tissue": [
+        "kidney"
+      ],
+      "cell_type": [
+        "renal proximal tubule epithelial cell"
+      ],
       "cell_time": {
         "sample_collection_time": null,
         "timezone": null,
@@ -2379,7 +2540,11 @@
         "biological_age": null
       },
       "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
-      "species": "Homo sapiens"
+      "species": "Homo sapiens",
+      "primary_evidence": "Renal tissue binding/response studies and direct proximal-tubule signaling data.",
+      "species_context": [
+        "renal tissue, cell and animal models"
+      ]
     },
     {
       "node_id": "N001:NODE:HEART",
@@ -2571,13 +2736,19 @@
         "05"
       ],
       "source_id": [
-        "SRC_FGF23_2023_REVIEW"
+        "SRC_FGF23_2023_REVIEW",
+        "SRC_KLOTHO_FGFR1_FGF23_2006",
+        "SRC_FGF23_RENAL_TUBULE_2012"
       ],
       "reference_genome": null,
-      "evidence_grade": "U",
-      "evidence_status": "PENDING_SOURCE_AUDIT",
-      "tissue": [],
-      "cell_type": [],
+      "evidence_grade": "B",
+      "evidence_status": "PRIMARY_STUDY_SUPPORTS_FGF23_CORECEPTOR_ROLE",
+      "tissue": [
+        "kidney"
+      ],
+      "cell_type": [
+        "renal proximal tubule epithelial cell"
+      ],
       "cell_time": {
         "sample_collection_time": null,
         "timezone": null,
@@ -2589,7 +2760,11 @@
         "biological_age": null
       },
       "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
-      "species": "Homo sapiens"
+      "species": "Homo sapiens",
+      "primary_evidence": "Klotho with FGFR1(IIIc) enables FGF23 binding/signaling; renal proximal tubule co-receptor expression reported.",
+      "species_context": [
+        "renal tissue/cell and mouse intervention models"
+      ]
     },
     {
       "node_id": "N001:NODE:FGF23",
@@ -2599,13 +2774,23 @@
         "05"
       ],
       "source_id": [
-        "SRC_FGF23_2023_REVIEW"
+        "SRC_FGF23_2023_REVIEW",
+        "SRC_FGF23_ADHR_2000",
+        "SRC_KLOTHO_FGFR1_FGF23_2006",
+        "SRC_FGF23_RENAL_TUBULE_2012",
+        "SRC_FGF23_OSTEOCYTE_2011"
       ],
       "reference_genome": null,
-      "evidence_grade": "U",
-      "evidence_status": "PENDING_SOURCE_AUDIT",
-      "tissue": [],
-      "cell_type": [],
+      "evidence_grade": "B",
+      "evidence_status": "PRIMARY_STUDIES_SUPPORT_HUMAN_GENETIC_ASSOCIATION_AND_PRECLINICAL_ENDOCRINE_FUNCTION",
+      "tissue": [
+        "bone",
+        "kidney"
+      ],
+      "cell_type": [
+        "osteocyte",
+        "renal proximal tubule epithelial cell"
+      ],
       "cell_time": {
         "sample_collection_time": null,
         "timezone": null,
@@ -2617,7 +2802,11 @@
         "biological_age": null
       },
       "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
-      "species": "Homo sapiens"
+      "species": "Homo sapiens",
+      "primary_evidence": "Human ADHR mutation study plus experimental bone/osteocyte-to-kidney signaling studies; species and model context must remain attached.",
+      "species_context": [
+        "human genetic evidence; mouse and cell-model mechanistic studies"
+      ]
     },
     {
       "node_id": "N001:NODE:VITAMIN_D",
@@ -2969,16 +3158,17 @@
         "05"
       ],
       "source_id": [
-        "SRC_FGF23_2023_REVIEW"
+        "SRC_FGF23_2023_REVIEW",
+        "SRC_FGF23_OSTEOCYTE_2011"
       ],
       "reference_genome": null,
-      "evidence_grade": "U",
-      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "evidence_grade": "B",
+      "evidence_status": "PRIMARY_STUDY_SUPPORTS_OSTEOCYTE_FGF23_EXPRESSION",
       "tissue": [
-        "bone"
+        "bone (mouse models)"
       ],
       "cell_type": [
-        "osteocyte"
+        "osteocyte (mouse models)"
       ],
       "cell_time": {
         "sample_collection_time": null,
@@ -2991,7 +3181,11 @@
         "biological_age": null
       },
       "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
-      "species": "Homo sapiens"
+      "species": "Homo sapiens",
+      "primary_evidence": "Osteocyte-specific transgenic mouse and osteocyte-containing culture data; not a claim that all human bone cells express equivalent levels.",
+      "species_context": [
+        "mouse in vivo and osteocyte-containing culture"
+      ]
     },
     {
       "node_id": "N001:NODE:DEVELOPMENTAL_TIME",
@@ -3628,11 +3822,15 @@
       "source_id": [
         "SRC_NCBI_MT_REF",
         "SRC_MDP_2020_REVIEW",
-        "SRC_MDP_2024_REVIEW"
+        "SRC_MDP_2024_REVIEW",
+        "SRC_HUMANIN_PNAS_2001",
+        "SRC_HUMANIN_MTRNR2_2002"
       ],
-      "evidence_grade": "U",
-      "evidence_status": "PENDING_SOURCE_AUDIT",
-      "validation_notes": [],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_PRIMARY_STUDIES; MODEL_CONTEXT_RETAINED",
+      "validation_notes": [
+        "Primary studies support Humanin cDNA/function and mapping to mitochondrial 16S rRNA. Coordinate/sequence alignment remains pending."
+      ],
       "preserved_original": true
     },
     {
@@ -3654,11 +3852,14 @@
       "source_id": [
         "SRC_NCBI_MT_REF",
         "SRC_MDP_2020_REVIEW",
-        "SRC_MDP_2024_REVIEW"
+        "SRC_MDP_2024_REVIEW",
+        "SRC_SHLP_2016"
       ],
-      "evidence_grade": "U",
-      "evidence_status": "PENDING_SOURCE_AUDIT",
-      "validation_notes": [],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_PRIMARY_STUDIES; MODEL_CONTEXT_RETAINED",
+      "validation_notes": [
+        "Primary study reports six candidate sORFs in mitochondrial 16S rRNA; SHLP5 endogenous detection limited; alias expands to six individual nodes."
+      ],
       "preserved_original": true
     },
     {
@@ -3675,11 +3876,14 @@
       "source_id": [
         "SRC_NCBI_MT_REF",
         "SRC_MDP_2020_REVIEW",
-        "SRC_MDP_2024_REVIEW"
+        "SRC_MDP_2024_REVIEW",
+        "SRC_MOTS_C_2015"
       ],
-      "evidence_grade": "U",
-      "evidence_status": "PENDING_SOURCE_AUDIT",
-      "validation_notes": [],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_PRIMARY_STUDIES; MODEL_CONTEXT_RETAINED",
+      "validation_notes": [
+        "Primary study reports a 16-aa sORF within mitochondrial 12S rRNA; independent coordinate alignment pending."
+      ],
       "preserved_original": true
     },
     {
@@ -3951,11 +4155,14 @@
       "relation_type": "BIOGENESIS_CANDIDATE_REQUIRES_EVIDENCE",
       "normalized_relation_type": "BIOGENESIS_CANDIDATE_REQUIRES_EVIDENCE",
       "source_id": [
-        "SRC_MISEV2023"
+        "SRC_MISEV2023",
+        "SRC_MISEV2023_PRIMARY_CONSENSUS"
       ],
       "evidence_grade": "U",
-      "evidence_status": "PENDING_REVIEW",
-      "validation_notes": [],
+      "evidence_status": "HOLD_BIOGENESIS_NOT_DEMONSTRATED",
+      "validation_notes": [
+        "Exosome is biogenesis-defined. Require evidence that the studied EVs arise from endosomal intraluminal vesicles released via MVB; generic EV isolation or size alone is insufficient."
+      ],
       "preserved_original": true
     },
     {
@@ -4023,11 +4230,14 @@
       "relation_type": "REQUIRED_CHARACTERIZATION",
       "normalized_relation_type": "REQUIRED_CHARACTERIZATION",
       "source_id": [
-        "SRC_MISEV2023"
+        "SRC_MISEV2023",
+        "SRC_MISEV2023_PRIMARY_CONSENSUS"
       ],
-      "evidence_grade": "U",
-      "evidence_status": "PENDING_REVIEW",
-      "validation_notes": [],
+      "evidence_grade": "C",
+      "evidence_status": "CONSENSUS_GUIDELINE_SUPPORTED",
+      "validation_notes": [
+        "MISEV2023 supports reporting of EV characterization and cargo; guideline-level evidence, not proof of any individual preparation."
+      ],
       "preserved_original": true
     },
     {
@@ -4064,8 +4274,10 @@
         "SRC_FGF23_2023_REVIEW"
       ],
       "evidence_grade": "U",
-      "evidence_status": "PENDING_REVIEW",
-      "validation_notes": [],
+      "evidence_status": "HOLD_DIRECTIONALITY_AND_EDGE_SEMANTICS",
+      "validation_notes": [
+        "Do not interpret this as kidney producing FGF23. Kidney-derived signals can regulate bone FGF23 in selected contexts, but this edge's current label/meaning is unresolved; retain original record without promoting."
+      ],
       "preserved_original": true
     },
     {
@@ -4080,11 +4292,14 @@
       "relation_type": "CO_RECEPTOR_DEPENDENT_SIGNALING",
       "normalized_relation_type": "CO_RECEPTOR_DEPENDENT_SIGNALING",
       "source_id": [
-        "SRC_FGF23_2023_REVIEW"
+        "SRC_FGF23_2023_REVIEW",
+        "SRC_KLOTHO_FGFR1_FGF23_2006"
       ],
-      "evidence_grade": "U",
-      "evidence_status": "PENDING_REVIEW",
-      "validation_notes": [],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_PRIMARY_STUDIES; MODEL_CONTEXT_RETAINED",
+      "validation_notes": [
+        "Klotho converts FGFR1(IIIc) into a functional FGF23 receptor complex in experimental systems."
+      ],
       "preserved_original": true
     },
     {
@@ -4386,12 +4601,14 @@
       "relation_type": "HORMONE_PRODUCTION",
       "normalized_relation_type": "HORMONE_PRODUCTION",
       "source_id": [
-        "SRC_FGF23_2023_REVIEW"
+        "SRC_FGF23_2023_REVIEW",
+        "SRC_FGF23_OSTEOCYTE_2011"
       ],
-      "evidence_grade": "C",
-      "evidence_status": "SUPPORTED_BY_SECONDARY_REVIEW_PENDING_PRIMARY_AUDIT",
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_PRIMARY_STUDIES; MODEL_CONTEXT_RETAINED",
       "validation_notes": [
-        "Review identifies osteocytes/osteoblasts in bone as the predominant FGF23 source."
+        "Review identifies osteocytes/osteoblasts in bone as the predominant FGF23 source.",
+        "Osteocyte-specific mouse models and osteocyte-containing cultures support FGF23 expression/regulation."
       ],
       "preserved_original": false
     },
@@ -4407,12 +4624,15 @@
       "relation_type": "ENDOCRINE_TARGET_RESPONSE",
       "normalized_relation_type": "ENDOCRINE_TARGET_RESPONSE",
       "source_id": [
-        "SRC_FGF23_2023_REVIEW"
+        "SRC_FGF23_2023_REVIEW",
+        "SRC_KLOTHO_FGFR1_FGF23_2006",
+        "SRC_FGF23_RENAL_TUBULE_2012"
       ],
-      "evidence_grade": "C",
-      "evidence_status": "SUPPORTED_BY_SECONDARY_REVIEW_PENDING_PRIMARY_AUDIT",
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_PRIMARY_STUDIES; MODEL_CONTEXT_RETAINED",
       "validation_notes": [
-        "FGF23 acts on renal FGFR/α-Klotho complexes to regulate phosphate handling and active vitamin D."
+        "FGF23 acts on renal FGFR/α-Klotho complexes to regulate phosphate handling and active vitamin D.",
+        "Renal binding/response and proximal-tubule signaling experiments support FGF23 action; not a claim of clinical efficacy."
       ],
       "preserved_original": false
     }
