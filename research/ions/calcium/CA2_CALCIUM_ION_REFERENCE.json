@@ -1,0 +1,190 @@
+{
+  "schema": "N001_ION_REFERENCE",
+  "record_id": "N001-CA2-REF-001",
+  "status": "REFERENCE_ONLY",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "subject": {
+    "element": "Calcium",
+    "symbol": "Ca",
+    "atomic_number": 20,
+    "standard_atomic_weight": "40.078",
+    "ion": "Ca2+",
+    "ion_name": "calcium(II) cation",
+    "oxidation_state": "+2",
+    "charge": "2+",
+    "distinction": "Ca2+ is the divalent calcium ion. Elemental calcium metal, free ionized calcium, protein-bound calcium, and calcium salts/minerals are different chemical or physiological forms."
+  },
+  "species_firewall": [
+    {
+      "formula": "Ca",
+      "name": "elemental calcium metal",
+      "distinction": "neutral metallic element; not the physiological circulating ion"
+    },
+    {
+      "formula": "Ca2+",
+      "name": "calcium(II) cation",
+      "distinction": "divalent cation; free/ionized calcium is biologically active in many extracellular and intracellular processes"
+    },
+    {
+      "formula": "CaCO3",
+      "name": "calcium carbonate",
+      "distinction": "distinct mineral/salt; not equivalent to free Ca2+"
+    },
+    {
+      "formula": "Ca3(PO4)2",
+      "name": "tricalcium phosphate",
+      "distinction": "distinct phosphate salt"
+    },
+    {
+      "formula": "Ca10(PO4)6(OH)2",
+      "name": "hydroxyapatite",
+      "distinction": "major mineral phase of bone and teeth; not free cytosolic Ca2+"
+    },
+    {
+      "formula": "protein-bound Ca",
+      "name": "protein-associated calcium",
+      "distinction": "for example albumin-bound fraction in plasma; not the free ionized fraction"
+    }
+  ],
+  "reference_properties": {
+    "group": 2,
+    "period": 4,
+    "block": "s",
+    "common_oxidation_state": "+2",
+    "atomic_weight_source": "RSC / PubChem",
+    "note": "Calcium metal reacts with air and water; this reference is about physiological Ca2+ and does not provide metal-handling procedures."
+  },
+  "physiology": {
+    "body_distribution": "Approximately 99% of total body calcium is stored in the skeleton, largely in hydroxyapatite. The remaining fraction is distributed in extracellular fluid and soft tissues.",
+    "serum_fractions": "Circulating calcium is present as ionized (free), protein-bound, and complexed fractions. Ionized calcium is the biologically active fraction; proportions depend on physiology and pH.",
+    "roles": [
+      "skeletal mineralization and teeth",
+      "skeletal, smooth, and cardiac muscle contraction",
+      "neuromuscular transmission and neuronal signaling",
+      "blood coagulation",
+      "hormone and neurotransmitter secretion",
+      "intracellular second-messenger signaling",
+      "enzyme regulation and cell processes"
+    ],
+    "endocrine_homeostasis": "Calcium balance is regulated through coordinated actions of parathyroid hormone (PTH), vitamin D metabolites including calcitriol, kidney handling, intestinal absorption, and bone remodeling; calcitonin has a context-dependent contribution.",
+    "evidence_boundary": "General Ca2+ physiology does not establish a specific calcium-dependent effect on any individual N001 peptide, mitochondrial pathway, vesicle, organ, or disease."
+  },
+  "cellular_signaling": {
+    "gradient": "Resting free cytosolic Ca2+ is typically maintained around ~100 nM, far below extracellular levels commonly around ~1–2 mM. Values vary by cell type, compartment, and measurement method; these are broad reference magnitudes, not clinical reference intervals.",
+    "sources": "Ca2+ signals arise from extracellular entry and release from intracellular stores, especially endoplasmic/sarcoplasmic reticulum.",
+    "entry_channels": [
+      "voltage-gated calcium channels",
+      "ligand/receptor-operated calcium channels",
+      "store-operated calcium entry"
+    ],
+    "intracellular_release": [
+      "IP3 receptors",
+      "ryanodine receptors"
+    ],
+    "clearance_and_storage": [
+      "PMCA",
+      "SERCA",
+      "Na+/Ca2+ exchangers",
+      "intracellular buffers and organelle uptake"
+    ],
+    "organelle_context": "Mitochondria can take up and buffer Ca2+ in a context-dependent manner; the ER and mitochondria form regulated contact/signaling interfaces. This does not imply that all calcium entering cells is routed to mitochondria or vesicles."
+  },
+  "clinical_laboratory_context": {
+    "measures": [
+      "total serum calcium",
+      "ionized calcium",
+      "albumin (for contextual interpretation)",
+      "phosphate",
+      "magnesium",
+      "creatinine/eGFR",
+      "PTH",
+      "25-hydroxyvitamin D when clinically indicated"
+    ],
+    "interpretation": "Total calcium includes ionized, protein-bound, and complexed fractions. Ionized calcium is directly measured when clinically needed and is sensitive to sample handling and pH. Albumin-adjustment formulas are estimates and may be unreliable in some clinical settings; interpret with local method-specific ranges and clinical context.",
+    "quality_fields": [
+      "specimen_type",
+      "collection_time",
+      "collection_and_transport_conditions",
+      "anaerobic_handling_if_required_by_method",
+      "sample_pH_or_air_exposure_flag",
+      "method",
+      "units",
+      "reference_interval",
+      "albumin",
+      "hemolysis_flag",
+      "calibration_QA_QC",
+      "uncertainty",
+      "laboratory"
+    ],
+    "boundary": "This reference is not a diagnostic algorithm, treatment plan, or individual calcium supplement recommendation."
+  },
+  "safety": {
+    "low_calcium": "Low ionized calcium can increase neuromuscular excitability; symptoms can include perioral or extremity tingling and muscle spasms. Severe symptoms require urgent clinical assessment.",
+    "high_calcium": "Hypercalcemia can affect renal, gastrointestinal, neurologic, and cardiac function; clinical assessment is required.",
+    "excess_intake": "Excessive calcium intake, particularly from supplements in some contexts, can cause adverse effects and interact with medications. Do not infer an individual dose from this reference.",
+    "boundary": "No self-treatment instructions, supplement dosing, or emergency treatment protocols."
+  },
+  "evidence_governance": {
+    "source_priority": "Official health agencies, NCBI/Bookshelf clinical references, primary research and validated laboratory methods.",
+    "measured_vs_synthetic": "Measured observations and SYNTHETIC test fixtures must remain separate. Synthetic values are test-only and must never be presented as patient or laboratory observations.",
+    "provenance_fields": [
+      "source",
+      "retrieval_date",
+      "chemical_species",
+      "matrix_or_compartment",
+      "units",
+      "method",
+      "reference_conditions",
+      "uncertainty",
+      "lineage"
+    ],
+    "unknown_source": "HOLD"
+  },
+  "crosslink_policy": {
+    "permitted": "Evidence-linked conceptual cross-references to N001 bone/mineral, phosphate balance, kidney, intestine, PTH/vitamin D, muscle/heart, neuron, ER, mitochondria, vesicle, and cell-time rooms.",
+    "prohibited": "No inferred direct peptide binding, vesicle cargo transport, mitochondrial delivery route, causal signaling, therapeutic effect, or disease mechanism without direct evidence."
+  },
+  "safety_exclusions": [
+    "NO_CALCIUM_METAL_OR_SALT_SYNTHESIS_OR_PREPARATION",
+    "NO_EXTRACTION_OR_PURIFICATION_PROCEDURES",
+    "NO_UNVERIFIED_SUPPLEMENT_DOSING_OR_TREATMENT",
+    "NO_DIAGNOSIS_FROM_SINGLE_LAB_MARKER",
+    "NO_CLINICAL_SAMPLE_HANDLING_PROTOCOLS",
+    "NO_PHYSICAL_LAB_EXECUTION"
+  ],
+  "lineage": "ADD_MORE_NEVER_ERASE",
+  "provenance": [
+    {
+      "organization": "NIH Office of Dietary Supplements",
+      "title": "Calcium — Health Professional Fact Sheet",
+      "url": "https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/"
+    },
+    {
+      "organization": "NCBI Bookshelf / StatPearls",
+      "title": "Physiology, Calcium",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK482128/"
+    },
+    {
+      "organization": "NCBI Bookshelf",
+      "title": "Calcium Homeostasis and Disorders: An Integrated Clinical and Laboratory Approach",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK557683/"
+    },
+    {
+      "organization": "NCBI Bookshelf",
+      "title": "Ca2+ Signaling",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK27950/"
+    },
+    {
+      "organization": "Royal Society of Chemistry",
+      "title": "Calcium element information",
+      "url": "https://periodic-table.rsc.org/element/20"
+    },
+    {
+      "organization": "PubChem",
+      "title": "Calcium Cation",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/calcium_ion"
+    }
+  ],
+  "validation": "Source-attributed general reference. Laboratory interpretation requires method-specific reference intervals, suitable specimen handling, and qualified professional judgment."
+}
