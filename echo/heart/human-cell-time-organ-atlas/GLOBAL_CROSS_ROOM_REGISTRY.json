@@ -14208,13 +14208,28 @@
       "NO_AUTOMATIC_CROSS_ROOM_PROMOTION",
       "MAIN_UNTOUCHED"
     ],
-    "status": "CODE_AUTHORED; CI_PENDING"
+    "status": "CI_SUCCESS; ROBUSTNESS_TESTS_26_PASS; UPSTREAM_VALIDATION_TESTS_24_PASS; TOTAL_50_PASS",
+    "workflow_run": {
+      "run_id": 48108378278,
+      "conclusion": "success",
+      "head_sha": "b9f08a5beb66ad863c239a2348e5346a58c23daa",
+      "url": "https://github.com/EkaDo-Ekasit/ekadonis-api/actions/runs/48108378278",
+      "robustness_tests": 26,
+      "upstream_tests": 24,
+      "total_tests": 50
+    }
   },
   "status_history": [
     {
       "cycle_id": "N001-NOBLE-GAS-ROBUSTNESS-2026-12-08",
       "status": "APPENDED_TO_SIX_ROOM_CROSSLINKS; CI_PENDING",
       "branch": "n001-bridge-live"
+    },
+    {
+      "cycle_id": "N001-NOBLE-GAS-ROBUSTNESS-2026-12-08",
+      "status": "CI_SUCCESS_50_TESTS_PASS; SIX_ROOM_HOLD_CROSSLINKS_APPENDED",
+      "branch": "n001-bridge-live",
+      "workflow_run": 48108378278
     }
   ]
 }
