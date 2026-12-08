@@ -63,3 +63,9 @@ Thai reference: https://www.tmd.go.th/info/พายุฝนฟ้าคะน�
 - [ ] Keep simulation fixtures separate from real observations.
 - [ ] Review safety copy against current Thai official guidance.
 - [ ] Confirm room mapping before any cross-repository rollout.
+
+## Cross-module integration — GOLDEN SOUND JUNCTION
+
+The companion sound hub is defined at [research/golden-sound-junction/README.md](../golden-sound-junction/README.md). It handles thunder audio as one natural-sound category and provides provenance-aware waveform, spectrum, time-frequency, echo/resonance and audiovisual timing analysis.
+
+The sound hub does not infer exact strike location from thunder loudness or delay, and it does not replace lightning safety guidance. Recorded audio, calibrated measurements and synthetic audio remain distinct data classes.
