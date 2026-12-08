@@ -239,5 +239,36 @@
       "type": "primary_methods",
       "scope": "Hydrogen detection in complex gas mixtures and GC method limitations."
     }
-  ]
+  ],
+  "data_validation_engine": {
+    "cycle_id": "N001-HYDROGEN-DATA-VALIDATION-2026-12-08",
+    "status": "CODE_AUTHORED; CI_NOT_YET_VERIFIED; NO_EXPERIMENTAL_DATA",
+    "engine_path": "n001_hydrogen_data_validation.py",
+    "schema_path": "n001_hydrogen_validation_input.schema.json",
+    "tests_path": "tests/test_n001_hydrogen_data_validation.py",
+    "workflow_path": ".github/workflows/n001-integrated-o2-co2-h2-validation.yml",
+    "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/15",
+    "validation_domains": [
+      "H2 inventory",
+      "separate gross production and uptake",
+      "gas composition",
+      "calibration via base engine",
+      "hydrogenase evidence levels",
+      "hydrogen atom balance"
+    ],
+    "source_ids": [
+      "SRC_H2_GC_HYDROGENASE_NATIVE_2026",
+      "SRC_GUT_HYDROGENASE_GC_2025",
+      "SRC_BIOH2_ANALYTICAL_PROCEDURES_2021",
+      "SRC_BIOH2_STANDARDIZED_PROTOCOL_2020",
+      "SRC_H2_GAS_QUANTIFICATION_REVIEW_2023",
+      "SRC_ISO7383_2_2024"
+    ],
+    "limitations": [
+      "Net inventory flux is not gross production or gross uptake.",
+      "Hydrogenase genes/transcripts/proteins do not quantify H2 flux.",
+      "Hydrogen atom balance is in mol H atoms and requires full boundary accounting.",
+      "No experimental data, calibration or CI success is claimed."
+    ]
+  }
 }
