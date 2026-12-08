@@ -84,3 +84,10 @@ Documentation pointer only. This entrance-canopy record does not grant access to
 - [Test-field guide](../../../../research/access/N001_DOOR_TEST_VALUES.md)
 
 Documentation pointer only. This register does not alter biological timing or aging records. Door-test timestamps and values are engineering test metadata, not biological clocks.
+
+
+## N001 Force Auto Door — external safety reference
+- [Safety research and workflow](../../../../research/automatic-door/N001_FORCE_AUTO_DOOR.md)
+- [Machine-readable specification](../../../../research/automatic-door/N001_FORCE_AUTO_DOOR_SYSTEM.json)
+
+Documentation pointer only. This room receives no door-control capability, no biological evidence and no biological data changes. Hardware actuation is explicitly disabled.

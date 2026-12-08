@@ -1,0 +1,33 @@
+name: N001 Automatic Door Record Validation
+
+on:
+  push:
+    branches:
+      - n001-force-auto-door-20261209
+    paths:
+      - "research/automatic-door/**"
+      - "scripts/auto_door_record.py"
+      - "tests/test_auto_door_record.py"
+      - ".github/workflows/n001_auto_door_validation.yml"
+  pull_request:
+    paths:
+      - "research/automatic-door/**"
+      - "scripts/auto_door_record.py"
+      - "tests/test_auto_door_record.py"
+      - ".github/workflows/n001_auto_door_validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run synthetic automatic-door record tests
+        run: python -m unittest discover -s tests -p "test_auto_door_record.py" -v
+      - name: Compile validator
+        run: python -m py_compile scripts/auto_door_record.py
