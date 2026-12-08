@@ -46,3 +46,11 @@ Energy, redox and ion datasets require explicit read/write scopes; no credential
 - [Machine-readable policy](../../../../research/access/N001_DOOR_LATCH_SYSTEM.json)
 
 Energy, redox and ion datasets require request-level authorization; a simulated latch state never grants assay or physiological data access. The current module is simulation-only and never actuates a real resource.
+
+
+## N001 Door Direction — additive reference
+
+- [Machine-readable specification](../../../../research/access/N001_DOOR_DIRECTION_SYSTEM.json)
+- [Research and simulation note](../../../../research/access/N001_DOOR_DIRECTION.md)
+
+Record physical orientation and logical ingress/egress separately. Unknown viewing side, swing or flow direction remains HOLD. This documentation does not change room permissions, biological evidence status or runtime behavior; physical orientation never grants data access.

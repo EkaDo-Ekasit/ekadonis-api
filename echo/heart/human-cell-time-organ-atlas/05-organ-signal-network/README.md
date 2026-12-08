@@ -46,3 +46,11 @@ Cross-organ signal records require least-privilege scopes and a verified identit
 - [Machine-readable policy](../../../../research/access/N001_DOOR_LATCH_SYSTEM.json)
 
 Cross-organ signal records require verified subject context, explicit lock-policy ALLOW and exact scope; unknown context stays on HOLD. The current module is simulation-only and never actuates a real resource.
+
+
+## N001 Door Direction — additive reference
+
+- [Machine-readable specification](../../../../research/access/N001_DOOR_DIRECTION_SYSTEM.json)
+- [Research and simulation note](../../../../research/access/N001_DOOR_DIRECTION.md)
+
+Record physical orientation and logical ingress/egress separately. Unknown viewing side, swing or flow direction remains HOLD. This documentation does not change room permissions, biological evidence status or runtime behavior; physical orientation never grants data access.
