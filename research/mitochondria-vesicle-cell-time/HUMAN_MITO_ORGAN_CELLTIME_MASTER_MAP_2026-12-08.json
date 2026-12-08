@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; CO2_WATER_O2_PHOTOSYNTHESIS_ATLAS_APPENDED; O2_CO2_ISOTOPE_MEASUREMENT_SYSTEM_APPENDED",
+  "status": "APPEND_ONLY; CO2_WATER_O2_PHOTOSYNTHESIS_ATLAS_APPENDED; O2_CO2_ISOTOPE_MEASUREMENT_SYSTEM_APPENDED; N001_DATA_VALIDATION_ENGINE_APPENDED",
   "original_terms_preserved": [
     "Humanin",
     "SHLP1–6",
@@ -746,6 +746,64 @@
         "year": 2024,
         "url": "https://pubmed.ncbi.nlm.nih.gov/38688041/",
         "scope": "Contested interpretation; retain as replication-required."
+      }
+    ]
+  },
+  "data_validation_engine": {
+    "cycle_id": "N001-DATA-VALIDATION-ENGINE-2026-12-08",
+    "mode": "SIMULATION_ONLY",
+    "status": "CODE_AND_TESTS_ADDED; NOT_EXECUTED_IN_GITHUB_ACTIONS_YET",
+    "engine_path": "research/mitochondria-vesicle-cell-time/n001_data_validation_engine.py",
+    "schema_path": "research/mitochondria-vesicle-cell-time/n001_data_validation_input.schema.json",
+    "readme_path": "research/mitochondria-vesicle-cell-time/README_DATA_VALIDATION_ENGINE.md",
+    "tests_path": "research/mitochondria-vesicle-cell-time/tests/test_n001_data_validation_engine.py",
+    "workflow_path": ".github/workflows/n001-data-validation-engine.yml",
+    "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/13",
+    "validation_domains": [
+      "RAW_TIME_SERIES",
+      "CALIBRATION",
+      "ISOTOPE_CORRECTION",
+      "ELEMENTAL_MASS_BALANCE"
+    ],
+    "guardrails": [
+      "NO_UNIVERSAL_O2_TO_CO2_RATIO",
+      "NET_O2_NOT_GROSS_EVOLUTION",
+      "NET_CO2_NOT_GROSS_FIXATION",
+      "INSTRUMENT_SPECIFIC_ISOTOPE_MATRIX_REQUIRED",
+      "PASS_IS_NOT_BIOLOGICAL_PROOF"
+    ],
+    "sources": [
+      {
+        "source_id": "SRC_GAS_EXCHANGE_BEST_PRACTICE_2024",
+        "title": "A guide to photosynthetic gas exchange measurements: Fundamental principles, best practice and potential pitfalls",
+        "year": 2024,
+        "source_type": "peer_reviewed_review",
+        "url": "https://doi.org/10.1111/pce.14815",
+        "scope": "IRGA calibration, drift, leaks, chamber conditions and interpretation."
+      },
+      {
+        "source_id": "SRC_O2_EVOLUTION_METHODS_2024",
+        "title": "Measurements of Oxygen Evolution in Photosynthesis",
+        "year": 2024,
+        "source_type": "peer_reviewed_methods",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38649570/",
+        "scope": "Clark-type electrode and MIMS methods for O2 evolution."
+      },
+      {
+        "source_id": "SRC_LEAF_ISOTOPE_MIMS_2024",
+        "title": "Stable isotope MIMS measurements of O2 uptake and evolution in leaves",
+        "year": 2024,
+        "source_type": "peer_reviewed_methods",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38649571/",
+        "scope": "Isotope MIMS measurement and O2 exchange."
+      },
+      {
+        "source_id": "SRC_TIME_RESOLVED_MIMS_ISOTOPE_2013",
+        "title": "Studying the oxidation of water to molecular oxygen by time-resolved MIMS",
+        "year": 2013,
+        "source_type": "peer_reviewed_methods",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2013.00473/full",
+        "scope": "O2 isotopologues and time-resolved isotope analysis."
       }
     ]
   }
