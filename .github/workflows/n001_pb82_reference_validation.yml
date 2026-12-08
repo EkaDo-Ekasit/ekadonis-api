@@ -1,0 +1,27 @@
+name: N001 Pb-82 Reference Validation
+on:
+  pull_request:
+    paths:
+      - "research/elements/lead/**"
+      - "scripts/validate_pb82_reference.py"
+      - "tests/test_pb82_reference.py"
+      - ".github/workflows/n001_pb82_reference_validation.yml"
+  push:
+    branches: ["n001-lead-pb82-reference-20261209"]
+    paths:
+      - "research/elements/lead/**"
+      - "scripts/validate_pb82_reference.py"
+      - "tests/test_pb82_reference.py"
+      - ".github/workflows/n001_pb82_reference_validation.yml"
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest discover -s tests -p "test_pb82_reference.py" -v
+      - run: python scripts/validate_pb82_reference.py
