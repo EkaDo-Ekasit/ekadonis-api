@@ -157,3 +157,7 @@ See the governance charter for the complete action matrix and current observed s
 - [Vehicle / container / house transport model](research/transport/N001_TRANSPORT_SYSTEM.md) — simulation-only evidence workflow for vehicle compatibility, container handling, house-module lifting, route and site gates.
 
 - [Transport asset intake register](research/transport/N001_TRANSPORT_ASSET_REGISTER.json) — empty evidence-led template; no actual asset data entered.
+
+
+## N001 Roof Leak Repair
+- [Service workflow and research](research/roof-repair/N001_ROOF_LEAK_REPAIR.md) — intake, diagnosis, quotation, safety, repair verification and handover.
