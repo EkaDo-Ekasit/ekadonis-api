@@ -18,3 +18,8 @@ Use stable uppercase IDs. Each relationship must state its type, evidence refere
 
 ## Parent index
 [Six-room architecture](../SIX_ROOM_ARCHITECTURE.md)
+
+## BTC HAGFISH cross-domain boundary — 2026-12-09
+- [NEBULA BTC HAGFISH specification](../../../../research/btc/NEBULA_BTC_HAGFISH_001.md)
+- Relation: DATA_PROVENANCE_ONLY. Market/network events are not hormones, cytokines, neural impulses or physiological organ signals.
+- Do not infer health, behavior or biological state from BTC activity.
