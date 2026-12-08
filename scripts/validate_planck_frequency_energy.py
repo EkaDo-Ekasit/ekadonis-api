@@ -52,6 +52,14 @@ def main() -> int:
     assert probe["unit"] is None
     assert probe["physical_time_confirmed"] is False
 
+    coordinate = data["coordinate_crosscheck_11_61"]
+    wavelength_m = Decimal(coordinate["independent_calculation"]["wavelength_m"])
+    c = Decimal(coordinate["source_constant_C_LIGHT_m_s"])
+    frequency_thz = c / wavelength_m / Decimal("1e12")
+    assert frequency_thz.quantize(Decimal("0.0001")) == Decimal("25.8219")
+    assert coordinate["source_fields"]["wavelength_um"] == "11.61"
+    assert coordinate["user_intent_confirmed"] is False
+
     assert data["validation"]["synthetic_fixture"] is True
     assert data["validation"]["measured_data"] is False
     unknown = data["unclassified_numeric_series"]
