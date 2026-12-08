@@ -7,7 +7,7 @@
   "nodes": [
     {
       "id": "MT-RNR1",
-      "status": "PENDING_SOURCE_AUDIT",
+      "status": "PRIMARY_STUDY_SUPPORTS_MOTS_C_ORF_IN_12S_RRNA; COORDINATE_AUDIT_PENDING",
       "global_node_id": "N001:NODE:MT_RNR1",
       "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:MT_RNR1",
       "evidence_grade": "B",
@@ -22,7 +22,7 @@
     },
     {
       "id": "MT-RNR2",
-      "status": "PENDING_SOURCE_AUDIT",
+      "status": "PRIMARY_STUDIES_SUPPORT_HUMANIN_AND_SHLP_CANDIDATE_ORFS; COORDINATE_AUDIT_PENDING",
       "global_node_id": "N001:NODE:MT_RNR2",
       "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:MT_RNR2",
       "evidence_grade": "B",
@@ -39,7 +39,7 @@
     },
     {
       "id": "HUMANIN",
-      "status": "PENDING_SOURCE_AUDIT",
+      "status": "PRIMARY_STUDY_SUPPORTED; HUMANIN_CDNA_AND_MITOCHONDRIAL_16S_RRNA_ORIGIN_REPORTED",
       "global_node_id": "N001:NODE:HUMANIN",
       "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:HUMANIN",
       "evidence_grade": "B",
@@ -55,7 +55,7 @@
     },
     {
       "id": "MOTS-c",
-      "status": "PENDING_SOURCE_AUDIT",
+      "status": "PRIMARY_STUDY_SUPPORTED; MT_RNR1_12S_RRNA_SORF_REPORTED",
       "global_node_id": "N001:NODE:MOTS_C",
       "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:MOTS_C",
       "evidence_grade": "B",
@@ -70,7 +70,7 @@
     },
     {
       "id": "SHLP1",
-      "status": "PENDING_SOURCE_AUDIT",
+      "status": "PRIMARY_STUDY_REPORTED_CANDIDATE_ORF; EXPRESSION_OR_FUNCTION_VARIES_BY_PEPTIDE",
       "global_node_id": "N001:NODE:SHLP1",
       "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:SHLP1",
       "evidence_grade": "B",
@@ -85,7 +85,7 @@
     },
     {
       "id": "SHLP2",
-      "status": "PENDING_SOURCE_AUDIT",
+      "status": "PRIMARY_STUDY_REPORTED_CANDIDATE_ORF; EXPRESSION_OR_FUNCTION_VARIES_BY_PEPTIDE",
       "global_node_id": "N001:NODE:SHLP2",
       "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:SHLP2",
       "evidence_grade": "B",
@@ -100,7 +100,7 @@
     },
     {
       "id": "SHLP3",
-      "status": "PENDING_SOURCE_AUDIT",
+      "status": "PRIMARY_STUDY_REPORTED_CANDIDATE_ORF; EXPRESSION_OR_FUNCTION_VARIES_BY_PEPTIDE",
       "global_node_id": "N001:NODE:SHLP3",
       "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:SHLP3",
       "evidence_grade": "B",
@@ -115,7 +115,7 @@
     },
     {
       "id": "SHLP4",
-      "status": "PENDING_SOURCE_AUDIT",
+      "status": "PRIMARY_STUDY_REPORTED_CANDIDATE_ORF; EXPRESSION_OR_FUNCTION_VARIES_BY_PEPTIDE",
       "global_node_id": "N001:NODE:SHLP4",
       "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:SHLP4",
       "evidence_grade": "B",
@@ -130,7 +130,7 @@
     },
     {
       "id": "SHLP5",
-      "status": "PENDING_SOURCE_AUDIT",
+      "status": "PRIMARY_STUDY_REPORTED_CANDIDATE_ORF; PEPTIDE_DETECTION_LIMITED",
       "global_node_id": "N001:NODE:SHLP5",
       "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:SHLP5",
       "evidence_grade": "B",
@@ -145,7 +145,7 @@
     },
     {
       "id": "SHLP6",
-      "status": "PENDING_SOURCE_AUDIT",
+      "status": "PRIMARY_STUDY_REPORTED_CANDIDATE_ORF; EXPRESSION_OR_FUNCTION_VARIES_BY_PEPTIDE",
       "global_node_id": "N001:NODE:SHLP6",
       "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:SHLP6",
       "evidence_grade": "B",
