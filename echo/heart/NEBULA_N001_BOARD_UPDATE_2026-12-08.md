@@ -1,0 +1,160 @@
+<!-- ECHO_TIMESTAMP_EVENT=NEBULA-N001-BOARD-UPDATE-2026-12-08; ECHO_TIMESTAMP=2026-12-08; TIMEZONE=Asia/Bangkok -->
+# NEBULA N-001 Board Update — Cardiac Biology & Architecture
+
+- Project: NEBULA N-001
+- Concept: THE LUMINOUS BLACK HOLE
+- Canonical repository: `EkaDo-Ekasit/ekadonis-api`
+- Branch: `n001-bridge-live`
+- Record date supplied: 2026-12-08 (Asia/Bangkok)
+- Record class: USER-PROVIDED BOARD UPDATE / RESEARCH-ONLY
+- Version: NO_VERSION
+- Mode: SIMULATION_ONLY
+- Change policy: ADD_MORE_NEVER_ERASE
+- Main branch: UNTOUCHED
+
+## 0. Evidence and governance notice
+
+This file preserves the board update supplied by the project owner as an additive project record. Its inclusion in GitHub establishes that the text was archived; it does **not** independently verify every scientific statement, source count, dataset, checksum, gate result, Studio Panel artifact, or external-system synchronization described in the submission.
+
+The submission refers to "36 sources". The underlying 36-item bibliography/source manifest was not included with the supplied text and is therefore **NOT independently enumerated or audited in this record**. Treat the count as USER_REPORTED until the source list, identifiers, versions, access dates and relevant supporting passages are attached.
+
+Evidence labels:
+- USER_REPORTED: stated in the submitted board update, not independently checked here.
+- REPOSITORY_OBSERVED: confirmed from the repository state during this update.
+- PENDING: requires source files, raw bytes, reproducible outputs or destination receipts.
+- RESEARCH_ONLY: literature synthesis; not clinical validation or experimental confirmation.
+- HOLD: do not integrate as verified evidence until its required checks pass.
+
+## 1. Governance invariants
+
+The submitted update reaffirms the following project rules:
+
+- SYSTEM_HEART = GITHUB_CANONICAL_RECORD; canonical working record is this repository on `n001-bridge-live`.
+- MAIN = UNTOUCHED unless the owner separately authorizes a specific change.
+- ADD_MORE_NEVER_ERASE; preserve original records, source identity and lineage.
+- VERIFY_BEFORE_INTEGRATION.
+- USER_PROVIDED != VERIFIED.
+- UNKNOWN_SOURCE = HOLD.
+- SIMULATION != REAL_OPERATION.
+- SPECIES_FIREWALL: Mus musculus (MELA) and Homo sapiens (HESTA) remain separate evidence streams. Cross-species links are hypothesis-only unless independently supported.
+
+These are governance constraints, not evidence that all connected systems have synchronized.
+
+## 2. Module G01 — sLPM cell atlas and heart wall
+
+### 2.1 Gastrulation, mesoderm and heart fields
+
+The submitted synthesis describes:
+- Epiblast EMT and ingress through the primitive streak, followed by mesoderm migration and lateral plate mesoderm (LPM) formation.
+- Intraembryonic coelom partitioning LPM into somatic and splanchnic layers (sLPM).
+- First Heart Field (FHF) contribution to the cardiac crescent and early heart tube, with a major contribution to the left ventricle.
+- Second Heart Field (SHF) contribution through arterial and venous poles, including right ventricle, outflow tract and atrial structures.
+- A proposed JCF / Hand1-domain population at the splanchnic–extraembryonic interface, with reported markers Hand1, Mab21l2, Bmp4, Wnt2 and Hoxd1 and proposed cardiomyocyte/epicardial potential.
+
+Evidence boundary: retain the JCF label, precise boundaries, marker combination and lineage potential as source-dependent claims. Do not treat the JCF as a universally standardized, independently established lineage without checking the specific species, stage, assay and primary source. Marker expression alone does not prove multipotency or fate.
+
+### 2.2 Heart wall layers and EMT
+
+The submitted update distinguishes anatomical order from developmental chronology:
+- Anatomical outside-to-inside: epicardium, myocardium, cardiac jelly / extracellular matrix, endocardium.
+- Developmental sequence: early myocardium and endocardium with intervening cardiac jelly; proepicardial organ (PEO)-derived epicardium arrives later to cover the outer surface.
+- Epicardial EMT can generate epicardium-derived cells (EPDCs), including cardiac fibroblast and coronary mural-cell lineages, under context-dependent signaling involving TGF-beta, BMP, PDGF, Wnt, FGF and mechanotransduction pathways.
+- Endocardial EMT contributes to endocardial cushions and valve development under context-dependent BMP, TGF-beta and Notch signaling.
+- GATA6-associated valve precursor regulons and candidate targets listed in the submission: MECOM, NOTCH2, LTBP1, SEMA3C and PLXNA2.
+
+Evidence boundary: developmental timing, cell contribution and pathway necessity vary by species, chamber, developmental stage and experimental model. The candidate GATA6 targets and the phrase "master regulator" require direct support from the cited human OFT study and should not be generalized to all valve precursors.
+
+## 3. Isl1 / Brg1-Baf60c chromatin-remodeling synthesis
+
+The submitted synthesis records these proposed mechanisms:
+- Isl1 binding at selected nucleosomal/closed-chromatin target regions, including a reported Ttn promoter example.
+- Physical association of Isl1 with Brg1 and Baf60c (SMARCD3) in SWI/SNF-related remodeling.
+- Early chromatin priming at cardiac structural/contractile genes, with examples Ttn, Ryr2, Mybpc3, Mlc1v and Tpm1.
+- Direct regulation of Baf60c/Smarcd3 expression by Isl1.
+- A developmental Isl1-to-Nkx2-5 regulatory transition and competition at a reported Fgf10 enhancer.
+
+Interpretation limits:
+- Pioneer-factor activity is locus- and context-dependent; do not generalize to all closed chromatin.
+- Association/co-immunoprecipitation does not alone establish direct binding at every locus or functional necessity.
+- Chromatin priming / epigenetic memory requires stage-matched chromatin and transcription evidence; persistence of an accessible mark is not equivalent to permanent memory.
+- The reported approximately five-fold Nkx2-5 increase and enhancer competition must retain their exact assay/model context.
+- Prior project reconciliation notes that Baf60c was not required for the reported Isl1–Brg1 association in the cited co-IP experiment. Preserve that qualification; do not state that the interaction necessarily requires Baf60c.
+
+## 4. Evidence streams audit — submitted status
+
+### 4.1 MELA / Mus musculus lineage
+
+The submission reports:
+- S2 matrix: 142 rows, 12 columns, covering 17 target subtype IDs: 72, 73b, 73c, 74, 75a, 75b, 75c, 75d, 75e, 75f, 79, 80a, 80b, 80c, 80d, 80e and 88.
+- ID88 is excluded from the LPM group because it is classified as paraxial mesoderm.
+- S3 and S4 raw CSV files are awaited for schema and exact-byte SHA-256 verification.
+
+Status: counts and classifications are USER_REPORTED in this board submission. S2 raw file and checksum were not attached to this update; S3/S4 remain PENDING. Do not infer raw-byte integrity from a row/column count.
+
+### 4.2 HESTA / Homo sapiens spatial transcriptomics
+
+The submission lists these primary cohort accessions:
+- GSM9629291 — CS12–13 male heart
+- GSM9629316 — CS14–15 male heart
+- GSM9629329 — CS17 male heart
+
+GATA6 candidate feature: ENSG00000141448.
+
+Status: accession-to-sample identity, sex, developmental stage, tissue annotation, H5AD schema, feature mapping, spatial coordinates and expression distribution require direct metadata/file inspection. Candidate ID is a query target, not evidence that the feature is present or spatially enriched. Keep human HESTA separate from mouse MELA.
+
+## 5. Echo Time-Cell Vesicles and integration gates
+
+The submission reports event registration from RUN007 through G01-TC-017 / RUN017 and NPC-TIME-CELL-ECHO-PORTABLE.
+
+It reports the following gate states:
+- G1 Source — PASS (reported)
+- G2 Permission — PASS within the owner's stated command scope (reported; not a blanket permission for external writes)
+- G3 Schema & Knowledge — PASS (reported)
+- G4 Exchange — PASS; destination receipt and ACK ledger reported
+- G5 Integrity — PASS; SHA-256 and GitHub Actions audit reported
+- G6 Quarantine & Hold — SIMULATION_ONLY / NO_AUTONOMOUS_PROPAGATION
+
+Audit boundary: the six PASS labels, RUN007–RUN017 event chain, destination receipt, ACK ledger and corresponding digests were not independently revalidated as part of this board-file write. They remain USER_REPORTED/PENDING until the event records, exact destination receipts, hashes and Actions run URLs are linked. G6 remains the required safety posture regardless of the other gate labels.
+
+The existing TIME-CELL ECHO VESICLE implementation is an offline, append-only ledger/package workflow. A successful package or hash-chain check does not authenticate source truth, prove authorship, install the package in another system, or establish live synchronization.
+
+## 6. Studio Panel inventory — submitted claims
+
+The submission lists:
+1. Research reports:
+   - Comprehensive cardiac development and cardiovascular biology synthesis (NEBULA N-001 Module G01).
+   - Isl1 chromatin-remodeling mechanism report.
+   - This NEBULA N-001 Board Update.
+2. Apps and media:
+   - Isl1 / Brg1-Baf60c epigenetic mechanism infographic.
+   - Audio Overview: "รหัสปลดล็อกดีเอ็นเอสร้างหัวใจ".
+   - Explainer video — reported as processing.
+   - Slide deck and mind map — reported as processing.
+   - Flashcards and quiz — reported as available.
+
+Status: this GitHub archive does not independently inspect or synchronize the Studio Panel. Treat each Studio artifact and its processing/availability state as USER_REPORTED until its actual file, shareable reference or destination receipt is attached.
+
+## 7. Required next evidence package
+
+To promote claims from USER_REPORTED to verified:
+1. Attach the complete 36-source register with DOI/PMID/GEO/SRA/accession, source type, species, stage, assay, publication date and exact supporting claim.
+2. Attach S2/S3/S4 raw CSV files or immutable source references; compute SHA-256 from exact bytes and validate schemas.
+3. Inspect the three HESTA GSM records and H5AD files; record file checksum, feature IDs, annotation schema, coordinate system and sample metadata.
+4. Link RUN007–RUN017 event JSON, receipt/ACK records, Actions run URLs and independently recomputed digests.
+5. Link actual Studio Panel artifacts or receipts; distinguish completed, processing and unavailable states.
+6. Maintain the species firewall and stage/assay separation; no cross-species merge by symbol alone.
+7. Keep the Gao et al. 2019 raw-read reproduction status separate: prior RUN033 transport failure means raw-read reproduction is not complete unless a later successful run and inspected artifacts establish otherwise.
+
+## 8. Record receipt
+
+- Archive action: additive board-update file created on `n001-bridge-live`.
+- Source text: supplied by project owner in this conversation.
+- Independent verification performed by this file write: repository path and branch context only.
+- Scientific/source audit of all 36 sources: NOT PERFORMED.
+- Studio Panel synchronization: NOT PERFORMED / NOT VERIFIED.
+- External system propagation: NOT PERFORMED.
+- Main branch: NOT MODIFIED.
+- Final state: ARCHIVED / RESEARCH_ONLY / SIMULATION_ONLY / VERIFICATION_PENDING.
+
+---
+Corrections and additional evidence must be appended as new records or linked addenda. Do not rewrite this submitted historical snapshot.
