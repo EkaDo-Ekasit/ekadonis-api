@@ -584,6 +584,116 @@
         "SRC_TIME_RESOLVED_MIMS_ISOTOPE_2013",
         "SRC_BICARBONATE_WATER_ISOTOPE_EXCHANGE_2024"
       ]
+    },
+    {
+      "from": "RAW_TIME_SERIES_QC",
+      "to": "DATA_VALIDATION_ENGINE",
+      "type": "DATA_QUALITY_GATE",
+      "evidence_status": "SOFTWARE_SPECIFICATION; NOT_YET_RUN_ON_EXPERIMENTAL_DATA",
+      "from_node_id": "N001:NODE:RAW_TIME_SERIES_QC",
+      "to_node_ids": [
+        "N001:NODE:DATA_VALIDATION_ENGINE"
+      ],
+      "validation_status": "CODE_ADDED; TEST_WORKFLOW_PENDING_RUN",
+      "validation_notes": [
+        "Room 02 connection is process/species firewall only; human mitochondrial peptides are not photosynthetic O2-evolution data."
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_GAS_EXCHANGE_BEST_PRACTICE_2024",
+        "SRC_O2_EVOLUTION_METHODS_2024",
+        "SRC_LEAF_ISOTOPE_MIMS_2024",
+        "SRC_TIME_RESOLVED_MIMS_ISOTOPE_2013"
+      ]
+    },
+    {
+      "from": "INSTRUMENT_CALIBRATION_QC",
+      "to": "DATA_VALIDATION_ENGINE",
+      "type": "DATA_QUALITY_GATE",
+      "evidence_status": "SOFTWARE_SPECIFICATION; NOT_YET_RUN_ON_EXPERIMENTAL_DATA",
+      "from_node_id": "N001:NODE:INSTRUMENT_CALIBRATION_QC",
+      "to_node_ids": [
+        "N001:NODE:DATA_VALIDATION_ENGINE"
+      ],
+      "validation_status": "CODE_ADDED; TEST_WORKFLOW_PENDING_RUN",
+      "validation_notes": [
+        "Room 02 connection is process/species firewall only; human mitochondrial peptides are not photosynthetic O2-evolution data."
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_GAS_EXCHANGE_BEST_PRACTICE_2024",
+        "SRC_O2_EVOLUTION_METHODS_2024",
+        "SRC_LEAF_ISOTOPE_MIMS_2024",
+        "SRC_TIME_RESOLVED_MIMS_ISOTOPE_2013"
+      ]
+    },
+    {
+      "from": "ISOTOPE_CORRECTION_QC",
+      "to": "DATA_VALIDATION_ENGINE",
+      "type": "DATA_QUALITY_GATE",
+      "evidence_status": "SOFTWARE_SPECIFICATION; NOT_YET_RUN_ON_EXPERIMENTAL_DATA",
+      "from_node_id": "N001:NODE:ISOTOPE_CORRECTION_QC",
+      "to_node_ids": [
+        "N001:NODE:DATA_VALIDATION_ENGINE"
+      ],
+      "validation_status": "CODE_ADDED; TEST_WORKFLOW_PENDING_RUN",
+      "validation_notes": [
+        "Room 02 connection is process/species firewall only; human mitochondrial peptides are not photosynthetic O2-evolution data."
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_GAS_EXCHANGE_BEST_PRACTICE_2024",
+        "SRC_O2_EVOLUTION_METHODS_2024",
+        "SRC_LEAF_ISOTOPE_MIMS_2024",
+        "SRC_TIME_RESOLVED_MIMS_ISOTOPE_2013"
+      ]
+    },
+    {
+      "from": "ELEMENTAL_MASS_BALANCE_QC",
+      "to": "DATA_VALIDATION_ENGINE",
+      "type": "DATA_QUALITY_GATE",
+      "evidence_status": "SOFTWARE_SPECIFICATION; NOT_YET_RUN_ON_EXPERIMENTAL_DATA",
+      "from_node_id": "N001:NODE:ELEMENTAL_MASS_BALANCE_QC",
+      "to_node_ids": [
+        "N001:NODE:DATA_VALIDATION_ENGINE"
+      ],
+      "validation_status": "CODE_ADDED; TEST_WORKFLOW_PENDING_RUN",
+      "validation_notes": [
+        "Room 02 connection is process/species firewall only; human mitochondrial peptides are not photosynthetic O2-evolution data."
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_GAS_EXCHANGE_BEST_PRACTICE_2024",
+        "SRC_O2_EVOLUTION_METHODS_2024",
+        "SRC_LEAF_ISOTOPE_MIMS_2024",
+        "SRC_TIME_RESOLVED_MIMS_ISOTOPE_2013"
+      ]
+    },
+    {
+      "from": "DATA_VALIDATION_ENGINE",
+      "to": "DATA_VALIDATION_ENGINE",
+      "type": "DATA_QUALITY_GATE",
+      "evidence_status": "SOFTWARE_SPECIFICATION; NOT_YET_RUN_ON_EXPERIMENTAL_DATA",
+      "from_node_id": "N001:NODE:DATA_VALIDATION_ENGINE",
+      "to_node_ids": [
+        "N001:NODE:DATA_VALIDATION_ENGINE"
+      ],
+      "validation_status": "CODE_ADDED; TEST_WORKFLOW_PENDING_RUN",
+      "validation_notes": [
+        "Room 02 connection is process/species firewall only; human mitochondrial peptides are not photosynthetic O2-evolution data."
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_GAS_EXCHANGE_BEST_PRACTICE_2024",
+        "SRC_O2_EVOLUTION_METHODS_2024",
+        "SRC_LEAF_ISOTOPE_MIMS_2024",
+        "SRC_TIME_RESOLVED_MIMS_ISOTOPE_2013"
+      ]
     }
   ],
   "global_constraints": [
@@ -671,6 +781,21 @@
         "SRC_BICARBONATE_WATER_ISOTOPE_EXCHANGE_2024"
       ],
       "semantic_limit": "Independent QC for O2 evolution/uptake, CO2 assimilation and oxygen-isotope tracing; no local experiments performed. Photosynthesis is not a human-cell pathway."
+    },
+    {
+      "cycle_id": "N001-DATA-VALIDATION-ENGINE-2026-12-08",
+      "date": "2026-12-08",
+      "review_status": "APPENDED; ENGINE_CODE_AND_CONTRACT_ADDED",
+      "master_atlas": "research/mitochondria-vesicle-cell-time/CO2_WATER_O2_PHOTOSYNTHESIS_ATLAS_2026-12-08.json",
+      "engine": "research/mitochondria-vesicle-cell-time/n001_data_validation_engine.py",
+      "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/13",
+      "source_ids": [
+        "SRC_GAS_EXCHANGE_BEST_PRACTICE_2024",
+        "SRC_O2_EVOLUTION_METHODS_2024",
+        "SRC_LEAF_ISOTOPE_MIMS_2024",
+        "SRC_TIME_RESOLVED_MIMS_ISOTOPE_2013"
+      ],
+      "semantic_limit": "Offline QC only. Does not control instruments, replace calibration standards, or certify biological conclusions."
     }
   ]
 }
