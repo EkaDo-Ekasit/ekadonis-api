@@ -86,3 +86,11 @@ Documentation pointer only. This entrance-canopy record does not authorize cross
 - [Test-field guide](../../../../research/access/N001_DOOR_TEST_VALUES.md)
 
 Documentation pointer only. This register does not alter cross-organ signal evidence or room permissions. Door-test values are engineering measurements, not biological signals.
+
+
+## N001 Transport System — additive logistics reference
+
+- [Machine-readable system](../../../../research/transport/N001_TRANSPORT_SYSTEM.json)
+- [Research and screening note](../../../../research/transport/N001_TRANSPORT_SYSTEM.md)
+
+Documentation pointer only. Transport route events are not biological signals and do not alter cross-organ evidence or room permissions.
