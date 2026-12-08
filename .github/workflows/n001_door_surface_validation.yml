@@ -1,0 +1,33 @@
+name: N001 Door Surface Validation
+
+on:
+  pull_request:
+    paths:
+      - "scripts/door_surface.py"
+      - "tests/test_door_surface.py"
+      - "research/access/N001_DOOR_SURFACE*"
+      - ".github/workflows/n001_door_surface_validation.yml"
+  push:
+    branches:
+      - "n001-door-surface-20261209"
+    paths:
+      - "scripts/door_surface.py"
+      - "tests/test_door_surface.py"
+      - "research/access/N001_DOOR_SURFACE*"
+      - ".github/workflows/n001_door_surface_validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  simulation-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run synthetic surface tests
+        run: python -m unittest discover -s tests -p "test_door_surface.py" -v
+      - name: Compile validator
+        run: python -m py_compile scripts/door_surface.py
