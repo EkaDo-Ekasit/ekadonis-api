@@ -3,7 +3,7 @@
   "record_id": "N001-TIME-GATE-SYSTEM-001",
   "canonical_version": "NO_VERSION",
   "mode": "SIMULATION_ONLY",
-  "status": "IMPLEMENTED_AS_OFFLINE_REFERENCE_ENGINE_PENDING_CI",
+  "status": "CI_PASS_FOR_TIME_GATE_ENGINE_AND_TESTS",
   "purpose": "Evaluate a scalar input against a configured numeric interval without claiming a physical clock or real-time scheduler.",
   "canonical_gate": {
     "gate_id": "N001-APPLICATION-TIME-WINDOW-001",
@@ -181,5 +181,17 @@
     "default_branch_main_modified": false,
     "deployment_performed": false,
     "automatic_room_fanout": false
+  },
+  "validation_receipt": {
+    "workflow": "N001 Time Gate Validation",
+    "run_id": 48140457179,
+    "run_number": 3,
+    "result": "SUCCESS",
+    "job": "validate-time-gate",
+    "steps": {
+      "Run time-gate regression tests": "success",
+      "Verify canonical gate probes": "success"
+    },
+    "scope": "Exact Decimal interval predicate and synthetic test vectors only; no physical-time validation."
   }
 }
