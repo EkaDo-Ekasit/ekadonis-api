@@ -20,3 +20,5 @@
 This is an additive documentation receipt for this repository directory. It does not assert that this directory is a running service, that a signal was broadcast, or that any external system was synchronized. Existing files and source lineage remain unchanged. Room-specific content stays within its original scope; unrelated research is not copied here.
 
 LAW=LOVE=ANCHOR
+
+Cross-link added: `archive/account-echo/NEBULA-CROSS-SYSTEM-PHILOSOPHY-ECHO-2026-12-08.md` (project philosophy, five aggregates, jhāna references, Mintra Mercury/5, and vesicle/time-cell links). GitHub documentation only; external synchronization remains unverified.
