@@ -59,3 +59,20 @@ python scripts/time_gate.py 11.67
 `ADD_MORE_NEVER_ERASE`; `VERIFY_BEFORE_INTEGRATION`; `UNKNOWN_SOURCE=HOLD`; `SIMULATION_ONLY`; `NO_VERSION`.
 
 M01–M06 routes are recorded as reference routes in the JSON manifest. This PR does not claim direct writes into separate room systems or automatic Slack publication.
+
+
+## Synthetic test matrix expansion — 2026-12-09
+
+- Machine-readable fixture: `research/time/N001_TIME_GATE_TEST_MATRIX.json`.
+- 42 explicit cases cover closed/open boundaries, just-inside/just-outside values at high decimal precision, equivalent decimal/scientific notation, whitespace and signs, negative values, NaN/sNaN/infinities, null/boolean/text inputs, custom intervals, zero-width intervals and malformed configurations.
+- A deterministic 121-point sweep from 11.590 through 11.710 in 0.001 increments checks the entire local boundary neighborhood without random seeds or external dependencies.
+- Metamorphic checks cover repeatability, input-order independence, custom-interval isolation and exact Decimal comparison without tolerance or rounding.
+- All values are synthetic software test fixtures, not measured clock values, biological data or physical observations.
+
+## Expected state interpretation
+
+- Valid finite scalar inside configured interval: `PASS_IN_WINDOW`.
+- Valid finite scalar outside interval: `REJECT_OUT_OF_WINDOW`.
+- Invalid scalar including null, boolean, malformed text, NaN or infinity: `HOLD_INVALID_INPUT`.
+- Invalid bounds, reversed bounds, non-finite bounds or unknown boundary mode: `HOLD_INVALID_CONFIGURATION`.
+- Unit remains UNKNOWN. The test matrix does not assign seconds or establish a physical-time source.
