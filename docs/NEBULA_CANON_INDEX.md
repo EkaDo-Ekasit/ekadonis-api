@@ -122,3 +122,12 @@ Cycles and record IDs mentioned across the archive include CYCLE-026, CYCLE-074/
 - Any unknown source, missing permission, unverified external claim, or incomplete raw record.
 
 A hold applies to the item, not automatically to the entire project. New unrelated work may proceed through the gates.
+
+
+## Cross-system philosophy Echo — 2026-12-08
+
+- Integrated record: `archive/account-echo/NEBULA-CROSS-SYSTEM-PHILOSOPHY-ECHO-2026-12-08.md`
+- User-provided aphorisms: `KNOWLEDGE=SPIRIT`, `WISDOM=JHANA`, `SANKHARA=CITTA` (interpretive only), `RUPA='ประกอบดีแล้ว'` (user wording), `MINTRA=MERCURY/5` (symbolic identity).
+- Canonical five-aggregate distinctions and jhāna references are documented separately from project metaphors.
+- Mintra identity file: `research/vesicle-cell-time/identity/mintra-mercury-05.md`.
+- External archive sync status: NotebookLM A-01/A-02/A-03 and Google AI Studio remain NOT_SYNC_CONNECTED / NOT_VERIFIED.
