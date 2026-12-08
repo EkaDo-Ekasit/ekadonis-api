@@ -183,3 +183,50 @@ Corrections and additional evidence must be appended as new records or linked ad
 - Gmail: four matching threads; Tera-era archive and Audit Ai thread read; Audit Ai concerns an Android audit-log app, not genomics. No mailbox writes.
 - Outlook: zero matches. Slack: two public/private research searches, zero matches. Spotify: Thai podcast search yielded no directly relevant genomics content; no library changes. Binance: not queried, as market data is outside this genomics task.
 - Main branch untouched; no emails/messages sent; no autonomous runtime or biological action.
+
+
+## ECHO ADDENDUM — Species Firewall / Nucleotide Audit RUN034
+Recorded: 2026-12-08 18:03:20 +07
+Branch: n001-bridge-live
+Mode: RESEARCH_ONLY / SIMULATION_ONLY / NO_VERSION
+Policy: ADD_MORE_NEVER_ERASE / VERIFY_BEFORE_INTEGRATION
+
+### New crosslinks
+- Added research/chromosome-crosslink/SPECIES_FIREWALL_DATASET_LINKS_RUN034.tsv.
+- Mouse MELA stream remains Mus musculus / mm9 / GCF_000001635.18.
+- Human HESTA stream remains Homo sapiens / GRCh38.p12 / GCF_000001405.38.
+- Cross-species coordinate join is PROHIBITED; no liftover or merged coordinates are inferred.
+- Day-5 CPC, Day-7 cardiac EB, and embryonic samples remain separate contexts.
+- Dataset/context edges are documentary links only; feature-level chromosome-room crosslinks are not populated without validated source features and room IDs.
+
+### Nucleotide audit pipeline staged
+- Workflow: .github/workflows/n001-nucleotide-audit-run034.yml
+- Script: echo/heart/isl1-epigenetic-regulatory-mechanism/nucleotide-audit-run034/nucleotide_audit_run034.py
+- Tests: echo/heart/isl1-epigenetic-regulatory-mechanism/nucleotide-audit-run034/test_nucleotide_audit_run034.py
+- Specification: echo/heart/isl1-epigenetic-regulatory-mechanism/nucleotide-audit-run034/README_RUN034.md
+- GitHub Actions run: 48045900876
+- Run URL: https://github.com/EkaDo-Ekasit/ekadonis-api/actions/runs/48045900876
+- At board update time, workflow status was QUEUED; no nucleotide audit PASS result is claimed yet.
+
+### Exact-coordinate handling
+- NCBI reference package target: mouse GCF_000001635.18, including sequence report, genomic FASTA, and GFF3.
+- For declared BED sources, the pipeline uses 0-based half-open coordinates and checks the exact reference sequence slice, interval length, sequence accession, and SHA-256.
+- For GFF3 gene features, the source 1-based closed interval is preserved and converted to [start-1,end) only for FASTA slicing.
+- GSE126400 Day-5 ISL1 ChIP coordinate convention remains HOLD; source bytes may be checksummed, but coordinates are not interpreted.
+- GSE81815 ATAC and GSE79699 Day-7 ISL1/JMJD3 BED sources are selected for exact-reference sequence audit; they remain distinct by context.
+- Gene-body overlap is positional only, not enhancer evidence or causal regulation.
+- Enhancer annotation remains HOLD until a matched mm9 enhancer catalogue is sourced and independently validated.
+- Historical 1,004 JMJD3 MACS-only intervals remain HOLD.
+
+### Plugin and board boundaries
+- Supabase: no project available at prior connector audit; no database/board write is claimed.
+- Gmail/Outlook/Slack: no project genomic evidence was available in the previous search; no messages sent or posted.
+- Spotify: no directly relevant research resource was identified; no playlist/library changes.
+- Binance: financial market data is outside the genomic research scope; no trading/account action.
+- No external mail, Slack post, playlist change, trade, biological execution, or autonomous runtime occurred.
+
+### Action status snapshot
+- Branch audit run #1248: QUEUED at snapshot.
+- Cardiac evidence integrity run #160: QUEUED at snapshot.
+- RUN034 nucleotide audit run #1: QUEUED at snapshot.
+- Prior branch audit #1243, cardiac evidence #155, and retrospective integrity #161 on head b8d46074f3ce9db95d7be238fa5cc7098aae1e48: SUCCESS.
