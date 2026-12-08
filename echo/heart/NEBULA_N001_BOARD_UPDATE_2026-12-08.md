@@ -294,3 +294,14 @@ Reference: NCBI GCF_000001635.18 / NCBI37 / MGSCv37 / mm9
 - Status at this update: IN_PROGRESS, NCBI mm9 reference package download step.
 - This run adds FANTOM5 mm9 enhancer GRanges extraction and FOCS enhancer-promoter candidate-ID links.
 - No enhancer nucleotide PASS result is claimed until the run finishes and the artifact is read back.
+
+
+## HUMAN HESTA SPECIES FIREWALL — EXTERNAL METADATA VERIFIED
+- NCBI GEO GSE326326 is public and identifies Homo sapiens.
+- Series design: 77 sagittal sections from 13 embryos, Carnegie stages 12–23.
+- GEO states raw data are unavailable due to patient privacy; processed GEF/H5AD and histology TIFF supplementary files are listed.
+- Sample GSM9629357 explicitly reports alignment to GRCh38.p12.
+- Human reference stream is GRCh38.p12 / GCF_000001405.38, separate from mouse mm9 / GCF_000001635.18.
+- Human feature-level gene/enhancer/peak coordinates have not yet been extracted and nucleotide-validated; status remains PENDING.
+- No human-to-mouse liftover or cross-species coordinate join is permitted.
+- Dataset metadata edge appended to research/chromosome-crosslink/SPECIES_FIREWALL_DATASET_LINKS_RUN034.tsv.
