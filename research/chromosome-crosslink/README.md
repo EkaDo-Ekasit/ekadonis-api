@@ -40,3 +40,12 @@ No backdating or causal inference from temporal order alone.
 This workspace creates a schema and controlled cross-link method. It does not
 invent chromosome-room names, gene coordinates, cell identities, or regulatory
 relationships. Missing source data remain UNKNOWN_HOLD.
+
+
+## Full repository Echo and dataset assembly cross-links — 2026-12-08
+- Full-tree traversal ledger: `../events/ECHO_PROPAGATION_LEDGER_V2_2026-12-08T175241.json` (1,364 files, 153 folders including root; one batch timestamp, deterministic path order, original files untouched).
+- Repository research path index: `CHROMOSOME_REPOSITORY_FILE_INDEX_2026-12-08T175241.json` (176 related paths; paths are not chromosome-room IDs).
+- Dataset assembly crosswalk: `CHROMOSOME_DATASET_ASSEMBLY_LINKS_2026-12-08T175344.tsv`.
+- Mouse MELA dataset context: mm9 / NCBI37 (MGSCv37) / GCF_000001635.18 for seven RUN026 datasets.
+- Human HESTA GSE326326: GRCh38.p12 / GCF_000001405.38.
+- These are dataset-to-assembly context links. Feature-coordinate and biological cross-links remain HOLD until raw files, checksums, sequence accessions and coordinate conventions are validated.
