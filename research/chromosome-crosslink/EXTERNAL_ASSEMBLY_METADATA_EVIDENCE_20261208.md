@@ -104,3 +104,21 @@ References:
 - Hait et al. 2018, Genome Biology, DOI 10.1186/s13059-018-1432-2: https://pubmed.ncbi.nlm.nih.gov/29716618/
 
 Interpretation: FANTOM5 positions are putative enhancer annotations; FOCS enhancer-promoter edges are inferred candidate links. They are not direct proof of causal regulation in a particular cardiac cell type or developmental timepoint. RUN034 uses the GRanges source for coordinate conversion and reference slicing, and uses FOCS enhancer IDs for candidate-link cross-reference only.
+
+
+## Human HESTA / GSE326326 external metadata verification — 2026-12-08
+NCBI GEO GSE326326 is public and identifies the organism as Homo sapiens. The series describes a spatiotemporal transcriptome atlas across 77 sagittal sections from 13 human embryos spanning Carnegie stages 12–23. GEO explicitly notes that raw data are missing due to patient privacy concerns; processed supplementary data are listed as GEF and HESTA.h5ad files, with TIFF histology images. A sample-level GEO record (for example GSM9629357) explicitly reports alignment to GRCh38.p12.
+
+The human stream is therefore metadata-verified as GRCh38.p12 / RefSeq GCF_000001405.38, but no feature-level gene/enhancer/peak coordinates were extracted or nucleotide-validated in this RUN034 mouse pipeline. Keep human feature coordinates pending until a permissible, manageable processed feature file is identified and its coordinate semantics are documented. Do not import human coordinates into mm9.
+
+References:
+- GSE326326 series metadata: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE326326
+- Example sample metadata GSM9629357: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9629357
+- GRCh38.p12 RefSeq accession GCF_000001405.38: https://www.ncbi.nlm.nih.gov/projects/CCDS/CcdsBrowse.cgi?REQUEST=SHOW_STATISTICS
+- Genome Reference Consortium assembly patch policy: https://www.ncbi.nlm.nih.gov/grc/help/faq/
+
+Evidence status:
+- Human species and public-series metadata: VERIFIED.
+- Sample-level GRCh38.p12 mapping statement: VERIFIED.
+- Human feature-level gene/enhancer/peak nucleotide positions: PENDING.
+- Cross-species coordinate join with mm9: PROHIBITED.
