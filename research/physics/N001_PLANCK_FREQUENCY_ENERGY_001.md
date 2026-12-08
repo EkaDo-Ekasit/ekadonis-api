@@ -71,3 +71,18 @@ The following user-supplied values are preserved verbatim:
 `11.61, 11.67, 11.71, 11.76`
 
 No unit, variable, measurement context, source, or timestamp accompanied them. They are stored as `UNKNOWN_SOURCE_HOLD`, without treating them as Hz, THz, eV, wavelengths, observed measurements, or outputs of the Planck formula. No conversion or energy calculation is permitted until their meaning is established.
+
+## Period / time extension
+
+For ordinary frequency, the period is the reciprocal:
+
+`T = 1 / f`
+
+| Case | Frequency | Period |
+|---|---:|---:|
+| F1 | 787 Hz | 0.0012706480304955527 s = 1.270648 ms |
+| F2 | 787 THz = 7.87e14 Hz | 1.2706480304955527e-15 s = 1.270648 fs |
+
+This is a separate calculation from photon energy `E = h f`; `t` is not an input to that energy formula. If the symbol denotes angular frequency `omega` in rad/s, use `T = 2*pi/omega`.
+
+The period values are mathematical consequences of the supplied frequencies, not measurements of an actual oscillator, pulse train, biological rhythm, or device.
