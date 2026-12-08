@@ -379,7 +379,8 @@
     "room": "02-mitochondrial-peptide-atlas",
     "board_issue": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/4",
     "related_board_issue": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/5",
-    "research_report": "research/mitochondria-vesicle-cell-time/MDP_SEQUENCE_ORF_NUMT_RESEARCH_2026-12-08.md"
+    "research_report": "research/mitochondria-vesicle-cell-time/MDP_SEQUENCE_ORF_NUMT_RESEARCH_2026-12-08.md",
+    "fasta": "research/mitochondria-vesicle-cell-time/MDP_ORF_CANDIDATES_NC_012920_1.fasta"
   },
   "sequence_extraction": {
     "method": "Parsed the ORIGIN section of a public GenBank flatfile mirror whose header declares accession.version NC_012920.1 and length 16,569 bp; extracted 1-based closed intervals; reverse-complemented L-strand intervals; translated each sequence under standard code (table 1) and vertebrate mitochondrial code (table 2).",
