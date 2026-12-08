@@ -4,6 +4,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 ENGINE_PATH = ROOT / "n001_noble_gas_unified_engine.py"
 DATA_PATH = ROOT / "NOBLE_GAS_REFERENCE_DATASET_SYNTHETIC_2026-12-08.json"
+REPO_ROOT = ROOT.parents[1]
+REGISTRY_PATH = REPO_ROOT / "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json"
+ROOMS = ["01-genome-epigenome-atlas", "02-mitochondrial-peptide-atlas", "03-energy-ion-homeostasis", "04-organelle-vesicle-network", "05-organ-signal-network", "06-cell-time-aging-atlas"]
 spec = importlib.util.spec_from_file_location("n001_noble_gas_engine", ENGINE_PATH)
 engine = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(engine)
