@@ -108,3 +108,10 @@ Documentation pointer only. Vehicle/container mass and load records are engineer
 - [Machine-readable system](../../../../research/forklift/N001_FORKLIFT_LOAD_HANDLING_SYSTEM.json)
 
 Room 3 receives a documentation pointer only. Forklift and cargo records are not biological evidence; no room permissions, biological data or runtime behavior are changed.
+
+
+## N001 Wedding & Event Catering — external service reference
+- [Service workflow and food-safety research](../../../../research/catering/N001_WEDDING_EVENT_CATERING.md)
+- [Machine-readable system](../../../../research/catering/N001_WEDDING_EVENT_CATERING_SYSTEM.json)
+
+Room 3 receives a documentation pointer only. Catering records are not biological evidence; no biological data, room permissions or runtime behavior are changed.
