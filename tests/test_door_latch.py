@@ -44,8 +44,10 @@ class DoorLatchTests(unittest.TestCase):
         self.assertEqual(result["reason"], "DENY_SCOPE_MISMATCH")
 
     def test_unknown_or_missing_request_fields_fail_closed(self):
-        self.assertEqual(self.evaluate(request=None)["state"], "SIMULATED_OPEN")
         self.assertEqual(self.evaluate(request={})["reason"], "DENY_INVALID_REQUEST")
+        missing_subject = dict(REQUEST)
+        del missing_subject["subject_ref"]
+        self.assertEqual(self.evaluate(request=missing_subject)["reason"], "DENY_INVALID_REQUEST")
 
     def test_invalid_time_holds(self):
         request = dict(REQUEST, timestamp="not-a-time")
