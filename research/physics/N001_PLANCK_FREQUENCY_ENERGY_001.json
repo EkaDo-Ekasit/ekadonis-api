@@ -362,5 +362,32 @@
     "quantum_phase_calculated": false,
     "status": "APPLICATION_LOGIC_TEST_ONLY_UNIT_UNKNOWN",
     "input_note": "787e12 is the Hz representation of 787 THz; it is not 787e12 THz."
+  },
+  "ci_diagnostic_20261209": {
+    "failed_run_id": 48137745163,
+    "failed_step": "Run focused regression tests",
+    "failure_causes": [
+      {
+        "test": "test_explicit_time_parameter_is_held_without_unit",
+        "expected": "UNKNOWN_SOURCE_HOLD",
+        "actual": "UNIT_UNKNOWN_HOLD"
+      },
+      {
+        "test": "test_discussion_route_requires_review",
+        "expected": "DRAFT_PENDING_USER_REVIEW",
+        "actual": "DRAFT_CREATED_PENDING_USER_REVIEW"
+      },
+      {
+        "test": "test_validator",
+        "cause": "validator still expected UNKNOWN_SOURCE_HOLD"
+      }
+    ],
+    "corrective_commits": {
+      "tests": "c5b80026945caafd24e4cac045c3a4d4abac80da",
+      "validator": "f970c9c3f0c2c57f52818fdbd13966ea67960f58"
+    },
+    "corrected_test_scope": "Three-value application gate matrix 11.61=true, 11.67=true, 11.71=false; unit remains null.",
+    "latest_ci": "PENDING_OR_UNCONFIRMED",
+    "runtime_code_changed": false
   }
 }
