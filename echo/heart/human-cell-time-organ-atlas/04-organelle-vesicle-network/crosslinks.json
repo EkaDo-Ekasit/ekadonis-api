@@ -886,6 +886,17 @@
         "Recovery and purification are distinct from synthesis.",
         "No operating procedure is encoded."
       ]
+    },
+    {
+      "from": "NOBLE_GAS_INVENTORY_LAYER",
+      "to": "NOBLE_GAS_RECOVERY_LAYER",
+      "type": "PVT_INVENTORY_VS_PROCESS_RECOVERY",
+      "evidence_status": "ENGINEERING_ACCOUNTING_MODEL",
+      "validation_status": "NO_LOCAL_PLANT_DATA",
+      "validation_notes": [
+        "Net inventory change is not gross feed/product recovery.",
+        "No industrial operating procedure is encoded."
+      ]
     }
   ],
   "global_constraints": [
@@ -1096,6 +1107,26 @@
       "engine": "research/mitochondria-vesicle-cell-time/n001_neon_data_validation.py",
       "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/19",
       "semantic_limit": "Neon industrial recovery, stable isotope source interpretation and measured inventory are distinct. No local sample, purity or isotope result is claimed."
+    },
+    {
+      "cycle_id": "N001-NOBLE-GAS-2026-12-08",
+      "date": "2026-12-08",
+      "review_status": "APPENDED; UNIFIED_ENGINE_SCHEMA_TESTS_WORKFLOW_AUTHORED; CI_PENDING",
+      "source_ids": [
+        "SRC_USGS_NOBLE_ISOTOPE_ABUNDANCE",
+        "SRC_USGS_HELIUM_RARE_GASES",
+        "SRC_CIAAW_ARGON_ISOTOPES",
+        "SRC_USGS_GROUNDWATER_NOBLE_GAS_METHODS",
+        "SRC_STANLEY_2009_NOBLE_GAS_METHOD",
+        "SRC_RITTER_2021_COSMOGENIC_NE",
+        "SRC_GAO_2025_HELIUM_RECOVERY",
+        "SRC_WU_2024_HELIUM_PURIFICATION",
+        "SRC_ARGON_ASU_PROCESS_REVIEW",
+        "SRC_CRYOGENIC_ASU_RARE_GAS_COPRODUCTS"
+      ],
+      "engine": "research/mitochondria-vesicle-cell-time/n001_noble_gas_unified_engine.py",
+      "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/20",
+      "semantic_limit": "Bulk gas, isotope signature, PVT inventory and molar recovery are independent layers; no local noble-gas samples or plant data are claimed."
     }
   ]
 }
