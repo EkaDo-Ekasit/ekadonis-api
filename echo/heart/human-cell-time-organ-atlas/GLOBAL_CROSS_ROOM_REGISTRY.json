@@ -4373,13 +4373,55 @@
       "evidence_status": "PENDING_REVIEW",
       "validation_notes": [],
       "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:05:APPEND:001",
+      "source_room": "05",
+      "from": "BONE_OSTEOCYTE",
+      "to": "FGF23",
+      "from_node_id": "N001:NODE:BONE_OSTEOCYTE",
+      "to_node_ids": [
+        "N001:NODE:FGF23"
+      ],
+      "relation_type": "HORMONE_PRODUCTION",
+      "normalized_relation_type": "HORMONE_PRODUCTION",
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SUPPORTED_BY_SECONDARY_REVIEW_PENDING_PRIMARY_AUDIT",
+      "validation_notes": [
+        "Review identifies osteocytes/osteoblasts in bone as the predominant FGF23 source."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:05:APPEND:002",
+      "source_room": "05",
+      "from": "FGF23",
+      "to": "KIDNEY",
+      "from_node_id": "N001:NODE:FGF23",
+      "to_node_ids": [
+        "N001:NODE:KIDNEY"
+      ],
+      "relation_type": "ENDOCRINE_TARGET_RESPONSE",
+      "normalized_relation_type": "ENDOCRINE_TARGET_RESPONSE",
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SUPPORTED_BY_SECONDARY_REVIEW_PENDING_PRIMARY_AUDIT",
+      "validation_notes": [
+        "FGF23 acts on renal FGFR/α-Klotho complexes to regulate phosphate handling and active vitamin D."
+      ],
+      "preserved_original": false
     }
   ],
   "audit_summary": {
     "rooms": 6,
     "global_nodes": 113,
-    "relationships": 47,
-    "structurally_resolved_relationships": 47,
+    "relationships": 49,
+    "structurally_resolved_relationships": 49,
     "unresolved_relationships": 0,
     "source_assignments": {
       "SRC_NCBI_GRCH38_GRC": 11,
