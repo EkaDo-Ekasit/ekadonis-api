@@ -30,13 +30,13 @@
       "id": "F1",
       "energy_J": "5.21471720805e-31",
       "energy_eV_using_supplied_h_eV_s": "3.254770476752e-12",
-      "energy_eV_from_exact_J_per_eV": "3.254770477479076754529675658720160813430e-12"
+      "energy_eV_from_exact_J_per_eV": "3.2547704774790767545296756587201608134300128608666e-12"
     },
     {
       "id": "F2",
       "energy_J": "5.21471720805e-19",
       "energy_eV_using_supplied_h_eV_s": "3.254770476752",
-      "energy_eV_from_exact_J_per_eV": "3.254770477479076754529675658720160813430"
+      "energy_eV_from_exact_J_per_eV": "3.2547704774790767545296756587201608134300128608666"
     }
   ],
   "unit_rules": [
