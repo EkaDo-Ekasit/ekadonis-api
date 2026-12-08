@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; O2_CO2_H2_ARGON_CARBON_CHO_INTEGRATED_VALIDATION_AUTHORED; CI_PENDING",
+  "status": "APPEND_ONLY; O2_CO2_H2_ARGON_CARBON_CHO_INTEGRATED_VALIDATION_AUTHORED; CI_SUCCESS",
   "original_terms_preserved": [
     "Humanin",
     "SHLP1–6",
@@ -1031,6 +1031,16 @@
       "ATP_DISTINCT_FROM_NADPH",
       "HUMAN_CELLS_NOT_OXYGENIC_PHOTOSYNTHETIC_AUTOTROPHS",
       "C3_CALVIN_BENCHMARK_NOT_UNIVERSAL"
-    ]
+    ],
+    "status": "CI_SUCCESS; CHO_TESTS_7_PASS; UPSTREAM_TESTS_18_PASS; NO_LOCAL_CHO_DATA",
+    "workflow_run": {
+      "run_id": 48102329010,
+      "run_number": 4,
+      "conclusion": "success",
+      "head_sha": "05eaa84bc2b591f2a13b6e71dd1e388eb7c1565d",
+      "url": "https://github.com/EkaDo-Ekasit/ekadonis-api/actions/runs/48102329010",
+      "cho_tests": 7,
+      "upstream_tests": 18
+    }
   }
 }
