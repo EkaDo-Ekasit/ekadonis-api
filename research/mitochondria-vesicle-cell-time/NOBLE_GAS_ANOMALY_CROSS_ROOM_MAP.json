@@ -11,32 +11,38 @@
     {
       "room_code": "01",
       "name": "Genome & Epigenome Atlas",
-      "relation": "isotope provenance and reference identity; no genomic inference"
+      "relation": "isotope provenance and reference identity; no genomic inference",
+      "path": "echo/heart/human-cell-time-organ-atlas/01-genome-epigenome-atlas"
     },
     {
       "room_code": "02",
       "name": "Mitochondrial Peptide Atlas",
-      "relation": "metadata-only crosslink; no biological peptide inference from gas QC"
+      "relation": "metadata-only crosslink; no biological peptide inference from gas QC",
+      "path": "echo/heart/human-cell-time-organ-atlas/02-mitochondrial-peptide-atlas"
     },
     {
       "room_code": "03",
       "name": "Energy & Ion Homeostasis",
-      "relation": "species inventory and molar-balance evidence"
+      "relation": "species inventory and molar-balance evidence",
+      "path": "echo/heart/human-cell-time-organ-atlas/03-energy-ion-homeostasis"
     },
     {
       "room_code": "04",
       "name": "Organelle & Vesicle Network",
-      "relation": "containment and boundary-accounting analogy only; not physical vesicle validation"
+      "relation": "containment and boundary-accounting analogy only; not physical vesicle validation",
+      "path": "echo/heart/human-cell-time-organ-atlas/04-organelle-vesicle-network"
     },
     {
       "room_code": "05",
       "name": "Organ-Signal Network",
-      "relation": "no biological signal inference; QC status only"
+      "relation": "no biological signal inference; QC status only",
+      "path": "echo/heart/human-cell-time-organ-atlas/05-organ-signal-network"
     },
     {
       "room_code": "06",
       "name": "Cell Time & Aging Atlas",
-      "relation": "time-series calibration and inventory provenance only"
+      "relation": "time-series calibration and inventory provenance only",
+      "path": "echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas"
     }
   ],
   "gates": [
