@@ -51,7 +51,7 @@
           "sequence_accessions_verified": 305
         },
         "crosslink_summary": "research/chromosome-crosslink/CHROMOSOME_FEATURE_CROSSLINK_SUMMARY_RUN034.tsv",
-        "enhanced_status": "IN_PROGRESS"
+        "enhanced_status": "IN_PROGRESS_REFERENCE_PACKAGE_DOWNLOAD"
       },
       "nucleotide_audit_base_result": {
         "workflow_run_id": 48045900876,
@@ -90,7 +90,24 @@
           "feature_level_nucleotide_coordinates": "PENDING"
         },
         "policy": "NO_CROSS_SPECIES_COORDINATE_JOIN_OR_LIFTOVER"
-      }
+      },
+      "latest_human_nucleotide_audit": {
+        "workflow": ".github/workflows/n001-hesta-human-nucleotide-audit-run035.yml",
+        "workflow_run_ids": [
+          48048390929,
+          48048398751
+        ],
+        "status": "RUN_1_IN_PROGRESS_RUN_2_PENDING",
+        "species": "Homo sapiens",
+        "dataset": "GSE326326",
+        "sample": "GSM9629291",
+        "assembly": "GRCh38.p12",
+        "assembly_accession": "GCF_000001405.38",
+        "feature_mapping": "EXACT_IDENTIFIER_ONLY",
+        "ambiguous_or_unmatched": "HOLD",
+        "no_enhancer_or_peak_inference_from_spatial_RNA": true
+      },
+      "capability_audit_path": "echo/events/MULTIPLATFORM_CAPABILITY_AUDIT_2026-12-08.md"
     },
     "outlook_email": {
       "role": "authorized_correspondence_discovery",
@@ -104,13 +121,13 @@
       },
       "status": "SEARCHED_NO_MATCHES; NO_MAILBOX_WRITES",
       "latest_search": {
-        "timestamp": "2026-12-08T18:03:20+07:00",
+        "timestamp": "2026-12-08T18:17:00+07:00",
         "query_terms": [
-          "GSE126400",
+          "NEBULA",
           "GSE326326",
-          "mm9",
-          "HESTA",
-          "MELA"
+          "GSE79699",
+          "GSE81815",
+          "RUN034"
         ],
         "matching_messages": 0,
         "mailbox_writes": 0
@@ -132,10 +149,10 @@
       },
       "status": "NOT_AVAILABLE_IN_THIS_SESSION; APPLE_MUSIC_IS_A_DISTINCT_PROVIDER",
       "latest_check": {
-        "timestamp": "2026-12-08T18:03:20+07:00",
+        "timestamp": "2026-12-08T18:17:00+07:00",
         "spotify_connector_available": false,
-        "substitute_used": false,
-        "library_or_playlist_changes": 0
+        "plugin_search_results": 0,
+        "playlist_write": "UNAVAILABLE"
       }
     },
     "binance": {
@@ -149,9 +166,9 @@
         "status": "NOT_QUERIED_OUT_OF_SCOPE_FOR_GENOMICS_AND_CHROMOSOME_CROSS-LINK_TASK"
       },
       "latest_check": {
-        "timestamp": "2026-12-08T18:03:20+07:00",
-        "queried": false,
-        "reason": "OUT_OF_SCOPE_FOR_GENOMICS_AND_CHROMOSOME_CROSS-LINK",
+        "timestamp": "2026-12-08T18:17:00+07:00",
+        "capability": "READ_ONLY_PUBLIC_MARKET_DATA",
+        "order_placement_tool": false,
         "trading_or_account_actions": 0
       }
     },
@@ -175,11 +192,12 @@
       "status": "NO_PROJECT_AVAILABLE; DATABASE_NOT_INSPECTED_OR_WRITTEN",
       "organization_count": 1,
       "latest_check": {
-        "timestamp": "2026-12-08T18:03:20+07:00",
+        "timestamp": "2026-12-08T18:17:00+07:00",
         "organization_count": 1,
+        "organization_plan": "free",
         "project_count": 0,
-        "database_or_board_write": false,
-        "status": "NO_PROJECT_AVAILABLE"
+        "project_creation": "AWAIT_USER_ORG_NAME_AND_REGION; COST_REVIEW_REQUIRED",
+        "database_or_board_write": false
       }
     },
     "gmail": {
@@ -197,15 +215,15 @@
       },
       "data_policy": "minimum necessary; no message content copied into repository; no sends",
       "latest_search": {
-        "timestamp": "2026-12-08T18:03:20+07:00",
+        "timestamp": "2026-12-08T18:17:00+07:00",
         "query_terms": [
-          "GSE126400",
+          "NEBULA",
           "GSE326326",
-          "mm9",
-          "HESTA",
-          "MELA"
+          "GSE79699",
+          "GSE81815",
+          "RUN034"
         ],
-        "matching_threads": 0,
+        "matching_threads": 4,
         "mailbox_writes": 0
       }
     },
@@ -231,7 +249,21 @@
         ],
         "results": 0,
         "posts_sent": 0
+      },
+      "latest_check": {
+        "timestamp": "2026-12-08T18:17:00+07:00",
+        "workspace_count": 0,
+        "accessible_conversations": 0,
+        "post_status": "NOT_SENT_NO_ACCESSIBLE_CHANNEL"
       }
+    },
+    "apple_music": {
+      "role": "catalog_search_and_track_metadata",
+      "capabilities": [
+        "catalog_search",
+        "batch_track_metadata"
+      ],
+      "playlist_create_or_edit": "NOT_AVAILABLE_IN_CONNECTED_ACTIONS"
     }
   },
   "pipeline": [
@@ -275,7 +307,7 @@
   },
   "last_symphony_audit": {
     "event_id": "N001-PLUGIN-SYMPHONY-AUDIT-RUN034-20261208",
-    "timestamp": "2026-12-08T18:07:27+07:00",
+    "timestamp": "2026-12-08T18:17:00+07:00",
     "report": "echo/events/PLUGIN-SYMPHONY-UPDATE.md",
     "policy": "ADD_MORE_NEVER_ERASE"
   }
