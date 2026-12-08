@@ -219,6 +219,48 @@
       "type": "Physiological output",
       "label": "distributed autonomic modulation",
       "evidence": "HUMAN_AND_ANIMAL_EVIDENCE_REQUIRES_CONTEXT"
+    },
+    {
+      "id": "GHRH",
+      "type": "Neuroendocrine output",
+      "label": "growth hormone-releasing hormone",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE"
+    },
+    {
+      "id": "SOMATOSTATIN",
+      "type": "Neuroendocrine output",
+      "label": "somatostatin inhibitory pathway",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE"
+    },
+    {
+      "id": "IGF1",
+      "type": "Peripheral endocrine",
+      "label": "peripheral IGF-1 output",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE"
+    },
+    {
+      "id": "TIDA_DOPAMINE",
+      "type": "Neuroendocrine output",
+      "label": "tuberoinfundibular dopamine inhibitory pathway",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE"
+    },
+    {
+      "id": "PIT_PROLACTIN",
+      "type": "Anterior pituitary",
+      "label": "prolactin secretion",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE"
+    },
+    {
+      "id": "OVLT_SFO",
+      "type": "Circumventricular integration",
+      "label": "OVLT and subfornical organ osmosensory regions",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE"
+    },
+    {
+      "id": "KIDNEY_WATER",
+      "type": "Peripheral effector",
+      "label": "renal water reabsorption response to vasopressin",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE"
     }
   ],
   "edges": [
@@ -499,6 +541,94 @@
       "to": "OXYTOCIN",
       "sign": 1,
       "mechanism": "magnocellular PVN populations contribute to oxytocin pathway",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "PVN",
+      "to": "GHRH",
+      "sign": 1,
+      "mechanism": "hypothalamic GHRH neuronal output",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "PVN",
+      "to": "SOMATOSTATIN",
+      "sign": 1,
+      "mechanism": "hypothalamic somatostatin neuronal output",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "GHRH",
+      "to": "PIT_GH",
+      "sign": 1,
+      "mechanism": "stimulates pituitary somatotrophs",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "SOMATOSTATIN",
+      "to": "PIT_GH",
+      "sign": -1,
+      "mechanism": "inhibits pituitary somatotrophs",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "PIT_GH",
+      "to": "IGF1",
+      "sign": 1,
+      "mechanism": "GH stimulates peripheral IGF-1 production",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "IGF1",
+      "to": "PIT_GH",
+      "sign": -1,
+      "mechanism": "feedback regulation of GH secretion",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "ARC_AGRP_NPY",
+      "to": "TIDA_DOPAMINE",
+      "sign": 1,
+      "mechanism": "arcuate tuberoinfundibular dopaminergic pathway; simplified network influence",
+      "evidence": "CONTEXT_DEPENDENT",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "TIDA_DOPAMINE",
+      "to": "PIT_PROLACTIN",
+      "sign": -1,
+      "mechanism": "tonic dopaminergic inhibition of lactotrophs",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "OVLT_SFO",
+      "to": "SON",
+      "sign": 1,
+      "mechanism": "osmoreceptive input to magnocellular AVP networks",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "OVLT_SFO",
+      "to": "THIRST_BEHAVIOR",
+      "sign": 1,
+      "mechanism": "osmolality-related thirst drive",
+      "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
+      "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
+    },
+    {
+      "from": "VASOPRESSIN",
+      "to": "KIDNEY_WATER",
+      "sign": 1,
+      "mechanism": "renal antidiuretic action",
       "evidence": "HUMAN_AND_ANIMAL_EVIDENCE",
       "weight_class": "ILLUSTRATIVE_NOT_PHYSIOLOGICAL"
     }
