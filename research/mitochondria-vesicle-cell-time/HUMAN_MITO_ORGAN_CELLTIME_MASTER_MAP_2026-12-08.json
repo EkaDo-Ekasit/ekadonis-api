@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; O2_CO2_H2_ARGON_CARBON_INTEGRATED_VALIDATION_AUTHORED; CI_PENDING",
+  "status": "APPEND_ONLY; O2_CO2_H2_ARGON_CARBON_CHO_INTEGRATED_VALIDATION_AUTHORED; CI_PENDING",
   "original_terms_preserved": [
     "Humanin",
     "SHLP1–6",
@@ -993,6 +993,44 @@
       "CARBONATE_MINERALIZATION_NOT_ELEMENTAL_CARBON",
       "GROSS_FIXATION_NOT_NET_DURABLE_REMOVAL",
       "NO_VERIFIED_CARBON_CREDIT_OR_PERMANENCE_CLAIM"
+    ]
+  },
+  "cho_coupled_flux_module": {
+    "cycle_id": "N001-CHO-COUPLED-FLUX-2026-12-08",
+    "mode": "SIMULATION_ONLY",
+    "version": "NO_VERSION",
+    "engine": "research/mitochondria-vesicle-cell-time/n001_cho_coupled_flux_engine.py",
+    "schema": "research/mitochondria-vesicle-cell-time/n001_cho_coupled_flux_input.schema.json",
+    "tests": "research/mitochondria-vesicle-cell-time/tests/test_n001_cho_coupled_flux_engine.py",
+    "readme": "research/mitochondria-vesicle-cell-time/README_CHO_COUPLED_FLUX_ENGINE.md",
+    "workflow": ".github/workflows/n001-cho-coupled-flux.yml",
+    "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/18",
+    "upstream_engines": [
+      "n001_carbon_data_validation.py",
+      "n001_argon_data_validation.py",
+      "n001_hydrogen_data_validation.py",
+      "n001_data_validation_engine.py"
+    ],
+    "new_nodes": 9,
+    "new_relationships": 10,
+    "source_ids": [
+      "SRC_CHO_CALVIN_OPENSTAX_2013",
+      "SRC_CHO_GAS_EXCHANGE_2024",
+      "SRC_CHO_PHOTOSYN_ETC_NATURE_2025",
+      "SRC_CHO_NCBI_CHLOROPLASTS",
+      "SRC_CHO_CHLOROPLAST_TRANSPORT_2018",
+      "SRC_CHO_TERRESTRIAL_CARBON_SINK_2018",
+      "SRC_CHO_ECOSYSTEM_FLUX_PARTITION_2020"
+    ],
+    "rooms_updated": 6,
+    "guardrails": [
+      "GROSS_FLUX_DISTINCT_FROM_NET_EXCHANGE",
+      "NET_INVENTORY_CHANGE_DISTINCT_FROM_GROSS_FLUX",
+      "O2_EVOLUTION_FROM_WATER_OXIDATION",
+      "H2_DISTINCT_FROM_HPLUS",
+      "ATP_DISTINCT_FROM_NADPH",
+      "HUMAN_CELLS_NOT_OXYGENIC_PHOTOSYNTHETIC_AUTOTROPHS",
+      "C3_CALVIN_BENCHMARK_NOT_UNIVERSAL"
     ]
   }
 }
