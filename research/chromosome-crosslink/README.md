@@ -69,3 +69,7 @@ relationships. Missing source data remain UNKNOWN_HOLD.
 - The matrix covers the 21 nuclear assembled chromosomes represented in the audited BED sets. The broader 305-sequence inventory separately retains mitochondrial, alternate, unlocalized and unplaced sequences.
 - These are accession-based chromosome/contig links, not fabricated chromosome-room IDs. Detailed interval rows and per-feature sequence SHA-256 values remain in the RUN034 Actions artifact.
 - The base audit passed 41,063 peak slices and 26,812 gene feature slices; enhancer layer is being extended with FANTOM5 mm9 GRanges and FOCS candidate E-P links.
+
+
+## Human HESTA firewall metadata
+GSE326326 is public human embryo spatial transcriptomics (77 sections, 13 embryos, Carnegie stages 12–23). GEO sample metadata explicitly reports GRCh38.p12 alignment. The series page states raw data are missing for privacy reasons; processed GEF/H5AD files are listed. Therefore, human assembly metadata is VERIFIED, but human feature-level nucleotide coordinates remain PENDING until a permitted feature-coordinate export is inspected. Human GRCh38.p12 is never joined directly to mouse mm9.
