@@ -175,10 +175,10 @@
     "symbol": "t",
     "raw_value": "11.67",
     "unit": null,
-    "semantic_role": "UNCONFIRMED_TIME_PARAMETER",
+    "semantic_role": "APPLICATION_TIME_WINDOW_GATE_PARAMETER",
     "source": "USER_SUPPLIED_IN_CURRENT_REQUEST",
     "timestamp": null,
-    "status": "UNKNOWN_SOURCE_HOLD",
+    "status": "UNIT_UNKNOWN_HOLD",
     "processing": "PRESERVE_ONLY_NO_DERIVED_CALCULATION",
     "allowed_operations": [
       "preserve raw value",
@@ -190,7 +190,15 @@
       "derive energy from t alone",
       "treat as measured period"
     ],
-    "note": "The user explicitly supplied t=11.67. No unit or physical interpretation was specified. Keep this distinct from the earlier unclassified numeric series and from reciprocal period T=1/f."
+    "note": "ForyouMyson main-branch source code uses t=11.67 as the default application time-window gate input compared inclusively against [11.60,11.70]. The code does not declare a unit or establish a physical elapsed-time/phase interpretation. Preserve unit as unknown.",
+    "application_gate": {
+      "lower_bound": "11.60",
+      "upper_bound": "11.70",
+      "inclusive": true,
+      "static_logic_result_for_11_67": true
+    },
+    "physical_elapsed_time_confirmed": false,
+    "quantum_phase_confirmed": false
   },
   "external_research_addendum": {
     "research_id": "N001-PLANCK-TIME-EVOLUTION-RESEARCH-ADDENDUM-20261209",
@@ -229,5 +237,68 @@
       "physical meaning (elapsed time, period, timestamp, or model parameter)",
       "model/state and reference origin if phase is intended"
     ]
+  },
+  "internal_application_context": {
+    "discovery_id": "N001-PLANCK-APPLICATION-CONTEXT-001",
+    "source_repository": "EkaDo-Ekasit/ForyouMyson",
+    "source_branch": "main",
+    "source_files": [
+      {
+        "path": "src/services/physics.ts",
+        "blob_sha": "0629409c4238ecd861347631be76f6b1445817ea",
+        "findings": [
+          "INITIAL_EKADONIS_STATE.t = 11.67",
+          "T_range = [11.60,11.70]",
+          "isTimeInWindow uses inclusive lower and upper comparisons",
+          "t is checked against the corridor; no physical unit is declared"
+        ]
+      },
+      {
+        "path": "src/App.tsx",
+        "blob_sha": "7499ce0247fa55b3e5e258667fb70b6290ed80a4",
+        "findings": [
+          "App derives isTimeValid from state.t and state.T_range",
+          "Header receives the state-based time gate status",
+          "ExecutionVerificationLayer is rendered with state"
+        ]
+      },
+      {
+        "path": "src/components/ExecutionVerificationLayer.tsx",
+        "blob_sha": "99e82c3c0f41d3f2112eff5d4d96a36f20e42c68",
+        "findings": [
+          "UI offers t=0 Baseline and t=11.67 Corridor selections",
+          "selectedT starts at 0 independently of state.t",
+          "selectedT is placed in the verification payload and exported session",
+          "no physical time unit or quantum phase calculation is implemented"
+        ]
+      },
+      {
+        "path": "src/components/Header.tsx",
+        "blob_sha": "baafa08e7b5f1acdc4038396895c603db555e518",
+        "findings": [
+          "Header labels status as Time Window validation t in [11.60,11.70]"
+        ]
+      }
+    ],
+    "interpretation": {
+      "confirmed_application_role": "TIME_WINDOW_GATE_PARAMETER",
+      "raw_value": "11.67",
+      "gate_interval": [
+        11.6,
+        11.7
+      ],
+      "interval_is_inclusive": true,
+      "static_logic_result": "TRUE",
+      "unit": null,
+      "physical_elapsed_time_confirmed": false,
+      "quantum_phase_confirmed": false,
+      "runtime_execution_claimed": false
+    },
+    "issue_to_review": {
+      "id": "N001-APP-STATE-UI-TIME-SELECTION-MISMATCH",
+      "observation": "App initial state t=11.67 while ExecutionVerificationLayer selectedT initializes to 0; header gate status is derived from state.t, but verification panel payload initially uses selectedT=0.",
+      "status": "REVIEW_REQUIRED_NOT_MODIFIED",
+      "rationale": "Potential UI/state consistency issue; do not silently change runtime behavior without a separate reviewed patch."
+    }
   }
 }
