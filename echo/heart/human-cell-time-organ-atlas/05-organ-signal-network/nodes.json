@@ -9,157 +9,157 @@
       "id": "GUT",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:GUT",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:GUT"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:GUT"
     },
     {
       "id": "LIVER",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:LIVER",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:LIVER"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:LIVER"
     },
     {
       "id": "KIDNEY",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:KIDNEY",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:KIDNEY"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:KIDNEY"
     },
     {
       "id": "HEART",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:HEART",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:HEART"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:HEART"
     },
     {
       "id": "HIPPOCAMPUS",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:HIPPOCAMPUS",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:HIPPOCAMPUS"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:HIPPOCAMPUS"
     },
     {
       "id": "RECEPTOR_SIGNAL_TRANSDUCTION",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:RECEPTOR_SIGNAL_TRANSDUCTION",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:RECEPTOR_SIGNAL_TRANSDUCTION"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:RECEPTOR_SIGNAL_TRANSDUCTION"
     },
     {
       "id": "SEROTONIN",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:SEROTONIN",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:SEROTONIN"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:SEROTONIN"
     },
     {
       "id": "GROWTH_HORMONE",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:GROWTH_HORMONE",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:GROWTH_HORMONE"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:GROWTH_HORMONE"
     },
     {
       "id": "FT3",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:FT3",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:FT3"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:FT3"
     },
     {
       "id": "IGF1",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:IGF1",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:IGF1"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:IGF1"
     },
     {
       "id": "KLOTHO",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:KLOTHO",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:KLOTHO"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:KLOTHO"
     },
     {
       "id": "FGF23",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:FGF23",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:FGF23"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:FGF23"
     },
     {
       "id": "VITAMIN_D",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:VITAMIN_D",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:VITAMIN_D"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:VITAMIN_D"
     },
     {
       "id": "IFN_ALPHA",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:IFN_ALPHA",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:IFN_ALPHA"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:IFN_ALPHA"
     },
     {
       "id": "HS_CRP",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:HS_CRP",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:HS_CRP"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:HS_CRP"
     },
     {
       "id": "PRP",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:PRP",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:PRP"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:PRP"
     },
     {
       "id": "PHOSPHATE_BALANCE",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:PHOSPHATE_BALANCE",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:PHOSPHATE_BALANCE"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:PHOSPHATE_BALANCE"
     },
     {
       "id": "CALCIUM_BALANCE",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:CALCIUM_BALANCE",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:CALCIUM_BALANCE"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:CALCIUM_BALANCE"
     },
     {
       "id": "CBC",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:CBC",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:CBC"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:CBC"
     },
     {
       "id": "GLUCOSE_LEVELS",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:GLUCOSE_LEVELS",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:GLUCOSE_LEVELS"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:GLUCOSE_LEVELS"
     },
     {
       "id": "CARDIAC_FUNCTION",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:CARDIAC_FUNCTION",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:CARDIAC_FUNCTION"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:CARDIAC_FUNCTION"
     },
     {
       "id": "RENAL_FUNCTION",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:RENAL_FUNCTION",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:RENAL_FUNCTION"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:RENAL_FUNCTION"
     },
     {
       "id": "HEPATIC_FUNCTION",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:HEPATIC_FUNCTION",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:HEPATIC_FUNCTION"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:HEPATIC_FUNCTION"
     },
     {
       "id": "INTESTINAL_FUNCTION",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:INTESTINAL_FUNCTION",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:INTESTINAL_FUNCTION"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:INTESTINAL_FUNCTION"
     },
     {
       "id": "NEURAL_FUNCTION",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:NEURAL_FUNCTION",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:NEURAL_FUNCTION"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:NEURAL_FUNCTION"
     },
     {
       "id": "BONE_OSTEOCYTE",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:BONE_OSTEOCYTE",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:BONE_OSTEOCYTE"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:BONE_OSTEOCYTE"
     }
   ],
   "scope": "Cross-organ endocrine, neural, immune and metabolic signaling linking gut, liver, kidney, heart and hippocampus; include receptor, hormone, cytokine and laboratory context.",
