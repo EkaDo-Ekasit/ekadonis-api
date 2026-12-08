@@ -2,12 +2,15 @@
 
 ## Verified run
 
-GitHub Actions: https://github.com/EkaDo-Ekasit/ekadonis-api/actions/runs/47962618432
-Run ID: 47962618432
-Job ID: 147128558633
-Artifact ID: 16124526118
-Artifact: n001-cardiac-geo-refresh-15
-Artifact SHA-256: f91b7e13ea77bf07709eba51ac248cfdb7b9562606929d9b9a15b0a4de17ed6c
+GitHub Actions: https://github.com/EkaDo-Ekasit/ekadonis-api/actions/runs/47962915887
+Run ID: 47962915887
+Job ID: 147129580190
+Artifact ID: 16123288560
+Artifact: n001-cardiac-geo-refresh-20
+Artifact SHA-256: 3e151d130a74b287a4d298247e71631a360de689c838d2245e933d5f5993635f
+Generated report commit: e6f135d152f500c6ca02413c2fd807fe9a32f613
+Run started: 2026-12-08T01:29:00Z
+Artifact finalized: 2026-12-08T01:29:12Z
 
 All eight declared GEO downloads succeeded. The artifact retains original compressed source supplements, family SOFT metadata, file SHA-256 values, raw coordinate files, generated tables and JSON audit.
 
