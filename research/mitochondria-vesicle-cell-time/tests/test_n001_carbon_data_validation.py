@@ -5,7 +5,7 @@ s=importlib.util.spec_from_file_location("n001_carbon",P); m=importlib.util.modu
 class CarbonTests(unittest.TestCase):
  def test_gross_and_net_are_distinguished(self):
   out=[]; m.check_carbon_flux([{"timestamp":"2026-12-08T10:00:00Z","sample_id":"s","flux_type":"gross_fixation","value":2,"unit":"umol_C_m2_s","method":"IRGA","calibration_id":"cal","carbon_basis":"umol_C","gross_or_net":"net","calibration_status":"valid"}],out,{})
-  self.assertIn("C_GROSS_NET_UNDECLARED",[x["code"] for x in out])
+  self.assertIn("C_GROSS_NET_MISMATCH",[x["code"] for x in out])
  def test_carbon_inventory_reports_net_not_gross(self):
   rows=[{"timestamp":"2026-12-08T10:00:00Z","system_id":"x","carbon_inventory_mol_atoms":1,"carbon_basis":"mol_C_atoms"},{"timestamp":"2026-12-08T10:01:00Z","system_id":"x","carbon_inventory_mol_atoms":2,"carbon_basis":"mol_C_atoms"}]
   out=[]; d=m.check_inventory(rows,out,{})
