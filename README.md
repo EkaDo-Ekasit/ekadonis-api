@@ -125,3 +125,6 @@ See the governance charter for the complete action matrix and current observed s
 
 - [Integrated evidence capsule](echo/heart/data/literature/G01_HESTA_MELA_MATERNAL_FETAL_CLOCK_2026-12-08.md) — append-only synthesis for HESTA SAN, MELA PEtracer lineage and maternal–fetal circadian timing.
 - Archived on `n001-bridge-live`; `main` remains untouched. No raw biological payloads were downloaded or analyzed by this update.
+
+## System-wide chromosome cross-link and temporal Echo — 2026-12-08
+- [Cross-link Echo specification](docs/N001_SYSTEM_WIDE_CHROMOSOME_CROSS_LINK_ECHO_2026-12-08.md) — internal/external research intake, human/mouse species firewall, sLPM-to-cardiac/vascular cross-links, nucleotide-level feature validation gates, ordered append-only temporal events, service capability and permission matrix. Specification only; no claim of always-on runtime or autonomous synchronization.
