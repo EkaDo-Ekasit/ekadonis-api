@@ -1,0 +1,30 @@
+name: N001 retrospective integrity audit
+on:
+  push:
+    branches: [n001-bridge-live]
+  pull_request:
+    branches: [n001-bridge-live]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  retrospective-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out working branch
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run retrospective integrity tests
+        run: python -m unittest discover -s tests -p 'test_n001_retrospective_audit.py' -v
+      - name: Generate read-only retrospective audit
+        run: python tools/retrospective_integrity_audit.py
+      - name: Upload audit report
+        uses: actions/upload-artifact@v4
+        with:
+          name: n001-retrospective-audit-${{ github.run_number }}
+          path: reports/retrospective/retrospective-integrity-audit.json
+          if-no-files-found: error
+          retention-days: 30
