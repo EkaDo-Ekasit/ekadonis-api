@@ -65,6 +65,59 @@ def validate(data: dict[str, Any], root: Path = ROOT, require_source_files: bool
         require(isinstance(node.get("pull_request"), int), f"{node_id}: PR reference missing")
     checks.append("four source-node identities and paths")
 
+    # Additive lanthanide 59-66 chemical/materials subgraph; keep the four
+    # physiological nutrient axes above unchanged.
+    extension = data.get("lanthanide_extension", {})
+    require(extension.get("record_id") == "N001-LANTHANIDE-59-66-001", "lanthanide extension identity missing")
+    profile_path = root / extension.get("repository_path", "")
+    require(profile_path.is_file(), "lanthanide profile reference file missing")
+    profile_data = json.loads(profile_path.read_text(encoding="utf-8"))
+    lanthanides = profile_data.get("elements", [])
+    expected_lanthanides = {59: "Pr", 60: "Nd", 61: "Pm", 62: "Sm", 63: "Eu", 64: "Gd", 65: "Tb", 66: "Dy"}
+    require(len(lanthanides) == 8, "expected exactly eight lanthanide records (Z=59-66)")
+    lanthanide_ids = [item.get("id") for item in lanthanides]
+    lanthanide_z = [item.get("atomic_number") for item in lanthanides]
+    require(len(set(lanthanide_ids)) == 8, "duplicate lanthanide node id")
+    require(set(lanthanide_z) == set(expected_lanthanides), "lanthanide atomic-number range mismatch")
+    for item in lanthanides:
+        z = item["atomic_number"]
+        require(item.get("symbol") == expected_lanthanides[z], f"Z={z}: symbol mismatch")
+        require(item.get("biological_role") == "NO_KNOWN_ESSENTIAL_BIOLOGICAL_ROLE", f"{item['symbol']}: unsupported biological role")
+        require(item.get("human_trace_nutrient_status") == "NOT_ESTABLISHED_AS_ESSENTIAL_HUMAN_NUTRIENT", f"{item['symbol']}: nutrient firewall missing")
+        require(item.get("common_oxidation_states"), f"{item['symbol']}: oxidation-state field missing")
+        require(item.get("repository_path", "").startswith("research/elements/lanthanides/"), f"{item['symbol']}: repository path missing")
+        require(item.get("source_ids") and set(item["source_ids"]) <= source_id_set, f"{item['symbol']}: unresolved source ids")
+        require(bool(item.get("safety_boundary")), f"{item['symbol']}: safety boundary missing")
+        if z == 61:
+            require(item.get("standard_atomic_weight") is None, "Pm must not be assigned a standard atomic weight")
+            require("no stable isotope" in item.get("isotope_summary", "").lower(), "Pm radioactive isotope boundary missing")
+    require(set(extension.get("elements", [])[i].get("id") for i in range(8)) == set(lanthanide_ids), "matrix/profile lanthanide node mismatch")
+    checks.append("lanthanide 59-66 identities, source links and biological firewall")
+
+    material_edges = data.get("lanthanide_material_edges", [])
+    require(len(material_edges) >= 6, "lanthanide material cross-links missing")
+    allowed_edge_status = {"MATERIALS_CONTEXT_ONLY", "STRUCTURAL_COMPARISON_ONLY"}
+    allowed_endpoints = set(lanthanide_ids) | set(EXPECTED_NODES)
+    for index, edge in enumerate(material_edges):
+        require(edge.get("from") in allowed_endpoints and edge.get("to") in allowed_endpoints, f"lanthanide edge {index}: unknown endpoint")
+        require(edge.get("from") != edge.get("to"), f"lanthanide edge {index}: self-link")
+        require(edge.get("evidence_status") in allowed_edge_status, f"lanthanide edge {index}: invalid evidence class")
+        require(edge.get("source_ids") and set(edge["source_ids"]) <= source_id_set, f"lanthanide edge {index}: unresolved source")
+        require(bool(edge.get("hold_boundary", "").strip()), f"lanthanide edge {index}: HOLD boundary missing")
+    checks.append("lanthanide typed material links and HOLD boundaries")
+
+    fixture_path = root / data.get("synthetic_fixture", {}).get("path", "")
+    require(fixture_path.is_file(), "lanthanide synthetic fixture file missing")
+    fixture_data = json.loads(fixture_path.read_text(encoding="utf-8"))
+    require(fixture_data.get("data_class") == "SYNTHETIC", "fixture data_class must be SYNTHETIC")
+    require(fixture_data.get("real_world_observation") is False, "fixture must not be represented as real-world observation")
+    require(fixture_data.get("not_for_scientific_inference") is True, "fixture scientific-inference firewall missing")
+    fixture_rows = fixture_data.get("fixtures", [])
+    require(len(fixture_rows) == 8, "expected eight synthetic fixture rows")
+    require({row.get("atomic_number") for row in fixture_rows} == set(expected_lanthanides), "synthetic fixture element coverage mismatch")
+    require(all(row.get("data_class") == "SYNTHETIC" and row.get("real_world_observation") is False and row.get("not_for_scientific_inference") is True for row in fixture_rows), "synthetic fixture row firewall mismatch")
+    checks.append("synthetic fixture separation and element coverage")
+
     sources = data.get("source_register")
     require(isinstance(sources, list) and sources, "source_register missing")
     source_ids = [s.get("id") for s in sources]
