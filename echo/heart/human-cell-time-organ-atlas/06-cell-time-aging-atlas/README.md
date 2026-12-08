@@ -92,3 +92,5 @@ Documentation pointer only. This register does not alter biological timing or ag
 - [Research and screening note](../../../../research/transport/N001_TRANSPORT_SYSTEM.md)
 
 Documentation pointer only. Transport timestamps are logistics metadata, not biological clocks or aging measurements.
+
+- [Transport asset intake register](../../../../research/transport/N001_TRANSPORT_ASSET_REGISTER.json) — empty template for logistics evidence; biological data and permissions remain separate.
