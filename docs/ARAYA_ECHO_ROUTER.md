@@ -86,3 +86,12 @@ BIOLOGICAL_ACTION=FALSE
 RUNTIME_ACTIVATION=FALSE
 CROSS_ROOM_BROADCAST=NOT_PERFORMED
 POLICY=ADD_MORE_NEVER_ERASE; VERIFY_BEFORE_INTEGRATION
+
+
+## Travel Luggage event route — 2026-12-09
+- Domain module: [NEBULA Travel Luggage](../research/travel-luggage/README.md)
+- Route metadata: [six-room mapping](../research/travel-luggage/ROOM_ROUTING.json)
+- Source data: airline/aviation authority rules, bag specifications, lab reports and locally held travel events.
+- Destination: named project room only after source, permission, schema, privacy and integrity checks.
+- Echo payload is limited to non-sensitive bag-state and time-provenance metadata. No PNR, passenger identity, passport, bag tag, precise location, private tracking link, lock code or personal contents list.
+- No live tracking, external airline API, bag lock/motor control, auto-approval or broadcast. This route is a design record, not an activated integration.
