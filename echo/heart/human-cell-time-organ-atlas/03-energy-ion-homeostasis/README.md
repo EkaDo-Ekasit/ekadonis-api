@@ -86,3 +86,11 @@ Documentation pointer only. This entrance-canopy record does not grant access to
 - [Test-field guide](../../../../research/access/N001_DOOR_TEST_VALUES.md)
 
 Documentation pointer only. This register does not alter energy, redox, ion or assay data. Door-test values are engineering measurements, not physiological measurements.
+
+
+## N001 Transport System — additive logistics reference
+
+- [Machine-readable system](../../../../research/transport/N001_TRANSPORT_SYSTEM.json)
+- [Research and screening note](../../../../research/transport/N001_TRANSPORT_SYSTEM.md)
+
+Documentation pointer only. Vehicle/container mass and load records are engineering data, not cellular energy, redox or ion measurements. No physiological inference is permitted.
