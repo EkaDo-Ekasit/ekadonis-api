@@ -96,8 +96,8 @@
   "follow_up_audits": [
     {
       "item": "MDP ORF coordinates / translation / NUMT exclusion",
-      "result": "CANDIDATE_COORDINATES_ONLY; GENOMIC_ORIGIN_HOLD",
-      "detail": "Humanin, MOTS-c and SHLP1-6 literature-reported amino-acid sequences and coordinate variants catalogued. Published coordinate differences are retained. No nucleotide extraction, reference alignment or NUMT exclusion was run; do not promote genomic-origin grade.",
+      "result": "STRAND_AWARE_REFERENCE_EXTRACTION_AND_TRANSLATION_MATCHED; NUMT_EXCLUSION_NOT_RUN",
+      "detail": "Candidate intervals extracted from an NC_012920.1 GenBank flatfile mirror; selected intervals reproduce reported peptide sequences under standard code (Humanin also has a 21-aa table-2 form). Published alternative coordinates retained. NUMT exclusion and sample-level origin assessment remain pending; genomic origin U/HOLD.",
       "audit_file": "MDP_ORF_NUMT_COORDINATE_AUDIT.json",
       "source_id": [
         "SRC_NCBI_MT_REF",
