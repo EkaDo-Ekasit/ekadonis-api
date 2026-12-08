@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; ER68_REFERENCE_DATASET_ADDED; SIX_ROOM_CROSSLINKS_ADDED; CI_PENDING",
+  "status": "APPEND_ONLY; ER68_REFERENCE_DATASET_AND_SIX_ROOM_CROSSLINKS_COMMITTED; CI_NOT_YET_VERIFIED",
   "generated_on": "2026-12-08",
   "repository": {
     "name": "EkaDo-Ekasit/ekadonis-api",
@@ -14306,6 +14306,11 @@
       "status": "DATASET_VALIDATOR_TESTS_WORKFLOW_AND_SIX_ROOM_CROSSLINKS_ADDED; CI_PENDING",
       "branch": "n001-bridge-live",
       "policy": "ADD_MORE_NEVER_ERASE"
+    },
+    {
+      "event": "N001-ER68-CI-STATUS-QUALIFICATION-2026-12-08",
+      "status": "WORKFLOW_FILE_PRESENT; NO_ACTIONS_RUN_OBSERVED; TESTS_NOT_CLAIMED_AS_PASSED",
+      "branch": "n001-bridge-live"
     }
   ],
   "noble_gas_fuzz_mutation_property_suite": {
@@ -14376,7 +14381,7 @@
     "module_id": "N001-ER68-REFERENCE-DATASET",
     "mode": "SIMULATION_ONLY",
     "version": "NO_VERSION",
-    "status": "REFERENCE_DATA_AND_SYNTHETIC_QC_FILES_ADDED; CI_PENDING",
+    "status": "FILES_AND_SIX_ROOM_CROSSLINKS_COMMITTED; WORKFLOW_FILE_ADDED; CI_RUN_NOT_OBSERVED",
     "dataset_class": "PUBLIC_REFERENCE_METADATA_PLUS_SEPARATE_SYNTHETIC_FIXTURES",
     "repository_branch": "n001-bridge-live",
     "dataset_path": "research/erbium/ER68_REFERENCE_DATASET.json",
@@ -14417,6 +14422,7 @@
       "Not a certified reference material.",
       "No physical erbium synthesis or laboratory measurement.",
       "Isotope values retain source-specific precision and rounding."
-    ]
+    ],
+    "workflow_execution_note": "Workflow exists on n001-bridge-live. No Actions run was returned for the registry commit; do not report tests as passed. Workflow execution may require the workflow to be available on the repository default branch or an authorized manual dispatch."
   }
 }
