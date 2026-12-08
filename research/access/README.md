@@ -115,3 +115,11 @@ End-to-end logistics chain from vehicle/cargo intake through route, permits, lif
 ## N001 Roof Leak Repair
 - [Service workflow](../roof-repair/N001_ROOF_LEAK_REPAIR.md)
 - [Machine-readable schema](../roof-repair/N001_ROOF_LEAK_REPAIR_SYSTEM.json)
+
+
+## N001 Forklift & Load Handling — safety and equipment reference
+- [Research and workflow](../forklift/N001_FORKLIFT_LOAD_HANDLING.md)
+- [Machine-readable system](../forklift/N001_FORKLIFT_LOAD_HANDLING_SYSTEM.json)
+- [Empty evidence register](../forklift/N001_FORKLIFT_ASSET_REGISTER.json)
+
+Documentation and record validation only. No lift authorization, training certificate or physical control is created.
