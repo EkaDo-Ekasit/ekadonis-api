@@ -19,6 +19,9 @@ class HydrogenEngineTests(unittest.TestCase):
   data={"o2_flux":[],"co2_flux":[],"oxygen_isotopes":[],"calibrations":{},"mass_balance":[],"hydrogen":{}}
   r=mod.validate(data)
   self.assertIn("H2_CALIBRATION_MISSING",[x["code"] for x in r["issues"]])
+ def test_missing_hydrogenase_evidence_is_high(self):
+  out=[]; mod._hydrogenase([],out)
+  self.assertEqual(out[0]["severity"],"HIGH")
  def test_missing_gas_composition_holds(self):
   out=[]; mod._gas_composition([{"components":{"N2":0.9},"basis":"dry"}],{},out)
   self.assertIn("GAS_H2_COMPONENT_MISSING",[x["code"] for x in out])
