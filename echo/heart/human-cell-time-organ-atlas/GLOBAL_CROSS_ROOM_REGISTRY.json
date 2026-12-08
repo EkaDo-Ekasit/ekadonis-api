@@ -14180,5 +14180,41 @@
       "upstream_tests": 24,
       "total_tests": 36
     }
-  }
+  },
+  "noble_gas_anomaly_robustness_module": {
+    "cycle_id": "N001-NOBLE-GAS-ROBUSTNESS-2026-12-08",
+    "mode": "SIMULATION_ONLY",
+    "version": "NO_VERSION",
+    "rule": "ADD_MORE_NEVER_ERASE",
+    "synthetic_fixture": "research/mitochondria-vesicle-cell-time/NOBLE_GAS_FALSE_POSITIVE_FALSE_NEGATIVE_BOUNDARY_HOLD_SYNTHETIC_2026-12-08.json",
+    "tests": "research/mitochondria-vesicle-cell-time/tests/test_n001_noble_gas_fp_fn_boundary_hold.py",
+    "hold_router": "research/mitochondria-vesicle-cell-time/n001_noble_gas_hold_router.py",
+    "metrics": "research/mitochondria-vesicle-cell-time/n001_noble_gas_test_metrics.py",
+    "engine": "research/mitochondria-vesicle-cell-time/n001_noble_gas_unified_engine.py",
+    "workflow": ".github/workflows/n001-noble-gas-unified.yml",
+    "discussion_board": "PENDING_CREATE",
+    "rooms_updated": 6,
+    "coverage_targets": {
+      "false_positive": "clean synthetic controls must not raise anomaly flags",
+      "false_negative": "injected synthetic faults must raise expected flags",
+      "boundary_conditions": "exact tolerance accepted; just-outside tolerance flagged",
+      "hold_propagation": "one immutable HOLD receipt per room; no auto-promotion",
+      "hold_release": "source, permission, evidence, integrity and human reviewer required; REVIEW_READY only"
+    },
+    "constraints": [
+      "SYNTHETIC_NOT_MEASUREMENT",
+      "NO_REAL_LAB_THRESHOLD",
+      "NO_AUTOMATIC_RELEASE",
+      "NO_AUTOMATIC_CROSS_ROOM_PROMOTION",
+      "MAIN_UNTOUCHED"
+    ],
+    "status": "CODE_AUTHORED; CI_PENDING"
+  },
+  "status_history": [
+    {
+      "cycle_id": "N001-NOBLE-GAS-ROBUSTNESS-2026-12-08",
+      "status": "APPENDED_TO_SIX_ROOM_CROSSLINKS; CI_PENDING",
+      "branch": "n001-bridge-live"
+    }
+  ]
 }
