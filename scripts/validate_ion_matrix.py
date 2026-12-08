@@ -69,7 +69,12 @@ def validate(data: dict[str, Any], root: Path = ROOT, require_source_files: bool
     require(isinstance(sources, list) and sources, "source_register missing")
     source_ids = [s.get("id") for s in sources]
     require(len(source_ids) == len(set(source_ids)), "duplicate source id")
-    require(all(s.get("url", "").startswith("https://") for s in sources), "source URL must use HTTPS")
+    for source in sources:
+        if source.get("status") == "UNKNOWN_SOURCE_HOLD":
+            require(not source.get("url"), "HOLD source must not contain an invented URL")
+            require(bool(source.get("hold_boundary")), "HOLD source boundary missing")
+        else:
+            require(source.get("url", "").startswith("https://"), "verified source URL must use HTTPS")
     source_id_set = set(source_ids)
     checks.append("source register uniqueness and URLs")
 
