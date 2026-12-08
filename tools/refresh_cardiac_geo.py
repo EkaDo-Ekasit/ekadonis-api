@@ -190,10 +190,13 @@ def write_macs_peak_coordinates(xls_records,files):
       ("GSE79699_RAW__GSM2101276_isl1-7d_peaks.xls.gz","DAY7_EB","ISL1_ChIP","GSE79699","GSE79699_RAW__GSM2101276_isl-7d_peaks.tss.bed.gz"),
       ("GSE79699_RAW__GSM2101277_jmjd3-7d_peaks.xls.gz","DAY7_EB","JMJD3_ChIP","GSE79699","GSE79699_RAW__GSM2101277_jmjd3-7d_peaks.tss.bed.gz")]
     out=REPORTS/"macs_peak_coordinates.tsv"
+    reconciliation=REPORTS/"macs_bed_reconciliation.tsv"
     cols=["stage","assay","series_accession","source_file","genome_build","chrom","start_raw","end_raw","length","summit","tags","fold_enrichment","FDR_percent","coordinate_convention"]
+    rec_cols=["stage","assay","chrom","macs_start_raw","macs_end_raw","bed_start_raw","bed_end_raw","transform","match_status"]
     comparisons=[]
-    with out.open("w",encoding="utf-8",newline="") as f:
+    with out.open("w",encoding="utf-8",newline="") as f, reconciliation.open("w",encoding="utf-8",newline="") as rf:
         w=csv.DictWriter(f,fieldnames=cols,delimiter="\t"); w.writeheader()
+        rw=csv.DictWriter(rf,fieldnames=rec_cols,delimiter="\t"); rw.writeheader()
         for xls_name,stage,assay,series,bed_name in specs:
             records=xls_records.get(xls_name,(None,[]))[1]
             xls_set=set()
@@ -207,12 +210,22 @@ def write_macs_peak_coordinates(xls_records,files):
                           "genome_build":"mm9","chrom":chrom,"start_raw":start,"end_raw":end,
                           "length":row.get("length"),"summit":row.get("summit"),"tags":row.get("tags"),
                           "fold_enrichment":row.get("fold_enrichment"),"FDR_percent":row.get("FDR(%)"),
-                          "coordinate_convention":"MACS_XLS_RAW; coordinate convention not independently normalized"})
+                          "coordinate_convention":"MACS_XLS_RAW; observed BED conversion is start-1, end unchanged"})
                 except Exception: continue
             bed_set=bed_interval_set(files.get(bed_name),stage)
+            transformed={(chrom,start-1,end) for chrom,start,end in xls_set}
+            for chrom,start,end in sorted(xls_set):
+                bed_key=(chrom,start-1,end)
+                matched=bed_key in bed_set
+                rw.writerow({"stage":stage,"assay":assay,"chrom":chrom,"macs_start_raw":start,"macs_end_raw":end,
+                  "bed_start_raw":bed_key[1] if matched else "","bed_end_raw":end if matched else "",
+                  "transform":"BED_start=MACS_start-1; BED_end=MACS_end",
+                  "match_status":"MATCH_AFTER_START_MINUS_1" if matched else "NO_BED_MATCH"})
             comparisons.append({"stage":stage,"assay":assay,"macs_xls_coordinate_rows":len(xls_set),
-              "peak_analyzer_bed_coordinate_rows":len(bed_set),"exact_interval_intersection":len(xls_set & bed_set),
-              "xls_only_intervals":len(xls_set-bed_set),"bed_only_intervals":len(bed_set-xls_set)})
+              "peak_analyzer_bed_coordinate_rows":len(bed_set),"exact_raw_interval_intersection":len(xls_set & bed_set),
+              "exact_after_start_minus_1":len(transformed & bed_set),
+              "xls_only_after_transform":len(transformed-bed_set),"bed_only_after_transform":len(bed_set-transformed),
+              "observed_transform":"BED_start=MACS_start-1; BED_end=MACS_end"})
     return comparisons
 
 def main():
