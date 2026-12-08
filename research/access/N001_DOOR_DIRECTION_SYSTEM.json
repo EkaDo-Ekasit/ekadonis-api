@@ -27,7 +27,7 @@
     "unknown_orientation_or_reference_view": "HOLD",
     "unknown_flow_direction": "HOLD",
     "egress_must_not_be_obstructed": true,
-    "egress_swing_check": "Check applicable local code, occupancy classification and approved life-safety design; do not infer a universal outward-swing rule.",
+    "egress_swing_check": "For Thailand, check applicability of Ministerial Regulation No. 55 B.E. 2543 and workplace fire-safety regulation B.E. 2555 clause 8, plus building type/use and local authority requirements; do not infer a universal outward-swing rule for every door.",
     "accessibility_check": "Check clear opening, maneuvering clearance, approach side, hardware reach and door operation under the applicable local standard.",
     "bidirectional_accessibility": "If a door is usable from both sides, assess both sides; one-way-only exceptions require verified design conditions.",
     "security": "Direction labels never replace per-request authorization or emergency egress requirements."
@@ -55,6 +55,8 @@
   },
   "governance": ["ADD_MORE_NEVER_ERASE", "VERIFY_BEFORE_INTEGRATION", "UNKNOWN_SOURCE=HOLD", "SIMULATION_ONLY", "NO_VERSION"],
   "external_references": [
+    "https://www.bsa.or.th/กฎหมาย/กฎกระทรวง-ฉบับที่-55-พศ-2543.html",
+    "https://osh.labour.go.th/wp-content/uploads/2026/05/law-0194.pdf",
     "https://www.access-board.gov/ada/guides/chapter-4-entrances-doors-and-gates/",
     "https://www.access-board.gov/ada/chapter/ch04/",
     "https://codes.iccsafe.org/content/IBC2018P4/chapter-10-means-of-egress"
