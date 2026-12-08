@@ -9,103 +9,103 @@
       "id": "DEVELOPMENTAL_TIME",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:DEVELOPMENTAL_TIME",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:DEVELOPMENTAL_TIME"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:DEVELOPMENTAL_TIME"
     },
     {
       "id": "CIRCADIAN_TIME",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:CIRCADIAN_TIME",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:CIRCADIAN_TIME"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:CIRCADIAN_TIME"
     },
     {
       "id": "METABOLIC_TIME",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:METABOLIC_TIME",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:METABOLIC_TIME"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:METABOLIC_TIME"
     },
     {
       "id": "IMMUNE_TIME",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:IMMUNE_TIME",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:IMMUNE_TIME"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:IMMUNE_TIME"
     },
     {
       "id": "REPAIR_TIME",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:REPAIR_TIME",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:REPAIR_TIME"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:REPAIR_TIME"
     },
     {
       "id": "AGING_TIME",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:AGING_TIME",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:AGING_TIME"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:AGING_TIME"
     },
     {
       "id": "CLOCK_GENE_NETWORK",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:CLOCK_GENE_NETWORK",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:CLOCK_GENE_NETWORK"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:CLOCK_GENE_NETWORK"
     },
     {
       "id": "LIGHT_DARK_CYCLE",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:LIGHT_DARK_CYCLE",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:LIGHT_DARK_CYCLE"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:LIGHT_DARK_CYCLE"
     },
     {
       "id": "FEEDING_FASTING_STATE",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:FEEDING_FASTING_STATE",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:FEEDING_FASTING_STATE"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:FEEDING_FASTING_STATE"
     },
     {
       "id": "IMMUNE_CHALLENGE_PHASE",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:IMMUNE_CHALLENGE_PHASE",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:IMMUNE_CHALLENGE_PHASE"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:IMMUNE_CHALLENGE_PHASE"
     },
     {
       "id": "TIME_SINCE_INJURY",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:TIME_SINCE_INJURY",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:TIME_SINCE_INJURY"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:TIME_SINCE_INJURY"
     },
     {
       "id": "CHRONOLOGICAL_AGE",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:CHRONOLOGICAL_AGE",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:CHRONOLOGICAL_AGE"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:CHRONOLOGICAL_AGE"
     },
     {
       "id": "BIOLOGICAL_AGE",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:BIOLOGICAL_AGE",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:BIOLOGICAL_AGE"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:BIOLOGICAL_AGE"
     },
     {
       "id": "TISSUE_CONTEXT",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:TISSUE_CONTEXT",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:TISSUE_CONTEXT"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:TISSUE_CONTEXT"
     },
     {
       "id": "SAMPLE_COLLECTION_TIME",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:SAMPLE_COLLECTION_TIME",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:SAMPLE_COLLECTION_TIME"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:SAMPLE_COLLECTION_TIME"
     },
     {
       "id": "TIMEZONE",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:TIMEZONE",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:TIMEZONE"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:TIMEZONE"
     },
     {
       "id": "CELL_STATE",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:CELL_STATE",
-      "metadata_ref": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:CELL_STATE"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:CELL_STATE"
     }
   ],
   "required_metadata": [
