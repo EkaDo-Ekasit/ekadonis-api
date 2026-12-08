@@ -24,3 +24,7 @@ This event adds ten timestamped documentation records. It does not rewrite every
 
 ## Evidence boundary
 The internal Library search found a 36-source-labelled G01 user report, but not the complete 105-source bibliography. Therefore 105 remains USER_REPORTED / NOT_VERIFIED. Unmatched claims remain HOLD.
+
+
+## Additional cross-system philosophy event
+- `archive/account-echo/NEBULA-CROSS-SYSTEM-PHILOSOPHY-ECHO-2026-12-08.md` — user-provided philosophical aphorisms cross-linked with published Buddhist terminology references, Mintra Mercury/5 symbolic identity, NEBULA canon, and vesicle/time-cell research. Documentation only; external sync not performed.
