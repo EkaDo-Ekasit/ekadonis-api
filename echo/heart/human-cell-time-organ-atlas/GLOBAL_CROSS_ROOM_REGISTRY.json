@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; FUZZ_MUTATION_PROPERTY_SUITE_WIRED; INITIAL_CI_COUNTEREXAMPLE_CORRECTED; FINAL_CI_PENDING",
+  "status": "APPEND_ONLY; FUZZ_PROPERTY_TESTS_AND_MUTATION_GATE_PASSED; SEEDED_FUZZ_CORPUS_ADDED; LATEST_CI_RUN_PENDING",
   "generated_on": "2026-12-08",
   "repository": {
     "name": "EkaDo-Ekasit/ekadonis-api",
@@ -14258,6 +14258,11 @@
       "event": "N001-PROPERTY-GENERATOR-COUNTEREXAMPLE-FIX-2026-12-08",
       "status": "FIX_COMMITTED; FINAL_CI_PENDING",
       "commit": "9663cef35db799e3f9a1c4b0c8b8b35cf9c99f8f"
+    },
+    {
+      "event": "N001-ATHERIS-SEED-CORPUS-2026-12-08",
+      "status": "FOUR_SYNTHETIC_SEEDS_ADDED; WORKFLOW_RUN_44_PENDING",
+      "commit": "e0787948eedc394a6978ea4d494d53e893dc8e59"
     }
   ],
   "noble_gas_fuzz_mutation_property_suite": {
@@ -14265,7 +14270,7 @@
     "mode": "SIMULATION_ONLY",
     "version": "NO_VERSION",
     "dataset_class": "SYNTHETIC_ONLY",
-    "status": "INITIAL_CI_FOUND_PROPERTY_FIXTURE_GENERATOR_ERROR; FIX_COMMITTED; RE_RUN_NOT_YET_CONFIRMED",
+    "status": "TESTS_AND_MUTATION_GATE_PASSED_ON_PRIOR_CI_RUN; SEEDED_CORPUS_ADDED; LATEST_CI_RUN_44_PENDING",
     "branch": "n001-bridge-live",
     "fuzz_target": "research/mitochondria-vesicle-cell-time/n001_noble_gas_fuzz_target.py",
     "mutation_runner": "research/mitochondria-vesicle-cell-time/n001_noble_gas_mutation_runner.py",
@@ -14297,6 +14302,18 @@
       "Mutation score covers only three explicit seeded mutants.",
       "No physical, instrument, biological or clinical validation claim."
     ],
-    "last_fix_commit": "9663cef35db799e3f9a1c4b0c8b8b35cf9c99f8f"
+    "last_fix_commit": "9663cef35db799e3f9a1c4b0c8b8b35cf9c99f8f",
+    "latest_workflow_run": {
+      "id": 48110135436,
+      "run_number": 44,
+      "status": "in_progress",
+      "conclusion": null
+    },
+    "fuzz_corpus": [
+      "research/mitochondria-vesicle-cell-time/fuzz_corpus/01-isotope-interference.json",
+      "research/mitochondria-vesicle-cell-time/fuzz_corpus/02-calibration-drift.json",
+      "research/mitochondria-vesicle-cell-time/fuzz_corpus/03-inventory-residual.json",
+      "research/mitochondria-vesicle-cell-time/fuzz_corpus/04-recovery-residual.json"
+    ]
   }
 }
