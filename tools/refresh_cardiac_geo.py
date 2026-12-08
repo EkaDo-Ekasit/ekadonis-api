@@ -142,7 +142,7 @@ def main():
         manifest.append(e)
     samples={a:parse_soft(files.get(a+"_family.soft.gz")) for a in ("GSE79699","GSE79700","GSE81815","GSE126401")}
     extracted=[]
-    for name,p in files.items():
+    for name,p in list(files.items()):
         if not name.endswith(".tar"): continue
         try:
             with tarfile.open(p,"r:*") as tf:
