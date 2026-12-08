@@ -38,3 +38,8 @@ The node map is a conceptual pathway scaffold, not a quantitative flux model. AT
 - Prefer primary data for mechanistic or sequence-level claims.
 - Keep conflicting annotations as additive discrepancy records.
 - Do not infer clinical utility, diagnosis or causality from review-level associations.
+
+
+## Global primary evidence audit
+
+Shared audit: [PRIMARY_EVIDENCE_AUDIT.json](../PRIMARY_EVIDENCE_AUDIT.json). This room participates in the six-room registry. Grades are node/relationship-specific; no global promotion is implied. `U` remains for unaudited claims; `C` denotes consensus/review guidance only; `B` denotes direct primary experimental/genetic evidence with model limits. `SIMULATION_ONLY`; no clinical or biological execution claims.
