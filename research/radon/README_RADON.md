@@ -31,3 +31,7 @@ This is a reference-data and software-validation project only. It contains no in
 - WHO Handbook on Indoor Radon: https://iris.who.int/bitstream/handle/10665/44149/9789241547673_eng.pdf
 - FAIR: https://www.gofair.foundation/fair-principles
 - W3C PROV: https://www.w3.org/TR/prov-overview/
+
+## Noble Gas Unified Engine bridge
+
+The separate N001 Noble Gas Unified Engine remains scoped to its existing operational research gases (He, Ne, Ar). Radon is registered through `research/mitochondria-vesicle-cell-time/N001_RN_REFERENCE_BRIDGE.json` as `REFERENCE_ONLY_NOT_PROCESS_GAS`. This avoids silently treating radioactive radon as a routine process-gas input or extending instrument/process assumptions without a separate safety and evidence review.
