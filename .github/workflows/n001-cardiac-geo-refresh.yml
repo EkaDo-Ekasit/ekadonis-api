@@ -24,6 +24,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           mkdir -p reports/cardiac_genomics
           cp geo_refresh/reports/peak_coordinates.tsv reports/cardiac_genomics/
+          cp geo_refresh/reports/macs_peak_coordinates.tsv reports/cardiac_genomics/
           cp geo_refresh/reports/day5_cpc_atac_to_rna_gene_link.tsv reports/cardiac_genomics/
           cp geo_refresh/reports/day7_eb_chip_to_rna_gene_link.tsv reports/cardiac_genomics/
           cp geo_refresh/reports/cardiac_geo_refresh_audit.json reports/cardiac_genomics/
