@@ -25,7 +25,8 @@ Gd3+ is not Ca2+. MRI contrast materials use chelated gadolinium compounds; this
 `LANTHANIDE_SYNTHETIC_TEST_FIXTURES.json` contains arbitrary mock detector counts for parser and schema tests only. They are not concentrations, measurements, isotope abundances, biological samples or exposure values.
 
 ## Files
-- `LANTHANIDE_59_66_REFERENCE.json`: eight source-linked element records.
+- `LANTHANIDE_59_66_REFERENCE.json`: eight source-linked element records; Pm reuses existing canonical PR #41.
+- Seven separate lanthanide JSON node files under `research/elements/lanthanides/`; Pm remains at its existing `research/elements/promethium/` reference path.
 - `LANTHANIDE_SYNTHETIC_TEST_FIXTURES.json`: isolated synthetic software fixtures.
 - `ION_TRACE_MATRIX.json`: append-only matrix extension and typed cross-links.
 - `scripts/validate_ion_matrix.py`: static validation.
