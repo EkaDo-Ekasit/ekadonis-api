@@ -5824,7 +5824,7 @@
         "numt_exclusion": "NOT_PASSED",
         "sample_specific_origin": "U/HOLD"
       },
-      "note": "Append-only research cycle; historical audit summaries retained."
+      "note": "Append-only; historical audit summaries retained."
     },
     "latest_counts": {
       "nodes": 134,
