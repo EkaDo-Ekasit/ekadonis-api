@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "ACQUISITION_PIPELINE_AUTHORED; SOURCE_BINARY_DOWNLOAD_NOT_YET_VERIFIED",
+  "status": "WORKFLOW_ACTIVE; ACQUISITION_NOT_CONFIRMED",
   "repository": "EkaDo-Ekasit/ekadonis-api",
   "branch": "n001-bridge-live",
   "assets": {
@@ -11,24 +11,32 @@
       "filename": "12864_2011_3668_MOESM1_ESM.XLS",
       "source_doi": "10.1186/1471-2164-12-517",
       "assembly": "hg18",
-      "source_url_primary": "https://link.springer.com/content/supplementary/10.1186/1471-2164-12-517/MediaObjects/12864_2011_3668_MOESM1_ESM.XLS",
+      "source_url_primary": "https://link.springer.com/article/10.1186/1471-2164-12-517",
       "source_url_fallback": "https://bmcgenomics.biomedcentral.com/counter/download/10.1186/1471-2164-12-517-s1.xls",
       "expected_size_bytes_approx": 294912,
-      "expected_records": {"hsp_fragments": 766, "assembled_loci": 585},
-      "coordinate_policy": "Preserve original hg18 nuclear coordinates and rCRS coordinates unchanged; never overwrite with lifted coordinates."
+      "expected_records": {
+        "hsp_fragments": 766,
+        "assembled_loci": 585
+      },
+      "coordinate_policy": "Preserve original hg18 nuclear coordinates and rCRS coordinates unchanged; never overwrite with lifted coordinates.",
+      "download_target": "Additional file 1: 12864_2011_3668_MOESM1_ESM.XLS"
     },
     "grch38_p14": {
       "assembly_accession": "GCF_000001405.40",
       "assembly_name": "GRCh38.p14",
       "provider": "NCBI Datasets",
-      "include": ["genome", "seq-report"],
+      "include": [
+        "genome",
+        "seq-report"
+      ],
       "expected_files": [
         "GCF_000001405.40_GRCh38.p14_genomic.fna",
         "sequence_report.jsonl",
         "md5sum.txt",
         "assembly_data_report.jsonl"
       ],
-      "storage_policy": "Do not commit multi-gigabyte FASTA to ordinary Git history. Store as a checksummed workflow artifact or approved large-object store; keep accession, sequence report, checksum and acquisition log in Git."
+      "storage_policy": "Do not commit multi-gigabyte FASTA to ordinary Git history. Store as a checksummed workflow artifact or approved large-object store; keep accession, sequence report, checksum and acquisition log in Git.",
+      "direct_fasta_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/405/GCF_000001405.40_GRCh38.p14/GCF_000001405.40_GRCh38.p14_genomic.fna.gz"
     }
   },
   "workflow": ".github/workflows/n001-reference-acquisition.yml",
@@ -43,10 +51,9 @@
     "No RHNumtS liftover, candidate alignment, NUMT exclusion or genomic-origin promotion is implied by acquisition."
   ],
   "status_flags": {
-    "original_workbook_download": "PENDING_WORKFLOW_EXECUTION",
-    "full_grch38_p14_download": "PENDING_WORKFLOW_EXECUTION",
-    "sequence_integrity": "NOT_RUN",
-    "hg18_to_grch38_liftover": "NOT_RUN",
+    "original_workbook_download": "DOWNLOAD_PENDING",
+    "full_grch38_p14_download": "DOWNLOAD_PENDING",
+    "hg18_to_grch38_p14_liftover": "NOT_RUN",
     "mdp_alignment": "NOT_RUN",
     "numt_exclusion": "NOT_PASSED",
     "genomic_origin": "U_HOLD"
@@ -55,5 +62,12 @@
     "RHNumtS.2 was built against hg18 and includes 766 HSP fragments assembled into 585 loci.",
     "GRCh38.p14 is GCF_000001405.40; NCBI Datasets packages genomic FASTA and sequence reports.",
     "The existing hg19 and GRCh38-labelled BED derivatives are separate derivative resources and are not substitutes for the original workbook."
-  ]
+  ],
+  "workflow_execution": {
+    "workflow_file": ".github/workflows/n001-reference-acquisition.yml",
+    "workflow_state": "ACTIVE",
+    "manual_dispatch_supported": true,
+    "automatic_run_for_this_commit": "NOT_CONFIRMED",
+    "note": "No acquisition artifact or successful workflow run has been verified in this session."
+  }
 }
