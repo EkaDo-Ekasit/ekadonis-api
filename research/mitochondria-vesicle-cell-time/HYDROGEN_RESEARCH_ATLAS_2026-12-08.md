@@ -52,3 +52,16 @@ Hydrogen has low ignition energy and a broad flammability range; leaks, nearly i
 - Microbial H2 evidence is not human host biosynthesis.
 - Preserve raw data and provenance; store corrections and derived results separately.
 - Clinical/therapeutic efficacy is not established by microbial associations or preclinical studies.
+
+
+## Integrated Hydrogen Data Validation Engine (append-only)
+
+- Engine: `n001_hydrogen_data_validation.py`; composes the existing O2/CO2/isotope engine without replacing it.
+- H2 inventory: time-resolved headspace amount from measured H2 mole fraction, absolute pressure, headspace volume and temperature; dissolved H2 only when supplied as measured inventory.
+- Flux partition: separate method-backed gross production and uptake streams. Net inventory change is explicitly not gross production or gross uptake.
+- Gas composition: explicit H2 component, named mole fractions and wet/dry basis.
+- Calibration: reuses the existing base engine calibration contract and provenance checks.
+- Hydrogenase evidence: gene, transcript, protein and activity levels remain distinct; molecular evidence is not flux.
+- Hydrogen atom balance: mol H atoms in = out + accumulation within uncertainty tolerance and a complete boundary.
+- Discussion board: https://github.com/EkaDo-Ekasit/ekadonis-api/issues/15
+- Status: code and schema authored; tests/CI not yet verified; no experimental data or calibration run supplied.
