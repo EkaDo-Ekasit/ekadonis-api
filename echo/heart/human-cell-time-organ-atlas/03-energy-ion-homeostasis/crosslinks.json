@@ -306,6 +306,82 @@
         "SRC_MAM_REVIEW_2025"
       ],
       "appended": true
+    },
+    {
+      "from": "PYRUVATE",
+      "to": "ALANINE",
+      "type": "GPT_TRANSAMINATION_PRECURSOR",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT; SAMPLE_ACTIVITY_NOT_ESTABLISHED",
+      "from_node_id": "N001:NODE:PYRUVATE",
+      "to_node_ids": [
+        "N001:NODE:ALANINE"
+      ],
+      "validation_status": "PENDING_SAMPLE_LEVEL_VALIDATION",
+      "validation_notes": [
+        "Curated pathway or review-level relationship; do not infer measured flux or causality in a specific sample."
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_AA_NCBI_BOOKSHELF_SYNTHESIS"
+      ]
+    },
+    {
+      "from": "OXALOACETATE",
+      "to": "ASPARTATE",
+      "type": "GOT_TRANSAMINATION_PRECURSOR",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT; SAMPLE_ACTIVITY_NOT_ESTABLISHED",
+      "from_node_id": "N001:NODE:OXALOACETATE",
+      "to_node_ids": [
+        "N001:NODE:ASPARTATE"
+      ],
+      "validation_status": "PENDING_SAMPLE_LEVEL_VALIDATION",
+      "validation_notes": [
+        "Curated pathway or review-level relationship; do not infer measured flux or causality in a specific sample."
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_AA_NCBI_BOOKSHELF_SYNTHESIS"
+      ]
+    },
+    {
+      "from": "THREE_PHOSPHOGLYCERATE",
+      "to": "SERINE",
+      "type": "GLYCOLYSIS_DERIVED_PRECURSOR",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT; SAMPLE_ACTIVITY_NOT_ESTABLISHED",
+      "from_node_id": "N001:NODE:THREE_PHOSPHOGLYCERATE",
+      "to_node_ids": [
+        "N001:NODE:SERINE"
+      ],
+      "validation_status": "PENDING_SAMPLE_LEVEL_VALIDATION",
+      "validation_notes": [
+        "Curated pathway or review-level relationship; do not infer measured flux or causality in a specific sample."
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_AA_CSH_PERSPECTIVES_2021"
+      ]
+    },
+    {
+      "from": "AMINO_ACID_POOL",
+      "to": "AMINO_ACID_SENSING_MTOR_GCN2",
+      "type": "NUTRIENT_SENSING_NETWORK",
+      "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT; SAMPLE_ACTIVITY_NOT_ESTABLISHED",
+      "from_node_id": "N001:NODE:AMINO_ACID_POOL",
+      "to_node_ids": [
+        "N001:NODE:AMINO_ACID_SENSING_MTOR_GCN2"
+      ],
+      "validation_status": "PENDING_SAMPLE_LEVEL_VALIDATION",
+      "validation_notes": [
+        "Curated pathway or review-level relationship; do not infer measured flux or causality in a specific sample."
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_AA_HEALTH_DISEASE_2026"
+      ]
     }
   ],
   "global_constraints": [
@@ -334,6 +410,23 @@
       "cycle_record": "research/mitochondria-vesicle-cell-time/RESEARCH_CYCLE_2026-12-08_02.md",
       "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/9",
       "semantic_limit": "Structural cross-room indexing only; no causal or clinical claim."
+    },
+    {
+      "cycle_id": "N001-AMINO-ACID-BIOSYNTHESIS-2026-12-08",
+      "date": "2026-12-08",
+      "review_status": "APPENDED",
+      "master_atlas": "research/mitochondria-vesicle-cell-time/AMINO_ACID_BIOSYNTHESIS_ATLAS_2026-12-08.md",
+      "machine_map": "research/mitochondria-vesicle-cell-time/AMINO_ACID_BIOSYNTHESIS_ATLAS_2026-12-08.json",
+      "discussion_board": "PENDING_CREATE",
+      "source_ids": [
+        "SRC_AA_NCBI_BOOKSHELF_SYNTHESIS",
+        "SRC_AA_NCBI_ESSENTIAL",
+        "SRC_AA_REACTOME_71291",
+        "SRC_AA_CSH_PERSPECTIVES_2021",
+        "SRC_AA_HEALTH_DISEASE_2026",
+        "SRC_AA_PLANT_AROMATIC_2025"
+      ],
+      "semantic_limit": "Cross-room structural indexing; species firewall and no sample-specific flux/causal claim."
     }
   ]
 }
