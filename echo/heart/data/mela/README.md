@@ -24,3 +24,9 @@ S2 = 142 rows × 12 columns and the 17 target subtype IDs are USER_REPORTED unti
 - Cross-species orthology mapping must be versioned, many-to-many aware and explicitly marked HYPOTHESIS_ONLY.
 
 Status: PUBLIC SOURCE REGISTER STARTED / ORIGINAL MATRIX BYTES NOT PRESENT.
+
+## PEtracer whole-embryo atlas — 2026-12-08 source reconciliation
+- Colgan et al., Cell 2026, DOI https://doi.org/10.1016/j.cell.2026.09.050; 16 mouse embryos, E7.5–E10.0, >1.4M cells and approximately 75% of divisions resolved.
+- Public resource: https://mela.wi.mit.edu/ ; Zenodo release: https://zenodo.org/records/23088914 . Data package includes H5TD/TreeData structures; do not label these as H5AD or CSV without checking actual files.
+- The project subtype IDs (72, 73b-c, 74, 75a-f, 79, 80a-e, 88) are still USER_REPORTED. Map them to the original annotation tables, cell IDs and lineage-tree branches before treating them as published MELA labels.
+- “ID88 Paraxial Hold” remains a project curation/HOLD decision, not a source-verified MELA conclusion.
