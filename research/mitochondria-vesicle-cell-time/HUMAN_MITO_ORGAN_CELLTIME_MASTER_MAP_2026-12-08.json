@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; CO2_WATER_O2_PHOTOSYNTHESIS_ATLAS_APPENDED; O2_CO2_ISOTOPE_MEASUREMENT_SYSTEM_APPENDED; N001_DATA_VALIDATION_ENGINE_APPENDED",
+  "status": "APPEND_ONLY; CO2_WATER_O2_PHOTOSYNTHESIS_ATLAS_APPENDED; O2_CO2_ISOTOPE_MEASUREMENT_SYSTEM_APPENDED; N001_DATA_VALIDATION_ENGINE_APPENDED; N001_HYDROGEN_RESEARCH_SYSTEM_APPENDED",
   "original_terms_preserved": [
     "Humanin",
     "SHLP1–6",
@@ -805,6 +805,37 @@
         "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2013.00473/full",
         "scope": "O2 isotopologues and time-resolved isotope analysis."
       }
+    ]
+  },
+  "hydrogen_research_system": {
+    "cycle_id": "N001-HYDROGEN-RESEARCH-SYSTEM-2026-12-08",
+    "mode": "SIMULATION_ONLY",
+    "version": "NO_VERSION",
+    "atlas_json": "research/mitochondria-vesicle-cell-time/HYDROGEN_RESEARCH_ATLAS_2026-12-08.json",
+    "atlas_markdown": "research/mitochondria-vesicle-cell-time/HYDROGEN_RESEARCH_ATLAS_2026-12-08.md",
+    "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/14",
+    "cross_room_scope": [
+      "01-genome-epigenome-atlas",
+      "02-mitochondrial-peptide-atlas",
+      "03-energy-ion-homeostasis",
+      "04-organelle-vesicle-network",
+      "05-organ-signal-network",
+      "06-cell-time-aging-atlas"
+    ],
+    "source_ids": [
+      "SRC_H2_PRODUCTION_REVIEW_2026",
+      "SRC_WATER_SPLITTING_COMPARISON_2025",
+      "SRC_RENEWABLE_H2_REVIEW_2025",
+      "SRC_GUT_HYDROGENASE_2025",
+      "SRC_HYDROGEN_SAFETY_DOE_2026",
+      "SRC_H2_GC_MS_2026"
+    ],
+    "guardrails": [
+      "H_H2_HPLUS_HMINUS_ARE_DISTINCT",
+      "MICROBIAL_H2_IS_NOT_HOST_BIOSYNTHESIS",
+      "GENE_EXPRESSION_IS_NOT_GAS_FLUX",
+      "NO_UNSUPPORTED_CLINICAL_BENEFIT",
+      "RESEARCH_ONLY_NOT_PRODUCTION_OR_STORAGE_GUIDANCE"
     ]
   }
 }
