@@ -12,6 +12,22 @@ class NobleGasAnomalySuiteTests(unittest.TestCase):
         self.assertEqual(len(result["results"]),4)
         self.assertTrue(all(x["detected"] for x in result["results"]))
 
+    def test_unified_engine_invokes_anomaly_suite(self):
+        import importlib.util
+        engine_path=ROOT/"n001_noble_gas_unified_engine.py"
+        spec=importlib.util.spec_from_file_location("n001_unified_test",engine_path)
+        engine=importlib.util.module_from_spec(spec); spec.loader.exec_module(engine)
+        suite=json.loads((ROOT/"NOBLE_GAS_ANOMALY_CASES_SYNTHETIC_2026-12-08.json").read_text(encoding="utf-8"))
+        result=engine.validate({"run_upstream_validation":False,"calibrations":{},
+            "noble_gases":{"bulk_composition":[],"isotope_signature":[],
+            "inventory_timeseries":[],"recovery_performance":[]},"anomaly_suite":suite})
+        self.assertEqual(result["anomaly_suite"]["status"],"PASS")
+        codes=[x["code"] for x in result["issues"]]
+        self.assertIn("NG_ISOTOPE_INTERFERENCE_UNRESOLVED",codes)
+        self.assertIn("NG_CALIBRATION_DRIFT_DETECTED",codes)
+        self.assertIn("NG_INVENTORY_BALANCE_RESIDUAL",codes)
+        self.assertIn("NG_RECOVERY_BALANCE_FAILURE",codes)
+
     def test_clean_controls_do_not_raise_anomaly(self):
         from n001_noble_gas_anomaly_guard import (
             check_isotope_interference, check_calibration_drift,
