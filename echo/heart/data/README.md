@@ -34,3 +34,5 @@ Species firewall: HESTA Homo sapiens != MELA Mus musculus
 
 ## Receipts
 No H5AD/CSV/GEF bytes have been downloaded or validated by this commit. This room is a source register and reproducible intake specification, not a data payload.
+
+- [GitHub write and verification receipt](receipts/G01_DATA_INTAKE_RECEIPT_2026-12-08.md) — file/manifest/index checks and explicit data-download/Actions limitations.
