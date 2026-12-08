@@ -1,0 +1,114 @@
+{
+  "schema": "N001_LIVER_CELL_ATLAS/1",
+  "event": "LIVER_ATLAS_ADDITION",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "species": "Homo sapiens",
+  "source_policy": "SOURCE_SCOPED_ANNOTATIONS_ONLY",
+  "cells": [
+    {
+      "id": "LIV-CELL-HEPATOCYTE",
+      "name": "Hepatocyte",
+      "class": "parenchymal_epithelial",
+      "functions": [
+        "carbohydrate_homeostasis",
+        "lipid_and_lipoprotein_metabolism",
+        "amino_acid_metabolism_and_urea_cycle",
+        "plasma_protein_and_coagulation_factor_synthesis",
+        "bile_formation",
+        "bilirubin_conjugation",
+        "xenobiotic_biotransformation"
+      ],
+      "spatial_context": "distributed_across_lobule_with_zonation",
+      "evidence": "SOURCE_VERIFIED_GENERAL_FUNCTION; zonal assignments require source-specific context"
+    },
+    {
+      "id": "LIV-CELL-CHOLANGIOCYTE",
+      "name": "Cholangiocyte",
+      "class": "biliary_epithelial",
+      "functions": [
+        "bile_duct_lining",
+        "bile_modification_and_transport",
+        "biliary_epithelial_signalling"
+      ],
+      "spatial_context": "canals_of_Hering_and_bile_duct_tree",
+      "evidence": "SOURCE_VERIFIED_ANATOMY"
+    },
+    {
+      "id": "LIV-CELL-LSEC",
+      "name": "Liver sinusoidal endothelial cell",
+      "class": "non_parenchymal_endothelial",
+      "functions": [
+        "sinusoidal_barrier_and_exchange",
+        "scavenging",
+        "immune_cell_trafficking_and_signalling"
+      ],
+      "spatial_context": "sinusoidal_lining",
+      "evidence": "SOURCE_VERIFIED_GENERAL_ROLE; subset and zonal patterns are context dependent"
+    },
+    {
+      "id": "LIV-CELL-KUPFFER",
+      "name": "Kupffer cell",
+      "class": "resident_macrophage",
+      "functions": [
+        "phagocytic_clearance",
+        "innate_immune_sensing",
+        "cytokine_and_repair_crosstalk"
+      ],
+      "spatial_context": "sinusoidal_compartment",
+      "evidence": "SOURCE_VERIFIED_GENERAL_ROLE; inflammatory state is context dependent"
+    },
+    {
+      "id": "LIV-CELL-HSC",
+      "name": "Hepatic stellate cell",
+      "class": "perisinusoidal_stromal",
+      "functions": [
+        "retinoid_storage_in_quiescent_state",
+        "extracellular_matrix_homeostasis",
+        "injury_response_and_fibrogenic_activation"
+      ],
+      "spatial_context": "space_of_Disse",
+      "evidence": "SOURCE_VERIFIED_GENERAL_ROLE; activation states vary"
+    },
+    {
+      "id": "LIV-CELL-PORTAL-FIBROBLAST",
+      "name": "Portal fibroblast",
+      "class": "portal_stromal",
+      "functions": [
+        "portal_connective_tissue_support",
+        "biliary_and_injury_response"
+      ],
+      "spatial_context": "portal_tract",
+      "evidence": "REVIEW_SUPPORTED; subtype boundaries require context"
+    },
+    {
+      "id": "LIV-CELL-VASCULAR",
+      "name": "Vascular endothelial and smooth-muscle cells",
+      "class": "vascular_non_parenchymal",
+      "functions": [
+        "vessel_structure",
+        "vascular_tone_and_flow_regulation"
+      ],
+      "spatial_context": "hepatic_arterial_portal_and_venous_branches",
+      "evidence": "SOURCE_VERIFIED_ANATOMY"
+    },
+    {
+      "id": "LIV-CELL-IMMUNE",
+      "name": "Lymphocytes, NK cells and dendritic cells",
+      "class": "immune",
+      "functions": [
+        "immune_surveillance",
+        "adaptive_and_innate_responses",
+        "antigen_presentation"
+      ],
+      "spatial_context": "portal_and_sinusoidal_niches",
+      "evidence": "SOURCE_VERIFIED_GENERAL_ROLE; human spatial localization is dataset dependent"
+    }
+  ],
+  "safeguards": [
+    "cell_label_is_not_a_functional_assay",
+    "marker_expression_is_not_cell_identity_without_validation",
+    "mouse_to_human_transfer_requires_explicit_species_firewall",
+    "cell_state_and_zone_are_context_dependent"
+  ]
+}
