@@ -446,10 +446,11 @@
       "relationship_id": "N001:REL:05:004",
       "from": "FGF23",
       "to": "PHOSPHATE_BALANCE",
-      "grade": "U",
-      "status": "PENDING_REVIEW",
+      "grade": "B",
+      "status": "SUPPORTED_BY_PRIMARY_PRECLINICAL_STUDY",
       "source_id": [
-        "SRC_FGF23_2023_REVIEW"
+        "SRC_FGF23_2023_REVIEW",
+        "SRC_FGF23_VITD_2003"
       ],
       "notes": []
     },
@@ -457,10 +458,11 @@
       "relationship_id": "N001:REL:05:005",
       "from": "FGF23",
       "to": "VITAMIN_D",
-      "grade": "U",
-      "status": "PENDING_REVIEW",
+      "grade": "B",
+      "status": "SUPPORTED_BY_PRIMARY_PRECLINICAL_STUDY",
       "source_id": [
-        "SRC_FGF23_2023_REVIEW"
+        "SRC_FGF23_2023_REVIEW",
+        "SRC_FGF23_VITD_2003"
       ],
       "notes": []
     },
