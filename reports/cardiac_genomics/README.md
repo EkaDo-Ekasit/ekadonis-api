@@ -26,7 +26,7 @@ All eight declared GEO downloads succeeded. The artifact retains original compre
 
 ### Dobreva et al. 2019 — Day-5 CPC
 
-- ATAC: GSE81815, GSM2176273 and GSM2176274.
+- ATAC: GSE81815, GSM2176273 and GSM2176274. The supplied merged bigWig and annotated BED are explicitly named as control ATAC; this is not a paired control-vs-Isl1-KD ATAC peak contrast.
 - RNA: GSE126401, GSM3597786/87 control and GSM3597788/89 Isl1-KO.
 - Processed RNA table has 20,701 gene-symbol rows and separate raw count/RPKM columns for two control and two Isl1-KO replicates.
 - ATAC and RNA are distinct assays/cohorts; the join is by annotated gene symbol and stage, not proof of same physical cells.
@@ -46,7 +46,7 @@ Gene-level associations:
 - Day-5 CPC ATAC to RNA: 13,712 matched gene symbols.
 - Day-7 EB ISL1/JMJD3 peak annotations to Cuffdiff table: 3,321 matched genes.
 
-These are candidate peak-to-gene/expression associations, not causal proof.
+These are candidate peak-to-gene/expression associations, not causal proof. The Day-5 CPC join uses control ATAC peaks against expression values for control and Isl1-KO RNA samples; it does not establish a condition-matched ATAC differential effect.
 
 ## Coordinate semantics and limitations
 
@@ -59,7 +59,8 @@ These are candidate peak-to-gene/expression associations, not causal proof.
 
 ## Generated files
 
-- peak_coordinates.tsv — 41,063 per-peak raw coordinate records with stage, assay, GEO series, mm9 label and raw source columns.
+- peak_coordinates.tsv — 41,063 per-peak raw coordinate records from BED sources.
+- macs_peak_coordinates.tsv — MACS XLS coordinate rows for Day-7 ISL1/JMJD3 peaks, preserved separately from PeakAnalyzer BED.
 - day5_cpc_atac_to_rna_gene_link.tsv — 13,712 matched genes with per-replicate Day-5 CPC raw counts and RPKM.
 - day7_eb_chip_to_rna_gene_link.tsv — 3,321 matched genes with Day-7 control vs shIsl1 Cuffdiff fields.
 - cardiac_geo_refresh_audit.json — downloads, checksums, sample metadata, coordinate counts and limitations.
@@ -79,3 +80,6 @@ ADD_MORE_NEVER_ERASE=TRUE
 DAY5_CPC_NE_DAY7_EB=TRUE
 NO_LIFTOVER=TRUE
 NO_CAUSAL_CLAIM=TRUE
+
+
+Coordinate cross-check: the next GEO refresh run exports MACS XLS intervals separately and compares exact (chrom,start,end) tuples against PeakAnalyzer BED intervals. Different file-generation pipelines are retained separately; no forced one-to-one mapping or coordinate normalization.
