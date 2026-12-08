@@ -107,7 +107,44 @@
         "ambiguous_or_unmatched": "HOLD",
         "no_enhancer_or_peak_inference_from_spatial_RNA": true
       },
-      "capability_audit_path": "echo/events/MULTIPLATFORM_CAPABILITY_AUDIT_2026-12-08.md"
+      "capability_audit_path": "echo/events/MULTIPLATFORM_CAPABILITY_AUDIT_2026-12-08.md",
+      "latest_action_snapshot": {
+        "branch_head_before_snapshot_commit": "9a65d4103f455a27482e7b03c9ad47a2f19ab5f1",
+        "branch_audit": {
+          "run_number": 1296,
+          "run_id": 48048570607,
+          "status": "IN_PROGRESS"
+        },
+        "cardiac_integrity": {
+          "run_number": 208,
+          "run_id": 48048570529,
+          "status": "SUCCESS"
+        },
+        "retrospective_integrity": {
+          "run_number": 214,
+          "run_id": 48048570515,
+          "status": "SUCCESS"
+        },
+        "public_cardiac_geo_refresh": {
+          "run_number": 205,
+          "run_id": 48048570443,
+          "status": "IN_PROGRESS"
+        },
+        "mouse_run034_enhanced": {
+          "run_number": 9,
+          "run_id": 48047050790,
+          "status": "IN_PROGRESS",
+          "current_step": "Install GenomicRanges"
+        },
+        "human_run035": {
+          "run_number": 1,
+          "run_id": 48048390929,
+          "status": "IN_PROGRESS",
+          "current_step": "Download exact GRCh38.p12 reference and annotation",
+          "second_run_id": 48048398751,
+          "second_run_status": "PENDING"
+        }
+      }
     },
     "outlook_email": {
       "role": "authorized_correspondence_discovery",
