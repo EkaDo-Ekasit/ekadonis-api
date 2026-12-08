@@ -1,0 +1,25 @@
+name: N001 public cardiac GEO refresh
+on:
+  push:
+    branches: [n001-bridge-live]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  refresh-public-geo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download public GEO supplements and audit provenance
+        run: python tools/refresh_cardiac_geo.py
+      - name: Upload source supplements and audit manifest
+        uses: actions/upload-artifact@v4
+        with:
+          name: n001-cardiac-geo-refresh-${{ github.run_number }}
+          path: geo_refresh/
+          if-no-files-found: error
+          retention-days: 30
