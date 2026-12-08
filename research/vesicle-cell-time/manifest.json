@@ -1,0 +1,86 @@
+{
+  "capsule_id": "NEBULA_N001_VESICLE_CELL_TIME_ECHO",
+  "created_date": "2026-12-08",
+  "project": "NEBULA N-001",
+  "branch": "n001-bridge-live",
+  "status": "SIMULATION_ONLY",
+  "purpose": "portable digital research capsule for vesicle-associated biological timekeeping",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "terminology": {
+    "EV": "cell-released lipid-bilayer particle; non-replicating",
+    "SV": "synthetic vesicle assembled de novo",
+    "GUV": "giant unilamellar vesicle",
+    "digital_vesicle": "portable data package, not a biological particle"
+  },
+  "evidence": [
+    {
+      "id": "E1",
+      "doi": "10.1038/s41467-025-61844-5",
+      "year": 2025,
+      "topic": "KaiABC circadian oscillator reconstituted in GUVs",
+      "status": "PUBLISHED_PRIMARY_RESEARCH"
+    },
+    {
+      "id": "E2",
+      "doi": "10.1038/s44323-025-00053-1",
+      "year": 2025,
+      "topic": "circadian regulation of EV biogenesis, cargo and release",
+      "status": "PUBLISHED_REVIEW"
+    },
+    {
+      "id": "E3",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10850029/",
+      "year": 2024,
+      "topic": "MISEV2023 EV research reporting guidance",
+      "status": "PUBLISHED_CONSENSUS_GUIDANCE"
+    },
+    {
+      "id": "E4",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8787815/",
+      "year": 2022,
+      "topic": "cell-free gene expression in liposome populations",
+      "status": "PUBLISHED_PRIMARY_RESEARCH"
+    },
+    {
+      "id": "E5",
+      "doi": "10.1186/s41232-024-00318-5",
+      "year": 2024,
+      "topic": "EV-mediated information transfer review",
+      "status": "PUBLISHED_REVIEW"
+    }
+  ],
+  "data_fields": [
+    "sample_id",
+    "vesicle_type",
+    "source_system",
+    "collection_timestamp_utc",
+    "timezone",
+    "elapsed_time",
+    "oscillator_system",
+    "molecular_components",
+    "sequence_accession",
+    "reference_genome_build",
+    "phase",
+    "period",
+    "amplitude",
+    "reporter_readout",
+    "measurement_method",
+    "replicate_id",
+    "temperature",
+    "light_dark_conditions",
+    "media_context",
+    "storage_handling",
+    "source_doi_or_url",
+    "evidence_class",
+    "limitations",
+    "reviewer_status"
+  ],
+  "guardrails": [
+    "Do not equate EV, SV and GUV",
+    "Do not claim transfer of abstract time",
+    "Do not invent sequence accessions, genome builds, coordinates or measured values",
+    "Unknown remains UNKNOWN; unsupported remains HOLD",
+    "No wet-lab execution or clinical validation claimed"
+  ],
+  "validation_state": "PENDING_GITHUB_ACTIONS"
+}
