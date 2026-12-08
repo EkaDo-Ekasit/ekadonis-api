@@ -10,6 +10,7 @@ on:
   push:
     branches:
       - "n001-ion-matrix-validation-20261209"
+      - "n001-lanthanide-ion-matrix-59-66-20261209"
     paths:
       - "research/ion-matrix/**"
       - "scripts/validate_ion_matrix.py"
