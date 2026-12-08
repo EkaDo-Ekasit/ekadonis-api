@@ -60,10 +60,35 @@
         "SRC_HUMANIN_MTRNR2_2002"
       ],
       "primary_evidence": "Functional cDNA screen and independent mitochondrial 16S rRNA mapping. Do not infer clinical efficacy.",
-      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_REFERENCE_ALIGNMENT_AND_NUMT_EXCLUSION",
+      "genomic_origin_status": "U_HOLD_PENDING_NUMT_EXCLUSION_AND_SAMPLE_SOURCE_PROVENANCE",
       "coordinate_audit_ref": "../MDP_ORF_NUMT_COORDINATE_AUDIT.json",
       "coordinate_validation_grade": "U",
-      "numt_exclusion_status": "NOT_RUN"
+      "numt_exclusion_status": "NOT_RUN",
+      "sequence_audit_status": "STRAND_AWARE_REFERENCE_EXTRACTION_AND_TRANSLATION_MATCH; TWO_TRANSLATIONAL_FORMS",
+      "orf_variants": [
+        {
+          "selected_orf_coordinates": {
+            "start": 2633,
+            "end": 2707,
+            "strand": "+",
+            "coordinate_system": "1-based closed"
+          },
+          "coding_dna_sequence": "ATGGCTCCACGAGGGTTCAGCTGTCTCTTACTTTTAACCAGTGAAATTGACCTGCCCGTGAAGAGGCGGGCATAA",
+          "translation_model": "standard genetic code (table 1)",
+          "translation": "MAPRGFSCLLLLTSEIDLPVKRRA*"
+        },
+        {
+          "selected_orf_coordinates": {
+            "start": 2633,
+            "end": 2698,
+            "strand": "+",
+            "coordinate_system": "1-based closed"
+          },
+          "coding_dna_sequence": "ATGGCTCCACGAGGGTTCAGCTGTCTCTTACTTTTAACCAGTGAAATTGACCTGCCCGTGAAGAGG",
+          "translation_model": "vertebrate mitochondrial genetic code (table 2)",
+          "translation": "MAPRGFSCLLLLTSEIDLPVK*"
+        }
+      ]
     },
     {
       "id": "MOTS-c",
