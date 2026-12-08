@@ -12,6 +12,15 @@ on:
       - 'research/mitochondria-vesicle-cell-time/tests/test_n001_noble_gas_unified_engine.py'
       - 'research/mitochondria-vesicle-cell-time/tests/test_n001_noble_gas_reference_dataset.py'
       - 'research/mitochondria-vesicle-cell-time/NOBLE_GAS_REFERENCE_DATASET_SYNTHETIC_2026-12-08.json'
+      - 'research/mitochondria-vesicle-cell-time/README_NOBLE_GAS_REFERENCE_DATASET_SYNTHETIC.md'
+      - 'research/mitochondria-vesicle-cell-time/HUMAN_MITO_ORGAN_CELLTIME_MASTER_MAP_2026-12-08.json'
+      - 'echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json'
+      - 'echo/heart/human-cell-time-organ-atlas/01-genome-epigenome-atlas/crosslinks.json'
+      - 'echo/heart/human-cell-time-organ-atlas/02-mitochondrial-peptide-atlas/crosslinks.json'
+      - 'echo/heart/human-cell-time-organ-atlas/03-energy-ion-homeostasis/crosslinks.json'
+      - 'echo/heart/human-cell-time-organ-atlas/04-organelle-vesicle-network/crosslinks.json'
+      - 'echo/heart/human-cell-time-organ-atlas/05-organ-signal-network/crosslinks.json'
+      - 'echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas/crosslinks.json'
   pull_request:
     branches: [n001-bridge-live]
   workflow_dispatch:
