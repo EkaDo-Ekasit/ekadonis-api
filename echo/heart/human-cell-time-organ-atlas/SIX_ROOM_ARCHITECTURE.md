@@ -135,3 +135,10 @@ External healthcare workflow reference only; no biological data mutation or clin
 - [Machine-readable specification](../../../research/cabinet-secretariat/N001_CABINET_SECRETARIAT_SYSTEM.json)
 
 Shared documentation pointer only; no room permission, government access, political profiling or runtime behavior changes. Siri Wannari identity remains UNKNOWN_SOURCE/HOLD.
+
+
+## N001 Owner Identity Anchor — six-room provenance reference
+- [Identity and provenance record](../../../research/identity/N001_OWNER_IDENTITY_ANCHOR.md)
+- [Machine-readable identity record](../../../research/identity/N001_OWNER_IDENTITY_ANCHOR.json)
+
+Shared documentation pointer only; no room permissions or runtime identity services are changed. Distinguish owner-provided project identity from official-source name matches.

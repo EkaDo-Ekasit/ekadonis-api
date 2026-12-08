@@ -1,0 +1,63 @@
+{
+  "record_id": "N001-OWNER-IDENTITY-ANCHOR-001",
+  "canonical_version": "NO_VERSION",
+  "mode": "SIMULATION_ONLY",
+  "state": "USER_PROVIDED_IDENTITY_WITH_PARTIAL_PUBLIC_NAME_CORROBORATION",
+  "owner_name_th": "เอกสิทธิ์ ดีจันดา",
+  "project_name_rendering": "EKASIT DEEJUNDA",
+  "project_role": "OWNER / CREATOR / PROJECT_ANCHOR",
+  "project": "NEBULA N-001",
+  "evidence": [
+    {
+      "source_id": "SOC-RECRUITMENT-2026-03-30",
+      "publisher": "Office of the Cabinet Secretariat",
+      "url": "https://www2.soc.go.th/wp-content/uploads/job-announcements/job-007.pdf",
+      "document_date": "2026-03-30",
+      "claim": "Exact Thai name appears in the official recruitment applicant list for Policy and Plan Analyst Practitioner",
+      "state": "SOURCE_VERIFIED",
+      "identity_link_to_owner": "NOT_ESTABLISHED"
+    },
+    {
+      "source_id": "SOC-INTERVIEW-ELIGIBILITY-2026-05-25",
+      "publisher": "Office of the Cabinet Secretariat",
+      "url": "https://www2.soc.go.th/wp-content/uploads/job-announcements/job-003.pdf",
+      "document_date": "2026-05-25",
+      "claim": "Exact Thai name appears in the official list eligible for interview/position-suitability assessment",
+      "state": "SOURCE_VERIFIED",
+      "identity_link_to_owner": "NOT_ESTABLISHED"
+    }
+  ],
+  "evidence_separation": {
+    "owner_name_and_project_role": "USER_PROVIDED",
+    "exact_name_in_official_notices": "SOURCE_VERIFIED",
+    "same_name_across_two_notices": "CORROBORATED",
+    "same_person_as_project_owner": "NOT_ESTABLISHED",
+    "interview_attendance_or_result": "NOT_ESTABLISHED",
+    "appointment_or_employment": "NOT_ESTABLISHED"
+  },
+  "privacy": {
+    "store_applicant_number": false,
+    "store_national_id": false,
+    "store_dob": false,
+    "store_address": false,
+    "store_contact_details": false,
+    "store_exam_or_interview_scores": false,
+    "build_personal_dossier": false
+  },
+  "operational_boundary": {
+    "government_contact": false,
+    "application_followup": false,
+    "credential_issuance": false,
+    "identity_provider": false,
+    "permission_change": false,
+    "account_wide_sync": false
+  },
+  "governance": [
+    "ADD_MORE_NEVER_ERASE",
+    "VERIFY_BEFORE_INTEGRATION",
+    "USER_PROVIDED != VERIFIED",
+    "UNKNOWN_SOURCE=HOLD",
+    "SIMULATION_ONLY",
+    "NO_VERSION"
+  ]
+}

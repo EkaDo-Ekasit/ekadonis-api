@@ -107,3 +107,10 @@ Documentation pointer only. No dental patient data or clinical claims are import
 - [Machine-readable specification](../../../../research/cabinet-secretariat/N001_CABINET_SECRETARIAT_SYSTEM.json)
 
 Cross-domain documentation pointer only. No biological inference, government access, political targeting or runtime capability is added. Siri Wannari identity remains UNKNOWN_SOURCE/HOLD.
+
+
+## N001 Owner Identity Anchor — provenance reference
+- [Identity and provenance record](../../../../research/identity/N001_OWNER_IDENTITY_ANCHOR.md)
+- [Machine-readable identity record](../../../../research/identity/N001_OWNER_IDENTITY_ANCHOR.json)
+
+Cross-room documentation pointer only. No biological inference, credential, permission or government authority is created. Same-name official-source matches are not identity resolution.

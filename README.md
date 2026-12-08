@@ -175,3 +175,11 @@ Research reference: Bangkok Hospital Dental Center, Soi Soonvijai. Generic simul
 - [Official public source register](research/cabinet-secretariat/N001_CABINET_SECRETARIAT_SOURCE_REGISTER.json)
 
 Public-source research only. No government authorization, internal access, political persuasion, personal data or official publication. Siri Wannari identity remains UNKNOWN_SOURCE/HOLD.
+
+
+## N001 Owner Identity Anchor — เอกสิทธิ์ ดีจันดา
+- [Identity and provenance record](research/identity/N001_OWNER_IDENTITY_ANCHOR.md)
+- [Machine-readable identity record](research/identity/N001_OWNER_IDENTITY_ANCHOR.json)
+- [Public source register](research/identity/N001_OWNER_IDENTITY_SOURCE_REGISTER.json)
+
+Owner-provided project identity is separated from exact-name matches in official recruitment notices. Same-name match does not establish identity, interview outcome, appointment or employment.
