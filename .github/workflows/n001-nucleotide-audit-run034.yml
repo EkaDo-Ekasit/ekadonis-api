@@ -52,6 +52,25 @@ jobs:
           cd work/mm9/package
           md5sum --check md5sum.txt
 
+      - name: Set up R for Bioconductor GRanges import
+        uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: '4.4'
+
+      - name: Install GenomicRanges
+        run: |
+          Rscript -e 'if (!requireNamespace("BiocManager", quietly=TRUE)) install.packages("BiocManager", repos="https://cloud.r-project.org"); BiocManager::install("GenomicRanges", ask=FALSE, update=FALSE)'
+
+      - name: Download and export FANTOM5 mm9 enhancer coordinates
+        run: |
+          mkdir -p work/run034
+          curl --fail --location --retry 5 --retry-all-errors \
+            https://acgt.cs.tau.ac.il/focs/data/fantom.enh.pos.mm9.RData \
+            --output work/run034/fantom.enh.pos.mm9.RData
+          Rscript echo/heart/isl1-epigenetic-regulatory-mechanism/nucleotide-audit-run034/extract_fantom5_enhancers_run034.R \
+            work/run034/fantom.enh.pos.mm9.RData \
+            work/run034/fantom5_enhancer_positions.tsv
+
       - name: Run unit tests
         run: |
           python -m unittest discover \
