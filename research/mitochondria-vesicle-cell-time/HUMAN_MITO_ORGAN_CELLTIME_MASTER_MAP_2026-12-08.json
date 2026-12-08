@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; CARBON_HYDROGEN_OXYGEN_ARGON_NEON_NOBLE_GAS_RESEARCH_CHAIN_AUTHORED; NOBLE_GAS_CI_PENDING",
+  "status": "APPEND_ONLY; CARBON_HYDROGEN_OXYGEN_ARGON_NEON_NOBLE_GAS_RESEARCH_CHAIN_AUTHORED; NOBLE_GAS_CI_SUCCESS",
   "original_terms_preserved": [
     "Humanin",
     "SHLP1–6",
@@ -1125,6 +1125,16 @@
       "MOLAR_RECOVERY_NOT_ENERGY_EFFICIENCY",
       "NO_LOCAL_NOBLE_GAS_DATA"
     ],
-    "status": "CODE_AUTHORED; CI_PENDING; NO_LOCAL_NOBLE_GAS_DATA"
+    "status": "CI_SUCCESS; UNIFIED_ENGINE_TESTS_7_PASS; UPSTREAM_EXISTING_TESTS_24_PASS; NO_LOCAL_NOBLE_GAS_DATA",
+    "workflow_run": {
+      "run_id": 48104116317,
+      "run_number": 1,
+      "conclusion": "success",
+      "head_sha": "90507583d1fb19b505bd27799f063bca0ad06cd2",
+      "url": "https://github.com/EkaDo-Ekasit/ekadonis-api/actions/runs/48104116317",
+      "unified_engine_tests": 7,
+      "upstream_existing_tests": 24,
+      "total_tests": 31
+    }
   }
 }
