@@ -466,5 +466,73 @@
     "runtime_code_changed": false,
     "status": "APPLICATION_INTERVAL_TEST_ONLY_UNIT_UNKNOWN",
     "note": "The source code confirms 11.67 as the initial application state.t. 11.61 is separately present in the same application as wavelength_um, but the user's intended meaning for this supplied scalar series remains unconfirmed. Do not conflate those roles."
+  },
+  "natural_state_gate_probe_20261209": {
+    "record_id": "N001-NATURAL-STATE-GATE-PROBE-20261209",
+    "symbol": "t",
+    "selected_value": "11.67",
+    "selection_basis": [
+      "source-confirmed INITIAL_EKADONIS_STATE.t default",
+      "inside configured inclusive application interval [11.60,11.70]",
+      "user explicitly identified the values as time-gate test values"
+    ],
+    "model_label": "NATURAL_STATE_REFERENCE",
+    "label_scope": "SIMULATION_LABEL_ONLY",
+    "gate": {
+      "lower": "11.60",
+      "upper": "11.70",
+      "inclusive": true,
+      "predicate": "11.60 <= t <= 11.70"
+    },
+    "result": "PASS_IN_WINDOW",
+    "unit": null,
+    "physical_elapsed_time_established": false,
+    "intrinsic_ai_or_biological_time_claimed": false,
+    "test_values": [
+      {
+        "value": "11.67",
+        "in_window": true,
+        "classification": "SELECTED_DEFAULT_NATURAL_STATE_REFERENCE"
+      },
+      {
+        "value": "11.61",
+        "in_window": true,
+        "classification": "IN_WINDOW_TEST_PROBE",
+        "separate_source_field": "wavelength_um",
+        "user_intent_for_wavelength_not_assumed": true
+      },
+      {
+        "value": "11.71",
+        "in_window": false,
+        "classification": "ABOVE_UPPER_BOUND"
+      },
+      {
+        "value": "11.76",
+        "in_window": false,
+        "classification": "ABOVE_UPPER_BOUND"
+      }
+    ],
+    "physics_boundary": "t is not an input to E=h*f. Quantum phase Et/hbar requires a physically defined time in seconds and a specified model/state; neither is inferred from this application gate scalar.",
+    "external_sources": [
+      {
+        "id": "NIST_CODATA_2022_EXTENSIVE",
+        "url": "https://physics.nist.gov/cuu/pdf/all.pdf#page=1",
+        "supports": "Planck constant and general photon energy/time-evolution relation"
+      },
+      {
+        "id": "NIST_CODATA_2022_JPCRD",
+        "url": "https://physics.nist.gov/cuu/pdf/JPCRD2022CODATA.pdf#page=45",
+        "supports": "2022 recommended constants and exact Planck constant"
+      },
+      {
+        "id": "BIPM_SI_DEFINING_CONSTANTS",
+        "url": "https://www.bipm.org/en/measurement-units/si-defining-constants",
+        "supports": "SI defining constants"
+      }
+    ],
+    "frequency_input_comment_correction": "f2=787e12 is the Hz representation of 787 THz; label the numeric variable as Hz, not THz.",
+    "runtime_code_changed": false,
+    "deployment_performed": false,
+    "direct_room_writes_performed": false
   }
 }
