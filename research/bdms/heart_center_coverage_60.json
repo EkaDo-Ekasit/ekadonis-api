@@ -4,7 +4,7 @@
   "version_policy": "NO_VERSION",
   "change_rule": "ADD_MORE_NEVER_ERASE",
   "source_roster": "research/bdms/bdms_network_facilities_3q2026.json",
-  "observation_date": "2026-12-07",
+  "observation_date": "2026-12-08",
   "interpretation": "Coverage worklist only. NOT_ASSESSED means not yet checked, not absence of a heart service.",
   "status_counts": {
     "confirmed_public_heart_service": 13,
@@ -612,5 +612,19 @@
       "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
       "status_date": "2026-12-07"
     }
-  ]
+  ],
+  "latest_review": {
+    "observed_at": "2026-12-08T08:24:18+07:00",
+    "scope": "NETWORK_WIDE_PARALLEL_PUBLIC_SOURCE_RECHECK",
+    "official_network_summary_url": "https://investor.bdms.co.th/en/general/bdms-network",
+    "official_network_page_as_of": "2026-08",
+    "status_counts_preserved": {
+      "confirmed_public_heart_service": 13,
+      "partial_cardiac_diagnostic_evidence": 1,
+      "not_assessed": 46
+    },
+    "new_or_rechecked_facility_records": 6,
+    "coverage_note": "The 6 reobserved records are already included in the 13 confirmed records; do not add them again. No verified facility-level material service change was established; this pass records source re-observation only.",
+    "roster_note": "60 is the BDMS aggregate denominator, while the 3Q26 appendix contains numbered entries plus an unnumbered associated row; reconcile before claiming a fully normalized 60 distinct clinical-site list."
+  }
 }
