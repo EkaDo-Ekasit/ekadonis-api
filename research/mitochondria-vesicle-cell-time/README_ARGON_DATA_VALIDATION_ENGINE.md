@@ -27,3 +27,7 @@ Append-only module composed with the existing O2/CO2/isotope and H2 validation s
 Run: `python n001_argon_data_validation.py input.json --output report.json`
 
 Offline research QC only; no instrument control or operational gas-separation instructions.
+
+
+## Integration audit note
+The Argon module is linked to the O2/CO2/H2 validation stack. A first CI attempt exposed a pre-existing malformed escaped newline in the upstream H2 engine; that syntax line was repaired on this branch. The next integrated test run must be observed before claiming CI success.
