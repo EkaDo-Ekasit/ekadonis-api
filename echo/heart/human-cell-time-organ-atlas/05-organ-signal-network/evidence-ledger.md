@@ -1,0 +1,18 @@
+# Evidence ledger — Organ–Signal Network
+
+Review date: 2026-12-08. Focused public-source scan, not systematic review.
+
+## E1 — FGF23 and phosphate homeostasis
+Agoro & White (2023), *Regulation of FGF23 production and phosphate metabolism by bone–kidney interactions*. Bone-derived FGF23 acts through FGFR/α-Klotho in kidney to promote phosphaturia and reduce circulating active vitamin D.
+https://www.nature.com/articles/s41581-022-00665-x
+
+## E2 — Cardiorenal signaling
+Edmonston et al. (2024), *FGF23 and klotho at the intersection of kidney and cardiovascular disease*. Reviews mineral homeostasis and cardiovascular-kidney interactions; soluble Klotho may act as a circulating co-receptor in some tissues.
+https://www.nature.com/articles/s41569-023-00903-0
+
+## E3 — Mitochondrial peptide systemic signaling (review-level)
+Kal et al. (2024), *Mitochondrial-derived peptides: Antidiabetic functions and evolutionary perspectives*. Summarizes proposed metabolic and systemic MDP roles; this is not proof of clinical efficacy.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC10838678/
+
+## Limitations
+Clarify PRP, HS_CRP and FT3 before expansion. hs-CRP and CBC are laboratory biomarkers, not organ function. Clarify tissue/source/compartment for serotonin. Record species, tissue, assay, sample time and evidence grade for every organ-signal edge. No individual diagnosis or treatment inference.
