@@ -36,6 +36,13 @@ def main() -> int:
     assert data["validation"]["period_is_reciprocal_frequency"] is True
     assert data["validation"]["period_is_separate_from_photon_energy"] is True
 
+    time_parameter = data["time_parameter"]
+    assert time_parameter["symbol"] == "t"
+    assert time_parameter["raw_value"] == "11.67"
+    assert time_parameter["unit"] is None
+    assert time_parameter["status"] == "UNKNOWN_SOURCE_HOLD"
+    assert data["validation"]["time_parameter_requires_unit_and_semantic_definition"] is True
+
     assert data["validation"]["synthetic_fixture"] is True
     assert data["validation"]["measured_data"] is False
     unknown = data["unclassified_numeric_series"]
