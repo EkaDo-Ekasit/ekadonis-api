@@ -44,3 +44,8 @@ No iron salt synthesis/preparation, extraction/purification procedures, reactive
 - EFSA — [Scientific opinion on iron upper intake level](https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2024.8819)
 
 ADD MORE, NEVER ERASE. VERIFY BEFORE INTEGRATION. SIMULATION ONLY.
+
+
+## Cross-link: N001 Ion & Trace Element Matrix
+
+This source record is indexed by **N001-ION-MATRIX-001** at `research/ion-matrix/ION_TRACE_MATRIX.json`. The matrix connects this record with Mn, Fe2+, Zn2+, and Ca2+ while preserving each source record and its provenance. Matrix PR: [#34](https://github.com/EkaDo-Ekasit/ekadonis-api/pull/34). Status: `CROSS_LINK_PENDING_MERGE`; the matrix and source record branches are separate until reviewed and merged.
