@@ -33,7 +33,55 @@
       "type": "array"
     },
     "calibrations": {
-      "type": "object"
+      "type": "object",
+      "required": [
+        "h2"
+      ],
+      "properties": {
+        "h2": {
+          "type": "object",
+          "required": [
+            "instrument_id",
+            "standard_id",
+            "calibrated_at",
+            "points"
+          ],
+          "properties": {
+            "instrument_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "standard_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "calibrated_at": {
+              "type": "string",
+              "format": "date-time"
+            },
+            "points": {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "type": "object",
+                "required": [
+                  "reference",
+                  "observed"
+                ],
+                "properties": {
+                  "reference": {
+                    "type": "number"
+                  },
+                  "observed": {
+                    "type": "number"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "additionalProperties": true
     },
     "mass_balance": {
       "type": "array"
