@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; INTEGRATED_O2_CO2_H2_VALIDATION_ENGINE_AUTHORED; CI_PENDING",
+  "status": "APPEND_ONLY; O2_CO2_H2_ARGON_INTEGRATED_VALIDATION_AUTHORED; CI_PENDING",
   "original_terms_preserved": [
     "Humanin",
     "SHLP1–6",
@@ -918,6 +918,40 @@
       "HEADSPACE_PRESSURE_MUST_BE_ABSOLUTE",
       "NO_EXPERIMENTAL_DATA_OR_CALIBRATION_CLAIM",
       "RESEARCH_QC_ONLY_NO_INSTRUMENT_CONTROL"
+    ]
+  },
+  "argon_research_module": {
+    "cycle_id": "N001-ARGON-RESEARCH-2026-12-08",
+    "mode": "SIMULATION_ONLY",
+    "version": "NO_VERSION",
+    "atlas_json": "research/mitochondria-vesicle-cell-time/ARGON_RESEARCH_ATLAS_2026-12-08.json",
+    "atlas_markdown": "research/mitochondria-vesicle-cell-time/ARGON_RESEARCH_ATLAS_2026-12-08.md",
+    "engine": "research/mitochondria-vesicle-cell-time/n001_argon_data_validation.py",
+    "schema": "research/mitochondria-vesicle-cell-time/n001_argon_validation_input.schema.json",
+    "tests": "research/mitochondria-vesicle-cell-time/tests/test_n001_argon_data_validation.py",
+    "workflow": ".github/workflows/n001-integrated-argon-validation.yml",
+    "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/16",
+    "upstream_engines": [
+      "n001_data_validation_engine.py",
+      "n001_hydrogen_data_validation.py"
+    ],
+    "new_nodes": 7,
+    "new_relationships": 7,
+    "source_ids": [
+      "SRC_ARGON_USGS_ISOTOPES",
+      "SRC_ARGON_USGS_40AR39AR",
+      "SRC_ARGON_INDUSTRIAL_AIR_SEPARATION",
+      "SRC_ARGON_GEOCHRONOLOGY_REVIEW_2025",
+      "SRC_ARGON_USGS_REFERENCE_STANDARDS",
+      "SRC_ARGON_CLINICAL_SYSTEMATIC_REVIEW_2024"
+    ],
+    "rooms_updated": 6,
+    "guardrails": [
+      "ARGON_IS_ELEMENT_NOT_ORDINARY_BIOLOGICAL_SYNTHESIS",
+      "INDUSTRIAL_RECOVERY_IS_SEPARATION_NOT_SYNTHESIS",
+      "BULK_CONCENTRATION_NOT_ISOTOPE_RATIO",
+      "NET_INVENTORY_CHANGE_NOT_GROSS_SOURCE_OR_SINK",
+      "NO_CLINICAL_EFFICACY_OR_INHALATION_ADVICE"
     ]
   }
 }
