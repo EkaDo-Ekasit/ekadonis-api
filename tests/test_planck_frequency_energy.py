@@ -35,6 +35,14 @@ class PlanckFrequencyEnergyTests(unittest.TestCase):
         self.assertTrue(self.data["validation"]["synthetic_fixture"])
         self.assertFalse(self.data["validation"]["measured_data"])
 
+    def test_unclassified_numeric_series_is_preserved_under_hold(self):
+        series = self.data["unclassified_numeric_series"]
+        self.assertEqual(series["raw_values"], ["11.61", "11.67", "11.71", "11.76"])
+        self.assertIsNone(series["unit"])
+        self.assertIsNone(series["variable"])
+        self.assertEqual(series["status"], "UNKNOWN_SOURCE_HOLD")
+        self.assertFalse(series["energy_calculation_permitted"])
+
     def test_room_routes_are_complete_and_metadata_only(self):
         self.assertEqual(self.data["room_route_policy"], "CONCEPTUAL_METADATA_ONLY_NO_AUTOMATIC_FANOUT")
         routes = self.data["room_routes"]
