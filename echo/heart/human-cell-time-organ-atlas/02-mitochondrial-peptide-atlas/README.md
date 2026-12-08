@@ -94,3 +94,5 @@ Documentation pointer only. This register does not alter peptide, mtDNA or ORF e
 - [Research and screening note](../../../../research/transport/N001_TRANSPORT_SYSTEM.md)
 
 Documentation pointer only. Transport asset records do not authorize peptide, mtDNA or ORF access and are not biological assay data. Unknown lifting and cargo provenance remains HOLD.
+
+- [Transport asset intake register](../../../../research/transport/N001_TRANSPORT_ASSET_REGISTER.json) — empty template for logistics evidence; biological data and permissions remain separate.
