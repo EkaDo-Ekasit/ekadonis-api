@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; CARBON_HYDROGEN_OXYGEN_ARGON_NEON_RESEARCH_AND_VALIDATION_CHAIN_AUTHORED; NEON_CI_SUCCESS; NO_LOCAL_NEON_DATA",
+  "status": "APPEND_ONLY; CARBON_HYDROGEN_OXYGEN_ARGON_NEON_NOBLE_GAS_RESEARCH_CHAIN_AUTHORED; NOBLE_GAS_CI_SUCCESS; NO_LOCAL_NOBLE_GAS_DATA",
   "generated_on": "2026-12-08",
   "repository": {
     "name": "EkaDo-Ekasit/ekadonis-api",
@@ -13721,7 +13721,8 @@
       "Neon workflow run 48103140833 completed successfully: 6 Neon-specific tests and 18 upstream validation tests passed; this is software QC only, with no local Neon sample or isotope dataset.",
       "He-Ne-Ar unified engine appended with four distinct layers: bulk gas, isotope signature, PVT inventory and molar recovery.",
       "Molar recovery is product target-species moles divided by feed target-species moles; it is not product purity or energy efficiency.",
-      "No local noble-gas samples, certified standards, isotope ratios or process stream data supplied."
+      "No local noble-gas samples, certified standards, isotope ratios or process stream data supplied.",
+      "Noble Gas Unified Engine workflow completed successfully: 7 unified He-Ne-Ar tests and 24 existing upstream validation tests passed; software QC only, no local noble-gas samples or plant data."
     ],
     "mdp_orf_coordinate_audit": {
       "audit_file": "MDP_ORF_NUMT_COORDINATE_AUDIT.json",
@@ -13971,6 +13972,16 @@
     "new_nodes": 7,
     "new_relationships": 8,
     "rooms_updated": 6,
-    "status": "CODE_AUTHORED; CI_PENDING; NO_LOCAL_NOBLE_GAS_DATA"
+    "status": "CI_SUCCESS; UNIFIED_ENGINE_TESTS_7_PASS; UPSTREAM_EXISTING_TESTS_24_PASS; NO_LOCAL_NOBLE_GAS_DATA",
+    "workflow_run": {
+      "run_id": 48104116317,
+      "run_number": 1,
+      "conclusion": "success",
+      "head_sha": "90507583d1fb19b505bd27799f063bca0ad06cd2",
+      "url": "https://github.com/EkaDo-Ekasit/ekadonis-api/actions/runs/48104116317",
+      "unified_engine_tests": 7,
+      "upstream_existing_tests": 24,
+      "total_tests": 31
+    }
   }
 }
