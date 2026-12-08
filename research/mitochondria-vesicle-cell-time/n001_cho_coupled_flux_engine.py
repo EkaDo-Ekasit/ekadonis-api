@@ -71,11 +71,14 @@ def check_fluxes(rows,compartments,out):
         if all(r.get(k) is not None for k in ("sample_id","window_id","compartment_id","unit")):
             groups.setdefault((r["sample_id"],r["window_id"],cid,r["unit"]),{})[r["flux_type"]]=r["value"]
     derived=[]
-    pairs=[("CO2","co2_gross_fixation","co2_respiration","net_co2_uptake"),("O2","o2_gross_evolution","o2_gross_uptake","net_o2_evolution"),("H2","h2_gross_production","h2_gross_uptake","net_h2_production"),("ATP","atp_production","atp_consumption","net_atp_availability"),("NADPH","nadph_production","nadph_consumption","net_nadph_availability")]
+    pairs=[("O2","o2_gross_evolution","o2_gross_uptake","net_o2_evolution"),("H2","h2_gross_production","h2_gross_uptake","net_h2_production"),("ATP","atp_production","atp_consumption","net_atp_availability"),("NADPH","nadph_production","nadph_consumption","net_nadph_availability")]
     for (sample,window,cid,unit),g in groups.items():
         for species,src,sink,label in pairs:
             if src in g and sink in g:
                 derived.append({"sample_id":sample,"window_id":window,"compartment_id":cid,"species":species,"derived_quantity":label,"value":g[src]-g[sink],"unit":unit,"interpretation":"SIGNED_NET_OF_SEPARATELY_RECORDED_GROSS_PROCESS_RATES"})
+        # CO2 net assimilation requires fixation plus both respiratory and photorespiratory losses.
+        if all(k in g for k in ("co2_gross_fixation","co2_respiration","co2_photorespiration")):
+            derived.append({"sample_id":sample,"window_id":window,"compartment_id":cid,"species":"CO2","derived_quantity":"net_co2_assimilation_after_respiration_and_photorespiration","value":g["co2_gross_fixation"]-g["co2_respiration"]-g["co2_photorespiration"],"unit":unit,"interpretation":"NET_OF_GROSS_FIXATION_MINUS_SEPARATELY_MEASURED_RESPIRATION_AND_PHOTORESPIRATION"})
     return derived
 
 def check_inventories(rows,compartments,out,policy):
