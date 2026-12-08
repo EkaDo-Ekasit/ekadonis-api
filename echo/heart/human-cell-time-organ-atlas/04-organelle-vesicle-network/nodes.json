@@ -9,115 +9,206 @@
       "id": "MITOCHONDRIA",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:MITOCHONDRIA",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:MITOCHONDRIA"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:MITOCHONDRIA",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": [
+        "SRC_MAM_2025_REVIEW"
+      ]
     },
     {
       "id": "ENDOPLASMIC_RETICULUM",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:ENDOPLASMIC_RETICULUM",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:ENDOPLASMIC_RETICULUM"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:ENDOPLASMIC_RETICULUM",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": [
+        "SRC_MAM_2025_REVIEW"
+      ]
     },
     {
       "id": "MAM",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:MAM",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:MAM"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:MAM",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": [
+        "SRC_MAM_2025_REVIEW"
+      ]
     },
     {
       "id": "MEMBRANE_CONTACT_SITE",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:MEMBRANE_CONTACT_SITE",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:MEMBRANE_CONTACT_SITE"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:MEMBRANE_CONTACT_SITE",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": [
+        "SRC_MAM_2025_REVIEW"
+      ]
     },
     {
       "id": "GOLGI_COMPLEX",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:GOLGI_COMPLEX",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:GOLGI_COMPLEX"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:GOLGI_COMPLEX",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": []
     },
     {
       "id": "VESICLE",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:VESICLE",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:VESICLE"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:VESICLE",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": []
     },
     {
       "id": "ENDOSOME",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:ENDOSOME",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:ENDOSOME"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:ENDOSOME",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": [
+        "SRC_MISEV2023"
+      ]
     },
     {
       "id": "LYSOSOME",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:LYSOSOME",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:LYSOSOME"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:LYSOSOME",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": []
     },
     {
       "id": "MULTIVESICULAR_BODY",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:MULTIVESICULAR_BODY",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:MULTIVESICULAR_BODY"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:MULTIVESICULAR_BODY",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_PRIMARY_BIOGENESIS_AUDIT",
+      "source_id": [
+        "SRC_MISEV2023",
+        "SRC_MISEV2023_PRIMARY_CONSENSUS"
+      ],
+      "primary_evidence": "MISEV2023 supplies nomenclature guidance but is not a primary MVB biogenesis experiment."
     },
     {
       "id": "EXTRACELLULAR_VESICLE",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:EXTRACELLULAR_VESICLE",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:EXTRACELLULAR_VESICLE"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:EXTRACELLULAR_VESICLE",
+      "evidence_grade": "C",
+      "evidence_status": "CONSENSUS_GUIDELINE_SUPPORTED_DEFINITION; NOT_PRIMARY_EXPERIMENT",
+      "source_id": [
+        "SRC_MISEV2023",
+        "SRC_MISEV2023_PRIMARY_CONSENSUS"
+      ],
+      "primary_evidence": "MISEV2023 defines EVs as cell-released lipid-bilayer-delimited particles and provides research reporting standards."
     },
     {
       "id": "SMALL_EV",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:SMALL_EV",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:SMALL_EV"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:SMALL_EV",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": [
+        "SRC_MISEV2023"
+      ]
     },
     {
       "id": "LARGE_EV",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:LARGE_EV",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:LARGE_EV"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:LARGE_EV",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": [
+        "SRC_MISEV2023"
+      ]
     },
     {
       "id": "EXOSOME",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:EXOSOME",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:EXOSOME"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:EXOSOME",
+      "evidence_grade": "U",
+      "evidence_status": "HOLD_BIOGENESIS_NOT_DEMONSTRATED",
+      "source_id": [
+        "SRC_MISEV2023",
+        "SRC_MISEV2023_PRIMARY_CONSENSUS"
+      ],
+      "primary_evidence": "MISEV2023 states exosome is a biogenesis-related term requiring evidence for endosomal origin; no specific exosome preparation is audited here."
     },
     {
       "id": "ECTOSOME",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:ECTOSOME",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:ECTOSOME"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:ECTOSOME",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": [
+        "SRC_MISEV2023"
+      ]
     },
     {
       "id": "AUTOPHAGY",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:AUTOPHAGY",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:AUTOPHAGY"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:AUTOPHAGY",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": []
     },
     {
       "id": "MITOPHAGY",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:MITOPHAGY",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:MITOPHAGY"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:MITOPHAGY",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": []
     },
     {
       "id": "CALCIUM_TRANSFER",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:CALCIUM_TRANSFER",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:CALCIUM_TRANSFER"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:CALCIUM_TRANSFER",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": [
+        "SRC_MAM_2025_REVIEW"
+      ]
     },
     {
       "id": "LIPID_TRANSFER",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:LIPID_TRANSFER",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:LIPID_TRANSFER"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:LIPID_TRANSFER",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": [
+        "SRC_MAM_2025_REVIEW"
+      ]
     },
     {
       "id": "CARGO_CHARACTERIZATION",
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:CARGO_CHARACTERIZATION",
-      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:CARGO_CHARACTERIZATION"
+      "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:CARGO_CHARACTERIZATION",
+      "evidence_grade": "U",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "source_id": [
+        "SRC_MISEV2023"
+      ]
     }
   ],
   "scope": "Mitochondria, ER, MAM/contact sites, Golgi, endosome, lysosome, extracellular vesicles and vesicle trafficking; distinguish vesicles from organelles and EV subtypes.",
@@ -143,5 +234,6 @@
       "cell_type",
       "cell_time"
     ]
-  }
+  },
+  "primary_evidence_audit": "../PRIMARY_EVIDENCE_AUDIT.json"
 }
