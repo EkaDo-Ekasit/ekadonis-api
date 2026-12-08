@@ -64,3 +64,13 @@ Routing is metadata in the canonical repository. It does not prove that six sepa
 
 ## Governance
 ADD MORE, NEVER ERASE. VERIFY BEFORE INTEGRATION. USER-PROVIDED != VERIFIED. UNKNOWN SOURCE = HOLD. PDPA ZERO-STORE. SIMULATION ONLY. NO_VERSION.
+
+## Network model and simulator
+
+The qualitative network extension is documented in NETWORK_ARCHITECTURE.md and NETWORK_MODEL.json. The runnable teaching engine is scripts/hypothalamus_network.py, with tests in tests/test_hypothalamus_network.py.
+
+Run locally from the repository root:
+- python scripts/hypothalamus_network.py --self-test
+- python scripts/hypothalamus_network.py --steps 12 --input LIGHT_INPUT=1
+
+All node values are normalized illustrative states. They are not neural firing rates, hormone concentrations, clinical measurements or calibrated physiological parameters. The graph is a functional influence model; edges may be indirect or multisynaptic.
