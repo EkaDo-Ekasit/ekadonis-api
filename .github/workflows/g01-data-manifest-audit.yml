@@ -1,0 +1,23 @@
+name: G01 Data Manifest Audit
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout working branch
+        uses: actions/checkout@v4
+        with:
+          ref: n001-bridge-live
+      - name: Validate public dataset register
+        run: python echo/heart/data/tools/validate_g01_manifest.py
+      - name: Report scope
+        run: |
+          echo "This workflow validates repository metadata only."
+          echo "It does not download H5AD/GEF/FASTQ files or run biological analysis."
+          echo "No secrets or external write permissions are required."
