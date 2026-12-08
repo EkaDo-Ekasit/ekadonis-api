@@ -23,22 +23,45 @@
       ],
       "write_policy": "working branch only; no main writes by default",
       "last_audit": {
-        "timestamp": "2026-12-08T17:53:44+07:00",
+        "timestamp": "2026-12-08T18:07:27+07:00",
         "branch": "n001-bridge-live",
         "tree_entries": 1516,
         "files": 1364,
         "folders_including_root": 153,
         "related_research_paths_indexed": 176,
         "full_tree_ledger": "echo/events/ECHO_PROPAGATION_LEDGER_V2_2026-12-08T175241.json",
-        "status": "READ_AND_APPEND_ONLY_WRITES_VERIFIED"
+        "status": "BASE_NUCLEOTIDE_AUDIT_SUCCESS; FANTOM5_ENHANCER_AUDIT_PENDING"
       },
       "latest_nucleotide_audit": {
+        "workflow_run_id": 48046607782,
+        "workflow_run_url": "https://github.com/EkaDo-Ekasit/ekadonis-api/actions/runs/48046607782",
+        "status_at_snapshot": "PENDING",
+        "enhanced_sources": [
+          "FANTOM5 mm9 enhancer GRanges",
+          "FOCS FANTOM5 mouse mm9 enhancer-promoter links"
+        ],
+        "enhancer_sequence_audit": "PENDING",
+        "human_mouse_firewall": "SEPARATE_NO_CROSS_SPECIES_COORDINATE_JOIN"
+      },
+      "nucleotide_audit_base_result": {
         "workflow_run_id": 48045900876,
-        "workflow_run_url": "https://github.com/EkaDo-Ekasit/ekadonis-api/actions/runs/48045900876",
-        "head_commit": "41750ba2630e0d9a855b1577e905c8941c4c6cc7",
-        "status_at_snapshot": "IN_PROGRESS_REFERENCE_PACKAGE_DOWNLOAD",
-        "species_firewall": "MOUSE_MM9_AND_HUMAN_GRCH38P12_SEPARATE",
-        "enhancer_status": "HOLD_NO_MATCHED_CATALOGUE"
+        "conclusion": "success",
+        "artifact_id": 16159249634,
+        "artifact_sha256": "6d295585612b6782dd03a179275bf62259bb5c45aef872a3f15592f474a92832",
+        "assembly_accession": "GCF_000001635.18",
+        "sequence_report_accessions_verified": 305,
+        "peak_intervals": {
+          "total": 41063,
+          "passed": 41063,
+          "held": 0
+        },
+        "gene_intervals": {
+          "total": 26812,
+          "passed": 26812,
+          "held": 0
+        },
+        "positional_gene_body_overlaps": 26646,
+        "gse126400_coordinate_status": "HOLD_CONVENTION_UNRESOLVED"
       }
     },
     "outlook_email": {
@@ -224,7 +247,7 @@
   },
   "last_symphony_audit": {
     "event_id": "N001-PLUGIN-SYMPHONY-AUDIT-RUN034-20261208",
-    "timestamp": "2026-12-08T18:03:20+07:00",
+    "timestamp": "2026-12-08T18:07:27+07:00",
     "report": "echo/events/PLUGIN-SYMPHONY-UPDATE.md",
     "policy": "ADD_MORE_NEVER_ERASE"
   }
