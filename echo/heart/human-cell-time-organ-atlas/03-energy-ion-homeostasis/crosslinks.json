@@ -127,6 +127,32 @@
         "SRC_MOTS_C_2015",
         "SRC_SHLP_2016"
       ]
+    },
+    {
+      "from": "MDP_GENOMIC_ORIGIN_HYPOTHESIS",
+      "to": "GRCH38_P14_NUMT_AND_PARALOG_SCREEN",
+      "type": "GENOMIC_SOURCE_CONFOUND_REVIEW",
+      "evidence_status": "ALIGNMENT_WORK_PACKAGE_CREATED; SEQUENCE_ALIGNMENT_NOT_RUN; GENOMIC_ORIGIN_U_HOLD",
+      "from_node_id": "N001:NODE:MDP_GENOMIC_ORIGIN_HYPOTHESIS",
+      "to_node_ids": [
+        "N001:NODE:GRCH38_P14_ASSEMBLY",
+        "N001:NODE:RHNUMTS2_CATALOG",
+        "N001:NODE:MTRNR2L_PARALOG_SET"
+      ],
+      "validation_status": "NOT_RUN",
+      "validation_notes": [
+        "Alignment is a genomic-source discrimination step, not a causal metabolic test.",
+        "A nuclear hit is a competing template; absence from reference does not exclude private NUMTs.",
+        "NUMT exclusion remains NOT_RUN; genomic origin U/HOLD."
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "U",
+      "source_id": [
+        "SRC_NCBI_GRCH38_P14",
+        "SRC_RHNUMTS2_HG18",
+        "SRC_NCBI_MTRNR2L1_13"
+      ],
+      "appended": true
     }
   ],
   "global_constraints": [
