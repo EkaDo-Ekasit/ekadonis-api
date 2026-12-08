@@ -50,3 +50,12 @@ Every claim must record source URL/DOI, publication year, primary/secondary stat
 ## MDP ORF / NUMT follow-up audit
 - [MDP_ORF_NUMT_COORDINATE_AUDIT.json](./MDP_ORF_NUMT_COORDINATE_AUDIT.json)
 - Candidate coordinates are literature-derived and conflicting; direct nucleotide extraction/alignment and NUMT exclusion remain pending. Genomic origin remains `U/HOLD`.
+
+
+## N001 Time Gate test matrix — software-only cross-room reference
+
+- [Six-room routing register](../../../research/time/N001_TIME_GATE_SIX_ROOM_ROUTING.json)
+- [42-case synthetic matrix and 121-point Decimal sweep](../../../research/time/N001_TIME_GATE_TEST_MATRIX.json)
+- [Time Gate specification](../../../research/time/README.md)
+
+Each room README contains a room-specific distinction note. These links are documentation-only: no biological cross-link, causal claim, clinical interpretation or runtime installation is created. The scalar `t` remains unitless/UNKNOWN.

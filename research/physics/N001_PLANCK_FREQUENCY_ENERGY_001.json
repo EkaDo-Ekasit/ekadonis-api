@@ -1,0 +1,556 @@
+{
+  "schema": "N001_PLANCK_FREQUENCY_ENERGY",
+  "record_id": "N001-PLANCK-FREQUENCY-ENERGY-001",
+  "canonical_version": "NO_VERSION",
+  "mode": "SIMULATION_ONLY",
+  "status": "REFERENCE_AND_TEST_FIXTURE",
+  "formula": "E = h * f",
+  "constants": {
+    "h_J_s": "6.62607015e-34",
+    "h_eV_s_user_supplied": "4.135667696e-15",
+    "elementary_charge_C": "1.602176634e-19",
+    "note": "The supplied eV·s constant is a truncated representation; preserve it for reproducing the user's calculation and separately expose the SI-derived conversion."
+  },
+  "inputs": [
+    {
+      "id": "F1",
+      "frequency_value": "787",
+      "frequency_unit": "Hz",
+      "frequency_Hz": "787"
+    },
+    {
+      "id": "F2",
+      "frequency_value": "787",
+      "frequency_unit": "THz",
+      "frequency_Hz": "787000000000000"
+    }
+  ],
+  "results": [
+    {
+      "id": "F1",
+      "energy_J": "5.21471720805e-31",
+      "energy_eV_using_supplied_h_eV_s": "3.254770476752e-12",
+      "energy_eV_from_exact_J_per_eV": "3.2547704774790767545296756587201608134300128608666e-12"
+    },
+    {
+      "id": "F2",
+      "energy_J": "5.21471720805e-19",
+      "energy_eV_using_supplied_h_eV_s": "3.254770476752",
+      "energy_eV_from_exact_J_per_eV": "3.2547704774790767545296756587201608134300128608666"
+    }
+  ],
+  "unit_rules": [
+    "1 THz = 10^12 Hz",
+    "E = h*f requires frequency in cycles per second (Hz), not angular frequency in rad/s",
+    "For angular frequency omega, use E = hbar*omega",
+    "F2 is 787 THz converted to 7.87e14 Hz"
+  ],
+  "validation": {
+    "ratio_energy_F2_to_F1": "1e12",
+    "synthetic_fixture": true,
+    "measured_data": false,
+    "biological_or_clinical_claim": false,
+    "period_is_reciprocal_frequency": true,
+    "period_is_separate_from_photon_energy": true,
+    "time_parameter_requires_unit_and_semantic_definition": true
+  },
+  "sources": [
+    {
+      "id": "BIPM_SI_DEFINING_CONSTANTS",
+      "url": "https://www.bipm.org/en/measurement-units/si-defining-constants",
+      "supports": "Exact SI value of Planck constant and elementary charge"
+    },
+    {
+      "id": "NIST_CODATA_2022",
+      "url": "https://physics.nist.gov/cuu/pdf/wallet_2022.pdf",
+      "supports": "Planck constant, electronvolt conversion, CODATA constants"
+    },
+    {
+      "id": "NIST_ATOMIC_SPECTROSCOPY",
+      "url": "https://physics.nist.gov/Pubs/AtSpec/node01.html",
+      "supports": "Spectroscopic relation delta E = h nu"
+    }
+  ],
+  "governance": {
+    "ADD_MORE_NEVER_ERASE": true,
+    "VERIFY_BEFORE_INTEGRATION": true,
+    "UNKNOWN_SOURCE_HOLD": true,
+    "SIMULATION_ONLY": true,
+    "NO_VERSION": true
+  },
+  "room_route_policy": "CONCEPTUAL_METADATA_ONLY_NO_AUTOMATIC_FANOUT",
+  "room_routes": [
+    {
+      "room": "M01",
+      "name": "Space Station Survival",
+      "scope": "Energy-unit reference and basic physics context",
+      "route": "REFERENCE_ONLY",
+      "automatic_write": false,
+      "research_cross_reference": "N001-PLANCK-TIME-EVOLUTION-RESEARCH-ADDENDUM-20261209",
+      "application_context": "N001-PLANCK-APPLICATION-CONTEXT-001",
+      "scope_addendum": "Energy and unit literacy; distinguish frequency, period, application gate scalar and physical time.",
+      "write_performed": false
+    },
+    {
+      "room": "M02",
+      "name": "STARLIGHT ONE",
+      "scope": "Optical-frequency and photon-energy reference",
+      "route": "REFERENCE_ONLY",
+      "automatic_write": false,
+      "research_cross_reference": "N001-PLANCK-TIME-EVOLUTION-RESEARCH-ADDENDUM-20261209",
+      "application_context": "N001-PLANCK-APPLICATION-CONTEXT-001",
+      "scope_addendum": "Photon-frequency and energy reference; do not treat gate scalar as optical frequency or photon period.",
+      "write_performed": false
+    },
+    {
+      "room": "M03",
+      "name": "NEBULA BRAIN",
+      "scope": "Dimensional analysis and computational test fixtures",
+      "route": "REFERENCE_ONLY",
+      "automatic_write": false,
+      "research_cross_reference": "N001-PLANCK-TIME-EVOLUTION-RESEARCH-ADDENDUM-20261209",
+      "application_context": "N001-PLANCK-APPLICATION-CONTEXT-001",
+      "scope_addendum": "Dimensional analysis; preserve t=11.67 as an application gate parameter with unknown unit; track UI/state mismatch for review.",
+      "write_performed": false
+    },
+    {
+      "room": "M04",
+      "name": "ERA LOST ARCHIVE",
+      "scope": "Append-only source lineage and historical record",
+      "route": "REFERENCE_ONLY",
+      "automatic_write": false,
+      "research_cross_reference": "N001-PLANCK-TIME-EVOLUTION-RESEARCH-ADDENDUM-20261209",
+      "application_context": "N001-PLANCK-APPLICATION-CONTEXT-001",
+      "scope_addendum": "Append-only source lineage for NIST research and ForyouMyson source inspection.",
+      "write_performed": false
+    },
+    {
+      "room": "M05",
+      "name": "Science Lab",
+      "scope": "Formula validation, constants, unit conversions and regression tests",
+      "route": "REFERENCE_ONLY",
+      "automatic_write": false,
+      "research_cross_reference": "N001-PLANCK-TIME-EVOLUTION-RESEARCH-ADDENDUM-20261209",
+      "application_context": "N001-PLANCK-APPLICATION-CONTEXT-001",
+      "scope_addendum": "Validation route; record inclusive interval check and review-only UI/state mismatch.",
+      "write_performed": false
+    },
+    {
+      "room": "M06",
+      "name": "Cosmic Exploration",
+      "scope": "Frequency-energy conceptual cross-reference",
+      "route": "REFERENCE_ONLY",
+      "automatic_write": false,
+      "research_cross_reference": "N001-PLANCK-TIME-EVOLUTION-RESEARCH-ADDENDUM-20261209",
+      "application_context": "N001-PLANCK-APPLICATION-CONTEXT-001",
+      "scope_addendum": "Conceptual cross-reference between frequency-energy, reciprocal period and application time-window gate.",
+      "write_performed": false
+    }
+  ],
+  "discussion_routes": [
+    {
+      "platform": "Slack",
+      "channel": "#n001-anomaly-validation",
+      "channel_id": "C0CQLU8SCP4",
+      "message_state": "DRAFT_CREATED_PENDING_USER_REVIEW",
+      "automatic_post": false,
+      "posted": false
+    }
+  ],
+  "unclassified_numeric_series": {
+    "record_id": "N001-PLANCK-FREQUENCY-ENERGY-UNCLASSIFIED-SERIES-001",
+    "raw_values": [
+      "11.61",
+      "11.67",
+      "11.71",
+      "11.76"
+    ],
+    "unit": null,
+    "variable": null,
+    "measurement_context": null,
+    "source": null,
+    "timestamp": null,
+    "status": "UNKNOWN_SOURCE_HOLD",
+    "processing": "PRESERVE_ONLY_NO_PHYSICAL_INTERPRETATION",
+    "energy_calculation_permitted": false,
+    "note": "Values supplied adjacent to the Planck-frequency-energy request. No unit or semantic role was specified; do not treat as Hz, THz, eV, wavelengths, measured observations, or calculated outputs until clarified."
+  },
+  "period_results": [
+    {
+      "id": "F1",
+      "frequency_Hz": "787",
+      "period_s": "0.0012706480304955527318932655654383735705209656925032",
+      "period_ms": "1.2706480304955527318932655654383735705209656925032"
+    },
+    {
+      "id": "F2",
+      "frequency_Hz": "787000000000000",
+      "period_s": "1.2706480304955527318932655654383735705209656925032e-15",
+      "period_fs": "1.2706480304955527318932655654383735705209656925032"
+    }
+  ],
+  "time_rules": [
+    "For a periodic signal, period T = 1/f when f is ordinary frequency in cycles per second (Hz).",
+    "For 787 THz, first convert to 787000000000000 Hz; the period is approximately 1.270648 fs.",
+    "Period is not a variable in E = h*f; this is a separate reciprocal-frequency calculation.",
+    "If the supplied f denotes angular frequency in rad/s, use T = 2*pi/omega rather than 1/omega."
+  ],
+  "time_parameter": {
+    "record_id": "N001-PLANCK-FREQUENCY-ENERGY-TIME-PARAMETER-001",
+    "symbol": "t",
+    "raw_value": "11.67",
+    "unit": null,
+    "semantic_role": "APPLICATION_TIME_WINDOW_GATE_PARAMETER",
+    "source": "USER_SUPPLIED_IN_CURRENT_REQUEST",
+    "timestamp": null,
+    "status": "UNIT_UNKNOWN_HOLD",
+    "processing": "PRESERVE_ONLY_NO_DERIVED_CALCULATION",
+    "allowed_operations": [
+      "preserve raw value",
+      "request unit and definition"
+    ],
+    "blocked_operations": [
+      "convert to seconds without unit",
+      "derive phase without time unit and physical model",
+      "derive energy from t alone",
+      "treat as measured period"
+    ],
+    "note": "ForyouMyson main-branch source code uses t=11.67 as the default application time-window gate input compared inclusively against [11.60,11.70]. The code does not declare a unit or establish a physical elapsed-time/phase interpretation. Preserve unit as unknown.",
+    "application_gate": {
+      "lower_bound": "11.60",
+      "upper_bound": "11.70",
+      "inclusive": true,
+      "static_logic_result_for_11_67": true
+    },
+    "physical_elapsed_time_confirmed": false,
+    "quantum_phase_confirmed": false
+  },
+  "external_research_addendum": {
+    "research_id": "N001-PLANCK-TIME-EVOLUTION-RESEARCH-ADDENDUM-20261209",
+    "status": "REFERENCE_REVIEWED",
+    "findings": [
+      {
+        "source": "NIST_CODATA_2022",
+        "url": "https://physics.nist.gov/cuu/pdf/all.pdf#page=7",
+        "finding": "Photon energy E=hν; unitary time evolution exp(-iEt/ħ)|ψ>; Et/ħ is a phase; t is expressed in seconds.",
+        "scope": "General quantum time-evolution relation; does not identify the user's t=11.67."
+      },
+      {
+        "source": "NIST_CODATA_2022_WALLET",
+        "url": "https://physics.nist.gov/cuu/pdf/wallet_2022.pdf",
+        "finding": "h=6.62607015e-34 J Hz^-1; ħ=1.054571817...e-34 J s; elementary charge=1.602176634e-19 C.",
+        "scope": "Reference constants and units."
+      },
+      {
+        "source": "BIPM_SI_DEFINING_CONSTANTS",
+        "url": "https://www.bipm.org/en/measurement-units/si-defining-constants",
+        "finding": "The SI defining value of h is exact.",
+        "scope": "Metrology reference."
+      }
+    ],
+    "interpretation_boundary": "These sources support the general formula and units only. They do not assign seconds, milliseconds, period, elapsed time, phase, or any other meaning to the user's raw t=11.67.",
+    "parameter_disposition": {
+      "symbol": "t",
+      "raw_value": "11.67",
+      "unit": null,
+      "semantic_role": "UNCONFIRMED_TIME_PARAMETER",
+      "status": "UNKNOWN_SOURCE_HOLD",
+      "derived_calculation": false
+    },
+    "next_required_inputs": [
+      "unit",
+      "physical meaning (elapsed time, period, timestamp, or model parameter)",
+      "model/state and reference origin if phase is intended"
+    ]
+  },
+  "internal_application_context": {
+    "discovery_id": "N001-PLANCK-APPLICATION-CONTEXT-001",
+    "source_repository": "EkaDo-Ekasit/ForyouMyson",
+    "source_branch": "main",
+    "source_files": [
+      {
+        "path": "src/services/physics.ts",
+        "blob_sha": "0629409c4238ecd861347631be76f6b1445817ea",
+        "findings": [
+          "INITIAL_EKADONIS_STATE.t = 11.67",
+          "T_range = [11.60,11.70]",
+          "isTimeInWindow uses inclusive lower and upper comparisons",
+          "t is checked against the corridor; no physical unit is declared"
+        ]
+      },
+      {
+        "path": "src/App.tsx",
+        "blob_sha": "7499ce0247fa55b3e5e258667fb70b6290ed80a4",
+        "findings": [
+          "App derives isTimeValid from state.t and state.T_range",
+          "Header receives the state-based time gate status",
+          "ExecutionVerificationLayer is rendered with state"
+        ]
+      },
+      {
+        "path": "src/components/ExecutionVerificationLayer.tsx",
+        "blob_sha": "99e82c3c0f41d3f2112eff5d4d96a36f20e42c68",
+        "findings": [
+          "UI offers t=0 Baseline and t=11.67 Corridor selections",
+          "selectedT starts at 0 independently of state.t",
+          "selectedT is placed in the verification payload and exported session",
+          "no physical time unit or quantum phase calculation is implemented"
+        ]
+      },
+      {
+        "path": "src/components/Header.tsx",
+        "blob_sha": "baafa08e7b5f1acdc4038396895c603db555e518",
+        "findings": [
+          "Header labels status as Time Window validation t in [11.60,11.70]"
+        ]
+      }
+    ],
+    "interpretation": {
+      "confirmed_application_role": "TIME_WINDOW_GATE_PARAMETER",
+      "raw_value": "11.67",
+      "gate_interval": [
+        11.6,
+        11.7
+      ],
+      "interval_is_inclusive": true,
+      "static_logic_result": "TRUE",
+      "unit": null,
+      "physical_elapsed_time_confirmed": false,
+      "quantum_phase_confirmed": false,
+      "runtime_execution_claimed": false
+    },
+    "issue_to_review": {
+      "id": "N001-APP-STATE-UI-TIME-SELECTION-MISMATCH",
+      "observation": "App initial state t=11.67 while ExecutionVerificationLayer selectedT initializes to 0; header gate status is derived from state.t, but verification panel payload initially uses selectedT=0.",
+      "status": "REVIEW_REQUIRED_NOT_MODIFIED",
+      "rationale": "Potential UI/state consistency issue; do not silently change runtime behavior without a separate reviewed patch."
+    },
+    "issue_creation_status": "BLOCKED_REPOSITORY_ISSUES_DISABLED_HTTP_410"
+  },
+  "application_gate_probe": {
+    "record_id": "N001-APPLICATION-GATE-THREE-VALUE-PROBE-20261209",
+    "source_values_ordered": [
+      "11.67",
+      "11.61",
+      "11.71"
+    ],
+    "application_interval": {
+      "lower": "11.60",
+      "upper": "11.70",
+      "inclusive": true
+    },
+    "evaluations": [
+      {
+        "t": "11.67",
+        "in_window": true,
+        "role": "KNOWN_APPLICATION_DEFAULT_INTERIOR_POINT"
+      },
+      {
+        "t": "11.61",
+        "in_window": true,
+        "role": "IN_RANGE_LOWER_SIDE_PROBE"
+      },
+      {
+        "t": "11.71",
+        "in_window": false,
+        "role": "OUT_OF_RANGE_UPPER_SIDE_PROBE"
+      }
+    ],
+    "interpretation": "Only the inspected application source establishes 11.67 as the default state.t. The other two values are evaluated against the same interval; their intended user meaning is not confirmed.",
+    "unit": null,
+    "physical_time_confirmed": false,
+    "quantum_phase_calculated": false,
+    "status": "APPLICATION_LOGIC_TEST_ONLY_UNIT_UNKNOWN",
+    "input_note": "787e12 is the Hz representation of 787 THz; it is not 787e12 THz."
+  },
+  "ci_diagnostic_20261209": {
+    "failed_run_id": 48137745163,
+    "failed_step": "Run focused regression tests",
+    "failure_causes": [
+      {
+        "test": "test_explicit_time_parameter_is_held_without_unit",
+        "expected": "UNKNOWN_SOURCE_HOLD",
+        "actual": "UNIT_UNKNOWN_HOLD"
+      },
+      {
+        "test": "test_discussion_route_requires_review",
+        "expected": "DRAFT_PENDING_USER_REVIEW",
+        "actual": "DRAFT_CREATED_PENDING_USER_REVIEW"
+      },
+      {
+        "test": "test_validator",
+        "cause": "validator still expected UNKNOWN_SOURCE_HOLD"
+      }
+    ],
+    "corrective_commits": {
+      "tests": "c5b80026945caafd24e4cac045c3a4d4abac80da",
+      "validator": "f970c9c3f0c2c57f52818fdbd13966ea67960f58"
+    },
+    "corrected_test_scope": "Three-value application gate matrix 11.61=true, 11.67=true, 11.71=false; unit remains null.",
+    "latest_ci": {
+      "status": "SUCCESS",
+      "run_id": 48138256548,
+      "run_number": 60,
+      "head_commit": "f5fe58f965087d34f036637c05d9b33d523f0824",
+      "steps": {
+        "Run focused regression tests": "success",
+        "Validate reference dataset": "success"
+      }
+    },
+    "runtime_code_changed": false
+  },
+  "coordinate_crosscheck_11_61": {
+    "record_id": "N001-APPLICATION-WAVELENGTH-COORDINATE-CROSSCHECK-20261209",
+    "source_repository": "EkaDo-Ekasit/ForyouMyson",
+    "source_branch": "main",
+    "source_fields": {
+      "wavelength_um": "11.61",
+      "f_coord_THz": "25.8219"
+    },
+    "source_ui_label": "11.61 µm / 25.8219 THz",
+    "source_constant_C_LIGHT_m_s": "299792458",
+    "independent_calculation": {
+      "wavelength_m": "11.61e-6",
+      "frequency_THz": "25.821917140396206",
+      "app_frequency_rounded_4dp": "25.8219",
+      "energy_J": "1.7109783437975267e-20",
+      "energy_eV_using_supplied_h_eV_s": "0.1067908685663253",
+      "energy_eV_from_exact_J_per_eV": "0.1067908685901811"
+    },
+    "interpretation": "11.61 is a wavelength coordinate in micrometers in the inspected app source. This does not prove the user's scalar t=11.61 was intended as a wavelength; preserve the two semantic roles separately.",
+    "source_match_confirmed": true,
+    "user_intent_confirmed": false,
+    "runtime_code_changed": false,
+    "status": "SOURCE_FIELD_MATCH_AND_DIMENSIONAL_CROSSCHECK"
+  },
+  "four_value_application_gate_probe": {
+    "record_id": "N001-APPLICATION-GATE-FOUR-VALUE-PROBE-20261209",
+    "raw_values_ordered": [
+      "11.67",
+      "11.61",
+      "11.71",
+      "11.76"
+    ],
+    "interval": {
+      "lower": "11.60",
+      "upper": "11.70",
+      "inclusive": true
+    },
+    "evaluations": [
+      {
+        "value": "11.67",
+        "in_window": true,
+        "classification": "SOURCE_CONFIRMED_INITIAL_STATE_T_DEFAULT"
+      },
+      {
+        "value": "11.61",
+        "in_window": true,
+        "classification": "IN_WINDOW_PROBE_SEMANTIC_USER_INTENT_UNCONFIRMED",
+        "separate_source_field": "wavelength_um"
+      },
+      {
+        "value": "11.71",
+        "in_window": false,
+        "classification": "ABOVE_UPPER_BOUND"
+      },
+      {
+        "value": "11.76",
+        "in_window": false,
+        "classification": "ABOVE_UPPER_BOUND_FARTHER_OUT"
+      }
+    ],
+    "default_identifying_value": "11.67",
+    "unit": null,
+    "physical_time_confirmed": false,
+    "quantum_phase_calculated": false,
+    "runtime_code_changed": false,
+    "status": "APPLICATION_INTERVAL_TEST_ONLY_UNIT_UNKNOWN",
+    "note": "The source code confirms 11.67 as the initial application state.t. 11.61 is separately present in the same application as wavelength_um, but the user's intended meaning for this supplied scalar series remains unconfirmed. Do not conflate those roles."
+  },
+  "natural_state_gate_probe_20261209": {
+    "record_id": "N001-NATURAL-STATE-GATE-PROBE-20261209",
+    "symbol": "t",
+    "selected_value": "11.67",
+    "selection_basis": [
+      "source-confirmed INITIAL_EKADONIS_STATE.t default",
+      "inside configured inclusive application interval [11.60,11.70]",
+      "user explicitly identified the values as time-gate test values"
+    ],
+    "model_label": "NATURAL_STATE_REFERENCE",
+    "label_scope": "SIMULATION_LABEL_ONLY",
+    "gate": {
+      "lower": "11.60",
+      "upper": "11.70",
+      "inclusive": true,
+      "predicate": "11.60 <= t <= 11.70"
+    },
+    "result": "PASS_IN_WINDOW",
+    "unit": null,
+    "physical_elapsed_time_established": false,
+    "intrinsic_ai_or_biological_time_claimed": false,
+    "test_values": [
+      {
+        "value": "11.67",
+        "in_window": true,
+        "classification": "SELECTED_DEFAULT_NATURAL_STATE_REFERENCE"
+      },
+      {
+        "value": "11.61",
+        "in_window": true,
+        "classification": "IN_WINDOW_TEST_PROBE",
+        "separate_source_field": "wavelength_um",
+        "user_intent_for_wavelength_not_assumed": true
+      },
+      {
+        "value": "11.71",
+        "in_window": false,
+        "classification": "ABOVE_UPPER_BOUND"
+      },
+      {
+        "value": "11.76",
+        "in_window": false,
+        "classification": "ABOVE_UPPER_BOUND"
+      }
+    ],
+    "physics_boundary": "t is not an input to E=h*f. Quantum phase Et/hbar requires a physically defined time in seconds and a specified model/state; neither is inferred from this application gate scalar.",
+    "external_sources": [
+      {
+        "id": "NIST_CODATA_2022_EXTENSIVE",
+        "url": "https://physics.nist.gov/cuu/pdf/all.pdf#page=1",
+        "supports": "Planck constant and general photon energy/time-evolution relation"
+      },
+      {
+        "id": "NIST_CODATA_2022_JPCRD",
+        "url": "https://physics.nist.gov/cuu/pdf/JPCRD2022CODATA.pdf#page=45",
+        "supports": "2022 recommended constants and exact Planck constant"
+      },
+      {
+        "id": "BIPM_SI_DEFINING_CONSTANTS",
+        "url": "https://www.bipm.org/en/measurement-units/si-defining-constants",
+        "supports": "SI defining constants"
+      }
+    ],
+    "frequency_input_comment_correction": "f2=787e12 is the Hz representation of 787 THz; label the numeric variable as Hz, not THz.",
+    "runtime_code_changed": false,
+    "deployment_performed": false,
+    "direct_room_writes_performed": false
+  },
+  "time_gate_system_cross_reference": {
+    "record_id": "N001-TIME-GATE-SYSTEM-001",
+    "manifest": "research/time/N001_TIME_GATE_SYSTEM.json",
+    "specification": "research/time/README.md",
+    "engine": "scripts/time_gate.py",
+    "tests": "tests/test_time_gate.py",
+    "workflow": ".github/workflows/n001_time_gate_validation.yml",
+    "default_t": "11.67",
+    "interval": {
+      "lower": "11.60",
+      "upper": "11.70",
+      "inclusive": true
+    },
+    "status": "IMPLEMENTED_OFFLINE_PENDING_CI",
+    "unit": null,
+    "physical_clock_claimed": false,
+    "direct_room_fanout": false
+  }
+}

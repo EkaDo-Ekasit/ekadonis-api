@@ -1,0 +1,370 @@
+{
+  "schema": "N001_TIME_GATE_SYNTHETIC_TEST_MATRIX",
+  "record_id": "N001-TIME-GATE-TEST-MATRIX-001",
+  "canonical_version": "NO_VERSION",
+  "mode": "SYNTHETIC_TEST_ONLY",
+  "purpose": "Deterministic synthetic validation of the existing scalar interval predicate; no physical-time or clock inference.",
+  "canonical_gate": {
+    "symbol": "t",
+    "default": "11.67",
+    "lower": "11.60",
+    "upper": "11.70",
+    "boundary_mode": "CLOSED",
+    "predicate": "11.60 <= t <= 11.70",
+    "unit": null,
+    "unit_status": "UNKNOWN"
+  },
+  "case_schema": {
+    "fields": [
+      "id",
+      "value",
+      "expected",
+      "reason"
+    ],
+    "optional": [
+      "lower",
+      "upper",
+      "boundary_mode"
+    ],
+    "statuses": [
+      "PASS_IN_WINDOW",
+      "REJECT_OUT_OF_WINDOW",
+      "HOLD_INVALID_INPUT",
+      "HOLD_INVALID_CONFIGURATION"
+    ]
+  },
+  "test_cases": [
+    {
+      "id": "CLOSED_LOWER",
+      "value": "11.60",
+      "expected": "PASS_IN_WINDOW",
+      "reason": "inclusive lower boundary"
+    },
+    {
+      "id": "CLOSED_LOWER_PLUS_1E_30",
+      "value": "11.600000000000000000000000000001",
+      "expected": "PASS_IN_WINDOW",
+      "reason": "one tiny decimal increment above lower boundary"
+    },
+    {
+      "id": "CLOSED_LOWER_MINUS_1E_30",
+      "value": "11.599999999999999999999999999999",
+      "expected": "REJECT_OUT_OF_WINDOW",
+      "reason": "one tiny decimal increment below lower boundary"
+    },
+    {
+      "id": "LOWER_NEAR_INSIDE",
+      "value": "11.6000000000001",
+      "expected": "PASS_IN_WINDOW",
+      "reason": "high-precision value just inside lower boundary"
+    },
+    {
+      "id": "LOWER_NEAR_OUTSIDE",
+      "value": "11.5999999999999",
+      "expected": "REJECT_OUT_OF_WINDOW",
+      "reason": "high-precision value just outside lower boundary"
+    },
+    {
+      "id": "DEFAULT",
+      "value": "11.67",
+      "expected": "PASS_IN_WINDOW",
+      "reason": "source-confirmed application default"
+    },
+    {
+      "id": "MIDPOINT",
+      "value": "11.65",
+      "expected": "PASS_IN_WINDOW",
+      "reason": "interval midpoint"
+    },
+    {
+      "id": "UPPER_NEAR_INSIDE",
+      "value": "11.6999999999999",
+      "expected": "PASS_IN_WINDOW",
+      "reason": "high-precision value just inside upper boundary"
+    },
+    {
+      "id": "UPPER_NEAR_OUTSIDE",
+      "value": "11.7000000000001",
+      "expected": "REJECT_OUT_OF_WINDOW",
+      "reason": "high-precision value just outside upper boundary"
+    },
+    {
+      "id": "CLOSED_UPPER",
+      "value": "11.70",
+      "expected": "PASS_IN_WINDOW",
+      "reason": "inclusive upper boundary"
+    },
+    {
+      "id": "FAR_ABOVE",
+      "value": "11.76",
+      "expected": "REJECT_OUT_OF_WINDOW",
+      "reason": "valid scalar above interval"
+    },
+    {
+      "id": "FAR_BELOW",
+      "value": "11.00",
+      "expected": "REJECT_OUT_OF_WINDOW",
+      "reason": "valid scalar below interval"
+    },
+    {
+      "id": "SCIENTIFIC_NOTATION",
+      "value": "1.167E+1",
+      "expected": "PASS_IN_WINDOW",
+      "reason": "equivalent scientific notation"
+    },
+    {
+      "id": "LEADING_ZEROES",
+      "value": "011.6700",
+      "expected": "PASS_IN_WINDOW",
+      "reason": "equivalent decimal representation"
+    },
+    {
+      "id": "EXPLICIT_PLUS",
+      "value": " +11.67 ",
+      "expected": "PASS_IN_WINDOW",
+      "reason": "surrounding whitespace and explicit plus sign"
+    },
+    {
+      "id": "TRAILING_ZEROES",
+      "value": "11.6700000000000000000000",
+      "expected": "PASS_IN_WINDOW",
+      "reason": "extra decimal precision without rounding"
+    },
+    {
+      "id": "ZERO",
+      "value": "0",
+      "expected": "REJECT_OUT_OF_WINDOW",
+      "reason": "finite scalar below interval"
+    },
+    {
+      "id": "NEGATIVE_ZERO",
+      "value": "-0",
+      "expected": "REJECT_OUT_OF_WINDOW",
+      "reason": "signed zero is numerically below interval"
+    },
+    {
+      "id": "NEGATIVE_DEFAULT",
+      "value": "-11.67",
+      "expected": "REJECT_OUT_OF_WINDOW",
+      "reason": "negative finite scalar"
+    },
+    {
+      "id": "EMPTY_STRING",
+      "value": "",
+      "expected": "HOLD_INVALID_INPUT",
+      "reason": "empty input"
+    },
+    {
+      "id": "TEXT",
+      "value": "not-a-number",
+      "expected": "HOLD_INVALID_INPUT",
+      "reason": "non-numeric text"
+    },
+    {
+      "id": "NAN",
+      "value": "NaN",
+      "expected": "HOLD_INVALID_INPUT",
+      "reason": "not-a-number token"
+    },
+    {
+      "id": "SIGNALING_NAN",
+      "value": "sNaN",
+      "expected": "HOLD_INVALID_INPUT",
+      "reason": "signaling NaN token"
+    },
+    {
+      "id": "POSITIVE_INFINITY",
+      "value": "Infinity",
+      "expected": "HOLD_INVALID_INPUT",
+      "reason": "positive infinity"
+    },
+    {
+      "id": "NEGATIVE_INFINITY",
+      "value": "-Infinity",
+      "expected": "HOLD_INVALID_INPUT",
+      "reason": "negative infinity"
+    },
+    {
+      "id": "NULL_INPUT",
+      "value": null,
+      "expected": "HOLD_INVALID_INPUT",
+      "reason": "null input"
+    },
+    {
+      "id": "BOOLEAN_INPUT",
+      "value": true,
+      "expected": "HOLD_INVALID_INPUT",
+      "reason": "boolean is not a numeric scalar"
+    },
+    {
+      "id": "OPEN_LOWER",
+      "value": "11.60",
+      "expected": "REJECT_OUT_OF_WINDOW",
+      "reason": "open interval excludes lower boundary",
+      "lower": "11.60",
+      "upper": "11.70",
+      "boundary_mode": "OPEN"
+    },
+    {
+      "id": "OPEN_UPPER",
+      "value": "11.70",
+      "expected": "REJECT_OUT_OF_WINDOW",
+      "reason": "open interval excludes upper boundary",
+      "lower": "11.60",
+      "upper": "11.70",
+      "boundary_mode": "OPEN"
+    },
+    {
+      "id": "OPEN_INTERIOR",
+      "value": "11.67",
+      "expected": "PASS_IN_WINDOW",
+      "reason": "open interval accepts interior value",
+      "lower": "11.60",
+      "upper": "11.70",
+      "boundary_mode": "OPEN"
+    },
+    {
+      "id": "DEGENERATE_CLOSED_EQUAL",
+      "value": "11.67",
+      "expected": "PASS_IN_WINDOW",
+      "reason": "closed zero-width interval includes its sole point",
+      "lower": "11.67",
+      "upper": "11.67",
+      "boundary_mode": "CLOSED"
+    },
+    {
+      "id": "DEGENERATE_CLOSED_BELOW",
+      "value": "11.6699",
+      "expected": "REJECT_OUT_OF_WINDOW",
+      "reason": "value below zero-width interval",
+      "lower": "11.67",
+      "upper": "11.67",
+      "boundary_mode": "CLOSED"
+    },
+    {
+      "id": "DEGENERATE_CLOSED_ABOVE",
+      "value": "11.6701",
+      "expected": "REJECT_OUT_OF_WINDOW",
+      "reason": "value above zero-width interval",
+      "lower": "11.67",
+      "upper": "11.67",
+      "boundary_mode": "CLOSED"
+    },
+    {
+      "id": "DEGENERATE_OPEN_EQUAL",
+      "value": "11.67",
+      "expected": "REJECT_OUT_OF_WINDOW",
+      "reason": "open zero-width interval contains no values",
+      "lower": "11.67",
+      "upper": "11.67",
+      "boundary_mode": "OPEN"
+    },
+    {
+      "id": "CUSTOM_WINDOW_LOWER",
+      "value": "0",
+      "expected": "PASS_IN_WINDOW",
+      "reason": "custom [0,1] interval lower boundary",
+      "lower": "0",
+      "upper": "1",
+      "boundary_mode": "CLOSED"
+    },
+    {
+      "id": "CUSTOM_WINDOW_UPPER",
+      "value": "1",
+      "expected": "PASS_IN_WINDOW",
+      "reason": "custom [0,1] interval upper boundary",
+      "lower": "0",
+      "upper": "1",
+      "boundary_mode": "CLOSED"
+    },
+    {
+      "id": "CUSTOM_WINDOW_OUTSIDE",
+      "value": "1.0001",
+      "expected": "REJECT_OUT_OF_WINDOW",
+      "reason": "custom interval outside value",
+      "lower": "0",
+      "upper": "1",
+      "boundary_mode": "CLOSED"
+    }
+  ],
+  "invalid_configuration_cases": [
+    {
+      "id": "REVERSED_BOUNDS",
+      "value": "11.67",
+      "lower": "11.70",
+      "upper": "11.60",
+      "boundary_mode": "CLOSED",
+      "expected": "HOLD_INVALID_CONFIGURATION",
+      "reason": "lower bound exceeds upper bound"
+    },
+    {
+      "id": "NAN_LOWER_BOUND",
+      "value": "11.67",
+      "lower": "NaN",
+      "upper": "11.70",
+      "boundary_mode": "CLOSED",
+      "expected": "HOLD_INVALID_CONFIGURATION",
+      "reason": "lower bound is not finite"
+    },
+    {
+      "id": "INFINITE_UPPER_BOUND",
+      "value": "11.67",
+      "lower": "11.60",
+      "upper": "Infinity",
+      "boundary_mode": "CLOSED",
+      "expected": "HOLD_INVALID_CONFIGURATION",
+      "reason": "upper bound is not finite"
+    },
+    {
+      "id": "TEXT_UPPER_BOUND",
+      "value": "11.67",
+      "lower": "11.60",
+      "upper": "eleven",
+      "boundary_mode": "CLOSED",
+      "expected": "HOLD_INVALID_CONFIGURATION",
+      "reason": "upper bound is malformed"
+    },
+    {
+      "id": "UNKNOWN_BOUNDARY_MODE",
+      "value": "11.67",
+      "lower": "11.60",
+      "upper": "11.70",
+      "boundary_mode": "MAYBE",
+      "expected": "HOLD_INVALID_CONFIGURATION",
+      "reason": "boundary mode is not CLOSED or OPEN"
+    }
+  ],
+  "deterministic_sweep": {
+    "id": "CLOSED_INTERVAL_001_TO_121",
+    "start": "11.590",
+    "step": "0.001",
+    "count": 121,
+    "end": "11.710",
+    "expected_rule": "PASS_IN_WINDOW iff 11.60 <= t <= 11.70; otherwise REJECT_OUT_OF_WINDOW",
+    "generation": "integer index arithmetic; Decimal strings only"
+  },
+  "invariant_checks": [
+    "closed interval includes both endpoints",
+    "open interval excludes both endpoints",
+    "finite values outside the interval reject rather than HOLD",
+    "malformed and non-finite inputs HOLD",
+    "invalid bounds and invalid boundary mode HOLD",
+    "equivalent decimal/scientific representations compare numerically",
+    "no rounding or tolerance is silently applied",
+    "repeated evaluations are deterministic and have no cross-call state",
+    "unit remains unknown and no physical clock is read"
+  ],
+  "provenance": {
+    "source_gate": "EkaDo-Ekasit/ForyouMyson/main/src/services/physics.ts",
+    "source_blob_sha": "0629409c4238ecd861347631be76f6b1445817ea",
+    "source_status": "GITHUB_OBSERVED_READ_ONLY",
+    "synthetic_values_not_measurements": true
+  },
+  "governance": {
+    "ADD_MORE_NEVER_ERASE": true,
+    "VERIFY_BEFORE_INTEGRATION": true,
+    "UNKNOWN_SOURCE_HOLD": true,
+    "SIMULATION_ONLY": true,
+    "NO_VERSION": true
+  }
+}

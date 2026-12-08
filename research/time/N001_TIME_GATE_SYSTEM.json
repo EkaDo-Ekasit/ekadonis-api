@@ -1,0 +1,411 @@
+{
+  "schema": "N001_TIME_GATE_SYSTEM",
+  "record_id": "N001-TIME-GATE-SYSTEM-001",
+  "canonical_version": "NO_VERSION",
+  "mode": "SIMULATION_ONLY",
+  "status": "CI_PASS_FOR_EXPANDED_SYNTHETIC_TEST_MATRIX",
+  "purpose": "Evaluate a scalar input against a configured numeric interval without claiming a physical clock or real-time scheduler.",
+  "canonical_gate": {
+    "gate_id": "N001-APPLICATION-TIME-WINDOW-001",
+    "symbol": "t",
+    "default_value": "11.67",
+    "lower_bound": "11.60",
+    "upper_bound": "11.70",
+    "boundary_mode": "CLOSED",
+    "predicate": "lower <= t <= upper",
+    "unit": null,
+    "unit_status": "UNKNOWN",
+    "semantic_scope": "APPLICATION_TIME_WINDOW_GATE_PARAMETER",
+    "default_value_source": {
+      "repository": "EkaDo-Ekasit/ForyouMyson",
+      "branch": "main",
+      "file": "src/services/physics.ts",
+      "blob_sha": "0629409c4238ecd861347631be76f6b1445817ea",
+      "observed_fields": [
+        "INITIAL_EKADONIS_STATE.t = 11.67",
+        "T_range = [11.60, 11.70]"
+      ],
+      "evidence_status": "GITHUB_OBSERVED_READ_ONLY"
+    }
+  },
+  "engine_contract": {
+    "input": "Decimal-compatible scalar string or number",
+    "output_fields": [
+      "status",
+      "in_window",
+      "input",
+      "lower_bound",
+      "upper_bound",
+      "boundary_mode",
+      "reason"
+    ],
+    "statuses": [
+      "PASS_IN_WINDOW",
+      "REJECT_OUT_OF_WINDOW",
+      "HOLD_INVALID_INPUT",
+      "HOLD_INVALID_CONFIGURATION"
+    ],
+    "deterministic": true,
+    "side_effects": false,
+    "network_access": false,
+    "clock_access": false,
+    "unit_conversion": false
+  },
+  "test_vectors": [
+    {
+      "t": "11.60",
+      "expected": "PASS_IN_WINDOW",
+      "reason": "inclusive lower boundary"
+    },
+    {
+      "t": "11.61",
+      "expected": "PASS_IN_WINDOW",
+      "reason": "inside lower side"
+    },
+    {
+      "t": "11.67",
+      "expected": "PASS_IN_WINDOW",
+      "reason": "source-confirmed application default"
+    },
+    {
+      "t": "11.70",
+      "expected": "PASS_IN_WINDOW",
+      "reason": "inclusive upper boundary"
+    },
+    {
+      "t": "11.71",
+      "expected": "REJECT_OUT_OF_WINDOW",
+      "reason": "above upper boundary"
+    },
+    {
+      "t": "11.76",
+      "expected": "REJECT_OUT_OF_WINDOW",
+      "reason": "farther above upper boundary"
+    },
+    {
+      "t": "11.5999",
+      "expected": "REJECT_OUT_OF_WINDOW",
+      "reason": "below lower boundary"
+    },
+    {
+      "t": "not-a-number",
+      "expected": "HOLD_INVALID_INPUT",
+      "reason": "not a decimal scalar"
+    }
+  ],
+  "state_model": {
+    "PASS_IN_WINDOW": "The scalar satisfies the configured interval predicate.",
+    "REJECT_OUT_OF_WINDOW": "The scalar is valid but outside the configured interval.",
+    "HOLD_INVALID_INPUT": "Input cannot be safely parsed as a finite decimal.",
+    "HOLD_INVALID_CONFIGURATION": "Bounds are invalid or lower bound exceeds upper bound."
+  },
+  "integration_routes": [
+    {
+      "room": "M01",
+      "name": "Space Station Survival",
+      "role": "time/energy unit distinction; scalar gate vs physical time",
+      "write_scope": "REFERENCE_ROUTE"
+    },
+    {
+      "room": "M02",
+      "name": "STARLIGHT ONE",
+      "role": "prevent confusion between optical frequency and gate scalar",
+      "write_scope": "REFERENCE_ROUTE"
+    },
+    {
+      "room": "M03",
+      "name": "NEBULA BRAIN",
+      "role": "numeric predicate, deterministic evaluation, invalid-input handling",
+      "write_scope": "REFERENCE_ROUTE"
+    },
+    {
+      "room": "M04",
+      "name": "ERA LOST ARCHIVE",
+      "role": "append-only provenance and source lineage",
+      "write_scope": "REFERENCE_ROUTE"
+    },
+    {
+      "room": "M05",
+      "name": "Science Lab",
+      "role": "boundary-value tests and CI validation",
+      "write_scope": "REFERENCE_ROUTE"
+    },
+    {
+      "room": "M06",
+      "name": "Cosmic Exploration",
+      "role": "conceptual relation between frequency, period, and gate scalar",
+      "write_scope": "REFERENCE_ROUTE"
+    }
+  ],
+  "discussion": {
+    "slack_channel": "#n001-anomaly-validation",
+    "state": "DRAFT_PENDING_REVIEW",
+    "automatic_post": false
+  },
+  "scientific_boundaries": {
+    "t_is_input_to_E_equals_hf": false,
+    "physical_elapsed_time_confirmed": false,
+    "seconds_assigned": false,
+    "quantum_phase_calculated": false,
+    "real_time_scheduler_implemented": false,
+    "note": "The SI second is defined by the cesium-133 transition frequency; this app scalar has no declared unit. Do not infer seconds from its numeric value."
+  },
+  "sources": [
+    {
+      "id": "NIST_SI_SECOND",
+      "url": "https://www.nist.gov/si-redefinition/definitions-si-base-units",
+      "supports": "SI definition of the second and exact Planck constant"
+    },
+    {
+      "id": "BIPM_SI_SECOND",
+      "url": "https://www.bipm.org/en/si-base-units/second",
+      "supports": "SI second definition using caesium-133 frequency"
+    },
+    {
+      "id": "BIPM_DEFINING_CONSTANTS",
+      "url": "https://www.bipm.org/en/measurement-units/si-defining-constants",
+      "supports": "SI defining constants including h and caesium transition frequency"
+    },
+    {
+      "id": "NIST_CODATA_2018_PHASE_NOTE",
+      "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=931443#page=3",
+      "supports": "E=hν and quantum phase Et/ħ with t in seconds"
+    },
+    {
+      "id": "NIST_TIMEKEEPING_CLOCKS_FAQ",
+      "url": "https://www.nist.gov/pml/time-and-frequency-division/timekeeping-and-clocks-faqs",
+      "supports": "SI second realization, clock frequency and timekeeping distinction."
+    },
+    {
+      "id": "PYTHON_DECIMAL_DOCUMENTATION",
+      "url": "https://docs.python.org/3/library/decimal.html",
+      "supports": "Exact decimal representation, finite checks, and decimal arithmetic behavior."
+    }
+  ],
+  "governance": {
+    "ADD_MORE_NEVER_ERASE": true,
+    "VERIFY_BEFORE_INTEGRATION": true,
+    "UNKNOWN_SOURCE_HOLD": true,
+    "SIMULATION_ONLY": true,
+    "NO_VERSION": true,
+    "default_branch_main_modified": false,
+    "deployment_performed": false,
+    "automatic_room_fanout": false,
+    "expanded_test_matrix_requires_exact_head_ci": true
+  },
+  "validation_receipt": {
+    "workflow": "N001 Time Gate Validation",
+    "run_id": 48140554041,
+    "run_number": 4,
+    "result": "SUCCESS",
+    "head_commit": "63ed7f2a56bb0c3dd5638d8e556871c2bb9d8c61",
+    "job": "validate-time-gate",
+    "steps": {
+      "Run time-gate regression tests": "success",
+      "Verify canonical gate probes": "success"
+    },
+    "scope": "Exact Decimal interval predicate and synthetic test vectors only; no physical-time validation."
+  },
+  "validation_history": [
+    {
+      "workflow": "N001 Time Gate Validation",
+      "run_id": 48140457179,
+      "run_number": 3,
+      "result": "SUCCESS",
+      "job": "validate-time-gate",
+      "steps": {
+        "Run time-gate regression tests": "success",
+        "Verify canonical gate probes": "success"
+      },
+      "scope": "Exact Decimal interval predicate and synthetic test vectors only; no physical-time validation."
+    },
+    {
+      "workflow": "N001 Time Gate Validation",
+      "run_id": 48140554041,
+      "run_number": 4,
+      "result": "SUCCESS",
+      "head_commit": "63ed7f2a56bb0c3dd5638d8e556871c2bb9d8c61",
+      "job": "validate-time-gate",
+      "steps": {
+        "Run time-gate regression tests": "success",
+        "Verify canonical gate probes": "success"
+      },
+      "scope": "Exact Decimal interval predicate and synthetic test vectors only; no physical-time validation."
+    },
+    {
+      "workflow": "N001 Time Gate Validation",
+      "status": "PENDING_AFTER_SYNTHETIC_MATRIX_EXPANSION",
+      "matrix_path": "research/time/N001_TIME_GATE_TEST_MATRIX.json",
+      "explicit_case_count": 42,
+      "deterministic_sweep_points": 121,
+      "note": "Do not mark the expanded suite CI_PASS until a successful workflow is observed on the exact final head."
+    },
+    {
+      "workflow": "N001 Time Gate Validation",
+      "run_id": 48141608507,
+      "run_number": 15,
+      "result": "SUCCESS",
+      "head_commit": "f1f1114671eaea4232a37ef30bd268291d26d050",
+      "job": "validate-time-gate",
+      "steps": {
+        "Run time-gate regression tests": "success",
+        "Verify canonical gate probes": "success"
+      },
+      "scope": "42 explicit synthetic cases and 121-point deterministic Decimal sweep; software predicate only."
+    },
+    {
+      "workflow": "N001 Time Gate Validation",
+      "run_id": 48141740095,
+      "run_number": 17,
+      "result": "SUCCESS",
+      "head_commit": "4750780f16112fd801ea3d4819e21ce4415a485d",
+      "job": "validate-time-gate",
+      "steps": {
+        "Run time-gate regression tests": "success",
+        "Verify canonical gate probes": "success"
+      },
+      "scope": "42 explicit synthetic cases and 121-point deterministic Decimal sweep; software predicate only."
+    },
+    {
+      "workflow": "N001 Time Gate Validation",
+      "status": "PENDING_AFTER_SIX_ROOM_DOCUMENTATION_APPEND",
+      "note": "Six room README files and architecture index updated with software-only pointers; exact-head CI required."
+    },
+    {
+      "workflow": "N001 Time Gate Validation",
+      "run_id": 48142127305,
+      "run_number": 25,
+      "result": "SUCCESS",
+      "head_commit": "cb7b9b7c7eeaf2523e694f13297579434c3fbad4",
+      "job": "validate-time-gate",
+      "steps": {
+        "Run time-gate regression tests": "success",
+        "Verify canonical gate probes": "success"
+      },
+      "scope": "42 explicit synthetic cases, 121-point Decimal sweep, six-room documentation cross-references; software-only validation."
+    },
+    {
+      "workflow": "N001 Time Gate Validation",
+      "status": "SUCCESS",
+      "resolved_by_run_id": 48142240196,
+      "head_commit": "cd1b2856e22141d15b6cfa88c5f1d3a88c66b7a7",
+      "note": "The manifest receipt append was validated successfully by exact-head CI run #27."
+    },
+    {
+      "workflow": "N001 Time Gate Validation",
+      "run_id": 48142240196,
+      "run_number": 27,
+      "result": "SUCCESS",
+      "head_commit": "cd1b2856e22141d15b6cfa88c5f1d3a88c66b7a7",
+      "job": "validate-time-gate",
+      "steps": {
+        "Run time-gate regression tests": "success",
+        "Verify canonical gate probes": "success"
+      },
+      "scope": "42 explicit synthetic cases, 121-point Decimal sweep and six-room documentation cross-references."
+    }
+  ],
+  "account_rollout_checkpoint": {
+    "timestamp_date": "2026-12-09",
+    "owner": "EkaDo-Ekasit",
+    "current_connector_inventory": {
+      "page_size": 100,
+      "page_0_count": 100,
+      "page_100_count": 0,
+      "scope": "repositories returned by owner-filtered GitHub connector listing"
+    },
+    "prior_ledger_inventory_count": 176,
+    "reconciliation": "Current connector listing exposes 100 repositories while prior ledger records 176. Treat 176 as historical and 100 as current connector snapshot; reconcile before claiming exhaustive coverage.",
+    "code_search": {
+      "time_gate": 0,
+      "T_range_files": 6,
+      "concentrated_repository": "EkaDo-Ekasit/ForyouMyson"
+    },
+    "rollout_status": "CENTRAL_TIME_GATE_CREATED; ACCOUNT_WIDE_AUDIT_AND_FANOUT_INCOMPLETE",
+    "rooms": {
+      "M01": "REFERENCE_ROUTE_ONLY",
+      "M02": "REFERENCE_ROUTE_ONLY",
+      "M03": "REFERENCE_ROUTE_ONLY",
+      "M04": "REFERENCE_ROUTE_ONLY",
+      "M05": "REFERENCE_ROUTE_ONLY",
+      "M06": "REFERENCE_ROUTE_ONLY"
+    },
+    "no_mass_edit": true,
+    "no_default_branch_write": true,
+    "no_deployment": true,
+    "latest_test_expansion": {
+      "date": "2026-12-09",
+      "explicit_cases": 42,
+      "deterministic_sweep_points": 121,
+      "repository": "EkaDo-Ekasit/ekadonis-api",
+      "branch": "n001-planck-frequency-energy-20261209",
+      "all_account_repositories_updated": false,
+      "room_writes": "REFERENCE_ONLY",
+      "discussion_posts": "PENDING_POST_VALIDATION",
+      "validation_state": "CI_PASS",
+      "validation_run_id": 48141740095,
+      "validated_head": "4750780f16112fd801ea3d4819e21ce4415a485d"
+    }
+  },
+  "synthetic_test_matrix": {
+    "record_id": "N001-TIME-GATE-TEST-MATRIX-001",
+    "path": "research/time/N001_TIME_GATE_TEST_MATRIX.json",
+    "mode": "SYNTHETIC_TEST_ONLY",
+    "explicit_case_count": 42,
+    "deterministic_sweep": {
+      "start": "11.590",
+      "step": "0.001",
+      "count": 121,
+      "end": "11.710"
+    },
+    "coverage": [
+      "closed boundaries",
+      "open boundaries",
+      "high-precision near-boundary values",
+      "decimal/scientific notation",
+      "whitespace and signs",
+      "negative values",
+      "NaN and infinities",
+      "null and boolean inputs",
+      "custom intervals",
+      "zero-width intervals",
+      "invalid configurations",
+      "repeatability",
+      "order independence"
+    ],
+    "test_file": "tests/test_time_gate.py",
+    "validation_state": "CI_PASS",
+    "unit_status": "UNKNOWN",
+    "physical_measurement": false,
+    "latest_validation": {
+      "workflow": "N001 Time Gate Validation",
+      "run_id": 48141740095,
+      "run_number": 17,
+      "result": "SUCCESS",
+      "head_commit": "4750780f16112fd801ea3d4819e21ce4415a485d",
+      "job": "validate-time-gate",
+      "successful_steps": [
+        "Run time-gate regression tests",
+        "Verify canonical gate probes"
+      ],
+      "scope": "42 explicit synthetic cases and 121-point deterministic Decimal sweep; software predicate only."
+    }
+  },
+  "six_room_routing": {
+    "path": "research/time/N001_TIME_GATE_SIX_ROOM_ROUTING.json",
+    "atlas_rooms": 6,
+    "project_rooms": 6,
+    "write_scope": "APPEND_ONLY_DOCUMENT_REFERENCE",
+    "biological_crosslink": false,
+    "runtime_installation": false,
+    "automatic_fanout": false,
+    "ci": {
+      "workflow": "N001 Time Gate Validation",
+      "run_id": 48142240196,
+      "run_number": 27,
+      "result": "SUCCESS",
+      "head_commit": "cd1b2856e22141d15b6cfa88c5f1d3a88c66b7a7",
+      "job": "validate-time-gate"
+    }
+  }
+}

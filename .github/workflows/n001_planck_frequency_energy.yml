@@ -1,0 +1,34 @@
+name: N001 Planck Frequency Energy Validation
+# Re-run the reciprocal-period regression suite on scoped branch updates.
+
+on:
+  pull_request:
+    paths:
+      - "research/physics/**"
+      - "scripts/validate_planck_frequency_energy.py"
+      - "tests/test_planck_frequency_energy.py"
+      - ".github/workflows/n001_planck_frequency_energy.yml"
+  push:
+    branches:
+      - "n001-planck-frequency-energy-20261209"
+    paths:
+      - "research/physics/**"
+      - "scripts/validate_planck_frequency_energy.py"
+      - "tests/test_planck_frequency_energy.py"
+      - ".github/workflows/n001_planck_frequency_energy.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate-planck-frequency-energy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run focused regression tests
+        run: python -m unittest discover -s tests -p "test_planck_frequency_energy.py" -v
+      - name: Validate reference dataset
+        run: python scripts/validate_planck_frequency_energy.py

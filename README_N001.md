@@ -88,3 +88,14 @@ BIOLOGICAL_ACTION=FALSE
 RUNTIME_ACTIVATION=FALSE
 CROSS_ROOM_BROADCAST=NOT_PERFORMED
 POLICY=ADD_MORE_NEVER_ERASE; VERIFY_BEFORE_INTEGRATION
+
+
+## Planck–Frequency–Energy Reference
+
+- Dataset: `research/physics/N001_PLANCK_FREQUENCY_ENERGY_001.json`
+- Notes: `research/physics/N001_PLANCK_FREQUENCY_ENERGY_001.md`
+- Decimal validator: `scripts/validate_planck_frequency_energy.py`
+- Regression tests: `tests/test_planck_frequency_energy.py`
+- Workflow: `.github/workflows/n001_planck_frequency_energy.yml`
+
+The reference keeps the 787 Hz and 787 THz cases separate, records both the supplied truncated eV·s constant result and an SI-derived eV cross-check, and explicitly marks all fixture values as synthetic/non-measurement.
