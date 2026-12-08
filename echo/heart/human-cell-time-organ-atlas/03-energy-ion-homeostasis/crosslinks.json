@@ -1105,6 +1105,29 @@
         "Bulk mole fraction does not substitute for isotope ratios.",
         "Calibration and correction metadata must accompany isotope ratios."
       ]
+    },
+    {
+      "relation_id": "N001:REL:SYNTHETIC_REFERENCE:ROOM:3",
+      "from": "NOBLE_GAS_SYNTHETIC_REFERENCE_DATASET",
+      "to": "NOBLE_GAS_UNIFIED_ENGINE_AND_UPSTREAM_CHAIN",
+      "type": "CROSS_ROOM_SYNTHETIC_DATASET_REGISTRATION",
+      "from_node_id": "N001:NODE:NOBLE_GAS_SYNTHETIC_REFERENCE_DATASET",
+      "to_node_ids": [
+        "N001:NODE:NOBLE_GAS_SYNTHETIC_TEST_HARNESS"
+      ],
+      "evidence_status": "SYNTHETIC_SOFTWARE_FIXTURE_ONLY; NOT_EMPIRICAL",
+      "validation_status": "STRUCTURAL_LINK_ONLY; CI_SUCCESS",
+      "validation_notes": [
+        "This room links to the same immutable synthetic-only He-Ne-Ar fixture for shared schema/test lineage.",
+        "No biological production, local sample, isotope provenance, industrial process performance or clinical inference is implied.",
+        "GitHub Actions run 48105227589 passed 36 software tests across the synthetic integration fixture, Noble Gas engine and upstream validators."
+      ],
+      "resource_paths": [
+        "research/mitochondria-vesicle-cell-time/NOBLE_GAS_REFERENCE_DATASET_SYNTHETIC_2026-12-08.json",
+        "research/mitochondria-vesicle-cell-time/tests/test_n001_noble_gas_reference_dataset.py"
+      ],
+      "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/21",
+      "appended": true
     }
   ],
   "global_constraints": [
