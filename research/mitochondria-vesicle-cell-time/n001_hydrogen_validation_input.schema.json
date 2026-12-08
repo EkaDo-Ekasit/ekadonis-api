@@ -1,0 +1,285 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "N001 Integrated O2 CO2 H2 Validation Input Contract",
+  "type": "object",
+  "required": [
+    "o2_flux",
+    "co2_flux",
+    "oxygen_isotopes",
+    "calibrations",
+    "mass_balance",
+    "hydrogen"
+  ],
+  "properties": {
+    "policy": {
+      "type": "object",
+      "properties": {
+        "max_gap_seconds": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "calibration": {
+          "type": "object"
+        }
+      }
+    },
+    "o2_flux": {
+      "type": "array"
+    },
+    "co2_flux": {
+      "type": "array"
+    },
+    "oxygen_isotopes": {
+      "type": "array"
+    },
+    "calibrations": {
+      "type": "object"
+    },
+    "mass_balance": {
+      "type": "array"
+    },
+    "hydrogen": {
+      "type": "object",
+      "required": [
+        "inventory_timeseries",
+        "production_flux",
+        "uptake_flux",
+        "gas_composition",
+        "hydrogenase_evidence",
+        "hydrogen_atom_balance"
+      ],
+      "properties": {
+        "policy": {
+          "type": "object",
+          "properties": {
+            "gas_fraction_sum_tolerance": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.2
+            }
+          }
+        },
+        "inventory_timeseries": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "timestamp",
+              "system_id",
+              "h2_mole_fraction",
+              "total_pressure_pa",
+              "pressure_basis",
+              "headspace_volume_m3",
+              "temperature_k"
+            ],
+            "properties": {
+              "timestamp": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "system_id": {
+                "type": "string"
+              },
+              "h2_mole_fraction": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "total_pressure_pa": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "pressure_basis": {
+                "const": "absolute"
+              },
+              "headspace_volume_m3": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "temperature_k": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "dissolved_h2_mol": {
+                "type": "number",
+                "minimum": 0
+              }
+            }
+          }
+        },
+        "production_flux": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "timestamp",
+              "sample_id",
+              "flux_mol_s",
+              "method"
+            ],
+            "properties": {
+              "timestamp": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "sample_id": {
+                "type": "string"
+              },
+              "flux_mol_s": {
+                "type": "number",
+                "minimum": 0
+              },
+              "method": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "uptake_flux": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "timestamp",
+              "sample_id",
+              "flux_mol_s",
+              "method"
+            ],
+            "properties": {
+              "timestamp": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "sample_id": {
+                "type": "string"
+              },
+              "flux_mol_s": {
+                "type": "number",
+                "minimum": 0
+              },
+              "method": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "gas_composition": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "timestamp",
+              "sample_id",
+              "basis",
+              "components"
+            ],
+            "properties": {
+              "timestamp": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "sample_id": {
+                "type": "string"
+              },
+              "basis": {
+                "enum": [
+                  "wet",
+                  "dry"
+                ]
+              },
+              "components": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                }
+              }
+            }
+          }
+        },
+        "hydrogenase_evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "timestamp",
+              "sample_id",
+              "organism_or_strain",
+              "evidence_level",
+              "method"
+            ],
+            "properties": {
+              "timestamp": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "sample_id": {
+                "type": "string"
+              },
+              "organism_or_strain": {
+                "type": "string"
+              },
+              "evidence_level": {
+                "enum": [
+                  "gene",
+                  "transcript",
+                  "protein",
+                  "activity"
+                ]
+              },
+              "method": {
+                "type": "string"
+              },
+              "direct_h2_measurement": {
+                "type": "boolean"
+              }
+            }
+          }
+        },
+        "hydrogen_atom_balance": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "system_boundary_defined",
+              "all_hydrogen_fluxes_accounted",
+              "hydrogen_in_mol_atoms",
+              "hydrogen_out_mol_atoms",
+              "hydrogen_accumulation_mol_atoms",
+              "hydrogen_tolerance_mol_atoms"
+            ],
+            "properties": {
+              "system_boundary_defined": {
+                "type": "boolean"
+              },
+              "all_hydrogen_fluxes_accounted": {
+                "type": "boolean"
+              },
+              "hydrogen_in_mol_atoms": {
+                "type": "number",
+                "minimum": 0
+              },
+              "hydrogen_out_mol_atoms": {
+                "type": "number",
+                "minimum": 0
+              },
+              "hydrogen_accumulation_mol_atoms": {
+                "type": "number"
+              },
+              "hydrogen_tolerance_mol_atoms": {
+                "type": "number",
+                "minimum": 0
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "./n001_data_validation_input.schema.json"
+    }
+  ]
+}
