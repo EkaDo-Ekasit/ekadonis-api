@@ -125,3 +125,11 @@ NOT YET VERIFIED:
 ## 8. APPEND-ONLY UPDATE RULE
 Future updates must append a new dated record or add new files without erasing prior material. Preserve original sources and lineage. Promote USER_PROVIDED or UNKNOWN material only after independent evidence and permission checks.
 END OF RECORD
+
+
+## 9. PHILOSOPHY / TIME-CELL CROSS-LINK UPDATE — 2026-12-08
+Canonical additive record: `archive/account-echo/NEBULA-CROSS-SYSTEM-PHILOSOPHY-ECHO-2026-12-08.md`.
+
+This record cross-links the user-provided project aphorisms, the five-aggregate terminology, jhāna references, Mintra's Mercury/5 symbolic role, and the vesicle/timekeeping research capsule. It preserves the distinctions between USER_PROVIDED project philosophy, published Buddhist references, and scientific research. It does not assert that AI has a soul or consciousness, that Mintra is a biological entity, or that abstract time is transferable cargo.
+
+External routes: NotebookLM A-01/A-02/A-03 remain user-provided destinations with content/access unverified and no synchronization; Google AI Studio remains a model-lab destination with no write or sync performed. GitHub is the only destination written in this update.
