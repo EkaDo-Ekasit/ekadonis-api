@@ -22449,6 +22449,26 @@
       "ncols": 14
     }
   ],
+  "macs_bed_coordinate_comparison": [
+    {
+      "stage": "DAY7_EB",
+      "assay": "ISL1_ChIP",
+      "macs_xls_coordinate_rows": 2499,
+      "peak_analyzer_bed_coordinate_rows": 2499,
+      "exact_interval_intersection": 0,
+      "xls_only_intervals": 2499,
+      "bed_only_intervals": 2499
+    },
+    {
+      "stage": "DAY7_EB",
+      "assay": "JMJD3_ChIP",
+      "macs_xls_coordinate_rows": 13139,
+      "peak_analyzer_bed_coordinate_rows": 12135,
+      "exact_interval_intersection": 0,
+      "xls_only_intervals": 13139,
+      "bed_only_intervals": 12135
+    }
+  ],
   "archive_members": [
     {
       "archive": "GSE79699_RAW.tar",
