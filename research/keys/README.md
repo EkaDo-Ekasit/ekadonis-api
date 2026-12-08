@@ -54,3 +54,8 @@ The tests use synthetic metadata and an injected UTC timestamp. They do not exer
 ## Governance
 
 `ADD_MORE_NEVER_ERASE`; `VERIFY_BEFORE_INTEGRATION`; `UNKNOWN_SOURCE=HOLD`; `SIMULATION_ONLY`; `NO_VERSION`.
+
+
+## Final-head CI trigger
+
+This section was appended after all six room-reference updates so the master-key workflow runs again against the final pull-request head. See the PR check suite for the exact head SHA and final result.
