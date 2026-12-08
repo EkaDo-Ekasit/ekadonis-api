@@ -376,3 +376,17 @@ Reference: NCBI GCF_000001635.18 / NCBI37 / MGSCv37 / mm9
 - Functional gene/protein symbols are listed as future cross-link targets only. No nucleotide coordinates, enhancers, peaks, species-specific features or causal relationships are asserted by the symbol list. Species firewall remains intact.
 - Sources reviewed: 2025 muscle GLUT4 review (PMID 40173020); transporter family review; NCBI Bookshelf intestinal transport and anaerobic glycolysis; mitochondrial bioenergetics review; cardiac substrate metabolism review; oxygen-dependent glucose sensing review.
 - No wet-lab work, cell/vesicle synthesis, biological stimulation, clinical intervention, or runtime activation. This is a source-backed conceptual research map; feature-level coordinate audit remains a separate future gate.
+
+
+## ADDITIVE ECHO — sLPM / Cardiac / Vascular / Mitochondrial Time-Space (2026-12-08T18:47:16.058+07:00)
+
+- Added public research synthesis and documentary lineage matrix:
+  - `research/development/NEBULA_N001_SLPM_CARDIAC_VASCULAR_TIME_SPACE_ECHO_2026-12-08.md`
+  - `research/development/NEBULA_N001_LINEAGE_TIME_SPACE_CROSSLINK_MAP_2026-12-08.tsv`
+- New evidence: WNT2+ cardiopulmonary progenitor lineage tracing (E8.5-labelled mouse progeny); NKX2.5+ lateral-plate contribution to pharyngeal arch artery endothelium; human heart spatial atlases (PCW 5.5–14 and PCW 8/9/10/15); perinatal cardiomyocyte mitochondrial/metabolic maturation.
+- Cross-links are documentary lineage/time/space relations only. No new gene/enhancer/peak nucleotide positions or causal enhancer links were asserted.
+- Existing nucleotide results retained: mouse mm9 RUN034 exact reference-slice PASS 41,063 peaks / 26,812 genes / 44,459 FANTOM5 enhancers; 4,194 positional peak-enhancer overlaps; FOCS 47,971 candidates with 0 exact enhancer-ID matches (HOLD). Human HESTA RUN035 19,236 exact feature-to-gene PASS and 16,185 ambiguous/unmatched HOLD; no human enhancer/peak inference.
+- Species firewall unchanged: Mus musculus mm9 GCF_000001635.18 and Homo sapiens GRCh38.p12 GCF_000001405.38 remain isolated; no liftover or cross-species coordinate joins. GSE126400 coordinate convention and 1,004 JMJD3 MACS-only rows remain HOLD. Chromosome-room IDs remain NOT_INVENTORIED.
+- Supabase quote refreshed: organization `ekasit.emmaline@gmail.com's Org` / `iyqftrwqojsksexxttdr`; proposed project `NEBULA-N001`; region `ap-southeast-1`; quoted cost **USD 0/month**; project count 0. Project creation is still pending the owner's explicit acknowledgement of the quote.
+- Slack workspace listing returned zero accessible workspaces; no Slack post. Gmail returned four project-keyword threads (search only; no messages read/sent); Outlook returned zero. Data settings read failed internally; no Data changes. Apple Music catalog/metadata capability only; no playlist edit. Spotify connector not available. Binance is read-only market data; no trade. Flight Network awaits destination and travel date; origin context is Nakhon Pathom.
+- No email send, playlist mutation, trade, purchase, flight booking, Supabase creation, biological action or runtime activation. `main` untouched. All additions append-only.
