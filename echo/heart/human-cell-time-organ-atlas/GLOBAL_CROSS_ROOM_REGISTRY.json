@@ -348,6 +348,22 @@
       "source_type": "reference_sequence_mirror",
       "url": "https://github.com/lmtani/wf-human-mito/blob/main/NC_012920.1.gb",
       "scope": "Sequence used for in-silico interval extraction; accession.version header checked, but no byte-for-byte NCBI checksum comparison."
+    },
+    {
+      "source_id": "SRC_RHNUMTS2_HG18",
+      "title": "RHNumtS.2 reference human nuclear mitochondrial sequence compilation",
+      "year": 2011,
+      "source_type": "primary_research_and_supplementary_catalogue",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3228558/",
+      "scope": "585 assembled NUMTs / 766 HSP fragments mapped on hg18; liftOver to GRCh38.p14 required; original supplementary workbook retrieval not confirmed"
+    },
+    {
+      "source_id": "SRC_NCBI_MTRNR2L1_13",
+      "title": "NCBI Gene records MTRNR2L1–MTRNR2L13",
+      "year": 2025,
+      "source_type": "authoritative_gene_annotation",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/100462977",
+      "scope": "NCBI GRCh38.p14 gene loci and accession.version coordinates; locus FASTA extraction/alignment not yet run"
     }
   ],
   "nodes": [
@@ -3810,6 +3826,71 @@
       },
       "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
       "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:GRCH38_P14_ASSEMBLY",
+      "canonical_label": "GRCh38.p14 assembly",
+      "legacy_local_id": "GRCH38_P14_ASSEMBLY",
+      "room_codes": [
+        "01"
+      ],
+      "source_id": [
+        "SRC_NCBI_GRCH38_P14"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "ALIGNMENT_WORK_PACKAGE_CREATED; SEQUENCE_ALIGNMENT_NOT_RUN",
+      "reference_context": "Coordinate/source metadata only; no sequence-level alignment result is asserted."
+    },
+    {
+      "node_id": "N001:NODE:RHNUMTS2_CATALOG",
+      "canonical_label": "RHNumtS.2 hg18 catalogue",
+      "legacy_local_id": "RHNUMTS2_CATALOG",
+      "room_codes": [
+        "01"
+      ],
+      "source_id": [
+        "SRC_RHNUMTS2_HG18"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "ALIGNMENT_WORK_PACKAGE_CREATED; SEQUENCE_ALIGNMENT_NOT_RUN",
+      "reference_context": "Coordinate/source metadata only; no sequence-level alignment result is asserted."
+    },
+    {
+      "node_id": "N001:NODE:MTRNR2L_PARALOG_SET",
+      "canonical_label": "MTRNR2L1–MTRNR2L13 paralog target set",
+      "legacy_local_id": "MTRNR2L_PARALOG_SET",
+      "room_codes": [
+        "01",
+        "02",
+        "05"
+      ],
+      "source_id": [
+        "SRC_NCBI_MTRNR2L1_13"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "ALIGNMENT_WORK_PACKAGE_CREATED; SEQUENCE_ALIGNMENT_NOT_RUN",
+      "reference_context": "Coordinate/source metadata only; no sequence-level alignment result is asserted."
+    },
+    {
+      "node_id": "N001:NODE:MDP_NUMT_ALIGNMENT_WORK_PACKAGE",
+      "canonical_label": "MDP NUMT/paralog alignment work package",
+      "legacy_local_id": "MDP_NUMT_ALIGNMENT_WORK_PACKAGE",
+      "room_codes": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_NCBI_GRCH38_P14",
+        "SRC_RHNUMTS2_HG18",
+        "SRC_NCBI_MTRNR2L1_13"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "ALIGNMENT_WORK_PACKAGE_CREATED; SEQUENCE_ALIGNMENT_NOT_RUN",
+      "reference_context": "Coordinate/source metadata only; no sequence-level alignment result is asserted."
     }
   ],
   "relationships": [
@@ -4787,13 +4868,40 @@
         "Renal binding/response and proximal-tubule signaling experiments support FGF23 action; not a claim of clinical efficacy."
       ],
       "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:01:APPEND:NUMT_ALIGNMENT_001",
+      "source_room": "01",
+      "from": "MITOCHONDRIAL_MDP_CANDIDATES",
+      "to": "GRCH38_P14_AND_RHNUMTS2_AND_MTRNR2L_PARALOG_SET",
+      "from_node_id": "N001:NODE:MDP_NUMT_ALIGNMENT_WORK_PACKAGE",
+      "to_node_ids": [
+        "N001:NODE:GRCH38_P14_ASSEMBLY",
+        "N001:NODE:RHNUMTS2_CATALOG",
+        "N001:NODE:MTRNR2L_PARALOG_SET"
+      ],
+      "relation_type": "NUCLEAR_COMPETING_TEMPLATE_ALIGNMENT_GATE",
+      "normalized_relation_type": "NUCLEAR_COMPETING_TEMPLATE_ALIGNMENT_GATE",
+      "source_id": [
+        "SRC_NCBI_GRCH38_P14",
+        "SRC_RHNUMTS2_HG18",
+        "SRC_NCBI_MTRNR2L1_13"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "SEQUENCE_ALIGNMENT_NOT_RUN; GENOMIC_ORIGIN_U_HOLD",
+      "validation_notes": [
+        "RHNumtS.2 coordinates are hg18-based and require a versioned liftOver to GRCh38.p14.",
+        "NCBI MTRNR2L coordinates are target annotations only; no sequence-level alignment has been run.",
+        "Reference catalogue absence cannot exclude private/individual-specific NUMTs."
+      ],
+      "preserved_original": false
     }
   ],
   "audit_summary": {
     "rooms": 6,
-    "global_nodes": 113,
-    "relationships": 49,
-    "structurally_resolved_relationships": 49,
+    "global_nodes": 117,
+    "relationships": 50,
+    "structurally_resolved_relationships": 50,
     "unresolved_relationships": 0,
     "source_assignments": {
       "SRC_NCBI_GRCH38_GRC": 11,
@@ -4811,12 +4919,14 @@
     "known_holds": [
       "KIDNEY -> FGF23 directionality",
       "MULTIVESICULAR_BODY -> EXOSOME biogenesis not demonstrated",
-      "MAM is a contact domain/site, not an organelle"
+      "MAM is a contact domain/site, not an organelle",
+      "RHNumtS.2 source build is hg18; GRCh38.p14 liftover and candidate-specific overlap remain NOT_RUN."
     ],
     "limitations": [
       "Structural endpoint resolution does not prove biology or causality.",
       "Node evidence grades remain U pending node-level primary-source audit.",
-      "No nucleotide alignment, wet-lab validation or clinical validation performed."
+      "No nucleotide alignment, wet-lab validation or clinical validation performed.",
+      "GRCh38.p14 × RHNumtS.2 × MTRNR2L sequence alignment work package created; actual alignment NOT_RUN because exact assembly FASTA and RHNumtS.2 supplementary workbook were not retrieved and verified."
     ],
     "mdp_orf_coordinate_audit": {
       "audit_file": "MDP_ORF_NUMT_COORDINATE_AUDIT.json",
