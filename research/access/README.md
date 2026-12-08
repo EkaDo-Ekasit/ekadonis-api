@@ -110,3 +110,8 @@ Seven test families are registered for Nonthaburi, Bangkok and Nakhon Pathom. Pr
 End-to-end logistics chain from vehicle/cargo intake through route, permits, lift/load, securement, delivery, placement and handover. Engineering, legal and site approvals are external evidence gates; the validator does not issue them.
 
 - [Empty real-asset intake register](../transport/N001_TRANSPORT_ASSET_REGISTER.json) — actual vehicle, cargo, container, house-module, route and site evidence only; arrays intentionally empty.
+
+
+## N001 Roof Leak Repair
+- [Service workflow](../roof-repair/N001_ROOF_LEAK_REPAIR.md)
+- [Machine-readable schema](../roof-repair/N001_ROOF_LEAK_REPAIR_SYSTEM.json)

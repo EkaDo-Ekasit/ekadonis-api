@@ -1,0 +1,187 @@
+{
+  "record_id": "N001-ROOF-LEAK-REPAIR-001",
+  "canonical_version": "NO_VERSION",
+  "mode": "SIMULATION_ONLY",
+  "state": "SERVICE_WORKFLOW_TEMPLATE",
+  "service_name": "รับตรวจและซ่อมหลังคาบ้านรั่ว",
+  "service_area_note": "Service catchment and travel charges must be confirmed per job; no coverage or appointment is promised by this template.",
+  "governance": [
+    "ADD_MORE_NEVER_ERASE",
+    "VERIFY_BEFORE_INTEGRATION",
+    "UNKNOWN_SOURCE=HOLD",
+    "SIMULATION_ONLY",
+    "NO_VERSION"
+  ],
+  "roof_types": [
+    "ROOF_TILE",
+    "METAL_SHEET",
+    "CONCRETE_FLAT_ROOF",
+    "FIBRE_CEMENT_OR_UNKNOWN_AGE_SHEET",
+    "POLYCARBONATE_OR_SKYLIGHT",
+    "OTHER_OR_UNKNOWN"
+  ],
+  "leak_symptom_categories": [
+    "ACTIVE_DRIP",
+    "CEILING_STAIN",
+    "DAMP_WALL_OR_EAVES",
+    "WATER_AT_ROOF_JOINT",
+    "GUTTER_OVERFLOW_OR_BACKFLOW",
+    "PONDING_ON_FLAT_ROOF",
+    "WIND_DRIVEN_RAIN_ENTRY",
+    "INTERMITTENT_OR_UNCONFIRMED"
+  ],
+  "probable_source_zones": [
+    "ROOF_COVERING_CRACK_OR_DISPLACEMENT",
+    "FASTENER_OR_WASHER",
+    "SIDE_LAP_OR_END_LAP",
+    "RIDGE_OR_HIP_CAP",
+    "FLASHING_OR_WALL_ABUTMENT",
+    "VALLEY_OR_GUTTER",
+    "ROOF_DRAIN_OR_DOWNTUBE",
+    "PENETRATION_OR_EQUIPMENT_BASE",
+    "UNDERLAY_OR_WATERPROOFING_MEMBRANE",
+    "CONDENSATION_OR_PLUMBING_NOT_ROOF",
+    "UNKNOWN"
+  ],
+  "job_stages": [
+    "NEW_REQUEST",
+    "REMOTE_TRIAGE",
+    "SITE_INSPECTION_BOOKED",
+    "INSPECTION_COMPLETE",
+    "CAUSE_UNCONFIRMED_HOLD",
+    "QUOTE_DRAFTED",
+    "WAITING_CUSTOMER_APPROVAL",
+    "APPROVED_TO_SCHEDULE",
+    "SCHEDULED",
+    "WORK_IN_PROGRESS",
+    "REPAIR_COMPLETE_PENDING_TEST",
+    "TEST_PASSED_PENDING_HANDOVER",
+    "CLOSED_WITH_WARRANTY_RECORD",
+    "REVISIT_OR_WARRANTY_REVIEW",
+    "CANCELLED"
+  ],
+  "intake_fields": [
+    "customer_contact_reference",
+    "service_location",
+    "preferred_contact_method",
+    "roof_type_or_unknown",
+    "building_height_or_storeys",
+    "leak_location_inside",
+    "symptoms_and_start_time",
+    "rain_or_wind_correlation",
+    "active_leak_or_not",
+    "nearby_electrical_hazard",
+    "photos_or_video_if_safe_from_ground",
+    "access_constraints",
+    "previous_repairs",
+    "preferred_inspection_window"
+  ],
+  "inspection_checks": [
+    "roof_surface_and_covering_condition",
+    "ridge_hip_valley_and_junctions",
+    "flashings_and_wall_abutments",
+    "fasteners_and_washers",
+    "gutters_drains_and_downpipes",
+    "penetrations_and_equipment_bases",
+    "underlay_or_membrane_where_accessible",
+    "ceiling_void_and_internal_water_path",
+    "condensation_and_plumbing_alternatives",
+    "structural_deformation_or_corrosion",
+    "photo_evidence_and_location_map"
+  ],
+  "safety_stop_conditions": [
+    "lightning_or_thunderstorm",
+    "wet_slippery_or_wind_unsafe_roof",
+    "unprotected_edge_or_no_safe_access",
+    "suspected_structural_instability",
+    "suspected_asbestos_or_unknown_legacy_fibre_cement_that_would_be_cut_or_disturbed",
+    "water_near_live_electrical_equipment",
+    "unsafe_ladder_scaffold_or_fall_protection",
+    "uncontrolled_public_or_occupant_access"
+  ],
+  "repair_principles": [
+    "repair_the_verified_source_not_only_the_visible_stain",
+    "match_material_and_compatibility_to_existing_roof_system",
+    "follow_current_product_manufacturer_instructions",
+    "do_not_block_ventilation_or_roof_drainage",
+    "do_not seal over trapped water or conceal active decay",
+    "replace failed components where patching is not technically suitable",
+    "document concealed work before covering"
+  ],
+  "quote_fields": [
+    "diagnosis_and_evidence",
+    "repair_scope_and_exclusions",
+    "materials_and_product_system",
+    "access_equipment_and_safety_controls",
+    "labour_and_material_costs",
+    "tax_and_travel_if_applicable",
+    "schedule_and_weather_dependencies",
+    "warranty_terms_and_exclusions",
+    "quote_validity",
+    "customer_approval_record"
+  ],
+  "completion_evidence": [
+    "before_and_after_photos",
+    "work_description_and_material_batch_or_product_reference",
+    "technician_and_date",
+    "controlled_water_test_method_and_result_or_reason_not_tested",
+    "remaining_observations",
+    "customer_handover_and_warranty_record"
+  ],
+  "warranty_rules": [
+    "warranty begins only after approved scope is completed and handover is recorded",
+    "state duration and exact covered workmanship/material scope in writing",
+    "exclude unrelated roof areas, new damage, extreme events or third-party alterations only when clearly disclosed and lawful",
+    "a failed or inconclusive test cannot be recorded as leak-free completion"
+  ],
+  "service_quality_states": [
+    "HOLD_MISSING_INFORMATION",
+    "CAUSE_NOT_CONFIRMED",
+    "READY_FOR_QUOTE",
+    "WAITING_APPROVAL",
+    "READY_TO_SCHEDULE",
+    "WORK_COMPLETE_TEST_PENDING",
+    "TEST_PASSED_HANDOVER_PENDING",
+    "CLOSED_EVIDENCE_COMPLETE",
+    "REVISIT_REQUIRED"
+  ],
+  "synthetic_fixture_policy": "Any sample data must be marked SYNTHETIC_ONLY_NOT_CUSTOMER_DATA and must not be represented as a real customer, address, inspection, quote, repair or warranty.",
+  "operational_boundary": {
+    "customer_booking_live": false,
+    "dispatch_live": false,
+    "roof_access_authorized": false,
+    "repair_authorized": false,
+    "quote_issued": false,
+    "payment_collected": false,
+    "warranty_activated": false,
+    "building_compliance_certified": false
+  },
+  "source_register": [
+    {
+      "source": "Thai Department of Labour Protection and Welfare — work at height rules and FAQ",
+      "url": "https://osh.labour.go.th/คำถามถามบ่อย/",
+      "scope": "height work from 2 m where a fall hazard exists; hazard identification, planning, controls and worker briefing"
+    },
+    {
+      "source": "Ministerial Regulation B.E. 2564 — fall from height and falling objects",
+      "url": "https://siweb.dss.go.th/index.php/th/registration-form/6011-138-015a-0051",
+      "scope": "legal text reference for work at height and related hazards"
+    },
+    {
+      "source": "กรมสนับสนุนบริการสุขภาพ — construction material specification 2568",
+      "url": "https://dcd.hss.moph.go.th/web/attachments/article/712/200426_053153.pdf",
+      "scope": "example technical requirements for bitumen waterproofing membranes and manufacturer installation/warranty evidence"
+    },
+    {
+      "source": "มาตรฐานการก่อสร้างอาคาร พ.ศ. 2553",
+      "url": "https://dnrh.go.th/v2/uploads/news_file/216_60020406.pdf",
+      "scope": "example specification for reinforced-concrete roof slope, drainage, ponding and waterproofing"
+    }
+  ],
+  "notes": [
+    "A leak symptom does not prove the roof is the source; investigate plumbing, condensation and wall ingress as alternatives.",
+    "A water test must be controlled, safe, agreed and appropriate to the roof assembly; never flood a roof or overload drainage.",
+    "No universal price, repair duration, warranty period or service coverage is encoded.",
+    "Suspected asbestos-containing legacy sheets must not be drilled, cut, sanded or broken under this workflow; stop and refer for qualified assessment."
+  ]
+}

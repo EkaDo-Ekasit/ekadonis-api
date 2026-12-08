@@ -53,3 +53,8 @@ Original owner payload is retained in the initial event record. Additions must b
 ## Scope of this GitHub update
 
 This commit creates a dedicated atlas room on `n001-bridge-live`. It does not rewrite every unrelated repository room, deploy a service, start a biological process, modify Supabase, send external messages, or change `main`.
+
+
+## N001 Roof Leak Repair — external service reference
+- [Service workflow](../../../research/roof-repair/N001_ROOF_LEAK_REPAIR.md)
+- Documentation pointer only; no biological inference, data alteration or room permission change.
