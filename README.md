@@ -167,3 +167,15 @@ Account-wide repository scanning and external-provider synchronization are NOT_C
 - [Manual / pull-request validation workflow](.github/workflows/desi-record-audit.yml).
 
 The current contribution is documentation and metadata-validation scaffolding. No DESI spectra or catalog rows were downloaded; no paper was reproduced; no new scientific result is claimed. Account-wide repository content scans, GitHub Discussions enumeration and external board synchronization remain outside the verified scope.
+
+
+## HIPPOCAMPUS — Memory & Learning Architecture
+
+- [Hippocampus-inspired memory architecture](docs/HIPPOCAMPUS_MEMORY_ARCHITECTURE_V1.md) — append-only, provenance-first memory lifecycle, retrieval safeguards, privacy gates and logical research rooms.
+- [Neuroscience research synthesis (2026-12-09)](research/hippocampus/HIPPOCAMPUS_RESEARCH_SYNTHESIS_2026-12-09.md) — episodic memory, DG pattern separation, CA3 pattern completion, CA1 comparison, context and consolidation.
+- [Peer-reviewed source register](research/hippocampus/HIPPOCAMPUS_SOURCE_REGISTER_2026-12-09.json).
+- [Memory record schema](schemas/hippocampus-memory-record.schema.json).
+- [Read-only memory metadata validator](tools/hippocampus_memory_audit.py) and [unit tests](tests/test_hippocampus_memory_audit.py).
+- [Manual / pull-request validation workflow](.github/workflows/hippocampus-memory-audit.yml).
+
+This is a software knowledge-management analogy inspired by neuroscience, not a biological simulation or clinical system. Similarity-based retrieval is not proof; reconstructed details remain inferred until verified. No personal memory payloads or private account content were copied into this public repository.
