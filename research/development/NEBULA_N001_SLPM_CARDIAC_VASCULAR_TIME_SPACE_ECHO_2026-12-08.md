@@ -196,3 +196,11 @@ vesicle synthesis, device command, autonomous runtime, deployment, trade,
 purchase, email send, playlist mutation or Supabase project creation occurred
 as part of this research record. Human approval remains required for external
 side effects.
+
+
+## ADDITIVE UPDATE — N001-ECHO-SLPM-CARDIAC-METABOLIC-20261208-02 (2026-12-08T18:59:52.100+07:00)
+- Added mouse WNT2+ CPP lineage dataset GSE267719 / PRJNA1112451 (E8.5 lineage label, later developmental progeny; assembly not established on GEO series page, HOLD).
+- Added 2026 human cardiac multiome/spatial atlas: PRJEB121250 (snATAC multiome; paper reports 167,022 ATAC-QC nuclei and 508,040 union peaks), PRJEB76689 and E-MTAB-17440 (spatial data). Article reports human reference packages GRCh38-2020-A and GRCh38-3.0.0 depending on assay/preparation.
+- Added GSE240137 mouse comparator using mm10-2020-A; this remains separate from existing mm9.
+- Published peak count is not a feature-coordinate validation. No peak BED/intervals were ingested or reference-slice checked in this update. No new nucleotide coordinates asserted.
+- Neither the new scRNA lineage data nor spatial atlas directly measures myocardial blood flow, glucose flux, oxygen delivery or ATP flux. These remain separate physiological evidence layers.
