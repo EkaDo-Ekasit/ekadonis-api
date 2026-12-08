@@ -172,3 +172,25 @@ External reference: NIST CODATA 2022 lists the exact Planck constant and electro
 - Corrected the test and validator expectations to match the canonical JSON and added assertions for the new three-value interval matrix.
 - Corrective commits: tests `c5b80026945caafd24e4cac045c3a4d4abac80da`; validator `f970c9c3f0c2c57f52818fdbd13966ea67960f58`.
 - No successful CI run has yet been observed for the corrective head; CI status remains pending/unconfirmed. Do not treat the earlier failed run as a pass.
+
+
+## Internal coordinate cross-link — 11.61 µm — 2026-12-09
+
+A further read-only search of `ForyouMyson/main` found the exact numeric value `11.61` in a second, distinct field: `INITIAL_EKADONIS_STATE.wavelength_um = 11.61`. The same state sets `f_coord_THz = 25.8219`. The UI labels this coordinate as `11.61 µm / 25.8219 THz`; the shared `types.ts` defines `C_LIGHT = 299792458 m/s`.
+
+Independent SI cross-check:
+
+- `λ = 11.61 µm = 11.61e-6 m`
+- `f = c/λ = 25.821917140396206 THz`
+- Rounded to 4 decimal places: `25.8219 THz`, matching the app's stored coordinate.
+- `E = h f = 1.7109783437975267e-20 J`
+- Using the user-supplied truncated `h_ev`: `0.1067908685663253 eV`
+- Using exact `J/eV` conversion: `0.1067908685901811 eV`
+
+This is strong evidence that **11.61 is an application wavelength coordinate in micrometers** in the inspected source. It is not proof that the user's newly typed `t=11.61` was intended to mean wavelength. Preserve the semantic distinction:
+
+- `11.67`: app's default `t` gate value; inside `[11.60,11.70]`
+- `11.61`: app's `wavelength_um` coordinate; also numerically inside the time-gate interval if tested as a scalar
+- `11.71`: outside the time-gate interval; no exact `11.71` match found in the account code search
+
+No application runtime code was changed. This cross-link is a source-level numeric/field match plus an independent dimensional calculation, not a claim that the three values are interchangeable.
