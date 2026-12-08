@@ -98,3 +98,13 @@ Record canopy form, support, cover/frame material, dimensions, wind/load basis, 
 - Tests: `tests/test_door_test_values.py`
 
 Seven test families are registered for Nonthaburi, Bangkok and Nakhon Pathom. Province labels do not assign test classes or thresholds. All 21 site rows remain HOLD until real laboratory measurements, acceptance criteria and provenance are supplied.
+
+
+## N001 Transport System — vehicle/container/house logistics
+
+- [Machine-readable system](../transport/N001_TRANSPORT_SYSTEM.json)
+- [Research and screening note](../transport/N001_TRANSPORT_SYSTEM.md)
+- Validator: `scripts/transport_system.py`
+- Synthetic tests: `tests/test_transport_system.py`
+
+End-to-end logistics chain from vehicle/cargo intake through route, permits, lift/load, securement, delivery, placement and handover. Engineering, legal and site approvals are external evidence gates; the validator does not issue them.
