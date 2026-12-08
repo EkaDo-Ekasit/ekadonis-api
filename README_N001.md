@@ -88,3 +88,13 @@ BIOLOGICAL_ACTION=FALSE
 RUNTIME_ACTIVATION=FALSE
 CROSS_ROOM_BROADCAST=NOT_PERFORMED
 POLICY=ADD_MORE_NEVER_ERASE; VERIFY_BEFORE_INTEGRATION
+
+
+## NEBULA BTC HAGFISH — 2026-12-09
+
+- [BTC HAGFISH module index](research/btc/README.md) — public-source-only, venue-scoped BTC observations, synthetic fixtures and evidence gates.
+- [System specification](research/btc/NEBULA_BTC_HAGFISH_001.md)
+- [Machine-readable manifest](research/btc/NEBULA_BTC_HAGFISH_001.json)
+- [Six-room routing metadata](research/btc/NEBULA_BTC_ROOM_ROUTING.json)
+- Six Human Cell Time Organ Atlas room READMEs now carry cross-domain boundary pointers. M01–M06 routes are metadata only; separate room stores were not directly edited.
+- SIMULATION_ONLY; NO_VERSION; no wallet, private key, signing, transaction, payment, trade, external write or runtime activation.
