@@ -1,5 +1,7 @@
-import json, unittest
+import json, unittest, sys
 from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT))
 from n001_noble_gas_anomaly_guard import validate_anomaly_suite
 
 class NobleGasAnomalySuiteTests(unittest.TestCase):
