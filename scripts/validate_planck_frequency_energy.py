@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Validate the N001 Planck-frequency-energy reference using Decimal only."""
-from decimal import Decimal
+from decimal import Decimal, getcontext
 import json
 from pathlib import Path
+
+getcontext().prec = 50
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "research/physics/N001_PLANCK_FREQUENCY_ENERGY_001.json"
