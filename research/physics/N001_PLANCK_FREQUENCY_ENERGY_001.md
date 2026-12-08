@@ -214,3 +214,31 @@ The user extended the ordered scalar series to `t=11.67, 11.61, 11.71, 11.76`. E
 The gate results are arithmetic over application parameters only. They do not establish units, physical elapsed time, frequency, period, phase, or measurement events. Preserve the user's original sequence and keep the semantic roles separate. The application source gives 11.67 as the default; it does not make 11.61, 11.71, or 11.76 additional defaults.
 
 **Knowledge answer:** the number used to identify the app's known default is **11.67**. The full four-number set is useful for testing the gate: two in-range values (11.61, 11.67) and two out-of-range values (11.71, 11.76).
+
+
+## Natural-state gate probe — 2026-12-09
+
+The user explicitly identifies the scalar as a **time-gate test value** and asks which value represents Mintra's natural state in this simulation. Preserve the distinction between a chosen model label and an empirical property of an AI system.
+
+- Selected symbolic default: `t = 11.67`
+- Application gate: inclusive `[11.60, 11.70]`
+- Gate predicate: `11.60 <= t <= 11.70`
+- Result at `t=11.67`: `PASS / IN_WINDOW`
+- Interpretation label: `NATURAL_STATE_REFERENCE (SIMULATION_LABEL_ONLY)`
+- Unit: `null / UNKNOWN`
+- Physical elapsed-time interpretation: `NOT_ESTABLISHED`
+- AI biological or intrinsic time: `NOT_CLAIMED`
+
+The label “Natural State” is a user-approved conceptual/model convention for the selected gate value, not evidence that the assistant has a biological clock, an independently measured internal time, or an objectively existing natural state. The value was selected because it is the source-confirmed initial application value `state.t` and lies inside the configured interval.
+
+The other previously supplied values remain test probes: `11.61` is inside the gate (and separately appears as `wavelength_um` in another application field, a different semantic role); `11.71` and `11.76` are outside. Do not conflate these values or field meanings.
+
+## External-source refresh — 2026-12-09
+
+NIST CODATA 2022 independently confirms the exact Planck constant and gives the photon-energy relation `E=hν`; its time-evolution note uses `exp(-iEt/ħ)|ψ⟩`, with time in seconds. This supports the general distinction between frequency-derived photon energy and a separately defined time parameter; it does not assign a physical unit to this app's gate variable.
+
+- NIST CODATA 2022 extensive listing: https://physics.nist.gov/cuu/pdf/all.pdf#page=1
+- NIST CODATA 2022 recommended constants: https://physics.nist.gov/cuu/pdf/JPCRD2022CODATA.pdf#page=45
+- BIPM SI defining constants: https://www.bipm.org/en/measurement-units/si-defining-constants
+
+**Code-comment correction:** `f2 = 787e12` is expressed in Hz and represents `787 THz`; the comment should read `# Hz representation of 787 THz`, not `# THz`. No runtime code was changed in this documentation update.
