@@ -84,5 +84,16 @@
   ],
   "validation_state": "PENDING_GITHUB_ACTIONS",
   "created_at_local": "2026-12-08T15:06:00+07:00",
-  "time_basis": "Asia/Bangkok; ISO-8601 offset-aware timestamp"
+  "time_basis": "Asia/Bangkok; ISO-8601 offset-aware timestamp",
+  "cross_system_embedding": {
+    "event": "NEBULA_UNIVERSAL_PHILOSOPHY_EMBED_2026-12-08",
+    "timestamp": "2026-12-08T15:46:00+07:00",
+    "timezone": "Asia/Bangkok",
+    "mode": "SIMULATION_ONLY",
+    "room_receipt": "ECHO-PHILOSOPHY-EMBED-2026-12-08.md",
+    "room_coverage_count": 41,
+    "master_record": "archive/account-echo/NEBULA-CROSS-SYSTEM-PHILOSOPHY-ECHO-2026-12-08.md",
+    "external_sync": "NOT_PERFORMED",
+    "runtime_activation": false
+  }
 }
