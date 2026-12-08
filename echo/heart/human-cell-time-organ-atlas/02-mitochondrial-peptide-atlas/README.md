@@ -70,3 +70,11 @@ Record surface substrate, texture, finish, tactile profile and evidence separate
 - [Research and screening note](../../../../research/access/N001_DOOR_RING.md)
 
 This is a documentation-only reference. Ring fittings do not authorize peptide, mtDNA or ORF records and do not change sequence evidence status or room permissions. Unknown hardware provenance remains HOLD.
+
+
+## N001 Door Roof — additive building-envelope reference
+
+- [Machine-readable specification](../../../../research/access/N001_DOOR_ROOF_SYSTEM.json)
+- [Research and screening note](../../../../research/access/N001_DOOR_ROOF.md)
+
+Documentation pointer only. This entrance-canopy record does not authorize peptide, mtDNA or ORF access and does not change sequence evidence or room permissions. No building work is authorized; unknown structural or site evidence remains HOLD.
