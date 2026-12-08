@@ -1,0 +1,140 @@
+{
+  "schema": "NEBULA_HIPPOCAMPUS_CONNECTOR_REFRESH/1",
+  "observed_on": "2026-12-09",
+  "applies_to": "Interactive connector capability snapshot only; not a persistent sync configuration.",
+  "default_mode": "DISCOVERY_ONLY",
+  "prior_snapshot_preserved": "HIPPOCAMPUS_CONNECTOR_CAPABILITY_REGISTER_2026-12-09.json",
+  "updates": [
+    {
+      "provider": "Vercel Board",
+      "status": "ACCESS_VERIFIED",
+      "evidence": "Board identity read succeeded; board General identified; channels dev and general listed; dev/general threads readable.",
+      "limitations": [
+        "Only the selected team board was inspected",
+        "No complete board-wide export",
+        "No background sync configured"
+      ],
+      "mode": "DISCOVERY_ONLY"
+    },
+    {
+      "provider": "Vercel Projects",
+      "status": "ONE_PROJECT_RETURNED",
+      "evidence": "Current selected-team project listing returned one project.",
+      "limitations": [
+        "Project was not modified or deployed",
+        "No claim that all Vercel teams were inventoried"
+      ],
+      "mode": "DISCOVERY_ONLY"
+    },
+    {
+      "provider": "GitHub",
+      "status": "PARTIAL_ACCOUNT_INVENTORY",
+      "evidence": "Owner-affiliation listing returned 100 repositories on the first page; page offset 100 returned zero. Existing private Update-Hub ledger preserves a prior 176-repository two-page inventory.",
+      "limitations": [
+        "100-versus-176 discrepancy remains unresolved",
+        "No full source/security/dependency/workflow audit",
+        "No generic edits to unreviewed repositories"
+      ],
+      "mode": "DISCOVERY_ONLY"
+    },
+    {
+      "provider": "Slack",
+      "status": "SEARCH_PARTIAL",
+      "evidence": "NEBULA search returned six historical project/account-wide status messages; Hippocampus-specific search returned no results.",
+      "limitations": [
+        "Do not treat search hits as full workspace inventory",
+        "No message payload exported into public repository"
+      ],
+      "mode": "DISCOVERY_ONLY"
+    },
+    {
+      "provider": "Gmail",
+      "status": "METADATA_SEARCH_ONLY",
+      "evidence": "Prior targeted query returned four thread metadata matches.",
+      "limitations": [
+        "No message body or attachments imported"
+      ],
+      "mode": "DISCOVERY_ONLY"
+    },
+    {
+      "provider": "Outlook Email",
+      "status": "NO_MATCHES_IN_TARGETED_QUERY",
+      "evidence": "Prior targeted search returned zero messages.",
+      "limitations": [
+        "No mailbox-wide audit"
+      ],
+      "mode": "DISCOVERY_ONLY"
+    },
+    {
+      "provider": "Google Calendar",
+      "status": "NO_MATCHES_IN_TARGETED_QUERY",
+      "evidence": "Prior targeted search returned no matching events.",
+      "limitations": [
+        "No calendar-wide audit or event writes"
+      ],
+      "mode": "DISCOVERY_ONLY"
+    },
+    {
+      "provider": "Supabase",
+      "status": "ORGANIZATION_VISIBLE_PROJECT_LIST_EMPTY",
+      "evidence": "Organization listing returned one organization; prior project listing returned an empty array.",
+      "limitations": [
+        "No database or project created or modified"
+      ],
+      "mode": "HOLD"
+    },
+    {
+      "provider": "Spotify",
+      "status": "CONNECTOR_NOT_EXPOSED",
+      "evidence": "No Spotify connector actions found in current tool session.",
+      "limitations": [
+        "No music-library access or synchronization"
+      ],
+      "mode": "DISABLED"
+    },
+    {
+      "provider": "Data",
+      "status": "ANALYTICS_PLUGIN_AVAILABLE",
+      "evidence": "Data analytics plugin is available; it is not a general-purpose persistent memory connector.",
+      "limitations": [
+        "No memory database or provider sync established"
+      ],
+      "mode": "DISCOVERY_ONLY"
+    },
+    {
+      "provider": "Binance",
+      "status": "PUBLIC_MARKET_DATA_ONLY",
+      "evidence": "Read-only public market data tools are available.",
+      "limitations": [
+        "No personal account, wallet, trade or portfolio ingestion"
+      ],
+      "mode": "DISCOVERY_ONLY"
+    },
+    {
+      "provider": "Skyscanner",
+      "status": "FLIGHT_SEARCH_ONLY",
+      "evidence": "Flight search tools are available.",
+      "limitations": [
+        "No booking-history ingestion or booking actions"
+      ],
+      "mode": "DISCOVERY_ONLY"
+    },
+    {
+      "provider": "Flight Network",
+      "status": "FLIGHT_SEARCH_ONLY",
+      "evidence": "Flight search tool is available.",
+      "limitations": [
+        "No booking-history ingestion or booking actions"
+      ],
+      "mode": "DISCOVERY_ONLY"
+    }
+  ],
+  "non_claims": [
+    "No persistent cross-provider sync",
+    "No scheduled ingestion",
+    "No GitHub Actions access to ChatGPT connector credentials",
+    "No account-wide completion",
+    "No private payload copied into public GitHub",
+    "No merge or deployment"
+  ]
+}
