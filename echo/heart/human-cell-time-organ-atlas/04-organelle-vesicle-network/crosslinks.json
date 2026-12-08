@@ -936,6 +936,21 @@
         "SRC_N001_SYNTHETIC_NOBLE_GAS_FIXTURE_2026"
       ],
       "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json"
+    },
+    {
+      "link_id": "N001-NOBLE-GAS-ROBUSTNESS-HOLD-TO-04-ORGANELLE-VESICLE-NETWORK",
+      "from": "N001_NOBLE_GAS_ANOMALY_ENGINE",
+      "to": "N001_NOBLE_GAS_ROBUSTNESS_HOLD",
+      "type": "QUALITY_HOLD_PROPAGATION",
+      "evidence_status": "SYNTHETIC_TEST_PROTOCOL_ONLY",
+      "validation_status": "HOLD_ROUTER_TESTED; NO BIOLOGICAL_OR_LAB_ASSERTION",
+      "source_id": [
+        "SYNTH-N001-NOBLE-GAS-ROBUSTNESS-2026-12-08"
+      ],
+      "reason_code": "CONTAINMENT_AND_BOUNDARY_HOLD",
+      "hold_router": "research/mitochondria-vesicle-cell-time/n001_noble_gas_hold_router.py",
+      "test_suite": "research/mitochondria-vesicle-cell-time/tests/test_n001_noble_gas_fp_fn_boundary_hold.py",
+      "cross_room_policy": "RECEIVE_HOLD_ONLY; NO_AUTO_PROMOTION; ORIGINAL_SOURCE_LINEAGE_PRESERVED"
     }
   ],
   "global_constraints": [
