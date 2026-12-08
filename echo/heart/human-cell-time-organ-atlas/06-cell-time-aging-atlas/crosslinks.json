@@ -343,6 +343,44 @@
       "source_id": [
         "SRC_AA_HEALTH_DISEASE_2026"
       ]
+    },
+    {
+      "from": "PHOTON_LIGHT_INPUT",
+      "to": "OXYGENIC_PHOTOSYNTHESIS",
+      "type": "LIGHT_DEPENDENT_TEMPORAL_INPUT",
+      "evidence_status": "LITERATURE_SUPPORTED; NO_LOCAL_EXPERIMENT",
+      "from_node_id": "N001:NODE:PHOTON_LIGHT_INPUT",
+      "to_node_ids": [
+        "N001:NODE:OXYGENIC_PHOTOSYNTHESIS"
+      ],
+      "validation_status": "LITERATURE_LEVEL; SAMPLE_LEVEL_NOT_APPLICABLE_OR_NOT_TESTED",
+      "validation_notes": [
+        "Photosynthetic pathway context; not a human-cell mechanism unless separately demonstrated."
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "A",
+      "source_id": [
+        "SRC_PHOTOSYNTHETIC_ETC_NATURE_2025"
+      ]
+    },
+    {
+      "from": "KOK_S_STATE_CYCLE",
+      "to": "CELL_TIME",
+      "type": "SEQUENTIAL_PHOTOCHEMICAL_CHARGE_ACCUMULATION",
+      "evidence_status": "LITERATURE_SUPPORTED; NO_LOCAL_EXPERIMENT",
+      "from_node_id": "N001:NODE:KOK_S_STATE_CYCLE",
+      "to_node_ids": [
+        "N001:NODE:CELL_TIME"
+      ],
+      "validation_status": "LITERATURE_LEVEL; SAMPLE_LEVEL_NOT_APPLICABLE_OR_NOT_TESTED",
+      "validation_notes": [
+        "Photosynthetic pathway context; not a human-cell mechanism unless separately demonstrated."
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "A",
+      "source_id": [
+        "SRC_PSII_WATER_OXIDATION_2025"
+      ]
     }
   ],
   "constraints": [
@@ -387,6 +425,24 @@
         "SRC_AA_PLANT_AROMATIC_2025"
       ],
       "semantic_limit": "Cross-room structural indexing; species firewall and no sample-specific flux/causal claim."
+    },
+    {
+      "cycle_id": "N001-CO2-WATER-O2-PHOTOSYNTHESIS-2026-12-08",
+      "date": "2026-12-08",
+      "review_status": "APPENDED",
+      "master_atlas": "research/mitochondria-vesicle-cell-time/CO2_WATER_O2_PHOTOSYNTHESIS_ATLAS_2026-12-08.md",
+      "machine_map": "research/mitochondria-vesicle-cell-time/CO2_WATER_O2_PHOTOSYNTHESIS_ATLAS_2026-12-08.json",
+      "discussion_board": "PENDING_CREATE",
+      "source_ids": [
+        "SRC_PHOTOSYNTHESIS_OXYGEN_WATER_2020",
+        "SRC_PSII_WATER_OXIDATION_2025",
+        "SRC_PSII_WATER_OXIDATION_ANNUAL_2020",
+        "SRC_CALVIN_BENSON_CYCLE_2019",
+        "SRC_PHOTOSYNTHETIC_ETC_NATURE_2025",
+        "SRC_ARTIFICIAL_PHOTOSYNTHESIS_DECOUPLED_2023",
+        "SRC_PSII_WATER_OXIDATION_FRONTIERS_2017"
+      ],
+      "semantic_limit": "O2 evolves from H2O oxidation; CO2 is fixed into carbon products. Photosynthesis is plant/algae/cyanobacteria context, not a human-cell pathway."
     }
   ]
 }
