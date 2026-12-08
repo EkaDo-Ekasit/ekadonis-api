@@ -404,6 +404,22 @@
       "source_type": "authoritative_reference",
       "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001405.40/",
       "scope": "Full genomic FASTA and sequence report available as remote package; not downloaded to repository"
+    },
+    {
+      "source_id": "SRC_RHNUMTS2_ORIGINAL_WORKBOOK_2011",
+      "title": "Original RHNumtS.2 supplementary workbook (Additional file 1)",
+      "year": 2011,
+      "source_type": "primary_supplementary_dataset",
+      "url": "https://link.springer.com/article/10.1186/1471-2164-12-517",
+      "scope": "12864_2011_3668_MOESM1_ESM.XLS; hg18 nuclear coordinates and rCRS mtDNA coordinates; download pending workflow execution"
+    },
+    {
+      "source_id": "SRC_NCBI_GRCH38_P14_GENOME_PACKAGE",
+      "title": "NCBI Datasets genome package — GRCh38.p14 GCF_000001405.40",
+      "year": 2026,
+      "source_type": "authoritative_reference",
+      "url": "https://www.ncbi.nlm.nih.gov/datasets/docs/v2/reference-docs/data-packages/genome/",
+      "scope": "Full genomic FASTA, sequence_report.jsonl, md5sum.txt and assembly metadata; download pending workflow execution"
     }
   ],
   "nodes": [
@@ -3992,6 +4008,55 @@
       "evidence_grade": "B",
       "evidence_status": "REFERENCE_RESOURCE_PRESENT_OR_REMOTE_SOURCE_IDENTIFIED; ALIGNMENT_NOT_RUN",
       "reference_context": "Resource provenance only; no candidate alignment or NUMT exclusion is asserted."
+    },
+    {
+      "node_id": "N001:NODE:RHNUMTS2_ORIGINAL_HG18_WORKBOOK",
+      "canonical_label": "Original RHNumtS.2 supplementary workbook — hg18",
+      "legacy_local_id": "RHNUMTS2_ORIGINAL_HG18_WORKBOOK",
+      "room_codes": [
+        "01",
+        "02"
+      ],
+      "source_id": [
+        "SRC_RHNUMTS2_ORIGINAL_WORKBOOK_2011"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "OFFICIAL_SUPPLEMENT_IDENTIFIED; DOWNLOAD_PENDING",
+      "reference_context": "Preserve original XLS bytes, worksheet names and hg18/rCRS coordinates; liftover must be a separate derivative."
+    },
+    {
+      "node_id": "N001:NODE:GRCH38_P14_GENOMIC_FASTA",
+      "canonical_label": "GRCh38.p14 complete genomic FASTA — GCF_000001405.40",
+      "legacy_local_id": "GRCH38_P14_GENOMIC_FASTA",
+      "room_codes": [
+        "01"
+      ],
+      "source_id": [
+        "SRC_NCBI_GRCH38_P14_GENOME_PACKAGE"
+      ],
+      "evidence_grade": "A",
+      "evidence_status": "OFFICIAL_NCBI_PACKAGE_IDENTIFIED; DOWNLOAD_PENDING",
+      "reference_context": "Full reference FASTA and sequence report acquired by manual workflow; keep as artifact rather than ordinary Git blob."
+    },
+    {
+      "node_id": "N001:NODE:N001_REFERENCE_ACQUISITION_WORKFLOW",
+      "canonical_label": "N001 reference acquisition workflow",
+      "legacy_local_id": "N001_REFERENCE_ACQUISITION_WORKFLOW",
+      "room_codes": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_RHNUMTS2_ORIGINAL_WORKBOOK_2011",
+        "SRC_NCBI_GRCH38_P14_GENOME_PACKAGE"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "WORKFLOW_AUTHORED; NOT_YET_EXECUTED",
+      "reference_context": "Manual GitHub Actions workflow downloads, validates and uploads an immutable short-retention artifact; no claim of completed acquisition."
     }
   ],
   "relationships": [
@@ -5028,6 +5093,31 @@
         "No sequence-level alignment, NUMT exclusion or genomic-origin promotion."
       ],
       "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:01:APPEND:REFERENCE_ACQUISITION_001",
+      "source_room": "01",
+      "from": "ORIGINAL_RHNUMTS2_HG18_WORKBOOK_AND_GRCH38_P14_FULL_FASTA",
+      "to": "N001_REFERENCE_ACQUISITION_WORKFLOW",
+      "from_node_id": "N001:NODE:RHNUMTS2_ORIGINAL_HG18_WORKBOOK",
+      "to_node_ids": [
+        "N001:NODE:GRCH38_P14_GENOMIC_FASTA",
+        "N001:NODE:N001_REFERENCE_ACQUISITION_WORKFLOW"
+      ],
+      "relation_type": "VERSIONED_REFERENCE_ACQUISITION_AND_PROVENANCE",
+      "normalized_relation_type": "VERSIONED_REFERENCE_ACQUISITION_AND_PROVENANCE",
+      "source_id": [
+        "SRC_RHNUMTS2_ORIGINAL_WORKBOOK_2011",
+        "SRC_NCBI_GRCH38_P14_GENOME_PACKAGE"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "WORKFLOW_AUTHORED; DOWNLOAD_PENDING; NO_ALIGNMENT_CLAIM",
+      "validation_notes": [
+        "Original RHNumtS.2 workbook is hg18; preserve unchanged.",
+        "GRCh38.p14 full assembly is NCBI GCF_000001405.40; store as checksummed artifact, not ordinary Git history.",
+        "Acquisition does not perform liftover, MDP alignment, NUMT exclusion or genomic-origin promotion."
+      ],
+      "preserved_original": true
     }
   ],
   "audit_summary": {
@@ -5088,6 +5178,11 @@
       "coordinate_validation_grade": "B_IN_SILICO_REFERENCE_SEQUENCE_MATCH",
       "numt_exclusion": "NOT_RUN",
       "genomic_origin_grade": "U_HOLD"
-    }
+    },
+    "node_count": 124,
+    "relationship_count": 52,
+    "source_count": 38,
+    "generated_on": "2026-12-08",
+    "status": "STRUCTURAL_APPEND_ONLY; RELATIONSHIP_ENDPOINTS_TO_BE_REVALIDATED"
   }
 }
