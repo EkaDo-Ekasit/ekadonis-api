@@ -86,8 +86,7 @@ def audit_bed(p,stage,assay):
                 r["invalid_or_header_lines"]+=1; continue
             r["valid_intervals"]+=1
             # GEO PeakAnalyzer BED: Symbol is column 8 (index 7); CPC ATAC annotated BED: gene symbol column 6 (index 5).
-            gene=(c[7] if len(c)>7 and c[0].lower().startswith("chr") and c[3] in ("","0") else "")
-            if not gene and len(c)>5 and c[5] and not c[5].isdigit(): gene=c[5]
+            gene=(c[7] if stage=="DAY7_EB" and len(c)>7 else (c[5] if stage=="DAY5_CPC" and len(c)>5 else ""))
             if gene and gene not in (".","NA","-"): genes.add(gene)
             if len(r["examples"])<3: r["examples"].append({"chrom":c[0],"start_raw":start,"end_raw":end,"columns":c[3:9]})
     r["unique_gene_symbols"]=len(genes); r["gene_symbols"]=sorted(genes)
