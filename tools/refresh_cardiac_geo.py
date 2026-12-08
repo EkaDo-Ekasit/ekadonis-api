@@ -171,6 +171,50 @@ def write_peak_coordinates(files,specs):
                       "raw_extra_columns":"|".join(c[3:])})
     return out
 
+
+def bed_interval_set(p,stage):
+    out=set()
+    if not p: return out
+    with gzip.open(p,"rt",encoding="utf-8",errors="replace") as f:
+        for line in f:
+            cols=line.rstrip("\r\n").split("\t")
+            if len(cols)<3 or (stage=="DAY7_EB" and cols[0].lower()=="chromosome"): continue
+            try:
+                start,end=int(cols[1]),int(cols[2])
+                if start>=0 and end>start: out.add((cols[0],start,end))
+            except Exception: pass
+    return out
+
+def write_macs_peak_coordinates(xls_records,files):
+    specs=[
+      ("GSE79699_RAW__GSM2101276_isl1-7d_peaks.xls.gz","DAY7_EB","ISL1_ChIP","GSE79699","GSE79699_RAW__GSM2101276_isl-7d_peaks.tss.bed.gz"),
+      ("GSE79699_RAW__GSM2101277_jmjd3-7d_peaks.xls.gz","DAY7_EB","JMJD3_ChIP","GSE79699","GSE79699_RAW__GSM2101277_jmjd3-7d_peaks.tss.bed.gz")]
+    out=REPORTS/"macs_peak_coordinates.tsv"
+    cols=["stage","assay","series_accession","source_file","genome_build","chrom","start_raw","end_raw","length","summit","tags","fold_enrichment","FDR_percent","coordinate_convention"]
+    comparisons=[]
+    with out.open("w",encoding="utf-8",newline="") as f:
+        w=csv.DictWriter(f,fieldnames=cols,delimiter="\t"); w.writeheader()
+        for xls_name,stage,assay,series,bed_name in specs:
+            records=xls_records.get(xls_name,(None,[]))[1]
+            xls_set=set()
+            for row in records:
+                try:
+                    chrom=str(row.get("chr","")).strip()
+                    start,end=int(row.get("start")),int(row.get("end"))
+                    if chrom and start>=0 and end>start:
+                        xls_set.add((chrom,start,end))
+                        w.writerow({"stage":stage,"assay":assay,"series_accession":series,"source_file":xls_name,
+                          "genome_build":"mm9","chrom":chrom,"start_raw":start,"end_raw":end,
+                          "length":row.get("length"),"summit":row.get("summit"),"tags":row.get("tags"),
+                          "fold_enrichment":row.get("fold_enrichment"),"FDR_percent":row.get("FDR(%)"),
+                          "coordinate_convention":"MACS_XLS_RAW; coordinate convention not independently normalized"})
+                except Exception: continue
+            bed_set=bed_interval_set(files.get(bed_name),stage)
+            comparisons.append({"stage":stage,"assay":assay,"macs_xls_coordinate_rows":len(xls_set),
+              "peak_analyzer_bed_coordinate_rows":len(bed_set),"exact_interval_intersection":len(xls_set & bed_set),
+              "xls_only_intervals":len(xls_set-bed_set),"bed_only_intervals":len(bed_set-xls_set)})
+    return comparisons
+
 def main():
     manifest=[]; files={}
     for name,url in SOURCES.items():
@@ -228,6 +272,7 @@ def main():
         with (REPORTS/"day5_cpc_atac_to_rna_gene_link.tsv").open("w",encoding="utf-8",newline="") as f:
             cols=list(day5_links[0]) if day5_links else ["stage","gene_symbol","atac_peak_count"]
             w=csv.DictWriter(f,fieldnames=cols,delimiter="\t"); w.writeheader(); w.writerows(day5_links)
+    macs_bed_comparison=write_macs_peak_coordinates(xls_records,files)
     # Day-7 Cuffdiff output is a condition-level comparison, not replicate-level RNA counts.
     day7_xls=xls_records.get("GSE79700_RAW__GSM2101279_gene_exp.diff.xls.gz")
     day7_xls_headers=day7_xls[0] if day7_xls else []
@@ -269,7 +314,7 @@ def main():
           "rna_file_level":"processed differential table includes two control and two Isl1-KO raw count/RPKM columns"}
       },
       "downloads":manifest,"samples_by_series":samples,"bed_coordinate_audits":bed_audits,
-      "xls_audits":xls_audits,"archive_members":extracted,
+      "xls_audits":xls_audits,"macs_bed_coordinate_comparison":macs_bed_comparison,"archive_members":extracted,
       "gene_linkage":{"day5_cpc_atac_genes":len(gene_counts.get(("DAY5_CPC","ATAC"),{})),
         "day5_cpc_rna_genes":len({r.get("SYMBOL") for r in read_tsv(day5_rna) if r.get("SYMBOL")}) if day5_rna else 0,
         "day5_cpc_matched_genes":len(day5_links),"day5_cpc_link_rows":len(day5_links),"peak_coordinate_rows":sum(x["valid_intervals"] for x in bed_audits),
@@ -288,7 +333,7 @@ def main():
     with (REPORTS/"geo_download_manifest.tsv").open("w",encoding="utf-8",newline="") as f:
         w=csv.DictWriter(f,fieldnames=["name","url","status","bytes","sha256"],delimiter="\t",extrasaction="ignore"); w.writeheader(); w.writerows(manifest)
     print(json.dumps({"downloads":[{k:v for k,v in x.items() if k!="url"} for x in manifest],
-      "bed_audits":[{k:v for k,v in x.items() if k!="gene_symbols"} for x in bed_audits],
+      "bed_audits":[{k:v for k,v in x.items() if k!="gene_symbols"} for x in bed_audits],"macs_bed_coordinate_comparison":macs_bed_comparison,
       "xls_audits":[{k:v for k,v in x.items() if k!="preview"} for x in xls_audits],
       "sample_counts":{k:len(v) for k,v in samples.items()},"gene_linkage":report["gene_linkage"]},indent=2))
     if any(x["status"].startswith("FAILED") for x in manifest): raise SystemExit("GEO source download failed")
