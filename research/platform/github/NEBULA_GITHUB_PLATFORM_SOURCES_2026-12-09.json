@@ -1,0 +1,68 @@
+[
+  {
+    "source_id": "GH-DOC-WORKFLOW-PERMISSIONS-2026-12-09",
+    "title": "Workflow syntax for GitHub Actions — permissions",
+    "url": "https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax",
+    "publisher": "GitHub Docs",
+    "published_at": null,
+    "retrieved_at": "2026-12-09",
+    "evidence_status": "SOURCE_VERIFIED",
+    "scope": "Public official documentation; least-privilege GITHUB_TOKEN permissions",
+    "notes": "Set only the permissions a workflow requires; unspecified permissions become none when permissions are explicitly declared."
+  },
+  {
+    "source_id": "GH-DOC-REST-BEST-PRACTICES-2026-12-09",
+    "title": "Best practices for using the REST API",
+    "url": "https://docs.github.com/en/rest/using-the-rest-api/best-practices-for-using-the-rest-api",
+    "publisher": "GitHub Docs",
+    "published_at": null,
+    "retrieved_at": "2026-12-09",
+    "evidence_status": "SOURCE_VERIFIED",
+    "scope": "Public official documentation; API efficiency and conditional requests",
+    "notes": "Prefer webhooks to polling; if polling is necessary, keep it efficient and use conditional requests."
+  },
+  {
+    "source_id": "GH-DOC-REST-PAGINATION-2026-12-09",
+    "title": "Using pagination in the REST API",
+    "url": "https://docs.github.com/en/rest/using-the-rest-api/using-pagination-in-the-rest-api",
+    "publisher": "GitHub Docs",
+    "published_at": null,
+    "retrieved_at": "2026-12-09",
+    "evidence_status": "SOURCE_VERIFIED",
+    "scope": "Public official documentation; paginated account and repository discovery",
+    "notes": "Follow response pagination links and do not assume the first page is the full result set."
+  },
+  {
+    "source_id": "GH-DOC-RATE-LIMITS-2026-12-09",
+    "title": "Rate limits for the REST API",
+    "url": "https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api",
+    "publisher": "GitHub Docs",
+    "published_at": null,
+    "retrieved_at": "2026-12-09",
+    "evidence_status": "SOURCE_VERIFIED",
+    "scope": "Public official documentation; API rate-limit handling",
+    "notes": "Honor retry-after and rate-limit reset; use backoff for secondary limits."
+  },
+  {
+    "source_id": "GH-DOC-SECURE-USE-ACTIONS-2026-12-09",
+    "title": "Secure use reference for GitHub Actions",
+    "url": "https://docs.github.com/en/actions/reference/security/secure-use",
+    "publisher": "GitHub Docs",
+    "published_at": null,
+    "retrieved_at": "2026-12-09",
+    "evidence_status": "SOURCE_VERIFIED",
+    "scope": "Public official documentation; workflow security and least privilege",
+    "notes": "Treat workflow inputs and third-party actions as security-sensitive; minimize credential privileges."
+  },
+  {
+    "source_id": "GH-DOC-ARTIFACT-ATTESTATIONS-2026-12-09",
+    "title": "Artifact attestations",
+    "url": "https://docs.github.com/en/actions/concepts/security/artifact-attestations",
+    "publisher": "GitHub Docs",
+    "published_at": null,
+    "retrieved_at": "2026-12-09",
+    "evidence_status": "SOURCE_VERIFIED",
+    "scope": "Public official documentation; artifact provenance and verification",
+    "notes": "Attestations can establish build provenance; they are not a guarantee that an artifact is secure."
+  }
+]
