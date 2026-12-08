@@ -111,3 +111,12 @@ See the governance charter for the complete action matrix and current observed s
 - Reconciliation and exact replicate reproduction gate: [RUN032 results](echo/heart/isl1-epigenetic-regulatory-mechanism/symphony-run032/RESULTS_RUN032.md)
 - Reproducibility workflow: [ISL1 Gao 2019 RUN032](.github/workflows/isl1-reproducibility-run032.yml)
 - Current status: published Fig. 6c benchmark reconciled; raw replicate reprocessing remains HOLD.
+
+
+## G01 public data intake — 2026-12-08
+
+- [G01 cardiac data intake room](echo/heart/data/README.md) — HESTA human spatial data, MELA mouse lineage, literature, manifests, validation tools and receipts.
+- [Public dataset register](echo/heart/data/manifests/G01_PUBLIC_DATASET_REGISTER_2026-12-08.json) — GEO accessions, species, assay, sample metadata and download/verification state.
+- [G01 Data Symphony research synthesis](echo/heart/data/literature/G01_DATA_SYMPHONY_RESEARCH_2026-12-08.md) — published HESTA, Isl1, FHF/SHF, lineage and GATA6 data resources.
+- [HESTА H5AD intake/QC plan](echo/heart/data/hesta/README.md) and [MELA lineage intake/QC plan](echo/heart/data/mela/README.md).
+- [Offline manifest validator](echo/heart/data/tools/validate_g01_manifest.py) and [manual GitHub Actions audit workflow](.github/workflows/g01-data-manifest-audit.yml). Metadata validation only; no dataset download.
