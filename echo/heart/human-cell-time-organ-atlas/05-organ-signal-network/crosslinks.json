@@ -12,31 +12,48 @@
         "N001:NODE:LIVER"
       ],
       "validation_status": "PENDING_REVIEW",
-      "validation_notes": []
+      "validation_notes": [],
+      "evidence_grade": "U",
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW"
+      ]
     },
     {
       "from": "KIDNEY",
       "to": "FGF23",
       "type": "RENAL_RESPONSE_TO_ENDOCRINE_SIGNAL",
-      "evidence_status": "PENDING_REVIEW",
+      "evidence_status": "HOLD_DIRECTIONALITY_AND_EDGE_SEMANTICS",
       "from_node_id": "N001:NODE:KIDNEY",
       "to_node_ids": [
         "N001:NODE:FGF23"
       ],
-      "validation_status": "PENDING_REVIEW",
-      "validation_notes": []
+      "validation_status": "HOLD_DIRECTIONALITY_AND_EDGE_SEMANTICS",
+      "validation_notes": [
+        "Do not interpret this as kidney producing FGF23. Kidney-derived signals can regulate bone FGF23 in selected contexts, but this edge's current label/meaning is unresolved; retain original record without promoting."
+      ],
+      "evidence_grade": "U",
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW"
+      ]
     },
     {
       "from": "FGF23",
       "to": "KLOTHO",
       "type": "CO_RECEPTOR_DEPENDENT_SIGNALING",
-      "evidence_status": "PENDING_REVIEW",
+      "evidence_status": "SUPPORTED_BY_PRIMARY_STUDIES; MODEL_CONTEXT_RETAINED",
       "from_node_id": "N001:NODE:FGF23",
       "to_node_ids": [
         "N001:NODE:KLOTHO"
       ],
-      "validation_status": "PENDING_REVIEW",
-      "validation_notes": []
+      "validation_status": "SUPPORTED_BY_PRIMARY_STUDIES; MODEL_CONTEXT_RETAINED",
+      "validation_notes": [
+        "Klotho converts FGFR1(IIIc) into a functional FGF23 receptor complex in experimental systems."
+      ],
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW",
+        "SRC_KLOTHO_FGFR1_FGF23_2006"
+      ]
     },
     {
       "from": "FGF23",
@@ -48,7 +65,11 @@
         "N001:NODE:PHOSPHATE_BALANCE"
       ],
       "validation_status": "PENDING_REVIEW",
-      "validation_notes": []
+      "validation_notes": [],
+      "evidence_grade": "U",
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW"
+      ]
     },
     {
       "from": "FGF23",
@@ -60,7 +81,11 @@
         "N001:NODE:VITAMIN_D"
       ],
       "validation_status": "PENDING_REVIEW",
-      "validation_notes": []
+      "validation_notes": [],
+      "evidence_grade": "U",
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW"
+      ]
     },
     {
       "from": "VITAMIN_D",
@@ -72,7 +97,11 @@
         "N001:NODE:GUT"
       ],
       "validation_status": "PENDING_REVIEW",
-      "validation_notes": []
+      "validation_notes": [],
+      "evidence_grade": "U",
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW"
+      ]
     },
     {
       "from": "HEART",
@@ -84,7 +113,11 @@
         "N001:NODE:KIDNEY"
       ],
       "validation_status": "PENDING_REVIEW",
-      "validation_notes": []
+      "validation_notes": [],
+      "evidence_grade": "U",
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW"
+      ]
     },
     {
       "from": "HIPPOCAMPUS",
@@ -96,7 +129,9 @@
         "N001:NODE:SEROTONIN"
       ],
       "validation_status": "PENDING_REVIEW",
-      "validation_notes": []
+      "validation_notes": [],
+      "evidence_grade": "U",
+      "source_id": []
     },
     {
       "from": "IFN_ALPHA",
@@ -108,7 +143,9 @@
         "N001:NODE:RECEPTOR_SIGNAL_TRANSDUCTION"
       ],
       "validation_status": "PENDING_REVIEW",
-      "validation_notes": []
+      "validation_notes": [],
+      "evidence_grade": "U",
+      "source_id": []
     },
     {
       "from": "HS_CRP",
@@ -120,44 +157,51 @@
         "N001:NODE:CBC"
       ],
       "validation_status": "PENDING_REVIEW",
-      "validation_notes": []
+      "validation_notes": [],
+      "evidence_grade": "U",
+      "source_id": []
     },
     {
       "from": "BONE_OSTEOCYTE",
       "to": "FGF23",
       "type": "HORMONE_PRODUCTION",
-      "evidence_status": "SUPPORTED_BY_SECONDARY_REVIEW_PENDING_PRIMARY_AUDIT",
+      "evidence_status": "SUPPORTED_BY_PRIMARY_STUDIES; MODEL_CONTEXT_RETAINED",
       "from_node_id": "N001:NODE:BONE_OSTEOCYTE",
       "to_node_ids": [
         "N001:NODE:FGF23"
       ],
-      "validation_status": "SUPPORTED_BY_SECONDARY_REVIEW_PENDING_PRIMARY_AUDIT",
+      "validation_status": "SUPPORTED_BY_PRIMARY_STUDIES; MODEL_CONTEXT_RETAINED",
       "validation_notes": [
-        "Review identifies osteocytes/osteoblasts in bone as the predominant FGF23 source."
+        "Review identifies osteocytes/osteoblasts in bone as the predominant FGF23 source.",
+        "Osteocyte-specific mouse models and osteocyte-containing cultures support FGF23 expression/regulation."
       ],
       "source_id": [
-        "SRC_FGF23_2023_REVIEW"
+        "SRC_FGF23_2023_REVIEW",
+        "SRC_FGF23_OSTEOCYTE_2011"
       ],
-      "evidence_grade": "C",
+      "evidence_grade": "B",
       "appended": true
     },
     {
       "from": "FGF23",
       "to": "KIDNEY",
       "type": "ENDOCRINE_TARGET_RESPONSE",
-      "evidence_status": "SUPPORTED_BY_SECONDARY_REVIEW_PENDING_PRIMARY_AUDIT",
+      "evidence_status": "SUPPORTED_BY_PRIMARY_STUDIES; MODEL_CONTEXT_RETAINED",
       "from_node_id": "N001:NODE:FGF23",
       "to_node_ids": [
         "N001:NODE:KIDNEY"
       ],
-      "validation_status": "SUPPORTED_BY_SECONDARY_REVIEW_PENDING_PRIMARY_AUDIT",
+      "validation_status": "SUPPORTED_BY_PRIMARY_STUDIES; MODEL_CONTEXT_RETAINED",
       "validation_notes": [
-        "FGF23 acts on renal FGFR/α-Klotho complexes to regulate phosphate handling and active vitamin D."
+        "FGF23 acts on renal FGFR/α-Klotho complexes to regulate phosphate handling and active vitamin D.",
+        "Renal binding/response and proximal-tubule signaling experiments support FGF23 action; not a claim of clinical efficacy."
       ],
       "source_id": [
-        "SRC_FGF23_2023_REVIEW"
+        "SRC_FGF23_2023_REVIEW",
+        "SRC_KLOTHO_FGFR1_FGF23_2006",
+        "SRC_FGF23_RENAL_TUBULE_2012"
       ],
-      "evidence_grade": "C",
+      "evidence_grade": "B",
       "appended": true
     }
   ],
@@ -172,5 +216,6 @@
     "node_id_format": "N001:NODE:<NORMALIZED_LOCAL_ID>",
     "link_id_prefix": "N001:REL:05:"
   },
-  "validation_policy": "All edge endpoints resolve against the global registry; endpoint resolution is structural only and does not prove causality."
+  "validation_policy": "All edge endpoints resolve against the global registry; endpoint resolution is structural only and does not prove causality.",
+  "primary_evidence_audit": "../PRIMARY_EVIDENCE_AUDIT.json"
 }
