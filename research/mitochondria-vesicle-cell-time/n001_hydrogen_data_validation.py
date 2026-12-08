@@ -92,7 +92,7 @@ def _h2_inventory_flux(rows,policy,out):
         groups.setdefault(sid,[]).append((i,_time(r.get("timestamp")),n_gas+n_liquid,n_gas,n_liquid))
     derived=[]
     for sid,items in groups.items():
-        items.sort(key=lambda x:x[1] or datetime.min)
+        items=[x for x in items if x[1] is not None]\n        items.sort(key=lambda x:x[1])
         for a,b in zip(items,items[1:]):
             ia,ta,na,_,_=a; ib,tb,nb,_,_=b
             if ta is None or tb is None: continue
