@@ -3,8 +3,8 @@
   "project": "NEBULA N-001",
   "root": "1co-TGPSC-Hold",
   "branch": "n001-bridge-live",
-  "event_id": "ECHO-CHROMOSOME-CROSSLINK-RUN034",
-  "event_time": "2026-12-08T18:03:20+07:00",
+  "event_id": "ECHO-CHROMOSOME-CROSSLINK-RUN034-BASE-RESULT",
+  "event_time": "2026-12-08T18:07:27+07:00",
   "timezone": "Asia/Bangkok",
   "mode": [
     "RESEARCH_ONLY",
@@ -119,7 +119,7 @@
     "biological_action": false,
     "runtime_activation": false,
     "cross_room_propagation": false,
-    "current_event_timestamp": "2026-12-08T18:03:20+07:00",
+    "current_event_timestamp": "2026-12-08T18:07:27+07:00",
     "timestamp_semantics": "Current operation timestamp only; source file timestamps are not overwritten or inferred."
   },
   "external_references": [
@@ -149,7 +149,7 @@
       "use": "Processed file metadata, traceable feature identifiers, and genome assembly declaration."
     }
   ],
-  "status": "SPECIES_FIREWALL_DATASET_LINKS_CREATED; NUCLEOTIDE_AUDIT_QUEUED; FEATURE_CROSSLINKS_HOLD",
+  "status": "BASE_GENE_AND_PEAK_NUCLEOTIDE_AUDIT_PASS; FANTOM5_ENHANCER_AUDIT_PENDING; FEATURE_ROOM_LINKS_HOLD",
   "dataset_assembly_links": [
     {
       "link_id": "DATASET_ASSEMBLY_GSE126400",
@@ -352,7 +352,7 @@
     "workflow_run_id": 48045900876,
     "workflow_run_url": "https://github.com/EkaDo-Ekasit/ekadonis-api/actions/runs/48045900876",
     "head_commit": "41750ba2630e0d9a855b1577e905c8941c4c6cc7",
-    "status": "QUEUED_AT_REGISTRY_UPDATE",
+    "status": "BASE_GENE_AND_PEAK_NUCLEOTIDE_AUDIT_SUCCESS; FANTOM5_ENHANCER_LAYER_QUEUED",
     "mouse_species": "Mus musculus",
     "mouse_assembly_accession": "GCF_000001635.18",
     "human_species": "Homo sapiens",
@@ -361,7 +361,7 @@
     "source_coordinate_holds": [
       "GSE126400_ISL1_DAY5_CPC"
     ],
-    "enhancer_status": "HOLD_NO_ASSEMBLY_MATCHED_ENHANCER_CATALOGUE",
+    "enhancer_status": "FANTOM5_MM9_SOURCE_CAPTURED_IN_PIPELINE; ENHANCER_SEQUENCE_RESULT_PENDING",
     "feature_level_crosslink_records_created": 0,
     "outputs_expected": [
       "SEQUENCE_ACCESSION_INVENTORY_RUN034.tsv",
@@ -370,13 +370,56 @@
       "PEAK_GENE_BODY_OVERLAPS_RUN034.tsv",
       "ENHANCER_ANNOTATION_STATUS_RUN034.tsv",
       "NUCLEOTIDE_AUDIT_RUN034.json"
-    ]
+    ],
+    "base_completed_run": {
+      "workflow_run_id": 48045900876,
+      "workflow_run_url": "https://github.com/EkaDo-Ekasit/ekadonis-api/actions/runs/48045900876",
+      "conclusion": "success",
+      "head_commit": "41750ba2630e0d9a855b1577e905c8941c4c6cc7",
+      "artifact_id": 16159249634,
+      "artifact_sha256": "6d295585612b6782dd03a179275bf62259bb5c45aef872a3f15592f474a92832",
+      "reference_assembly": "GCF_000001635.18",
+      "sequence_report_accessions_verified": 305,
+      "peak_intervals": {
+        "total": 41063,
+        "exact_reference_slice_pass": 41063,
+        "held": 0,
+        "by_source": {
+          "GSE81815_ATAC_DAY5_CPC": 26429,
+          "GSE79699_ISL1_DAY7_EB": 2499,
+          "GSE79699_JMJD3_DAY7_EB": 12135
+        }
+      },
+      "gene_intervals": {
+        "total": 26812,
+        "exact_reference_slice_pass": 26812,
+        "held": 0
+      },
+      "positional_gene_body_overlaps": 26646,
+      "interpretation": "Exact coordinate-to-reference sequence checks only; gene-body overlap is positional, not causal."
+    },
+    "enhanced_run": {
+      "workflow_run_id": 48046607782,
+      "workflow_run_url": "https://github.com/EkaDo-Ekasit/ekadonis-api/actions/runs/48046607782",
+      "status": "PENDING",
+      "head_commit": "b2b597cdba6ccf05e0bab2aa203b4018b2ce83a7",
+      "additional_sources": [
+        "FANTOM5 mm9 enhancer GRanges",
+        "FOCS FANTOM5 mouse mm9 enhancer-promoter candidate links"
+      ],
+      "intended_outputs": [
+        "ENHANCER_NUCLEOTIDE_AUDIT_RUN034.tsv",
+        "PEAK_ENHANCER_OVERLAPS_RUN034.tsv",
+        "FOCS_ENHANCER_PROMOTER_CANDIDATE_LINKS_RUN034.tsv"
+      ]
+    }
   },
   "dataset_link_matrix": "research/chromosome-crosslink/SPECIES_FIREWALL_DATASET_LINKS_RUN034.tsv",
   "new_pipeline_files": [
     ".github/workflows/n001-nucleotide-audit-run034.yml",
     "echo/heart/isl1-epigenetic-regulatory-mechanism/nucleotide-audit-run034/nucleotide_audit_run034.py",
     "echo/heart/isl1-epigenetic-regulatory-mechanism/nucleotide-audit-run034/test_nucleotide_audit_run034.py",
-    "echo/heart/isl1-epigenetic-regulatory-mechanism/nucleotide-audit-run034/README_RUN034.md"
+    "echo/heart/isl1-epigenetic-regulatory-mechanism/nucleotide-audit-run034/README_RUN034.md",
+    "echo/heart/isl1-epigenetic-regulatory-mechanism/nucleotide-audit-run034/extract_fantom5_enhancers_run034.R"
   ]
 }
