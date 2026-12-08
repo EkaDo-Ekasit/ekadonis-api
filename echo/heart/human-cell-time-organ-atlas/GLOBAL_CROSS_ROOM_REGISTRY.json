@@ -276,6 +276,14 @@
       "source_type": "international_consensus_guideline",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10850029/",
       "scope": "Consensus definitions, nomenclature, separation, characterization and functional study requirements; not an individual primary experiment."
+    },
+    {
+      "source_id": "SRC_FGF23_VITD_2003",
+      "title": "FGF-23 is a potent regulator of vitamin D metabolism and phosphate homeostasis",
+      "year": 2003,
+      "source_type": "primary_research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15040831/",
+      "scope": "FGF23 administration in rodent models altered serum phosphate, renal NaPi-2a, renal 1α-hydroxylase and 24-hydroxylase expression and circulating 1,25(OH)2D."
     }
   ],
   "nodes": [
@@ -2816,11 +2824,12 @@
         "05"
       ],
       "source_id": [
-        "SRC_FGF23_2023_REVIEW"
+        "SRC_FGF23_2023_REVIEW",
+        "SRC_FGF23_VITD_2003"
       ],
       "reference_genome": null,
-      "evidence_grade": "U",
-      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "evidence_grade": "B",
+      "evidence_status": "PRIMARY_STUDY_SUPPORTED_IN_PRECLINICAL_MODELS",
       "tissue": [],
       "cell_type": [],
       "cell_time": {
@@ -2834,7 +2843,8 @@
         "biological_age": null
       },
       "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
-      "species": "Homo sapiens"
+      "species": "Homo sapiens",
+      "primary_evidence": "Experimental FGF23 administration in rodent models altered phosphate handling and vitamin D metabolism; retain species/model context."
     },
     {
       "node_id": "N001:NODE:IFN_ALPHA",
@@ -2922,11 +2932,12 @@
         "05"
       ],
       "source_id": [
-        "SRC_FGF23_2023_REVIEW"
+        "SRC_FGF23_2023_REVIEW",
+        "SRC_FGF23_VITD_2003"
       ],
       "reference_genome": null,
-      "evidence_grade": "U",
-      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "evidence_grade": "B",
+      "evidence_status": "PRIMARY_STUDY_SUPPORTED_IN_PRECLINICAL_MODELS",
       "tissue": [],
       "cell_type": [],
       "cell_time": {
@@ -2940,7 +2951,8 @@
         "biological_age": null
       },
       "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
-      "species": "Homo sapiens"
+      "species": "Homo sapiens",
+      "primary_evidence": "Experimental FGF23 administration in rodent models altered phosphate handling and vitamin D metabolism; retain species/model context."
     },
     {
       "node_id": "N001:NODE:CALCIUM_BALANCE",
@@ -4314,11 +4326,14 @@
       "relation_type": "PHOSPHATURIC_REGULATION",
       "normalized_relation_type": "PHOSPHATURIC_REGULATION",
       "source_id": [
-        "SRC_FGF23_2023_REVIEW"
+        "SRC_FGF23_2023_REVIEW",
+        "SRC_FGF23_VITD_2003"
       ],
-      "evidence_grade": "U",
-      "evidence_status": "PENDING_REVIEW",
-      "validation_notes": [],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_PRIMARY_PRECLINICAL_STUDY",
+      "validation_notes": [
+        "Primary experimental evidence supports FGF23 effects on phosphate handling and vitamin D metabolism in rodent models; not direct human clinical efficacy."
+      ],
       "preserved_original": true
     },
     {
@@ -4333,11 +4348,14 @@
       "relation_type": "ACTIVE_VITAMIN_D_REGULATION",
       "normalized_relation_type": "ACTIVE_VITAMIN_D_REGULATION",
       "source_id": [
-        "SRC_FGF23_2023_REVIEW"
+        "SRC_FGF23_2023_REVIEW",
+        "SRC_FGF23_VITD_2003"
       ],
-      "evidence_grade": "U",
-      "evidence_status": "PENDING_REVIEW",
-      "validation_notes": [],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_PRIMARY_PRECLINICAL_STUDY",
+      "validation_notes": [
+        "Primary experimental evidence supports FGF23 effects on phosphate handling and vitamin D metabolism in rodent models; not direct human clinical efficacy."
+      ],
       "preserved_original": true
     },
     {
