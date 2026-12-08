@@ -1,0 +1,33 @@
+{
+  "record_id": "BTC-MARKET-OBS-20261209-001",
+  "evidence_state": "EXCHANGE_OBSERVED",
+  "source": "Binance Spot public market-data connector",
+  "symbol": "BTCUSDT",
+  "venue": "Binance",
+  "quote_asset": "USDT",
+  "observed_at_utc": "2026-12-08T20:52:51.009Z",
+  "observed_at_asia_bangkok": "2026-12-09T03:52:51.009+07:00",
+  "window": "rolling_24h",
+  "values": {
+    "last_price": "47523.32000000",
+    "price_change": "-81.92000000",
+    "price_change_percent": "-0.172",
+    "weighted_average_price": "47282.74597741",
+    "open_price": "47605.24000000",
+    "high_price": "48168.00000000",
+    "low_price": "46191.05000000",
+    "base_volume_btc": "28046.10220000",
+    "quote_volume_usdt": "1326096725.97897500",
+    "trade_count": 4729310
+  },
+  "interpretation": "One Binance BTCUSDT rolling 24-hour market observation. Exchange-specific; not a global reference price or personal portfolio valuation.",
+  "execution": "READ_ONLY",
+  "trade_or_order_placed": false,
+  "account_or_wallet_data_accessed": false,
+  "limitations": [
+    "USDT is the quote asset",
+    "Rolling 24-hour window, not UTC-day OHLCV",
+    "Single exchange venue",
+    "Not a recommendation to buy or sell"
+  ]
+}
