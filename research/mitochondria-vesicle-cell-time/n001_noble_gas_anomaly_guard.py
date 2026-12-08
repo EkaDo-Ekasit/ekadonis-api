@@ -1,12 +1,16 @@
 """N001 synthetic anomaly guard for noble-gas QC. SIMULATION_ONLY; no instrument control."""
 from __future__ import annotations
-from math import isfinite
+from math import isfinite, isclose
 
 def _num(x):
     return isinstance(x,(int,float)) and not isinstance(x,bool) and isfinite(x)
 
 def _issue(code, severity, evidence):
     return {"code":code,"severity":severity,"evidence":evidence}
+
+def _exceeds(value, limit):
+    """Treat floating-point representations of the exact boundary as equal."""
+    return value > limit and not isclose(value, limit, rel_tol=1e-12, abs_tol=0.0)
 
 def check_isotope_interference(record):
     """Require explicit interference assessment and a documented correction or HOLD."""
@@ -40,7 +44,7 @@ def check_calibration_drift(record):
     if den<=0:
         return [_issue("NG_CALIBRATION_DRIFT_POSITIONS_INVALID","HIGH",{})]
     slope=sum((x-xm)*(r-rm) for x,r in zip(xs,rs))/den
-    if abs(slope)>limit:
+    if _exceeds(abs(slope),limit):
         out.append(_issue("NG_CALIBRATION_DRIFT_DETECTED","HIGH",{
             "residual_slope_per_position":slope,"limit":limit,
             "first_residual":rs[0],"last_residual":rs[-1]}))
@@ -54,7 +58,7 @@ def check_inventory_balance(record):
     if any(not _num(record.get(k)) or record[k]<0 for k in keys):
         return [_issue("NG_INVENTORY_BALANCE_INPUT_INVALID","HIGH",{})]
     residual=record["measured_inflow_mol"]-record["measured_outflow_mol"]-record["measured_accumulation_mol"]
-    if abs(residual)>record["tolerance_mol"]:
+    if _exceeds(abs(residual),record["tolerance_mol"]):
         return [_issue("NG_INVENTORY_BALANCE_RESIDUAL","HIGH",{
             "unexplained_residual_mol":residual,"tolerance_mol":record["tolerance_mol"],
             "interpretation":"UNEXPLAINED_BALANCE_DEFICIT_OR_SURPLUS; NOT_PROOF_OF_PHYSICAL_LEAK"})]
