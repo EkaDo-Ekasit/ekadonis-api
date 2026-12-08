@@ -217,8 +217,9 @@
   "board": {
     "type": "GitHub Issue discussion board",
     "issue_title": "N001 Provider Integration Registry — Connectors, Missing Services, and Cross-Room Intake",
-    "issue_number": 9,
-    "purpose": "Track connector states, intake requests, validation gates, and append-only integration changes."
+    "issue_number": 8,
+    "purpose": "Track connector states, intake requests, validation gates, and append-only integration changes.",
+    "url": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/8"
   },
   "related_resources": [
     "reference/ACQUISITION_MANIFEST.json",
