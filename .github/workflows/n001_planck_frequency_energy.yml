@@ -28,6 +28,6 @@ jobs:
         with:
           python-version: "3.12"
       - name: Run focused regression tests
-        run: python -m unittest tests/test_planck_frequency_energy.py -v
+        run: python -m unittest discover -s tests -p "test_planck_frequency_energy.py" -v
       - name: Validate reference dataset
         run: python scripts/validate_planck_frequency_energy.py
