@@ -49,3 +49,16 @@ The account's private `EkaDo-Ekasit/ForyouMyson` repository already contains `ca
 ## Governance
 
 `ADD_MORE_NEVER_ERASE`; `VERIFY_BEFORE_INTEGRATION`; `UNKNOWN_SOURCE=HOLD`; `SIMULATION_ONLY`; `NO_VERSION`.
+
+## N001 room and discussion routing
+
+Metadata-only routes cover the six registered N001 rooms:
+
+- M01 Space Station Survival — basic energy and units
+- M02 STARLIGHT ONE — optical frequency and photon energy
+- M03 NEBULA BRAIN — dimensional analysis and computation
+- M04 ERA LOST ARCHIVE — append-only lineage archive
+- M05 Science Lab — formula and regression validation
+- M06 Cosmic Exploration — conceptual cross-reference
+
+All routes are reference metadata only; no room write or automatic fanout is performed. The related Slack destination is `#n001-anomaly-validation`; any message remains a draft pending user review.
