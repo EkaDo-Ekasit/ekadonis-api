@@ -1,0 +1,59 @@
+{
+  "record_id": "N001-REFERENCE-ACQUISITION-2026-12-08",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "status": "ACQUISITION_PIPELINE_AUTHORED; SOURCE_BINARY_DOWNLOAD_NOT_YET_VERIFIED",
+  "repository": "EkaDo-Ekasit/ekadonis-api",
+  "branch": "n001-bridge-live",
+  "assets": {
+    "rhnumts2_original_workbook": {
+      "filename": "12864_2011_3668_MOESM1_ESM.XLS",
+      "source_doi": "10.1186/1471-2164-12-517",
+      "assembly": "hg18",
+      "source_url_primary": "https://link.springer.com/content/supplementary/10.1186/1471-2164-12-517/MediaObjects/12864_2011_3668_MOESM1_ESM.XLS",
+      "source_url_fallback": "https://bmcgenomics.biomedcentral.com/counter/download/10.1186/1471-2164-12-517-s1.xls",
+      "expected_size_bytes_approx": 294912,
+      "expected_records": {"hsp_fragments": 766, "assembled_loci": 585},
+      "coordinate_policy": "Preserve original hg18 nuclear coordinates and rCRS coordinates unchanged; never overwrite with lifted coordinates."
+    },
+    "grch38_p14": {
+      "assembly_accession": "GCF_000001405.40",
+      "assembly_name": "GRCh38.p14",
+      "provider": "NCBI Datasets",
+      "include": ["genome", "seq-report"],
+      "expected_files": [
+        "GCF_000001405.40_GRCh38.p14_genomic.fna",
+        "sequence_report.jsonl",
+        "md5sum.txt",
+        "assembly_data_report.jsonl"
+      ],
+      "storage_policy": "Do not commit multi-gigabyte FASTA to ordinary Git history. Store as a checksummed workflow artifact or approved large-object store; keep accession, sequence report, checksum and acquisition log in Git."
+    }
+  },
+  "workflow": ".github/workflows/n001-reference-acquisition.yml",
+  "artifact_name": "N001-reference-acquisition-GCF_000001405.40",
+  "artifact_retention_days": 14,
+  "validation_gates": [
+    "Workbook file signature must be OLE Compound File (D0 CF 11 E0 A1 B1 1A E1).",
+    "Workbook must be readable as XLS and contain expected sheets/columns; preserve original bytes and compute SHA-256.",
+    "NCBI package must identify accession GCF_000001405.40 and assembly GRCh38.p14.",
+    "Validate md5sum.txt and compute SHA-256 for genomic FASTA and sequence report.",
+    "Record all sequence accessions, lengths and assembly roles from sequence_report.jsonl.",
+    "No RHNumtS liftover, candidate alignment, NUMT exclusion or genomic-origin promotion is implied by acquisition."
+  ],
+  "status_flags": {
+    "original_workbook_download": "PENDING_WORKFLOW_EXECUTION",
+    "full_grch38_p14_download": "PENDING_WORKFLOW_EXECUTION",
+    "sequence_integrity": "NOT_RUN",
+    "hg18_to_grch38_liftover": "NOT_RUN",
+    "mdp_alignment": "NOT_RUN",
+    "numt_exclusion": "NOT_PASSED",
+    "genomic_origin": "U_HOLD"
+  },
+  "source_notes": [
+    "RHNumtS.2 was built against hg18 and includes 766 HSP fragments assembled into 585 loci.",
+    "GRCh38.p14 is GCF_000001405.40; NCBI Datasets packages genomic FASTA and sequence reports.",
+    "The existing hg19 and GRCh38-labelled BED derivatives are separate derivative resources and are not substitutes for the original workbook."
+  ]
+}
