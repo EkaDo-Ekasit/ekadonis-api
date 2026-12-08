@@ -160,11 +160,14 @@ function updateDetail(){
 }
 function simulate(){
  const steps=Number($("steps").value), s=Object.fromEntries(model.nodes.map(n=>[n.id,0]));
+ const selectedPath=model.pathways.find(p=>p.id===$("pathway").value);
+ const simulationEdges=selectedPath?model.edges.filter(e=>selectedPath.nodes.includes(e.from)&&selectedPath.nodes.includes(e.to)):model.edges;
+ const activeIds=selectedPath?new Set(selectedPath.nodes):new Set(model.nodes.map(n=>n.id));
  for(let t=0;t<steps;t++){
   const next={};
   for(const n of model.nodes){
-   let total=n.id===selected?1:0;
-   for(const e of model.edges)if(e.to===n.id)total+=e.sign*.25*s[e.from];
+   let total=n.id===selected&&activeIds.has(n.id)?1:0;
+   for(const e of simulationEdges)if(e.to===n.id)total+=e.sign*.25*s[e.from];
    next[n.id]=Math.max(-1,Math.min(1,.75*s[n.id]+.25*Math.tanh(total)));
   }
   Object.assign(s,next);
@@ -172,7 +175,7 @@ function simulate(){
  states=s;activeNodes=new Set(Object.keys(s).filter(k=>Math.abs(s[k])>.015));
  activeEdges=new Set(model.edges.filter(e=>Math.abs(s[e.from])>.01||Math.abs(s[e.to])>.01).map(e=>e.from+"->"+e.to));
  const top=Object.entries(s).filter(([k,v])=>k!==selected&&Math.abs(v)>.01).sort((a,b)=>Math.abs(b[1])-Math.abs(a[1])).slice(0,4);
- $("simSummary").textContent="Input +1 at "+selected+"; after "+steps+" steps. Most responsive nodes: "+(top.map(([k,v])=>k+" ("+(v>0?"+":"")+v.toFixed(2)+")").join(", ")||"no propagated states")+".";
+ $("simSummary").textContent="Input +1 at "+selected+(selectedPath?" within "+selectedPath.id:" across the full graph")+"; after "+steps+" steps. Most responsive nodes: "+(top.map(([k,v])=>k+" ("+(v>0?"+":"")+v.toFixed(2)+")").join(", ")||"no propagated states")+".";
  $("modeStatus").textContent="Illustrative perturbation · "+steps+" steps";render();
 }
 function clearStates(){states={};activeNodes.clear();activeEdges.clear();$("modeStatus").textContent="Qualitative graph";$("simSummary").textContent="Simulation cleared.";render();}
