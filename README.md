@@ -142,3 +142,8 @@ See the governance charter for the complete action matrix and current observed s
 - [Assembly record](echo/heart/assembly/NEBULA_HEART_TIME_SYMPHONY_ASSEMBLED_2026-12-08.md) — six-layer research architecture and connector permission boundaries.
 - [Machine-readable system manifest](echo/heart/assembly/NEBULA_HEART_TIME_SYMPHONY_SYSTEM_MANIFEST_2026-12-08.json) — rooms, species firewall, temporal order, evidence classes and capability snapshot.
 - [Proposed species-firewall SQL addendum](supabase/schema/nebula_heart_echo_firewall_addendum_proposed.sql) — design only; not applied to Supabase.
+
+
+## N001 Time Awareness — philosophical and engineering layer
+- [Architecture and safety contract](research/time-awareness/README.md) — time as the organizing axis, sati as observability, jhāna as an analogy for user-controlled thought rhythm, and intuition as an evidence-bearing hypothesis. Reuses existing Time Echo and NPC provenance; simulation only.
+- [Machine-readable manifest](research/time-awareness/N001_TIME_AWARENESS_MODEL.json) — versionless, append-only model with six metadata-only room routes and no automatic fanout.
