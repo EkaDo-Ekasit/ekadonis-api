@@ -23,4 +23,4 @@ jobs:
       - name: Run structural audit
         run: python tools/audit_liver_atlas.py
       - name: Run synthetic tests
-        run: python -m unittest tests/test_liver_atlas.py -v
+        run: python -m unittest discover -s tests -p 'test_liver_atlas.py' -v
