@@ -100,3 +100,18 @@ DISCOVER -> PERMISSION -> CAPTURE -> PRESERVE -> NORMALIZE -> VALIDATE -> ANALYZ
 - Enhanced RUN034 #9 / ID 48047050790 is now IN_PROGRESS, currently downloading the exact mm9 reference package.
 - The run includes FANTOM5 mm9 enhancer GRanges extraction and FOCS candidate enhancer-promoter ID cross-reference.
 - No enhancer coordinates are reported PASS until the workflow artifact is completed and inspected.
+
+
+## RUN035 + multi-platform audit — 2026-12-08T18:17:00+07:00
+- Added separate human HESTA gene nucleotide workflow RUN035 for GSM9629291 / GRCh38.p12 / GCF_000001405.38.
+- RUN035 #1 / 48048390929 IN_PROGRESS; RUN035 #2 / 48048398751 PENDING. No human feature PASS count yet.
+- RUN034 enhanced FANTOM5 mm9 #9 / 48047050790 IN_PROGRESS at reference-package download. No enhancer PASS count yet.
+- External FOCS page identifies mouse FANTOM5 enhancer positions as mm9 GRangesList; interaction README defines 15 columns but no coordinate convention. Raw FOCS positions remain unsliced; GRanges positions use native 1-based closed semantics.
+- HESTA GSM9629291 is CS12-13 Embryo1 Section2; public processed H5AD is 199.0 MB and GEF is 5.1 GB; GEO says raw reads are not provided. RUN035 reads H5AD var feature identifiers only and validates mapped NCBI gene intervals; no enhancer/peak inference from spatial RNA.
+- At base commit a297a1ad, branch audit #1287, cardiac evidence integrity #199 and retrospective audit #205 all succeeded. Newer runs triggered by RUN035 commits were in progress at snapshot.
+- Supabase: one free organization, zero projects. No project created; awaiting user-selected organization, project name and region before cost quote.
+- Slack: no workspace or accessible channel returned; no post sent.
+- Gmail: 4 matching project-keyword threads; search only, no mailbox changes. Outlook: 0 matches.
+- Spotify: exact plugin search returned no Spotify integration. Apple Music actions support catalog search and track metadata only, not playlist creation/editing.
+- Binance: connector exposes read-only public market data only; no order-placement action available.
+- No playlist changes, trades, mail sends, Slack posts, Supabase project creation, biological operations or main-branch writes.
