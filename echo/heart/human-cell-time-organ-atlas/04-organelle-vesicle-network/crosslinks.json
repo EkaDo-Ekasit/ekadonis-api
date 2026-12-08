@@ -813,6 +813,28 @@
         "Use explicit wet/dry basis and absolute pressure; gas composition must close within uncertainty.",
         "No inference of H2 as vesicle cargo."
       ]
+    },
+    {
+      "from": "ARGON_INDUSTRIAL_RECOVERY",
+      "to": "ARGON_GAS_COMPOSITION",
+      "type": "INDUSTRIAL_STREAM_CHARACTERIZATION",
+      "from_node_id": "N001:NODE:ARGON_INDUSTRIAL_RECOVERY",
+      "to_node_ids": [
+        "N001:NODE:ARGON_GAS_COMPOSITION"
+      ],
+      "source_id": [
+        "SRC_ARGON_USGS_ISOTOPES",
+        "SRC_ARGON_USGS_40AR39AR",
+        "SRC_ARGON_INDUSTRIAL_AIR_SEPARATION",
+        "SRC_ARGON_GEOCHRONOLOGY_REVIEW_2025",
+        "SRC_ARGON_USGS_REFERENCE_STANDARDS",
+        "SRC_ARGON_CLINICAL_SYSTEMATIC_REVIEW_2024"
+      ],
+      "evidence_status": "GOVERNMENT_TECHNICAL_REFERENCE",
+      "validation_status": "STRUCTURAL_LINK_ONLY",
+      "validation_notes": [
+        "Separation/rectification is recovery, not synthesis."
+      ]
     }
   ],
   "global_constraints": [
@@ -949,6 +971,23 @@
         "SRC_ISO7383_2_2024"
       ],
       "semantic_limit": "Offline QC architecture only; gross H2 production/uptake are separate streams; molecular hydrogenase evidence is not gas flux; no local experimental validation."
+    },
+    {
+      "cycle_id": "N001-ARGON-RESEARCH-2026-12-08",
+      "date": "2026-12-08",
+      "review_status": "APPENDED; ARGON_ATLAS_ENGINE_SCHEMA_TESTS_AND_WORKFLOW_AUTHORED",
+      "engine": "research/mitochondria-vesicle-cell-time/n001_argon_data_validation.py",
+      "atlas": "research/mitochondria-vesicle-cell-time/ARGON_RESEARCH_ATLAS_2026-12-08.json",
+      "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/16",
+      "source_ids": [
+        "SRC_ARGON_USGS_ISOTOPES",
+        "SRC_ARGON_USGS_40AR39AR",
+        "SRC_ARGON_INDUSTRIAL_AIR_SEPARATION",
+        "SRC_ARGON_GEOCHRONOLOGY_REVIEW_2025",
+        "SRC_ARGON_USGS_REFERENCE_STANDARDS",
+        "SRC_ARGON_CLINICAL_SYSTEMATIC_REVIEW_2024"
+      ],
+      "interpretation": "Argon is a noble element recovered from air streams; bulk gas, inventory, isotope ratios and biological evidence remain separate."
     }
   ]
 }
