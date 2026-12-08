@@ -1,0 +1,59 @@
+{
+  "audit_date": "2026-12-08",
+  "assembly": "mm9",
+  "assembly_alias": "NCBI37 / GRCm37",
+  "reference_source": "UCSC mm9 chromosome sizes",
+  "reference_url": "https://hgdownload.soe.ucsc.edu/goldenPath/mm9/bigZips/mm9.chrom.sizes",
+  "reference_file_sha256": "5737a0a2a5eb712bba0e33565e8d6f2c68c9b89bcfa992dc22da0c8def5e8dce",
+  "reference_file_bytes": 584,
+  "reference_contigs": 35,
+  "coordinate_records_checked": 56701,
+  "passed": 56701,
+  "hold_or_failed": 0,
+  "quality_gate": "PASS",
+  "input_summaries": {
+    "peak_coordinates.tsv": {
+      "records": 41063,
+      "pass": 41063,
+      "unknown_contig": 0,
+      "invalid_or_out_of_bounds": 0
+    },
+    "macs_peak_coordinates.tsv": {
+      "records": 15638,
+      "pass": 15638,
+      "unknown_contig": 0,
+      "invalid_or_out_of_bounds": 0
+    }
+  },
+  "macs_bed_reconciliation": {
+    "ISL1_ChIP": {
+      "macs_valid_intervals": 2499,
+      "bed_valid_intervals": 2499,
+      "exact_interval_matches_after_normalization": 2499,
+      "macs_only": 0,
+      "bed_only": 0
+    },
+    "JMJD3_ChIP": {
+      "macs_valid_intervals": 13139,
+      "bed_valid_intervals": 12135,
+      "exact_interval_matches_after_normalization": 12135,
+      "macs_only": 1004,
+      "bed_only": 0
+    }
+  },
+  "coordinate_rules": {
+    "GEO_BED": "0-based, half-open [start,end)",
+    "MACS_XLS": "1-based, closed [start,end]; normalized to [start-1,end)"
+  },
+  "limitations": [
+    "Validates contig identity and interval bounds against the mm9 assembly; does not perform base-by-base sequence alignment.",
+    "No liftover to mm10/mm39 was performed.",
+    "Raw source coordinates are preserved; normalized coordinates are additional audit fields.",
+    "Day-5 CPC and Day-7 EB remain separate biological strata."
+  ],
+  "external_references": [
+    "https://genome.ucsc.edu/FAQ/FAQformat.html",
+    "https://macs3-project.github.io/MACS/docs/callpeakxls.html",
+    "https://hgdownload.soe.ucsc.edu/goldenPath/mm9/chromosomes/"
+  ]
+}
