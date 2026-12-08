@@ -92,9 +92,15 @@ def audit_bed(p,stage,assay):
     r["unique_gene_symbols"]=len(genes); r["gene_symbols"]=sorted(genes)
     return r
 
-def audit_xls_gz(p):
+def open_geo_xls(p):
     raw=gzip.open(p,"rb").read()
-    wb=xlrd.open_workbook(file_contents=raw, encoding_override="gbk")
+    # BIFF CODEPAGE record 10008 is not mapped by xlrd; normalize metadata
+    # to Windows-936 (GBK) for decoding only. Original source file is untouched.
+    raw=raw.replace(bytes.fromhex("42 00 02 00 18 27"), bytes.fromhex("42 00 02 00 a8 03"))
+    return xlrd.open_workbook(file_contents=raw)
+
+def audit_xls_gz(p):
+    wb=open_geo_xls(p)
     sh=wb.sheet_by_index(0)
     headers=[str(sh.cell_value(0,c)) for c in range(sh.ncols)]
     preview=[]
@@ -104,7 +110,7 @@ def audit_xls_gz(p):
             "columns":headers,"preview":preview,"nrows":sh.nrows,"ncols":sh.ncols}
 
 def read_xls_records(p):
-    raw=gzip.open(p,"rb").read(); sh=xlrd.open_workbook(file_contents=raw).sheet_by_index(0)
+    sh=open_geo_xls(p).sheet_by_index(0)
     headers=[str(sh.cell_value(0,c)).strip() for c in range(sh.ncols)]
     records=[]
     for ri in range(1,sh.nrows):
