@@ -230,3 +230,35 @@ Policy: ADD_MORE_NEVER_ERASE / VERIFY_BEFORE_INTEGRATION
 - Cardiac evidence integrity run #160: QUEUED at snapshot.
 - RUN034 nucleotide audit run #1: QUEUED at snapshot.
 - Prior branch audit #1243, cardiac evidence #155, and retrospective integrity #161 on head b8d46074f3ce9db95d7be238fa5cc7098aae1e48: SUCCESS.
+
+
+## ECHO RESULT ADDENDUM — Base nucleotide audit RUN034
+Recorded: 2026-12-08 18:07:27 +07
+Workflow run #1: 48045900876 — SUCCESS
+Artifact: n001-nucleotide-audit-run034
+Artifact digest: sha256:6d295585612b6782dd03a179275bf62259bb5c45aef872a3f15592f474a92832
+Artifact URL: https://github.com/EkaDo-Ekasit/ekadonis-api/actions/runs/48045900876
+
+### Verified against exact mouse reference sequence
+Reference: NCBI GCF_000001635.18 / NCBI37 / MGSCv37 / mm9
+- Sequence report accessions matched to FASTA: 305.
+- Peak intervals: 41,063 / 41,063 exact reference slices passed.
+  - GSE81815 Day-5 CPC ATAC: 26,429.
+  - GSE79699 Day-7 cardiac EB ISL1 ChIP: 2,499.
+  - GSE79699 Day-7 cardiac EB JMJD3 ChIP: 12,135.
+- NCBI GFF3 gene intervals: 26,812 / 26,812 exact reference slices passed.
+- Positional gene-body overlap rows: 26,646; these are positional only, not causal enhancer links.
+- No unknown-sequence, out-of-bounds, or interval-length mismatch records in the audited BED/gene rows.
+- Sequence inventory includes 21 nuclear assembled chromosomes, mitochondrial sequence, unlocalized scaffolds, unplaced scaffolds and alternate scaffolds. Total sequence report entries: 305.
+
+### Still HOLD
+- GSE126400 Day-5 CPC ISL1 ChIP: raw source file SHA-256 recorded, but coordinate convention unresolved; zero coordinate rows interpreted.
+- Historical 1,004 JMJD3 MACS-only intervals remain unresolved.
+- No cross-species coordinate join; human HESTA stays on GRCh38.p12.
+- The base artifact does not yet include FANTOM5 enhancer positions.
+
+### FANTOM5 / FOCS follow-up
+- Added FANTOM5 mm9 enhancer GRanges extractor and FOCS mouse mm9 enhancer-promoter candidate-link source.
+- Enhanced workflow run #7 / ID 48046607782 was PENDING at this board snapshot.
+- Its planned outputs include enhancer-to-reference nucleotide hashes, peak-to-enhancer positional overlaps, and FOCS candidate enhancer-promoter links.
+- FOCS associations remain INFERRED_CANDIDATE_LINK, not causal proof.
