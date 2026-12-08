@@ -272,6 +272,40 @@
       ],
       "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/8",
       "appended": true
+    },
+    {
+      "relation_id": "N001:REL:03:MASTER_SYSTEM_MAP_20261208",
+      "from_node_id": "N001:NODE:ATP",
+      "to_node_ids": [
+        "N001:NODE:AMP",
+        "N001:NODE:ADP",
+        "N001:NODE:NA_K_ATPASE",
+        "N001:NODE:CA2_PLUS",
+        "N001:NODE:PHOSPHATE"
+      ],
+      "type": "ENERGY_AND_ION_HOMEOSTASIS_INDEX",
+      "evidence_status": "RESEARCH_INDEX_AND_STRUCTURAL_CROSS_LINK; INDIVIDUAL_CLAIMS_RETAIN_SOURCE_GRADES",
+      "validation_status": "SOURCE_ANCHORED_INDEX; NOT_CAUSAL_VALIDATION",
+      "validation_notes": [
+        "See research/mitochondria-vesicle-cell-time/HUMAN_MITO_ORGAN_CELLTIME_RESEARCH_ATLAS_2026-12-08.md and matching JSON.",
+        "External references are indexed; dataset-specific reanalysis and primary-study validation remain task-dependent.",
+        "Do not infer causal pathway, clinical efficacy, MDP vesicle cargo, or sample-specific genomic origin from this structural link.",
+        "Preserve original source terms and all prior room records."
+      ],
+      "resource_paths": [
+        "research/mitochondria-vesicle-cell-time/HUMAN_MITO_ORGAN_CELLTIME_MASTER_MAP_2026-12-08.json",
+        "research/mitochondria-vesicle-cell-time/HUMAN_MITO_ORGAN_CELLTIME_RESEARCH_ATLAS_2026-12-08.md"
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/9",
+      "source_id": [
+        "SRC_MDP_2024_PMC10838678",
+        "SRC_MDP_CONSERVATION_2023",
+        "SRC_HCA_PORTAL",
+        "SRC_NCBI_CALCIUM_PHOSPHATE",
+        "SRC_MAM_REVIEW_2025"
+      ],
+      "appended": true
     }
   ],
   "global_constraints": [
