@@ -128,5 +128,23 @@
       "message_state": "DRAFT_PENDING_USER_REVIEW",
       "automatic_post": false
     }
-  ]
+  ],
+  "unclassified_numeric_series": {
+    "record_id": "N001-PLANCK-FREQUENCY-ENERGY-UNCLASSIFIED-SERIES-001",
+    "raw_values": [
+      "11.61",
+      "11.67",
+      "11.71",
+      "11.76"
+    ],
+    "unit": null,
+    "variable": null,
+    "measurement_context": null,
+    "source": null,
+    "timestamp": null,
+    "status": "UNKNOWN_SOURCE_HOLD",
+    "processing": "PRESERVE_ONLY_NO_PHYSICAL_INTERPRETATION",
+    "energy_calculation_permitted": false,
+    "note": "Values supplied adjacent to the Planck-frequency-energy request. No unit or semantic role was specified; do not treat as Hz, THz, eV, wavelengths, measured observations, or calculated outputs until clarified."
+  }
 }
