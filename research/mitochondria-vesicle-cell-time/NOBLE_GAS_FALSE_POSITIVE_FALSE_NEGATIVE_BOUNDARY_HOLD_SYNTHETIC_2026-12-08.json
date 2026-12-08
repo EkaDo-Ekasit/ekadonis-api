@@ -1,0 +1,44 @@
+{
+  "suite_id": "N001-NOBLE-GAS-FP-FN-BOUNDARY-HOLD-SYNTH-001",
+  "dataset_class": "SYNTHETIC_TEST_DATA",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "not_real_measurements": true,
+  "purpose": "Test sensitivity, specificity, threshold edges and HOLD routing; no lab limits implied.",
+  "test_groups": [
+    {
+      "id": "FP-CLEAN-CONTROLS",
+      "goal": "Clean synthetic records must not trigger anomaly flags",
+      "count": 4
+    },
+    {
+      "id": "FN-INJECTED-FAULTS",
+      "goal": "Injected faults must trigger expected anomaly flags",
+      "count": 4
+    },
+    {
+      "id": "BOUNDARY-EXACT",
+      "goal": "Values exactly at inclusive tolerance boundary must be accepted",
+      "count": 3
+    },
+    {
+      "id": "BOUNDARY-OVER",
+      "goal": "Values infinitesimally outside tolerance must be flagged",
+      "count": 3
+    },
+    {
+      "id": "HOLD-PROPAGATION",
+      "goal": "Unresolved provenance and integrity HOLD must reach all six rooms without promotion",
+      "count": 6
+    }
+  ],
+  "acceptance": {
+    "clean_controls_false_positive_count": 0,
+    "injected_fault_false_negative_count": 0,
+    "boundary_exact_must_not_flag": true,
+    "boundary_over_must_flag": true,
+    "hold_receipts_expected": 6,
+    "hold_must_not_auto_release": true,
+    "missing_provenance_must_remain_hold": true
+  }
+}
