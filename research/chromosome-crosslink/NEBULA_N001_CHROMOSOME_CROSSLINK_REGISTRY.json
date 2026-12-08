@@ -3,8 +3,8 @@
   "project": "NEBULA N-001",
   "root": "1co-TGPSC-Hold",
   "branch": "n001-bridge-live",
-  "event_id": "ECHO-MULTIPLATFORM-SPECIES-FIREWALL-RUN035",
-  "event_time": "2026-12-08T18:17:00+07:00",
+  "event_id": "ECHO-RUN034-RUN035-ARTIFACT-READBACK",
+  "event_time": "2026-12-08T18:24:12+07:00",
   "timezone": "Asia/Bangkok",
   "mode": [
     "RESEARCH_ONLY",
@@ -149,7 +149,7 @@
       "use": "Processed file metadata, traceable feature identifiers, and genome assembly declaration."
     }
   ],
-  "status": "MOUSE_GENE_AND_PEAK_BASE_AUDIT_PASS; MOUSE_FANTOM5_ENHANCER_AUDIT_IN_PROGRESS; HUMAN_HESTA_GENE_AUDIT_IN_PROGRESS; NO_CROSS_SPECIES_JOIN",
+  "status": "MOUSE_MM9_GENE_PEAK_ENHANCER_NUCLEOTIDE_AUDIT_PASS; HUMAN_HESTA_GENE_FEATURE_AUDIT_PARTIAL_WITH_HOLD; NO_CROSS_SPECIES_JOIN",
   "dataset_assembly_links": [
     {
       "link_id": "DATASET_ASSEMBLY_GSE126400",
@@ -332,6 +332,27 @@
       "files": 1364,
       "folders_including_root": 153,
       "related_paths_indexed": 176
+    },
+    {
+      "event_id": "ECHO-RUN034-RUN035-ARTIFACT-READBACK",
+      "recorded_at": "2026-12-08T18:24:12+07:00",
+      "source": "GitHub Actions artifact readback",
+      "mouse": {
+        "assembly": "GCF_000001635.18",
+        "peaks_pass": 41063,
+        "genes_pass": 26812,
+        "enhancers_pass": 44459,
+        "peak_enhancer_positional_overlaps": 4194,
+        "focs_candidate_links": 47971,
+        "focs_exact_enhancer_id_matches": 0
+      },
+      "human": {
+        "assembly": "GCF_000001405.38",
+        "features": 35421,
+        "exact_gene_matches_pass": 19236,
+        "unmatched_or_ambiguous_hold": 16185
+      },
+      "policy": "NO_CROSS_SPECIES_COORDINATE_JOIN; ROOM_IDS_NOT_INFERRED"
     }
   ],
   "completed_or_partially_resolved_components": [
@@ -402,12 +423,28 @@
     "enhanced_run": {
       "workflow_run_id": 48047050790,
       "workflow_run_url": "https://github.com/EkaDo-Ekasit/ekadonis-api/actions/runs/48047050790",
-      "status": "IN_PROGRESS_REFERENCE_PACKAGE_DOWNLOAD",
+      "status": "SUCCESS",
       "added_sources": [
         "FANTOM5 mouse mm9 enhancer GRangesList",
         "FOCS mouse mm9 enhancer-promoter interaction table"
       ],
-      "coordinate_policy": "GRANGES_NATIVE_1_BASED_CLOSED; FOCS_RAW_COORDINATES_RETAINED_NOT_SLICED"
+      "coordinate_policy": "GRANGES_NATIVE_1_BASED_CLOSED; FOCS_RAW_COORDINATES_RETAINED_NOT_SLICED",
+      "artifact_id": 16162886927,
+      "artifact_sha256": "86e51337b8192315f5fbb300a0c037256dcc27b7916dbe5763f58612f6e149ea",
+      "counts": {
+        "peak_intervals_pass": 41063,
+        "gene_intervals_pass": 26812,
+        "enhancer_intervals_pass": 44459,
+        "peak_enhancer_positional_overlaps": 4194,
+        "focs_candidate_links": 47971,
+        "focs_exact_enhancer_id_matches": 0,
+        "sequence_accessions_verified": 305
+      },
+      "holds": [
+        "GSE126400 coordinate convention unresolved; zero intervals interpreted",
+        "1,004 historical JMJD3 MACS-only intervals unresolved",
+        "FOCS candidate links are not sequence-validated enhancer ID matches"
+      ]
     }
   },
   "dataset_link_matrix": "research/chromosome-crosslink/SPECIES_FIREWALL_DATASET_LINKS_RUN034.tsv",
@@ -424,8 +461,8 @@
     "nuclear_chromosomes_in_summary": 21,
     "source_peak_intervals": 41063,
     "gene_body_overlap_rows": 26646,
-    "room_ids": "NOT_PRESENT; NOT_INFERRED",
-    "detailed_interval_records": "GitHub Actions artifact n001-nucleotide-audit-run034 from run 48045900876"
+    "room_ids": "NOT_INVENTORIED; DO_NOT_INFER",
+    "detailed_interval_records": "GitHub Actions artifact n001-nucleotide-audit-run034 from run 48047050790; includes RefSeq sequence accession and per-feature interval/hash"
   },
   "last_action_snapshot": {
     "branch_head_before_snapshot_commit": "02df69eb578dea957341575c51f20cf8ff21e6a5",
@@ -483,13 +520,22 @@
         "reference_accession": "GCF_000001405.38",
         "exact_id_match_only": true,
         "ambiguous_or_unmatched": "HOLD",
-        "status": "RUN035_IN_PROGRESS_NO_PASS_COUNTS_YET",
+        "status": "RUN035_RUN1_ARTIFACT_READBACK_19236_PASS_16185_HOLD; RUN2_IN_PROGRESS",
         "workflow_run_ids": [
           48048390929,
           48048398751
-        ]
+        ],
+        "run1_artifact_id": 16162616795,
+        "counts": {
+          "h5ad_features": 35421,
+          "exact_unambiguous_gene_matches": 19236,
+          "exact_reference_slice_pass": 19236,
+          "unmatched_or_ambiguous_hold": 16185,
+          "reference_sequence_accessions": 594
+        }
       }
     },
     "policy": "NO_CROSS_SPECIES_COORDINATE_JOIN_OR_LIFTOVER"
-  }
+  },
+  "artifact_readback_path": "research/chromosome-crosslink/RUN034_RUN035_NUCLEOTIDE_ARTIFACT_READBACK_2026-12-08.md"
 }
