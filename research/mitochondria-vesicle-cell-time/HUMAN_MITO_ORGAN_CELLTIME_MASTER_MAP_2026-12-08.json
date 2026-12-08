@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; AMINO_ACID_BIOSYNTHESIS_ATLAS_APPENDED; SAMPLE_FLUX_UNMEASURED",
+  "status": "APPEND_ONLY; CO2_WATER_O2_PHOTOSYNTHESIS_ATLAS_APPENDED",
   "original_terms_preserved": [
     "Humanin",
     "SHLP1–6",
@@ -52,7 +52,8 @@
     "ต่อมหมวกไต",
     "รก",
     "สังเคราะห์กรดอะมิโน",
-    "Amino Acid Biosynthesis"
+    "Amino Acid Biosynthesis",
+    "สังเคราะห์O2จากCO2"
   ],
   "normalized_terms": [
     {
@@ -196,6 +197,11 @@
       "original": "สังเคราะห์กรดอะมิโน",
       "normalized": "AMINO_ACID_BIOSYNTHESIS",
       "status": "APPENDED_RESEARCH_MODULE"
+    },
+    {
+      "original": "สังเคราะห์O2จากCO2",
+      "normalized": "OXYGENIC_PHOTOSYNTHESIS_WITH_DISTINCT_WATER_OXIDATION_AND_CO2_FIXATION",
+      "status": "SCIENTIFICALLY_DISAMBIGUATED; ORIGINAL_TERM_PRESERVED"
     }
   ],
   "rooms": {
@@ -207,7 +213,8 @@
       "MTRNR2L paralogs",
       "epigenetic regulation",
       "species firewall for bird data",
-      "amino-acid biosynthesis gene/pathway annotation; enzyme variants and regulation"
+      "amino-acid biosynthesis gene/pathway annotation; enzyme variants and regulation",
+      "photosynthetic gene/genome context; chloroplast and cyanobacterial species firewall; isotope tracing of oxygen atom origin"
     ],
     "02-mitochondrial-peptide-atlas": [
       "Humanin",
@@ -217,7 +224,8 @@
       "mitochondrial genetic code",
       "peptide assay",
       "AMP ambiguity hold",
-      "amino-acid substrate pool for peptide translation; distinct from amino-acid biosynthesis"
+      "amino-acid substrate pool for peptide translation; distinct from amino-acid biosynthesis",
+      "photosynthetic organisms are a separate comparative-biology branch; no human MDP inference"
     ],
     "03-energy-ion-homeostasis": [
       "glucose",
@@ -229,7 +237,8 @@
       "Ca2+",
       "phosphate",
       "mitochondrial respiration",
-      "glycolysis/TCA carbon skeletons; nitrogen assimilation; transamination; ATP/NAD(P)H and one-carbon metabolism"
+      "glycolysis/TCA carbon skeletons; nitrogen assimilation; transamination; ATP/NAD(P)H and one-carbon metabolism",
+      "PSII water oxidation; electron/proton flow; ATP/NADPH production; Calvin-cycle energy/reductant consumption"
     ],
     "04-organelle-vesicle-network": [
       "mitochondria",
@@ -239,7 +248,8 @@
       "endosome/MVB",
       "extracellular vesicles/exosomes",
       "cargo characterization",
-      "mitochondrial serine/glycine one-carbon metabolism; amino-acid membrane transport; no automatic vesicle-cargo assumption"
+      "mitochondrial serine/glycine one-carbon metabolism; amino-acid membrane transport; no automatic vesicle-cargo assumption",
+      "chloroplast thylakoid membrane; Photosystem II; Mn4CaO5 oxygen-evolving complex"
     ],
     "05-organ-signal-network": [
       "liver",
@@ -254,7 +264,8 @@
       "Klotho/FGF23/vitamin D/phosphate",
       "serotonin/GH/FT3/IGF1/IFN-alpha/hsCRP/CBC/PRP",
       "placenta; maternal/fetal side and gestational age metadata",
-      "liver urea cycle; gut-liver nitrogen axis; tryptophan-serotonin; tyrosine-catecholamine; arginine-NO; glutathione precursors"
+      "liver urea cycle; gut-liver nitrogen axis; tryptophan-serotonin; tyrosine-catecholamine; arginine-NO; glutathione precursors",
+      "plant/algae/cyanobacteria CO2 fixation and biospheric O2 evolution; artificial photoelectrochemical pathways"
     ],
     "06-cell-time-aging-atlas": [
       "developmental time",
@@ -266,7 +277,8 @@
       "umbilical cord developmental context",
       "age and tissue metadata",
       "placenta; maternal/fetal side and gestational age metadata",
-      "feeding/fasting, circadian, developmental, stress and sample-time effects on amino-acid pools and sensing"
+      "feeding/fasting, circadian, developmental, stress and sample-time effects on amino-acid pools and sensing",
+      "photon/photoperiod and Kok S-state temporal sequence"
     ]
   },
   "analysis": {
@@ -366,6 +378,55 @@
       "year": 2025,
       "url": "https://www.sciencedirect.com/science/article/pii/S0968000425001859",
       "scope": "Comparative plant pathway: shikimate/chorismate routes for tryptophan, phenylalanine and tyrosine; not a human de novo pathway."
+    },
+    {
+      "id": "SRC_PHOTOSYNTHESIS_OXYGEN_WATER_2020",
+      "title": "Photosynthesis: basics, history and modelling",
+      "year": 2020,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7489092/",
+      "scope": "Oxygenic photosynthesis overall equation; isotope-labelled water demonstrates released O2 originates from water, not CO2."
+    },
+    {
+      "id": "SRC_PSII_WATER_OXIDATION_2025",
+      "title": "Photosystem II: commonality and diversity with emphasis on the extrinsic subunits",
+      "year": 2025,
+      "url": "https://academic.oup.com/pcp/article/66/11/1536/8182122",
+      "scope": "PSII Mn4CaO5 oxygen-evolving complex; Kok S-state cycle; 2H2O oxidation to O2, four protons and four electrons."
+    },
+    {
+      "id": "SRC_PSII_WATER_OXIDATION_ANNUAL_2020",
+      "title": "Current Understanding of the Mechanism of Water Oxidation in Photosystem II and Its Relation to XFEL Data",
+      "year": 2020,
+      "url": "https://doi.org/10.1146/ANNUREV-BIOCHEM-011520-104801",
+      "scope": "Molecular mechanism and structural evidence for PSII water oxidation and oxygen formation."
+    },
+    {
+      "id": "SRC_CALVIN_BENSON_CYCLE_2019",
+      "title": "Variations in the Calvin–Benson cycle: selection pressures and optimization?",
+      "year": 2019,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6436154/",
+      "scope": "CO2 fixation by Rubisco; phases of Calvin–Benson cycle; ATP and NADPH requirements."
+    },
+    {
+      "id": "SRC_PHOTOSYNTHETIC_ETC_NATURE_2025",
+      "title": "Structure, regulation and assembly of the photosynthetic electron transport chain",
+      "year": 2025,
+      "url": "https://www.nature.com/articles/s41580-025-00847-y",
+      "scope": "Thylakoid electron transport, water splitting, proton gradients, ATP/NADPH generation and CO2 fixation."
+    },
+    {
+      "id": "SRC_ARTIFICIAL_PHOTOSYNTHESIS_DECOUPLED_2023",
+      "title": "Decoupled Artificial Photosynthesis",
+      "year": 2023,
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/anie.202219076",
+      "scope": "Artificial photosynthesis and photoelectrochemical systems; distinguish water oxidation/O2 evolution from CO2 reduction and fuel synthesis."
+    },
+    {
+      "id": "SRC_PSII_WATER_OXIDATION_FRONTIERS_2017",
+      "title": "Progress Toward a Molecular Mechanism of Water Oxidation in Photosystem II",
+      "year": 2017,
+      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-physchem-052516-044820",
+      "scope": "Oxygen-evolving complex, Mn4CaO5 cluster and S-state mechanism."
     }
   ],
   "pending": {
@@ -460,5 +521,21 @@
     ],
     "species_firewall": "Shikimate/chorismate aromatic AA and branched-chain/aspartate-family essential-AA synthesis in plants/microbes must not be represented as human pathways.",
     "critical_distinction": "Amino-acid biosynthesis supplies substrates. Translation of MDP candidate ORFs is a separate process and does not mean Humanin/SHLP/MOTS-c are made by amino-acid biosynthesis."
+  },
+  "co2_water_o2_module": {
+    "cycle_id": "N001-CO2-WATER-O2-PHOTOSYNTHESIS-2026-12-08",
+    "status": "APPENDED_RESEARCH_ATLAS; NOT_EXPERIMENTAL_O2_GENERATION",
+    "core_correction": "O2 evolved by oxygenic photosynthesis comes from H2O oxidation, not CO2. CO2 is fixed into carbohydrate/biomass by Calvin-Benson cycle.",
+    "half_reaction": "2 H2O -> O2 + 4 H+ + 4 e-",
+    "calvin_cycle": "CO2 + ATP + NADPH -> triose-phosphate/carbon products; ATP and NADPH are consumed.",
+    "organisms": [
+      "plants",
+      "algae",
+      "cyanobacteria"
+    ],
+    "human_scope": "NOT_A_HUMAN_CELL_PATHWAY; human cells do not perform oxygenic photosynthesis.",
+    "species_firewall": "Anoxygenic phototrophs use alternative electron donors and do not evolve O2 via PSII water oxidation.",
+    "artificial_systems": "Keep photoelectrochemical water oxidation/O2 evolution distinct from CO2 reduction to fuels/chemicals; coupled or decoupled device designs are separately indexed.",
+    "isotope_validation": "18O-labelled water experiments establish source of evolved O2; isotopically labelled CO2 does not make the evolved O2 originate from CO2."
   }
 }
