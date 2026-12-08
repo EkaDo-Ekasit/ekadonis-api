@@ -90,3 +90,11 @@ All six rooms may record declared direction metadata, but this is documentation 
 - [Research and screening note](../../../research/access/N001_DOOR_SURFACE.md)
 
 This is a shared material/tactile metadata reference only. It does not change room permissions or runtime behavior. Do not infer biological/material performance from appearance; unknown evidence remains HOLD.
+
+
+## N001 Door Ring — six-room routing reference
+
+- [Machine-readable specification](../../../research/access/N001_DOOR_RING_SYSTEM.json)
+- [Research and screening note](../../../research/access/N001_DOOR_RING.md)
+
+All six rooms share this hardware-reference pointer only. It does not change room permissions, biological evidence, runtime routing or physical door behavior. A ring fitting is not an authentication or authorization mechanism; unknown hardware evidence remains HOLD.

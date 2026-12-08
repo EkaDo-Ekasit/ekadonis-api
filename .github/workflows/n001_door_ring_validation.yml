@@ -1,0 +1,33 @@
+name: N001 Door Ring Validation
+
+on:
+  pull_request:
+    paths:
+      - "scripts/door_ring.py"
+      - "tests/test_door_ring.py"
+      - "research/access/N001_DOOR_RING*"
+      - ".github/workflows/n001_door_ring_validation.yml"
+  push:
+    branches:
+      - "n001-door-ring-20261209"
+    paths:
+      - "scripts/door_ring.py"
+      - "tests/test_door_ring.py"
+      - "research/access/N001_DOOR_RING*"
+      - ".github/workflows/n001_door_ring_validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  simulation-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run synthetic ring tests
+        run: python -m unittest discover -s tests -p "test_door_ring.py" -v
+      - name: Compile validator
+        run: python -m py_compile scripts/door_ring.py

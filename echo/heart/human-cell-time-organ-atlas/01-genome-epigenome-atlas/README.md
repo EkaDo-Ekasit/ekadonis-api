@@ -62,3 +62,11 @@ Record physical orientation and logical ingress/egress separately. Unknown viewi
 - [Research and screening note](../../../../research/access/N001_DOOR_SURFACE.md)
 
 Record surface substrate, texture, finish, tactile profile and evidence separately. This is an architecture/documentation reference only and does not change room permissions, biological evidence or runtime behavior. Unknown source or performance remains HOLD.
+
+
+## N001 Door Ring — additive access-hardware reference
+
+- [Machine-readable specification](../../../../research/access/N001_DOOR_RING_SYSTEM.json)
+- [Research and screening note](../../../../research/access/N001_DOOR_RING.md)
+
+This is a documentation-only reference. Ring fittings do not grant access to genomic/epigenomic resources; no room permission or biological evidence state changes. Unknown hardware provenance remains HOLD.
