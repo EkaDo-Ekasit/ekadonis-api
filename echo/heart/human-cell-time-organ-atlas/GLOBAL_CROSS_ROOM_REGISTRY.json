@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; O2_CO2_H2_ARGON_CARBON_INTEGRATED_VALIDATION_AUTHORED; CI_PENDING; NO_LOCAL_CARBON_DATA",
+  "status": "APPEND_ONLY; O2_CO2_H2_ARGON_CARBON_CHO_INTEGRATED_VALIDATION_AUTHORED; CI_SUCCESS; NO_LOCAL_CHO_DATA",
   "generated_on": "2026-12-08",
   "repository": {
     "name": "EkaDo-Ekasit/ekadonis-api",
@@ -12612,7 +12612,8 @@
       "Net CO2 assimilation is derived only when gross fixation, respiration and photorespiration are all present for the same sample/window/compartment/unit.",
       "Net O2, H2, ATP and NADPH diagnostics require paired gross production and uptake/consumption observations; missing counterparts are never assumed zero.",
       "H+ translocation and H2 molecular gas are distinct quantities.",
-      "Idealized C3 Calvin benchmark (3 ATP + 2 NADPH per CO2) is not universal across C4, CAM, microbial or nonphotosynthetic systems."
+      "Idealized C3 Calvin benchmark (3 ATP + 2 NADPH per CO2) is not universal across C4, CAM, microbial or nonphotosynthetic systems.",
+      "CHO-CFE GitHub Actions run 48102329010 completed successfully: 7 CHO unit tests and 18 upstream validation tests reported OK; no local experimental dataset was supplied."
     ],
     "mdp_orf_coordinate_audit": {
       "audit_file": "MDP_ORF_NUMT_COORDINATE_AUDIT.json",
@@ -12789,6 +12790,15 @@
       "SRC_CHO_ECOSYSTEM_FLUX_PARTITION_2020"
     ],
     "rooms_updated": 6,
-    "status": "CODE_AUTHORED; CI_NOT_VERIFIED; NO_LOCAL_CHO_DATA"
+    "status": "CI_SUCCESS; CHO_TESTS_7_PASS; UPSTREAM_TESTS_18_PASS; NO_LOCAL_CHO_DATA",
+    "workflow_run": {
+      "run_id": 48102329010,
+      "run_number": 4,
+      "conclusion": "success",
+      "head_sha": "05eaa84bc2b591f2a13b6e71dd1e388eb7c1565d",
+      "url": "https://github.com/EkaDo-Ekasit/ekadonis-api/actions/runs/48102329010",
+      "cho_tests": 7,
+      "upstream_tests": 18
+    }
   }
 }
