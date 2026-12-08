@@ -1005,6 +1005,25 @@
       "mode": "SIMULATION_ONLY",
       "version": "NO_VERSION",
       "appended": true
+    },
+    {
+      "from": "RADON_INDOOR_EXPOSURE_CONTEXT",
+      "to": "ORGANELLE_VESICLE_NETWORK_RESEARCH_CONTEXT",
+      "type": "EXTERNAL_ENVIRONMENTAL_EXPOSURE_CONTEXT_ONLY",
+      "evidence_status": "VERIFIED_AS_ENVIRONMENTAL_HAZARD_CONTEXT; NO_ROOM_SPECIFIC_CAUSAL_OR_MOLECULAR_CLAIM",
+      "from_node_id": "N001:NODE:RADON_INDOOR_EXPOSURE_CONTEXT",
+      "to_node_ids": [
+        "N001:NODE:04_ORGANELLE_VESICLE_NETWORK_RESEARCH_CONTEXT"
+      ],
+      "validation_status": "CONTEXT_LINK_ONLY; ROOM_SPECIFIC_BIOLOGICAL_EFFECT_HOLD",
+      "validation_notes": [
+        "This edge records radon as an external environmental exposure context for research indexing only. It does not assert that radon is a component of the room's biology, organelle network, mitochondrial pathway, peptide system, or cell-time model.",
+        "Any individual exposure assessment requires real measurements under applicable national protocols; no local concentration is inferred."
+      ],
+      "source_id": [
+        "SRC_WHO_RADON_2023",
+        "SRC_WHO_RADON_HANDBOOK"
+      ]
     }
   ],
   "global_constraints": [

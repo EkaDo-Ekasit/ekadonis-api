@@ -1,0 +1,28 @@
+{
+  "module_id": "N001-RN-REFERENCE-BRIDGE",
+  "source_dataset": "research/radon/RN_REFERENCE_DATASET.json",
+  "source_validator": "research/radon/n001_rn_validator.py",
+  "integration_mode": "REFERENCE_ONLY_NOT_PROCESS_GAS",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "process_engine": {
+    "engine_path": "research/mitochondria-vesicle-cell-time/n001_noble_gas_unified_engine.py",
+    "currently_supported_operational_gases": [
+      "He",
+      "Ne",
+      "Ar"
+    ],
+    "radon_in_operational_gas_tuple": false,
+    "reason": "The existing engine's bulk composition, isotope-ratio, calibration, inventory and recovery model is scoped to He/Ne/Ar. Radon is added as separately sourced radioactive-element reference metadata and indoor exposure context, not as an unreviewed process-gas or instrument-control extension."
+  },
+  "safety": {
+    "physical_synthesis": false,
+    "radioactive_material_handling": false,
+    "gas_generation": false,
+    "instrument_control": false,
+    "personal_exposure_inference": false
+  },
+  "room_crosslinks": "Six room crosslinks are environmental exposure context only; no biological or molecular causal relationship is asserted.",
+  "evidence_status": "VERIFIED_REFERENCE_METADATA; SYNTHETIC_FIXTURES_SEPARATE; PROCESS_INTEGRATION_HOLD"
+}

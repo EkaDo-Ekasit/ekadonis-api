@@ -1,0 +1,184 @@
+{
+  "dataset_id": "N001-RN-REFERENCE-DATASET",
+  "element": {
+    "name": "Radon",
+    "symbol": "Rn",
+    "atomic_number": 86,
+    "group": 18,
+    "period": 6,
+    "block": "p",
+    "relative_atomic_mass": "[222]",
+    "standard_atomic_weight_status": "NO_STANDARD_ATOMIC_WEIGHT; NO_STABLE_ISOTOPES",
+    "electron_configuration": "[Xe] 4f14 5d10 6s2 6p6",
+    "oxidation_state": "0 (PubChem)",
+    "state_at_20C": "gas",
+    "appearance": "colourless and odourless",
+    "melting_point_C": -71,
+    "boiling_point_C": -61.7,
+    "density_g_cm3": 0.009074,
+    "cas": "10043-92-2",
+    "radioactivity": "ALL_KNOWN_ISOTOPES_RADIOACTIVE",
+    "physical_synthesis_performed": false,
+    "gas_handling_or_generation_instructions": false
+  },
+  "isotopes": [
+    {
+      "mass_number": 211,
+      "atomic_mass_u": 210.9906011,
+      "half_life": "14.6 h",
+      "decay_mode": "beta_plus/electron_capture; alpha branch",
+      "source_ids": [
+        "SRC_RSC_RN86",
+        "SRC_PUBCHEM_RN86"
+      ],
+      "status": "REFERENCE"
+    },
+    {
+      "mass_number": 219,
+      "atomic_mass_u": 219.009478683,
+      "half_life": "3.96 s",
+      "decay_mode": "alpha",
+      "source_ids": [
+        "SRC_PUBCHEM_RN86"
+      ],
+      "status": "REFERENCE"
+    },
+    {
+      "mass_number": 220,
+      "atomic_mass_u": 220.011392443,
+      "half_life": "55.6 s",
+      "decay_mode": "alpha",
+      "source_ids": [
+        "SRC_RSC_RN86",
+        "SRC_PUBCHEM_RN86"
+      ],
+      "status": "REFERENCE"
+    },
+    {
+      "mass_number": 222,
+      "atomic_mass_u": 222.017576017,
+      "half_life": "3.8215 d",
+      "decay_mode": "alpha",
+      "daughter": "Po-218",
+      "source_ids": [
+        "SRC_PUBCHEM_RN86"
+      ],
+      "status": "REFERENCE"
+    }
+  ],
+  "environmental_health_context": {
+    "route": "INHALATION_OF_RADON_AND_SHORT_LIVED_RADON_PROGENY",
+    "unit": "Bq/m3",
+    "note": "Indoor radon concentration varies by geology, building entry pathways, ventilation, and time. Measurement must follow applicable national protocols.",
+    "who_recommended_national_reference_level_Bq_m3": 100,
+    "who_upper_reference_level_if_100_not_feasible_Bq_m3": 300,
+    "exposure_measurement_required": true,
+    "individual_exposure_or_local_concentration_inferred": false,
+    "sources": [
+      "SRC_WHO_RADON_2023",
+      "SRC_WHO_RADON_HANDBOOK"
+    ]
+  },
+  "source_registry": [
+    {
+      "source_id": "SRC_RSC_RN86",
+      "authority": "Royal Society of Chemistry",
+      "title": "Radon — Element information, properties and uses",
+      "url": "https://periodic-table.rsc.org/element/86/",
+      "scope": "Element identity, physical properties, selected isotopes and half-lives."
+    },
+    {
+      "source_id": "SRC_PUBCHEM_RN86",
+      "authority": "PubChem / NIST PML / IUPAC",
+      "title": "Radon | Rn (Element)",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/element/86",
+      "scope": "Element identity, electron configuration, isotope masses, half-lives and decay data."
+    },
+    {
+      "source_id": "SRC_WHO_RADON_2023",
+      "authority": "World Health Organization",
+      "title": "Radon and health fact sheet",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/radon-and-health/",
+      "scope": "Radon exposure routes, health context, indoor measurement and national reference level recommendations."
+    },
+    {
+      "source_id": "SRC_WHO_RADON_HANDBOOK",
+      "authority": "World Health Organization",
+      "title": "WHO Handbook on Indoor Radon: A Public Health Perspective",
+      "url": "https://iris.who.int/bitstream/handle/10665/44149/9789241547673_eng.pdf",
+      "scope": "Indoor radon risk management and recommended reference levels."
+    },
+    {
+      "source_id": "SRC_FAIR",
+      "authority": "GO FAIR Foundation",
+      "title": "FAIR Guiding Principles",
+      "url": "https://www.gofair.foundation/fair-principles",
+      "scope": "Findability, accessibility, interoperability and reusability."
+    },
+    {
+      "source_id": "SRC_W3C_PROV",
+      "authority": "W3C",
+      "title": "PROV Overview",
+      "url": "https://www.w3.org/TR/prov-overview/",
+      "scope": "Provenance entities, activities, agents and derivations."
+    }
+  ],
+  "synthetic_test_data": [
+    {
+      "id": "SYNTH-RN-VALID-REFERENCE-SET",
+      "mass_numbers": [
+        211,
+        219,
+        220,
+        222
+      ],
+      "expected_status": "PASS",
+      "is_synthetic": true
+    },
+    {
+      "id": "SYNTH-RN-DUPLICATE-ISOTOPE",
+      "mass_numbers": [
+        211,
+        219,
+        220,
+        220
+      ],
+      "expected_status": "HOLD",
+      "is_synthetic": true
+    },
+    {
+      "id": "SYNTH-RN-UNSORTED-ISOTOPE",
+      "mass_numbers": [
+        211,
+        220,
+        219,
+        222
+      ],
+      "expected_status": "HOLD",
+      "is_synthetic": true
+    },
+    {
+      "id": "SYNTH-RN-NEGATIVE-CONCENTRATION",
+      "concentration_Bq_m3": -1,
+      "expected_status": "HOLD",
+      "is_synthetic": true
+    },
+    {
+      "id": "SYNTH-RN-REFERENCE-LEVEL-BOUNDARY",
+      "concentration_Bq_m3": 100,
+      "expected_status": "REVIEW_REFERENCE_LEVEL",
+      "is_synthetic": true
+    }
+  ],
+  "provenance_policy": {
+    "mode": "SIMULATION_ONLY",
+    "version": "NO_VERSION",
+    "rule": "ADD_MORE_NEVER_ERASE",
+    "field_level_source_ids_required": true,
+    "synthetic_data_separate": true,
+    "no_physical_synthesis_or_isotope_separation": true,
+    "no_radioactive_material_handling_or_generation": true,
+    "no_individual_health_assessment_or_local_measurement_claim": false,
+    "exposure_reference_levels_are_not_personal_diagnostic_thresholds": true
+  }
+}

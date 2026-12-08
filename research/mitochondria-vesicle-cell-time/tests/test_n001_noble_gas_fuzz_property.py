@@ -18,6 +18,16 @@ try:
     HYPOTHESIS = True
 except ImportError:
     HYPOTHESIS = False
+    # Keep deterministic tests importable when optional Hypothesis is absent.
+    # The property-based test class is skipped below in that environment.
+    def settings(*args, **kwargs):
+        return lambda function: function
+    def given(*args, **kwargs):
+        return lambda function: function
+    class _UnavailableStrategies:
+        def __getattr__(self, name):
+            return lambda *args, **kwargs: None
+    st = _UnavailableStrategies()
 
 class NobleGasDeterministicFuzzTests(unittest.TestCase):
     def test_seeded_randomized_guard_inputs_never_return_malformed_issues(self):
@@ -63,7 +73,7 @@ class NobleGasMutationGateTests(unittest.TestCase):
             "MUT_HOLD_PROMOTION_FLAG"])
         self.assertEqual(result["mutation_score"], 1.0)
 
-@unittest.skipUnless(HYPOTHESIS, "Hypothesis is installed in CI")
+@unittest.skipUnless(HYPOTHESIS, "Hypothesis is not installed in this workflow")
 class NobleGasPropertyBasedTests(unittest.TestCase):
     @settings(max_examples=250, deadline=None, derandomize=True)
     @given(
