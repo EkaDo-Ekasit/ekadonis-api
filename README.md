@@ -38,6 +38,9 @@ It is the project's architectural "heart"; it is not by itself an always-on runt
 - [RUN033 replicate manifest](echo/heart/isl1-epigenetic-regulatory-mechanism/symphony-run033/REPLICATE_MANIFEST_RUN033.json)
 - [RUN033 workflow](.github/workflows/isl1-raw-reproduction-run033.yml)
 
+
+- [G01 Echo Symphony Research Addendum (2026-12-08)](echo/heart/G01_ECHO_SYMPHONY_RESEARCH_ADDENDUM_2026-12-08.md) — external literature/public database review, repository reconciliation, and explicit HESTA/MELA verification holds.
+
 ## Start here
 
 1. [NPC-ENGINE — versionless coordination and time provenance](docs/NPC_ENGINE_VERSIONLESS_TIME_PROVENANCE.md) — NO_VERSION policy, source/discovery/receipt timestamps, TTL, corroboration, supersession and retraction.
