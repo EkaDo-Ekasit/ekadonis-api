@@ -4,142 +4,47 @@
   "title": "NEBULA Travel Bag Asset",
   "type": "object",
   "additionalProperties": false,
-  "required": [
-    "asset_id",
-    "bag_type",
-    "dimensions_cm",
-    "empty_mass_kg",
-    "battery_configuration",
-    "evidence_state"
-  ],
+  "required": ["asset_id", "bag_type", "dimensions_cm", "empty_mass_kg", "battery_configuration", "evidence_state"],
   "properties": {
-    "asset_id": {
-      "type": "string",
-      "minLength": 1,
-      "maxLength": 80,
-      "pattern": "^[A-Z0-9_-]+$"
-    },
-    "bag_type": {
-      "enum": [
-        "carry_on_spinner",
-        "checked_suitcase",
-        "two_wheel_trolley",
-        "soft_sided_travel_case",
-        "modular_travel_bag"
-      ]
-    },
-    "shell_material": {
-      "type": [
-        "string",
-        "null"
-      ]
+    "asset_id": {"type": "string", "minLength": 1, "maxLength": 80, "pattern": "^[A-Z0-9_-]+$"},
+    "bag_type": {"enum": ["carry_on_spinner", "checked_suitcase", "two_wheel_trolley", "soft_sided_travel_case", "modular_travel_bag"]},
+    "shell_material": {"type": ["string", "null"]},
+    "colorway": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "properties": {
+        "family": {"enum": ["RED_SIGNAL", "RED_CRIMSON", "RED_BURGUNDY", "RED_OXIDE", "RED_PATTERN", "OTHER", "UNKNOWN"]},
+        "color_label": {"type": ["string", "null"]},
+        "external_code": {"type": ["string", "null"], "description": "Descriptive code only; RD may denote red in an external baggage chart, not a pigment formula."},
+        "finish": {"enum": ["matte", "satin", "gloss", "textured", "coated", "unknown"]},
+        "swatch_id": {"type": ["string", "null"]},
+        "color_reference": {"type": ["string", "null"]},
+        "pigment_or_coating_system": {"type": ["string", "null"]},
+        "batch_id": {"type": ["string", "null"]},
+        "evidence_state": {"enum": ["DESIGN_PROPOSAL", "MANUFACTURER_CLAIM", "LAB_TEST_REPORTED", "FIELD_OBSERVED", "SYNTHETIC", "NOT_ASSESSED", "HOLD"]}
+      }
     },
     "dimensions_cm": {
-      "type": "object",
-      "additionalProperties": false,
-      "required": [
-        "height",
-        "width",
-        "depth",
-        "includes_wheels_handles"
-      ],
+      "type": "object", "additionalProperties": false,
+      "required": ["height", "width", "depth", "includes_wheels_handles"],
       "properties": {
-        "height": {
-          "type": "number",
-          "exclusiveMinimum": 0
-        },
-        "width": {
-          "type": "number",
-          "exclusiveMinimum": 0
-        },
-        "depth": {
-          "type": "number",
-          "exclusiveMinimum": 0
-        },
-        "includes_wheels_handles": {
-          "const": true
-        },
-        "expanded_state": {
-          "type": "boolean"
-        }
+        "height": {"type": "number", "exclusiveMinimum": 0},
+        "width": {"type": "number", "exclusiveMinimum": 0},
+        "depth": {"type": "number", "exclusiveMinimum": 0},
+        "includes_wheels_handles": {"const": true},
+        "expanded_state": {"type": "boolean"}
       }
     },
-    "empty_mass_kg": {
-      "type": "number",
-      "minimum": 0
-    },
-    "wheel_count": {
-      "type": [
-        "integer",
-        "null"
-      ],
-      "minimum": 0
-    },
-    "wheel_type": {
-      "type": [
-        "string",
-        "null"
-      ]
-    },
-    "handle_type": {
-      "type": [
-        "string",
-        "null"
-      ]
-    },
-    "closure_type": {
-      "type": [
-        "string",
-        "null"
-      ]
-    },
-    "lock_type": {
-      "type": [
-        "string",
-        "null"
-      ]
-    },
-    "battery_configuration": {
-      "enum": [
-        "none",
-        "power_bank_separate",
-        "spare_battery_separate",
-        "installed_removable",
-        "installed_non_removable",
-        "unknown"
-      ]
-    },
-    "battery_wh": {
-      "type": [
-        "number",
-        "null"
-      ],
-      "minimum": 0
-    },
-    "battery_lithium_metal_g": {
-      "type": [
-        "number",
-        "null"
-      ],
-      "minimum": 0
-    },
-    "evidence_state": {
-      "enum": [
-        "SOURCE_VERIFIED",
-        "MANUFACTURER_CLAIM",
-        "LAB_TEST_REPORTED",
-        "FIELD_OBSERVED",
-        "SYNTHETIC",
-        "NOT_ASSESSED",
-        "NOT_QUERIED",
-        "HOLD"
-      ]
-    },
-    "source_ids": {
-      "type": "array",
-      "items": {
-        "type": "string"
-      }
-    }
+    "empty_mass_kg": {"type": "number", "minimum": 0},
+    "wheel_count": {"type": ["integer", "null"], "minimum": 0},
+    "wheel_type": {"type": ["string", "null"]},
+    "handle_type": {"type": ["string", "null"]},
+    "closure_type": {"type": ["string", "null"]},
+    "lock_type": {"type": ["string", "null"]},
+    "battery_configuration": {"enum": ["none", "power_bank_separate", "spare_battery_separate", "installed_removable", "installed_non_removable", "unknown"]},
+    "battery_wh": {"type": ["number", "null"], "minimum": 0},
+    "battery_lithium_metal_g": {"type": ["number", "null"], "minimum": 0},
+    "evidence_state": {"enum": ["SOURCE_VERIFIED", "MANUFACTURER_CLAIM", "LAB_TEST_REPORTED", "FIELD_OBSERVED", "SYNTHETIC", "NOT_ASSESSED", "NOT_QUERIED", "HOLD"]},
+    "source_ids": {"type": "array", "items": {"type": "string"}}
   }
 }
