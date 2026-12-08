@@ -1,0 +1,188 @@
+{
+  "record_id": "N001-AMINO-ACID-BIOSYNTHESIS-ATLAS-2026-12-08",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "status": "APPENDED_RESEARCH_ATLAS; NOT_EXPERIMENTAL_SYNTHESIS",
+  "species_scope": "Homo sapiens; plant/microbial pathways held in separate species context",
+  "human_essential_amino_acids": [
+    "histidine",
+    "isoleucine",
+    "leucine",
+    "lysine",
+    "methionine",
+    "phenylalanine",
+    "threonine",
+    "tryptophan",
+    "valine"
+  ],
+  "common_nonessential_synthesis": [
+    {
+      "product": "glutamate",
+      "precursor": "alpha-ketoglutarate + amino nitrogen",
+      "enzymes": [
+        "GLUD1/2",
+        "aminotransferases"
+      ]
+    },
+    {
+      "product": "glutamine",
+      "precursor": "glutamate + ammonia + ATP",
+      "enzymes": [
+        "GLUL"
+      ]
+    },
+    {
+      "product": "alanine",
+      "precursor": "pyruvate + amino group",
+      "enzymes": [
+        "GPT1",
+        "GPT2"
+      ]
+    },
+    {
+      "product": "aspartate",
+      "precursor": "oxaloacetate + amino group",
+      "enzymes": [
+        "GOT1",
+        "GOT2"
+      ]
+    },
+    {
+      "product": "asparagine",
+      "precursor": "aspartate + glutamine nitrogen + ATP",
+      "enzymes": [
+        "ASNS"
+      ]
+    },
+    {
+      "product": "serine",
+      "precursor": "3-phosphoglycerate",
+      "enzymes": [
+        "PHGDH",
+        "PSAT1",
+        "PSPH"
+      ]
+    },
+    {
+      "product": "glycine",
+      "precursor": "serine + tetrahydrofolate",
+      "enzymes": [
+        "SHMT1",
+        "SHMT2"
+      ]
+    },
+    {
+      "product": "proline",
+      "precursor": "glutamate-derived",
+      "enzymes": [
+        "ALDH18A1",
+        "PYCR family"
+      ]
+    },
+    {
+      "product": "cysteine",
+      "precursor": "serine + methionine-derived sulfur",
+      "enzymes": [
+        "CBS",
+        "CTH"
+      ]
+    },
+    {
+      "product": "tyrosine",
+      "precursor": "phenylalanine",
+      "enzymes": [
+        "PAH"
+      ]
+    },
+    {
+      "product": "arginine",
+      "precursor": "citrulline/urea-cycle-linked synthesis",
+      "enzymes": [
+        "ASS1",
+        "ASL"
+      ]
+    }
+  ],
+  "species_firewall": {
+    "human_lacks_de_novo_pathways": [
+      "shikimate/chorismate synthesis of aromatic amino acids",
+      "de novo synthesis of the nine essential amino acids"
+    ],
+    "plant_microbe_comparative_families": [
+      "glutamate",
+      "aspartate",
+      "pyruvate",
+      "serine",
+      "aromatic amino acids"
+    ]
+  },
+  "cross_room_links": {
+    "room01": "genes, enzyme variants, regulation; genotype is not flux",
+    "room02": "amino acid pool feeds peptide translation; not MDP biosynthesis",
+    "room03": "glycolysis/TCA carbon skeletons, ATP, NAD(P)H, nitrogen transfer",
+    "room04": "mitochondrial SHMT2/one-carbon; membrane transport distinct from vesicle cargo",
+    "room05": "liver urea cycle; gut-liver; tryptophan-serotonin; tyrosine-catecholamine; arginine-NO; glutathione",
+    "room06": "feeding, fasting, circadian, development, stress and sample time"
+  },
+  "measurement_requirements": [
+    "matrix and concentration units",
+    "stable-isotope tracing for flux",
+    "enzyme/transporter activity",
+    "tissue/cell and organelle compartment",
+    "feeding state and sample timestamp",
+    "independent MDP translation/peptide/origin validation"
+  ],
+  "sources": [
+    {
+      "source_id": "SRC_AA_NCBI_BOOKSHELF_SYNTHESIS",
+      "title": "Biochemistry, Amino Acid Synthesis and Degradation",
+      "year": 2022,
+      "source_type": "NCBI_Bookshelf_reference",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK559250/",
+      "scope": "Human amino-acid synthesis/degradation; transamination and carbon-skeleton precursors."
+    },
+    {
+      "source_id": "SRC_AA_NCBI_ESSENTIAL",
+      "title": "Biochemistry, Essential Amino Acids",
+      "year": 2023,
+      "source_type": "NCBI_Bookshelf_reference",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK557845/",
+      "scope": "Nine essential amino acids in healthy adults; conditional essentiality context."
+    },
+    {
+      "source_id": "SRC_AA_REACTOME_71291",
+      "title": "Amino acid and derivative metabolism — Reactome R-HSA-71291",
+      "year": 2026,
+      "source_type": "curated_pathway_database",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/pathway/REACTOME:R-HSA-71291",
+      "scope": "Human amino-acid/derivative metabolism, nonessential amino-acid biosynthesis, urea cycle and related pathways; database modified 2026-07-01."
+    },
+    {
+      "source_id": "SRC_AA_CSH_PERSPECTIVES_2021",
+      "title": "Amino Acid Metabolism",
+      "year": 2021,
+      "source_type": "peer_reviewed_review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8015690/",
+      "scope": "Human amino-acid metabolism; TCA/glycolytic precursors, nitrogen transfer, neurotransmitters, glutathione and epigenetic links."
+    },
+    {
+      "source_id": "SRC_AA_HEALTH_DISEASE_2026",
+      "title": "Amino Acid Metabolism in Health and Disease",
+      "year": 2026,
+      "source_type": "peer_reviewed_review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13522846/",
+      "scope": "Amino-acid homeostasis, BCAA catabolism, one-carbon metabolism, mTORC1/GCN2 sensing, glutathione/redox and gut microbiome links; first published 2026-08-28."
+    },
+    {
+      "source_id": "SRC_AA_PLANT_AROMATIC_2025",
+      "title": "The multilayered regulation of aromatic amino acid biosynthesis in plants",
+      "year": 2025,
+      "source_type": "peer_reviewed_review",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0968000425001859",
+      "scope": "Comparative plant pathway: shikimate/chorismate routes for tryptophan, phenylalanine and tyrosine; not a human de novo pathway."
+    }
+  ],
+  "evidence_status": "LITERATURE_SUPPORTED_PATHWAY_CONTEXT; NO_SAMPLE_LEVEL_FLUX_DATA",
+  "cycle_id": "N001-AMINO-ACID-BIOSYNTHESIS-2026-12-08"
+}
