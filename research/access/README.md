@@ -55,3 +55,6 @@ python -m py_compile scripts/door_latch.py
 - Tests: `tests/test_door_direction.py`
 
 Physical swing/handing and logical ingress/egress are separate fields. Direction labels never grant access or override emergency egress. Simulation only; no hardware actuation or code-compliance certification.
+
+
+Thailand-specific legal references are documented in `N001_DOOR_DIRECTION.md`; applicability depends on building/use classification and must be verified against official current law and the local authority. No compliance certification is claimed.
