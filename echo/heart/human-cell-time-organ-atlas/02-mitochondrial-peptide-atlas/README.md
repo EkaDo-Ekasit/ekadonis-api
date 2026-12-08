@@ -31,3 +31,10 @@ This software test scalar is not an MDP sequence, mtDNA coordinate, ORF feature,
 - Room routing record: [N001_TIME_GATE_SIX_ROOM_ROUTING.json](../../../../research/time/N001_TIME_GATE_SIX_ROOM_ROUTING.json)
 
 This is an additive documentation pointer only. It creates no biological cross-link, causal claim, clinical inference or runtime room installation.
+
+## N001 Master Key — scoped-access reference
+
+- [N001 Master Key specification](../../../../research/keys/README.md)
+- [Machine-readable key policy](../../../../research/keys/N001_MASTER_KEY_SYSTEM.json)
+
+Peptide, mtDNA and ORF evidence access is scope-bound; a key record is not sequence validation or proof of genomic origin. This is a documentation pointer only; no credential is enrolled and no room access is activated.
