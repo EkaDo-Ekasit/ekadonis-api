@@ -1,0 +1,33 @@
+name: N001 ONWR Water Record Validation
+
+on:
+  push:
+    branches:
+      - n001-onwr-national-water-resource-20261209
+    paths:
+      - "research/onwr/**"
+      - "scripts/onwr_water_record.py"
+      - "tests/test_onwr_water_record.py"
+      - ".github/workflows/n001_onwr_validation.yml"
+  pull_request:
+    paths:
+      - "research/onwr/**"
+      - "scripts/onwr_water_record.py"
+      - "tests/test_onwr_water_record.py"
+      - ".github/workflows/n001_onwr_validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run synthetic water-record tests
+        run: python -m unittest discover -s tests -p "test_onwr_water_record.py" -v
+      - name: Compile validator
+        run: python -m py_compile scripts/onwr_water_record.py
