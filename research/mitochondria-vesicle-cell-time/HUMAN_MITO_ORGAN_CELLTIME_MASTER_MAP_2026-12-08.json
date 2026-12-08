@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; O2_CO2_H2_ARGON_CARBON_CHO_INTEGRATED_VALIDATION_AUTHORED; CI_SUCCESS",
+  "status": "APPEND_ONLY; CARBON_HYDROGEN_OXYGEN_ARGON_NEON_RESEARCH_AND_VALIDATION_CHAIN_AUTHORED; NEON_CI_PENDING",
   "original_terms_preserved": [
     "Humanin",
     "SHLP1–6",
@@ -1042,5 +1042,37 @@
       "cho_tests": 7,
       "upstream_tests": 18
     }
+  },
+  "neon_research_module": {
+    "cycle_id": "N001-NEON-2026-12-08",
+    "mode": "SIMULATION_ONLY",
+    "version": "NO_VERSION",
+    "atlas": "research/mitochondria-vesicle-cell-time/NEON_RESEARCH_ATLAS_2026-12-08.json",
+    "engine": "research/mitochondria-vesicle-cell-time/n001_neon_data_validation.py",
+    "schema": "research/mitochondria-vesicle-cell-time/n001_neon_validation_input.schema.json",
+    "tests": "research/mitochondria-vesicle-cell-time/tests/test_n001_neon_data_validation.py",
+    "readme": "research/mitochondria-vesicle-cell-time/README_NEON_RESEARCH_AND_VALIDATION.md",
+    "workflow": ".github/workflows/n001-neon-validation.yml",
+    "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/19",
+    "new_nodes": 7,
+    "new_relationships": 7,
+    "source_ids": [
+      "SRC_NEON_PUBCHEM_IUPAC",
+      "SRC_NEON_IUPAC_IPTEI",
+      "SRC_NEON_USGS_ISOTOPES",
+      "SRC_NEON_LINDE_ASU",
+      "SRC_NEON_TNSC_PURIFICATION_2025",
+      "SRC_NEON_GC_TRACE_IMPURITIES",
+      "SRC_NEON_NIST_CALIBRATION"
+    ],
+    "rooms_updated": 6,
+    "guardrails": [
+      "RECOVERY_NOT_ELEMENTAL_SYNTHESIS",
+      "BULK_NE_NOT_ISOTOPE_RATIO",
+      "NET_INVENTORY_NOT_GROSS_FLUX",
+      "ISOTOPE_CORRECTIONS_AND_REFERENCE_REQUIRED",
+      "NO_NUCLEAR_PRODUCTION_WORKFLOW",
+      "QC_PASS_NOT_PURITY_OR_SAFETY_CERTIFICATION"
+    ]
   }
 }
