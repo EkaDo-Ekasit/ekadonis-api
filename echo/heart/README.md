@@ -89,5 +89,5 @@ The heartbeat has `execution_authorized: false` and cannot authorize device acti
 - [Machine-readable public dataset register](data/manifests/G01_PUBLIC_DATASET_REGISTER_2026-12-08.json)
 - [G01 Data Symphony literature synthesis](data/literature/G01_DATA_SYMPHONY_RESEARCH_2026-12-08.md)
 - [Offline manifest validator](data/tools/validate_g01_manifest.py)
-- [Manual GitHub Actions manifest audit](../../../.github/workflows/g01-data-manifest-audit.yml)
+- [Manual GitHub Actions manifest audit](../../.github/workflows/g01-data-manifest-audit.yml)
 - State: SOURCE DISCOVERY RECORDED; H5AD/CSV/GEF/FASTQ bytes not downloaded; SHA-256 not computed; biological reanalysis not run.
