@@ -1,0 +1,86 @@
+{
+  "fixture_set": "TRAVEL-LUGGAGE-SYNTHETIC-001",
+  "data_class": "SYNTHETIC",
+  "synthetic": true,
+  "not_physical_measurements": true,
+  "not_airline_clearance": true,
+  "cases": [
+    {
+      "case_id": "SYN-BAG-001",
+      "asset_id": "SYN_TROLLEY_001",
+      "bag_type": "carry_on_spinner",
+      "dimensions_cm": {
+        "height": 55,
+        "width": 35,
+        "depth": 23,
+        "includes_wheels_handles": true
+      },
+      "empty_mass_kg": 2.8,
+      "battery_configuration": "none",
+      "evidence_state": "SYNTHETIC",
+      "expected": "SCHEMA_VALID_ONLY"
+    },
+    {
+      "case_id": "SYN-DIM-001",
+      "asset_id": "SYN_TROLLEY_002",
+      "bag_type": "carry_on_spinner",
+      "dimensions_cm": {
+        "height": 56,
+        "width": 45,
+        "depth": 25,
+        "includes_wheels_handles": false
+      },
+      "empty_mass_kg": 3,
+      "battery_configuration": "none",
+      "evidence_state": "SYNTHETIC",
+      "expected": "REJECT_DIMENSIONS_EXCLUDE_WHEELS_HANDLES"
+    },
+    {
+      "case_id": "SYN-SMART-001",
+      "asset_id": "SYN_SMART_001",
+      "bag_type": "checked_suitcase",
+      "dimensions_cm": {
+        "height": 70,
+        "width": 48,
+        "depth": 28,
+        "includes_wheels_handles": true
+      },
+      "empty_mass_kg": 4.2,
+      "battery_configuration": "installed_non_removable",
+      "battery_wh": 3,
+      "evidence_state": "SYNTHETIC",
+      "expected": "HOLD_OR_REJECT_FOR_TH_CAAT_RULE_REVIEW"
+    },
+    {
+      "case_id": "SYN-PBANK-001",
+      "asset_id": "SYN_BAG_003",
+      "bag_type": "checked_suitcase",
+      "dimensions_cm": {
+        "height": 70,
+        "width": 48,
+        "depth": 28,
+        "includes_wheels_handles": true
+      },
+      "empty_mass_kg": 4,
+      "battery_configuration": "power_bank_separate",
+      "battery_wh": 74,
+      "evidence_state": "SYNTHETIC",
+      "expected": "POWER_BANK_CARRY_ON_ONLY_TH_RULE_REVIEW"
+    },
+    {
+      "case_id": "SYN-UNKNOWN-001",
+      "asset_id": "SYN_BAG_004",
+      "bag_type": "two_wheel_trolley",
+      "dimensions_cm": {
+        "height": 60,
+        "width": 40,
+        "depth": 25,
+        "includes_wheels_handles": true
+      },
+      "empty_mass_kg": 3.5,
+      "battery_configuration": "unknown",
+      "evidence_state": "SYNTHETIC",
+      "expected": "HOLD"
+    }
+  ]
+}
