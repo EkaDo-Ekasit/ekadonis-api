@@ -390,3 +390,16 @@ Reference: NCBI GCF_000001635.18 / NCBI37 / MGSCv37 / mm9
 - Supabase quote refreshed: organization `ekasit.emmaline@gmail.com's Org` / `iyqftrwqojsksexxttdr`; proposed project `NEBULA-N001`; region `ap-southeast-1`; quoted cost **USD 0/month**; project count 0. Project creation is still pending the owner's explicit acknowledgement of the quote.
 - Slack workspace listing returned zero accessible workspaces; no Slack post. Gmail returned four project-keyword threads (search only; no messages read/sent); Outlook returned zero. Data settings read failed internally; no Data changes. Apple Music catalog/metadata capability only; no playlist edit. Spotify connector not available. Binance is read-only market data; no trade. Flight Network awaits destination and travel date; origin context is Nakhon Pathom.
 - No email send, playlist mutation, trade, purchase, flight booking, Supabase creation, biological action or runtime activation. `main` untouched. All additions append-only.
+
+
+## ADDITIVE UPDATE — N001-ECHO-SLPM-CARDIAC-METABOLIC-20261208-02 (2026-12-08T19:00:21.685+07:00)
+
+- New GitHub research report: `research/development/NEBULA_N001_SLPM_CARDIAC_METABOLIC_ECHO_2026-12-08_02.md`.
+- Dataset intake: `research/development/NEBULA_N001_EXTERNAL_DATASET_INTAKE_2026-12-08.tsv`; coordinate gate: `research/development/NEBULA_N001_NUCLEOTIDE_COORDINATE_VALIDATION_GATE_2026-12-08.md`.
+- New mouse lineage source: GSE267719 / PRJNA1112451, Wnt2-CreERT2 lineage-labelled at E8.5, later heart/lung progeny; GEO series page does not establish reference assembly, so source-level nucleotide mapping is HOLD.
+- New human multiome source: Nature 2026, PRJEB121250. Article reports 167,022 ATAC-QC nuclei and 508,040 union peaks, with human 10x reference GRCh38-2020-A. Peak intervals have not been ingested or reference-slice validated by NEBULA; publication count is not a coordinate PASS.
+- Spatial data PRJEB76689 / E-MTAB-17440; article reports GRCh38-3.0.0 for OCT and GRCh38-2020-A for FFPE. GSE240137 mouse comparator uses mm10-2020-A and remains separate from existing mm9.
+- Species firewall strict: mm9, mm10-2020-A, GRCh38.p12, GRCh38-2020-A and GRCh38-3.0.0 are not merged by label. No liftover, cross-species coordinate join or orthology coordinate substitution.
+- New nucleotide coordinates validated: NONE. Existing RUN034 / RUN035 counts and HOLD records remain unchanged. These new atlas datasets do not directly measure in-vivo perfusion, glucose flux, oxygen delivery or ATP flux.
+- Plugin recheck: Supabase quote remains USD 0/month for the named org/project/region; project count 0 and no creation. Slack workspace list empty; no post. Gmail 4 matching threads (search only); Outlook 0. Data settings read failed internally. Apple Music catalog only; no playlist edit. Spotify connector unavailable. Binance read-only; no trade. Flight Network and Trip.com route searches need destination and travel date. Tarot spread opened; waiting for the user to draw three cards.
+- No mail, playlist, trade, travel booking, database creation, biological action or runtime activation. `main` untouched.
