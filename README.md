@@ -132,3 +132,7 @@ See the governance charter for the complete action matrix and current observed s
 ## NEBULA Heart & Time Symphony — upgrade board (2026-12-08)
 - [System upgrade board](echo/heart/NEBULA_HEART_TIME_SYMPHONY_UPGRADE_2026-12-08.md) — refreshed internal/external evidence, HESTA/MELA species firewall, sLPM-to-heart/vascular/maturation cross-links, nucleotide verification gates, Temporal Echo ordering and connector action receipts.
 - [Proposed Supabase schema](supabase/schema/nebula_heart_echo_proposed.sql) — source, biological node, typed cross-link, genomic feature, temporal event and action receipt tables. Design only; not applied.
+
+
+## Thai encyclopedia research crosswalk — 2026-12-08
+- [Volume 4 / 16 / 21 crosswalk addendum](echo/heart/NEBULA_HEART_TIME_SYMPHONY_ENCYCLOPEDIA_CROSSWALK_2026-12-08.md) — educational and archival cross-links to the cardiac research ontology; species firewall and nucleotide-validation HOLD retained.
