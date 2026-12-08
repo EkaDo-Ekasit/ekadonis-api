@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY_BIOLOGY_SYSTEM_MAP_AND_EXTERNAL_RESEARCH_INTAKE",
+  "status": "APPEND_ONLY; SIX_ROOM_REAUDIT_APPENDED; ACQUISITION_PENDING; BIOLOGICAL_ORIGIN_HOLD",
   "generated_on": "2026-12-08",
   "repository": {
     "name": "EkaDo-Ekasit/ekadonis-api",
@@ -492,6 +492,22 @@
       "source_type": "peer_reviewed_review",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13319017/",
       "scope": "Mitochondrial retrograde signaling and inter-organelle contact-site context across species."
+    },
+    {
+      "source_id": "SRC_MITO_CA2_SIGNAL_NATURE_2025",
+      "title": "The roles of mitochondria in global and local intracellular calcium signalling",
+      "year": 2025,
+      "source_type": "peer_reviewed_review",
+      "url": "https://www.nature.com/articles/s41580-024-00820-1",
+      "scope": "Mitochondrial calcium uptake/release and local/global calcium signaling; broad mechanism context, not evidence for a specific MDP route."
+    },
+    {
+      "source_id": "SRC_MITO_LYSOSOME_CROSSTALK_2026",
+      "title": "Mitochondria-lysosome crosstalk in health and disease",
+      "year": 2026,
+      "source_type": "peer_reviewed_review",
+      "url": "https://link.springer.com/article/10.1038/s44321-026-00556-9",
+      "scope": "Published 17 November 2026; reviews contact sites, signaling and selective vesicular trafficking between mitochondria and lysosomes; does not prove MDP cargo transport."
     }
   ],
   "nodes": [
@@ -5785,6 +5801,35 @@
     "relationship_count": 53,
     "source_count": 38,
     "generated_on": "2026-12-08",
-    "status": "APPEND_ONLY; ACQUISITION_PENDING; BIOLOGICAL_ORIGIN_HOLD"
+    "status": "APPEND_ONLY; ACQUISITION_PENDING; BIOLOGICAL_ORIGIN_HOLD",
+    "latest_research_cycle": {
+      "cycle_id": "N001-RESEARCH-CYCLE-2026-12-08-02",
+      "date": "2026-12-08",
+      "rooms_reaudited": 6,
+      "current_global_counts": {
+        "nodes": 134,
+        "relationships": 61,
+        "sources": 49
+      },
+      "new_source_ids": [
+        "SRC_MITO_CA2_SIGNAL_NATURE_2025",
+        "SRC_MITO_LYSOSOME_CROSSTALK_2026"
+      ],
+      "workflow_run_48090425531_artifacts": 0,
+      "gates": {
+        "full_mdp_alignment": "NOT_RUN",
+        "rhnumts2_original_workbook": "DOWNLOAD_PENDING",
+        "grch38_p14_package": "DOWNLOAD_PENDING",
+        "liftover": "NOT_RUN",
+        "numt_exclusion": "NOT_PASSED",
+        "sample_specific_origin": "U/HOLD"
+      },
+      "note": "Append-only research cycle; historical audit summaries retained."
+    },
+    "latest_counts": {
+      "nodes": 134,
+      "relationships": 61,
+      "sources": 49
+    }
   }
 }
