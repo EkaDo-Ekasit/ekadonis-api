@@ -1,0 +1,68 @@
+{
+  "schema": "N001_HIPPOCAMPUS_SIX_ROOM_LINKS/1",
+  "observed_on": "2026-12-09",
+  "status": "ROOM_LEVEL_DOCUMENTATION_ADDED_ON_DRAFT_BRANCH",
+  "base_branch": "n001-planck-frequency-energy-20261209",
+  "rooms": [
+    {
+      "room_number": 1,
+      "name": "GENOME & EPIGENOME",
+      "readme_path": "echo/heart/human-cell-time-organ-atlas/01-genome-epigenome-atlas/README.md",
+      "link_status": "APPENDED_ON_DRAFT_BRANCH",
+      "scope": "PROVENANCE_AND_RETRIEVAL_REFERENCE_ONLY"
+    },
+    {
+      "room_number": 2,
+      "name": "MITOCHONDRIAL PEPTIDE",
+      "readme_path": "echo/heart/human-cell-time-organ-atlas/02-mitochondrial-peptide-atlas/README.md",
+      "link_status": "APPENDED_ON_DRAFT_BRANCH",
+      "scope": "PROVENANCE_AND_RETRIEVAL_REFERENCE_ONLY"
+    },
+    {
+      "room_number": 3,
+      "name": "ENERGY & ION HOMEOSTASIS",
+      "readme_path": "echo/heart/human-cell-time-organ-atlas/03-energy-ion-homeostasis/README.md",
+      "link_status": "APPENDED_ON_DRAFT_BRANCH",
+      "scope": "PROVENANCE_AND_RETRIEVAL_REFERENCE_ONLY"
+    },
+    {
+      "room_number": 4,
+      "name": "ORGANELLE & VESICLE NETWORK",
+      "readme_path": "echo/heart/human-cell-time-organ-atlas/04-organelle-vesicle-network/README.md",
+      "link_status": "APPENDED_ON_DRAFT_BRANCH",
+      "scope": "PROVENANCE_AND_RETRIEVAL_REFERENCE_ONLY"
+    },
+    {
+      "room_number": 5,
+      "name": "ORGAN–SIGNAL NETWORK",
+      "readme_path": "echo/heart/human-cell-time-organ-atlas/05-organ-signal-network/README.md",
+      "link_status": "APPENDED_ON_DRAFT_BRANCH",
+      "scope": "PROVENANCE_AND_RETRIEVAL_REFERENCE_ONLY"
+    },
+    {
+      "room_number": 6,
+      "name": "CELL TIME & AGING",
+      "readme_path": "echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas/README.md",
+      "link_status": "APPENDED_ON_DRAFT_BRANCH",
+      "scope": "PROVENANCE_AND_RETRIEVAL_REFERENCE_ONLY"
+    },
+    {
+      "room_number": 7,
+      "name": "SIX-ROOM ARCHITECTURE",
+      "readme_path": "echo/heart/human-cell-time-organ-atlas/SIX_ROOM_ARCHITECTURE.md",
+      "link_status": "APPENDED_ON_DRAFT_BRANCH",
+      "scope": "PROVENANCE_AND_RETRIEVAL_REFERENCE_ONLY"
+    }
+  ],
+  "shared_architecture_path": "echo/heart/human-cell-time-organ-atlas/SIX_ROOM_ARCHITECTURE.md",
+  "canonical_memory_pr": "https://github.com/EkaDo-Ekasit/ekadonis-api/pull/85",
+  "canonical_connector_pr": "https://github.com/EkaDo-Ekasit/ekadonis-api/pull/86",
+  "constraints": [
+    "No automatic fanout",
+    "No default branch write",
+    "No biological one-to-one mapping",
+    "No clinical validation claim",
+    "No private data export",
+    "Room-specific evidence rules remain authoritative"
+  ]
+}
