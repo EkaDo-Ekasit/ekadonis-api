@@ -86,3 +86,17 @@ For ordinary frequency, the period is the reciprocal:
 This is a separate calculation from photon energy `E = h f`; `t` is not an input to that energy formula. If the symbol denotes angular frequency `omega` in rad/s, use `T = 2*pi/omega`.
 
 The period values are mathematical consequences of the supplied frequencies, not measurements of an actual oscillator, pulse train, biological rhythm, or device.
+
+## Explicit time parameter — source hold
+
+The user subsequently supplied `t = 11.67`. This value is preserved as a separate parameter record:
+
+- Raw value: `11.67`
+- Symbol: `t`
+- Unit: unknown
+- Semantic role: unconfirmed
+- Status: `UNKNOWN_SOURCE_HOLD`
+
+Do not assume seconds, milliseconds, period, elapsed duration, or phase time. No phase, cycle count, or other time-dependent quantity is calculated until the unit and intended physical meaning are specified. This parameter is distinct from the earlier raw numeric series and from `T=1/f`.
+
+The general quantum time-evolution phase can involve `Et/ℏ`, but applying it requires a defined time unit and a stated model/state; the bare scalar `t=11.67` is insufficient.
