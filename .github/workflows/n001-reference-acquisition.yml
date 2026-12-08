@@ -1,0 +1,97 @@
+name: N001 reference acquisition (RHNumtS.2 + GRCh38.p14)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Checkout research protocol
+        uses: actions/checkout@v4
+
+      - name: Prepare directories
+        run: |
+          mkdir -p staging/original staging/grch38_p14 staging/checksums
+
+      - name: Download original RHNumtS.2 workbook
+        shell: bash
+        run: |
+          set -euo pipefail
+          primary='https://link.springer.com/content/supplementary/10.1186/1471-2164-12-517/MediaObjects/12864_2011_3668_MOESM1_ESM.XLS'
+          fallback='https://bmcgenomics.biomedcentral.com/counter/download/10.1186/1471-2164-12-517-s1.xls'
+          if ! curl --fail --location --retry 3 --retry-delay 3 "$primary" -o staging/original/12864_2011_3668_MOESM1_ESM.XLS; then
+            curl --fail --location --retry 3 --retry-delay 3 "$fallback" -o staging/original/12864_2011_3668_MOESM1_ESM.XLS
+          fi
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('staging/original/12864_2011_3668_MOESM1_ESM.XLS')
+          sig=p.read_bytes()[:8]
+          assert sig == bytes.fromhex('D0CF11E0A1B11AE1'), f'Not an XLS OLE workbook: {sig.hex()}'
+          assert p.stat().st_size > 100_000, 'Unexpectedly small supplementary workbook'
+          print('XLS_SIGNATURE_OK', p.stat().st_size)
+          PY
+
+      - name: Install NCBI Datasets CLI
+        run: |
+          curl --fail --location --retry 3 https://ftp.ncbi.nlm.nih.gov/pub/datasets/command-line/LATEST/linux-amd64/datasets -o /usr/local/bin/datasets
+          chmod +x /usr/local/bin/datasets
+          datasets version
+
+      - name: Download exact GRCh38.p14 assembly
+        run: |
+          set -euo pipefail
+          datasets download genome accession GCF_000001405.40 --include genome,seq-report --filename staging/grch38_p14/GRCh38.p14_GCF_000001405.40.zip --no-progressbar
+          unzip -q staging/grch38_p14/GRCh38.p14_GCF_000001405.40.zip -d staging/grch38_p14/package
+          find staging/grch38_p14/package -type f -maxdepth 6 -print
+          fasta=$(find staging/grch38_p14/package -name 'GCF_000001405.40*_genomic.fna' -print -quit)
+          test -n "$fasta"
+          cp "$fasta" staging/grch38_p14/GCF_000001405.40_GRCh38.p14_genomic.fna
+          report=$(find staging/grch38_p14/package -name 'sequence_report.jsonl' -print -quit)
+          test -n "$report"
+          cp "$report" staging/grch38_p14/sequence_report.jsonl
+          assembly_report=$(find staging/grch38_p14/package -name 'assembly_data_report.jsonl' -print -quit)
+          if [ -n "$assembly_report" ]; then cp "$assembly_report" staging/grch38_p14/assembly_data_report.jsonl; fi
+          md5=$(find staging/grch38_p14/package -name 'md5sum.txt' -print -quit)
+          if [ -n "$md5" ]; then cp "$md5" staging/checksums/md5sum.txt; fi
+          grep -q 'GCF_000001405.40' staging/grch38_p14/sequence_report.jsonl
+
+      - name: Compute integrity manifest
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import hashlib, json, pathlib, datetime
+          root=pathlib.Path('staging')
+          entries=[]
+          for p in sorted(root.rglob('*')):
+              if p.is_file() and p.suffix.lower() not in {'.zip'}:
+                  h=hashlib.sha256()
+                  with p.open('rb') as f:
+                      for b in iter(lambda:f.read(1024*1024), b''): h.update(b)
+                  entries.append({'path':str(p.relative_to(root)),'bytes':p.stat().st_size,'sha256':h.hexdigest()})
+          out={
+            'assembly_accession':'GCF_000001405.40',
+            'assembly_name':'GRCh38.p14',
+            'source':'NCBI Datasets',
+            'acquired_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),
+            'files':entries,
+            'rhnumts2_original_workbook':'12864_2011_3668_MOESM1_ESM.XLS',
+            'rhnumts2_build':'hg18',
+            'interpretation':'Acquisition only; liftover/alignment/NUMT exclusion not performed.'
+          }
+          (root/'ACQUISITION_MANIFEST.json').write_text(json.dumps(out,indent=2)+'\n')
+          with (root/'checksums/SHA256SUMS.txt').open('w') as f:
+              for e in entries: f.write(f"{e['sha256']}  {e['path']}\n")
+          PY
+
+      - name: Upload immutable acquisition artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: N001-reference-acquisition-GCF_000001405.40
+          path: staging/
+          if-no-files-found: error
+          retention-days: 14
