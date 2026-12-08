@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; CO2_WATER_O2_PHOTOSYNTHESIS_ATLAS_APPENDED; O2_CO2_ISOTOPE_THREE_STREAM_MEASUREMENT_APPENDED; N001_DATA_VALIDATION_ENGINE_APPENDED",
+  "status": "APPEND_ONLY; CO2_WATER_O2_PHOTOSYNTHESIS_ATLAS_APPENDED; O2_CO2_ISOTOPE_THREE_STREAM_MEASUREMENT_APPENDED; N001_DATA_VALIDATION_ENGINE_APPENDED; N001_HYDROGEN_RESEARCH_SYSTEM_APPENDED",
   "generated_on": "2026-12-08",
   "repository": {
     "name": "EkaDo-Ekasit/ekadonis-api",
@@ -700,6 +700,48 @@
       "source_type": "peer_reviewed_methods",
       "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2013.00473/full",
       "scope": "O2 isotopologues and time-resolved isotope analysis."
+    },
+    {
+      "source_id": "SRC_H2_PRODUCTION_REVIEW_2026",
+      "title": "Hydrogen production for a decarbonized future: a review of production technologies",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.jiec.2025.07.047",
+      "source_type": "peer_reviewed_review"
+    },
+    {
+      "source_id": "SRC_WATER_SPLITTING_COMPARISON_2025",
+      "title": "Multi-criteria comparative review of renewable energy driven water-splitting hydrogen production technologies",
+      "year": 2025,
+      "url": "https://doi.org/10.1016/j.ijhydene.2025.03.103",
+      "source_type": "peer_reviewed_review"
+    },
+    {
+      "source_id": "SRC_RENEWABLE_H2_REVIEW_2025",
+      "title": "Comprehensive review of hydrogen production technologies, pathways, and applications for advancing global sustainable energy goals",
+      "year": 2025,
+      "url": "https://doi.org/10.1016/j.ecmx.2025.101319",
+      "source_type": "peer_reviewed_review"
+    },
+    {
+      "source_id": "SRC_GUT_HYDROGENASE_2025",
+      "title": "A widespread hydrogenase supports fermentative growth of gut bacteria in healthy people",
+      "year": 2025,
+      "url": "https://doi.org/10.1038/s41564-025-02154-w",
+      "source_type": "primary_research"
+    },
+    {
+      "source_id": "SRC_HYDROGEN_SAFETY_DOE_2026",
+      "title": "Safe Use of Hydrogen",
+      "year": 2026,
+      "url": "https://www.energy.gov/cmei/fuels/safe-use-hydrogen",
+      "source_type": "government_guidance"
+    },
+    {
+      "source_id": "SRC_H2_GC_MS_2026",
+      "title": "Hydrogen Analysis by Gas Chromatography–Mass Spectrometry",
+      "year": 2026,
+      "url": "https://doi.org/10.1021/acs.analchem.6c00257",
+      "source_type": "primary_methods"
     }
   ],
   "nodes": [
@@ -7209,6 +7251,201 @@
       "validation_notes": [
         "Offline data-quality software; PASS is not biological proof or instrument certification."
       ]
+    },
+    {
+      "node_id": "N001:NODE:HYDROGEN_SPECIES",
+      "canonical_label": "HYDROGEN_SPECIES_AND_CHEMICAL_IDENTITY",
+      "legacy_local_id": "HYDROGEN_SPECIES",
+      "room_codes": [
+        "01",
+        "03"
+      ],
+      "source_id": [
+        "SRC_H2_PRODUCTION_REVIEW_2026",
+        "SRC_WATER_SPLITTING_COMPARISON_2025",
+        "SRC_RENEWABLE_H2_REVIEW_2025",
+        "SRC_GUT_HYDROGENASE_2025",
+        "SRC_HYDROGEN_SAFETY_DOE_2026",
+        "SRC_H2_GC_MS_2026"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_AND_RESEARCH_ARCHITECTURE; NO_LOCAL_EXPERIMENTAL_DATA",
+      "species": [
+        "human-associated gut microbiota",
+        "plants",
+        "algae",
+        "cyanobacteria",
+        "industrial systems"
+      ],
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "validation_notes": [
+        "H, H2, H+ and H- are distinct entities.",
+        "Microbial H2 production is not human host biosynthesis.",
+        "Gene abundance/transcripts do not prove gas flux or clinical benefit."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:HYDROGEN_PRODUCTION_PATHWAYS",
+      "canonical_label": "HYDROGEN_PRODUCTION_PATHWAYS",
+      "legacy_local_id": "HYDROGEN_PRODUCTION_PATHWAYS",
+      "room_codes": [
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_H2_PRODUCTION_REVIEW_2026",
+        "SRC_WATER_SPLITTING_COMPARISON_2025",
+        "SRC_RENEWABLE_H2_REVIEW_2025",
+        "SRC_GUT_HYDROGENASE_2025",
+        "SRC_HYDROGEN_SAFETY_DOE_2026",
+        "SRC_H2_GC_MS_2026"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_AND_RESEARCH_ARCHITECTURE; NO_LOCAL_EXPERIMENTAL_DATA",
+      "species": [
+        "human-associated gut microbiota",
+        "plants",
+        "algae",
+        "cyanobacteria",
+        "industrial systems"
+      ],
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "validation_notes": [
+        "H, H2, H+ and H- are distinct entities.",
+        "Microbial H2 production is not human host biosynthesis.",
+        "Gene abundance/transcripts do not prove gas flux or clinical benefit."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:HYDROGENASE_MICROBIAL_CYCLE",
+      "canonical_label": "MICROBIAL_HYDROGENASE_PRODUCTION_AND_CONSUMPTION",
+      "legacy_local_id": "HYDROGENASE_MICROBIAL_CYCLE",
+      "room_codes": [
+        "01",
+        "02",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_H2_PRODUCTION_REVIEW_2026",
+        "SRC_WATER_SPLITTING_COMPARISON_2025",
+        "SRC_RENEWABLE_H2_REVIEW_2025",
+        "SRC_GUT_HYDROGENASE_2025",
+        "SRC_HYDROGEN_SAFETY_DOE_2026",
+        "SRC_H2_GC_MS_2026"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_AND_RESEARCH_ARCHITECTURE; NO_LOCAL_EXPERIMENTAL_DATA",
+      "species": [
+        "human-associated gut microbiota",
+        "plants",
+        "algae",
+        "cyanobacteria",
+        "industrial systems"
+      ],
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "validation_notes": [
+        "H, H2, H+ and H- are distinct entities.",
+        "Microbial H2 production is not human host biosynthesis.",
+        "Gene abundance/transcripts do not prove gas flux or clinical benefit."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:HYDROGEN_METROLOGY",
+      "canonical_label": "HYDROGEN_GAS_METROLOGY_AND_CALIBRATION",
+      "legacy_local_id": "HYDROGEN_METROLOGY",
+      "room_codes": [
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_H2_PRODUCTION_REVIEW_2026",
+        "SRC_WATER_SPLITTING_COMPARISON_2025",
+        "SRC_RENEWABLE_H2_REVIEW_2025",
+        "SRC_GUT_HYDROGENASE_2025",
+        "SRC_HYDROGEN_SAFETY_DOE_2026",
+        "SRC_H2_GC_MS_2026"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_AND_RESEARCH_ARCHITECTURE; NO_LOCAL_EXPERIMENTAL_DATA",
+      "species": [
+        "human-associated gut microbiota",
+        "plants",
+        "algae",
+        "cyanobacteria",
+        "industrial systems"
+      ],
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "validation_notes": [
+        "H, H2, H+ and H- are distinct entities.",
+        "Microbial H2 production is not human host biosynthesis.",
+        "Gene abundance/transcripts do not prove gas flux or clinical benefit."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:HYDROGEN_MASS_ENERGY_BALANCE",
+      "canonical_label": "HYDROGEN_ATOM_MASS_AND_ENERGY_BALANCE",
+      "legacy_local_id": "HYDROGEN_MASS_ENERGY_BALANCE",
+      "room_codes": [
+        "03",
+        "04",
+        "05"
+      ],
+      "source_id": [
+        "SRC_H2_PRODUCTION_REVIEW_2026",
+        "SRC_WATER_SPLITTING_COMPARISON_2025",
+        "SRC_RENEWABLE_H2_REVIEW_2025",
+        "SRC_GUT_HYDROGENASE_2025",
+        "SRC_HYDROGEN_SAFETY_DOE_2026",
+        "SRC_H2_GC_MS_2026"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_AND_RESEARCH_ARCHITECTURE; NO_LOCAL_EXPERIMENTAL_DATA",
+      "species": [
+        "human-associated gut microbiota",
+        "plants",
+        "algae",
+        "cyanobacteria",
+        "industrial systems"
+      ],
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "validation_notes": [
+        "H, H2, H+ and H- are distinct entities.",
+        "Microbial H2 production is not human host biosynthesis.",
+        "Gene abundance/transcripts do not prove gas flux or clinical benefit."
+      ]
+    },
+    {
+      "node_id": "N001:NODE:HYDROGEN_SAFETY_EVIDENCE",
+      "canonical_label": "HYDROGEN_SAFETY_AND_MATERIAL_COMPATIBILITY",
+      "legacy_local_id": "HYDROGEN_SAFETY_EVIDENCE",
+      "room_codes": [
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_H2_PRODUCTION_REVIEW_2026",
+        "SRC_WATER_SPLITTING_COMPARISON_2025",
+        "SRC_RENEWABLE_H2_REVIEW_2025",
+        "SRC_GUT_HYDROGENASE_2025",
+        "SRC_HYDROGEN_SAFETY_DOE_2026",
+        "SRC_H2_GC_MS_2026"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_AND_RESEARCH_ARCHITECTURE; NO_LOCAL_EXPERIMENTAL_DATA",
+      "species": [
+        "human-associated gut microbiota",
+        "plants",
+        "algae",
+        "cyanobacteria",
+        "industrial systems"
+      ],
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "validation_notes": [
+        "H, H2, H+ and H- are distinct entities.",
+        "Microbial H2 production is not human host biosynthesis.",
+        "Gene abundance/transcripts do not prove gas flux or clinical benefit."
+      ]
     }
   ],
   "relationships": [
@@ -9811,6 +10048,136 @@
         "Configured QC thresholds must derive from instrument specifications and uncertainty budgets."
       ],
       "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:H2:001",
+      "source_room": "03",
+      "from": "HYDROGEN_SPECIES",
+      "to": "HYDROGEN_PRODUCTION_PATHWAYS",
+      "from_node_id": "N001:NODE:HYDROGEN_SPECIES",
+      "to_node_ids": [
+        "N001:NODE:HYDROGEN_PRODUCTION_PATHWAYS"
+      ],
+      "relation_type": "DISTINGUISHES_CHEMICAL_SPECIES_AND_REACTION_PRODUCTS",
+      "normalized_relation_type": "DISTINGUISHES_CHEMICAL_SPECIES_AND_REACTION_PRODUCTS",
+      "source_id": [
+        "SRC_H2_PRODUCTION_REVIEW_2026",
+        "SRC_WATER_SPLITTING_COMPARISON_2025",
+        "SRC_RENEWABLE_H2_REVIEW_2025",
+        "SRC_GUT_HYDROGENASE_2025",
+        "SRC_HYDROGEN_SAFETY_DOE_2026",
+        "SRC_H2_GC_MS_2026"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_ARCHITECTURE; NO_LOCAL_EXPERIMENTAL_VALIDATION",
+      "validation_notes": [
+        "Do not infer clinical benefit or production yield from pathway presence alone."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:H2:002",
+      "source_room": "03",
+      "from": "HYDROGEN_PRODUCTION_PATHWAYS",
+      "to": "HYDROGEN_METROLOGY",
+      "from_node_id": "N001:NODE:HYDROGEN_PRODUCTION_PATHWAYS",
+      "to_node_ids": [
+        "N001:NODE:HYDROGEN_METROLOGY"
+      ],
+      "relation_type": "REQUIRES_ROUTE_SPECIFIC_FLUX_AND_GAS_COMPOSITION_MEASUREMENT",
+      "normalized_relation_type": "REQUIRES_ROUTE_SPECIFIC_FLUX_AND_GAS_COMPOSITION_MEASUREMENT",
+      "source_id": [
+        "SRC_H2_PRODUCTION_REVIEW_2026",
+        "SRC_WATER_SPLITTING_COMPARISON_2025",
+        "SRC_RENEWABLE_H2_REVIEW_2025",
+        "SRC_GUT_HYDROGENASE_2025",
+        "SRC_HYDROGEN_SAFETY_DOE_2026",
+        "SRC_H2_GC_MS_2026"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_ARCHITECTURE; NO_LOCAL_EXPERIMENTAL_VALIDATION",
+      "validation_notes": [
+        "Do not infer clinical benefit or production yield from pathway presence alone."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:H2:003",
+      "source_room": "03",
+      "from": "HYDROGENASE_MICROBIAL_CYCLE",
+      "to": "HYDROGEN_METROLOGY",
+      "from_node_id": "N001:NODE:HYDROGENASE_MICROBIAL_CYCLE",
+      "to_node_ids": [
+        "N001:NODE:HYDROGEN_METROLOGY"
+      ],
+      "relation_type": "GENE_AND_TRANSCRIPT_EVIDENCE_MUST_BE_SEPARATED_FROM_MEASURED_H2_FLUX",
+      "normalized_relation_type": "GENE_AND_TRANSCRIPT_EVIDENCE_MUST_BE_SEPARATED_FROM_MEASURED_H2_FLUX",
+      "source_id": [
+        "SRC_H2_PRODUCTION_REVIEW_2026",
+        "SRC_WATER_SPLITTING_COMPARISON_2025",
+        "SRC_RENEWABLE_H2_REVIEW_2025",
+        "SRC_GUT_HYDROGENASE_2025",
+        "SRC_HYDROGEN_SAFETY_DOE_2026",
+        "SRC_H2_GC_MS_2026"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_ARCHITECTURE; NO_LOCAL_EXPERIMENTAL_VALIDATION",
+      "validation_notes": [
+        "Do not infer clinical benefit or production yield from pathway presence alone."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:H2:004",
+      "source_room": "03",
+      "from": "HYDROGEN_METROLOGY",
+      "to": "HYDROGEN_MASS_ENERGY_BALANCE",
+      "from_node_id": "N001:NODE:HYDROGEN_METROLOGY",
+      "to_node_ids": [
+        "N001:NODE:HYDROGEN_MASS_ENERGY_BALANCE"
+      ],
+      "relation_type": "SUPPLIES_MEASURED_STREAMS_FOR_BALANCE",
+      "normalized_relation_type": "SUPPLIES_MEASURED_STREAMS_FOR_BALANCE",
+      "source_id": [
+        "SRC_H2_PRODUCTION_REVIEW_2026",
+        "SRC_WATER_SPLITTING_COMPARISON_2025",
+        "SRC_RENEWABLE_H2_REVIEW_2025",
+        "SRC_GUT_HYDROGENASE_2025",
+        "SRC_HYDROGEN_SAFETY_DOE_2026",
+        "SRC_H2_GC_MS_2026"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_ARCHITECTURE; NO_LOCAL_EXPERIMENTAL_VALIDATION",
+      "validation_notes": [
+        "Do not infer clinical benefit or production yield from pathway presence alone."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:H2:005",
+      "source_room": "03",
+      "from": "HYDROGEN_SAFETY_EVIDENCE",
+      "to": "HYDROGEN_PRODUCTION_PATHWAYS",
+      "from_node_id": "N001:NODE:HYDROGEN_SAFETY_EVIDENCE",
+      "to_node_ids": [
+        "N001:NODE:HYDROGEN_PRODUCTION_PATHWAYS"
+      ],
+      "relation_type": "SAFETY_AND_MATERIAL_COMPATIBILITY_GATE",
+      "normalized_relation_type": "SAFETY_AND_MATERIAL_COMPATIBILITY_GATE",
+      "source_id": [
+        "SRC_H2_PRODUCTION_REVIEW_2026",
+        "SRC_WATER_SPLITTING_COMPARISON_2025",
+        "SRC_RENEWABLE_H2_REVIEW_2025",
+        "SRC_GUT_HYDROGENASE_2025",
+        "SRC_HYDROGEN_SAFETY_DOE_2026",
+        "SRC_H2_GC_MS_2026"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_ARCHITECTURE; NO_LOCAL_EXPERIMENTAL_VALIDATION",
+      "validation_notes": [
+        "Do not infer clinical benefit or production yield from pathway presence alone."
+      ],
+      "preserved_original": true
     }
   ],
   "audit_summary": {
@@ -9884,9 +10251,9 @@
       "numt_exclusion": "NOT_RUN",
       "genomic_origin_grade": "U_HOLD"
     },
-    "node_count": 209,
-    "relationship_count": 120,
-    "source_count": 73,
+    "node_count": 215,
+    "relationship_count": 125,
+    "source_count": 79,
     "generated_on": "2026-12-08",
     "status": "APPEND_ONLY; ACQUISITION_PENDING; BIOLOGICAL_ORIGIN_HOLD",
     "latest_research_cycle": {
@@ -9952,6 +10319,6 @@
       "rooms_updated": 6,
       "scientific_correction": "O2 originates from water oxidation; CO2 fixation is a distinct reaction network."
     },
-    "last_cycle": "N001-DATA-VALIDATION-ENGINE-2026-12-08"
+    "last_cycle": "N001-HYDROGEN-RESEARCH-SYSTEM-2026-12-08"
   }
 }
