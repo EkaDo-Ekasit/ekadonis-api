@@ -39,3 +39,7 @@ Gd3+ is not Ca2+. MRI contrast materials use chelated gadolinium compounds; this
 - RSC Advances 2025 review: https://pubs.rsc.org/en/content/articlepdf/2025/ra/d5ra03126e
 
 No wet-lab execution, isotope production/handling, dosing, diagnosis, deployment, merge or account-wide fanout is authorized by this record.
+
+
+## Conceptual room routing
+The matrix includes metadata-only routes for M01–M06: element identity, materials/optics, knowledge graph, source archive, chemistry/safety reference and technology/supply-chain context. These are typed destinations for future review, not actual room writes or automatic fanout.
