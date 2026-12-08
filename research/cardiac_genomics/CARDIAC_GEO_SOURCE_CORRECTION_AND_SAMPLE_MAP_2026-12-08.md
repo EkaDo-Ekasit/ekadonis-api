@@ -54,3 +54,12 @@ Wang et al. (2016), DOI 10.1093/nar/gkw301, reports ChIP-seq on Day-7 EBs and RN
 ## Download and coordinate status
 
 This file records source metadata and accession correction. It does not state that supplementary files have already been downloaded or coordinate rows computed. The GitHub Actions refresh workflow records actual download success, file sizes, SHA-256, parser counts and limitations as an artifact.
+
+
+## Additional assay-level limitation
+
+GSE81815 has two Day-5 CPC ATAC samples (GSM2176273/74), while its supplied processed peak BED and merged bigWig are explicitly named as control ATAC. Do not infer a paired Isl1-knockdown ATAC peak set from the general paper summary. The Day-5 CPC RNA series GSE126401 does include control and Isl1-KO replicate samples. Therefore the current Day-5 ATAC-to-RNA output links control ATAC peak annotations to gene expression values in both RNA conditions; it is not a differential ATAC-vs-RNA condition contrast.
+
+## Coordinate representation cross-check
+
+The refresh workflow now exports MACS XLS coordinates separately from PeakAnalyzer BED coordinates and compares exact (chromosome,start,end) tuples. Both source representations are preserved. Any difference in row count or interval overlap remains a provenance finding, not an instruction to coerce one file into the other.
