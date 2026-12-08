@@ -1,0 +1,49 @@
+name: Vesicle Cell-Time Capsule Audit
+
+on:
+  push:
+    paths:
+      - "research/vesicle-cell-time/**"
+      - ".github/workflows/vesicle-cell-time-audit.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-capsule:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Validate manifest JSON
+        run: python -m json.tool research/vesicle-cell-time/manifest.json > /dev/null
+      - name: Validate required research guardrails
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p = Path("research/vesicle-cell-time/manifest.json")
+          d = json.loads(p.read_text(encoding="utf-8"))
+          required = {"E1", "E2", "E3", "E4"}
+          found = {x["id"] for x in d["evidence"]}
+          assert required.issubset(found), f"Missing evidence IDs: {required - found}"
+          assert d["status"] == "SIMULATION_ONLY"
+          assert "Do not claim transfer of abstract time" in d["guardrails"]
+          assert d["validation_state"] == "PENDING_GITHUB_ACTIONS"
+          print("Capsule structure and evidence guardrails: PASS")
+          PY
+      - name: Package portable capsule
+        run: |
+          mkdir -p dist
+          cp research/vesicle-cell-time/README.md dist/
+          cp research/vesicle-cell-time/manifest.json dist/
+          cd dist
+          zip -q -r ../vesicle-cell-time-echo-capsule.zip .
+      - name: Upload capsule artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: vesicle-cell-time-echo-capsule
+          path: vesicle-cell-time-echo-capsule.zip
+          if-no-files-found: error
+          retention-days: 30
