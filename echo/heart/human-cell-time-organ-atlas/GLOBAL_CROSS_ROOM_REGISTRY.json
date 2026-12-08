@@ -838,6 +838,86 @@
       "source_type": "systematic_review",
       "url": "https://pubmed.ncbi.nlm.nih.gov/38691938/",
       "scope": "Experimental evidence base; clinical evidence remains limited"
+    },
+    {
+      "source_id": "SRC_CARBON_NOAA_CYCLE",
+      "title": "NOAA Carbon Cycle",
+      "year": null,
+      "source_type": "government_science_reference",
+      "url": "https://www.noaa.gov/education/resource-collections/climate/carbon-cycle",
+      "scope": "Carbon reservoirs and exchanges"
+    },
+    {
+      "source_id": "SRC_CARBON_NASA_CYCLE",
+      "title": "NASA The Carbon Cycle",
+      "year": null,
+      "source_type": "government_science_reference",
+      "url": "https://science.nasa.gov/earth/earth-observatory/the-carbon-cycle/",
+      "scope": "Fast/slow carbon cycle and photosynthetic carbon fixation"
+    },
+    {
+      "source_id": "SRC_CARBON_CALVIN_CYCLE",
+      "title": "Calvin cycle",
+      "year": null,
+      "source_type": "education_reference",
+      "url": "https://www.khanacademy.org/science/ap-biology/cell-structure-and-function/photosynthesis/a/calvin-cycle",
+      "scope": "Rubisco fixation, reduction and RuBP regeneration"
+    },
+    {
+      "source_id": "SRC_CARBON_MINERALIZATION_2024",
+      "title": "A review of CO2 mineral storage",
+      "year": 2024,
+      "source_type": "peer_reviewed_review",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2213343724029178",
+      "scope": "Mineral storage pathways and lifecycle assessment"
+    },
+    {
+      "source_id": "SRC_CARBON_MINERALIZATION_NATURE_2024",
+      "title": "Mineralization of alkaline waste for CCUS",
+      "year": 2024,
+      "source_type": "peer_reviewed_review",
+      "url": "https://www.nature.com/articles/s44296-024-00031-x",
+      "scope": "Ex-situ carbonate mineralization and scale constraints"
+    },
+    {
+      "source_id": "SRC_CARBON_GRAPHITE_NETL_2023",
+      "title": "Gas to Carbon Crystals",
+      "year": 2023,
+      "source_type": "government_laboratory_technical_report",
+      "url": "https://netl.doe.gov/sites/default/files/netl-file/24RS_MMT_Rupp.pdf",
+      "scope": "Synthetic graphite production context"
+    },
+    {
+      "source_id": "SRC_CARBON_GRAPHENE_REVIEW_2025",
+      "title": "Top-down strategies for achieving high-quality graphene",
+      "year": 2025,
+      "source_type": "peer_reviewed_review",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1226086X24004982",
+      "scope": "Graphene production methods and scale-up limitations"
+    },
+    {
+      "source_id": "SRC_CARBON_MRV_IEAGHG_2024",
+      "title": "Measurement, reporting and verification and accounting for carbon dioxide removal",
+      "year": 2024,
+      "source_type": "technical_report",
+      "url": "https://ieaghg.org/publications/measurement-reporting-and-verification-and-accounting-for-carbon-dioxide-removal/",
+      "scope": "CDR MRV frameworks"
+    },
+    {
+      "source_id": "SRC_CARBON_MRV_GHG_PROTOCOL",
+      "title": "Land Sector and Removals Guidance",
+      "year": 2022,
+      "source_type": "accounting_guidance",
+      "url": "https://ghgprotocol.org/sites/default/files/2022-12/Land-Sector-and-Removals-Guidance-Pilot-Testing-and-Review-Draft-Part-1.pdf",
+      "scope": "Removal accounting and storage monitoring"
+    },
+    {
+      "source_id": "SRC_CARBON_BLACK_EPA_AP42",
+      "title": "AP-42 Carbon Black",
+      "year": null,
+      "source_type": "government_emissions_reference",
+      "url": "https://www.epa.gov/sites/default/files/2020-10/documents/c06s01.pdf",
+      "scope": "Carbon black manufacturing and emissions context"
     }
   ],
   "nodes": [
@@ -8008,6 +8088,342 @@
         "biological_age": null
       },
       "metadata_completeness": "PARTIAL_BY_DESIGN; NO_EXPERIMENTAL_SAMPLE"
+    },
+    {
+      "node_id": "N001:NODE:CARBON_ELEMENT",
+      "canonical_label": "CARBON_ELEMENT",
+      "legacy_local_id": "CARBON_ELEMENT",
+      "room_codes": [
+        "01",
+        "03"
+      ],
+      "source_id": [
+        "SRC_CARBON_NOAA_CYCLE",
+        "SRC_CARBON_NASA_CYCLE",
+        "SRC_CARBON_CALVIN_CYCLE",
+        "SRC_CARBON_MINERALIZATION_2024",
+        "SRC_CARBON_MINERALIZATION_NATURE_2024",
+        "SRC_CARBON_GRAPHITE_NETL_2023",
+        "SRC_CARBON_GRAPHENE_REVIEW_2025",
+        "SRC_CARBON_MRV_IEAGHG_2024",
+        "SRC_CARBON_MRV_GHG_PROTOCOL",
+        "SRC_CARBON_BLACK_EPA_AP42"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_RESEARCH_CONTEXT; NO_LOCAL_CARBON_DATA",
+      "description": "Elemental carbon (C) is distinct from CO2, organic carbon and carbonate minerals.",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_EXPERIMENTAL_SAMPLE"
+    },
+    {
+      "node_id": "N001:NODE:BIOLOGICAL_CARBON_FIXATION",
+      "canonical_label": "BIOLOGICAL_CARBON_FIXATION",
+      "legacy_local_id": "BIOLOGICAL_CARBON_FIXATION",
+      "room_codes": [
+        "01",
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_CARBON_NOAA_CYCLE",
+        "SRC_CARBON_NASA_CYCLE",
+        "SRC_CARBON_CALVIN_CYCLE",
+        "SRC_CARBON_MINERALIZATION_2024",
+        "SRC_CARBON_MINERALIZATION_NATURE_2024",
+        "SRC_CARBON_GRAPHITE_NETL_2023",
+        "SRC_CARBON_GRAPHENE_REVIEW_2025",
+        "SRC_CARBON_MRV_IEAGHG_2024",
+        "SRC_CARBON_MRV_GHG_PROTOCOL",
+        "SRC_CARBON_BLACK_EPA_AP42"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_RESEARCH_CONTEXT; NO_LOCAL_CARBON_DATA",
+      "description": "Biological fixation transfers CO2 carbon into organic molecules; photosynthetic and microbial pathways are species/pathway-specific.",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_EXPERIMENTAL_SAMPLE"
+    },
+    {
+      "node_id": "N001:NODE:CARBON_CYCLE_RESERVOIRS",
+      "canonical_label": "CARBON_CYCLE_RESERVOIRS",
+      "legacy_local_id": "CARBON_CYCLE_RESERVOIRS",
+      "room_codes": [
+        "03",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CARBON_NOAA_CYCLE",
+        "SRC_CARBON_NASA_CYCLE",
+        "SRC_CARBON_CALVIN_CYCLE",
+        "SRC_CARBON_MINERALIZATION_2024",
+        "SRC_CARBON_MINERALIZATION_NATURE_2024",
+        "SRC_CARBON_GRAPHITE_NETL_2023",
+        "SRC_CARBON_GRAPHENE_REVIEW_2025",
+        "SRC_CARBON_MRV_IEAGHG_2024",
+        "SRC_CARBON_MRV_GHG_PROTOCOL",
+        "SRC_CARBON_BLACK_EPA_AP42"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_RESEARCH_CONTEXT; NO_LOCAL_CARBON_DATA",
+      "description": "Carbon exchange among atmosphere, ocean, biosphere, soil, sediments and geological reservoirs.",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_EXPERIMENTAL_SAMPLE"
+    },
+    {
+      "node_id": "N001:NODE:CARBON_13C_TRACING",
+      "canonical_label": "CARBON_13C_TRACING",
+      "legacy_local_id": "CARBON_13C_TRACING",
+      "room_codes": [
+        "01",
+        "03"
+      ],
+      "source_id": [
+        "SRC_CARBON_NOAA_CYCLE",
+        "SRC_CARBON_NASA_CYCLE",
+        "SRC_CARBON_CALVIN_CYCLE",
+        "SRC_CARBON_MINERALIZATION_2024",
+        "SRC_CARBON_MINERALIZATION_NATURE_2024",
+        "SRC_CARBON_GRAPHITE_NETL_2023",
+        "SRC_CARBON_GRAPHENE_REVIEW_2025",
+        "SRC_CARBON_MRV_IEAGHG_2024",
+        "SRC_CARBON_MRV_GHG_PROTOCOL",
+        "SRC_CARBON_BLACK_EPA_AP42"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_RESEARCH_CONTEXT; NO_LOCAL_CARBON_DATA",
+      "description": "13C tracer evidence requires baseline, reference materials, matrix and correction metadata.",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_EXPERIMENTAL_SAMPLE"
+    },
+    {
+      "node_id": "N001:NODE:CARBON_MATERIALS",
+      "canonical_label": "CARBON_MATERIALS",
+      "legacy_local_id": "CARBON_MATERIALS",
+      "room_codes": [
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_CARBON_NOAA_CYCLE",
+        "SRC_CARBON_NASA_CYCLE",
+        "SRC_CARBON_CALVIN_CYCLE",
+        "SRC_CARBON_MINERALIZATION_2024",
+        "SRC_CARBON_MINERALIZATION_NATURE_2024",
+        "SRC_CARBON_GRAPHITE_NETL_2023",
+        "SRC_CARBON_GRAPHENE_REVIEW_2025",
+        "SRC_CARBON_MRV_IEAGHG_2024",
+        "SRC_CARBON_MRV_GHG_PROTOCOL",
+        "SRC_CARBON_BLACK_EPA_AP42"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_RESEARCH_CONTEXT; NO_LOCAL_CARBON_DATA",
+      "description": "Carbon-bearing feedstocks transformed into graphite, carbon black, graphene, diamond or biochar.",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_EXPERIMENTAL_SAMPLE"
+    },
+    {
+      "node_id": "N001:NODE:CARBON_MINERALIZATION",
+      "canonical_label": "CARBON_MINERALIZATION",
+      "legacy_local_id": "CARBON_MINERALIZATION",
+      "room_codes": [
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_CARBON_NOAA_CYCLE",
+        "SRC_CARBON_NASA_CYCLE",
+        "SRC_CARBON_CALVIN_CYCLE",
+        "SRC_CARBON_MINERALIZATION_2024",
+        "SRC_CARBON_MINERALIZATION_NATURE_2024",
+        "SRC_CARBON_GRAPHITE_NETL_2023",
+        "SRC_CARBON_GRAPHENE_REVIEW_2025",
+        "SRC_CARBON_MRV_IEAGHG_2024",
+        "SRC_CARBON_MRV_GHG_PROTOCOL",
+        "SRC_CARBON_BLACK_EPA_AP42"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_RESEARCH_CONTEXT; NO_LOCAL_CARBON_DATA",
+      "description": "CO2 converted to carbonate minerals; not elemental carbon synthesis.",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_EXPERIMENTAL_SAMPLE"
+    },
+    {
+      "node_id": "N001:NODE:CARBON_INVENTORY",
+      "canonical_label": "CARBON_INVENTORY",
+      "legacy_local_id": "CARBON_INVENTORY",
+      "room_codes": [
+        "03",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CARBON_NOAA_CYCLE",
+        "SRC_CARBON_NASA_CYCLE",
+        "SRC_CARBON_CALVIN_CYCLE",
+        "SRC_CARBON_MINERALIZATION_2024",
+        "SRC_CARBON_MINERALIZATION_NATURE_2024",
+        "SRC_CARBON_GRAPHITE_NETL_2023",
+        "SRC_CARBON_GRAPHENE_REVIEW_2025",
+        "SRC_CARBON_MRV_IEAGHG_2024",
+        "SRC_CARBON_MRV_GHG_PROTOCOL",
+        "SRC_CARBON_BLACK_EPA_AP42"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_RESEARCH_CONTEXT; NO_LOCAL_CARBON_DATA",
+      "description": "Time-resolved measured carbon pools; net inventory change is not gross fixation.",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_EXPERIMENTAL_SAMPLE"
+    },
+    {
+      "node_id": "N001:NODE:CARBON_MASS_BALANCE",
+      "canonical_label": "CARBON_MASS_BALANCE",
+      "legacy_local_id": "CARBON_MASS_BALANCE",
+      "room_codes": [
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_CARBON_NOAA_CYCLE",
+        "SRC_CARBON_NASA_CYCLE",
+        "SRC_CARBON_CALVIN_CYCLE",
+        "SRC_CARBON_MINERALIZATION_2024",
+        "SRC_CARBON_MINERALIZATION_NATURE_2024",
+        "SRC_CARBON_GRAPHITE_NETL_2023",
+        "SRC_CARBON_GRAPHENE_REVIEW_2025",
+        "SRC_CARBON_MRV_IEAGHG_2024",
+        "SRC_CARBON_MRV_GHG_PROTOCOL",
+        "SRC_CARBON_BLACK_EPA_AP42"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_RESEARCH_CONTEXT; NO_LOCAL_CARBON_DATA",
+      "description": "System-boundary carbon atoms in, out and accumulation with uncertainty tolerance.",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_EXPERIMENTAL_SAMPLE"
+    },
+    {
+      "node_id": "N001:NODE:CARBON_MRV",
+      "canonical_label": "CARBON_MRV",
+      "legacy_local_id": "CARBON_MRV",
+      "room_codes": [
+        "03",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CARBON_NOAA_CYCLE",
+        "SRC_CARBON_NASA_CYCLE",
+        "SRC_CARBON_CALVIN_CYCLE",
+        "SRC_CARBON_MINERALIZATION_2024",
+        "SRC_CARBON_MINERALIZATION_NATURE_2024",
+        "SRC_CARBON_GRAPHITE_NETL_2023",
+        "SRC_CARBON_GRAPHENE_REVIEW_2025",
+        "SRC_CARBON_MRV_IEAGHG_2024",
+        "SRC_CARBON_MRV_GHG_PROTOCOL",
+        "SRC_CARBON_BLACK_EPA_AP42"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_RESEARCH_CONTEXT; NO_LOCAL_CARBON_DATA",
+      "description": "Removal accounting with baseline, lifecycle emissions, leakage, permanence, monitoring and reversal.",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_EXPERIMENTAL_SAMPLE"
     }
   ],
   "relationships": [
@@ -11139,6 +11555,294 @@
         "Bulk gas concentration, isotope ratios and source/sink flux are distinct data types.",
         "No human biological synthesis or therapeutic efficacy is inferred."
       ]
+    },
+    {
+      "relationship_id": "N001:REL:CARBON:01",
+      "source_room": "03",
+      "from": "CARBON_ELEMENT",
+      "to": "BIOLOGICAL_CARBON_FIXATION",
+      "relation_type": "CO2_CARBON_ATOM_TRANSFER_NOT_ELEMENT_CREATION",
+      "normalized_relation_type": "CO2_CARBON_ATOM_TRANSFER_NOT_ELEMENT_CREATION",
+      "from_node_id": "N001:NODE:CARBON_ELEMENT",
+      "to_node_ids": [
+        "N001:NODE:BIOLOGICAL_CARBON_FIXATION"
+      ],
+      "source_id": [
+        "SRC_CARBON_NOAA_CYCLE",
+        "SRC_CARBON_NASA_CYCLE",
+        "SRC_CARBON_CALVIN_CYCLE",
+        "SRC_CARBON_MINERALIZATION_2024",
+        "SRC_CARBON_MINERALIZATION_NATURE_2024",
+        "SRC_CARBON_GRAPHITE_NETL_2023",
+        "SRC_CARBON_GRAPHENE_REVIEW_2025",
+        "SRC_CARBON_MRV_IEAGHG_2024",
+        "SRC_CARBON_MRV_GHG_PROTOCOL",
+        "SRC_CARBON_BLACK_EPA_AP42"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_MEASUREMENT",
+      "validation_status": "STRUCTURAL_LINK_ONLY",
+      "validation_notes": [
+        "Carbon fixation is atom transfer from CO2 into molecules, not element synthesis.",
+        "Gross fixation, net exchange, pool accumulation and durable removal are distinct.",
+        "No local carbon flux, isotope or material measurement supplied."
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:CARBON:02",
+      "source_room": "03",
+      "from": "BIOLOGICAL_CARBON_FIXATION",
+      "to": "CARBON_CYCLE_RESERVOIRS",
+      "relation_type": "BIOLOGICAL_FLUX_WITHIN_CARBON_CYCLE",
+      "normalized_relation_type": "BIOLOGICAL_FLUX_WITHIN_CARBON_CYCLE",
+      "from_node_id": "N001:NODE:BIOLOGICAL_CARBON_FIXATION",
+      "to_node_ids": [
+        "N001:NODE:CARBON_CYCLE_RESERVOIRS"
+      ],
+      "source_id": [
+        "SRC_CARBON_NOAA_CYCLE",
+        "SRC_CARBON_NASA_CYCLE",
+        "SRC_CARBON_CALVIN_CYCLE",
+        "SRC_CARBON_MINERALIZATION_2024",
+        "SRC_CARBON_MINERALIZATION_NATURE_2024",
+        "SRC_CARBON_GRAPHITE_NETL_2023",
+        "SRC_CARBON_GRAPHENE_REVIEW_2025",
+        "SRC_CARBON_MRV_IEAGHG_2024",
+        "SRC_CARBON_MRV_GHG_PROTOCOL",
+        "SRC_CARBON_BLACK_EPA_AP42"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_MEASUREMENT",
+      "validation_status": "STRUCTURAL_LINK_ONLY",
+      "validation_notes": [
+        "Carbon fixation is atom transfer from CO2 into molecules, not element synthesis.",
+        "Gross fixation, net exchange, pool accumulation and durable removal are distinct.",
+        "No local carbon flux, isotope or material measurement supplied."
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:CARBON:03",
+      "source_room": "01",
+      "from": "CARBON_ELEMENT",
+      "to": "CARBON_13C_TRACING",
+      "relation_type": "ISOTOPE_TRACING_OF_CARBON_SOURCE",
+      "normalized_relation_type": "ISOTOPE_TRACING_OF_CARBON_SOURCE",
+      "from_node_id": "N001:NODE:CARBON_ELEMENT",
+      "to_node_ids": [
+        "N001:NODE:CARBON_13C_TRACING"
+      ],
+      "source_id": [
+        "SRC_CARBON_NOAA_CYCLE",
+        "SRC_CARBON_NASA_CYCLE",
+        "SRC_CARBON_CALVIN_CYCLE",
+        "SRC_CARBON_MINERALIZATION_2024",
+        "SRC_CARBON_MINERALIZATION_NATURE_2024",
+        "SRC_CARBON_GRAPHITE_NETL_2023",
+        "SRC_CARBON_GRAPHENE_REVIEW_2025",
+        "SRC_CARBON_MRV_IEAGHG_2024",
+        "SRC_CARBON_MRV_GHG_PROTOCOL",
+        "SRC_CARBON_BLACK_EPA_AP42"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_MEASUREMENT",
+      "validation_status": "STRUCTURAL_LINK_ONLY",
+      "validation_notes": [
+        "Carbon fixation is atom transfer from CO2 into molecules, not element synthesis.",
+        "Gross fixation, net exchange, pool accumulation and durable removal are distinct.",
+        "No local carbon flux, isotope or material measurement supplied."
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:CARBON:04",
+      "source_room": "03",
+      "from": "CARBON_ELEMENT",
+      "to": "CARBON_MATERIALS",
+      "relation_type": "CARBON_FEEDSTOCK_TO_MATERIAL_TRANSFORMATION",
+      "normalized_relation_type": "CARBON_FEEDSTOCK_TO_MATERIAL_TRANSFORMATION",
+      "from_node_id": "N001:NODE:CARBON_ELEMENT",
+      "to_node_ids": [
+        "N001:NODE:CARBON_MATERIALS"
+      ],
+      "source_id": [
+        "SRC_CARBON_NOAA_CYCLE",
+        "SRC_CARBON_NASA_CYCLE",
+        "SRC_CARBON_CALVIN_CYCLE",
+        "SRC_CARBON_MINERALIZATION_2024",
+        "SRC_CARBON_MINERALIZATION_NATURE_2024",
+        "SRC_CARBON_GRAPHITE_NETL_2023",
+        "SRC_CARBON_GRAPHENE_REVIEW_2025",
+        "SRC_CARBON_MRV_IEAGHG_2024",
+        "SRC_CARBON_MRV_GHG_PROTOCOL",
+        "SRC_CARBON_BLACK_EPA_AP42"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_MEASUREMENT",
+      "validation_status": "STRUCTURAL_LINK_ONLY",
+      "validation_notes": [
+        "Carbon fixation is atom transfer from CO2 into molecules, not element synthesis.",
+        "Gross fixation, net exchange, pool accumulation and durable removal are distinct.",
+        "No local carbon flux, isotope or material measurement supplied."
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:CARBON:05",
+      "source_room": "03",
+      "from": "CARBON_ELEMENT",
+      "to": "CARBON_MINERALIZATION",
+      "relation_type": "CARBONATE_STORAGE_NOT_ELEMENTAL_CARBON",
+      "normalized_relation_type": "CARBONATE_STORAGE_NOT_ELEMENTAL_CARBON",
+      "from_node_id": "N001:NODE:CARBON_ELEMENT",
+      "to_node_ids": [
+        "N001:NODE:CARBON_MINERALIZATION"
+      ],
+      "source_id": [
+        "SRC_CARBON_NOAA_CYCLE",
+        "SRC_CARBON_NASA_CYCLE",
+        "SRC_CARBON_CALVIN_CYCLE",
+        "SRC_CARBON_MINERALIZATION_2024",
+        "SRC_CARBON_MINERALIZATION_NATURE_2024",
+        "SRC_CARBON_GRAPHITE_NETL_2023",
+        "SRC_CARBON_GRAPHENE_REVIEW_2025",
+        "SRC_CARBON_MRV_IEAGHG_2024",
+        "SRC_CARBON_MRV_GHG_PROTOCOL",
+        "SRC_CARBON_BLACK_EPA_AP42"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_MEASUREMENT",
+      "validation_status": "STRUCTURAL_LINK_ONLY",
+      "validation_notes": [
+        "Carbon fixation is atom transfer from CO2 into molecules, not element synthesis.",
+        "Gross fixation, net exchange, pool accumulation and durable removal are distinct.",
+        "No local carbon flux, isotope or material measurement supplied."
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:CARBON:06",
+      "source_room": "03",
+      "from": "CARBON_INVENTORY",
+      "to": "CARBON_MASS_BALANCE",
+      "relation_type": "INVENTORY_TO_BOUNDARY_BALANCE",
+      "normalized_relation_type": "INVENTORY_TO_BOUNDARY_BALANCE",
+      "from_node_id": "N001:NODE:CARBON_INVENTORY",
+      "to_node_ids": [
+        "N001:NODE:CARBON_MASS_BALANCE"
+      ],
+      "source_id": [
+        "SRC_CARBON_NOAA_CYCLE",
+        "SRC_CARBON_NASA_CYCLE",
+        "SRC_CARBON_CALVIN_CYCLE",
+        "SRC_CARBON_MINERALIZATION_2024",
+        "SRC_CARBON_MINERALIZATION_NATURE_2024",
+        "SRC_CARBON_GRAPHITE_NETL_2023",
+        "SRC_CARBON_GRAPHENE_REVIEW_2025",
+        "SRC_CARBON_MRV_IEAGHG_2024",
+        "SRC_CARBON_MRV_GHG_PROTOCOL",
+        "SRC_CARBON_BLACK_EPA_AP42"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_MEASUREMENT",
+      "validation_status": "STRUCTURAL_LINK_ONLY",
+      "validation_notes": [
+        "Carbon fixation is atom transfer from CO2 into molecules, not element synthesis.",
+        "Gross fixation, net exchange, pool accumulation and durable removal are distinct.",
+        "No local carbon flux, isotope or material measurement supplied."
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:CARBON:07",
+      "source_room": "03",
+      "from": "CARBON_MASS_BALANCE",
+      "to": "CARBON_MRV",
+      "relation_type": "MASS_BALANCE_SUPPORTS_MRV_NOT_CREDIT_CERTIFICATION",
+      "normalized_relation_type": "MASS_BALANCE_SUPPORTS_MRV_NOT_CREDIT_CERTIFICATION",
+      "from_node_id": "N001:NODE:CARBON_MASS_BALANCE",
+      "to_node_ids": [
+        "N001:NODE:CARBON_MRV"
+      ],
+      "source_id": [
+        "SRC_CARBON_NOAA_CYCLE",
+        "SRC_CARBON_NASA_CYCLE",
+        "SRC_CARBON_CALVIN_CYCLE",
+        "SRC_CARBON_MINERALIZATION_2024",
+        "SRC_CARBON_MINERALIZATION_NATURE_2024",
+        "SRC_CARBON_GRAPHITE_NETL_2023",
+        "SRC_CARBON_GRAPHENE_REVIEW_2025",
+        "SRC_CARBON_MRV_IEAGHG_2024",
+        "SRC_CARBON_MRV_GHG_PROTOCOL",
+        "SRC_CARBON_BLACK_EPA_AP42"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_MEASUREMENT",
+      "validation_status": "STRUCTURAL_LINK_ONLY",
+      "validation_notes": [
+        "Carbon fixation is atom transfer from CO2 into molecules, not element synthesis.",
+        "Gross fixation, net exchange, pool accumulation and durable removal are distinct.",
+        "No local carbon flux, isotope or material measurement supplied."
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:CARBON:08",
+      "source_room": "06",
+      "from": "CARBON_CYCLE_RESERVOIRS",
+      "to": "CARBON_INVENTORY",
+      "relation_type": "TIME_RESOLVED_POOL_ACCOUNTING",
+      "normalized_relation_type": "TIME_RESOLVED_POOL_ACCOUNTING",
+      "from_node_id": "N001:NODE:CARBON_CYCLE_RESERVOIRS",
+      "to_node_ids": [
+        "N001:NODE:CARBON_INVENTORY"
+      ],
+      "source_id": [
+        "SRC_CARBON_NOAA_CYCLE",
+        "SRC_CARBON_NASA_CYCLE",
+        "SRC_CARBON_CALVIN_CYCLE",
+        "SRC_CARBON_MINERALIZATION_2024",
+        "SRC_CARBON_MINERALIZATION_NATURE_2024",
+        "SRC_CARBON_GRAPHITE_NETL_2023",
+        "SRC_CARBON_GRAPHENE_REVIEW_2025",
+        "SRC_CARBON_MRV_IEAGHG_2024",
+        "SRC_CARBON_MRV_GHG_PROTOCOL",
+        "SRC_CARBON_BLACK_EPA_AP42"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_MEASUREMENT",
+      "validation_status": "STRUCTURAL_LINK_ONLY",
+      "validation_notes": [
+        "Carbon fixation is atom transfer from CO2 into molecules, not element synthesis.",
+        "Gross fixation, net exchange, pool accumulation and durable removal are distinct.",
+        "No local carbon flux, isotope or material measurement supplied."
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:CARBON:09",
+      "source_room": "05",
+      "from": "BIOLOGICAL_CARBON_FIXATION",
+      "to": "CARBON_MRV",
+      "relation_type": "GROSS_FIXATION_DISTINCT_FROM_NET_DURABLE_REMOVAL",
+      "normalized_relation_type": "GROSS_FIXATION_DISTINCT_FROM_NET_DURABLE_REMOVAL",
+      "from_node_id": "N001:NODE:BIOLOGICAL_CARBON_FIXATION",
+      "to_node_ids": [
+        "N001:NODE:CARBON_MRV"
+      ],
+      "source_id": [
+        "SRC_CARBON_NOAA_CYCLE",
+        "SRC_CARBON_NASA_CYCLE",
+        "SRC_CARBON_CALVIN_CYCLE",
+        "SRC_CARBON_MINERALIZATION_2024",
+        "SRC_CARBON_MINERALIZATION_NATURE_2024",
+        "SRC_CARBON_GRAPHITE_NETL_2023",
+        "SRC_CARBON_GRAPHENE_REVIEW_2025",
+        "SRC_CARBON_MRV_IEAGHG_2024",
+        "SRC_CARBON_MRV_GHG_PROTOCOL",
+        "SRC_CARBON_BLACK_EPA_AP42"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_MEASUREMENT",
+      "validation_status": "STRUCTURAL_LINK_ONLY",
+      "validation_notes": [
+        "Carbon fixation is atom transfer from CO2 into molecules, not element synthesis.",
+        "Gross fixation, net exchange, pool accumulation and durable removal are distinct.",
+        "No local carbon flux, isotope or material measurement supplied."
+      ]
     }
   ],
   "audit_summary": {
@@ -11207,7 +11911,11 @@
       "Hydrogen atom balance requires a complete system boundary and uncertainty-derived tolerance.",
       "Argon module authored; no local Ar gas data, isotope measurements, detector calibration or industrial purity results supplied.",
       "Argon is an element recovered from feed streams; it is not synthesized by ordinary human metabolism or ordinary chemistry.",
-      "Bulk Ar concentration, isotope ratios and net inventory change are separate evidence classes."
+      "Bulk Ar concentration, isotope ratios and net inventory change are separate evidence classes.",
+      "Carbon module authored; no local carbon flux, 13C tracer, material characterization, mineralization or CDR verification data supplied.",
+      "Carbon fixation transfers existing carbon atoms; it does not create elemental carbon.",
+      "Carbon mineralization creates carbonate minerals, not elemental carbon materials.",
+      "Gross fixation, respiration, net exchange, inventory change and durable removal remain separate measurements."
     ],
     "mdp_orf_coordinate_audit": {
       "audit_file": "MDP_ORF_NUMT_COORDINATE_AUDIT.json",
@@ -11218,11 +11926,11 @@
       "numt_exclusion": "NOT_RUN",
       "genomic_origin_grade": "U_HOLD"
     },
-    "node_count": 229,
-    "relationship_count": 139,
-    "source_count": 91,
+    "node_count": 238,
+    "relationship_count": 148,
+    "source_count": 101,
     "generated_on": "2026-12-08",
-    "status": "APPEND_ONLY; ARGON_RESEARCH_AND_VALIDATION_ENGINE_ADDED; CI_PENDING; NO_LOCAL_AR_DATA",
+    "status": "APPEND_ONLY; CARBON_RESEARCH_AND_VALIDATION_ENGINE_ADDED; CI_PENDING; NO_LOCAL_CARBON_DATA",
     "latest_research_cycle": {
       "cycle_id": "N001-RESEARCH-CYCLE-2026-12-08-02",
       "date": "2026-12-08",
@@ -11309,9 +12017,9 @@
     "rooms_updated": 6,
     "status": "CODE_AUTHORED; CI_NOT_YET_VERIFIED; NO_EXPERIMENTAL_DATA"
   },
-  "node_count": 229,
-  "relationship_count": 139,
-  "source_count": 91,
+  "node_count": 238,
+  "relationship_count": 148,
+  "source_count": 101,
   "argon_validation_module": {
     "cycle_id": "N001-ARGON-RESEARCH-2026-12-08",
     "engine": "research/mitochondria-vesicle-cell-time/n001_argon_data_validation.py",
@@ -11331,5 +12039,29 @@
     ],
     "rooms_updated": 6,
     "status": "CODE_AUTHORED; CI_NOT_VERIFIED; NO_LOCAL_AR_DATA"
+  },
+  "carbon_validation_module": {
+    "cycle_id": "N001-CARBON-RESEARCH-2026-12-08",
+    "engine": "research/mitochondria-vesicle-cell-time/n001_carbon_data_validation.py",
+    "schema": "research/mitochondria-vesicle-cell-time/n001_carbon_validation_input.schema.json",
+    "tests": "research/mitochondria-vesicle-cell-time/tests/test_n001_carbon_data_validation.py",
+    "workflow": ".github/workflows/n001-integrated-carbon-validation.yml",
+    "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/17",
+    "new_nodes": 9,
+    "new_relationships": 9,
+    "new_sources": [
+      "SRC_CARBON_NOAA_CYCLE",
+      "SRC_CARBON_NASA_CYCLE",
+      "SRC_CARBON_CALVIN_CYCLE",
+      "SRC_CARBON_MINERALIZATION_2024",
+      "SRC_CARBON_MINERALIZATION_NATURE_2024",
+      "SRC_CARBON_GRAPHITE_NETL_2023",
+      "SRC_CARBON_GRAPHENE_REVIEW_2025",
+      "SRC_CARBON_MRV_IEAGHG_2024",
+      "SRC_CARBON_MRV_GHG_PROTOCOL",
+      "SRC_CARBON_BLACK_EPA_AP42"
+    ],
+    "rooms_updated": 6,
+    "status": "CODE_AUTHORED; CI_NOT_VERIFIED; NO_LOCAL_CARBON_DATA"
   }
 }
