@@ -6,49 +6,97 @@
       "from": "ENDOPLASMIC_RETICULUM",
       "to": "MAM",
       "type": "ORGanelle_CONTACT_SITE",
-      "evidence_status": "PENDING_REVIEW"
+      "evidence_status": "PENDING_REVIEW",
+      "from_node_id": "N001:NODE:ENDOPLASMIC_RETICULUM",
+      "to_node_ids": [
+        "N001:NODE:MAM"
+      ],
+      "validation_status": "PENDING_REVIEW",
+      "validation_notes": []
     },
     {
       "from": "MAM",
       "to": "MITOCHONDRIA",
       "type": "CALCIUM_AND_LIPID_SIGNALING_CONTEXT",
-      "evidence_status": "PENDING_REVIEW"
+      "evidence_status": "PENDING_REVIEW",
+      "from_node_id": "N001:NODE:MAM",
+      "to_node_ids": [
+        "N001:NODE:MITOCHONDRIA"
+      ],
+      "validation_status": "PENDING_REVIEW",
+      "validation_notes": []
     },
     {
       "from": "ENDOSOME",
       "to": "MULTIVESICULAR_BODY",
       "type": "ENDOSOMAL_TRAFFICKING",
-      "evidence_status": "PENDING_REVIEW"
+      "evidence_status": "PENDING_REVIEW",
+      "from_node_id": "N001:NODE:ENDOSOME",
+      "to_node_ids": [
+        "N001:NODE:MULTIVESICULAR_BODY"
+      ],
+      "validation_status": "PENDING_REVIEW",
+      "validation_notes": []
     },
     {
       "from": "MULTIVESICULAR_BODY",
       "to": "EXOSOME",
       "type": "BIOGENESIS_CANDIDATE_REQUIRES_EVIDENCE",
-      "evidence_status": "PENDING_REVIEW"
+      "evidence_status": "PENDING_REVIEW",
+      "from_node_id": "N001:NODE:MULTIVESICULAR_BODY",
+      "to_node_ids": [
+        "N001:NODE:EXOSOME"
+      ],
+      "validation_status": "PENDING_REVIEW",
+      "validation_notes": []
     },
     {
       "from": "GOLGI_COMPLEX",
       "to": "VESICLE",
       "type": "SECRETORY_TRAFFICKING",
-      "evidence_status": "PENDING_REVIEW"
+      "evidence_status": "PENDING_REVIEW",
+      "from_node_id": "N001:NODE:GOLGI_COMPLEX",
+      "to_node_ids": [
+        "N001:NODE:VESICLE"
+      ],
+      "validation_status": "PENDING_REVIEW",
+      "validation_notes": []
     },
     {
       "from": "LYSOSOME",
       "to": "AUTOPHAGY",
       "type": "DEGRADATION_AND_RECYCLING",
-      "evidence_status": "PENDING_REVIEW"
+      "evidence_status": "PENDING_REVIEW",
+      "from_node_id": "N001:NODE:LYSOSOME",
+      "to_node_ids": [
+        "N001:NODE:AUTOPHAGY"
+      ],
+      "validation_status": "PENDING_REVIEW",
+      "validation_notes": []
     },
     {
       "from": "MITOCHONDRIA",
       "to": "MITOPHAGY",
       "type": "QUALITY_CONTROL",
-      "evidence_status": "PENDING_REVIEW"
+      "evidence_status": "PENDING_REVIEW",
+      "from_node_id": "N001:NODE:MITOCHONDRIA",
+      "to_node_ids": [
+        "N001:NODE:MITOPHAGY"
+      ],
+      "validation_status": "PENDING_REVIEW",
+      "validation_notes": []
     },
     {
       "from": "EXTRACELLULAR_VESICLE",
       "to": "CARGO_CHARACTERIZATION",
       "type": "REQUIRED_CHARACTERIZATION",
-      "evidence_status": "PENDING_REVIEW"
+      "evidence_status": "PENDING_REVIEW",
+      "from_node_id": "N001:NODE:EXTRACELLULAR_VESICLE",
+      "to_node_ids": [
+        "N001:NODE:CARGO_CHARACTERIZATION"
+      ],
+      "validation_status": "PENDING_REVIEW",
+      "validation_notes": []
     }
   ],
   "global_constraints": [
@@ -56,5 +104,11 @@
     "Preclinical is not clinical.",
     "Simulation is not biological execution.",
     "Preserve species boundaries."
-  ]
+  ],
+  "global_registry": {
+    "path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+    "node_id_format": "N001:NODE:<NORMALIZED_LOCAL_ID>",
+    "link_id_prefix": "N001:REL:04:"
+  },
+  "validation_policy": "All edge endpoints resolve against the global registry; endpoint resolution is structural only and does not prove causality."
 }
