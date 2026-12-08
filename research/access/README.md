@@ -129,3 +129,10 @@ Documentation only; no government system access or authority is created. Person-
 - [Machine-readable identity record](../identity/N001_OWNER_IDENTITY_ANCHOR.json)
 
 Documentation pointer only. It does not grant permissions or prove legal identity or government employment.
+
+
+## N001 ONWR — public water information reference
+- [System architecture](../onwr/N001_ONWR_WATER_SYSTEM.md)
+- [Machine-readable specification](../onwr/N001_ONWR_WATER_SYSTEM.json)
+
+Provisional สทนช./ONWR interpretation; documentation only, not an official agency integration.
