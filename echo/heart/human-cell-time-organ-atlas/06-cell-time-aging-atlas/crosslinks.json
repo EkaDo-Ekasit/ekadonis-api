@@ -97,6 +97,35 @@
       ],
       "validation_status": "PENDING_REVIEW",
       "validation_notes": []
+    },
+    {
+      "from": "SAMPLE_COLLECTION_TIME",
+      "to": "HUMANIN;MOTS-c;SHLP1-SHLP6",
+      "type": "MDP_TEMPORAL_MEASUREMENT_METADATA",
+      "evidence_status": "TEMPORAL_METADATA_REQUIRED; CIRCADIAN_RHYTHM_NOT_INFERRED",
+      "from_node_id": "N001:NODE:SAMPLE_COLLECTION_TIME",
+      "to_node_ids": [
+        "N001:NODE:HUMANIN",
+        "N001:NODE:MOTS_C",
+        "N001:NODE:SHLP1",
+        "N001:NODE:SHLP2",
+        "N001:NODE:SHLP3",
+        "N001:NODE:SHLP4",
+        "N001:NODE:SHLP5",
+        "N001:NODE:SHLP6"
+      ],
+      "validation_status": "METADATA_LINK_ONLY; TIME_SERIES_EVIDENCE_REQUIRED_FOR_RHYTHMICITY",
+      "validation_notes": [
+        "Record collection timestamp, timezone, zeitgeber/circadian phase, feeding state, exercise/stress context and age as separate fields where reported.",
+        "Do not infer a universal circadian oscillation from exercise response or aging association."
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "U",
+      "source_id": [
+        "SRC_MDP_2020_REVIEW",
+        "SRC_MDP_2024_REVIEW",
+        "SRC_CIRCADIAN_2025_REVIEW"
+      ]
     }
   ],
   "constraints": [
