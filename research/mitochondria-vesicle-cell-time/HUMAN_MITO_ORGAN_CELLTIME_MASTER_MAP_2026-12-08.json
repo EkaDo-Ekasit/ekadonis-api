@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; CO2_WATER_O2_PHOTOSYNTHESIS_ATLAS_APPENDED",
+  "status": "APPEND_ONLY; CO2_WATER_O2_PHOTOSYNTHESIS_ATLAS_APPENDED; O2_CO2_ISOTOPE_MEASUREMENT_SYSTEM_APPENDED",
   "original_terms_preserved": [
     "Humanin",
     "SHLP1–6",
@@ -537,5 +537,216 @@
     "species_firewall": "Anoxygenic phototrophs use alternative electron donors and do not evolve O2 via PSII water oxidation.",
     "artificial_systems": "Keep photoelectrochemical water oxidation/O2 evolution distinct from CO2 reduction to fuels/chemicals; coupled or decoupled device designs are separately indexed.",
     "isotope_validation": "18O-labelled water experiments establish source of evolved O2; isotopically labelled CO2 does not make the evolved O2 originate from CO2."
+  },
+  "o2_measurement_system": {
+    "measurement_system_id": "N001-O2-CO2-ISOTOPE-THREE-STREAM-2026-12-08",
+    "cycle_id": "N001-O2-CO2-ISOTOPE-MEASUREMENT-2026-12-08",
+    "mode": "SIMULATION_ONLY",
+    "version": "NO_VERSION",
+    "rule": "ADD_MORE_NEVER_ERASE",
+    "status": "LITERATURE_METHOD_ARCHITECTURE_ONLY; NO_LOCAL_MEASUREMENTS",
+    "streams": [
+      {
+        "stream_id": "O2_FLUX",
+        "target": "O2 evolution and O2 uptake/exchange",
+        "methods": [
+          "Clark-type polarographic O2 electrode",
+          "Membrane-inlet mass spectrometry (MIMS)"
+        ],
+        "outputs": [
+          "gross_evolution_if_resolved",
+          "O2_uptake_if_resolved",
+          "net_O2_accumulation"
+        ],
+        "qc": [
+          "calibration",
+          "temperature",
+          "response_time",
+          "dark_baseline",
+          "gas_tightness",
+          "normalization_basis"
+        ],
+        "warning": "Net O2 accumulation is not gross evolution when respiration/photorespiration consume O2."
+      },
+      {
+        "stream_id": "CO2_FLUX",
+        "target": "CO2 uptake / assimilation",
+        "methods": [
+          "Infrared gas analyzer (IRGA) gas exchange"
+        ],
+        "outputs": [
+          "inlet_CO2",
+          "outlet_CO2",
+          "net_assimilation",
+          "gross_carboxylation_only_if_independently_measured"
+        ],
+        "qc": [
+          "zero_span_calibration",
+          "reference_gas",
+          "flow_match",
+          "water_vapour_correction",
+          "leak_check",
+          "chamber_metadata"
+        ],
+        "warning": "Net assimilation is not automatically gross CO2 fixation."
+      },
+      {
+        "stream_id": "OXYGEN_ISOTOPE",
+        "target": "Oxygen atom source in evolved O2",
+        "methods": [
+          "H2-18O substrate-water labelling",
+          "MIMS or IRMS isotopologue detection"
+        ],
+        "outputs": [
+          "m32_16O2",
+          "m34_16O18O",
+          "m36_18O2",
+          "water_18O_enrichment",
+          "corrected_18O_fraction"
+        ],
+        "qc": [
+          "natural_abundance_correction",
+          "background",
+          "instrument_discrimination",
+          "water_enrichment_over_time",
+          "standards",
+          "blank",
+          "uncertainty"
+        ],
+        "warning": "C-18O2 / H-C-18O3 is a separate exchange-tracing arm; bicarbonate-water isotope exchange confounds direct source attribution."
+      }
+    ],
+    "controls": [
+      "light_vs_dark",
+      "biological_blank_or_inactive_photosystem",
+      "unlabelled_baseline",
+      "gas_tightness_leak_check",
+      "instrument_calibration",
+      "biological_replicates",
+      "technical_replicates"
+    ],
+    "metadata": [
+      "sample_id",
+      "organism",
+      "species",
+      "strain",
+      "sample_type",
+      "biomass_or_chlorophyll_or_leaf_area",
+      "temperature",
+      "pH",
+      "PPFD",
+      "CO2_concentration",
+      "gas_flow",
+      "chamber_volume",
+      "water_18O_enrichment",
+      "timestamp",
+      "timezone",
+      "instrument_id",
+      "calibration_record"
+    ],
+    "data_contract": {
+      "o2_flux": [
+        "timestamp",
+        "sample_id",
+        "raw_signal",
+        "calibrated_o2",
+        "gross_evolution",
+        "uptake",
+        "net_o2",
+        "normalization_basis",
+        "qc_flag"
+      ],
+      "co2_flux": [
+        "timestamp",
+        "sample_id",
+        "inlet_co2",
+        "outlet_co2",
+        "flow",
+        "net_assimilation",
+        "gross_carboxylation_if_measured",
+        "normalization_basis",
+        "qc_flag"
+      ],
+      "oxygen_isotopes": [
+        "timestamp",
+        "sample_id",
+        "m32",
+        "m34",
+        "m36",
+        "water_18O_enrichment",
+        "corrected_18O_fraction",
+        "natural_abundance_correction",
+        "uncertainty",
+        "qc_flag"
+      ],
+      "join_rule": "Join only after independent QC, using validated sample_id + timestamp. Preserve raw observations and corrections separately."
+    },
+    "isotope_interpretation": {
+      "classical_model": "Oxygenic photosynthetic O2 derives from water oxidation at Photosystem II.",
+      "water_label": "H2-18O; detect 16O2, 16O18O, 18O2 at nominal m/z 32, 34, 36.",
+      "carbon_label": "C-18O2 or H-C-18O3 only as a separate oxygen-exchange tracing arm; not standalone proof of O2 atom origin.",
+      "contested_finding": {
+        "source_id": "SRC_BICARBONATE_WATER_ISOTOPE_EXCHANGE_2024",
+        "status": "CONTESTED_REPLICATION_REQUIRED",
+        "note": "2024 report proposes rapid bicarbonate-water oxygen-isotope exchange and a revised interpretation; retain without treating as established consensus."
+      }
+    },
+    "evidence_limits": [
+      "No local measurement or calibration performed",
+      "No isotope experiment performed",
+      "No wet-lab validation",
+      "Photosynthetic mechanism applies to oxygenic phototrophs, not human cells"
+    ],
+    "sources": [
+      {
+        "source_id": "SRC_O2_EVOLUTION_METHODS_2024",
+        "title": "Measurements of Oxygen Evolution in Photosynthesis",
+        "year": 2024,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38649570/",
+        "scope": "Clark-type electrode and MIMS comparison."
+      },
+      {
+        "source_id": "SRC_LEAF_STABLE_ISOTOPE_MIMS_2024",
+        "title": "Measurement of O2 Uptake and Evolution in Leaves In Vivo Using Stable Isotopes and MIMS",
+        "year": 2024,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38649571/",
+        "scope": "Stable isotope MIMS for O2 uptake/evolution."
+      },
+      {
+        "source_id": "SRC_PHOTORESPIRATORY_O2_EXCHANGE_2024",
+        "title": "Measurement of Photorespiratory Oxygen Exchange by MIMS",
+        "year": 2024,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38861086/",
+        "scope": "Separating oxygen evolution, uptake and CO2 assimilation."
+      },
+      {
+        "source_id": "SRC_PHOTOSYNTHETIC_GAS_EXCHANGE_GUIDE_2023",
+        "title": "A guide to photosynthetic gas exchange measurements",
+        "year": 2023,
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/pce.14815",
+        "scope": "IRGA calibration, leak checks and gas exchange best practice."
+      },
+      {
+        "source_id": "SRC_LABELLED_WATER_BICARBONATE_1980",
+        "title": "Isotopic composition of photosynthetic O2 flash yields in the presence of H2-18O and HC-18O3",
+        "year": 1980,
+        "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1016/0014-5793%2880%2980022-6",
+        "scope": "Classic labelled water and bicarbonate experiment."
+      },
+      {
+        "source_id": "SRC_TIME_RESOLVED_MIMS_ISOTOPE_2013",
+        "title": "Studying the oxidation of water to molecular oxygen by time-resolved MIMS",
+        "year": 2013,
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2013.00473/full",
+        "scope": "O2 isotopologues and isotope-fraction interpretation."
+      },
+      {
+        "source_id": "SRC_BICARBONATE_WATER_ISOTOPE_EXCHANGE_2024",
+        "title": "Rapid oxygen isotopic exchange between bicarbonate and water during photosynthesis",
+        "year": 2024,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38688041/",
+        "scope": "Contested interpretation; retain as replication-required."
+      }
+    ]
   }
 }
