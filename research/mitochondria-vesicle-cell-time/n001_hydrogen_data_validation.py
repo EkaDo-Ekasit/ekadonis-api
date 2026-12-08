@@ -115,7 +115,7 @@ def _direct_flux(rows,name,out):
 
 def _hydrogenase(rows,out):
     if not rows:
-        _issue(out,"HYDROGENASE_EVIDENCE_MISSING","MEDIUM","No hydrogenase evidence records supplied"); return
+        _issue(out,"HYDROGENASE_EVIDENCE_MISSING","HIGH","No hydrogenase evidence records supplied"); return
     allowed={"gene","transcript","protein","activity"}
     for i,r in enumerate(rows):
         level=r.get("evidence_level")
@@ -146,6 +146,12 @@ def validate(data):
     out=list(base.get("issues",[]))
     h=data.get("hydrogen",{})
     policy=data.get("policy",{})
+    cals=data.get("calibrations",{}) or {}
+    h2cal=next((v for k,v in cals.items() if str(k).lower() in ("h2","hydrogen","h2_detector","hydrogen_detector")),None)
+    if not isinstance(h2cal,dict):
+        _issue(out,"H2_CALIBRATION_MISSING","HIGH","An explicit H2 detector calibration with standard provenance is required")
+    elif not all(h2cal.get(k) for k in ("instrument_id","standard_id","calibrated_at","points")):
+        _issue(out,"H2_CALIBRATION_PROVENANCE_MISSING","HIGH","H2 calibration requires instrument_id, standard_id, calibrated_at and calibration points")
     max_gap=policy.get("max_gap_seconds")
     _series(h.get("inventory_timeseries",[]),"h2_inventory_timeseries",out,max_gap)
     _series(h.get("production_flux",[]),"h2_production_flux",out,max_gap)
