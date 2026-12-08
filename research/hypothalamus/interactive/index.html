@@ -123,9 +123,9 @@ function render(){
  $("edges").innerHTML=edges.map((e,i)=>{
   const a=pos[e.from],b=pos[e.to];if(!a||!b)return "";
   const x1=a.x+96,y1=a.y+24,x2=b.x-96,y2=b.y+24,dx=(x2-x1)*.48;
-  const cls="edge "+(e.sign>0?"positive":"negative")+(activeEdges.has(e.from+"->"+e.to)?" active":"")+(selected&&(e.from===selected||e.to===selected)?" active":"")+(selected&&e.from!==selected&&e.to!==selected?"":"");
-  const dim=activeNodes.size&&!activeNodes.has(e.from)&&!activeNodes.has(e.to)?" dim":"";
-  const opacity=states[e.to]!==undefined?"":"";
+  const incident=e.from===selected||e.to===selected;
+  const cls="edge "+(e.sign>0?"positive":"negative")+(activeEdges.has(e.from+"->"+e.to)||incident?" active":"");
+  const dim=activeNodes.size?(!activeNodes.has(e.from)&&!activeNodes.has(e.to)?" dim":""):(!incident?" dim":"");
   return '<path class="'+cls+dim+'" d="M '+x1+' '+y1+' C '+(x1+dx)+' '+y1+', '+(x2-dx)+' '+y2+', '+x2+' '+y2+'"><title>'+esc(e.from+" → "+e.to+" · "+e.mechanism)+'</title></path>';
  }).join("");
  $("nodes").innerHTML=model.nodes.filter(n=>ids.has(n.id)).map(n=>{
