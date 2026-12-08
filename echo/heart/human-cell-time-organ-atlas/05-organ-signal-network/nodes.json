@@ -137,11 +137,13 @@
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:VITAMIN_D",
       "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:VITAMIN_D",
-      "evidence_grade": "U",
-      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "evidence_grade": "B",
+      "evidence_status": "PRIMARY_STUDY_SUPPORTED_IN_PRECLINICAL_MODELS",
       "source_id": [
-        "SRC_FGF23_2023_REVIEW"
-      ]
+        "SRC_FGF23_2023_REVIEW",
+        "SRC_FGF23_VITD_2003"
+      ],
+      "primary_evidence": "Experimental FGF23 administration in rodent models altered phosphate handling and vitamin D metabolism; retain species/model context."
     },
     {
       "id": "IFN_ALPHA",
@@ -175,11 +177,13 @@
       "status": "PENDING_SOURCE_AUDIT",
       "global_node_id": "N001:NODE:PHOSPHATE_BALANCE",
       "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:PHOSPHATE_BALANCE",
-      "evidence_grade": "U",
-      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "evidence_grade": "B",
+      "evidence_status": "PRIMARY_STUDY_SUPPORTED_IN_PRECLINICAL_MODELS",
       "source_id": [
-        "SRC_FGF23_2023_REVIEW"
-      ]
+        "SRC_FGF23_2023_REVIEW",
+        "SRC_FGF23_VITD_2003"
+      ],
+      "primary_evidence": "Experimental FGF23 administration in rodent models altered phosphate handling and vitamin D metabolism; retain species/model context."
     },
     {
       "id": "CALCIUM_BALANCE",
