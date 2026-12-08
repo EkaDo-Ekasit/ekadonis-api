@@ -1,0 +1,9 @@
+name	url	status	bytes	sha256
+GSE79699_RAW.tar	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE79nnn/GSE79699/suppl/GSE79699_RAW.tar	DOWNLOADED	890880	89d7e3e74ab4ae0e46992161cc2e571e9d2cf1f431d118162303573c9e4e31c5
+GSE79699_family.soft.gz	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE79nnn/GSE79699/soft/GSE79699_family.soft.gz	DOWNLOADED	2825	9bb3f8d7aad953469bfffe51cba298029247bdb1a0b4d86c4d9390ee2c949ddd
+GSE79700_RAW.tar	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE79nnn/GSE79700/suppl/GSE79700_RAW.tar	DOWNLOADED	1443840	81b116e305767e8166de3a048ec1908bd7e6efcc4791fb48c87560588b0409f0
+GSE79700_family.soft.gz	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE79nnn/GSE79700/soft/GSE79700_family.soft.gz	DOWNLOADED	2508	b5aad82d68d635788f079604627d953822b12937064861d68663e3ecaa4619ab
+GSE81815_Day5_CPC_control_ATAC_seq_peaks_annot.bed.gz	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE81nnn/GSE81815/suppl/GSE81815_Day5_CPC_control_ATAC_seq_peaks_annot.bed.gz	DOWNLOADED	453683	62eaeae01a0870ed52d6179d3192b2abbcbb91c83539a50273cc6b5cfba6df3f
+GSE81815_family.soft.gz	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE81nnn/GSE81815/soft/GSE81815_family.soft.gz	DOWNLOADED	3286	13a34bdc4ecff3e3d63697917581f2f888ee674e83276b46de7bf60df0fef2f6
+GSE126401_Day5_CPC_Isl1_quanty_transcripts_diff_expr.txt.gz	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE126nnn/GSE126401/suppl/GSE126401_Day5_CPC_Isl1_quanty_transcripts_diff_expr.txt.gz	DOWNLOADED	2042626	32dc60be264ea4c0eb885656038ac3dd2d94ca06d8955408564d6aa888219b3e
+GSE126401_family.soft.gz	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE126nnn/GSE126401/soft/GSE126401_family.soft.gz	DOWNLOADED	3075	ea52b61a3042def30ca4e980bec1a95b5368898ca0e0304aff5c950aa711a1b4
