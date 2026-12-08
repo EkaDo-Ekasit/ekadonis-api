@@ -284,6 +284,62 @@
       "source_type": "primary_research",
       "url": "https://pubmed.ncbi.nlm.nih.gov/15040831/",
       "scope": "FGF23 administration in rodent models altered serum phosphate, renal NaPi-2a, renal 1α-hydroxylase and 24-hydroxylase expression and circulating 1,25(OH)2D."
+    },
+    {
+      "source_id": "SRC_NCBI_TRANSL_TABLE_2",
+      "title": "NCBI Genetic Codes: Vertebrate Mitochondrial Code (transl_table=2)",
+      "year": null,
+      "source_type": "authoritative_reference",
+      "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi?chapter=tgencodes",
+      "scope": "Defines code 2 codon differences; used as alternative translation test."
+    },
+    {
+      "source_id": "SRC_MDP_2023_CODE_REVIEW",
+      "title": "Mitochondria-derived peptide MOTS-c: effects and mechanisms related to stress, metabolism and aging",
+      "year": 2023,
+      "source_type": "secondary_review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9854231/",
+      "scope": "Summarizes known MDP ORFs as standard-code classes and discusses cytosolic translation."
+    },
+    {
+      "source_id": "SRC_NUMT_RHNUMTS2",
+      "title": "The reference human nuclear mitochondrial sequences compilation validated and implemented on the UCSC genome browser",
+      "year": 2011,
+      "source_type": "primary_research",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3228558/",
+      "scope": "RHNumtS.2 catalogue of reference human NUMTs."
+    },
+    {
+      "source_id": "SRC_NUMT_REVIEW_2023",
+      "title": "The Mighty NUMT: Mitochondrial DNA Flexing Its Code in the Nuclear Genome",
+      "year": 2023,
+      "source_type": "secondary_review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37238623/",
+      "scope": "NUMT prevalence and methods for mitigating nuclear mitochondrial sequence confounding."
+    },
+    {
+      "source_id": "SRC_MDP_RIBOSEQ_2025",
+      "title": "The functional importance of mitochondrial sequences with dual functions: overlapping protein–protein and protein–RNA gene sequences as test cases",
+      "year": 2025,
+      "source_type": "primary_research",
+      "url": "https://doi.org/10.1098/rstb.2025.0074",
+      "scope": "Mitochondrial ribosome profiling evidence and limitations for MDP translation initiation."
+    },
+    {
+      "source_id": "SRC_HUMANIN_FINDER_COORDS",
+      "title": "HumaninFinder rCRS candidate ORF report",
+      "year": 2026,
+      "source_type": "computational_candidate_report_not_peer_reviewed",
+      "url": "https://pypi.org/project/humanin-finder/1.0.0b5/",
+      "scope": "Computational candidate coordinates; not treated as primary validation."
+    },
+    {
+      "source_id": "SRC_SHLP_PATENT_COORDS",
+      "title": "Small humanin-like peptides, US20110039771A1",
+      "year": 2011,
+      "source_type": "patent_document_not_peer_reviewed_genomic_validation",
+      "url": "https://patents.google.com/patent/US20110039771A1/en",
+      "scope": "Earlier reported SHLP candidate coordinate intervals."
     }
   ],
   "nodes": [
@@ -885,6 +941,14 @@
       "primary_evidence": "Functional cDNA screen and independent mitochondrial 16S rRNA mapping. Do not infer clinical efficacy.",
       "species_context": [
         "human-derived cDNA/sequence; experimental cell systems"
+      ],
+      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_REFERENCE_ALIGNMENT_AND_NUMT_EXCLUSION",
+      "coordinate_audit_ref": "MDP_ORF_NUMT_COORDINATE_AUDIT.json",
+      "coordinate_validation_grade": "U",
+      "numt_exclusion_status": "NOT_RUN",
+      "genomic_origin_grade": "U",
+      "validation_notes": [
+        "Candidate coordinates and peptide sequences are catalogued in MDP_ORF_NUMT_COORDINATE_AUDIT.json; direct nucleotide extraction/alignment and NUMT exclusion remain pending. Existing evidence_grade is preserved and is not a genomic-origin grade."
       ]
     },
     {
@@ -974,6 +1038,14 @@
       "primary_evidence": "Candidate sORF reported in MT-RNR2; evidence differs by peptide and model; do not transfer SHLP2/3 functional findings to all SHLPs.",
       "species_context": [
         "mouse tissue expression assays; in-silico human mtDNA sORF candidates"
+      ],
+      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_REFERENCE_ALIGNMENT_AND_NUMT_EXCLUSION",
+      "coordinate_audit_ref": "MDP_ORF_NUMT_COORDINATE_AUDIT.json",
+      "coordinate_validation_grade": "U",
+      "numt_exclusion_status": "NOT_RUN",
+      "genomic_origin_grade": "U",
+      "validation_notes": [
+        "Candidate coordinates and peptide sequences are catalogued in MDP_ORF_NUMT_COORDINATE_AUDIT.json; direct nucleotide extraction/alignment and NUMT exclusion remain pending. Existing evidence_grade is preserved and is not a genomic-origin grade."
       ]
     },
     {
@@ -1018,6 +1090,14 @@
       "primary_evidence": "Candidate sORF reported in MT-RNR2; evidence differs by peptide and model; do not transfer SHLP2/3 functional findings to all SHLPs.",
       "species_context": [
         "mouse tissue expression assays; in-silico human mtDNA sORF candidates"
+      ],
+      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_REFERENCE_ALIGNMENT_AND_NUMT_EXCLUSION",
+      "coordinate_audit_ref": "MDP_ORF_NUMT_COORDINATE_AUDIT.json",
+      "coordinate_validation_grade": "U",
+      "numt_exclusion_status": "NOT_RUN",
+      "genomic_origin_grade": "U",
+      "validation_notes": [
+        "Candidate coordinates and peptide sequences are catalogued in MDP_ORF_NUMT_COORDINATE_AUDIT.json; direct nucleotide extraction/alignment and NUMT exclusion remain pending. Existing evidence_grade is preserved and is not a genomic-origin grade."
       ]
     },
     {
@@ -1061,6 +1141,14 @@
       "primary_evidence": "Candidate sORF reported in MT-RNR2; evidence differs by peptide and model; do not transfer SHLP2/3 functional findings to all SHLPs.",
       "species_context": [
         "mouse tissue expression assays; in-silico human mtDNA sORF candidates"
+      ],
+      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_REFERENCE_ALIGNMENT_AND_NUMT_EXCLUSION",
+      "coordinate_audit_ref": "MDP_ORF_NUMT_COORDINATE_AUDIT.json",
+      "coordinate_validation_grade": "U",
+      "numt_exclusion_status": "NOT_RUN",
+      "genomic_origin_grade": "U",
+      "validation_notes": [
+        "Candidate coordinates and peptide sequences are catalogued in MDP_ORF_NUMT_COORDINATE_AUDIT.json; direct nucleotide extraction/alignment and NUMT exclusion remain pending. Existing evidence_grade is preserved and is not a genomic-origin grade."
       ]
     },
     {
@@ -1104,6 +1192,14 @@
       "primary_evidence": "Candidate sORF reported in MT-RNR2; evidence differs by peptide and model; do not transfer SHLP2/3 functional findings to all SHLPs.",
       "species_context": [
         "mouse tissue expression assays; in-silico human mtDNA sORF candidates"
+      ],
+      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_REFERENCE_ALIGNMENT_AND_NUMT_EXCLUSION",
+      "coordinate_audit_ref": "MDP_ORF_NUMT_COORDINATE_AUDIT.json",
+      "coordinate_validation_grade": "U",
+      "numt_exclusion_status": "NOT_RUN",
+      "genomic_origin_grade": "U",
+      "validation_notes": [
+        "Candidate coordinates and peptide sequences are catalogued in MDP_ORF_NUMT_COORDINATE_AUDIT.json; direct nucleotide extraction/alignment and NUMT exclusion remain pending. Existing evidence_grade is preserved and is not a genomic-origin grade."
       ]
     },
     {
@@ -1144,6 +1240,14 @@
       "primary_evidence": "Candidate sORF reported in MT-RNR2; authors could not obtain a specific antibody for SHLP5, so endogenous protein validation remains limited.",
       "species_context": [
         "mouse tissue expression assays; in-silico human mtDNA sORF candidates"
+      ],
+      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_REFERENCE_ALIGNMENT_AND_NUMT_EXCLUSION",
+      "coordinate_audit_ref": "MDP_ORF_NUMT_COORDINATE_AUDIT.json",
+      "coordinate_validation_grade": "U",
+      "numt_exclusion_status": "NOT_RUN",
+      "genomic_origin_grade": "U",
+      "validation_notes": [
+        "Candidate coordinates and peptide sequences are catalogued in MDP_ORF_NUMT_COORDINATE_AUDIT.json; direct nucleotide extraction/alignment and NUMT exclusion remain pending. Existing evidence_grade is preserved and is not a genomic-origin grade."
       ]
     },
     {
@@ -1187,6 +1291,14 @@
       "primary_evidence": "Candidate sORF reported in MT-RNR2; evidence differs by peptide and model; do not transfer SHLP2/3 functional findings to all SHLPs.",
       "species_context": [
         "mouse tissue expression assays; in-silico human mtDNA sORF candidates"
+      ],
+      "genomic_origin_status": "U_HOLD_PENDING_DIRECT_REFERENCE_ALIGNMENT_AND_NUMT_EXCLUSION",
+      "coordinate_audit_ref": "MDP_ORF_NUMT_COORDINATE_AUDIT.json",
+      "coordinate_validation_grade": "U",
+      "numt_exclusion_status": "NOT_RUN",
+      "genomic_origin_grade": "U",
+      "validation_notes": [
+        "Candidate coordinates and peptide sequences are catalogued in MDP_ORF_NUMT_COORDINATE_AUDIT.json; direct nucleotide extraction/alignment and NUMT exclusion remain pending. Existing evidence_grade is preserved and is not a genomic-origin grade."
       ]
     },
     {
@@ -4683,6 +4795,14 @@
       "Structural endpoint resolution does not prove biology or causality.",
       "Node evidence grades remain U pending node-level primary-source audit.",
       "No nucleotide alignment, wet-lab validation or clinical validation performed."
-    ]
+    ],
+    "mdp_orf_coordinate_audit": {
+      "audit_file": "MDP_ORF_NUMT_COORDINATE_AUDIT.json",
+      "candidates": 8,
+      "coordinate_variants_preserved": true,
+      "direct_sequence_extraction": false,
+      "numt_exclusion": "NOT_RUN",
+      "genomic_origin_grade": "U_HOLD"
+    }
   }
 }
