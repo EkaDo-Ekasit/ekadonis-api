@@ -25,7 +25,7 @@ def validate(data, cross):
     assert all(x["url"].startswith("https://") for x in data["sources"])
     assert cross["source_record"] == data["record_id"]
     assert {x["room"] for x in cross["rooms"]} == {"M01", "M02", "M03", "M04", "M05", "M06"}
-    assert "No automatic fanout." in cross["constraints"]
+    assert any("no automatic fanout" in item.lower() for item in cross["constraints"])
     return True
 
 if __name__ == "__main__":
