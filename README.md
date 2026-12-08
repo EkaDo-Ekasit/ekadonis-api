@@ -128,3 +128,7 @@ See the governance charter for the complete action matrix and current observed s
 
 ## System-wide chromosome cross-link and temporal Echo — 2026-12-08
 - [Cross-link Echo specification](docs/N001_SYSTEM_WIDE_CHROMOSOME_CROSS_LINK_ECHO_2026-12-08.md) — internal/external research intake, human/mouse species firewall, sLPM-to-cardiac/vascular cross-links, nucleotide-level feature validation gates, ordered append-only temporal events, service capability and permission matrix. Specification only; no claim of always-on runtime or autonomous synchronization.
+
+## NEBULA Heart & Time Symphony — upgrade board (2026-12-08)
+- [System upgrade board](echo/heart/NEBULA_HEART_TIME_SYMPHONY_UPGRADE_2026-12-08.md) — refreshed internal/external evidence, HESTA/MELA species firewall, sLPM-to-heart/vascular/maturation cross-links, nucleotide verification gates, Temporal Echo ordering and connector action receipts.
+- [Proposed Supabase schema](supabase/schema/nebula_heart_echo_proposed.sql) — source, biological node, typed cross-link, genomic feature, temporal event and action receipt tables. Design only; not applied.
