@@ -31,3 +31,10 @@ This scalar is not vesicle-trafficking latency, organelle transport speed, EV re
 - Room routing record: [N001_TIME_GATE_SIX_ROOM_ROUTING.json](../../../../research/time/N001_TIME_GATE_SIX_ROOM_ROUTING.json)
 
 This is an additive documentation pointer only. It creates no biological cross-link, causal claim, clinical inference or runtime room installation.
+
+## N001 Master Key — scoped-access reference
+
+- [N001 Master Key specification](../../../../research/keys/README.md)
+- [Machine-readable key policy](../../../../research/keys/N001_MASTER_KEY_SYSTEM.json)
+
+Organelle and vesicle records use resource-specific scopes; key presence alone is not authentication or authorization. This is a documentation pointer only; no credential is enrolled and no room access is activated.
