@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; NOBLE_GAS_SYNTHETIC_REFERENCE_DATASET_ADDED; FOUR_LAYERS_AND_FULL_UPSTREAM_CI_SUCCESS; NO_REAL_NOBLE_GAS_DATA",
+  "status": "APPEND_ONLY; NOBLE_GAS_SYNTHETIC_REFERENCE_DATASET_ADDED; FOUR_LAYERS_AND_FULL_UPSTREAM_CI_SUCCESS; FP_FN_BOUNDARY_HOLD_SUITE_ADDED; FUZZ_MUTATION_PROPERTY_SUITE_WIRED; CI_PENDING",
   "generated_on": "2026-12-08",
   "repository": {
     "name": "EkaDo-Ekasit/ekadonis-api",
@@ -14247,6 +14247,50 @@
       "commit": "86306fddeec8b82eb2ca6a1f8b0fe6acd3c42df8",
       "workflow_run": 48109073795,
       "note": "The successful Noble Gas CI run validates the code and test changes at 0c297a889da3167155c28fc30fb0e97047a9a898; the later README-only commit adds documentation."
+    },
+    {
+      "event": "N001-NOBLE-GAS-FUZZ-MUTATION-PROPERTY-2026-12-08",
+      "status": "CODE_AND_CI_WIRING_ADDED; EXECUTION_PENDING",
+      "branch": "n001-bridge-live",
+      "policy": "ADD_MORE_NEVER_ERASE"
     }
-  ]
+  ],
+  "noble_gas_fuzz_mutation_property_suite": {
+    "suite_id": "N001-NOBLE-GAS-FUZZ-MUTATION-PROPERTY-2026-12-08",
+    "mode": "SIMULATION_ONLY",
+    "version": "NO_VERSION",
+    "dataset_class": "SYNTHETIC_ONLY",
+    "status": "CODE_AND_CI_WIRING_ADDED; EXECUTION_PENDING",
+    "branch": "n001-bridge-live",
+    "fuzz_target": "research/mitochondria-vesicle-cell-time/n001_noble_gas_fuzz_target.py",
+    "mutation_runner": "research/mitochondria-vesicle-cell-time/n001_noble_gas_mutation_runner.py",
+    "property_tests": "research/mitochondria-vesicle-cell-time/tests/test_n001_noble_gas_fuzz_property.py",
+    "documentation": "research/mitochondria-vesicle-cell-time/README_NOBLE_GAS_FUZZ_MUTATION_PROPERTY_VALIDATION.md",
+    "workflow": ".github/workflows/n001-noble-gas-unified.yml",
+    "expected_mutants": [
+      "MUT_BOUNDARY_GT_TO_GTE",
+      "MUT_DISABLE_INTERFERENCE_BRANCH",
+      "MUT_HOLD_PROMOTION_FLAG"
+    ],
+    "ci_fuzz_budget": {
+      "engine": "Atheris",
+      "runs": 5000,
+      "max_len": 4096
+    },
+    "property_framework": "Hypothesis",
+    "room_crosslinks": [
+      "echo/heart/human-cell-time-organ-atlas/01-genome-epigenome-atlas/crosslinks.json",
+      "echo/heart/human-cell-time-organ-atlas/02-mitochondrial-peptide-atlas/crosslinks.json",
+      "echo/heart/human-cell-time-organ-atlas/03-energy-ion-homeostasis/crosslinks.json",
+      "echo/heart/human-cell-time-organ-atlas/04-organelle-vesicle-network/crosslinks.json",
+      "echo/heart/human-cell-time-organ-atlas/05-organ-signal-network/crosslinks.json",
+      "echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas/crosslinks.json"
+    ],
+    "policy": "SYNTHETIC_ONLY; UNKNOWN_SOURCE_HOLD; NO_AUTO_PROMOTION; ORIGINAL_LINEAGE_PRESERVED",
+    "limitations": [
+      "Bounded fuzz run is not exhaustive.",
+      "Mutation score covers only three explicit seeded mutants.",
+      "No physical, instrument, biological or clinical validation claim."
+    ]
+  }
 }
