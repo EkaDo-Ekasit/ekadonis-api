@@ -279,6 +279,32 @@
         "SRC_NCBI_GRCH38_P14_GENOME_PACKAGE"
       ],
       "appended": true
+    },
+    {
+      "relation_id": "N001:REL:04:PLUGIN_INTEGRATION_001",
+      "type": "PROVIDER_INTAKE_AND_DISCUSSION_BOARD_CROSS_LINK",
+      "from_node_id": "N001:NODE:PLUGIN_INTEGRATION_REGISTRY_20261208",
+      "to_node_ids": [
+        "N001:NODE:ORGANELLE_VESICLE_NETWORK"
+      ],
+      "resource_paths": [
+        "reference/PLUGIN_INTEGRATION_REGISTRY.json",
+        "reference/PLUGIN_INTEGRATION_BLUEPRINT.md",
+        "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/8"
+      ],
+      "evidence_status": "STRUCTURAL_LINK_ONLY; PROVIDER_CONNECTION_NOT_IMPLIED",
+      "validation_status": "STRUCTURAL_APPEND; SEMANTIC_RELEVANCE_REQUIRES_REQUEST_SCOPE",
+      "validation_notes": [
+        "This room is registered as an intake destination; include only research material relevant to this room.",
+        "No causal inference or external account access is implied.",
+        "Preserve source lineage and append derivatives only."
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "source_id": [
+        "SRC_N001_PROVIDER_CONNECTOR_CAPABILITY_AUDIT"
+      ],
+      "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/8",
+      "appended": true
     }
   ],
   "global_constraints": [
