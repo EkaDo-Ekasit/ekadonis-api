@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; FUZZ_PROPERTY_TESTS_AND_MUTATION_GATE_PASSED; SEEDED_FUZZ_CORPUS_ADDED; LATEST_CI_RUN_PENDING",
+  "status": "APPEND_ONLY; FUZZ_MUTATION_PROPERTY_SUITE_CI_SUCCESS; 32_NOBLE_GAS_TESTS_PASS; 3_OF_3_SEEDED_MUTANTS_KILLED; ATHERIS_5000_RUNS; 24_UPSTREAM_TESTS_PASS",
   "generated_on": "2026-12-08",
   "repository": {
     "name": "EkaDo-Ekasit/ekadonis-api",
@@ -14263,6 +14263,11 @@
       "event": "N001-ATHERIS-SEED-CORPUS-2026-12-08",
       "status": "FOUR_SYNTHETIC_SEEDS_ADDED; WORKFLOW_RUN_44_PENDING",
       "commit": "e0787948eedc394a6978ea4d494d53e893dc8e59"
+    },
+    {
+      "event": "N001-NOBLE-GAS-FUZZ-MUTATION-PROPERTY-CI-SUCCESS-2026-12-08",
+      "status": "32_TESTS_PASS; 3_OF_3_MUTANTS_KILLED; ATHERIS_5000_RUNS; 24_UPSTREAM_TESTS_PASS",
+      "workflow_run_id": 48110135436
     }
   ],
   "noble_gas_fuzz_mutation_property_suite": {
@@ -14270,7 +14275,7 @@
     "mode": "SIMULATION_ONLY",
     "version": "NO_VERSION",
     "dataset_class": "SYNTHETIC_ONLY",
-    "status": "TESTS_AND_MUTATION_GATE_PASSED_ON_PRIOR_CI_RUN; SEEDED_CORPUS_ADDED; LATEST_CI_RUN_44_PENDING",
+    "status": "CI_SUCCESS; 32_NOBLE_GAS_TESTS_PASS; 3_OF_3_SEEDED_MUTANTS_KILLED; ATHERIS_5000_RUNS_COMPLETED_WITH_SEEDED_CORPUS; 24_UPSTREAM_VALIDATION_TESTS_PASS",
     "branch": "n001-bridge-live",
     "fuzz_target": "research/mitochondria-vesicle-cell-time/n001_noble_gas_fuzz_target.py",
     "mutation_runner": "research/mitochondria-vesicle-cell-time/n001_noble_gas_mutation_runner.py",
@@ -14306,14 +14311,27 @@
     "latest_workflow_run": {
       "id": 48110135436,
       "run_number": 44,
-      "status": "in_progress",
-      "conclusion": null
+      "status": "completed",
+      "conclusion": "success",
+      "job_id": 147632572121
     },
     "fuzz_corpus": [
       "research/mitochondria-vesicle-cell-time/fuzz_corpus/01-isotope-interference.json",
       "research/mitochondria-vesicle-cell-time/fuzz_corpus/02-calibration-drift.json",
       "research/mitochondria-vesicle-cell-time/fuzz_corpus/03-inventory-residual.json",
       "research/mitochondria-vesicle-cell-time/fuzz_corpus/04-recovery-residual.json"
-    ]
+    ],
+    "ci_observed_metrics": {
+      "noble_gas_tests_passed": 32,
+      "mutants_total": 3,
+      "mutants_killed": 3,
+      "mutants_survived": 0,
+      "mutation_score": 1,
+      "atheris_runs": 5000,
+      "atheris_initial_coverage_counter": 51,
+      "atheris_final_coverage_counter": 54,
+      "atheris_final_features": 71,
+      "upstream_validation_tests_passed": 24
+    }
   }
 }
