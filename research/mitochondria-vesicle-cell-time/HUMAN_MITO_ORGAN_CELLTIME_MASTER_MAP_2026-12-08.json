@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; CO2_WATER_O2_PHOTOSYNTHESIS_ATLAS_APPENDED; O2_CO2_ISOTOPE_MEASUREMENT_SYSTEM_APPENDED; N001_DATA_VALIDATION_ENGINE_APPENDED; N001_HYDROGEN_RESEARCH_SYSTEM_APPENDED",
+  "status": "APPEND_ONLY; INTEGRATED_O2_CO2_H2_VALIDATION_ENGINE_AUTHORED; CI_PENDING",
   "original_terms_preserved": [
     "Humanin",
     "SHLP1–6",
@@ -427,6 +427,48 @@
       "year": 2017,
       "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-physchem-052516-044820",
       "scope": "Oxygen-evolving complex, Mn4CaO5 cluster and S-state mechanism."
+    },
+    {
+      "id": "SRC_H2_GC_HYDROGENASE_NATIVE_2026",
+      "url": "https://doi.org/10.1002/cbic.70545",
+      "title": "A Gas Chromatography-Based Workflow Leads to the Detection of Hydrogenase Activity in Native Bacteria",
+      "year": 2026,
+      "scope": "Direct GC measurement of H2 conversion in native bacterial fractions; molecular evidence and flux remain separate."
+    },
+    {
+      "id": "SRC_GUT_HYDROGENASE_GC_2025",
+      "url": "https://www.nature.com/articles/s41564-025-02154-w",
+      "title": "A widespread hydrogenase supports fermentative growth of gut bacteria in healthy people",
+      "year": 2025,
+      "scope": "Gut microbial hydrogenase and GC-based H2 measurement; does not establish host clinical benefit."
+    },
+    {
+      "id": "SRC_BIOH2_ANALYTICAL_PROCEDURES_2021",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0961953421000519",
+      "title": "Analytical procedures, data reporting and selected reference values for biological hydrogen production",
+      "year": 2021,
+      "scope": "Biological H2 reporting, substrate/product measurements and analytical metadata."
+    },
+    {
+      "id": "SRC_BIOH2_STANDARDIZED_PROTOCOL_2020",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6993000/",
+      "title": "Standardized protocol for determination of biohydrogen potential",
+      "year": 2020,
+      "scope": "Cumulative H2, calibration and substrate/product balance methods."
+    },
+    {
+      "id": "SRC_H2_GAS_QUANTIFICATION_REVIEW_2023",
+      "url": "https://doi.org/10.1016/j.ijhydene.2023.03.071",
+      "title": "Monitoring, analysis, and quantification of hydrogen from biomass and biowaste: A review",
+      "year": 2023,
+      "scope": "Gas mixture composition, standards, calibration and analytical selection."
+    },
+    {
+      "id": "SRC_ISO7383_2_2024",
+      "url": "https://www.iso.org/standard/7383-2.html",
+      "title": "ISO 7383-2:2024 Hydrogen nanobubble dispersion — Measurement methods",
+      "year": 2024,
+      "scope": "GC calibration curve and headspace/pressure/temperature/solution-volume reporting context; scope is nanobubble dispersions, not a universal biological assay standard."
     }
   ],
   "pending": {
@@ -836,6 +878,46 @@
       "GENE_EXPRESSION_IS_NOT_GAS_FLUX",
       "NO_UNSUPPORTED_CLINICAL_BENEFIT",
       "RESEARCH_ONLY_NOT_PRODUCTION_OR_STORAGE_GUIDANCE"
+    ]
+  },
+  "hydrogen_data_validation_engine": {
+    "cycle_id": "N001-HYDROGEN-DATA-VALIDATION-2026-12-08",
+    "mode": "SIMULATION_ONLY",
+    "version": "NO_VERSION",
+    "engine_path": "research/mitochondria-vesicle-cell-time/n001_hydrogen_data_validation.py",
+    "base_engine_path": "research/mitochondria-vesicle-cell-time/n001_data_validation_engine.py",
+    "schema_path": "research/mitochondria-vesicle-cell-time/n001_hydrogen_validation_input.schema.json",
+    "tests_path": "research/mitochondria-vesicle-cell-time/tests/test_n001_hydrogen_data_validation.py",
+    "readme_path": "research/mitochondria-vesicle-cell-time/README_HYDROGEN_DATA_VALIDATION_ENGINE.md",
+    "workflow_path": ".github/workflows/n001-integrated-o2-co2-h2-validation.yml",
+    "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/15",
+    "rooms_updated": 6,
+    "new_nodes": 7,
+    "new_relationships": 7,
+    "source_ids": [
+      "SRC_H2_GC_HYDROGENASE_NATIVE_2026",
+      "SRC_GUT_HYDROGENASE_GC_2025",
+      "SRC_BIOH2_ANALYTICAL_PROCEDURES_2021",
+      "SRC_BIOH2_STANDARDIZED_PROTOCOL_2020",
+      "SRC_H2_GAS_QUANTIFICATION_REVIEW_2023",
+      "SRC_ISO7383_2_2024"
+    ],
+    "validation_domains": [
+      "H2_INVENTORY_TIME_SERIES",
+      "GROSS_H2_PRODUCTION_FLUX",
+      "GROSS_H2_UPTAKE_FLUX",
+      "GAS_COMPOSITION_WET_DRY_BASIS",
+      "HYDROGENASE_EVIDENCE_LEVELS",
+      "H2_CALIBRATION_INHERITED_FROM_BASE_ENGINE",
+      "HYDROGEN_ATOM_BALANCE"
+    ],
+    "guardrails": [
+      "NET_INVENTORY_CHANGE_IS_NOT_GROSS_PRODUCTION_OR_UPTAKE",
+      "GENE_TRANSCRIPT_PROTEIN_EVIDENCE_IS_NOT_FLUX",
+      "HYDROGEN_ATOM_BALANCE_COUNTS_MOL_H_ATOMS",
+      "HEADSPACE_PRESSURE_MUST_BE_ABSOLUTE",
+      "NO_EXPERIMENTAL_DATA_OR_CALIBRATION_CLAIM",
+      "RESEARCH_QC_ONLY_NO_INSTRUMENT_CONTROL"
     ]
   }
 }
