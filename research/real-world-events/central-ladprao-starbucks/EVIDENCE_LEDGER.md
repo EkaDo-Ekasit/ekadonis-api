@@ -13,3 +13,6 @@
 - Attendees
 - Meeting topic, decisions, and outcome
 - Any independent attendance evidence (calendar invite, email, receipt, photo, or notes)
+
+| E-005 | Meeting occurred during October 2026 (month only) | Direct user clarification, 2026-12-09 | USER-CONFIRMED APPROXIMATE PERIOD | Narrows the user's reported event period; exact date remains unknown |
+| E-006 | Targeted October searches in Gmail, Outlook, Calendar and public Slack returned no matching evidence | Internal search log | SEARCH RESULT | No matching result in searched scopes; not proof of non-occurrence |
