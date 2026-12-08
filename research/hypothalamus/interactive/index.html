@@ -101,13 +101,12 @@ const laneOf=n=>{
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const nodeMap=()=>new Map(model.nodes.map(n=>[n.id,n]));
 function graphSubset(){
- const p=$("pathway").value, q=$("search").value.trim().toLowerCase();
+ const p=$("pathway").value;
  let ids=new Set(model.nodes.map(n=>n.id)), edges=model.edges;
  if(p!=="ALL"){
   const path=model.pathways.find(x=>x.id===p); ids=new Set(path?.nodes||[]);
   edges=edges.filter(e=>ids.has(e.from)&&ids.has(e.to));
  }
- if(q){const matches=model.nodes.filter(n=>(n.id+" "+n.label+" "+n.type).toLowerCase().includes(q));const m=new Set(matches.map(n=>n.id));ids=new Set([...ids].filter(id=>m.has(id))); }
  return {ids,edges:edges.filter(e=>ids.has(e.from)&&ids.has(e.to))};
 }
 function positions(ids){
@@ -125,12 +124,16 @@ function render(){
   const x1=a.x+96,y1=a.y+24,x2=b.x-96,y2=b.y+24,dx=(x2-x1)*.48;
   const incident=e.from===selected||e.to===selected;
   const cls="edge "+(e.sign>0?"positive":"negative")+(activeEdges.has(e.from+"->"+e.to)||incident?" active":"");
+  const q=$("search").value.trim().toLowerCase();
+  const endpointMatches=(id)=>{const n=nodeMap().get(id);return n&&(n.id+" "+n.label+" "+n.type).toLowerCase().includes(q);};
   const dim=activeNodes.size?(!activeNodes.has(e.from)&&!activeNodes.has(e.to)?" dim":""):(!incident?" dim":"");
-  return '<path class="'+cls+dim+'" d="M '+x1+' '+y1+' C '+(x1+dx)+' '+y1+', '+(x2-dx)+' '+y2+', '+x2+' '+y2+'"><title>'+esc(e.from+" → "+e.to+" · "+e.mechanism)+'</title></path>';
+  const searchDim=q&&!endpointMatches(e.from)&&!endpointMatches(e.to)?" dim":"";
+  return '<path class="'+cls+dim+searchDim+'" d="M '+x1+' '+y1+' C '+(x1+dx)+' '+y1+', '+(x2-dx)+' '+y2+', '+x2+' '+y2+'"><title>'+esc(e.from+" → "+e.to+" · "+e.mechanism)+'</title></path>';
  }).join("");
  $("nodes").innerHTML=model.nodes.filter(n=>ids.has(n.id)).map(n=>{
-  const p=pos[n.id], isSel=n.id===selected, isRel=related.has(n.id), dim=selected&&!isRel?" dim":"";
-  const q=$("search").value.trim().toLowerCase(), match=q&&(n.id+" "+n.label).toLowerCase().includes(q);
+  const p=pos[n.id], isSel=n.id===selected, isRel=related.has(n.id);
+  const q=$("search").value.trim().toLowerCase(), match=q&&(n.id+" "+n.label+" "+n.type).toLowerCase().includes(q);
+  const dim=(selected&&!isRel)||(q&&!match)?" dim":"";
   const val=states[n.id], stat=val===undefined?"":(val>0?"+":"")+val.toFixed(2);
   return '<g class="node'+(isSel?" selected":"")+(isRel&&!isSel?" related":"")+dim+(match?" match":"")+'" data-id="'+esc(n.id)+'" transform="translate('+p.x+','+p.y+')" tabindex="0" role="button" aria-label="Select '+esc(n.id)+'"><rect width="192" height="48"/><text class="id" x="10" y="19">'+esc(n.id.length>25?n.id.slice(0,23)+"…":n.id)+'</text><text class="kind" x="10" y="35">'+esc(n.type)+'</text><text class="state" x="182" y="18" text-anchor="end">'+stat+'</text></g>';
  }).join("");
@@ -182,7 +185,8 @@ async function init(){
   if(model.edges.some(e=>!ids.has(e.from)||!ids.has(e.to)))throw new Error("Graph contains unresolved edge endpoints");
   $("pathway").innerHTML='<option value="ALL">All pathways · full graph</option>'+model.pathways.map(p=>'<option value="'+esc(p.id)+'">'+esc(p.id.replaceAll("_"," "))+'</option>').join("");
   $("nodeCount").textContent=model.nodes.length;$("edgeCount").textContent=model.edges.length;
-  $("search").addEventListener("input",render);$("pathway").addEventListener("change",render);
+  $("search").addEventListener("input",render);
+  $("pathway").addEventListener("change",()=>{const p=model.pathways.find(x=>x.id===$("pathway").value);if(p&&!p.nodes.includes(selected))selected=p.nodes[0];render();});
   $("run").addEventListener("click",simulate);$("runSide").addEventListener("click",simulate);
   $("reset").addEventListener("click",()=>{ $("pathway").value="ALL";$("search").value="";selected="SCN";clearStates();});
   $("clear").addEventListener("click",clearStates);
