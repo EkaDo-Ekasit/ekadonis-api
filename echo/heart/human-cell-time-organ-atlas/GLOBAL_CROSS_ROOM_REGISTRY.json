@@ -990,6 +990,62 @@
       "source_type": "peer_reviewed_primary_method",
       "url": "https://doi.org/10.1111/GCB.15203",
       "scope": "Partitioning measured NEE into gross photosynthesis and respiration"
+    },
+    {
+      "source_id": "SRC_NEON_PUBCHEM_IUPAC",
+      "title": "PubChem Element Neon and IUPAC isotope abundances",
+      "year": null,
+      "source_type": "authoritative_element_reference",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/element/Ne",
+      "scope": "Ne atomic identity, noble-gas character, abundance and stable isotope composition"
+    },
+    {
+      "source_id": "SRC_NEON_IUPAC_IPTEI",
+      "title": "IUPAC Periodic Table of the Elements and Isotopes (IPTEI)",
+      "year": 2019,
+      "source_type": "IUPAC_technical_report",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/pac-2015-0703/html",
+      "scope": "20Ne, 21Ne and 22Ne reference abundance; nucleogenic and cosmogenic isotope context"
+    },
+    {
+      "source_id": "SRC_NEON_USGS_ISOTOPES",
+      "title": "USGS Resources on Isotopes: Neon",
+      "year": null,
+      "source_type": "government_isotope_reference",
+      "url": "https://wwwrcamnl.wr.usgs.gov/isoig/period/ne_iig.html",
+      "scope": "Stable isotope geochemistry, nucleogenic and cosmogenic neon"
+    },
+    {
+      "source_id": "SRC_NEON_LINDE_ASU",
+      "title": "Linde Rare Gases for Electronics",
+      "year": null,
+      "source_type": "industrial_supplier_technical_reference",
+      "url": "https://www.linde-gas.com/en/products-and-services/gases/rare-gases-for-electronics",
+      "scope": "Neon produced from air separation units, purification, recovery and analysis"
+    },
+    {
+      "source_id": "SRC_NEON_TNSC_PURIFICATION_2025",
+      "title": "Taiyo Nippon Sanso Technical Report No. 44 (2025)",
+      "year": 2025,
+      "source_type": "industrial_technical_report",
+      "url": "https://nsc.jp.nipponsanso.com/Portals/0/resources/en/rd/giho/pdf/44/tnscgiho44_E09.pdf",
+      "scope": "Neon purification process and impurity removal context"
+    },
+    {
+      "source_id": "SRC_NEON_GC_TRACE_IMPURITIES",
+      "title": "Analysis of trace impurities in neon by a customized gas chromatography",
+      "year": 2016,
+      "source_type": "peer_reviewed_method_paper",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27527880/",
+      "scope": "Trace impurity GC method, detector performance and detection limits"
+    },
+    {
+      "source_id": "SRC_NEON_NIST_CALIBRATION",
+      "title": "NIST Traceable Calibration Gases: SRMs, NTRMs and Protocol Gases",
+      "year": null,
+      "source_type": "metrology_reference",
+      "url": "https://www.nist.gov/programs-projects/traceable-calibration-gases-srms-ntrms-and-protocol-gases",
+      "scope": "Traceability chain for gas calibration standards"
     }
   ],
   "nodes": [
@@ -8806,6 +8862,240 @@
       },
       "metadata_completeness": "PARTIAL_BY_DESIGN; NO_EXPERIMENTAL_SAMPLE",
       "description": "Human cells do not perform oxygenic photosynthesis or Calvin-cycle autotrophy."
+    },
+    {
+      "node_id": "N001:NODE:NEON_ELEMENT",
+      "canonical_label": "NEON_ELEMENT",
+      "legacy_local_id": "NEON_ELEMENT",
+      "room_codes": [
+        "03"
+      ],
+      "source_id": [
+        "SRC_NEON_PUBCHEM_IUPAC",
+        "SRC_NEON_IUPAC_IPTEI",
+        "SRC_NEON_USGS_ISOTOPES",
+        "SRC_NEON_LINDE_ASU",
+        "SRC_NEON_TNSC_PURIFICATION_2025",
+        "SRC_NEON_GC_TRACE_IMPURITIES",
+        "SRC_NEON_NIST_CALIBRATION"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "REFERENCE_SUPPORTED; NO_LOCAL_NEON_SAMPLE_OR_CALIBRATION",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_LOCAL_SAMPLE",
+      "description": "Neon is element 10, a monatomic noble gas; ordinary chemistry and biology do not synthesize neon atoms."
+    },
+    {
+      "node_id": "N001:NODE:NEON_AIR_SEPARATION_RECOVERY",
+      "canonical_label": "NEON_AIR_SEPARATION_RECOVERY",
+      "legacy_local_id": "NEON_AIR_SEPARATION_RECOVERY",
+      "room_codes": [
+        "04"
+      ],
+      "source_id": [
+        "SRC_NEON_PUBCHEM_IUPAC",
+        "SRC_NEON_IUPAC_IPTEI",
+        "SRC_NEON_USGS_ISOTOPES",
+        "SRC_NEON_LINDE_ASU",
+        "SRC_NEON_TNSC_PURIFICATION_2025",
+        "SRC_NEON_GC_TRACE_IMPURITIES",
+        "SRC_NEON_NIST_CALIBRATION"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "REFERENCE_SUPPORTED; NO_LOCAL_NEON_SAMPLE_OR_CALIBRATION",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_LOCAL_SAMPLE",
+      "description": "Industrial neon is recovered from air-separation streams and purified; recovery is distinct from elemental synthesis."
+    },
+    {
+      "node_id": "N001:NODE:NEON_STABLE_ISOTOPE_SYSTEM",
+      "canonical_label": "NEON_STABLE_ISOTOPE_SYSTEM",
+      "legacy_local_id": "NEON_STABLE_ISOTOPE_SYSTEM",
+      "room_codes": [
+        "01",
+        "03"
+      ],
+      "source_id": [
+        "SRC_NEON_PUBCHEM_IUPAC",
+        "SRC_NEON_IUPAC_IPTEI",
+        "SRC_NEON_USGS_ISOTOPES",
+        "SRC_NEON_LINDE_ASU",
+        "SRC_NEON_TNSC_PURIFICATION_2025",
+        "SRC_NEON_GC_TRACE_IMPURITIES",
+        "SRC_NEON_NIST_CALIBRATION"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "REFERENCE_SUPPORTED; NO_LOCAL_NEON_SAMPLE_OR_CALIBRATION",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_LOCAL_SAMPLE",
+      "description": "Natural stable isotopes include 20Ne, 21Ne and 22Ne; reference abundances are not universal for every sample."
+    },
+    {
+      "node_id": "N001:NODE:NEON_NUCLEOGENIC_COSMOGENIC_ORIGINS",
+      "canonical_label": "NEON_NUCLEOGENIC_COSMOGENIC_ORIGINS",
+      "legacy_local_id": "NEON_NUCLEOGENIC_COSMOGENIC_ORIGINS",
+      "room_codes": [
+        "01"
+      ],
+      "source_id": [
+        "SRC_NEON_PUBCHEM_IUPAC",
+        "SRC_NEON_IUPAC_IPTEI",
+        "SRC_NEON_USGS_ISOTOPES",
+        "SRC_NEON_LINDE_ASU",
+        "SRC_NEON_TNSC_PURIFICATION_2025",
+        "SRC_NEON_GC_TRACE_IMPURITIES",
+        "SRC_NEON_NIST_CALIBRATION"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "REFERENCE_SUPPORTED; NO_LOCAL_NEON_SAMPLE_OR_CALIBRATION",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_LOCAL_SAMPLE",
+      "description": "Ne isotope signatures can include nucleogenic and cosmogenic components, distinct from atmospheric neon."
+    },
+    {
+      "node_id": "N001:NODE:NEON_BULK_VS_ISOTOPE_MEASUREMENTS",
+      "canonical_label": "NEON_BULK_VS_ISOTOPE_MEASUREMENTS",
+      "legacy_local_id": "NEON_BULK_VS_ISOTOPE_MEASUREMENTS",
+      "room_codes": [
+        "03"
+      ],
+      "source_id": [
+        "SRC_NEON_PUBCHEM_IUPAC",
+        "SRC_NEON_IUPAC_IPTEI",
+        "SRC_NEON_USGS_ISOTOPES",
+        "SRC_NEON_LINDE_ASU",
+        "SRC_NEON_TNSC_PURIFICATION_2025",
+        "SRC_NEON_GC_TRACE_IMPURITIES",
+        "SRC_NEON_NIST_CALIBRATION"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "REFERENCE_SUPPORTED; NO_LOCAL_NEON_SAMPLE_OR_CALIBRATION",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_LOCAL_SAMPLE",
+      "description": "Bulk Ne mole fraction and isotope ratios are separate observables and require separate measurement models."
+    },
+    {
+      "node_id": "N001:NODE:NEON_INVENTORY_AND_BALANCE",
+      "canonical_label": "NEON_INVENTORY_AND_BALANCE",
+      "legacy_local_id": "NEON_INVENTORY_AND_BALANCE",
+      "room_codes": [
+        "04",
+        "06"
+      ],
+      "source_id": [
+        "SRC_NEON_PUBCHEM_IUPAC",
+        "SRC_NEON_IUPAC_IPTEI",
+        "SRC_NEON_USGS_ISOTOPES",
+        "SRC_NEON_LINDE_ASU",
+        "SRC_NEON_TNSC_PURIFICATION_2025",
+        "SRC_NEON_GC_TRACE_IMPURITIES",
+        "SRC_NEON_NIST_CALIBRATION"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "REFERENCE_SUPPORTED; NO_LOCAL_NEON_SAMPLE_OR_CALIBRATION",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_LOCAL_SAMPLE",
+      "description": "Ne inventory uses measured composition and PVT data; net inventory change is not gross source/sink flux."
+    },
+    {
+      "node_id": "N001:NODE:NEON_TRACEABILITY_AND_PURITY_QC",
+      "canonical_label": "NEON_TRACEABILITY_AND_PURITY_QC",
+      "legacy_local_id": "NEON_TRACEABILITY_AND_PURITY_QC",
+      "room_codes": [
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_NEON_PUBCHEM_IUPAC",
+        "SRC_NEON_IUPAC_IPTEI",
+        "SRC_NEON_USGS_ISOTOPES",
+        "SRC_NEON_LINDE_ASU",
+        "SRC_NEON_TNSC_PURIFICATION_2025",
+        "SRC_NEON_GC_TRACE_IMPURITIES",
+        "SRC_NEON_NIST_CALIBRATION"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "REFERENCE_SUPPORTED; NO_LOCAL_NEON_SAMPLE_OR_CALIBRATION",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_LOCAL_SAMPLE",
+      "description": "Trace impurity analysis, calibration provenance and correction records support gas-quality QC."
     }
   ],
   "relationships": [
@@ -12535,6 +12825,216 @@
         "Structural integration does not prove causality or pathway activity."
       ],
       "validation_status": "STRUCTURAL_LINK_ONLY"
+    },
+    {
+      "relationship_id": "N001:REL:NEON:01",
+      "source_room": "04",
+      "from": "NEON_ELEMENT",
+      "to": "NEON_AIR_SEPARATION_RECOVERY",
+      "from_node_id": "N001:NODE:NEON_ELEMENT",
+      "to_node_ids": [
+        "N001:NODE:NEON_AIR_SEPARATION_RECOVERY"
+      ],
+      "relation_type": "INDUSTRIAL_RECOVERY_NOT_ELEMENTAL_SYNTHESIS",
+      "normalized_relation_type": "INDUSTRIAL_RECOVERY_NOT_ELEMENTAL_SYNTHESIS",
+      "source_id": [
+        "SRC_NEON_PUBCHEM_IUPAC",
+        "SRC_NEON_IUPAC_IPTEI",
+        "SRC_NEON_USGS_ISOTOPES",
+        "SRC_NEON_LINDE_ASU",
+        "SRC_NEON_TNSC_PURIFICATION_2025",
+        "SRC_NEON_GC_TRACE_IMPURITIES",
+        "SRC_NEON_NIST_CALIBRATION"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "REFERENCE_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_NEON_MEASUREMENTS",
+      "validation_notes": [
+        "Industrial recovery is not elemental synthesis.",
+        "Bulk gas concentration and isotope ratios are distinct.",
+        "Net inventory change is not gross source/sink flux.",
+        "No local sample, calibration or isotope analysis supplied."
+      ],
+      "validation_status": "STRUCTURAL_LINK_ONLY"
+    },
+    {
+      "relationship_id": "N001:REL:NEON:02",
+      "source_room": "01",
+      "from": "NEON_STABLE_ISOTOPE_SYSTEM",
+      "to": "NEON_NUCLEOGENIC_COSMOGENIC_ORIGINS",
+      "from_node_id": "N001:NODE:NEON_STABLE_ISOTOPE_SYSTEM",
+      "to_node_ids": [
+        "N001:NODE:NEON_NUCLEOGENIC_COSMOGENIC_ORIGINS"
+      ],
+      "relation_type": "ISOTOPE_SOURCE_PARTITION",
+      "normalized_relation_type": "ISOTOPE_SOURCE_PARTITION",
+      "source_id": [
+        "SRC_NEON_PUBCHEM_IUPAC",
+        "SRC_NEON_IUPAC_IPTEI",
+        "SRC_NEON_USGS_ISOTOPES",
+        "SRC_NEON_LINDE_ASU",
+        "SRC_NEON_TNSC_PURIFICATION_2025",
+        "SRC_NEON_GC_TRACE_IMPURITIES",
+        "SRC_NEON_NIST_CALIBRATION"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "REFERENCE_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_NEON_MEASUREMENTS",
+      "validation_notes": [
+        "Industrial recovery is not elemental synthesis.",
+        "Bulk gas concentration and isotope ratios are distinct.",
+        "Net inventory change is not gross source/sink flux.",
+        "No local sample, calibration or isotope analysis supplied."
+      ],
+      "validation_status": "STRUCTURAL_LINK_ONLY"
+    },
+    {
+      "relationship_id": "N001:REL:NEON:03",
+      "source_room": "03",
+      "from": "NEON_BULK_VS_ISOTOPE_MEASUREMENTS",
+      "to": "NEON_STABLE_ISOTOPE_SYSTEM",
+      "from_node_id": "N001:NODE:NEON_BULK_VS_ISOTOPE_MEASUREMENTS",
+      "to_node_ids": [
+        "N001:NODE:NEON_STABLE_ISOTOPE_SYSTEM"
+      ],
+      "relation_type": "BULK_COMPOSITION_DISTINCT_FROM_ISOTOPE_RATIOS",
+      "normalized_relation_type": "BULK_COMPOSITION_DISTINCT_FROM_ISOTOPE_RATIOS",
+      "source_id": [
+        "SRC_NEON_PUBCHEM_IUPAC",
+        "SRC_NEON_IUPAC_IPTEI",
+        "SRC_NEON_USGS_ISOTOPES",
+        "SRC_NEON_LINDE_ASU",
+        "SRC_NEON_TNSC_PURIFICATION_2025",
+        "SRC_NEON_GC_TRACE_IMPURITIES",
+        "SRC_NEON_NIST_CALIBRATION"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "REFERENCE_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_NEON_MEASUREMENTS",
+      "validation_notes": [
+        "Industrial recovery is not elemental synthesis.",
+        "Bulk gas concentration and isotope ratios are distinct.",
+        "Net inventory change is not gross source/sink flux.",
+        "No local sample, calibration or isotope analysis supplied."
+      ],
+      "validation_status": "STRUCTURAL_LINK_ONLY"
+    },
+    {
+      "relationship_id": "N001:REL:NEON:04",
+      "source_room": "04",
+      "from": "NEON_AIR_SEPARATION_RECOVERY",
+      "to": "NEON_INVENTORY_AND_BALANCE",
+      "from_node_id": "N001:NODE:NEON_AIR_SEPARATION_RECOVERY",
+      "to_node_ids": [
+        "N001:NODE:NEON_INVENTORY_AND_BALANCE"
+      ],
+      "relation_type": "RECOVERY_STREAM_AND_MATERIAL_BALANCE",
+      "normalized_relation_type": "RECOVERY_STREAM_AND_MATERIAL_BALANCE",
+      "source_id": [
+        "SRC_NEON_PUBCHEM_IUPAC",
+        "SRC_NEON_IUPAC_IPTEI",
+        "SRC_NEON_USGS_ISOTOPES",
+        "SRC_NEON_LINDE_ASU",
+        "SRC_NEON_TNSC_PURIFICATION_2025",
+        "SRC_NEON_GC_TRACE_IMPURITIES",
+        "SRC_NEON_NIST_CALIBRATION"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "REFERENCE_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_NEON_MEASUREMENTS",
+      "validation_notes": [
+        "Industrial recovery is not elemental synthesis.",
+        "Bulk gas concentration and isotope ratios are distinct.",
+        "Net inventory change is not gross source/sink flux.",
+        "No local sample, calibration or isotope analysis supplied."
+      ],
+      "validation_status": "STRUCTURAL_LINK_ONLY"
+    },
+    {
+      "relationship_id": "N001:REL:NEON:05",
+      "source_room": "03",
+      "from": "NEON_TRACEABILITY_AND_PURITY_QC",
+      "to": "NEON_BULK_VS_ISOTOPE_MEASUREMENTS",
+      "from_node_id": "N001:NODE:NEON_TRACEABILITY_AND_PURITY_QC",
+      "to_node_ids": [
+        "N001:NODE:NEON_BULK_VS_ISOTOPE_MEASUREMENTS"
+      ],
+      "relation_type": "CALIBRATION_AND_MEASUREMENT_PROVENANCE",
+      "normalized_relation_type": "CALIBRATION_AND_MEASUREMENT_PROVENANCE",
+      "source_id": [
+        "SRC_NEON_PUBCHEM_IUPAC",
+        "SRC_NEON_IUPAC_IPTEI",
+        "SRC_NEON_USGS_ISOTOPES",
+        "SRC_NEON_LINDE_ASU",
+        "SRC_NEON_TNSC_PURIFICATION_2025",
+        "SRC_NEON_GC_TRACE_IMPURITIES",
+        "SRC_NEON_NIST_CALIBRATION"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "REFERENCE_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_NEON_MEASUREMENTS",
+      "validation_notes": [
+        "Industrial recovery is not elemental synthesis.",
+        "Bulk gas concentration and isotope ratios are distinct.",
+        "Net inventory change is not gross source/sink flux.",
+        "No local sample, calibration or isotope analysis supplied."
+      ],
+      "validation_status": "STRUCTURAL_LINK_ONLY"
+    },
+    {
+      "relationship_id": "N001:REL:NEON:06",
+      "source_room": "06",
+      "from": "NEON_INVENTORY_AND_BALANCE",
+      "to": "NEON_ELEMENT",
+      "from_node_id": "N001:NODE:NEON_INVENTORY_AND_BALANCE",
+      "to_node_ids": [
+        "N001:NODE:NEON_ELEMENT"
+      ],
+      "relation_type": "NET_INVENTORY_NOT_GROSS_SOURCE_SINK",
+      "normalized_relation_type": "NET_INVENTORY_NOT_GROSS_SOURCE_SINK",
+      "source_id": [
+        "SRC_NEON_PUBCHEM_IUPAC",
+        "SRC_NEON_IUPAC_IPTEI",
+        "SRC_NEON_USGS_ISOTOPES",
+        "SRC_NEON_LINDE_ASU",
+        "SRC_NEON_TNSC_PURIFICATION_2025",
+        "SRC_NEON_GC_TRACE_IMPURITIES",
+        "SRC_NEON_NIST_CALIBRATION"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "REFERENCE_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_NEON_MEASUREMENTS",
+      "validation_notes": [
+        "Industrial recovery is not elemental synthesis.",
+        "Bulk gas concentration and isotope ratios are distinct.",
+        "Net inventory change is not gross source/sink flux.",
+        "No local sample, calibration or isotope analysis supplied."
+      ],
+      "validation_status": "STRUCTURAL_LINK_ONLY"
+    },
+    {
+      "relationship_id": "N001:REL:NEON:07",
+      "source_room": "01",
+      "from": "NEON_NUCLEOGENIC_COSMOGENIC_ORIGINS",
+      "to": "NEON_STABLE_ISOTOPE_SYSTEM",
+      "from_node_id": "N001:NODE:NEON_NUCLEOGENIC_COSMOGENIC_ORIGINS",
+      "to_node_ids": [
+        "N001:NODE:NEON_STABLE_ISOTOPE_SYSTEM"
+      ],
+      "relation_type": "GEOLOGICAL_AND_COSMOGENIC_ISOTOPE_CONTEXT",
+      "normalized_relation_type": "GEOLOGICAL_AND_COSMOGENIC_ISOTOPE_CONTEXT",
+      "source_id": [
+        "SRC_NEON_PUBCHEM_IUPAC",
+        "SRC_NEON_IUPAC_IPTEI",
+        "SRC_NEON_USGS_ISOTOPES",
+        "SRC_NEON_LINDE_ASU",
+        "SRC_NEON_TNSC_PURIFICATION_2025",
+        "SRC_NEON_GC_TRACE_IMPURITIES",
+        "SRC_NEON_NIST_CALIBRATION"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "REFERENCE_SUPPORTED_STRUCTURAL_LINK; NO_LOCAL_NEON_MEASUREMENTS",
+      "validation_notes": [
+        "Industrial recovery is not elemental synthesis.",
+        "Bulk gas concentration and isotope ratios are distinct.",
+        "Net inventory change is not gross source/sink flux.",
+        "No local sample, calibration or isotope analysis supplied."
+      ],
+      "validation_status": "STRUCTURAL_LINK_ONLY"
     }
   ],
   "audit_summary": {
@@ -12613,7 +13113,10 @@
       "Net O2, H2, ATP and NADPH diagnostics require paired gross production and uptake/consumption observations; missing counterparts are never assumed zero.",
       "H+ translocation and H2 molecular gas are distinct quantities.",
       "Idealized C3 Calvin benchmark (3 ATP + 2 NADPH per CO2) is not universal across C4, CAM, microbial or nonphotosynthetic systems.",
-      "CHO-CFE GitHub Actions run 48102329010 completed successfully: 7 CHO unit tests and 18 upstream validation tests reported OK; no local experimental dataset was supplied."
+      "CHO-CFE GitHub Actions run 48102329010 completed successfully: 7 CHO unit tests and 18 upstream validation tests reported OK; no local experimental dataset was supplied.",
+      "Neon research module appended: industrial air separation and purification are recovery operations, not elemental synthesis.",
+      "Natural neon stable isotopes 20Ne, 21Ne and 22Ne have reference abundances, but geological, cosmogenic and processed samples can differ.",
+      "No local neon gas composition, calibration, isotope-ratio or mass-balance dataset was supplied; CI validates software only."
     ],
     "mdp_orf_coordinate_audit": {
       "audit_file": "MDP_ORF_NUMT_COORDINATE_AUDIT.json",
@@ -12624,9 +13127,9 @@
       "numt_exclusion": "NOT_RUN",
       "genomic_origin_grade": "U_HOLD"
     },
-    "node_count": 247,
-    "relationship_count": 158,
-    "source_count": 110,
+    "node_count": 254,
+    "relationship_count": 165,
+    "source_count": 117,
     "generated_on": "2026-12-08",
     "status": "APPEND_ONLY; CARBON_RESEARCH_AND_VALIDATION_ENGINE_ADDED; CI_PENDING; NO_LOCAL_CARBON_DATA",
     "latest_research_cycle": {
@@ -12715,9 +13218,9 @@
     "rooms_updated": 6,
     "status": "CODE_AUTHORED; CI_NOT_YET_VERIFIED; NO_EXPERIMENTAL_DATA"
   },
-  "node_count": 247,
-  "relationship_count": 158,
-  "source_count": 110,
+  "node_count": 254,
+  "relationship_count": 165,
+  "source_count": 117,
   "argon_validation_module": {
     "cycle_id": "N001-ARGON-RESEARCH-2026-12-08",
     "engine": "research/mitochondria-vesicle-cell-time/n001_argon_data_validation.py",
@@ -12800,5 +13303,33 @@
       "cho_tests": 7,
       "upstream_tests": 18
     }
+  },
+  "neon_research_module": {
+    "cycle_id": "N001-NEON-2026-12-08",
+    "atlas": "research/mitochondria-vesicle-cell-time/NEON_RESEARCH_ATLAS_2026-12-08.json",
+    "engine": "research/mitochondria-vesicle-cell-time/n001_neon_data_validation.py",
+    "schema": "research/mitochondria-vesicle-cell-time/n001_neon_validation_input.schema.json",
+    "tests": "research/mitochondria-vesicle-cell-time/tests/test_n001_neon_data_validation.py",
+    "readme": "research/mitochondria-vesicle-cell-time/README_NEON_RESEARCH_AND_VALIDATION.md",
+    "workflow": ".github/workflows/n001-neon-validation.yml",
+    "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/19",
+    "upstream_engines": [
+      "n001_argon_data_validation.py",
+      "n001_hydrogen_data_validation.py",
+      "n001_data_validation_engine.py"
+    ],
+    "new_nodes": 7,
+    "new_relationships": 7,
+    "new_sources": [
+      "SRC_NEON_PUBCHEM_IUPAC",
+      "SRC_NEON_IUPAC_IPTEI",
+      "SRC_NEON_USGS_ISOTOPES",
+      "SRC_NEON_LINDE_ASU",
+      "SRC_NEON_TNSC_PURIFICATION_2025",
+      "SRC_NEON_GC_TRACE_IMPURITIES",
+      "SRC_NEON_NIST_CALIBRATION"
+    ],
+    "rooms_updated": 6,
+    "status": "CODE_AUTHORED; CI_PENDING; NO_LOCAL_NEON_DATA"
   }
 }
