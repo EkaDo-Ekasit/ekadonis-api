@@ -179,3 +179,12 @@ The current contribution is documentation and metadata-validation scaffolding. N
 - [Manual / pull-request validation workflow](.github/workflows/hippocampus-memory-audit.yml).
 
 This is a software knowledge-management analogy inspired by neuroscience, not a biological simulation or clinical system. Similarity-based retrieval is not proof; reconstructed details remain inferred until verified. No personal memory payloads or private account content were copied into this public repository.
+
+
+## HIPPOCAMPUS — Cross-Provider Connectors
+
+- [Cross-provider connector contract](connectors/hippocampus/CROSS_PROVIDER_CONNECTOR_CONTRACT.md) — privacy-first, provenance-first discovery and ingestion gates.
+- [Connector capability snapshot](research/hippocampus/HIPPOCAMPUS_CONNECTOR_CAPABILITY_REGISTER_2026-12-09.json) — observed ChatGPT connector scope and limitations; not a live sync claim.
+- [Ingest envelope schema](schemas/hippocampus-ingest-envelope.schema.json) — normalized, evidence-labelled source record contract.
+
+Default mode is DISCOVERY_ONLY. No persistent cross-provider synchronization, scheduled ingestion, private payload export, or account-wide update is enabled by these files.
