@@ -9,7 +9,8 @@
     "relationships": 49,
     "primary_evidence_audit": "PRIMARY_EVIDENCE_AUDIT.json",
     "audited_nodes": 19,
-    "audited_relationships": 12
+    "audited_relationships": 12,
+    "mdp_orf_coordinate_audit": "MDP_ORF_NUMT_COORDINATE_AUDIT.json"
   },
   "structural_checks": {
     "all_original_nodes_have_global_id": true,
@@ -89,6 +90,24 @@
   "limitations": [
     "Structural and literature-level audit only; not sequence alignment, primary-data reanalysis, wet-lab validation, clinical validation or causal proof.",
     "Evidence grade U remains for unassessed nodes and edges.",
-    "Original local IDs and source lineage preserved; no deletion or numbered version."
+    "Original local IDs and source lineage preserved; no deletion or numbered version.",
+    "MDP coordinate/translation/NUMT follow-up: candidate coordinates only; direct sequence extraction/alignment and NUMT exclusion not performed; genomic origin remains U/HOLD."
+  ],
+  "follow_up_audits": [
+    {
+      "item": "MDP ORF coordinates / translation / NUMT exclusion",
+      "result": "CANDIDATE_COORDINATES_ONLY; GENOMIC_ORIGIN_HOLD",
+      "detail": "Humanin, MOTS-c and SHLP1-6 literature-reported amino-acid sequences and coordinate variants catalogued. Published coordinate differences are retained. No nucleotide extraction, reference alignment or NUMT exclusion was run; do not promote genomic-origin grade.",
+      "audit_file": "MDP_ORF_NUMT_COORDINATE_AUDIT.json",
+      "source_id": [
+        "SRC_NCBI_MT_REF",
+        "SRC_NCBI_TRANSL_TABLE_2",
+        "SRC_MDP_2023_CODE_REVIEW",
+        "SRC_NUMT_RHNUMTS2",
+        "SRC_NUMT_REVIEW_2023",
+        "SRC_MDP_RIBOSEQ_2025",
+        "SRC_HUMANIN_FINDER_COORDS"
+      ]
+    }
   ]
 }
