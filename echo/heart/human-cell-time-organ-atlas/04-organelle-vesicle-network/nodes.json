@@ -1,0 +1,97 @@
+{
+  "room": "Organelle & Vesicle Network",
+  "atlas_id": "N001-HUMAN-CELL-TIME-ORGAN-ATLAS",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "nodes": [
+    {
+      "id": "MITOCHONDRIA",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "ENDOPLASMIC_RETICULUM",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "MAM",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "MEMBRANE_CONTACT_SITE",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "GOLGI_COMPLEX",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "VESICLE",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "ENDOSOME",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "LYSOSOME",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "MULTIVESICULAR_BODY",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "EXTRACELLULAR_VESICLE",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "SMALL_EV",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "LARGE_EV",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "EXOSOME",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "ECTOSOME",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "AUTOPHAGY",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "MITOPHAGY",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "CALCIUM_TRANSFER",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "LIPID_TRANSFER",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "CARGO_CHARACTERIZATION",
+      "status": "PENDING_SOURCE_AUDIT"
+    }
+  ],
+  "scope": "Mitochondria, ER, MAM/contact sites, Golgi, endosome, lysosome, extracellular vesicles and vesicle trafficking; distinguish vesicles from organelles and EV subtypes.",
+  "required_metadata": [
+    "species",
+    "reference_assembly_or_accession",
+    "tissue",
+    "cell_type",
+    "assay",
+    "sample_time",
+    "source_id",
+    "evidence_grade"
+  ],
+  "unknown_policy": "UNKNOWN_SOURCE=HOLD"
+}
