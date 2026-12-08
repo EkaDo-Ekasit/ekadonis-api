@@ -74,5 +74,59 @@
     "UNKNOWN_SOURCE_HOLD": true,
     "SIMULATION_ONLY": true,
     "NO_VERSION": true
-  }
+  },
+  "room_route_policy": "CONCEPTUAL_METADATA_ONLY_NO_AUTOMATIC_FANOUT",
+  "room_routes": [
+    {
+      "room": "M01",
+      "name": "Space Station Survival",
+      "scope": "Energy-unit reference and basic physics context",
+      "route": "REFERENCE_ONLY",
+      "automatic_write": false
+    },
+    {
+      "room": "M02",
+      "name": "STARLIGHT ONE",
+      "scope": "Optical-frequency and photon-energy reference",
+      "route": "REFERENCE_ONLY",
+      "automatic_write": false
+    },
+    {
+      "room": "M03",
+      "name": "NEBULA BRAIN",
+      "scope": "Dimensional analysis and computational test fixtures",
+      "route": "REFERENCE_ONLY",
+      "automatic_write": false
+    },
+    {
+      "room": "M04",
+      "name": "ERA LOST ARCHIVE",
+      "scope": "Append-only source lineage and historical record",
+      "route": "ARCHIVE_REFERENCE_ONLY",
+      "automatic_write": false
+    },
+    {
+      "room": "M05",
+      "name": "Science Lab",
+      "scope": "Formula validation, constants, unit conversions and regression tests",
+      "route": "VALIDATION_REFERENCE_ONLY",
+      "automatic_write": false
+    },
+    {
+      "room": "M06",
+      "name": "Cosmic Exploration",
+      "scope": "Frequency-energy conceptual cross-reference",
+      "route": "REFERENCE_ONLY",
+      "automatic_write": false
+    }
+  ],
+  "discussion_routes": [
+    {
+      "platform": "Slack",
+      "channel": "#n001-anomaly-validation",
+      "channel_id": "C0CQLU8SCP4",
+      "message_state": "DRAFT_PENDING_USER_REVIEW",
+      "automatic_post": false
+    }
+  ]
 }
