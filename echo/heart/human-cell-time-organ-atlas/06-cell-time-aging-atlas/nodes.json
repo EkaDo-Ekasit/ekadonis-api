@@ -1,0 +1,90 @@
+{
+  "room": "Cell Time & Aging Atlas",
+  "atlas_id": "N001-HUMAN-CELL-TIME-ORGAN-ATLAS",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "Do not collapse distinct clocks into one scalar.",
+  "nodes": [
+    {
+      "id": "DEVELOPMENTAL_TIME",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "CIRCADIAN_TIME",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "METABOLIC_TIME",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "IMMUNE_TIME",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "REPAIR_TIME",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "AGING_TIME",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "CLOCK_GENE_NETWORK",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "LIGHT_DARK_CYCLE",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "FEEDING_FASTING_STATE",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "IMMUNE_CHALLENGE_PHASE",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "TIME_SINCE_INJURY",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "CHRONOLOGICAL_AGE",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "BIOLOGICAL_AGE",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "TISSUE_CONTEXT",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "SAMPLE_COLLECTION_TIME",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "TIMEZONE",
+      "status": "PENDING_SOURCE_AUDIT"
+    },
+    {
+      "id": "CELL_STATE",
+      "status": "PENDING_SOURCE_AUDIT"
+    }
+  ],
+  "required_metadata": [
+    "species",
+    "tissue",
+    "cell_type",
+    "assay",
+    "sample_collection_time",
+    "timezone",
+    "clock_phase_or_zeitgeber_time",
+    "feeding_state",
+    "challenge_or_injury_time",
+    "source_id",
+    "evidence_grade"
+  ]
+}
