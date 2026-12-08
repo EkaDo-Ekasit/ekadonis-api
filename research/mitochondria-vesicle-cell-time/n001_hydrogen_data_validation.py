@@ -43,7 +43,7 @@ def _series(rows,name,out,max_gap=None):
             if max_gap and dt>max_gap: _issue(out,"H2_TIMESERIES_GAP","MEDIUM",name+" gap exceeds policy",{"row":i,"gap_seconds":dt})
         prev=t
         for k,v in row.items():
-            if k in ("timestamp","sample_id","system_id","basis","components","qc_flag") or v is None: continue
+            if k in ("timestamp","sample_id","system_id","basis","components","qc_flag","pressure_basis","method","instrument_id","standard_id","organism_or_strain","evidence_level","reference_composition","calibration_id","calibration_status","gross_or_net","flux_type","unit") or v is None: continue
             if isinstance(v,(int,float)) and not _finite(v):
                 _issue(out,"H2_NONFINITE","HIGH",name+" contains non-finite value",{"row":i,"field":k})
 
