@@ -413,5 +413,52 @@
     "flight_search": "WAITING_FOR_DESTINATION_AND_DATE",
     "playlist": "WAITING_FOR_ROUTE_DURATION_AND_DESTINATION",
     "data_source_policy": "Use current official transport, map, venue and opening-hour sources; do not use genomic research as travel evidence."
+  },
+  "glucose_oxygen_integrated_echo": {
+    "event_id": "N001-GLUCOSE-O2-TRANSPORT-ECHO-001",
+    "path": "research/metabolism/NEBULA_N001_GLUCOSE_OXYGEN_TRANSPORT_INTEGRATED_ECHO.txt",
+    "parent_echo": "echo/NEBULA_N001_MITO_MDP_VESICLE_CELL_TIME_ECHO.txt",
+    "board": "echo/heart/NEBULA_N001_BOARD_UPDATE_2026-12-08.md",
+    "plugin_log": "echo/events/PLUGIN-SYMPHONY-UPDATE.md",
+    "mode": "RESEARCH_ONLY_SIMULATION_ONLY",
+    "integration_scope": [
+      "intestinal_absorption",
+      "portal_liver",
+      "tissue_glucose_transport",
+      "pulmonary_oxygen_transfer",
+      "hemoglobin_transport",
+      "cardiac_output",
+      "microcirculation",
+      "glycolysis",
+      "MPC_PDH",
+      "TCA",
+      "ETC",
+      "OXPHOS_ATP_synthase"
+    ],
+    "functional_gene_symbols_only": [
+      "SLC5A1",
+      "SLC2A1",
+      "SLC2A2",
+      "SLC2A3",
+      "SLC2A4",
+      "SLC5A2",
+      "HK1",
+      "HK2",
+      "GCK",
+      "MPC1",
+      "MPC2",
+      "PDHA1",
+      "PDHB",
+      "LDHA",
+      "LDHB",
+      "HBA",
+      "HBB",
+      "HIF1A"
+    ],
+    "nucleotide_coordinates_asserted": false,
+    "species_firewall": "PRESERVED",
+    "biological_action": false,
+    "runtime_activation": false,
+    "timestamp": "2026-12-08"
   }
 }
