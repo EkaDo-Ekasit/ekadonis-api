@@ -1,0 +1,250 @@
+{
+  "record_id": "N001-CO2-WATER-O2-PHOTOSYNTHESIS-ATLAS-2026-12-08",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "original_user_term": "สังเคราะห์O2จากCO2",
+  "scientific_correction": "O2 evolved in oxygenic photosynthesis originates from H2O oxidation; CO2 is fixed into organic carbon.",
+  "water_oxidation_half_reaction": "2 H2O -> O2 + 4 H+ + 4 e-",
+  "photosynthetic_overall_equation": "6 CO2 + 12 H2O + light -> C6H12O6 + 6 O2 + 6 H2O",
+  "carbon_fixation": {
+    "pathway": "Calvin-Benson cycle",
+    "enzyme": "Rubisco",
+    "acceptor": "RuBP",
+    "initial_product": "3-phosphoglycerate",
+    "energy_inputs": [
+      "ATP",
+      "NADPH"
+    ]
+  },
+  "oxygen_evolution": {
+    "site": "Photosystem II",
+    "catalyst": "Mn4CaO5 oxygen-evolving complex",
+    "cycle": "Kok S-state cycle S0-S4",
+    "organisms": [
+      "plants",
+      "algae",
+      "cyanobacteria"
+    ]
+  },
+  "species_firewall": {
+    "humans": "No oxygenic photosynthesis pathway",
+    "anoxygenic_phototrophs": "Do not evolve O2 by PSII water oxidation; alternative electron donors"
+  },
+  "artificial_photosynthesis": {
+    "water_oxidation": "O2 evolution half-reaction",
+    "co2_reduction": "Produces reduced carbon products/fuels",
+    "note": "Coupled or decoupled designs do not change the source of O2 atoms."
+  },
+  "isotope_evidence": "18O-labelled water establishes water as the source of evolved O2.",
+  "cross_room_links": {
+    "01": [
+      [
+        "OXYGENIC_PHOTOSYNTHESIS",
+        "CHLOROPLAST",
+        "PHOTOSYNTHETIC_GENOME_AND_GENE_CONTEXT",
+        [
+          "SRC_PHOTOSYNTHETIC_ETC_NATURE_2025"
+        ]
+      ],
+      [
+        "OXYGEN_ISOTOPE_TRACING",
+        "WATER_SUBSTRATE_H2O",
+        "ATOM_ORIGIN_VALIDATION",
+        [
+          "SRC_PHOTOSYNTHESIS_OXYGEN_WATER_2020"
+        ]
+      ],
+      [
+        "CO2_FIXATION",
+        "CALVIN_BENSON_CYCLE",
+        "PATHWAY_GENE_ANNOTATION",
+        [
+          "SRC_CALVIN_BENSON_CYCLE_2019"
+        ]
+      ]
+    ],
+    "02": [
+      [
+        "OXYGENIC_PHOTOSYNTHESIS",
+        "MITOCHONDRIAL_DERIVED_PEPTIDES",
+        "SEPARATE_SPECIES_AND_PROCESS_CONTEXT",
+        [
+          "SRC_PHOTOSYNTHESIS_OXYGEN_WATER_2020"
+        ]
+      ]
+    ],
+    "03": [
+      [
+        "WATER_OXIDATION",
+        "OXYGEN_MOLECULE_O2",
+        "FOUR_ELECTRON_WATER_OXIDATION",
+        [
+          "SRC_PSII_WATER_OXIDATION_2025"
+        ]
+      ],
+      [
+        "WATER_OXIDATION",
+        "PROTON_H_PLUS",
+        "PROTON_RELEASE",
+        [
+          "SRC_PSII_WATER_OXIDATION_2025"
+        ]
+      ],
+      [
+        "PHOTOSYSTEM_II",
+        "ATP_PHOTOSYNTHESIS",
+        "PHOTOCHEMICAL_ENERGY_CONVERSION",
+        [
+          "SRC_PHOTOSYNTHETIC_ETC_NATURE_2025"
+        ]
+      ],
+      [
+        "PHOTOSYSTEM_II",
+        "NADPH_PHOTOSYNTHESIS",
+        "REDOX_CARRIER_PRODUCTION",
+        [
+          "SRC_PHOTOSYNTHETIC_ETC_NATURE_2025"
+        ]
+      ],
+      [
+        "CO2_FIXATION",
+        "CALVIN_BENSON_CYCLE",
+        "ATP_NADPH_CONSUMING_CARBON_FIXATION",
+        [
+          "SRC_CALVIN_BENSON_CYCLE_2019"
+        ]
+      ]
+    ],
+    "04": [
+      [
+        "PHOTOSYSTEM_II",
+        "THYLAKOID_MEMBRANE",
+        "MEMBRANE_COMPLEX_LOCATION",
+        [
+          "SRC_PHOTOSYNTHETIC_ETC_NATURE_2025"
+        ]
+      ],
+      [
+        "OXYGEN_EVOLVING_COMPLEX",
+        "KOK_S_STATE_CYCLE",
+        "CATALYTIC_CYCLE",
+        [
+          "SRC_PSII_WATER_OXIDATION_2025"
+        ]
+      ],
+      [
+        "CHLOROPLAST",
+        "THYLAKOID_MEMBRANE",
+        "ORGANELLE_SUBCOMPARTMENT",
+        [
+          "SRC_PHOTOSYNTHETIC_ETC_NATURE_2025"
+        ]
+      ]
+    ],
+    "05": [
+      [
+        "OXYGENIC_PHOTOSYNTHESIS",
+        "OXYGEN_MOLECULE_O2",
+        "BIOSPHERIC_OXYGEN_SOURCE",
+        [
+          "SRC_PHOTOSYNTHESIS_OXYGEN_WATER_2020"
+        ]
+      ],
+      [
+        "CO2_FIXATION",
+        "CALVIN_BENSON_CYCLE",
+        "CARBON_INCORPORATION_INTO_BIOMASS",
+        [
+          "SRC_CALVIN_BENSON_CYCLE_2019"
+        ]
+      ],
+      [
+        "ARTIFICIAL_PHOTOSYNTHESIS",
+        "CO2_REDUCTION",
+        "ENGINEERED_CARBON_PRODUCT_ROUTE",
+        [
+          "SRC_ARTIFICIAL_PHOTOSYNTHESIS_DECOUPLED_2023"
+        ]
+      ]
+    ],
+    "06": [
+      [
+        "PHOTON_LIGHT_INPUT",
+        "OXYGENIC_PHOTOSYNTHESIS",
+        "LIGHT_DEPENDENT_TEMPORAL_INPUT",
+        [
+          "SRC_PHOTOSYNTHETIC_ETC_NATURE_2025"
+        ]
+      ],
+      [
+        "KOK_S_STATE_CYCLE",
+        "CELL_TIME",
+        "SEQUENTIAL_PHOTOCHEMICAL_CHARGE_ACCUMULATION",
+        [
+          "SRC_PSII_WATER_OXIDATION_2025"
+        ]
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "source_id": "SRC_PHOTOSYNTHESIS_OXYGEN_WATER_2020",
+      "title": "Photosynthesis: basics, history and modelling",
+      "year": 2020,
+      "source_type": "peer_reviewed_review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7489092/",
+      "scope": "Oxygenic photosynthesis overall equation; isotope-labelled water demonstrates released O2 originates from water, not CO2."
+    },
+    {
+      "source_id": "SRC_PSII_WATER_OXIDATION_2025",
+      "title": "Photosystem II: commonality and diversity with emphasis on the extrinsic subunits",
+      "year": 2025,
+      "source_type": "peer_reviewed_review",
+      "url": "https://academic.oup.com/pcp/article/66/11/1536/8182122",
+      "scope": "PSII Mn4CaO5 oxygen-evolving complex; Kok S-state cycle; 2H2O oxidation to O2, four protons and four electrons."
+    },
+    {
+      "source_id": "SRC_PSII_WATER_OXIDATION_ANNUAL_2020",
+      "title": "Current Understanding of the Mechanism of Water Oxidation in Photosystem II and Its Relation to XFEL Data",
+      "year": 2020,
+      "source_type": "peer_reviewed_review",
+      "url": "https://doi.org/10.1146/ANNUREV-BIOCHEM-011520-104801",
+      "scope": "Molecular mechanism and structural evidence for PSII water oxidation and oxygen formation."
+    },
+    {
+      "source_id": "SRC_CALVIN_BENSON_CYCLE_2019",
+      "title": "Variations in the Calvin–Benson cycle: selection pressures and optimization?",
+      "year": 2019,
+      "source_type": "peer_reviewed_review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6436154/",
+      "scope": "CO2 fixation by Rubisco; phases of Calvin–Benson cycle; ATP and NADPH requirements."
+    },
+    {
+      "source_id": "SRC_PHOTOSYNTHETIC_ETC_NATURE_2025",
+      "title": "Structure, regulation and assembly of the photosynthetic electron transport chain",
+      "year": 2025,
+      "source_type": "peer_reviewed_review",
+      "url": "https://www.nature.com/articles/s41580-025-00847-y",
+      "scope": "Thylakoid electron transport, water splitting, proton gradients, ATP/NADPH generation and CO2 fixation."
+    },
+    {
+      "source_id": "SRC_ARTIFICIAL_PHOTOSYNTHESIS_DECOUPLED_2023",
+      "title": "Decoupled Artificial Photosynthesis",
+      "year": 2023,
+      "source_type": "peer_reviewed_review",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/anie.202219076",
+      "scope": "Artificial photosynthesis and photoelectrochemical systems; distinguish water oxidation/O2 evolution from CO2 reduction and fuel synthesis."
+    },
+    {
+      "source_id": "SRC_PSII_WATER_OXIDATION_FRONTIERS_2017",
+      "title": "Progress Toward a Molecular Mechanism of Water Oxidation in Photosystem II",
+      "year": 2017,
+      "source_type": "peer_reviewed_review",
+      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-physchem-052516-044820",
+      "scope": "Oxygen-evolving complex, Mn4CaO5 cluster and S-state mechanism."
+    }
+  ],
+  "experimental_status": "NO_EXPERIMENT_PERFORMED; LITERATURE_ATLAS_ONLY",
+  "cycle_id": "N001-CO2-WATER-O2-PHOTOSYNTHESIS-2026-12-08"
+}
