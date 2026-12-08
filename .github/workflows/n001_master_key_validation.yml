@@ -31,3 +31,5 @@ jobs:
         run: python -m unittest discover -s tests -p "test_master_key.py" -v
       - name: Verify module compiles
         run: python -m py_compile scripts/master_key.py
+
+# Final-head validation refresh after all room-reference and README commits.
