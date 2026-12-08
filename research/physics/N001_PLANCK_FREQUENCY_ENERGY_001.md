@@ -164,3 +164,11 @@ These results describe only the application's numeric interval predicate. They d
 **Input correction:** `f2 = 787e12` is a frequency expressed in Hz, numerically equivalent to 787 THz. The code comment should say `# Hz representation of 787 THz`, not `# THz`. If `f2` were literally 787e12 THz, it would require another factor of 10^12 when converted to Hz.
 
 External reference: NIST CODATA 2022 lists the exact Planck constant and electronvolt conversion; BIPM lists the SI defining value of h. Neither assigns units to this application's t parameter.
+
+
+## CI diagnosis and corrective test update — 2026-12-09
+- Planck workflow run #48137745163 failed in focused regression tests, not in the Planck arithmetic: three assertions were stale after the evidence-backed state labels changed.
+- Exact mismatches: expected `UNKNOWN_SOURCE_HOLD` but canonical time parameter is `UNIT_UNKNOWN_HOLD`; expected `DRAFT_PENDING_USER_REVIEW` but recorded Slack draft state is `DRAFT_CREATED_PENDING_USER_REVIEW`.
+- Corrected the test and validator expectations to match the canonical JSON and added assertions for the new three-value interval matrix.
+- Corrective commits: tests `c5b80026945caafd24e4cac045c3a4d4abac80da`; validator `f970c9c3f0c2c57f52818fdbd13966ea67960f58`.
+- No successful CI run has yet been observed for the corrective head; CI status remains pending/unconfirmed. Do not treat the earlier failed run as a pass.
