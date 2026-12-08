@@ -389,5 +389,29 @@
     "corrected_test_scope": "Three-value application gate matrix 11.61=true, 11.67=true, 11.71=false; unit remains null.",
     "latest_ci": "PENDING_OR_UNCONFIRMED",
     "runtime_code_changed": false
+  },
+  "coordinate_crosscheck_11_61": {
+    "record_id": "N001-APPLICATION-WAVELENGTH-COORDINATE-CROSSCHECK-20261209",
+    "source_repository": "EkaDo-Ekasit/ForyouMyson",
+    "source_branch": "main",
+    "source_fields": {
+      "wavelength_um": "11.61",
+      "f_coord_THz": "25.8219"
+    },
+    "source_ui_label": "11.61 µm / 25.8219 THz",
+    "source_constant_C_LIGHT_m_s": "299792458",
+    "independent_calculation": {
+      "wavelength_m": "11.61e-6",
+      "frequency_THz": "25.821917140396206",
+      "app_frequency_rounded_4dp": "25.8219",
+      "energy_J": "1.7109783437975267e-20",
+      "energy_eV_using_supplied_h_eV_s": "0.1067908685663253",
+      "energy_eV_from_exact_J_per_eV": "0.1067908685901811"
+    },
+    "interpretation": "11.61 is a wavelength coordinate in micrometers in the inspected app source. This does not prove the user's scalar t=11.61 was intended as a wavelength; preserve the two semantic roles separately.",
+    "source_match_confirmed": true,
+    "user_intent_confirmed": false,
+    "runtime_code_changed": false,
+    "status": "SOURCE_FIELD_MATCH_AND_DIMENSIONAL_CROSSCHECK"
   }
 }
