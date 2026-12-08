@@ -27,7 +27,7 @@
     },
     {
       "id": "KIDNEY",
-      "status": "PENDING_SOURCE_AUDIT",
+      "status": "PRIMARY_STUDY_SUPPORTS_RENAL_PROXIMAL_TUBULE_FGF23_RESPONSE",
       "global_node_id": "N001:NODE:KIDNEY",
       "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:KIDNEY",
       "evidence_grade": "B",
@@ -104,7 +104,7 @@
     },
     {
       "id": "KLOTHO",
-      "status": "PENDING_SOURCE_AUDIT",
+      "status": "PRIMARY_STUDY_SUPPORTS_FGF23_CORECEPTOR_ROLE",
       "global_node_id": "N001:NODE:KLOTHO",
       "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:KLOTHO",
       "evidence_grade": "B",
@@ -118,7 +118,7 @@
     },
     {
       "id": "FGF23",
-      "status": "PENDING_SOURCE_AUDIT",
+      "status": "PRIMARY_STUDIES_SUPPORT_HUMAN_GENETIC_ASSOCIATION_AND_PRECLINICAL_ENDOCRINE_FUNCTION",
       "global_node_id": "N001:NODE:FGF23",
       "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:FGF23",
       "evidence_grade": "B",
@@ -134,7 +134,7 @@
     },
     {
       "id": "VITAMIN_D",
-      "status": "PENDING_SOURCE_AUDIT",
+      "status": "PRIMARY_STUDY_SUPPORTED_IN_PRECLINICAL_MODELS",
       "global_node_id": "N001:NODE:VITAMIN_D",
       "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:VITAMIN_D",
       "evidence_grade": "B",
@@ -174,7 +174,7 @@
     },
     {
       "id": "PHOSPHATE_BALANCE",
-      "status": "PENDING_SOURCE_AUDIT",
+      "status": "PRIMARY_STUDY_SUPPORTED_IN_PRECLINICAL_MODELS",
       "global_node_id": "N001:NODE:PHOSPHATE_BALANCE",
       "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:PHOSPHATE_BALANCE",
       "evidence_grade": "B",
@@ -259,7 +259,7 @@
     },
     {
       "id": "BONE_OSTEOCYTE",
-      "status": "PENDING_SOURCE_AUDIT",
+      "status": "PRIMARY_STUDY_SUPPORTS_OSTEOCYTE_FGF23_EXPRESSION",
       "global_node_id": "N001:NODE:BONE_OSTEOCYTE",
       "metadata_ref": "../GLOBAL_CROSS_ROOM_REGISTRY.json#/nodes/N001:NODE:BONE_OSTEOCYTE",
       "evidence_grade": "B",
