@@ -10,6 +10,8 @@ on:
       - 'research/mitochondria-vesicle-cell-time/n001_hydrogen_data_validation.py'
       - 'research/mitochondria-vesicle-cell-time/n001_data_validation_engine.py'
       - 'research/mitochondria-vesicle-cell-time/tests/test_n001_noble_gas_unified_engine.py'
+      - 'research/mitochondria-vesicle-cell-time/tests/test_n001_noble_gas_reference_dataset.py'
+      - 'research/mitochondria-vesicle-cell-time/NOBLE_GAS_REFERENCE_DATASET_SYNTHETIC_2026-12-08.json'
   pull_request:
     branches: [n001-bridge-live]
   workflow_dispatch:
@@ -21,5 +23,5 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m unittest discover -s research/mitochondria-vesicle-cell-time/tests -p 'test_n001_noble_gas_unified_engine.py' -v
+      - run: python -m unittest discover -s research/mitochondria-vesicle-cell-time/tests -p 'test_n001_noble_gas*.py' -v
       - run: python -m unittest discover -s research/mitochondria-vesicle-cell-time/tests -p 'test_n001_*validation.py' -v
