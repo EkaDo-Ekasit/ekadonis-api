@@ -98,12 +98,21 @@ def validate(data: dict[str, Any], root: Path = ROOT, require_source_files: bool
         require(item.get("biological_role") == "NO_KNOWN_ESSENTIAL_BIOLOGICAL_ROLE", f"{item['symbol']}: unsupported biological role")
         require(item.get("human_trace_nutrient_status") == "NOT_ESTABLISHED_AS_ESSENTIAL_HUMAN_NUTRIENT", f"{item['symbol']}: nutrient firewall missing")
         require(item.get("common_oxidation_states"), f"{item['symbol']}: oxidation-state field missing")
-        require(item.get("repository_path", "").startswith("research/elements/lanthanides/"), f"{item['symbol']}: repository path missing")
+        require(bool(item.get("repository_path")), f"{item['symbol']}: repository path missing")
         require(item.get("source_ids") and set(item["source_ids"]) <= source_id_set, f"{item['symbol']}: unresolved source ids")
         require(bool(item.get("safety_boundary")), f"{item['symbol']}: safety boundary missing")
         if z == 61:
+            require(item.get("repository_path") == "research/elements/promethium/PROMETHIUM_REFERENCE.json", "Pm must reuse existing canonical reference path")
+            require(item.get("source_artifact_pr") == 41 and item.get("source_branch") == "n001-promethium-pm61-reference-20261209", "Pm existing PR #41 lineage missing")
             require(item.get("standard_atomic_weight") is None, "Pm must not be assigned a standard atomic weight")
             require("no stable isotope" in item.get("isotope_summary", "").lower(), "Pm radioactive isotope boundary missing")
+        else:
+            require(item.get("repository_path", "").startswith("research/elements/lanthanides/"), f"{item['symbol']}: repository path missing")
+            element_file = root / item["repository_path"]
+            require(element_file.is_file(), f"{item['symbol']}: element reference file missing")
+            element_data = json.loads(element_file.read_text(encoding="utf-8"))
+            require(element_data.get("record_id") == item.get("record_id"), f"{item['symbol']}: element file record mismatch")
+            require(element_data.get("element", {}).get("atomic_number") == z, f"{item['symbol']}: element file atomic number mismatch")
     require(set(extension.get("elements", [])[i].get("id") for i in range(8)) == set(lanthanide_ids), "matrix/profile lanthanide node mismatch")
     checks.append("lanthanide 59-66 identities, source links and biological firewall")
 
