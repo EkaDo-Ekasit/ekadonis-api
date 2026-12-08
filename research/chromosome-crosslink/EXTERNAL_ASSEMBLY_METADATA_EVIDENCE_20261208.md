@@ -49,3 +49,20 @@ For each dataset, require:
 This evidence note does not assert that a particular chromosome-room inventory exists. It does not create gene, peak, enhancer, ATAC, RNA, or lineage links. Those records remain HOLD until source files and assembly metadata are inventoried and validated.
 
 Historical mm9 GEO audit counts are not reproduced by this update. The previously reported 1,004 JMJD3 MACS-only intervals remain unresolved HOLD.
+
+
+## Dataset assembly crosswalk — 2026-12-08T17:53:44+07:00
+
+### Mouse MELA stream
+The internal RUN026 dataset context matrix records GSE126400, GSE81815, GSE126401, GSE79699, GSE126398, GSE110436 and GSE126406 as mm9 datasets. External assembly crosswalk identifies mm9 as NCBI37 / MGSCv37, RefSeq assembly accession GCF_000001635.18. This establishes a dataset-to-assembly context link only; it does not create any gene/peak coordinate link.
+
+### Human HESTA stream
+The internal HESTA README records GSE326326 samples as GRCh38.p12. External assembly crosswalk identifies the RefSeq accession GCF_000001405.38 for GRCh38.p12. Keep HESTA separate from MELA; do not merge coordinate spaces.
+
+### Coordinate-level HOLD
+No sequence-level chromosome/contig accessions, source-byte SHA-256 values, or per-file coordinates were imported in this pass. The sequence report must be used to inventory chromosome, mitochondrial, unlocalized and unplaced sequences. BED remains 0-based half-open; GFF/GTF remains 1-based closed. No liftover or feature-level overlap was performed.
+
+External crosswalk references:
+- Mouse mm9 / GCF_000001635.18: https://epd.expasy.org/mga/AssemblyTable.html
+- Human GRCh38.p12 / GCF_000001405.38: https://rdrr.io/bioc/GenomeInfoDb/src/inst/registered/NCBI_assemblies/Homo_sapiens.R
+- NCBI assembly and sequence report fields: https://www.ncbi.nlm.nih.gov/datasets/docs/v2/reference-docs/data-reports/genome-assembly/ and https://ncbi.nlm.nih.gov/datasets/docs/v2/reference-docs/data-reports/genome-sequence/
