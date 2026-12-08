@@ -1,0 +1,35 @@
+# N001 Human Cell Time Organ Atlas — Six-room research architecture
+
+EVENT = SIX_ROOM_EXPANSION
+MODE = SIMULATION_ONLY
+VERSION = NO_VERSION
+RULE = ADD_MORE_NEVER_ERASE
+VERIFY_BEFORE_INTEGRATION = TRUE
+
+## Rooms
+1. [Genome & Epigenome Atlas](./01-genome-epigenome-atlas/README.md)
+2. [Mitochondrial Peptide Atlas](./02-mitochondrial-peptide-atlas/README.md)
+3. [Energy & Ion Homeostasis](./03-energy-ion-homeostasis/README.md)
+4. [Organelle & Vesicle Network](./04-organelle-vesicle-network/README.md)
+5. [Organ–Signal Network](./05-organ-signal-network/README.md)
+6. [Cell Time & Aging Atlas](./06-cell-time-aging-atlas/README.md)
+
+## Integration model
+The six rooms share stable node IDs, typed cross-links, source provenance, evidence state, species/tissue/assay/time metadata and explicit uncertainty. Links express a documented relationship or research hypothesis; they do not imply causation.
+
+## Evidence gates
+SOURCE → PERMISSION → KNOWLEDGE → EXCHANGE → INTEGRITY → HOLD
+
+## Global rules
+- USER_PROVIDED != VERIFIED
+- ASSOCIATION != CAUSATION
+- PRECLINICAL != CLINICAL
+- BIOMARKER != ORGAN_FUNCTION
+- SIMULATION != BIOLOGICAL_EXECUTION
+- UNKNOWN_SOURCE = HOLD
+- No clinical, therapeutic, diagnostic, manufacturing or execution claims.
+- Preserve original files and lineage. Append additions; do not overwrite.
+- No numbered version assignment.
+
+## Research quality
+Every claim must record source URL/DOI, publication year, primary/secondary status, species, tissue/cell type, assay, time context, limitations and evidence status. Genome coordinates require accession.version, assembly, strand, feature definition and coordinate convention. No sequence-level verification is claimed unless an alignment/feature audit was actually performed.
