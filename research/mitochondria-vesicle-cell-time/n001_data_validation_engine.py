@@ -33,7 +33,9 @@ def check_series(rows,name,out,max_gap=None):
             if max_gap and dt>max_gap: issue(out,"TIMESERIES_GAP","MEDIUM",name+" gap exceeds configured limit",{"row":i,"gap_seconds":dt})
         previous=t
         for k,v in row.items():
-            if k not in ("timestamp","sample_id","qc_flag") and v is not None and not finite(v):
+            if k in ("timestamp","sample_id","qc_flag") or v is None or isinstance(v,(list,dict)):
+                continue
+            if not finite(v):
                 issue(out,"NONFINITE_VALUE","HIGH",name+" field "+k+" is not finite numeric data",{"row":i})
 
 def fit_linear(points):
