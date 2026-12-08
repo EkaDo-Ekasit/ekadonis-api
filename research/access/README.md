@@ -123,3 +123,11 @@ End-to-end logistics chain from vehicle/cargo intake through route, permits, lif
 - [Empty evidence register](../forklift/N001_FORKLIFT_ASSET_REGISTER.json)
 
 Documentation and record validation only. No lift authorization, training certificate or physical control is created.
+
+
+## N001 Wedding & Event Catering
+- [Research and workflow](../catering/N001_WEDDING_EVENT_CATERING.md)
+- [Machine-readable system](../catering/N001_WEDDING_EVENT_CATERING_SYSTEM.json)
+- [Empty event register](../catering/N001_CATERING_EVENT_REGISTER.json)
+
+Documentation and record validation only; no live booking, food production, payment or food-safety release is enabled.
