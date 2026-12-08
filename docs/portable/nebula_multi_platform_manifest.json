@@ -105,20 +105,30 @@
           "unmatched_or_ambiguous_hold": 16185,
           "reference_sequence_accessions": 594
         },
-        "run2_status": "IN_PROGRESS_AT_2026-12-08T18:24:12+07:00",
+        "run2_status": "FAILURE_WITH_SAME_HOLD_RECORDS",
         "species": "Homo sapiens",
         "dataset": "GSE326326",
         "sample": "GSM9629291",
         "assembly": "GRCh38.p12",
         "assembly_accession": "GCF_000001405.38",
-        "no_enhancer_or_peak_inference_from_spatial_RNA": true
+        "no_enhancer_or_peak_inference_from_spatial_RNA": true,
+        "run2_artifact_id": 16161009148,
+        "run2_artifact_sha256": "5a7fd974ba7c0d2d8f924a9c7117125726271f923ddbf6bfb4eb0ad6bb89e7ab",
+        "reproduced_counts": {
+          "h5ad_features": 35421,
+          "exact_unambiguous_gene_matches": 19236,
+          "exact_reference_slice_pass": 19236,
+          "unmatched_or_ambiguous_hold": 16185,
+          "reference_sequence_accessions": 594
+        },
+        "status": "REPRODUCIBLE_PARTIAL; 16185_FEATURES_HOLD; NO_FULL_PASS"
       },
       "capability_audit_path": "echo/events/MULTIPLATFORM_CAPABILITY_AUDIT_2026-12-08.md",
       "latest_action_snapshot": {
-        "timestamp": "2026-12-08T18:24:12+07:00",
-        "branch_head_before_this_append": "6e48f2cbd5f5e8cc97244354692d986c5e3672cd",
+        "timestamp": "2026-12-08T18:27:57+07:00",
         "branch": "n001-bridge-live",
-        "main": "UNTOUCHED"
+        "main": "UNTOUCHED",
+        "branch_head_before_manifest_append": "8b728bafc8a529f7916e7916a63dc93e79647c61"
       }
     },
     "outlook_email": {
