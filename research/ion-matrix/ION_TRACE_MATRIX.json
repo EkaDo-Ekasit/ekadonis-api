@@ -10,7 +10,7 @@
     "USER_PROVIDED_NOT_EQUAL_VERIFIED",
     "UNKNOWN_SOURCE_HOLD"
   ],
-  "purpose": "Evidence-linked cross-reference for manganese, iron(II), zinc(II), and calcium(II), focusing on MnSOD, mitochondrial redox, enzyme cofactors, and mineral homeostasis.",
+  "purpose": "Evidence-linked cross-reference for manganese, iron(II), zinc(II), and calcium(II), focusing on MnSOD, mitochondrial redox, enzyme cofactors, and mineral homeostasis. Additive extension: elements 59-66 are represented as lanthanide chemical/materials references and are explicitly firewalled from human nutrient/homeostasis assertions.",
   "scope": {
     "included": [
       "Mn",
@@ -25,7 +25,17 @@
       "Cu/Zn-SOD/SOD1",
       "iron-sulfur proteins",
       "metalloproteins",
-      "calcium-phosphate-bone homeostasis"
+      "calcium-phosphate-bone homeostasis",
+      "Pr (Z=59)",
+      "Nd (Z=60)",
+      "Pm (Z=61)",
+      "Sm (Z=62)",
+      "Eu (Z=63)",
+      "Gd (Z=64)",
+      "Tb (Z=65)",
+      "Dy (Z=66)",
+      "Ln3+ chemical species",
+      "lanthanide materials cross-links"
     ],
     "excluded": [
       "supplement recommendations",
@@ -33,7 +43,12 @@
       "dose-response claims without source-specific evidence",
       "chemical preparation or extraction",
       "inferred peptide-metal binding",
-      "assumed organelle delivery routes"
+      "assumed organelle delivery routes",
+      "classifying lanthanides 59-66 as essential human trace nutrients",
+      "assigning lanthanides as MnSOD/Fe-SOD/CuZn-SOD cofactors",
+      "free Gd3+ substitution for Ca2+ in human physiology",
+      "clinical use or administration of lanthanide compounds",
+      "radioisotope production or handling instructions"
     ]
   },
   "element_nodes": [
@@ -469,6 +484,83 @@
       "status": "UNKNOWN_SOURCE_HOLD",
       "url": "",
       "hold_boundary": "Do not cite as verified or infer a source URL; reconcile the original citation before integration."
+    },
+    {
+      "id": "CIAAW2024",
+      "topic": "Standard atomic weights 2024, including no standard atomic weight for promethium",
+      "source": "CIAAW",
+      "url": "https://ciaaw.org/atomic-weights.htm",
+      "status": "SOURCE_REFERENCE"
+    },
+    {
+      "id": "NIST2019",
+      "topic": "Atomic numbers, ground-state configurations and atomic properties for lanthanides",
+      "source": "NIST Periodic Table",
+      "url": "https://www.nist.gov/system/files/documents/2019/07/10/nist_periodictable_june_2019-nocrop.pdf",
+      "status": "SOURCE_REFERENCE"
+    },
+    {
+      "id": "RSC_PR59",
+      "topic": "Praseodymium properties, uses and biological-role statement",
+      "source": "Royal Society of Chemistry",
+      "url": "https://periodic-table.rsc.org/element/59/Praseodymium",
+      "status": "SOURCE_REFERENCE"
+    },
+    {
+      "id": "RSC_ND60",
+      "topic": "Neodymium properties and applications",
+      "source": "Royal Society of Chemistry",
+      "url": "https://periodic-table.rsc.org/element/60/Neodymium",
+      "status": "SOURCE_REFERENCE"
+    },
+    {
+      "id": "RSC_PM61",
+      "topic": "Promethium properties, all-isotopes-radioactive and biological-role statement",
+      "source": "Royal Society of Chemistry",
+      "url": "https://periodic-table.rsc.org/element/61/",
+      "status": "SOURCE_REFERENCE"
+    },
+    {
+      "id": "RSC_SM62",
+      "topic": "Samarium properties, uses and biological-role statement",
+      "source": "Royal Society of Chemistry",
+      "url": "https://periodic-table.rsc.org/element/62/Samarium",
+      "status": "SOURCE_REFERENCE"
+    },
+    {
+      "id": "RSC_EU63",
+      "topic": "Europium properties, uses and biological-role statement",
+      "source": "Royal Society of Chemistry",
+      "url": "https://periodic-table.rsc.org/element/63/Europium",
+      "status": "SOURCE_REFERENCE"
+    },
+    {
+      "id": "RSC_GD64",
+      "topic": "Gadolinium properties, MRI chelate context and biological-role statement",
+      "source": "Royal Society of Chemistry",
+      "url": "https://periodic-table.rsc.org/element/64/",
+      "status": "SOURCE_REFERENCE"
+    },
+    {
+      "id": "RSC_TB65",
+      "topic": "Terbium properties, uses and biological-role statement",
+      "source": "Royal Society of Chemistry",
+      "url": "https://periodic-table.rsc.org/element/65/terbium",
+      "status": "SOURCE_REFERENCE"
+    },
+    {
+      "id": "RSC_DY66",
+      "topic": "Dysprosium properties, magnet applications and biological-role statement",
+      "source": "Royal Society of Chemistry",
+      "url": "https://periodic-table.rsc.org/element/66/dysprosium",
+      "status": "SOURCE_REFERENCE"
+    },
+    {
+      "id": "RSC_OX2025",
+      "topic": "Lanthanide electron configurations and common oxidation-state comparison",
+      "source": "Royal Society of Chemistry Advances review",
+      "url": "https://pubs.rsc.org/en/content/articlepdf/2025/ra/d5ra03126e",
+      "status": "SOURCE_REFERENCE"
     }
   ],
   "source_artifacts": [
@@ -503,7 +595,11 @@
     "Do not merge total element concentration with free-ion concentration or protein-bound metal.",
     "Do not infer clinical status from a single biomarker.",
     "Synthetic test fixtures must remain separate from measured data.",
-    "No direct peptide-metal binding, vesicle cargo, mitochondrial delivery, or causal disease mechanism without direct evidence."
+    "No direct peptide-metal binding, vesicle cargo, mitochondrial delivery, or causal disease mechanism without direct evidence.",
+    "Lanthanide extension must contain exactly atomic numbers 59-66, unique identities, and source-backed chemistry fields.",
+    "Lanthanide material edges must use MATERIALS_CONTEXT_ONLY or STRUCTURAL_COMPARISON_ONLY, have resolvable source IDs, and include explicit hold boundaries.",
+    "Lanthanides 59-66 must not be added to human nutrient/homeostasis or enzyme-cofactor axes without direct, element-specific evidence.",
+    "Synthetic lanthanide fixtures must be marked SYNTHETIC and must not contain biological concentration or clinical interpretation claims."
   ],
   "safety_exclusions": [
     "NO_SUPPLEMENT_DOSING",
@@ -512,5 +608,218 @@
     "NO_PHYSICAL_LAB_EXECUTION",
     "NO_UNSUPPORTED_CAUSAL_CLAIMS"
   ],
-  "status_note": "This matrix is a source-linked reference/index. Four source artifacts currently reside on separate open pull-request branches; their cross-links become part of the integrated base only after those PRs are reviewed and merged."
+  "status_note": "This matrix is a source-linked reference/index. Four source artifacts currently reside on separate open pull-request branches; their cross-links become part of the integrated base only after those PRs are reviewed and merged. Additive lanthanide extension adds eight chemistry/materials nodes and synthetic software fixtures; it does not promote these elements into the four physiological nutrient axes.",
+  "lanthanide_extension": {
+    "record_id": "N001-LANTHANIDE-59-66-001",
+    "repository_path": "research/ion-matrix/LANTHANIDE_59_66_REFERENCE.json",
+    "elements": [
+      {
+        "id": "PR59",
+        "record_id": "N001-PR59-REF-001",
+        "symbol": "Pr",
+        "atomic_number": 59,
+        "repository_path": "research/elements/lanthanides/PR_59_REFERENCE.json",
+        "source_ids": [
+          "CIAAW2024",
+          "NIST2019",
+          "RSC_PR59",
+          "RSC_OX2025"
+        ],
+        "biological_role": "NO_KNOWN_ESSENTIAL_BIOLOGICAL_ROLE"
+      },
+      {
+        "id": "ND60",
+        "record_id": "N001-ELEMENT-060",
+        "symbol": "Nd",
+        "atomic_number": 60,
+        "repository_path": "research/elements/lanthanides/ND_60_REFERENCE.json",
+        "source_ids": [
+          "CIAAW2024",
+          "NIST2019",
+          "RSC_ND60",
+          "RSC_OX2025"
+        ],
+        "biological_role": "NO_KNOWN_ESSENTIAL_BIOLOGICAL_ROLE"
+      },
+      {
+        "id": "PM61",
+        "record_id": "N001-PM61-REF-001",
+        "symbol": "Pm",
+        "atomic_number": 61,
+        "repository_path": "research/elements/lanthanides/PM_61_REFERENCE.json",
+        "source_ids": [
+          "CIAAW2024",
+          "NIST2019",
+          "RSC_PM61",
+          "RSC_OX2025"
+        ],
+        "biological_role": "NO_KNOWN_ESSENTIAL_BIOLOGICAL_ROLE"
+      },
+      {
+        "id": "SM62",
+        "record_id": "N001-SM62-REF-001",
+        "symbol": "Sm",
+        "atomic_number": 62,
+        "repository_path": "research/elements/lanthanides/SM_62_REFERENCE.json",
+        "source_ids": [
+          "CIAAW2024",
+          "NIST2019",
+          "RSC_SM62",
+          "RSC_OX2025"
+        ],
+        "biological_role": "NO_KNOWN_ESSENTIAL_BIOLOGICAL_ROLE"
+      },
+      {
+        "id": "EU63",
+        "record_id": "N001-EU63-REF-001",
+        "symbol": "Eu",
+        "atomic_number": 63,
+        "repository_path": "research/elements/lanthanides/EU_63_REFERENCE.json",
+        "source_ids": [
+          "CIAAW2024",
+          "NIST2019",
+          "RSC_EU63",
+          "RSC_OX2025"
+        ],
+        "biological_role": "NO_KNOWN_ESSENTIAL_BIOLOGICAL_ROLE"
+      },
+      {
+        "id": "GD64",
+        "record_id": "N001-GD64-REF-001",
+        "symbol": "Gd",
+        "atomic_number": 64,
+        "repository_path": "research/elements/lanthanides/GD_64_REFERENCE.json",
+        "source_ids": [
+          "CIAAW2024",
+          "NIST2019",
+          "RSC_GD64",
+          "RSC_OX2025"
+        ],
+        "biological_role": "NO_KNOWN_ESSENTIAL_BIOLOGICAL_ROLE"
+      },
+      {
+        "id": "TB65",
+        "record_id": "N001-TB65-REF-001",
+        "symbol": "Tb",
+        "atomic_number": 65,
+        "repository_path": "research/elements/lanthanides/TB_65_REFERENCE.json",
+        "source_ids": [
+          "CIAAW2024",
+          "NIST2019",
+          "RSC_TB65",
+          "RSC_OX2025"
+        ],
+        "biological_role": "NO_KNOWN_ESSENTIAL_BIOLOGICAL_ROLE"
+      },
+      {
+        "id": "DY66",
+        "record_id": "N001-DY66-REF-001",
+        "symbol": "Dy",
+        "atomic_number": 66,
+        "repository_path": "research/elements/lanthanides/DY_66_REFERENCE.json",
+        "source_ids": [
+          "CIAAW2024",
+          "NIST2019",
+          "RSC_DY66",
+          "RSC_OX2025"
+        ],
+        "biological_role": "NO_KNOWN_ESSENTIAL_BIOLOGICAL_ROLE"
+      }
+    ],
+    "synthetic_fixture_path": "research/ion-matrix/LANTHANIDE_SYNTHETIC_TEST_FIXTURES.json",
+    "integration_note": "Eight lanthanides form a separate chemical/materials subgraph. Existing MN/FE2/ZN2/CA2 physiological axes remain unchanged; no lanthanide is added as a human nutrient node."
+  },
+  "lanthanide_material_edges": [
+    {
+      "from": "PR59",
+      "to": "ND60",
+      "topic": "Pr-Nd rare-earth alloy/magnet materials",
+      "relationship": "Pr and Nd can occur in mixed rare-earth alloy and permanent-magnet material contexts.",
+      "evidence_status": "MATERIALS_CONTEXT_ONLY",
+      "source_ids": [
+        "RSC_PR59",
+        "RSC_ND60"
+      ],
+      "hold_boundary": "This materials relationship is not a physiological interaction or evidence of human nutritional requirement."
+    },
+    {
+      "from": "ND60",
+      "to": "DY66",
+      "topic": "Nd-Fe-B high-temperature magnet materials",
+      "relationship": "Dysprosium may be used in selected Nd-based magnet compositions to improve resistance to demagnetization at elevated temperature.",
+      "evidence_status": "MATERIALS_CONTEXT_ONLY",
+      "source_ids": [
+        "RSC_ND60",
+        "RSC_DY66"
+      ],
+      "hold_boundary": "Composition and performance depend on grade and processing; no universal formulation or supply statistic is inferred."
+    },
+    {
+      "from": "ND60",
+      "to": "TB65",
+      "topic": "Rare-earth magnet material design",
+      "relationship": "Terbium is a heavy rare-earth material relevant to selected high-performance magnet formulations; exact use is product-specific.",
+      "evidence_status": "MATERIALS_CONTEXT_ONLY",
+      "source_ids": [
+        "RSC_ND60",
+        "RSC_TB65"
+      ],
+      "hold_boundary": "Do not infer biological binding or a human Tb requirement."
+    },
+    {
+      "from": "SM62",
+      "to": "FE2",
+      "topic": "Sm-Co versus iron-containing magnetic materials",
+      "relationship": "Samarium-cobalt magnets are a distinct permanent-magnet family from Nd-Fe-B and iron-only magnets.",
+      "evidence_status": "MATERIALS_CONTEXT_ONLY",
+      "source_ids": [
+        "RSC_SM62",
+        "NIST2019"
+      ],
+      "hold_boundary": "This is a materials comparison, not iron absorption competition or enzyme cofactor substitution."
+    },
+    {
+      "from": "TB65",
+      "to": "DY66",
+      "topic": "Tb-Dy-Fe magnetostriction materials",
+      "relationship": "Terbium and dysprosium occur together with iron in Terfenol-D-family magnetostrictive materials.",
+      "evidence_status": "MATERIALS_CONTEXT_ONLY",
+      "source_ids": [
+        "RSC_TB65",
+        "RSC_DY66"
+      ],
+      "hold_boundary": "Do not translate magnetostriction into a biological or organ-level effect."
+    },
+    {
+      "from": "GD64",
+      "to": "CA2",
+      "topic": "Charge/radius analogy boundary",
+      "relationship": "Gd3+ and Ca2+ can be compared as differently charged cations in coordination chemistry; gadolinium contrast agents rely on chelation rather than free Gd3+.",
+      "evidence_status": "STRUCTURAL_COMPARISON_ONLY",
+      "source_ids": [
+        "RSC_GD64",
+        "NIST2019"
+      ],
+      "hold_boundary": "No physiological substitution, calcium-channel passage, or free-Gd biological role is inferred; free Gd3+ is not Ca2+."
+    },
+    {
+      "from": "EU63",
+      "to": "SM62",
+      "topic": "Lanthanide redox and luminescent materials",
+      "relationship": "Eu2+/Eu3+ and Sm2+/Sm3+ are distinct lanthanide redox/speciation pairs used in specialized materials chemistry.",
+      "evidence_status": "MATERIALS_CONTEXT_ONLY",
+      "source_ids": [
+        "RSC_EU63",
+        "RSC_SM62",
+        "RSC_OX2025"
+      ],
+      "hold_boundary": "Do not extrapolate solid-state/ligand-specific redox chemistry to human cellular redox pathways."
+    }
+  ],
+  "synthetic_fixture": {
+    "path": "research/ion-matrix/LANTHANIDE_SYNTHETIC_TEST_FIXTURES.json",
+    "data_class": "SYNTHETIC",
+    "real_world_observation": false,
+    "not_for_scientific_inference": true
+  }
 }
