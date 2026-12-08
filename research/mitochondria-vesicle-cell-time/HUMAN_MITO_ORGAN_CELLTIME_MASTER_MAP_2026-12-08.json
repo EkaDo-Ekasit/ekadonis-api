@@ -49,7 +49,8 @@
     "สายสะดือ",
     "Ratina-eye",
     "Auditury",
-    "ต่อมหมวกไต"
+    "ต่อมหมวกไต",
+    "รก"
   ],
   "normalized_terms": [
     {
@@ -183,6 +184,11 @@
       "original": "Function",
       "normalized": "FUNCTIONAL_ASSAY_CONTEXT",
       "status": "HOLD_UNTIL_ENDPOINT_MODEL_AND_ASSAY_SPECIFIED"
+    },
+    {
+      "original": "รก",
+      "normalized": "PLACENTA",
+      "status": "SEPARATE_DEVELOPMENTAL_TISSUE_CONTEXT; KEEP_DISTINCT_FROM_UMBILICAL_CORD_AND_CORD_BLOOD"
     }
   ],
   "rooms": {
@@ -235,7 +241,8 @@
       "adrenal gland",
       "umbilical cord",
       "Klotho/FGF23/vitamin D/phosphate",
-      "serotonin/GH/FT3/IGF1/IFN-alpha/hsCRP/CBC/PRP"
+      "serotonin/GH/FT3/IGF1/IFN-alpha/hsCRP/CBC/PRP",
+      "placenta; maternal/fetal side and gestational age metadata"
     ],
     "06-cell-time-aging-atlas": [
       "developmental time",
@@ -245,7 +252,8 @@
       "sample collection time",
       "feeding/exercise/stress",
       "umbilical cord developmental context",
-      "age and tissue metadata"
+      "age and tissue metadata",
+      "placenta; maternal/fetal side and gestational age metadata"
     ]
   },
   "analysis": {
