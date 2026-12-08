@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/n001/liver-atlas-record.schema.json",
+  "title": "N001 Liver Atlas Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "record_type",
+    "label",
+    "species",
+    "evidence_status",
+    "source_ids",
+    "mode"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^LIV-[A-Z0-9-]+$"
+    },
+    "record_type": {
+      "enum": [
+        "cell",
+        "structure",
+        "zone",
+        "flow",
+        "pathway",
+        "crosslink",
+        "claim",
+        "assay",
+        "source"
+      ]
+    },
+    "label": {
+      "type": "string",
+      "minLength": 1
+    },
+    "species": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tissue_context": {
+      "type": "string"
+    },
+    "cell_type": {
+      "type": "string"
+    },
+    "zone": {
+      "enum": [
+        "zone_1",
+        "zone_2",
+        "zone_3",
+        "not_applicable",
+        "unknown"
+      ]
+    },
+    "evidence_status": {
+      "enum": [
+        "SOURCE_VERIFIED",
+        "REVIEW_SUPPORTED",
+        "SOFTWARE_SYNTHESIS",
+        "USER_REPORTED",
+        "PENDING",
+        "UNKNOWN_HOLD"
+      ]
+    },
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "mode": {
+      "const": "SIMULATION_ONLY"
+    },
+    "inference": {
+      "type": "boolean"
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}
