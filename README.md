@@ -169,3 +169,11 @@ See the governance charter for the complete action matrix and current observed s
 - [Empty forklift/load/site/operator register](research/forklift/N001_FORKLIFT_ASSET_REGISTER.json)
 
 Forklift equipment is distinct from transported cargo. The register is empty; no actual machine, load, operator, site or lift is asserted.
+
+
+## N001 Wedding & Event Catering
+- [Service workflow and food-safety research](research/catering/N001_WEDDING_EVENT_CATERING.md)
+- [Machine-readable system](research/catering/N001_WEDDING_EVENT_CATERING_SYSTEM.json)
+- [Empty event register](research/catering/N001_CATERING_EVENT_REGISTER.json)
+
+Wedding, banquet and event catering workflow; register remains empty until verified event data is supplied.
