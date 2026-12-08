@@ -1,0 +1,112 @@
+{
+  "module": "PITUITARY_PINEAL_MELATONIN",
+  "parent": "HYPOTHALAMUS",
+  "concept": "CIRCADIAN_NEUROENDOCRINE_INTERFACE",
+  "mode": "SIMULATION_ONLY",
+  "version_policy": "NO_VERSION",
+  "governance": [
+    "ADD_MORE_NEVER_ERASE",
+    "VERIFY_BEFORE_INTEGRATION",
+    "USER_PROVIDED_NOT_VERIFIED",
+    "UNKNOWN_SOURCE_HOLD",
+    "PDPA_ZERO_STORE"
+  ],
+  "scope": {
+    "primary_circulating_source": "PINEAL_GLAND",
+    "principal_synthesizing_cell": "PINEALOCYTE",
+    "circadian_pacemaker": "SCN",
+    "pituitary_role": "MELATONIN_RESPONSIVE_NEUROENDOCRINE_INTERFACE_NOT_PRINCIPAL_CIRCULATING_SOURCE",
+    "species_scope": "MAMMAL_FOCUS_WITH_EXPLICIT_COMPARATIVE_QUALIFICATION"
+  },
+  "biosynthesis": [
+    {
+      "step": 1,
+      "substrate": "L_TRYPTOPHAN",
+      "product": "5_HYDROXYTRYPTOPHAN",
+      "enzyme": "TPH",
+      "source_ids": ["S1", "S2"],
+      "evidence_class": "REVIEW"
+    },
+    {
+      "step": 2,
+      "substrate": "5_HYDROXYTRYPTOPHAN",
+      "product": "SEROTONIN_5HT",
+      "enzyme": "AADC_DDC",
+      "source_ids": ["S1", "S2"],
+      "evidence_class": "REVIEW"
+    },
+    {
+      "step": 3,
+      "substrate": "SEROTONIN_5HT",
+      "product": "N_ACETYLSEROTONIN_NAS",
+      "enzyme": "AANAT_AA_NAT",
+      "regulation": "NIGHT_INCREASED_SYMPATHETIC_NOREPINEPHRINE_SIGNAL",
+      "source_ids": ["S1", "S2"],
+      "evidence_class": "REVIEW"
+    },
+    {
+      "step": 4,
+      "substrate": "N_ACETYLSEROTONIN_NAS",
+      "product": "MELATONIN",
+      "enzyme": "ASMT_HIOMT",
+      "source_ids": ["S1", "S2"],
+      "evidence_class": "REVIEW"
+    }
+  ],
+  "circadian_relay": [
+    "RETINAL_MELANOPSIN_IPRGC",
+    "RETINOHYPOTHALAMIC_TRACT",
+    "SCN",
+    "PVN",
+    "THORACIC_SYMPATHETIC_PREGANGLIONIC_NEURONS",
+    "SUPERIOR_CERVICAL_GANGLION",
+    "PINEALOCYTE_NOREPINEPHRINE_SIGNAL",
+    "PINEAL_MELATONIN_SYNTHESIS_AND_SECRETION"
+  ],
+  "pituitary_interface": {
+    "receptors": ["MT1", "MT2"],
+    "reported_sites": ["PITUITARY", "PARS_TUBERALIS", "HYPOTHALAMIC_REGIONS"],
+    "function_summary": "POTENTIAL_CIRCADIAN_AND_REPRODUCTIVE_NEUROENDOCRINE_MODULATION",
+    "evidence_class": "REVIEW",
+    "qualification": "DISTRIBUTION_AND_EFFECTS_VARY_BY_SPECIES_TISSUE_DEVELOPMENTAL_STAGE_AND_CONTEXT; DO_NOT_ASSIGN_UNIVERSAL_DIRECTION_TO_PITUITARY_HORMONES",
+    "not_a_source_of_circulating_melatonin": true,
+    "source_ids": ["S1"]
+  },
+  "metabolism": {
+    "major_human_route": [
+      "HEPATIC_CYP1A2_6_HYDROXYLATION",
+      "CONJUGATION",
+      "URINARY_6_SULFATOXYMELATONIN_AMT6S"
+    ],
+    "interpretation": "PHYSIOLOGY_REFERENCE_ONLY_NO_PATIENT_ASSAY_INTERPRETATION",
+    "source_ids": ["S1"]
+  },
+  "network_edges": [
+    {"from": "RETINAL_MELANOPSIN_IPRGC", "to": "SCN", "type": "PHOTIC_ENTRAINMENT", "sign": "MODULATES", "source_ids": ["S1"]},
+    {"from": "SCN", "to": "PVN", "type": "CIRCADIAN_RELAY", "sign": "CONTEXT_DEPENDENT", "source_ids": ["S1"]},
+    {"from": "PVN", "to": "SUPERIOR_CERVICAL_GANGLION", "type": "AUTONOMIC_RELAY", "sign": "INDIRECT", "source_ids": ["S1"]},
+    {"from": "SUPERIOR_CERVICAL_GANGLION", "to": "PINEALOCYTE", "type": "NOREPINEPHRINE_SIGNAL", "sign": "STIMULATES_AT_BIOLOGICAL_NIGHT", "source_ids": ["S1"]},
+    {"from": "PINEALOCYTE", "to": "MELATONIN", "type": "SYNTHESIZES_AND_SECREtes", "sign": "POSITIVE", "source_ids": ["S1", "S2"]},
+    {"from": "MELATONIN", "to": "PITUITARY_MT1_MT2", "type": "RECEPTOR_MEDIATED_MODULATION", "sign": "CONTEXT_DEPENDENT", "source_ids": ["S1"]}
+  ],
+  "model": {
+    "type": "QUALITATIVE_DIRECTED_GRAPH",
+    "numeric_parameters": "NONE",
+    "outputs": ["PATHWAY_MAP", "EVIDENCE_LINKED_NODE_LIST", "UNCERTAINTY_ANNOTATIONS"],
+    "forbidden_outputs": [
+      "PATIENT_SPECIFIC_HORMONE_CONCENTRATION",
+      "DIAGNOSIS",
+      "TREATMENT_OR_DOSE_RECOMMENDATION",
+      "CLINICAL_RISK_SCORE",
+      "SYNTHESIS_OR_MANUFACTURING_PROTOCOL",
+      "CLINICALLY_VALIDATED_PREDICTION"
+    ]
+  },
+  "validation": {
+    "clinical_validation": "NOT_ESTABLISHED",
+    "quantitative_model_validation": "NOT_ESTABLISHED",
+    "patient_data_connected": false,
+    "wet_lab_protocol": false,
+    "manufacturing_readiness": false
+  }
+}
