@@ -1,0 +1,103 @@
+{
+  "schema": "NEBULA_HIPPOCAMPUS_ROOM_ROUTING/1",
+  "observed_on": "2026-12-09",
+  "status": "CONCEPTUAL_REFERENCE_ONLY",
+  "governing_rules": [
+    "ADD_MORE_NEVER_ERASE",
+    "VERIFY_BEFORE_INTEGRATION",
+    "USER_PROVIDED_NOT_EQUAL_VERIFIED",
+    "UNKNOWN_SOURCE_HOLD"
+  ],
+  "memory_spaces": [
+    "EPISODIC",
+    "SEMANTIC",
+    "SPATIAL_CONTEXT",
+    "SOURCE_PROVENANCE",
+    "ASSOCIATION_GRAPH",
+    "CONSOLIDATION_REVIEW",
+    "RETRIEVAL_AUDIT",
+    "CONFLICT_AND_HOLD"
+  ],
+  "biological_mapping_boundary": "DG/CA3/CA1 and hippocampal-cortical interactions are neuroscience-inspired design metaphors, not one-to-one software components or a biological simulation.",
+  "automatic_fanout": false,
+  "default_branch_writes": 0,
+  "rooms": [
+    {
+      "room": "M01",
+      "name": "SPACE_STATION_SURVIVAL",
+      "hippocampus_spaces": [
+        "EPISODIC",
+        "SPATIAL_CONTEXT",
+        "SOURCE_PROVENANCE"
+      ],
+      "routing": "Reference only; environmental and system-state records require source, time, unit and context. Personal health records remain private."
+    },
+    {
+      "room": "M02",
+      "name": "STARLIGHT_ONE",
+      "hippocampus_spaces": [
+        "SEMANTIC",
+        "EPISODIC",
+        "SOURCE_PROVENANCE"
+      ],
+      "routing": "Reference only; distinguish general circadian literature from individual sleep/health records. No personal health payloads in public GitHub."
+    },
+    {
+      "room": "M03",
+      "name": "NEBULA_BRAIN",
+      "hippocampus_spaces": [
+        "ASSOCIATION_GRAPH",
+        "SEMANTIC",
+        "RETRIEVAL_AUDIT"
+      ],
+      "routing": "Reference only; associations generate candidate links, not verified facts. Preserve entity identity, source and confidence basis."
+    },
+    {
+      "room": "M04",
+      "name": "ERA_LOST_ARCHIVE",
+      "hippocampus_spaces": [
+        "SOURCE_PROVENANCE",
+        "CONFLICT_AND_HOLD",
+        "CONSOLIDATION_REVIEW"
+      ],
+      "routing": "Primary archive/hold route; preserve originals, corrections, source lineage, unresolved conflicts and supersession links."
+    },
+    {
+      "room": "M05",
+      "name": "SCIENCE_LAB",
+      "hippocampus_spaces": [
+        "SEMANTIC",
+        "SOURCE_PROVENANCE",
+        "CONSOLIDATION_REVIEW"
+      ],
+      "routing": "Evidence-graded research; separate measured data, published results, user-provided claims, inference and synthetic fixtures."
+    },
+    {
+      "room": "M06",
+      "name": "COSMIC_EXPLORATION",
+      "hippocampus_spaces": [
+        "SPATIAL_CONTEXT",
+        "SEMANTIC",
+        "ASSOCIATION_GRAPH"
+      ],
+      "routing": "Comparative/context route; preserve species, assembly, geography, time and scale boundaries. No unsupported joins or inferred liftover."
+    }
+  ],
+  "integration_gates": [
+    "DISCOVER",
+    "AUTHORIZE",
+    "FETCH_MINIMUM",
+    "NORMALIZE",
+    "CLASSIFY",
+    "DEDUPLICATE",
+    "VERIFY",
+    "HUMAN_REVIEW",
+    "APPEND_REFERENCE",
+    "REASSESS"
+  ],
+  "source_references": [
+    "https://www.w3.org/TR/prov-dm/",
+    "https://www.w3.org/TR/prov-constraints/",
+    "https://www.w3.org/TR/dwbp/"
+  ]
+}
