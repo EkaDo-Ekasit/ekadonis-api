@@ -88,3 +88,10 @@ BIOLOGICAL_ACTION=FALSE
 RUNTIME_ACTIVATION=FALSE
 CROSS_ROOM_BROADCAST=NOT_PERFORMED
 POLICY=ADD_MORE_NEVER_ERASE; VERIFY_BEFORE_INTEGRATION
+
+
+## NEBULA Travel Luggage System — 2026-12-09
+- [Travel luggage module](research/travel-luggage/README.md) — E-LIVING × E-MATERIALS product system, trip-fit checks, CAAT battery safety, mechanical test plan, synthetic fixtures and room-routing metadata.
+- [Specification](research/travel-luggage/NEBULA_TRAVEL_LUGGAGE_001.md) and [source register](research/travel-luggage/SOURCES.md).
+- The existing TIME-CELL ECHO VESICLE is reused for time provenance and event lineage only. No tracking of people, unlocking, motor control, airline booking or physical actuation.
+- SIMULATION_ONLY / NO_VERSION; no PII, credentials, default-branch writes, mass fanout or deployment.
