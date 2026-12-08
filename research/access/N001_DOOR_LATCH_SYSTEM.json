@@ -1,0 +1,90 @@
+{
+  "record_id": "N001-DOOR-LATCH-SYSTEM-001",
+  "parent": "1co-TGPSC-Hold / NEBULA N-001",
+  "canon": "NO_VERSION",
+  "mode": "SIMULATION_ONLY",
+  "status": "DESIGN_AND_SIMULATION_VALIDATION_ONLY",
+  "paired_components": ["N001 MASTER LOCK", "N001 MASTER KEY"],
+  "role": "Policy Enforcement Point (PEP): the final logical gate between an authorization decision and a protected resource.",
+  "architecture": {
+    "subject_and_credential": "N001 MASTER KEY",
+    "policy_decision_point": "N001 MASTER LOCK policy evaluation",
+    "policy_enforcement_point": "N001 DOOR LATCH",
+    "resource": "A specifically identified room, repository path, API operation or data object",
+    "audit": "Redacted decision event; never record credential secrets"
+  },
+  "decision_inputs": [
+    "unique_request_id",
+    "authenticated_subject_reference",
+    "resource_id",
+    "requested_action",
+    "exact_scope",
+    "key_registry_decision",
+    "cryptographic_verifier_decision",
+    "lock_policy_decision",
+    "policy_version",
+    "decision_timestamp"
+  ],
+  "policy": {
+    "default": "DENY",
+    "permit_requires": [
+      "unique_nonempty_request_id",
+      "known_subject_and_resource",
+      "key_metadata_status_ACTIVE",
+      "independent_cryptographic_verification_status_VERIFIED",
+      "lock_policy_decision_ALLOW",
+      "exact_scope_match",
+      "fresh_decision_context",
+      "no_revocation_or_emergency_hold"
+    ],
+    "missing_or_unknown_input": "HOLD_OR_DENY",
+    "recheck": "EVERY_REQUEST",
+    "wildcards": "DISABLED_UNLESS_EXPLICITLY_APPROVED_IN_A_SEPARATE_POLICY",
+    "replay": "REJECT_DUPLICATE_REQUEST_ID_IN_A_REAL_VERIFIER",
+    "failure_mode": "FAIL_CLOSED"
+  },
+  "simulation_contract": {
+    "synthetic_credential_proof_marker": "SYNTHETIC_VERIFIED",
+    "allowed_result": "SIMULATED_OPEN",
+    "denied_result": "SIMULATED_CLOSED",
+    "hold_result": "HOLD_NO_ACTUATION",
+    "runtime_actuation": false,
+    "persistent_unlock": false,
+    "real_cryptographic_verification": false
+  },
+  "states": [
+    "CLOSED",
+    "REQUEST_RECEIVED",
+    "POLICY_CHECK",
+    "HOLD",
+    "DENIED",
+    "SIMULATED_OPEN",
+    "RELOCKED"
+  ],
+  "safety_invariants": [
+    "THE_LATCH_NEVER_AUTHENTICATES",
+    "THE_LATCH_NEVER_ISSUES_OR_STORES_KEYS",
+    "THE_LATCH_NEVER_OVERRIDES_THE_LOCK_POLICY",
+    "THE_LATCH_NEVER_TREATS_METADATA_AS_CRYPTOGRAPHIC_PROOF",
+    "THE_LATCH_NEVER_UNLOCKS_A_REAL_RESOURCE_IN_THIS_MODULE",
+    "EVERY_REQUEST_IS_SCOPED_AND_RECHECKED",
+    "NO_SECRET_IN_REPOSITORY",
+    "NO_IMPLICIT_CROSS_ROOM_ACCESS"
+  ],
+  "room_routing": {
+    "six_atlas_rooms": "Additive reference contract only; no runtime enforcement",
+    "other_rooms_and_repositories": "HOLD until repository path, owner and policy are verified"
+  },
+  "governance": [
+    "ADD_MORE_NEVER_ERASE",
+    "VERIFY_BEFORE_INTEGRATION",
+    "UNKNOWN_SOURCE=HOLD",
+    "SIMULATION_ONLY",
+    "NO_VERSION"
+  ],
+  "external_references": [
+    "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+    "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Patterns_Cheat_Sheet.html",
+    "https://csrc.nist.gov/pubs/sp/800/162/upd2/final"
+  ]
+}
