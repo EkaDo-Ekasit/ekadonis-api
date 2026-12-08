@@ -84,3 +84,11 @@ Documentation pointer only. This entrance-canopy record does not grant access to
 - [Test-field guide](../../../../research/access/N001_DOOR_TEST_VALUES.md)
 
 Documentation pointer only. This register does not alter biological timing or aging records. Door-test timestamps and values are engineering test metadata, not biological clocks.
+
+
+## N001 Transport System — additive logistics reference
+
+- [Machine-readable system](../../../../research/transport/N001_TRANSPORT_SYSTEM.json)
+- [Research and screening note](../../../../research/transport/N001_TRANSPORT_SYSTEM.md)
+
+Documentation pointer only. Transport timestamps are logistics metadata, not biological clocks or aging measurements.
