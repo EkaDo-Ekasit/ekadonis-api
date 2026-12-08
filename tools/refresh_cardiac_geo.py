@@ -134,6 +134,31 @@ def bed_gene_counts(p,stage,assay):
             if gene and gene not in (".","NA","-"): out[gene]=out.get(gene,0)+1
     return out
 
+
+def write_peak_coordinates(files,specs):
+    out=REPORTS/"peak_coordinates.tsv"
+    cols=["stage","assay","series_accession","source_file","genome_build","chrom","start_raw","end_raw","coordinate_convention","gene_symbol","raw_extra_columns"]
+    with out.open("w",encoding="utf-8",newline="") as f:
+        w=csv.DictWriter(f,fieldnames=cols,delimiter="\t"); w.writeheader()
+        for name,stage,assay in specs:
+            p=files.get(name)
+            if not p: continue
+            with gzip.open(p,"rt",encoding="utf-8",errors="replace") as src:
+                for line in src:
+                    c=line.rstrip("\r\n").split("\t")
+                    if len(c)<6: continue
+                    if stage=="DAY7_EB" and c[0].lower()=="chromosome": continue
+                    try:
+                        start,end=int(c[1]),int(c[2])
+                        if start<0 or end<=start: continue
+                    except Exception: continue
+                    gene=c[7] if stage=="DAY7_EB" and len(c)>7 else (c[5] if stage=="DAY5_CPC" else "")
+                    w.writerow({"stage":stage,"assay":assay,"series_accession":"GSE79699" if stage=="DAY7_EB" else "GSE81815",
+                      "source_file":name,"genome_build":"mm9","chrom":c[0],"start_raw":start,"end_raw":end,
+                      "coordinate_convention":"UNCONFIRMED_BEDLIKE_RAW","gene_symbol":gene,
+                      "raw_extra_columns":"|".join(c[3:])})
+    return out
+
 def main():
     manifest=[]; files={}
     for name,url in SOURCES.items():
@@ -163,6 +188,7 @@ def main():
         if p:
             bed_audits.append(audit_bed(p,stage,assay))
             gene_counts[(stage,assay)]=bed_gene_counts(p,stage,assay)
+    write_peak_coordinates(files,bed_specs)
     xls_audits=[]
     xls_specs=["GSE79699_RAW__GSM2101276_isl1-7d_peaks.xls.gz","GSE79699_RAW__GSM2101277_jmjd3-7d_peaks.xls.gz","GSE79700_RAW__GSM2101279_gene_exp.diff.xls.gz"]
     xls_records={}
@@ -194,9 +220,33 @@ def main():
     day7_xls=xls_records.get("GSE79700_RAW__GSM2101279_gene_exp.diff.xls.gz")
     day7_xls_headers=day7_xls[0] if day7_xls else []
     day7_xls_rows=day7_xls[1] if day7_xls else []
-    day7_symbols=set()
-    for _,genes in gene_counts.items():
-        pass
+    day7_peak_counts={}
+    for assay in ("ISL1_ChIP","JMJD3_ChIP"):
+        day7_peak_counts[assay]=gene_counts.get(("DAY7_EB",assay),{})
+    day7_rna_map={}
+    if day7_xls_headers and day7_xls_rows:
+        for row in day7_xls_rows:
+            gene=""
+            for key in ("gene","gene_name","gene_short_name","gene_id"):
+                value=row.get(key)
+                if value not in (None,"","-"):
+                    gene=str(value).strip()
+                    if gene: break
+            if gene: day7_rna_map[gene]=row
+    day7_links=[]
+    for gene in sorted(set(day7_peak_counts["ISL1_ChIP"])|set(day7_peak_counts["JMJD3_ChIP"])):
+        row=day7_rna_map.get(gene)
+        if row:
+            day7_links.append({"stage":"DAY7_EB","gene_symbol_or_id":gene,
+              "isl1_peak_count":day7_peak_counts["ISL1_ChIP"].get(gene,0),
+              "jmjd3_peak_count":day7_peak_counts["JMJD3_ChIP"].get(gene,0),
+              "rna_gene_id":row.get("gene_id"),"rna_sample_1":row.get("sample_1"),
+              "rna_sample_2":row.get("sample_2"),"rna_value_1":row.get("value_1"),
+              "rna_value_2":row.get("value_2"),"log2_fold_change":row.get("log2(fold_change)"),
+              "p_value":row.get("p_value"),"q_value":row.get("q_value"),"significant":row.get("significant")})
+    with (REPORTS/"day7_eb_chip_to_rna_gene_link.tsv").open("w",encoding="utf-8",newline="") as f:
+        cols=list(day7_links[0]) if day7_links else ["stage","gene_symbol_or_id","isl1_peak_count","jmjd3_peak_count"]
+        w=csv.DictWriter(f,fieldnames=cols,delimiter="\t"); w.writeheader(); w.writerows(day7_links)
     report={
       "record_date":"2026-12-08","mode":"public_GEO_download_and_gene_link_audit",
       "strata":{
@@ -210,9 +260,9 @@ def main():
       "xls_audits":xls_audits,"archive_members":extracted,
       "gene_linkage":{"day5_cpc_atac_genes":len(gene_counts.get(("DAY5_CPC","ATAC"),{})),
         "day5_cpc_rna_genes":len({r.get("SYMBOL") for r in read_tsv(day5_rna) if r.get("SYMBOL")}) if day5_rna else 0,
-        "day5_cpc_matched_genes":len(day5_links),"day5_cpc_link_rows":len(day5_links),
+        "day5_cpc_matched_genes":len(day5_links),"day5_cpc_link_rows":len(day5_links),"peak_coordinate_rows":sum(x["valid_intervals"] for x in bed_audits),
         "day7_eb_rna_xls_headers":day7_xls_headers,
-        "day7_eb_rna_xls_rows":len(day7_xls_rows),
+        "day7_eb_rna_xls_rows":len(day7_xls_rows),"day7_eb_peak_rna_matched_gene_rows":len(day7_links),
         "day7_eb_sample_level_counts_available":False},
       "interpretation_limits":[
         "Day-7 EB and Day-5 CPC remain separate strata; no pooled model or cross-stage replicate merge.",
