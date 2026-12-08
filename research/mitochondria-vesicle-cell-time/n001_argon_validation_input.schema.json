@@ -1,0 +1,22 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "title":"N001 Integrated O2 CO2 H2 Argon Validation Input",
+ "type":"object",
+ "required":["o2_flux","co2_flux","oxygen_isotopes","calibrations","mass_balance","hydrogen","argon"],
+ "properties":{
+  "o2_flux":{"type":"array"},
+  "co2_flux":{"type":"array"},
+  "oxygen_isotopes":{"type":"array"},
+  "mass_balance":{"type":"array"},
+  "hydrogen":{"type":"object"},
+  "calibrations":{"type":"object","required":["Ar"],"properties":{"Ar":{"type":"object","required":["instrument_id","standard_id","calibrated_at","points"],"properties":{"instrument_id":{"type":"string","minLength":1},"standard_id":{"type":"string","minLength":1},"calibrated_at":{"type":"string","format":"date-time"},"points":{"type":"array","minItems":2,"items":{"type":"object","required":["reference","observed"],"properties":{"reference":{"type":"number","minimum":0},"observed":{"type":"number"}}}}}}},
+  "argon":{"type":"object","required":["inventory_timeseries","gas_composition","isotope_ratios","mass_balance"],"properties":{
+   "policy":{"type":"object","properties":{"gas_fraction_sum_tolerance":{"type":"number","minimum":0,"maximum":0.1},"max_gap_seconds":{"type":"number","exclusiveMinimum":0},"min_calibration_r_squared":{"type":"number","minimum":0,"maximum":1}}},
+   "inventory_timeseries":{"type":"array","items":{"type":"object","required":["timestamp","system_id","ar_mole_fraction","total_pressure_pa","pressure_basis","headspace_volume_m3","temperature_k"],"properties":{"timestamp":{"type":"string","format":"date-time"},"system_id":{"type":"string"},"ar_mole_fraction":{"type":"number","minimum":0,"maximum":1},"total_pressure_pa":{"type":"number","exclusiveMinimum":0},"pressure_basis":{"const":"absolute"},"headspace_volume_m3":{"type":"number","exclusiveMinimum":0},"temperature_k":{"type":"number","exclusiveMinimum":0},"dissolved_ar_mol":{"type":"number","minimum":0}}}},
+   "gas_composition":{"type":"array","items":{"type":"object","required":["basis","components"],"properties":{"basis":{"enum":["wet","dry"]},"components":{"type":"object","additionalProperties":{"type":"number","minimum":0,"maximum":1}}}}},
+   "isotope_ratios":{"type":"array","items":{"type":"object","required":["sample_id","method","instrument_id","timestamp","standard_id","ratios"],"properties":{"sample_id":{"type":"string"},"method":{"type":"string"},"instrument_id":{"type":"string"},"timestamp":{"type":"string","format":"date-time"},"standard_id":{"type":"string"},"ratios":{"type":"object","additionalProperties":{"type":"number","exclusiveMinimum":0}},"mass_bias_correction_applied":{"type":"boolean"},"blank_correction_applied":{"type":"boolean"}}}},
+   "mass_balance":{"type":"array","items":{"type":"object","required":["system_boundary_defined","all_argon_streams_accounted","argon_in_mol","argon_out_mol","argon_accumulation_mol","tolerance_mol"],"properties":{"system_boundary_defined":{"type":"boolean"},"all_argon_streams_accounted":{"type":"boolean"},"argon_in_mol":{"type":"number","minimum":0},"argon_out_mol":{"type":"number","minimum":0},"argon_accumulation_mol":{"type":"number"},"tolerance_mol":{"type":"number","minimum":0}}}}
+  }}
+ },
+ "additionalProperties":true
+}
