@@ -36,6 +36,28 @@
       ]
     },
     {
+      "asset_type": "VEHICLE_CARGO",
+      "variants": [
+        "passenger_car",
+        "pickup",
+        "electric_vehicle",
+        "motor_vehicle_not_running",
+        "special_vehicle"
+      ],
+      "required_fields": [
+        "vehicle_id_or_vin_reference",
+        "vehicle_type",
+        "overall_dimensions_mm",
+        "transport_mass_kg",
+        "manufacturer_approved_tie_down_or_transport_points",
+        "wheel_and_brake_condition",
+        "transmission_and_steering_state",
+        "fuel_or_energy_storage_state",
+        "leak_or_damage_screen",
+        "loading_ramp_and_deck_compatibility"
+      ]
+    },
+    {
       "asset_type": "FREIGHT_CONTAINER",
       "variants": [
         "ISO_series_1_general_purpose",
