@@ -64,3 +64,12 @@ Repeat against extracted RHNumtS.2 genomic intervals and MTRNR2L1–13 sequences
 - Interpretation boundary: literature-supported candidate loci do not prove translation, tissue-specific expression, vesicle cargo, clinical efficacy or sample-specific genomic origin.
 - NUMT exclusion remains NOT_PASSED; full MDP alignment remains NOT_RUN; genomic origin remains U/HOLD.
 - Original terms “AMPs”, “Exosomes Quinn”, “Function”, “PRP”, “Na+-k+plum” and “Bird” remain preserved with explicit ambiguity/species holds.
+
+
+## Append-only update — six-room research cycle 02 (2026-12-08)
+- Added public evidence anchors for mitochondrial Ca2+ signaling (Nature Reviews Molecular Cell Biology, 2025) and mitochondria–lysosome crosstalk (published 2026-11-17).
+- Re-audited all six room scopes: genome/epigenome; MDP candidates; energy/ion homeostasis; organelle/vesicle network; organ/signal network; cell-time/aging.
+- New source interpretation: Ca2+ handling and mitochondria–lysosome communication are general mechanisms; neither proves MDP-specific signaling or MDP cargo loading into EVs/exosomes.
+- Checked GitHub Actions artifacts for run 48090425531: zero artifacts returned at this check. RHNumtS.2 original workbook and complete GRCh38.p14 package remain DOWNLOAD_PENDING.
+- Full MDP alignment NOT_RUN; hg18→GRCh38 liftover NOT_RUN; NUMT exclusion NOT_PASSED; genomic origin U/HOLD.
+- Discussion board remains Issue #9; this cycle is appended as a new conversation comment.
