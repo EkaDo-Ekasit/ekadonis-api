@@ -59,6 +59,7 @@ jobs:
           md5=$(find staging/grch38_p14/package -name 'md5sum.txt' -print -quit)
           if [ -n "$md5" ]; then cp "$md5" staging/checksums/md5sum.txt; fi
           grep -q 'GCF_000001405.40' staging/grch38_p14/sequence_report.jsonl
+          rm -f staging/grch38_p14/GRCh38.p14_GCF_000001405.40.zip
 
       - name: Compute integrity manifest
         run: |
