@@ -188,3 +188,5 @@ This is a software knowledge-management analogy inspired by neuroscience, not a 
 - [Ingest envelope schema](schemas/hippocampus-ingest-envelope.schema.json) — normalized, evidence-labelled source record contract.
 
 Default mode is DISCOVERY_ONLY. No persistent cross-provider synchronization, scheduled ingestion, private payload export, or account-wide update is enabled by these files.
+
+- [Connector protocol research](research/hippocampus/HIPPOCAMPUS_CONNECTOR_PROTOCOL_RESEARCH_2026-12-09.md) — official webhook and notification lifecycle/security references.
