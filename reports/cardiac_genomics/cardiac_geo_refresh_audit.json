@@ -22455,18 +22455,22 @@
       "assay": "ISL1_ChIP",
       "macs_xls_coordinate_rows": 2499,
       "peak_analyzer_bed_coordinate_rows": 2499,
-      "exact_interval_intersection": 0,
-      "xls_only_intervals": 2499,
-      "bed_only_intervals": 2499
+      "exact_raw_interval_intersection": 0,
+      "exact_after_start_minus_1": 2499,
+      "xls_only_after_transform": 0,
+      "bed_only_after_transform": 0,
+      "observed_transform": "BED_start=MACS_start-1; BED_end=MACS_end"
     },
     {
       "stage": "DAY7_EB",
       "assay": "JMJD3_ChIP",
       "macs_xls_coordinate_rows": 13139,
       "peak_analyzer_bed_coordinate_rows": 12135,
-      "exact_interval_intersection": 0,
-      "xls_only_intervals": 13139,
-      "bed_only_intervals": 12135
+      "exact_raw_interval_intersection": 0,
+      "exact_after_start_minus_1": 12135,
+      "xls_only_after_transform": 1004,
+      "bed_only_after_transform": 0,
+      "observed_transform": "BED_start=MACS_start-1; BED_end=MACS_end"
     }
   ],
   "archive_members": [
