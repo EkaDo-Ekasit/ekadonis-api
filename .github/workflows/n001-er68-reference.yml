@@ -1,0 +1,22 @@
+name: N001 Erbium-68 Reference Validation
+on:
+  push:
+    branches: [n001-bridge-live]
+    paths:
+      - 'research/erbium/**'
+      - '.github/workflows/n001-er68-reference.yml'
+      - 'echo/heart/human-cell-time-organ-atlas/**/crosslinks.json'
+      - 'echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json'
+  pull_request:
+    branches: [n001-bridge-live]
+  workflow_dispatch:
+jobs:
+  er68-reference-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s research/erbium/tests -v
+      - run: python research/erbium/n001_er68_validator.py
