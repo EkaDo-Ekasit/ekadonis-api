@@ -6,61 +6,121 @@
       "from": "GUT",
       "to": "LIVER",
       "type": "PORTAL_AND_METABOLIC_COMMUNICATION",
-      "evidence_status": "PENDING_REVIEW"
+      "evidence_status": "PENDING_REVIEW",
+      "from_node_id": "N001:NODE:GUT",
+      "to_node_ids": [
+        "N001:NODE:LIVER"
+      ],
+      "validation_status": "PENDING_REVIEW",
+      "validation_notes": []
     },
     {
       "from": "KIDNEY",
       "to": "FGF23",
       "type": "RENAL_RESPONSE_TO_ENDOCRINE_SIGNAL",
-      "evidence_status": "PENDING_REVIEW"
+      "evidence_status": "PENDING_REVIEW",
+      "from_node_id": "N001:NODE:KIDNEY",
+      "to_node_ids": [
+        "N001:NODE:FGF23"
+      ],
+      "validation_status": "PENDING_REVIEW",
+      "validation_notes": []
     },
     {
       "from": "FGF23",
       "to": "KLOTHO",
       "type": "CO_RECEPTOR_DEPENDENT_SIGNALING",
-      "evidence_status": "PENDING_REVIEW"
+      "evidence_status": "PENDING_REVIEW",
+      "from_node_id": "N001:NODE:FGF23",
+      "to_node_ids": [
+        "N001:NODE:KLOTHO"
+      ],
+      "validation_status": "PENDING_REVIEW",
+      "validation_notes": []
     },
     {
       "from": "FGF23",
       "to": "PHOSPHATE_BALANCE",
       "type": "PHOSPHATURIC_REGULATION",
-      "evidence_status": "PENDING_REVIEW"
+      "evidence_status": "PENDING_REVIEW",
+      "from_node_id": "N001:NODE:FGF23",
+      "to_node_ids": [
+        "N001:NODE:PHOSPHATE_BALANCE"
+      ],
+      "validation_status": "PENDING_REVIEW",
+      "validation_notes": []
     },
     {
       "from": "FGF23",
       "to": "VITAMIN_D",
       "type": "ACTIVE_VITAMIN_D_REGULATION",
-      "evidence_status": "PENDING_REVIEW"
+      "evidence_status": "PENDING_REVIEW",
+      "from_node_id": "N001:NODE:FGF23",
+      "to_node_ids": [
+        "N001:NODE:VITAMIN_D"
+      ],
+      "validation_status": "PENDING_REVIEW",
+      "validation_notes": []
     },
     {
       "from": "VITAMIN_D",
       "to": "GUT",
       "type": "MINERAL_ABSORPTION_REGULATION",
-      "evidence_status": "PENDING_REVIEW"
+      "evidence_status": "PENDING_REVIEW",
+      "from_node_id": "N001:NODE:VITAMIN_D",
+      "to_node_ids": [
+        "N001:NODE:GUT"
+      ],
+      "validation_status": "PENDING_REVIEW",
+      "validation_notes": []
     },
     {
       "from": "HEART",
       "to": "KIDNEY",
       "type": "CARDIORENAL_INTERACTION",
-      "evidence_status": "PENDING_REVIEW"
+      "evidence_status": "PENDING_REVIEW",
+      "from_node_id": "N001:NODE:HEART",
+      "to_node_ids": [
+        "N001:NODE:KIDNEY"
+      ],
+      "validation_status": "PENDING_REVIEW",
+      "validation_notes": []
     },
     {
       "from": "HIPPOCAMPUS",
       "to": "SEROTONIN",
       "type": "NEUROTRANSMISSION_CONTEXT",
-      "evidence_status": "PENDING_REVIEW"
+      "evidence_status": "PENDING_REVIEW",
+      "from_node_id": "N001:NODE:HIPPOCAMPUS",
+      "to_node_ids": [
+        "N001:NODE:SEROTONIN"
+      ],
+      "validation_status": "PENDING_REVIEW",
+      "validation_notes": []
     },
     {
       "from": "IFN_ALPHA",
       "to": "RECEPTOR_SIGNAL_TRANSDUCTION",
       "type": "CYTOKINE_RECEPTOR_SIGNALING",
-      "evidence_status": "PENDING_REVIEW"
+      "evidence_status": "PENDING_REVIEW",
+      "from_node_id": "N001:NODE:IFN_ALPHA",
+      "to_node_ids": [
+        "N001:NODE:RECEPTOR_SIGNAL_TRANSDUCTION"
+      ],
+      "validation_status": "PENDING_REVIEW",
+      "validation_notes": []
     },
     {
       "from": "HS_CRP",
       "to": "CBC",
       "type": "LABORATORY_CONTEXT_NOT_DIRECT_ORGAN_FUNCTION",
-      "evidence_status": "PENDING_REVIEW"
+      "evidence_status": "PENDING_REVIEW",
+      "from_node_id": "N001:NODE:HS_CRP",
+      "to_node_ids": [
+        "N001:NODE:CBC"
+      ],
+      "validation_status": "PENDING_REVIEW",
+      "validation_notes": []
     },
     {
       "from": "BONE_OSTEOCYTE",
@@ -106,5 +166,11 @@
     "Preclinical is not clinical.",
     "Simulation is not biological execution.",
     "Preserve species boundaries."
-  ]
+  ],
+  "global_registry": {
+    "path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+    "node_id_format": "N001:NODE:<NORMALIZED_LOCAL_ID>",
+    "link_id_prefix": "N001:REL:05:"
+  },
+  "validation_policy": "All edge endpoints resolve against the global registry; endpoint resolution is structural only and does not prove causality."
 }
