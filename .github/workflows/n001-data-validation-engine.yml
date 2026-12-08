@@ -1,0 +1,21 @@
+name: N001 Data Validation Engine Tests
+on:
+  push:
+    branches: [n001-bridge-live]
+    paths:
+      - "research/mitochondria-vesicle-cell-time/n001_data_validation_engine.py"
+      - "research/mitochondria-vesicle-cell-time/tests/**"
+  pull_request:
+    branches: [n001-bridge-live]
+    paths:
+      - "research/mitochondria-vesicle-cell-time/n001_data_validation_engine.py"
+      - "research/mitochondria-vesicle-cell-time/tests/**"
+jobs:
+  unit-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest discover -s research/mitochondria-vesicle-cell-time/tests -v
