@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; CARBON_HYDROGEN_OXYGEN_ARGON_NEON_NOBLE_GAS_RESEARCH_CHAIN_AUTHORED; NOBLE_GAS_CI_SUCCESS; NO_LOCAL_NOBLE_GAS_DATA",
+  "status": "APPEND_ONLY; NOBLE_GAS_SYNTHETIC_REFERENCE_DATASET_ADDED; FOUR_LAYERS_AND_FULL_UPSTREAM_CI_SUCCESS; NO_REAL_NOBLE_GAS_DATA",
   "generated_on": "2026-12-08",
   "repository": {
     "name": "EkaDo-Ekasit/ekadonis-api",
@@ -1126,6 +1126,38 @@
       "source_type": "industrial_process_note",
       "url": "https://www.michell.com/downloads/appnotes/Oxygen_measurements_in_air_separation_plants.pdf",
       "scope": "Air separation co-production of argon, neon and helium"
+    },
+    {
+      "source_id": "SRC_USGS_NOBLE_GAS_SOP_2015",
+      "title": "USGS Noble Gas Laboratory Standard Operating Procedures for Dissolved Gas and Noble-Gas Isotope Measurement",
+      "year": 2015,
+      "source_type": "government_method_report",
+      "url": "https://doi.org/10.3133/tm5A11",
+      "scope": "Sample handling, extraction, purification, instrument measurement, standards and QA/QC."
+    },
+    {
+      "source_id": "SRC_CIAAW_BEST_ISOTOPE_MEASUREMENTS",
+      "title": "CIAAW Best Measurements of Isotopic Composition",
+      "year": null,
+      "source_type": "international_metrology_reference",
+      "url": "https://www.ciaaw.org/best-measurements.htm",
+      "scope": "Context for high-quality isotope-amount-ratio measurements and uncertainty reporting; not a guarantee of calibration."
+    },
+    {
+      "source_id": "SRC_GFZ_NOBLE_GAS_LAB_METHODS",
+      "title": "GFZ Noble Gas Laboratory",
+      "year": null,
+      "source_type": "research_laboratory_method_reference",
+      "url": "https://www.gfz.de/en/section/inorganic-and-isotope-geochemistry/infrastructure/noble-gas-lab",
+      "scope": "Gas purification, cryogenic adsorption/separation, mass spectrometry and calibration with noble-gas standards."
+    },
+    {
+      "source_id": "SRC_N001_SYNTHETIC_NOBLE_GAS_FIXTURE_2026",
+      "title": "N001 He-Ne-Ar Synthetic Reference Dataset",
+      "year": 2026,
+      "source_type": "internal_synthetic_software_test_fixture",
+      "url": "research/mitochondria-vesicle-cell-time/NOBLE_GAS_REFERENCE_DATASET_SYNTHETIC_2026-12-08.json",
+      "scope": "Deterministic synthetic-only fixture for software testing; not a real sample or certified reference material."
     }
   ],
   "nodes": [
@@ -9433,6 +9465,71 @@
       },
       "metadata_completeness": "PARTIAL_BY_DESIGN; NO_LOCAL_NOBLE_GAS_DATA",
       "description": "Recovery layer: product target-species moles divided by feed target-species moles; purity and energy intensity are separate."
+    },
+    {
+      "node_id": "N001:NODE:NOBLE_GAS_SYNTHETIC_REFERENCE_DATASET",
+      "canonical_label": "NOBLE_GAS_SYNTHETIC_REFERENCE_DATASET",
+      "legacy_local_id": "NOBLE_GAS_SYNTHETIC_REFERENCE_DATASET",
+      "room_codes": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_N001_SYNTHETIC_NOBLE_GAS_FIXTURE_2026",
+        "SRC_USGS_NOBLE_GAS_SOP_2015",
+        "SRC_STANLEY_2009_NOBLE_GAS_METHOD",
+        "SRC_CIAAW_BEST_ISOTOPE_MEASUREMENTS",
+        "SRC_GFZ_NOBLE_GAS_LAB_METHODS"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "SYNTHETIC_ONLY; SOFTWARE_TEST_FIXTURE; NOT_EMPIRICAL; NOT_CERTIFIED_REFERENCE_MATERIAL",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "SYNTHETIC_PROVENANCE_COMPLETE; NO_REAL_SAMPLE",
+      "description": "Deterministic illustrative He-Ne-Ar fixture exercising bulk composition, isotope signature, PVTZ inventory, molar recovery and the O2/CO2→H2→Ar→Ne upstream QC chain. Numeric values are not empirical."
+    },
+    {
+      "node_id": "N001:NODE:NOBLE_GAS_SYNTHETIC_TEST_HARNESS",
+      "canonical_label": "NOBLE_GAS_SYNTHETIC_TEST_HARNESS",
+      "legacy_local_id": "NOBLE_GAS_SYNTHETIC_TEST_HARNESS",
+      "room_codes": [
+        "03",
+        "04",
+        "06"
+      ],
+      "source_id": [
+        "SRC_N001_SYNTHETIC_NOBLE_GAS_FIXTURE_2026"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "GITHUB_ACTIONS_SOFTWARE_QC_ONLY; NOT_BIOLOGICAL_OR_PROCESS_VALIDATION",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "CODE_AND_TEST_ARTIFACTS_PRESENT",
+      "description": "Integration test harness asserting all four He-Ne-Ar layers, species-specific recovery, net-inventory semantics and full upstream validator invocation."
     }
   ],
   "relationships": [
@@ -13636,13 +13733,80 @@
         "No local sample, calibration certificate or process stream data supplied."
       ],
       "validation_status": "STRUCTURAL_LINK_ONLY"
+    },
+    {
+      "relationship_id": "N001:REL:SYNTHETIC_REFERENCE:01",
+      "source_room": "03",
+      "room_codes": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06"
+      ],
+      "from": "NOBLE_GAS_SYNTHETIC_REFERENCE_DATASET",
+      "to": "NOBLE_GAS_BULK_LAYER;NOBLE_GAS_ISOTOPE_LAYER;NOBLE_GAS_INVENTORY_LAYER;NOBLE_GAS_RECOVERY_LAYER",
+      "from_node_id": "N001:NODE:NOBLE_GAS_SYNTHETIC_REFERENCE_DATASET",
+      "to_node_ids": [
+        "N001:NODE:NOBLE_GAS_BULK_LAYER",
+        "N001:NODE:NOBLE_GAS_ISOTOPE_LAYER",
+        "N001:NODE:NOBLE_GAS_INVENTORY_LAYER",
+        "N001:NODE:NOBLE_GAS_RECOVERY_LAYER"
+      ],
+      "relation_type": "SYNTHETIC_FIXTURE_EXERCISES_ALL_FOUR_NOBLE_GAS_LAYERS",
+      "normalized_relation_type": "SYNTHETIC_FIXTURE_EXERCISES_ALL_FOUR_NOBLE_GAS_LAYERS",
+      "source_id": [
+        "SRC_N001_SYNTHETIC_NOBLE_GAS_FIXTURE_2026",
+        "SRC_USGS_NOBLE_GAS_SOP_2015",
+        "SRC_STANLEY_2009_NOBLE_GAS_METHOD",
+        "SRC_CIAAW_BEST_ISOTOPE_MEASUREMENTS",
+        "SRC_GFZ_NOBLE_GAS_LAB_METHODS"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "SOFTWARE_TEST_FIXTURE_ONLY; NO_EMPIRICAL_EVIDENCE",
+      "validation_notes": [
+        "One synthetic bulk composition record, three gas-specific isotope records, two PVTZ time points and three species-specific recovery records are included.",
+        "PVTZ inventory deltas are explicitly net inventory changes, not gross source/sink flow.",
+        "Molar recovery is kept separate from product purity and specific energy.",
+        "All numeric values are synthetic and not for real-world inference."
+      ],
+      "validation_status": "GITHUB_ACTIONS_INTEGRATION_TEST_PASS"
+    },
+    {
+      "relationship_id": "N001:REL:SYNTHETIC_REFERENCE:02",
+      "source_room": "03",
+      "room_codes": [
+        "03",
+        "04",
+        "06"
+      ],
+      "from": "NOBLE_GAS_SYNTHETIC_TEST_HARNESS",
+      "to": "NOBLE_GAS_SYNTHETIC_REFERENCE_DATASET",
+      "from_node_id": "N001:NODE:NOBLE_GAS_SYNTHETIC_TEST_HARNESS",
+      "to_node_ids": [
+        "N001:NODE:NOBLE_GAS_SYNTHETIC_REFERENCE_DATASET"
+      ],
+      "relation_type": "END_TO_END_SYNTHETIC_DATASET_VALIDATION",
+      "normalized_relation_type": "END_TO_END_SYNTHETIC_DATASET_VALIDATION",
+      "source_id": [
+        "SRC_N001_SYNTHETIC_NOBLE_GAS_FIXTURE_2026"
+      ],
+      "evidence_grade": "U",
+      "evidence_status": "SOFTWARE_QC_ONLY",
+      "validation_notes": [
+        "The integration test invokes O2/CO2 base QC→Hydrogen→Argon→Neon→Noble Gas Unified QC.",
+        "Workflow run 48105227589 passed 12 noble-gas tests and 24 upstream validation tests.",
+        "Passing tests do not validate real samples, certified standards, instrument calibration, plant performance, isotope provenance or safety."
+      ],
+      "validation_status": "GITHUB_ACTIONS_SUCCESS"
     }
   ],
   "audit_summary": {
     "rooms": 6,
-    "global_nodes": 124,
-    "relationships": 52,
-    "structurally_resolved_relationships": 51,
+    "global_nodes": 263,
+    "relationships": 175,
+    "structurally_resolved_relationships": 175,
     "unresolved_relationships": 0,
     "source_assignments": {
       "SRC_NCBI_GRCH38_GRC": 11,
@@ -13824,9 +13988,9 @@
     "rooms_updated": 6,
     "status": "CODE_AUTHORED; CI_NOT_YET_VERIFIED; NO_EXPERIMENTAL_DATA"
   },
-  "node_count": 261,
-  "relationship_count": 173,
-  "source_count": 127,
+  "node_count": 263,
+  "relationship_count": 175,
+  "source_count": 131,
   "argon_validation_module": {
     "cycle_id": "N001-ARGON-RESEARCH-2026-12-08",
     "engine": "research/mitochondria-vesicle-cell-time/n001_argon_data_validation.py",
@@ -13982,6 +14146,39 @@
       "unified_engine_tests": 7,
       "upstream_existing_tests": 24,
       "total_tests": 31
+    }
+  },
+  "noble_gas_synthetic_reference_dataset_module": {
+    "cycle_id": "N001-NOBLE-GAS-SYNTHETIC-REFERENCE-2026-12-08",
+    "dataset": "research/mitochondria-vesicle-cell-time/NOBLE_GAS_REFERENCE_DATASET_SYNTHETIC_2026-12-08.json",
+    "readme": "research/mitochondria-vesicle-cell-time/README_NOBLE_GAS_REFERENCE_DATASET_SYNTHETIC.md",
+    "tests": "research/mitochondria-vesicle-cell-time/tests/test_n001_noble_gas_reference_dataset.py",
+    "engine": "research/mitochondria-vesicle-cell-time/n001_noble_gas_unified_engine.py",
+    "workflow": ".github/workflows/n001-noble-gas-unified.yml",
+    "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/21",
+    "source_ids": [
+      "SRC_USGS_NOBLE_GAS_SOP_2015",
+      "SRC_CIAAW_BEST_ISOTOPE_MEASUREMENTS",
+      "SRC_GFZ_NOBLE_GAS_LAB_METHODS",
+      "SRC_N001_SYNTHETIC_NOBLE_GAS_FIXTURE_2026"
+    ],
+    "new_nodes": 2,
+    "new_relationships": 2,
+    "new_sources": 4,
+    "rooms_updated": 6,
+    "synthetic_only": true,
+    "upstream_chain": "O2_CO2_BASE→HYDROGEN→ARGON→NEON→NOBLE_GAS_UNIFIED",
+    "status": "CI_SUCCESS; SYNTHETIC_DATASET_TESTS_5_PASS; NOBLE_GAS_ENGINE_TESTS_7_PASS; UPSTREAM_VALIDATION_TESTS_24_PASS; NO_REAL_SAMPLE_DATA",
+    "workflow_run": {
+      "run_id": 48105227589,
+      "run_number": 3,
+      "conclusion": "success",
+      "head_sha": "94bc61624f5f941fbc68c100907b735bec39bfda",
+      "url": "https://github.com/EkaDo-Ekasit/ekadonis-api/actions/runs/48105227589",
+      "synthetic_dataset_tests": 5,
+      "noble_gas_engine_tests": 7,
+      "upstream_tests": 24,
+      "total_tests": 36
     }
   }
 }
