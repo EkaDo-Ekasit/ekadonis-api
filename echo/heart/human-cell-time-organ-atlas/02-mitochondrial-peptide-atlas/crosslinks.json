@@ -6,20 +6,30 @@
       "from": "MT-RNR2",
       "to": "HUMANIN",
       "type": "OVERLAPPING_MDP_ORF_REPORTED",
-      "evidence_status": "PENDING_REVIEW",
+      "evidence_status": "SUPPORTED_BY_PRIMARY_STUDIES; MODEL_CONTEXT_RETAINED",
       "from_node_id": "N001:NODE:MT_RNR2",
       "to_node_ids": [
         "N001:NODE:HUMANIN"
       ],
-      "validation_status": "PENDING_SOURCE_AUDIT",
-      "validation_notes": [],
-      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json"
+      "validation_status": "SUPPORTED_BY_PRIMARY_STUDIES; MODEL_CONTEXT_RETAINED",
+      "validation_notes": [
+        "Primary studies support Humanin cDNA/function and mapping to mitochondrial 16S rRNA. Coordinate/sequence alignment remains pending."
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_NCBI_MT_REF",
+        "SRC_MDP_2020_REVIEW",
+        "SRC_MDP_2024_REVIEW",
+        "SRC_HUMANIN_PNAS_2001",
+        "SRC_HUMANIN_MTRNR2_2002"
+      ]
     },
     {
       "from": "MT-RNR2",
       "to": "SHLP1-SHLP6",
       "type": "OVERLAPPING_MDP_ORFS_REPORTED",
-      "evidence_status": "PENDING_REVIEW",
+      "evidence_status": "SUPPORTED_BY_PRIMARY_STUDIES; MODEL_CONTEXT_RETAINED",
       "from_node_id": "N001:NODE:MT_RNR2",
       "to_node_ids": [
         "N001:NODE:SHLP1",
@@ -29,63 +39,93 @@
         "N001:NODE:SHLP5",
         "N001:NODE:SHLP6"
       ],
-      "validation_status": "PENDING_SOURCE_AUDIT",
+      "validation_status": "SUPPORTED_BY_PRIMARY_STUDIES; MODEL_CONTEXT_RETAINED",
       "validation_notes": [
-        "Range alias resolved to six individual SHLP global node IDs."
+        "Primary study reports six candidate sORFs in mitochondrial 16S rRNA; SHLP5 endogenous detection limited; alias expands to six individual nodes."
       ],
-      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json"
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_NCBI_MT_REF",
+        "SRC_MDP_2020_REVIEW",
+        "SRC_MDP_2024_REVIEW",
+        "SRC_SHLP_2016"
+      ]
     },
     {
       "from": "MT-RNR1",
       "to": "MOTS-c",
       "type": "OVERLAPPING_MDP_ORF_REPORTED",
-      "evidence_status": "PENDING_REVIEW",
+      "evidence_status": "SUPPORTED_BY_PRIMARY_STUDIES; MODEL_CONTEXT_RETAINED",
       "from_node_id": "N001:NODE:MT_RNR1",
       "to_node_ids": [
         "N001:NODE:MOTS_C"
       ],
-      "validation_status": "PENDING_SOURCE_AUDIT",
-      "validation_notes": [],
-      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json"
+      "validation_status": "SUPPORTED_BY_PRIMARY_STUDIES; MODEL_CONTEXT_RETAINED",
+      "validation_notes": [
+        "Primary study reports a 16-aa sORF within mitochondrial 12S rRNA; independent coordinate alignment pending."
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_NCBI_MT_REF",
+        "SRC_MDP_2020_REVIEW",
+        "SRC_MDP_2024_REVIEW",
+        "SRC_MOTS_C_2015"
+      ]
     },
     {
       "from": "MITOCHONDRIAL_GENETIC_CODE",
       "to": "PEPTIDE_SEQUENCE",
       "type": "TRANSLATION_INTERPRETATION",
-      "evidence_status": "PENDING_REVIEW",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
       "from_node_id": "N001:NODE:MITOCHONDRIAL_GENETIC_CODE",
       "to_node_ids": [
         "N001:NODE:PEPTIDE_SEQUENCE"
       ],
       "validation_status": "PENDING_SOURCE_AUDIT",
       "validation_notes": [],
-      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json"
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "U",
+      "source_id": [
+        "SRC_NCBI_MT_REF",
+        "SRC_MDP_2020_REVIEW",
+        "SRC_MDP_2024_REVIEW"
+      ]
     },
     {
       "from": "PEPTIDE_ASSAY",
       "to": "TISSUE_CONTEXT",
       "type": "MEASUREMENT_CONTEXT",
-      "evidence_status": "PENDING_REVIEW",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
       "from_node_id": "N001:NODE:PEPTIDE_ASSAY",
       "to_node_ids": [
         "N001:NODE:TISSUE_CONTEXT"
       ],
       "validation_status": "PENDING_SOURCE_AUDIT",
       "validation_notes": [],
-      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json"
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "U",
+      "source_id": []
     },
     {
       "from": "SPECIES_CONSERVATION",
       "to": "HUMANIN",
       "type": "COMPARATIVE_EVIDENCE",
-      "evidence_status": "PENDING_REVIEW",
+      "evidence_status": "PENDING_SOURCE_AUDIT",
       "from_node_id": "N001:NODE:SPECIES_CONSERVATION",
       "to_node_ids": [
         "N001:NODE:HUMANIN"
       ],
       "validation_status": "PENDING_SOURCE_AUDIT",
       "validation_notes": [],
-      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json"
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "U",
+      "source_id": [
+        "SRC_NCBI_MT_REF",
+        "SRC_MDP_2020_REVIEW",
+        "SRC_MDP_2024_REVIEW"
+      ]
     }
   ],
   "global_constraints": [
@@ -99,5 +139,6 @@
     "node_id_format": "N001:NODE:<NORMALIZED_LOCAL_ID>",
     "link_id_prefix": "N001:REL:02:"
   },
-  "validation_policy": "All edge endpoints resolve against the global registry; endpoint resolution is structural only and does not prove causality."
+  "validation_policy": "All edge endpoints resolve against the global registry; endpoint resolution is structural only and does not prove causality.",
+  "primary_evidence_audit": "../PRIMARY_EVIDENCE_AUDIT.json"
 }
