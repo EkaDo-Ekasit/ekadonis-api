@@ -1,0 +1,86 @@
+{
+  "record_id": "NEBULA-TRAVEL-LUGGAGE-001",
+  "project": "NEBULA N-001 / ARAYA AUTO ECHO",
+  "root": "1co-TGPSC-Hold",
+  "user_request": "กระเป๋า ลาก เดินทาง",
+  "divisions": [
+    "E-LIVING",
+    "E-MATERIALS"
+  ],
+  "status": "REFERENCE_ONLY",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "change_policy": "ADD_MORE_NEVER_ERASE",
+  "product_scope": [
+    "carry_on_spinner",
+    "checked_suitcase",
+    "two_wheel_trolley",
+    "soft_sided_travel_case",
+    "modular_travel_bag"
+  ],
+  "data_domains": [
+    "bag_asset",
+    "dimensions_mass",
+    "mobility_components",
+    "shell_material",
+    "closure_system",
+    "airline_trip_fit",
+    "battery_safety",
+    "packing_checklist",
+    "journey_events",
+    "repair_and_claim_evidence"
+  ],
+  "privacy_exclusions": [
+    "passenger_name",
+    "passport_number",
+    "booking_reference",
+    "home_address",
+    "baggage_tag_number",
+    "private_tracking_url",
+    "precise_live_location",
+    "contents_photos",
+    "valuables_inventory",
+    "lock_combination",
+    "credentials"
+  ],
+  "evidence_states": [
+    "SOURCE_VERIFIED",
+    "MANUFACTURER_CLAIM",
+    "LAB_TEST_REPORTED",
+    "FIELD_OBSERVED",
+    "SYNTHETIC",
+    "NOT_ASSESSED",
+    "NOT_QUERIED",
+    "HOLD"
+  ],
+  "pipeline": [
+    "SOURCE",
+    "PERMISSION",
+    "KNOWLEDGE",
+    "EXCHANGE",
+    "INTEGRITY",
+    "HOLD"
+  ],
+  "echo_integration": {
+    "capsule": "TIME-CELL-ECHO-VESICLE",
+    "path": "vesicle/time-cell-echo/",
+    "use": "TIME_PROVENANCE_AND_EVENT_LINEAGE_ONLY",
+    "default_permission": "HOLD",
+    "physical_actuation": false,
+    "person_tracking": false
+  },
+  "room_routes": [
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06"
+  ],
+  "biological_atlas_population": false,
+  "airline_rule_auto_clearance": false,
+  "purchase_or_booking": false,
+  "external_account_access": false,
+  "runtime_activation": false,
+  "account_wide_fanout": false
+}
