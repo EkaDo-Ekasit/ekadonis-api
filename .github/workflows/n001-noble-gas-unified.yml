@@ -15,6 +15,7 @@ on:
       - 'research/mitochondria-vesicle-cell-time/n001_noble_gas_hold_router.py'
       - 'research/mitochondria-vesicle-cell-time/n001_noble_gas_test_metrics.py'
       - 'research/mitochondria-vesicle-cell-time/n001_noble_gas_fuzz_target.py'
+      - 'research/mitochondria-vesicle-cell-time/fuzz_corpus/**'
       - 'research/mitochondria-vesicle-cell-time/n001_noble_gas_mutation_runner.py'
       - 'research/mitochondria-vesicle-cell-time/tests/test_n001_noble_gas_fuzz_property.py'
       - 'research/mitochondria-vesicle-cell-time/tests/test_n001_noble_gas_fp_fn_boundary_hold.py'
@@ -48,5 +49,5 @@ jobs:
       - run: python -m pip install --upgrade pip hypothesis atheris
       - run: python -m unittest discover -s research/mitochondria-vesicle-cell-time/tests -p 'test_n001_noble_gas*.py' -v
       - run: python research/mitochondria-vesicle-cell-time/n001_noble_gas_mutation_runner.py
-      - run: python research/mitochondria-vesicle-cell-time/n001_noble_gas_fuzz_target.py -runs=5000 -max_len=4096
+      - run: python research/mitochondria-vesicle-cell-time/n001_noble_gas_fuzz_target.py -runs=5000 -max_len=4096 research/mitochondria-vesicle-cell-time/fuzz_corpus
       - run: python -m unittest discover -s research/mitochondria-vesicle-cell-time/tests -p 'test_n001_*validation.py' -v
