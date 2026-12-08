@@ -49,3 +49,15 @@ relationships. Missing source data remain UNKNOWN_HOLD.
 - Mouse MELA dataset context: mm9 / NCBI37 (MGSCv37) / GCF_000001635.18 for seven RUN026 datasets.
 - Human HESTA GSE326326: GRCh38.p12 / GCF_000001405.38.
 - These are dataset-to-assembly context links. Feature-coordinate and biological cross-links remain HOLD until raw files, checksums, sequence accessions and coordinate conventions are validated.
+
+
+## RUN034 — Species firewall and nucleotide audit
+- Dataset-level firewall matrix: SPECIES_FIREWALL_DATASET_LINKS_RUN034.tsv
+- Nucleotide audit specification and workflow: ../../echo/heart/isl1-epigenetic-regulatory-mechanism/nucleotide-audit-run034/README_RUN034.md
+- Workflow: ../../.github/workflows/n001-nucleotide-audit-run034.yml
+- Mouse stream: Mus musculus, mm9 / NCBI37 / GCF_000001635.18
+- Human stream: Homo sapiens, GRCh38.p12 / GCF_000001405.38; separate firewall, no cross-species coordinate joins.
+- Run 48045900876 was queued and then entered the NCBI reference-package download stage at the last status check. No sequence-level PASS is claimed until the workflow artifact is inspected.
+- GSE126400 ISL1 ChIP coordinates remain HOLD because the coordinate convention is unresolved.
+- ATAC and ChIP peaks are not automatically enhancer annotations. Enhancer feature links remain HOLD until an assembly-matched enhancer source is validated.
+- Chromosome-room IDs are not inferred from chromosome labels; the feature-level room matrix remains unpopulated until source evidence and actual room IDs are available.
