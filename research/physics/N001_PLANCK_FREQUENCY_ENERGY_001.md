@@ -100,3 +100,15 @@ The user subsequently supplied `t = 11.67`. This value is preserved as a separat
 Do not assume seconds, milliseconds, period, elapsed duration, or phase time. No phase, cycle count, or other time-dependent quantity is calculated until the unit and intended physical meaning are specified. This parameter is distinct from the earlier raw numeric series and from `T=1/f`.
 
 The general quantum time-evolution phase can involve `Et/ℏ`, but applying it requires a defined time unit and a stated model/state; the bare scalar `t=11.67` is insufficient.
+
+
+## External research addendum — time evolution and phase
+
+NIST CODATA 2022 explicitly gives the photon energy relation `E = hν` and the unitary time evolution `exp(-iEt/ħ)|ψ⟩`; the ratio `Et/ħ` is a phase, with `t` expressed in seconds. The same reference lists `h = 6.62607015e-34 J Hz^-1`, `ħ = 1.054571817...e-34 J s`, and the exact elementary charge. BIPM confirms the SI defining value of `h`.
+
+Sources:
+- NIST CODATA 2022, extensive listing and time-evolution note: https://physics.nist.gov/cuu/pdf/all.pdf#page=7
+- NIST CODATA 2022 wallet: https://physics.nist.gov/cuu/pdf/wallet_2022.pdf
+- BIPM SI defining constants: https://www.bipm.org/en/measurement-units/si-defining-constants
+
+**Boundary:** these sources support the general physics relation only. They do not assign a unit or meaning to the supplied `t=11.67`. Keep it `UNKNOWN_SOURCE_HOLD`; no phase or other derived quantity is calculated until the unit, semantic role, and physical model/reference state are specified.
