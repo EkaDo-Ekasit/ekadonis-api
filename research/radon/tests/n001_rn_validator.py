@@ -1,9 +1,11 @@
 import json
 import unittest
+import sys
 from pathlib import Path
-from n001_rn_validator import validate_dataset, validate_synthetic_case
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from n001_rn_validator import validate_dataset, validate_synthetic_case
 DATA = json.loads((ROOT / "RN_REFERENCE_DATASET.json").read_text(encoding="utf-8"))
 
 class RadonReferenceTests(unittest.TestCase):
