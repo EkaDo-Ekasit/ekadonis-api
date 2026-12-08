@@ -126,6 +126,32 @@
         "SRC_MDP_2020_REVIEW",
         "SRC_MDP_2024_REVIEW"
       ]
+    },
+    {
+      "from": "MDP_ORF_CANDIDATE_SEQUENCES",
+      "to": "MTRNR2L_PARALOG_SET",
+      "type": "PARALOG_SEQUENCE_COMPARISON_REQUIRED",
+      "evidence_status": "ALIGNMENT_WORK_PACKAGE_CREATED; SEQUENCE_ALIGNMENT_NOT_RUN; GENOMIC_ORIGIN_U_HOLD",
+      "from_node_id": "N001:NODE:MDP_ORF_CANDIDATE_SEQUENCES",
+      "to_node_ids": [
+        "N001:NODE:GRCH38_P14_ASSEMBLY",
+        "N001:NODE:RHNUMTS2_CATALOG",
+        "N001:NODE:MTRNR2L_PARALOG_SET"
+      ],
+      "validation_status": "NOT_RUN",
+      "validation_notes": [
+        "All eight peptide candidate query groups and alternate Humanin form remain in the existing FASTA.",
+        "NCBI MTRNR2L locus coordinates are recorded; target FASTA extraction and sequence-level alignment NOT_RUN.",
+        "Do not infer expression or peptide translation from locus coordinates."
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "U",
+      "source_id": [
+        "SRC_NCBI_GRCH38_P14",
+        "SRC_RHNUMTS2_HG18",
+        "SRC_NCBI_MTRNR2L1_13"
+      ],
+      "appended": true
     }
   ],
   "global_constraints": [
