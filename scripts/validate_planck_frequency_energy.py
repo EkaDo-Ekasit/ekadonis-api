@@ -26,6 +26,16 @@ def main() -> int:
         assert energy_ev_user == Decimal(rows[key]["energy_eV_using_supplied_h_eV_s"])
         assert energy_ev_si == Decimal(rows[key]["energy_eV_from_exact_J_per_eV"])
     assert hz["F2"] / hz["F1"] == Decimal("1e12")
+
+    periods = {row["id"]: row for row in data["period_results"]}
+    assert set(periods) == {"F1", "F2"}
+    for key, frequency in hz.items():
+        assert Decimal(periods[key]["period_s"]) == Decimal(1) / frequency
+    assert Decimal(periods["F1"]["period_ms"]) == Decimal(periods["F1"]["period_s"]) * Decimal(1000)
+    assert Decimal(periods["F2"]["period_fs"]) == Decimal(periods["F2"]["period_s"]) * Decimal("1e15")
+    assert data["validation"]["period_is_reciprocal_frequency"] is True
+    assert data["validation"]["period_is_separate_from_photon_energy"] is True
+
     assert data["validation"]["synthetic_fixture"] is True
     assert data["validation"]["measured_data"] is False
     unknown = data["unclassified_numeric_series"]
@@ -40,7 +50,7 @@ def main() -> int:
     assert all(item["automatic_write"] is False for item in routes)
     assert data["discussion_routes"][0]["message_state"] == "DRAFT_PENDING_USER_REVIEW"
     assert data["discussion_routes"][0]["automatic_post"] is False
-    print("PASS: Planck constant, Hz/THz conversion, dual eV method, and synthetic-data boundary")
+    print("PASS: Planck energy, Hz/THz conversion, reciprocal period, unknown-series hold, and routing boundaries")
     return 0
 
 
