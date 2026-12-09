@@ -8,6 +8,7 @@ on:
   push:
     branches:
       - "n001-noah-cycle-portable-carrier-20261209"
+      - "n001-noah-cycle-deep-research-20261209"
     paths:
       - "portable/noah/**"
       - ".github/workflows/n001-noah-cycle-validation.yml"
@@ -21,5 +22,7 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
-      - name: Validate contract
+      - name: Validate base contract
         run: python portable/noah/validate_noah_cycle.py
+      - name: Validate research artifacts
+        run: python portable/noah/research/validate_noah_research.py
