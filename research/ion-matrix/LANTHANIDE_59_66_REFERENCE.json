@@ -1,0 +1,363 @@
+{
+  "schema": "N001_LANTHANIDE_ELEMENT_REFERENCE_SET",
+  "record_id": "N001-LANTHANIDE-59-66-001",
+  "status": "REFERENCE_ONLY",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "governance": [
+    "ADD_MORE_NEVER_ERASE",
+    "VERIFY_BEFORE_INTEGRATION",
+    "USER_PROVIDED_NOT_EQUAL_VERIFIED",
+    "UNKNOWN_SOURCE_HOLD"
+  ],
+  "scope": "Eight lanthanide element references, atomic numbers 59 through 66 inclusive. This is a chemical/materials reference extension, not a human trace-nutrient panel.",
+  "elements": [
+    {
+      "id": "PR59",
+      "record_id": "N001-PR59-REF-001",
+      "symbol": "Pr",
+      "name": "Praseodymium",
+      "atomic_number": 59,
+      "standard_atomic_weight": "140.90766(1)",
+      "atomic_weight_note": "CIAAW 2024 standard atomic weight",
+      "ground_state_electron_configuration": "[Xe] 4f3 6s2",
+      "common_oxidation_states": [
+        "+3"
+      ],
+      "notable_alternative_states": [
+        "+4 (specialized compounds)"
+      ],
+      "common_ion_context": "Ln3+ is the common trivalent lanthanide ion; oxidation state and complex speciation are ligand-, phase-, and redox-context dependent.",
+      "isotope_summary": "Naturally occurring praseodymium is represented by stable 141Pr; isotope-specific claims require a dedicated isotope source.",
+      "biological_role": "NO_KNOWN_ESSENTIAL_BIOLOGICAL_ROLE",
+      "human_trace_nutrient_status": "NOT_ESTABLISHED_AS_ESSENTIAL_HUMAN_NUTRIENT",
+      "materials_and_technology_roles": [
+        "alloying and permanent-magnet materials",
+        "glass and ceramic coloration",
+        "Pr-containing optical glass"
+      ],
+      "repository_path": "research/elements/lanthanides/PR_59_REFERENCE.json",
+      "source_ids": [
+        "CIAAW2024",
+        "NIST2019",
+        "RSC_PR59",
+        "RSC_OX2025"
+      ],
+      "safety_boundary": "Do not infer physiological cofactor, nutrient, supplement, peptide binding, vesicle cargo or mitochondrial delivery from materials applications."
+    },
+    {
+      "id": "ND60",
+      "record_id": "N001-ELEMENT-060",
+      "symbol": "Nd",
+      "name": "Neodymium",
+      "atomic_number": 60,
+      "standard_atomic_weight": "144.242(3)",
+      "atomic_weight_note": "CIAAW 2024 standard atomic weight",
+      "ground_state_electron_configuration": "[Xe] 4f4 6s2",
+      "common_oxidation_states": [
+        "+3"
+      ],
+      "notable_alternative_states": [
+        "+2/+4 reported in specialized solid-state or complex chemistry; not the default aqueous assignment"
+      ],
+      "common_ion_context": "Ln3+ is the common trivalent lanthanide ion; oxidation state and complex speciation are ligand-, phase-, and redox-context dependent.",
+      "isotope_summary": "Natural Nd includes stable isotopes and the very-long-lived radioactive nuclides 144Nd and 150Nd; do not label all naturally occurring isotopes stable.",
+      "biological_role": "NO_KNOWN_ESSENTIAL_BIOLOGICAL_ROLE",
+      "human_trace_nutrient_status": "NOT_ESTABLISHED_AS_ESSENTIAL_HUMAN_NUTRIENT",
+      "materials_and_technology_roles": [
+        "Nd-Fe-B permanent magnets",
+        "Nd-doped glass and Nd:YAG laser materials",
+        "rare-earth supply-chain and recycling studies"
+      ],
+      "repository_path": "research/elements/lanthanides/ND_60_REFERENCE.json",
+      "source_ids": [
+        "CIAAW2024",
+        "NIST2019",
+        "RSC_ND60",
+        "RSC_OX2025"
+      ],
+      "safety_boundary": "Do not infer physiological cofactor, nutrient, supplement, peptide binding, vesicle cargo or mitochondrial delivery from materials applications."
+    },
+    {
+      "id": "PM61",
+      "record_id": "N001-PM61-REF-001",
+      "symbol": "Pm",
+      "name": "Promethium",
+      "atomic_number": 61,
+      "standard_atomic_weight": null,
+      "atomic_weight_note": "NO_STANDARD_ATOMIC_WEIGHT; radioactive element with no stable isotope",
+      "ground_state_electron_configuration": "[Xe] 4f5 6s2",
+      "common_oxidation_states": [
+        "+3"
+      ],
+      "notable_alternative_states": [],
+      "common_ion_context": "Ln3+ is the common trivalent lanthanide ion; oxidation state and complex speciation are ligand-, phase-, and redox-context dependent.",
+      "isotope_summary": "All known promethium isotopes are radioactive; no stable isotope and no CIAAW standard atomic weight. Any mass number must identify a specific radionuclide.",
+      "biological_role": "NO_KNOWN_ESSENTIAL_BIOLOGICAL_ROLE",
+      "human_trace_nutrient_status": "NOT_ESTABLISHED_AS_ESSENTIAL_HUMAN_NUTRIENT",
+      "materials_and_technology_roles": [
+        "radioisotope reference and controlled specialist applications"
+      ],
+      "repository_path": "research/elements/promethium/PROMETHIUM_REFERENCE.json",
+      "source_ids": [
+        "CIAAW2024",
+        "NIST2019",
+        "RSC_PM61",
+        "RSC_OX2025"
+      ],
+      "safety_boundary": "RADIOACTIVE_ELEMENT; no isotope production, handling, exposure, dosing or clinical instructions.",
+      "source_artifact_pr": 41,
+      "source_branch": "n001-promethium-pm61-reference-20261209",
+      "source_pr_url": "https://github.com/EkaDo-Ekasit/ekadonis-api/pull/41"
+    },
+    {
+      "id": "SM62",
+      "record_id": "N001-SM62-REF-001",
+      "symbol": "Sm",
+      "name": "Samarium",
+      "atomic_number": 62,
+      "standard_atomic_weight": "150.36(2)",
+      "atomic_weight_note": "CIAAW 2024 standard atomic weight",
+      "ground_state_electron_configuration": "[Xe] 4f6 6s2",
+      "common_oxidation_states": [
+        "+3"
+      ],
+      "notable_alternative_states": [
+        "+2 in suitable compounds/conditions"
+      ],
+      "common_ion_context": "Ln3+ is the common trivalent lanthanide ion; oxidation state and complex speciation are ligand-, phase-, and redox-context dependent.",
+      "isotope_summary": "Multiple naturally occurring isotopes; use isotope-specific source records for abundance and decay classification.",
+      "biological_role": "NO_KNOWN_ESSENTIAL_BIOLOGICAL_ROLE",
+      "human_trace_nutrient_status": "NOT_ESTABLISHED_AS_ESSENTIAL_HUMAN_NUTRIENT",
+      "materials_and_technology_roles": [
+        "Sm-Co permanent magnets",
+        "optical and laser host/dopant materials",
+        "neutron-absorbing material context"
+      ],
+      "repository_path": "research/elements/lanthanides/SM_62_REFERENCE.json",
+      "source_ids": [
+        "CIAAW2024",
+        "NIST2019",
+        "RSC_SM62",
+        "RSC_OX2025"
+      ],
+      "safety_boundary": "Do not infer physiological cofactor, nutrient, supplement, peptide binding, vesicle cargo or mitochondrial delivery from materials applications."
+    },
+    {
+      "id": "EU63",
+      "record_id": "N001-EU63-REF-001",
+      "symbol": "Eu",
+      "name": "Europium",
+      "atomic_number": 63,
+      "standard_atomic_weight": "151.964(1)",
+      "atomic_weight_note": "CIAAW 2024 standard atomic weight",
+      "ground_state_electron_configuration": "[Xe] 4f7 6s2",
+      "common_oxidation_states": [
+        "+3"
+      ],
+      "notable_alternative_states": [
+        "+2 in many compounds; Eu2+ and Eu3+ have distinct chemistry and luminescence"
+      ],
+      "common_ion_context": "Ln3+ is the common trivalent lanthanide ion; oxidation state and complex speciation are ligand-, phase-, and redox-context dependent.",
+      "isotope_summary": "Natural europium contains 151Eu and 153Eu; isotope abundances and nuclear properties require isotope-specific references.",
+      "biological_role": "NO_KNOWN_ESSENTIAL_BIOLOGICAL_ROLE",
+      "human_trace_nutrient_status": "NOT_ESTABLISHED_AS_ESSENTIAL_HUMAN_NUTRIENT",
+      "materials_and_technology_roles": [
+        "red/blue phosphors and luminescent materials",
+        "security inks and display materials",
+        "neutron-absorbing materials"
+      ],
+      "repository_path": "research/elements/lanthanides/EU_63_REFERENCE.json",
+      "source_ids": [
+        "CIAAW2024",
+        "NIST2019",
+        "RSC_EU63",
+        "RSC_OX2025"
+      ],
+      "safety_boundary": "Do not infer physiological cofactor, nutrient, supplement, peptide binding, vesicle cargo or mitochondrial delivery from materials applications."
+    },
+    {
+      "id": "GD64",
+      "record_id": "N001-GD64-REF-001",
+      "symbol": "Gd",
+      "name": "Gadolinium",
+      "atomic_number": 64,
+      "standard_atomic_weight": "157.249(2)",
+      "atomic_weight_note": "CIAAW 2024 standard atomic weight",
+      "ground_state_electron_configuration": "[Xe] 4f7 5d1 6s2",
+      "common_oxidation_states": [
+        "+3"
+      ],
+      "notable_alternative_states": [],
+      "common_ion_context": "Ln3+ is the common trivalent lanthanide ion; oxidation state and complex speciation are ligand-, phase-, and redox-context dependent.",
+      "isotope_summary": "Multiple naturally occurring isotopes; isotope-specific nuclear data must be separately sourced.",
+      "biological_role": "NO_KNOWN_ESSENTIAL_BIOLOGICAL_ROLE",
+      "human_trace_nutrient_status": "NOT_ESTABLISHED_AS_ESSENTIAL_HUMAN_NUTRIENT",
+      "materials_and_technology_roles": [
+        "magnetic materials and magnetocaloric research",
+        "gadolinium chelate compounds used as MRI contrast agents under clinical controls",
+        "neutron-absorbing materials"
+      ],
+      "repository_path": "research/elements/lanthanides/GD_64_REFERENCE.json",
+      "source_ids": [
+        "CIAAW2024",
+        "NIST2019",
+        "RSC_GD64",
+        "RSC_OX2025"
+      ],
+      "safety_boundary": "Distinguish free Gd3+ from tightly chelated gadolinium contrast compounds; no clinical use guidance."
+    },
+    {
+      "id": "TB65",
+      "record_id": "N001-TB65-REF-001",
+      "symbol": "Tb",
+      "name": "Terbium",
+      "atomic_number": 65,
+      "standard_atomic_weight": "158.925354(7)",
+      "atomic_weight_note": "CIAAW 2024 standard atomic weight",
+      "ground_state_electron_configuration": "[Xe] 4f9 6s2",
+      "common_oxidation_states": [
+        "+3"
+      ],
+      "notable_alternative_states": [
+        "+4 in selected compounds"
+      ],
+      "common_ion_context": "Ln3+ is the common trivalent lanthanide ion; oxidation state and complex speciation are ligand-, phase-, and redox-context dependent.",
+      "isotope_summary": "Naturally occurring terbium is represented by stable 159Tb; isotope-specific claims require a dedicated nuclear-data source.",
+      "biological_role": "NO_KNOWN_ESSENTIAL_BIOLOGICAL_ROLE",
+      "human_trace_nutrient_status": "NOT_ESTABLISHED_AS_ESSENTIAL_HUMAN_NUTRIENT",
+      "materials_and_technology_roles": [
+        "green phosphors and luminescent probes",
+        "magnetostrictive Tb-Dy-Fe materials (Terfenol-D family)",
+        "specialized magnet and optical materials"
+      ],
+      "repository_path": "research/elements/lanthanides/TB_65_REFERENCE.json",
+      "source_ids": [
+        "CIAAW2024",
+        "NIST2019",
+        "RSC_TB65",
+        "RSC_OX2025"
+      ],
+      "safety_boundary": "Do not infer physiological cofactor, nutrient, supplement, peptide binding, vesicle cargo or mitochondrial delivery from materials applications."
+    },
+    {
+      "id": "DY66",
+      "record_id": "N001-DY66-REF-001",
+      "symbol": "Dy",
+      "name": "Dysprosium",
+      "atomic_number": 66,
+      "standard_atomic_weight": "162.500(1)",
+      "atomic_weight_note": "CIAAW 2024 standard atomic weight",
+      "ground_state_electron_configuration": "[Xe] 4f10 6s2",
+      "common_oxidation_states": [
+        "+3"
+      ],
+      "notable_alternative_states": [
+        "+2/+4 in selected specialized compounds; +3 is the common assignment"
+      ],
+      "common_ion_context": "Ln3+ is the common trivalent lanthanide ion; oxidation state and complex speciation are ligand-, phase-, and redox-context dependent.",
+      "isotope_summary": "Multiple naturally occurring isotopes; isotope-specific abundance and decay classifications require a dedicated source.",
+      "biological_role": "NO_KNOWN_ESSENTIAL_BIOLOGICAL_ROLE",
+      "human_trace_nutrient_status": "NOT_ESTABLISHED_AS_ESSENTIAL_HUMAN_NUTRIENT",
+      "materials_and_technology_roles": [
+        "Nd-Fe-B magnet coercivity and high-temperature performance context",
+        "Tb-Dy-Fe magnetostrictive alloys",
+        "neutron-absorbing and optical materials"
+      ],
+      "repository_path": "research/elements/lanthanides/DY_66_REFERENCE.json",
+      "source_ids": [
+        "CIAAW2024",
+        "NIST2019",
+        "RSC_DY66",
+        "RSC_OX2025"
+      ],
+      "safety_boundary": "Do not infer physiological cofactor, nutrient, supplement, peptide binding, vesicle cargo or mitochondrial delivery from materials applications."
+    }
+  ],
+  "source_register": [
+    {
+      "id": "CIAAW2024",
+      "topic": "Standard atomic weights 2024, including no standard atomic weight for promethium",
+      "source": "CIAAW",
+      "url": "https://ciaaw.org/atomic-weights.htm",
+      "status": "SOURCE_REFERENCE"
+    },
+    {
+      "id": "NIST2019",
+      "topic": "Atomic numbers, ground-state configurations and atomic properties for lanthanides",
+      "source": "NIST Periodic Table",
+      "url": "https://www.nist.gov/system/files/documents/2019/07/10/nist_periodictable_june_2019-nocrop.pdf",
+      "status": "SOURCE_REFERENCE"
+    },
+    {
+      "id": "RSC_PR59",
+      "topic": "Praseodymium properties, uses and biological-role statement",
+      "source": "Royal Society of Chemistry",
+      "url": "https://periodic-table.rsc.org/element/59/Praseodymium",
+      "status": "SOURCE_REFERENCE"
+    },
+    {
+      "id": "RSC_ND60",
+      "topic": "Neodymium properties and applications",
+      "source": "Royal Society of Chemistry",
+      "url": "https://periodic-table.rsc.org/element/60/Neodymium",
+      "status": "SOURCE_REFERENCE"
+    },
+    {
+      "id": "RSC_PM61",
+      "topic": "Promethium properties, all-isotopes-radioactive and biological-role statement",
+      "source": "Royal Society of Chemistry",
+      "url": "https://periodic-table.rsc.org/element/61/",
+      "status": "SOURCE_REFERENCE"
+    },
+    {
+      "id": "RSC_SM62",
+      "topic": "Samarium properties, uses and biological-role statement",
+      "source": "Royal Society of Chemistry",
+      "url": "https://periodic-table.rsc.org/element/62/Samarium",
+      "status": "SOURCE_REFERENCE"
+    },
+    {
+      "id": "RSC_EU63",
+      "topic": "Europium properties, uses and biological-role statement",
+      "source": "Royal Society of Chemistry",
+      "url": "https://periodic-table.rsc.org/element/63/Europium",
+      "status": "SOURCE_REFERENCE"
+    },
+    {
+      "id": "RSC_GD64",
+      "topic": "Gadolinium properties, MRI chelate context and biological-role statement",
+      "source": "Royal Society of Chemistry",
+      "url": "https://periodic-table.rsc.org/element/64/",
+      "status": "SOURCE_REFERENCE"
+    },
+    {
+      "id": "RSC_TB65",
+      "topic": "Terbium properties, uses and biological-role statement",
+      "source": "Royal Society of Chemistry",
+      "url": "https://periodic-table.rsc.org/element/65/terbium",
+      "status": "SOURCE_REFERENCE"
+    },
+    {
+      "id": "RSC_DY66",
+      "topic": "Dysprosium properties, magnet applications and biological-role statement",
+      "source": "Royal Society of Chemistry",
+      "url": "https://periodic-table.rsc.org/element/66/dysprosium",
+      "status": "SOURCE_REFERENCE"
+    },
+    {
+      "id": "RSC_OX2025",
+      "topic": "Lanthanide electron configurations and common oxidation-state comparison",
+      "source": "Royal Society of Chemistry Advances review",
+      "url": "https://pubs.rsc.org/en/content/articlepdf/2025/ra/d5ra03126e",
+      "status": "SOURCE_REFERENCE"
+    }
+  ],
+  "limitations": [
+    "The common +3 ion is a chemical reference, not a statement that free Ln3+ circulates physiologically in humans.",
+    "No essential biological or nutritional role is assigned to these elements.",
+    "Oxidation-state availability depends on compound, ligand, phase and redox conditions.",
+    "No isotope abundance table is generated from memory; use nuclide-specific authoritative data before adding detailed isotope claims.",
+    "Material/optical applications do not imply human biological function."
+  ]
+}
