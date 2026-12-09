@@ -270,7 +270,11 @@
       "source_id": [
         "SRC_FT3_ENDOTEXT_METABOLISM"
       ],
-      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "from_node_id": "N001:NODE:T4_HORMONE",
+      "to_node_ids": [
+        "N001:NODE:T3_HORMONE"
+      ]
     },
     {
       "relationship_id": "N001:REL:FT3:002",
@@ -280,7 +284,11 @@
       "source_id": [
         "SRC_FT3_ENDOTEXT_METABOLISM"
       ],
-      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "from_node_id": "N001:NODE:T4_HORMONE",
+      "to_node_ids": [
+        "N001:NODE:REVERSE_T3"
+      ]
     },
     {
       "relationship_id": "N001:REL:FT3:003",
@@ -290,7 +298,11 @@
       "source_id": [
         "SRC_FT3_ENDOTEXT_CELLULAR_UPTAKE"
       ],
-      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "from_node_id": "N001:NODE:DIO2",
+      "to_node_ids": [
+        "N001:NODE:T3_HORMONE"
+      ]
     },
     {
       "relationship_id": "N001:REL:FT3:004",
@@ -300,7 +312,11 @@
       "source_id": [
         "SRC_FT3_ENDOTEXT_METABOLISM"
       ],
-      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "from_node_id": "N001:NODE:DIO3",
+      "to_node_ids": [
+        "N001:NODE:T3_HORMONE"
+      ]
     },
     {
       "relationship_id": "N001:REL:FT3:005",
@@ -310,7 +326,11 @@
       "source_id": [
         "SRC_FT3_NCBI_PHYSIOLOGY_2022"
       ],
-      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "from_node_id": "N001:NODE:T3_HORMONE",
+      "to_node_ids": [
+        "N001:NODE:THYROID_HORMONE_BINDING_PROTEINS"
+      ]
     },
     {
       "relationship_id": "N001:REL:FT3:006",
@@ -321,7 +341,11 @@
         "SRC_FT3_ATA_TESTS",
         "SRC_FT3_NCBI_PHYSIOLOGY_2022"
       ],
-      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "from_node_id": "N001:NODE:T3_HORMONE",
+      "to_node_ids": [
+        "N001:NODE:FT3"
+      ]
     },
     {
       "relationship_id": "N001:REL:FT3:007",
@@ -331,7 +355,11 @@
       "source_id": [
         "SRC_FT3_ENDOTEXT_CELLULAR_UPTAKE"
       ],
-      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "from_node_id": "N001:NODE:THYROID_HORMONE_TRANSPORTERS",
+      "to_node_ids": [
+        "N001:NODE:T3_HORMONE"
+      ]
     },
     {
       "relationship_id": "N001:REL:FT3:008",
@@ -341,7 +369,11 @@
       "source_id": [
         "SRC_FT3_NCBI_PHYSIOLOGY_2022"
       ],
-      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "from_node_id": "N001:NODE:T3_HORMONE",
+      "to_node_ids": [
+        "N001:NODE:THRA_THRB"
+      ]
     },
     {
       "relationship_id": "N001:REL:FT3:009",
@@ -352,7 +384,11 @@
         "SRC_FT3_ATA_TESTS",
         "SRC_FT3_ARUP_TESTING_2025"
       ],
-      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "from_node_id": "N001:NODE:HPT_AXIS",
+      "to_node_ids": [
+        "N001:NODE:T4_HORMONE"
+      ]
     },
     {
       "relationship_id": "N001:REL:FT3:010",
@@ -362,7 +398,11 @@
       "source_id": [
         "SRC_FT3_ATA_TESTS"
       ],
-      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "from_node_id": "N001:NODE:HPT_AXIS",
+      "to_node_ids": [
+        "N001:NODE:T3_HORMONE"
+      ]
     },
     {
       "relationship_id": "N001:REL:FT3:011",
@@ -373,7 +413,11 @@
         "SRC_FT3_ATA_LAB_REVIEW_2023",
         "SRC_FT3_ASSAY_RELIABILITY_2016"
       ],
-      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "from_node_id": "N001:NODE:FT3_ASSAY_LIMITATIONS",
+      "to_node_ids": [
+        "N001:NODE:FT3"
+      ]
     },
     {
       "relationship_id": "N001:REL:FT3:012",
@@ -383,7 +427,11 @@
       "source_id": [
         "SRC_FT3_ENDOTEXT_METABOLISM"
       ],
-      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "from_node_id": "N001:NODE:DIO1",
+      "to_node_ids": [
+        "N001:NODE:T3_HORMONE"
+      ]
     }
   ],
   "room_paths": [
