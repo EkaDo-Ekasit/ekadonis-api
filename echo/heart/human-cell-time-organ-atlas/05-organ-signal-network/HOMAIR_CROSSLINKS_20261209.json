@@ -383,14 +383,54 @@
       "species": "Homo sapiens"
     }
   ],
-  "relationships": [],
+  "relationships": [
+    {
+      "relationship_id": "N001:REL:HOMAIR:007",
+      "source_room": "05",
+      "from": "INSULIN_ASSAY",
+      "to": "FASTING_INSULIN",
+      "from_node_id": "N001:NODE:INSULIN_ASSAY",
+      "to_node_ids": [
+        "N001:NODE:FASTING_INSULIN"
+      ],
+      "relation_type": "DETERMINES_ANALYTICAL_INPUT_VALUE",
+      "normalized_relation_type": "DETERMINES_ANALYTICAL_INPUT_VALUE",
+      "source_id": [
+        "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "validation_notes": [
+        "General model or guideline relationship only; not patient-specific evidence or direct causality."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:HOMAIR:008",
+      "source_room": "05",
+      "from": "INSULIN_ASSAY",
+      "to": "HOMA1_IR",
+      "from_node_id": "N001:NODE:INSULIN_ASSAY",
+      "to_node_ids": [
+        "N001:NODE:HOMA1_IR"
+      ],
+      "relation_type": "ASSAY_VARIABILITY_AFFECTS_CROSS_STUDY_COMPARABILITY",
+      "normalized_relation_type": "ASSAY_VARIABILITY_AFFECTS_CROSS_STUDY_COMPARABILITY",
+      "source_id": [
+        "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "validation_notes": [
+        "General model or guideline relationship only; not patient-specific evidence or direct causality."
+      ],
+      "preserved_original": true
+    }
+  ],
   "source_ids": [
     "SRC_HOMA_MATTHEWS_1985_PMID3899825",
     "SRC_HOMA_LEVY_2004_USE_ABUSE",
-    "SRC_HOMA_IR_BIOMARKER_REVIEW_2024",
-    "SRC_OXFORD_HOMA_FAQ_2017",
-    "SRC_OXFORD_HOMA2_CALCULATOR_V224",
-    "SRC_INSULIN_ASSAY_STANDARDIZATION_2025_PMID40802520"
+    "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
   ],
   "cross_module_link": "N001:MODULE:HOMAIR_HBA1C",
   "guardrail": "HOMA-IR is a basal surrogate index, not a diabetes diagnosis; no universal cutoff; no MDP or EV-cargo inference."
