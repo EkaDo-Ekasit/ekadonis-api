@@ -146,3 +146,13 @@ See the governance charter for the complete action matrix and current observed s
 - [Assembly record](echo/heart/assembly/NEBULA_HEART_TIME_SYMPHONY_ASSEMBLED_2026-12-08.md) — six-layer research architecture and connector permission boundaries.
 - [Machine-readable system manifest](echo/heart/assembly/NEBULA_HEART_TIME_SYMPHONY_SYSTEM_MANIFEST_2026-12-08.json) — rooms, species firewall, temporal order, evidence classes and capability snapshot.
 - [Proposed species-firewall SQL addendum](supabase/schema/nebula_heart_echo_firewall_addendum_proposed.sql) — design only; not applied to Supabase.
+
+
+## Repository-wide room audit — 2026-12-09
+
+- [Read-only room audit specification and current inventory](docs/N001_REPOSITORY_ROOM_AUDIT_2026-12-09.md)
+- [Offline Python auditor](scripts/n001_repository_room_audit.py)
+- [Auditor tests](tests/test_n001_repository_room_audit.py)
+- [GitHub Actions audit workflow](.github/workflows/n001-repository-room-audit.yml)
+
+**Branch-state correction:** the `n001-bridge-live` string above is retained as historical repository metadata. The current audit work is isolated on `n001-repo-room-audit-20261209`; the lymphatic work remains on `n001-lymphatic-pathway-20261209`. Default branch `main` was not modified. This correction does not imply a live cross-platform sync or account-wide rollout.
