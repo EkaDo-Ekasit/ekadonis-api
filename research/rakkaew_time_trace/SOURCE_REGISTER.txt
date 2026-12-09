@@ -1,0 +1,36 @@
+RAK KAEW TIME-TRACE — SOURCE REGISTER
+Observation date: 2026-12-09
+Scope: public web sources only; no Foundation account or private records accessed.
+
+S1 | OFFICIAL WEBSITE
+URL: https://www.rakkaew.org/
+Opened page snapshot:
+- Foundation purpose: experiential learning and student projects addressing economic, social and environmental issues aligned with SDGs.
+- News & Activities visible entries:
+  * Enactus World Cup 2025 — 29/09/2025 11:35
+  * Donation announcement (1,000,000 THB) — 07/08/2025 10:38
+  * Chulalongkorn University National Exposition 2025 result — 27/06/2025 14:32
+  * Thailand Student Ambassadors & Volunteer Enactus World Cup — 20/05/2025 11:25
+Evidence status: SOURCE_OBSERVED (page snapshot); not independent confirmation.
+Source reference: web open snapshot lines 90-135 in conversation source turn760613view0.
+
+S2 | OFFICIAL PROJECT PAGE
+URL: https://www.rakkaew.org/our-project/
+Observed: Rakkaew–Enactus program supports universities, students and faculty to develop community projects; page describes objectives and Enactus activities.
+Evidence status: SOURCE_OBSERVED.
+Source reference: web open snapshot lines 95-129 in conversation source turn760613view2.
+
+S3 | OFFICIAL NEWS CATEGORY — SEARCH INDEX SNAPSHOT
+URL: https://www.rakkaew.org/category/news-activities/
+Search-index observation:
+- Enactus Thailand: National Exposition 2026 — 29/09/2026 15:11
+- Enactus World Cup 2025 — 29/09/2025 11:35
+Evidence status: CONFLICT / HOLD pending fresh direct page observation.
+Reason: the opened homepage snapshot displayed a different 2025 list and did not display the 2026 item. Do not replace S1 with S3 or infer why they differ.
+Source reference: search result turn183179search5 and turn183179search0.
+
+RULES
+- A web index timestamp is not necessarily the event start time; preserve its field meaning as published/posted timestamp unless the page explicitly states event start.
+- Do not infer a time for date-only events.
+- Do not infer official affiliation, authorization, or endorsement of this prototype.
+- Do not import donor names, bank data, student personal data, phone numbers or private contact details into the ledger.
