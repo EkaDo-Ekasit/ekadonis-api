@@ -1,0 +1,492 @@
+{
+  "schema": "N001_ION_TRACE_ELEMENT_MATRIX",
+  "record_id": "N001-ION-MATRIX-001",
+  "status": "REFERENCE_ONLY",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "governance": [
+    "ADD_MORE_NEVER_ERASE",
+    "VERIFY_BEFORE_INTEGRATION",
+    "USER_PROVIDED_NOT_EQUAL_VERIFIED",
+    "UNKNOWN_SOURCE_HOLD"
+  ],
+  "purpose": "Evidence-linked cross-reference for manganese, iron(II), zinc(II), and calcium(II), focusing on MnSOD, mitochondrial redox, enzyme cofactors, and mineral homeostasis.",
+  "scope": {
+    "included": [
+      "Mn",
+      "Mn2+",
+      "Mn3+",
+      "Fe2+",
+      "Fe3+",
+      "Zn2+",
+      "Ca2+",
+      "MnSOD/SOD2",
+      "Fe-SOD",
+      "Cu/Zn-SOD/SOD1",
+      "iron-sulfur proteins",
+      "metalloproteins",
+      "calcium-phosphate-bone homeostasis"
+    ],
+    "excluded": [
+      "supplement recommendations",
+      "clinical diagnosis",
+      "dose-response claims without source-specific evidence",
+      "chemical preparation or extraction",
+      "inferred peptide-metal binding",
+      "assumed organelle delivery routes"
+    ]
+  },
+  "element_nodes": [
+    {
+      "id": "MN",
+      "record_id": "N001-MN-REF-001",
+      "species": [
+        "Mn",
+        "Mn2+",
+        "Mn3+"
+      ],
+      "primary_biology": [
+        "MnSOD/SOD2 cofactor",
+        "arginase",
+        "pyruvate carboxylase and other Mn-dependent/activated enzymes",
+        "bone/cartilage enzyme processes"
+      ],
+      "homeostasis": [
+        "intestinal uptake",
+        "SLC39A8/SLC39A14-associated uptake pathways",
+        "SLC30A10-associated efflux",
+        "hepatobiliary handling"
+      ],
+      "redox": "Mn cycles between Mn2+ and Mn3+ in the MnSOD catalytic site; total manganese is not free Mn2+.",
+      "repository_path": "research/elements/manganese/MANGANESE_REFERENCE.json",
+      "pull_request": 33
+    },
+    {
+      "id": "FE2",
+      "record_id": "N001-FE2-REF-001",
+      "species": [
+        "Fe2+",
+        "Fe3+"
+      ],
+      "primary_biology": [
+        "heme proteins including hemoglobin/myoglobin",
+        "iron-sulfur cluster proteins",
+        "Fe-dependent enzymes",
+        "Fe-SOD in organisms that express it"
+      ],
+      "homeostasis": [
+        "transferrin transport",
+        "ferritin/hemosiderin storage",
+        "hepcidin-ferroportin regulation"
+      ],
+      "redox": "Fe2+/Fe3+ redox cycling supports electron transfer and oxygen chemistry; labile Fe2+ can catalyze Fenton chemistry in the presence of H2O2.",
+      "repository_path": "research/ions/iron/FE2_FERROUS_IRON_REFERENCE.json",
+      "pull_request": 31
+    },
+    {
+      "id": "ZN2",
+      "record_id": "N001-ZN2-REF-001",
+      "species": [
+        "Zn2+"
+      ],
+      "primary_biology": [
+        "catalytic and structural metalloprotein cofactor",
+        "Cu/Zn-SOD (SOD1) structural/catalytic metal pair",
+        "protein/DNA binding domains"
+      ],
+      "homeostasis": [
+        "ZIP/SLC39 uptake",
+        "ZnT/SLC30 transport",
+        "metallothionein buffering"
+      ],
+      "redox": "Zn2+ is redox-inert under ordinary physiological conditions; it is not the redox-cycling metal in SOD1.",
+      "repository_path": "research/ions/zinc/ZINC_ION_ZN2_REFERENCE.json",
+      "pull_request": 30
+    },
+    {
+      "id": "CA2",
+      "record_id": "N001-CA2-REF-001",
+      "species": [
+        "Ca2+"
+      ],
+      "primary_biology": [
+        "intracellular second messenger",
+        "neuromuscular function and coagulation",
+        "bone mineral as hydroxyapatite",
+        "calmodulin and calcium-binding proteins"
+      ],
+      "homeostasis": [
+        "PTH",
+        "calcitriol/vitamin D",
+        "calcitonin",
+        "intestine-kidney-bone axis",
+        "PMCA/SERCA/NCX at cellular level"
+      ],
+      "redox": "Ca2+ is not a redox cofactor for MnSOD; calcium signaling and mitochondrial calcium handling are separate contextual links.",
+      "repository_path": "research/ions/calcium/CA2_CALCIUM_ION_REFERENCE.json",
+      "pull_request": 32
+    }
+  ],
+  "enzyme_cofactor_matrix": [
+    {
+      "enzyme": "MnSOD / SOD2",
+      "metal": "Mn",
+      "compartment": "mitochondrial matrix in mammalian cells",
+      "function": "dismutates superoxide to oxygen and hydrogen peroxide",
+      "evidence_status": "EVIDENCE_SUPPORTED",
+      "critical_caveat": "Iron mis-metallation can yield inactive SOD2; do not assume Fe2+ substitutes for Mn in human MnSOD."
+    },
+    {
+      "enzyme": "Fe-SOD",
+      "metal": "Fe",
+      "compartment": "organism- and compartment-dependent; prominent in many microbes and some photosynthetic systems",
+      "function": "superoxide dismutation",
+      "evidence_status": "EVIDENCE_SUPPORTED",
+      "critical_caveat": "Different SOD isoform and cognate metal; not the same enzyme as mammalian SOD2."
+    },
+    {
+      "enzyme": "Cu/Zn-SOD / SOD1",
+      "metal": "Cu and Zn",
+      "compartment": "mainly cytosol; also mitochondrial intermembrane-space pool",
+      "function": "superoxide dismutation; Cu catalytic, Zn structural/stabilizing",
+      "evidence_status": "EVIDENCE_SUPPORTED",
+      "critical_caveat": "Zn alone is not the complete SOD1 cofactor pair."
+    },
+    {
+      "enzyme": "Arginase",
+      "metal": "Mn",
+      "compartment": "cytosol/mitochondria depending on isoform and tissue",
+      "function": "urea-cycle/arginine metabolism",
+      "evidence_status": "EVIDENCE_SUPPORTED",
+      "critical_caveat": "Isoform and species context matter."
+    },
+    {
+      "enzyme": "Iron-sulfur proteins",
+      "metal": "Fe-S clusters",
+      "compartment": "mitochondria and other cellular compartments",
+      "function": "electron transfer and enzyme catalysis",
+      "evidence_status": "EVIDENCE_SUPPORTED",
+      "critical_caveat": "Cluster-bound iron is not equivalent to a freely exchangeable Fe2+ pool."
+    },
+    {
+      "enzyme": "Representative zinc metalloproteins",
+      "metal": "Zn2+",
+      "compartment": "enzyme-specific",
+      "function": "catalytic Lewis-acid chemistry and/or structural stabilization",
+      "evidence_status": "EVIDENCE_SUPPORTED",
+      "critical_caveat": "Zinc's role is protein-specific and not interchangeable with Mn or Fe."
+    },
+    {
+      "enzyme": "Calcium-binding proteins",
+      "metal": "Ca2+",
+      "compartment": "cytosol, extracellular space and organelle-specific",
+      "function": "signal decoding and regulation; calcium also forms bone mineral",
+      "evidence_status": "EVIDENCE_SUPPORTED",
+      "critical_caveat": "Treat Ca2+ primarily as signaling/mineral ion here, not as a general substitute metal cofactor."
+    }
+  ],
+  "crosslink_edges": [
+    {
+      "from": "MN",
+      "to": "FE2",
+      "topic": "SOD metal specificity and mitochondrial redox",
+      "relationship": "MnSOD/SOD2 requires cognate Mn for normal activity; iron can mis-metalate and inactivate it. Fe-SOD is a distinct enzyme family; limited cambialistic exceptions occur in some organisms.",
+      "evidence_status": "EVIDENCE_SUPPORTED",
+      "confidence_basis": "review and mechanistic literature",
+      "source_ids": [
+        "turn457099search0",
+        "turn457099search6",
+        "turn457099search10",
+        "turn457099search4"
+      ],
+      "hold_boundary": "Do not generalize bacterial cambialistic SODs to human SOD2."
+    },
+    {
+      "from": "MN",
+      "to": "FE2",
+      "topic": "Transport and homeostasis",
+      "relationship": "Manganese and iron have overlapping aspects of transport/homeostatic biology; transporter usage and competition are tissue-, transporter-, and nutritional-context-dependent.",
+      "evidence_status": "EVIDENCE_SUPPORTED_WITH_CONTEXT",
+      "source_ids": [
+        "turn457099search12",
+        "turn457099search8"
+      ],
+      "hold_boundary": "Do not infer an individual patient's Mn/Fe status or a universal competition effect."
+    },
+    {
+      "from": "MN",
+      "to": "ZN2",
+      "topic": "Metalloproteome and cofactor specificity",
+      "relationship": "Mn and Zn are regulated transition-metal cofactors in distinct metalloproteins; Zn is redox-inert in normal physiology while Mn can participate in redox catalysis in MnSOD.",
+      "evidence_status": "EVIDENCE_SUPPORTED",
+      "source_ids": [
+        "turn457099search2",
+        "turn457099search3",
+        "turn457099search8"
+      ],
+      "hold_boundary": "No general substitution or supplementation interaction is inferred."
+    },
+    {
+      "from": "MN",
+      "to": "CA2",
+      "topic": "Bone and mineral biology",
+      "relationship": "Mn-dependent enzyme systems contribute to bone/cartilage biology; Ca and phosphate are the principal mineral constituents regulated through intestine, kidney, bone and endocrine feedback.",
+      "evidence_status": "EVIDENCE_SUPPORTED_FOR_SEPARATE_ROLES",
+      "source_ids": [
+        "turn457099search11",
+        "turn836240search2",
+        "turn836240search5"
+      ],
+      "hold_boundary": "A shared bone context does not establish direct Mn-Ca transport competition or a quantitative interaction."
+    },
+    {
+      "from": "FE2",
+      "to": "ZN2",
+      "topic": "Distinct metalloprotein functions",
+      "relationship": "Iron supports redox-active heme/Fe-S chemistry; zinc commonly supports catalytic and structural roles and is redox-inert under physiological conditions.",
+      "evidence_status": "EVIDENCE_SUPPORTED",
+      "source_ids": [
+        "turn457099search8",
+        "turn457099search2"
+      ],
+      "hold_boundary": "Do not infer that Zn can replace iron in heme or Fe-S proteins."
+    },
+    {
+      "from": "CA2",
+      "to": "FE2",
+      "topic": "Systemic mineral/metal homeostasis",
+      "relationship": "Both are regulated nutrients with distinct transport, storage, and endocrine/iron-regulatory pathways; this matrix does not assert a direct physiological substitution.",
+      "evidence_status": "EVIDENCE_SUPPORTED_FOR_DISTINCT_SYSTEMS",
+      "source_ids": [
+        "turn836240search12",
+        "turn836240search2"
+      ],
+      "hold_boundary": "Dietary co-ingestion effects require specific controlled evidence and are not generalized here."
+    },
+    {
+      "from": "CA2",
+      "to": "ZN2",
+      "topic": "Mineral homeostasis",
+      "relationship": "Calcium and zinc have distinct homeostatic systems; both occur in bone and tissues, but their regulation and functions are not interchangeable.",
+      "evidence_status": "EVIDENCE_SUPPORTED_FOR_DISTINCT_SYSTEMS",
+      "source_ids": [
+        "turn836240search13",
+        "turn836240search2"
+      ],
+      "hold_boundary": "No general direct Ca-Zn antagonism or absorption rule is asserted."
+    }
+  ],
+  "mitochondrial_redox_model": {
+    "source": "electron transport chain and other cellular oxidant-generating systems",
+    "species": [
+      "superoxide O2•−",
+      "hydrogen peroxide H2O2"
+    ],
+    "step_1": "MnSOD/SOD2 uses active-site Mn2+/Mn3+ cycling to dismutate superoxide into O2 and H2O2.",
+    "step_2": "Peroxiredoxin/thioredoxin, glutathione peroxidases, and catalase systems contribute to H2O2 removal depending on compartment and cell type.",
+    "iron_boundary": "Labile Fe2+ can promote hydroxyl-radical formation from H2O2 through Fenton chemistry; this is a context-dependent reaction, not a claim that all cellular iron is harmful.",
+    "zinc_boundary": "Zn2+ does not perform the redox cycle in Cu/Zn-SOD; copper is the catalytic redox metal and zinc supports structural stability.",
+    "calcium_boundary": "Ca2+ modulates signaling and mitochondrial metabolism in context-dependent ways but is not the catalytic metal of MnSOD.",
+    "source_ids": [
+      "turn457099search5",
+      "turn457099search7",
+      "turn457099search10",
+      "turn457099search14",
+      "turn457099search8"
+    ]
+  },
+  "mineral_homeostasis_model": {
+    "calcium_axis": [
+      "intestine",
+      "kidney",
+      "bone",
+      "PTH",
+      "calcitriol",
+      "calcitonin",
+      "phosphate",
+      "CaSR"
+    ],
+    "iron_axis": [
+      "intestinal absorption",
+      "transferrin",
+      "ferritin/hemosiderin",
+      "hepcidin",
+      "ferroportin"
+    ],
+    "zinc_axis": [
+      "intestinal absorption",
+      "ZIP/SLC39 importers",
+      "ZnT/SLC30 exporters",
+      "metallothionein"
+    ],
+    "manganese_axis": [
+      "intestinal uptake",
+      "SLC39A8/SLC39A14-associated transport",
+      "SLC30A10 efflux",
+      "hepatobiliary excretion"
+    ],
+    "evidence_status": "EVIDENCE_SUPPORTED_AS_DISTINCT_HOMEOSTATIC_AXES",
+    "source_ids": [
+      "turn836240search2",
+      "turn836240search5",
+      "turn836240search12",
+      "turn836240search13",
+      "turn457099search12",
+      "turn457099search14"
+    ]
+  },
+  "crosslink_targets": [
+    {
+      "room": "M01",
+      "topic": "cellular physiology",
+      "link_policy": "reference-only"
+    },
+    {
+      "room": "M02",
+      "topic": "mitochondria / MnSOD / redox",
+      "link_policy": "evidence-linked; no inferred delivery"
+    },
+    {
+      "room": "M03",
+      "topic": "enzyme cofactors / metalloproteome",
+      "link_policy": "species- and enzyme-specific"
+    },
+    {
+      "room": "M04",
+      "topic": "archive and provenance",
+      "link_policy": "preserve source records and lineage"
+    },
+    {
+      "room": "M05",
+      "topic": "mineral and metabolic physiology",
+      "link_policy": "separate Ca-phosphate homeostasis from trace-metal cofactor biology"
+    },
+    {
+      "room": "M06",
+      "topic": "organismal and organ-level exploration",
+      "link_policy": "no diagnosis or causal disease claims"
+    }
+  ],
+  "source_register": [
+    {
+      "id": "turn457099search0",
+      "topic": "Mn vs Fe competition and SOD metal specificity",
+      "source": "PMC review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3340200/"
+    },
+    {
+      "id": "turn457099search6",
+      "topic": "Mitochondrial iron mis-metallation of MnSOD",
+      "source": "PMC mechanistic review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2755670/"
+    },
+    {
+      "id": "turn457099search10",
+      "topic": "Human MnSOD catalytic Mn2+/Mn3+ cycle",
+      "source": "PMC review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5836015/"
+    },
+    {
+      "id": "turn457099search5",
+      "topic": "MnSOD, superoxide, H2O2 and Fenton context",
+      "source": "PMC review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9208312/"
+    },
+    {
+      "id": "turn457099search8",
+      "topic": "Metal speciation; Fe/Mn/Zn biological roles",
+      "source": "PMC review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3851752/"
+    },
+    {
+      "id": "turn457099search12",
+      "topic": "Iron and manganese transport in mammalian systems",
+      "source": "PubMed review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33091506/"
+    },
+    {
+      "id": "turn457099search14",
+      "topic": "Mitochondrial metal transport",
+      "source": "PMC review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8305404/"
+    },
+    {
+      "id": "turn457099search2",
+      "topic": "Metalloproteome and cognate cofactors",
+      "source": "Chemical Reviews",
+      "url": "https://pubs.acs.org/doi/10.1021/acs.chemrev.4c00264"
+    },
+    {
+      "id": "turn836240search2",
+      "topic": "Calcium homeostasis",
+      "source": "NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK482128/"
+    },
+    {
+      "id": "turn836240search5",
+      "topic": "Calcium, kidney, gut and bone physiology",
+      "source": "NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK557683/"
+    },
+    {
+      "id": "turn836240search12",
+      "topic": "Iron storage, transferrin and hepcidin",
+      "source": "NIH ODS",
+      "url": "https://ods.od.nih.gov/factsheets/iron-healthprofessional/"
+    },
+    {
+      "id": "turn836240search13",
+      "topic": "Zinc biology and status limitations",
+      "source": "NIH ODS",
+      "url": "https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/"
+    },
+    {
+      "id": "turn457099search11",
+      "topic": "Manganese physiology and homeostasis",
+      "source": "Cell Discovery review 2026",
+      "url": "https://www.nature.com/articles/s41421-026-00894-5"
+    }
+  ],
+  "source_artifacts": [
+    {
+      "record_id": "N001-MN-REF-001",
+      "path": "research/elements/manganese/MANGANESE_REFERENCE.json",
+      "pull_request": 33,
+      "branch": "n001-manganese-reference-20261209"
+    },
+    {
+      "record_id": "N001-FE2-REF-001",
+      "path": "research/ions/iron/FE2_FERROUS_IRON_REFERENCE.json",
+      "pull_request": 31,
+      "branch": "n001-ferrous-iron-reference-20261209"
+    },
+    {
+      "record_id": "N001-ZN2-REF-001",
+      "path": "research/ions/zinc/ZINC_ION_ZN2_REFERENCE.json",
+      "pull_request": 30,
+      "branch": "n001-zinc-ion-reference-20261209"
+    },
+    {
+      "record_id": "N001-CA2-REF-001",
+      "path": "research/ions/calcium/CA2_CALCIUM_ION_REFERENCE.json",
+      "pull_request": 32,
+      "branch": "n001-calcium-ion-reference-20261209"
+    }
+  ],
+  "validation_rules": [
+    "All four source JSON artifacts must parse before an integration release.",
+    "Each edge must include a topic, evidence status, source IDs, and a hold boundary.",
+    "Do not merge total element concentration with free-ion concentration or protein-bound metal.",
+    "Do not infer clinical status from a single biomarker.",
+    "Synthetic test fixtures must remain separate from measured data.",
+    "No direct peptide-metal binding, vesicle cargo, mitochondrial delivery, or causal disease mechanism without direct evidence."
+  ],
+  "safety_exclusions": [
+    "NO_SUPPLEMENT_DOSING",
+    "NO_CLINICAL_DIAGNOSIS",
+    "NO_CHEMICAL_PREPARATION_OR_EXTRACTION",
+    "NO_PHYSICAL_LAB_EXECUTION",
+    "NO_UNSUPPORTED_CAUSAL_CLAIMS"
+  ],
+  "status_note": "This matrix is a source-linked reference/index. Four source artifacts currently reside on separate open pull-request branches; their cross-links become part of the integrated base only after those PRs are reviewed and merged."
+}
