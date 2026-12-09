@@ -1,1 +1,1 @@
-experiment_id\tquestion\thypothesis\tevidence_snapshot\tinclusion_criteria\tbaseline_commit\tcandidate_commit\texact_command\tenvironment\tseed\tprimary_metric\tbaseline_value\tcandidate_value\tstatus\traw_log_path\treviewer\tlimitations\ttimestamp\tnotes\n
+experiment_id	question	hypothesis	evidence_snapshot	inclusion_criteria	baseline_commit	candidate_commit	exact_command	environment	seed	primary_metric	baseline_value	candidate_value	status	raw_log_path	reviewer	limitations	timestamp	notes
