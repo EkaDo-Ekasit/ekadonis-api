@@ -1,0 +1,247 @@
+{
+  "schema": "N001_ELEMENT_TOXICOLOGY_REFERENCE",
+  "record_id": "N001-PB82-REF-001",
+  "title": "Lead (Pb) Element and Toxicology Reference",
+  "status": "REFERENCE_ONLY",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "identity": {
+    "name": "Lead",
+    "symbol": "Pb",
+    "atomic_number": 82,
+    "category": "post-transition metal",
+    "common_oxidation_states": [
+      "0",
+      "+2",
+      "+4"
+    ],
+    "cas_number": "7439-92-1"
+  },
+  "species_firewall": [
+    {
+      "species": "Pb(0)",
+      "meaning": "elemental lead metal",
+      "status": "DISTINCT_SPECIES"
+    },
+    {
+      "species": "Pb(II)",
+      "meaning": "lead(II) oxidation state; common inorganic lead species",
+      "status": "DISTINCT_SPECIES"
+    },
+    {
+      "species": "Pb(IV)",
+      "meaning": "lead(IV) oxidation state; distinct chemical species",
+      "status": "DISTINCT_SPECIES"
+    },
+    {
+      "species": "inorganic lead compounds",
+      "meaning": "compound-specific lead salts/oxides; properties and bioavailability vary",
+      "status": "COMPOUND_CLASS"
+    },
+    {
+      "species": "organic lead compounds",
+      "meaning": "organolead compounds; toxicokinetics differ from inorganic lead",
+      "status": "COMPOUND_CLASS"
+    },
+    {
+      "species": "blood lead",
+      "meaning": "measured lead concentration in whole blood; exposure biomarker, not chemical species",
+      "status": "BIOMARKER"
+    }
+  ],
+  "biological_status": {
+    "essentiality": "No known physiological function; lead is a toxicant, not an essential nutrient or enzyme cofactor.",
+    "distribution": "Absorbed lead circulates in blood and distributes to soft tissues including brain, liver and kidney; substantial cumulative stores occur in bone and teeth.",
+    "persistence": "Lead can persist in bone for years to decades and may be remobilized into blood, including during pregnancy.",
+    "exposure_routes": [
+      "ingestion of contaminated dust, soil, water or food",
+      "inhalation of contaminated particles or fumes, especially occupationally"
+    ],
+    "key_vulnerable_groups": [
+      "fetuses",
+      "infants and young children",
+      "pregnant people",
+      "workers with occupational exposure"
+    ]
+  },
+  "toxicology": {
+    "target_systems": [
+      "developing central nervous system",
+      "hematological system and heme synthesis",
+      "kidney",
+      "cardiovascular system",
+      "reproductive and developmental systems"
+    ],
+    "mechanisms": [
+      "mimics or interferes with calcium-dependent signaling and transport",
+      "can interact with zinc- and iron-dependent biological systems; does not make lead a substitute nutrient",
+      "binds sulfhydryl-containing proteins and disrupts selected enzymes",
+      "interferes with heme biosynthesis and can contribute to anemia",
+      "promotes oxidative stress and inflammation"
+    ],
+    "clinical_boundary": "Effects are multisystem and may be subclinical; symptoms alone cannot confirm or exclude exposure.",
+    "safe_threshold": "No blood lead concentration is known to be without harmful effects; population reference values are not safety thresholds."
+  },
+  "laboratory_reference": {
+    "primary_exposure_biomarker": "Venous whole-blood lead concentration (BLL)",
+    "interpretation": "Interpret using current jurisdiction-specific clinical/public-health guidance, age, pregnancy status, exposure history and laboratory method.",
+    "complementary_assessment": [
+      "CBC and relevant hematological indices",
+      "renal function when clinically indicated",
+      "exposure history and environmental source assessment"
+    ],
+    "limitations": [
+      "BLL reflects circulating/recent exposure and redistribution; it is not a complete measure of cumulative body burden.",
+      "Hair and urine lead are not interchangeable with validated venous BLL for routine exposure assessment.",
+      "A single result does not identify the exposure source.",
+      "Population reference values must not be presented as safe levels."
+    ]
+  },
+  "homeostasis_and_crosslinks": {
+    "calcium": {
+      "relationship": "Lead can mimic/interfere with calcium at binding sites and signaling/transport systems.",
+      "evidence_status": "SUPPORTED",
+      "boundary": "Do not infer that calcium supplementation treats lead exposure or that all calcium pathways are affected identically."
+    },
+    "iron": {
+      "relationship": "Lead disrupts heme biosynthesis; iron status can influence susceptibility/absorption in some contexts.",
+      "evidence_status": "SUPPORTED",
+      "boundary": "Do not infer iron supplementation or diagnose iron deficiency from a BLL."
+    },
+    "zinc": {
+      "relationship": "Lead can interact with zinc-binding proteins and metal-dependent enzymes.",
+      "evidence_status": "SUPPORTED",
+      "boundary": "Do not infer zinc is an antidote or that Pb and Zn are universally interchangeable."
+    },
+    "manganese": {
+      "relationship": "Potential interactions require pathway- and transporter-specific evidence.",
+      "evidence_status": "UNKNOWN_HOLD",
+      "boundary": "No generalized Pb-Mn competition claim without a directly relevant source."
+    }
+  },
+  "prevention_and_public_health": {
+    "principle": "Identify and eliminate/reduce the exposure source; prevent take-home contamination; use competent environmental and occupational assessment.",
+    "source_categories": [
+      "lead paint and contaminated household dust",
+      "contaminated soil and water/plumbing components",
+      "battery manufacture/recycling",
+      "mining and smelting",
+      "industrial processes and electronic-waste recycling",
+      "lead-containing ceramics, pigments and selected consumer/traditional products"
+    ],
+    "boundary": "This reference does not provide remediation procedures, chemical handling instructions, smelting/recycling steps, or exposure-generating experiments."
+  },
+  "governance": [
+    "ADD_MORE_NEVER_ERASE",
+    "VERIFY_BEFORE_INTEGRATION",
+    "USER_PROVIDED_NOT_EQUAL_VERIFIED",
+    "UNKNOWN_SOURCE_HOLD",
+    "SYNTHETIC_DATA_SEPARATE_FROM_MEASURED_DATA",
+    "SIMULATION_ONLY"
+  ],
+  "safety_exclusions": [
+    "NO_LEAD_EXTRACTION_OR_REFINING",
+    "NO_SMELTING_OR_RECYCLING_INSTRUCTIONS",
+    "NO_LEAD_COMPOUND_SYNTHESIS_OR_PREPARATION",
+    "NO_EXPOSURE_GENERATION_OR_DOSE_CALCULATION",
+    "NO_HOME_REMEDIATION_PROTOCOL",
+    "NO_CHELATION_OR_TREATMENT_DOSING",
+    "NO_DIAGNOSIS_FROM_SYMPTOMS_OR_SINGLE_MARKER",
+    "NO_BIOLOGICAL_OR_CLINICAL_EXECUTION"
+  ],
+  "source_register": [
+    {
+      "id": "WHO-LEAD-2026",
+      "organization": "World Health Organization",
+      "title": "Lead poisoning and health",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/lead-poisoning-and-health",
+      "supports": [
+        "multisystem toxicity",
+        "exposure routes",
+        "bone storage",
+        "no known safe exposure level"
+      ]
+    },
+    {
+      "id": "WHO-QA-LEAD-2024",
+      "organization": "World Health Organization",
+      "title": "Chemical safety: Lead poisoning",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/chemical-safety-lead-poisoning",
+      "supports": [
+        "sources and routes",
+        "clinical assessment context",
+        "exposure prevention"
+      ]
+    },
+    {
+      "id": "ATSDR-TOX-LEAD",
+      "organization": "ATSDR / CDC",
+      "title": "Toxicological Profile for Lead",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK575285/",
+      "supports": [
+        "mechanisms of toxicity",
+        "calcium/zinc/iron mimicry context",
+        "body burden and blood lead limitations"
+      ]
+    },
+    {
+      "id": "ATSDR-MMG-LEAD",
+      "organization": "ATSDR / CDC",
+      "title": "Medical Management Guidelines for Lead",
+      "url": "https://wwwn.cdc.gov/TSP/MMG/MMGDetails.aspx?mmgid=1203&toxid=22",
+      "supports": [
+        "oxidation states",
+        "heme synthesis",
+        "calcium interference",
+        "target systems"
+      ]
+    },
+    {
+      "id": "CDC-BLL-2024",
+      "organization": "CDC / NIOSH",
+      "title": "Blood Lead Level Guidance",
+      "url": "https://www.cdc.gov/niosh/lead/bll-reference/",
+      "supports": [
+        "blood lead biomarker",
+        "occupational interpretation context"
+      ]
+    },
+    {
+      "id": "NIEHS-LEAD",
+      "organization": "National Institute of Environmental Health Sciences",
+      "title": "Lead",
+      "url": "https://www.niehs.nih.gov/health/topics/agents/lead",
+      "supports": [
+        "health effects",
+        "exposure pathways",
+        "population reference value caveat"
+      ]
+    }
+  ],
+  "crosslink_targets": [
+    {
+      "module": "N001 Ion & Trace Element Matrix",
+      "target": "Ca2+",
+      "relationship": "toxic mimicry / calcium signaling interference",
+      "status": "SUPPORTED"
+    },
+    {
+      "module": "N001 Ion & Trace Element Matrix",
+      "target": "Fe2+",
+      "relationship": "heme biosynthesis / iron status context",
+      "status": "SUPPORTED"
+    },
+    {
+      "module": "N001 Ion & Trace Element Matrix",
+      "target": "Zn2+",
+      "relationship": "metal-binding proteins / enzyme interactions",
+      "status": "SUPPORTED"
+    },
+    {
+      "module": "N001 Ion & Trace Element Matrix",
+      "target": "Mn",
+      "relationship": "pathway-specific interaction not established here",
+      "status": "UNKNOWN_HOLD"
+    }
+  ]
+}
