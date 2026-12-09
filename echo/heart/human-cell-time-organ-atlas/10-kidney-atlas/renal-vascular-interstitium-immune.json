@@ -1,0 +1,70 @@
+{
+  "schema": "N001_RENAL_VASCULAR_INTERSTITIUM_IMMUNE",
+  "species": "Homo sapiens",
+  "mode": "SIMULATION_ONLY",
+  "microvascular_beds": [
+    {
+      "id": "KID-VASC-GLOM",
+      "name": "Glomerular capillary network",
+      "role": "ultrafiltration_interface"
+    },
+    {
+      "id": "KID-VASC-PERI",
+      "name": "Peritubular capillaries",
+      "role": "cortical_tubular_exchange_and_reabsorption_support"
+    },
+    {
+      "id": "KID-VASC-VASA",
+      "name": "Vasa recta",
+      "role": "medullary_countercurrent_exchange_and_oxygen_delivery"
+    }
+  ],
+  "interstitial_components": [
+    {
+      "id": "KID-INT-ECM",
+      "name": "Extracellular matrix",
+      "role": "structural_and_signaling_scaffold"
+    },
+    {
+      "id": "KID-INT-FIB",
+      "name": "Fibroblast/stromal populations",
+      "role": "matrix_turnover_and_paracrine_signaling"
+    },
+    {
+      "id": "KID-INT-EPO",
+      "name": "EPO-producing interstitial cell subset",
+      "role": "oxygen-sensitive erythropoietin production",
+      "caveat": "Not all stromal cells are EPO-producing."
+    },
+    {
+      "id": "KID-INT-PER",
+      "name": "Pericytes/mural cells",
+      "role": "microvascular_stability_and_stromal_interaction"
+    }
+  ],
+  "immune_niches": [
+    "glomerular_resident_and_recruited_myeloid_cells",
+    "perivascular_macrophage_niches",
+    "interstitial_lymphocytes",
+    "injury_repair_and_fibrosis_associated_states"
+  ],
+  "neural_and_endocrine": [
+    "renal_sympathetic_innervation",
+    "juxtaglomerular_renin_release",
+    "EPO_production_by_specialized_interstitial_cells",
+    "calcitriol_activation_in_proximal_tubule"
+  ],
+  "injury_states": [
+    "adaptive_repair",
+    "maladaptive_repair",
+    "cell_cycle_arrest",
+    "dedifferentiation_or_transition",
+    "fibrotic_matrix_remodeling",
+    "immune_infiltration"
+  ],
+  "guardrails": [
+    "injury_state_is_not_a_diagnosis",
+    "fibroblast_activation_is_contextual_not_universally_irreversible",
+    "mouse_fibrosis_signatures_are_not_human_clinical_rules"
+  ]
+}
