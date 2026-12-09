@@ -1,0 +1,57 @@
+{
+  "schema": "N001_KIDNEY_CROSSLINKS",
+  "mode": "SIMULATION_ONLY",
+  "from": "10-kidney-atlas",
+  "links": [
+    {
+      "to": "01-genome-epigenome-atlas",
+      "type": "gene_expression_and_epigenetic_regulation_context",
+      "status": "RESEARCH_CONTEXT_NOT_CAUSAL"
+    },
+    {
+      "to": "02-mitochondrial-peptide-atlas",
+      "type": "mitochondrial_energy_and_peptide_research_context",
+      "status": "RESEARCH_CONTEXT_NOT_CAUSAL"
+    },
+    {
+      "to": "03-energy-ion-homeostasis",
+      "type": "renal_electrolyte_and_cellular_energy_homeostasis",
+      "status": "PHYSIOLOGY_CONTEXT_NOT_CAUSAL"
+    },
+    {
+      "to": "04-organelle-vesicle-network",
+      "type": "epithelial_polarity_and_membrane_trafficking",
+      "status": "RESEARCH_CONTEXT_NOT_CAUSAL"
+    },
+    {
+      "to": "05-organ-signal-network",
+      "type": "RAAS_EPO_calcitriol_and_systemic_feedback",
+      "status": "PHYSIOLOGY_CONTEXT_NOT_CAUSAL"
+    },
+    {
+      "to": "06-cell-time-aging-atlas",
+      "type": "development_injury_repair_and_aging_cell_states",
+      "status": "RESEARCH_CONTEXT_NOT_CAUSAL"
+    },
+    {
+      "to": "07-liver-atlas",
+      "type": "renal_liver_metabolic_and_endocrine_interaction",
+      "status": "CONTEXTUAL_NOT_CAUSAL"
+    },
+    {
+      "to": "08-esophagus-atlas",
+      "type": "systemic_homeostasis_context_only",
+      "status": "CONTEXTUAL_NOT_CAUSAL"
+    },
+    {
+      "to": "09-large-intestine-atlas",
+      "type": "water_electrolyte_and_microbiome_metabolite_context",
+      "status": "CONTEXTUAL_NOT_CAUSAL"
+    }
+  ],
+  "rules": [
+    "crosslinks_are_typed_and_directional",
+    "association_is_not_causation",
+    "do_not_infer_individual_renal_function_from_crosslinks"
+  ]
+}
