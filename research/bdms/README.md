@@ -73,3 +73,12 @@ BDMS's July 2026 investor page and 18 Nov 2026 analyst appendix both report a 60
 - `bdms_network_facility.schema.json` — facility-level synthesis record schema, including public heart-service status states and source provenance.
 - Research boundary: GitHub `n001-bridge-live` only; no `main` changes, no patient data, no private staff or member-only appointment data, no Supabase/Vercel deployment.
 - Slack search found no accessible BDMS discussion channel/message in this run; no discussion post or channel was created.
+
+## Account-wide review addendum — 2026-12-09
+
+- `BDMS_NETWORK_SYNTHESIS_2026-12-09.md` now includes refreshed official-source evidence, source conflicts, and account-wide scope limits.
+- `GITHUB_ACCOUNT_DISCOVERY_2026-12-09.md` records 100 accessible repositories discovered and the focused relevance triage performed.
+- `BDMS_SOURCE_CONFLICTS_2026-12-09.md` preserves the 60-hospital IR roster versus older/differently scoped corporate pages and the current non-enumerable Find Hospital result as HOLD.
+- No unrelated repository or `main` branch was changed. The 100-repository inventory is not a complete content/branch audit.
+- Slack public search and Gmail/Outlook keyword searches returned no BDMS-related material in the accessible results. Private Slack search was not run pending explicit consent.
+- No Slack post/channel, email, calendar event, Supabase schema, or Vercel deployment was created.
