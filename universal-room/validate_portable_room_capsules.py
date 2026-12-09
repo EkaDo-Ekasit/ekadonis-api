@@ -30,7 +30,9 @@ def validate():
                 continue
             checked += 1
             content = path.read_text(encoding="utf-8")
-            if ext != "py" and f"ROOM_ID={room_id}" not in content and f'"{room_id}"' not in content:
+            if ext in ("txt", "md", "tzm") and f"ROOM_ID={room_id}" not in content:
+                errors.append(f"room-id-mismatch:{path.relative_to(ROOT)}")
+            if ext == "html" and f"<code>{room_id}</code>" not in content:
                 errors.append(f"room-id-mismatch:{path.relative_to(ROOT)}")
             if ext == "tzm":
                 for token in (f"ECHO_EVENT_ID={EVENT}", f"RHYTHM={RHYTHM}", "VERSION=NO_VERSION",
@@ -46,7 +48,7 @@ def validate():
                     if token not in content:
                         errors.append(f"md-missing-{token}:{path.relative_to(ROOT)}")
             if ext == "html":
-                for token in (room_id, EVENT, "NO_VERSION", "SIMULATION_ONLY"):
+                for token in (f"<code>{room_id}</code>", EVENT, "NO_VERSION", "SIMULATION_ONLY"):
                     if token not in content:
                         errors.append(f"html-missing-{token}:{path.relative_to(ROOT)}")
         if manifest_required:
