@@ -1,0 +1,217 @@
+{
+  "schema": "N001_CONTINUOUS_ADAPTIVE_AUTONOMIC_CONTROL",
+  "record_id": "N001-CYCLE-054-AUTONOMIC-DYNAMIC-EQUILIBRIUM-ADDENDUM-20261209",
+  "canonical_cycle": "N001-CYCLE-054",
+  "project": "NEBULA N-001",
+  "concept": "THE LUMINOUS BLACK HOLE",
+  "title": "CONTINUOUS ADAPTIVE MOVEMENT PROTOCOL — SYMPATHETIC ↔ PARASYMPATHETIC DYNAMIC EQUILIBRIUM",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "status": "LITERATURE_SYNTHESIS_STAGED_FOR_REVIEW",
+  "intent": "Model autonomic regulation as continuous, organ-specific, feedback-controlled adaptation rather than a binary sympathetic-versus-parasympathetic toggle.",
+  "governance": {
+    "action_gate": "MINTRA_AND_ERA_GEMINI_PREAPPROVAL_REQUIRED_FOR_EACH_MOVEMENT_ACTION",
+    "coordinator": "GP_COORDINATION_ROLE_PROPOSED; NO_AUTONOMOUS_REAL_WORLD_ACTION",
+    "evidence": "USER_PROVIDED_NOT_VERIFIED",
+    "unknown": "UNKNOWN_SOURCE_HOLD",
+    "integration": "VERIFY_BEFORE_INTEGRATION",
+    "clinical": "EDUCATIONAL_RESEARCH_ONLY",
+    "runtime": "NO_RUNTIME_ACTIVATION_OR_PHYSICAL_VALIDATION_CLAIM"
+  },
+  "model": {
+    "layers": [
+      {
+        "id": "L0",
+        "name": "Internal and external context",
+        "inputs": [
+          "posture",
+          "activity demand",
+          "sleep/wake phase",
+          "respiration",
+          "temperature",
+          "nutrition/state",
+          "stressors",
+          "illness/medication context"
+        ],
+        "rule": "Context labels require provenance and timestamps; missing values stay UNKNOWN."
+      },
+      {
+        "id": "L1",
+        "name": "Afferent sensing",
+        "inputs": [
+          "baroreceptor and chemoreceptor input",
+          "visceral sensory input",
+          "thermoreception",
+          "interoceptive signals"
+        ],
+        "rule": "Keep afferent sensory traffic separate from autonomic efferent motor output."
+      },
+      {
+        "id": "L2",
+        "name": "Central integration",
+        "inputs": [
+          "brainstem autonomic nuclei",
+          "hypothalamic and limbic influences",
+          "higher cortical modulation"
+        ],
+        "rule": "Represent integrated context-dependent control; do not reduce to a single scalar tone."
+      },
+      {
+        "id": "L3",
+        "name": "Parallel efferent pathways",
+        "outputs": [
+          "sympathetic pathways",
+          "parasympathetic pathways",
+          "somatic motor pathways where relevant"
+        ],
+        "rule": "Branches may oppose, cooperate, vary independently, or coactivate depending on organ and state."
+      },
+      {
+        "id": "L4",
+        "name": "Enteric and local organ controllers",
+        "outputs": [
+          "enteric neural circuits",
+          "local vascular and tissue regulation",
+          "organ-specific reflexes"
+        ],
+        "rule": "Local circuits remain explicit; ENS is not merely a passive parasympathetic endpoint."
+      },
+      {
+        "id": "L5",
+        "name": "Organ response and feedback",
+        "outputs": [
+          "cardiac rate/conduction",
+          "vascular tone and perfusion",
+          "airway tone/secretion",
+          "GI motility/secretion/transit",
+          "bladder and pelvic functions",
+          "metabolic and glandular responses"
+        ],
+        "rule": "Responses are organ-, receptor-, tissue-, time- and context-specific."
+      }
+    ],
+    "feedback_loop": [
+      "OBSERVE_CONTEXT",
+      "CHECK_SOURCE_AND_SIGNAL_QUALITY",
+      "CLASSIFY_ORGAN_AND_PATHWAY",
+      "MODEL_PARALLEL_OUTPUTS",
+      "ESTIMATE_ORGAN_SPECIFIC_RESPONSE",
+      "COMPARE_WITH_EXPECTED_CONTEXT",
+      "RECORD_UNCERTAINTY_AND_HOLD",
+      "REQUEST_HUMAN_REVIEW_BEFORE_ANY_ACTION",
+      "APPEND_AUDIT_RECEIPT"
+    ],
+    "state_representation": {
+      "allowed": [
+        "qualitative state labels with provenance",
+        "measured organ-specific observations with units and timestamps",
+        "separate sympathetic and parasympathetic pathway observations when directly measured"
+      ],
+      "prohibited": [
+        "single universal autonomic balance number",
+        "assuming sympathetic and parasympathetic outputs are mutually exclusive",
+        "inferring whole-body autonomic state from HRV",
+        "converting unmeasured physiology into numeric simulation outputs without explicit synthetic labeling"
+      ]
+    }
+  },
+  "organ_rules": [
+    {
+      "organ": "cardiovascular",
+      "rule": "Sympathetic and vagal influences interact at sinoatrial/AV nodes and vascular beds; vascular tone is not a simple vagal mirror."
+    },
+    {
+      "organ": "respiratory",
+      "rule": "Airway autonomic effects are tissue-specific; breathing also changes cardiac respiratory-linked HRV, so respiration is a confounder/context variable."
+    },
+    {
+      "organ": "gastrointestinal",
+      "rule": "ENS drives local motility/secretion/reflexes; sympathetic and parasympathetic pathways modulate in segment-specific and sometimes non-uniform ways."
+    },
+    {
+      "organ": "urinary_pelvic",
+      "rule": "Sacral parasympathetic and sympathetic/somatic pathways coordinate storage and voiding; do not infer bladder state from cardiac metrics."
+    },
+    {
+      "organ": "ocular_glandular",
+      "rule": "Distinct cranial parasympathetic and sympathetic pathways govern pupil and secretion responses."
+    },
+    {
+      "organ": "metabolic_immune",
+      "rule": "Neural, endocrine, immune and metabolic crosstalk is multi-pathway; association does not establish direct autonomic causality."
+    }
+  ],
+  "measurement_firewall": {
+    "HRV": "Indirect, predominantly cardiac timing-variability measure; cannot quantify whole-body sympathetic/parasympathetic balance or directly record vagal firing.",
+    "LF_HF": "Do not label as a direct sympathovagal balance meter.",
+    "context": [
+      "ECG/PPG modality",
+      "sampling and recording duration",
+      "posture",
+      "respiratory rate/depth",
+      "activity",
+      "time of day",
+      "artifact/ectopic handling",
+      "medication and relevant context"
+    ],
+    "direct_measures": "Sympathetic microneurography and organ-specific measures have different invasiveness, scope and limitations; never treat proxies as interchangeable."
+  },
+  "connector_scope": {
+    "slack": "Public-channel search and read-only review only for this audit; private channels/DMs not searched.",
+    "github": "Source-of-truth for append-only research artifacts and review PRs.",
+    "vercel": "Discussion-board status post only; no deployment or project configuration change.",
+    "data": "No user dataset was supplied; no user metric inference.",
+    "health_privacy": "No patient data or personal health records imported."
+  },
+  "source_register": [
+    {
+      "id": "SRC_ANS_ANATOMY_2025",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK539845/",
+      "claim": "Three ANS divisions, afferent/efferent pathways, organ distribution, enteric independence."
+    },
+    {
+      "id": "SRC_ANS_PHYSIOLOGY_2023",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK538516/",
+      "claim": "Sympathetic and parasympathetic physiology and homeostatic regulation."
+    },
+    {
+      "id": "SRC_ANS_DIVERSITY_2025",
+      "url": "https://www.nature.com/articles/s41583-025-00941-2",
+      "claim": "Molecular and functional diversity; avoid oversimplifying ANS branches as two uniform switches."
+    },
+    {
+      "id": "SRC_GI_CONTROL_2026",
+      "url": "https://journals.physiology.org/doi/full/10.1152/physrev.00010.2025",
+      "claim": "Enteric autonomy plus central sympathetic/parasympathetic modulation; PNS effects can be excitatory or inhibitory and vary along GI tract."
+    },
+    {
+      "id": "SRC_ENS_REVIEW_2023",
+      "url": "https://journals.physiology.org/doi/10.1152/physrev.00018.2022",
+      "claim": "ENS circuits integrate neurons, glia, immune, epithelial and microbiota signals."
+    },
+    {
+      "id": "SRC_CARDIAC_AUTONOMIC_2025",
+      "url": "https://journals.physiology.org/doi/full/10.1152/physiol.00018.2024",
+      "claim": "Neurocardiac feedback circuits maintain homeostasis and adapt across rest, exercise, meals and sleep."
+    },
+    {
+      "id": "SRC_HRV_LIMIT_2013",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3797399/",
+      "claim": "Coactivation can occur; traditional sympathovagal balance is an oversimplification; HRV is not direct global autonomic measurement."
+    },
+    {
+      "id": "SRC_ANS_CURRENT_2026",
+      "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2026.2019798/full",
+      "claim": "Current concepts of ANS structure/function; homeostasis responds to internal/external signals and anticipated needs."
+    }
+  ],
+  "exclusions": [
+    "No diagnosis or treatment recommendations.",
+    "No DIY vagus nerve/electrical stimulation instructions.",
+    "No claims that music, travel, breathing, supplements or wearable scores activate the whole PNS.",
+    "No autonomous action, device actuation, clinical validation or biological execution.",
+    "No private email, calendar, financial, travel or music payloads copied."
+  ],
+  "lineage": "Addendum extends existing CYCLE-054 intent. Existing PNS-only module is preserved as one subsystem; no prior files deleted or overwritten."
+}
