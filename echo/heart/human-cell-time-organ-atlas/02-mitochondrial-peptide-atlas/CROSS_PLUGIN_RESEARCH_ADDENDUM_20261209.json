@@ -1,0 +1,30 @@
+{
+  "schema": "N001_ROOM_CROSS_PLUGIN_RESEARCH_ADDENDUM",
+  "record_id": "N001-ROOM-02-CROSS-PLUGIN-ADDENDUM-20261209",
+  "date": "2026-12-09",
+  "room": "Mitochondrial Peptide Atlas",
+  "room_path": "echo/heart/human-cell-time-organ-atlas/02-mitochondrial-peptide-atlas",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "source_ids": [
+    "SRC_MDP_EXERCISE_SR_2026",
+    "SRC_MDP_LIVER_REVIEW_2026",
+    "SRC_MDP_2024_REVIEW",
+    "SRC_MDP_LUNG_TABLE_2025"
+  ],
+  "findings": [
+    "2026 exercise systematic review includes nine studies; most show an increase trend, but human evidence is limited and heterogeneous",
+    "2026 liver review adds review-level context for MDPs in hepatic metabolism and disease models",
+    "do not infer clinical benefit, endogenous translation or circulating levels from candidate ORF annotation"
+  ],
+  "status": "REVIEW_LEVEL_CONTEXT_APPENDED; PRIMARY_SEQUENCE_AND_SAMPLE_ORIGIN_GATES_UNCHANGED",
+  "validation_limits": [
+    "Literature-level synthesis only",
+    "No patient-specific inference",
+    "No wet-lab or clinical validation",
+    "No biological execution",
+    "Do not promote U/HOLD claims without source-level verification"
+  ],
+  "lineage": "Append-only addendum; existing nodes, edges, room files and evidence grades are not replaced."
+}
