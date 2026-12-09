@@ -35,4 +35,4 @@ jobs:
         with:
           python-version: "3.12"
       - name: Validate ATP cross-system registry and room links
-        run: python -m unittest tests.test_atp_cross_system_integration -v
+        run: python -m unittest tests.test_ckmb_system tests.test_atp_cross_system_integration -v
