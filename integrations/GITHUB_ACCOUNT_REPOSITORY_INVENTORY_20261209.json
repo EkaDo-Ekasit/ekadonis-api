@@ -1,0 +1,39 @@
+{
+  "schema": "N001_GITHUB_ACCOUNT_REPOSITORY_INVENTORY",
+  "snapshot_date": "2026-12-09",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "source": "Authenticated GitHub repository listing for owner EkaDo-Ekasit",
+  "inventory": {
+    "repositories_visible": 100,
+    "public_repositories": 4,
+    "private_repositories": 96,
+    "archived_repositories": 0,
+    "code_search_indexed": 2,
+    "not_code_search_indexed": 98
+  },
+  "rollout": {
+    "repositories_with_universal_plugin_room_bus_policy": 1,
+    "repositories_pending_individual_review": 99,
+    "status": "POLICY_DEFINED_NOT_YET_INSTALLED_ACCOUNT_WIDE",
+    "next_step": "Review each repository's metadata and room inventory; adopt only repositories with confirmed project scope and a safe feature-branch validation path."
+  },
+  "privacy": {
+    "private_repository_names_embedded": false,
+    "private_repository_contents_bulk_read": false,
+    "private_data_copied": false,
+    "note": "This public governance record contains aggregate metadata only. Private repository names and contents are intentionally excluded."
+  },
+  "limitations": [
+    "Repository listing confirms metadata and visibility, not the existence or contents of project rooms.",
+    "Code search indexing is available for only 2 of the 100 listed repositories in this snapshot.",
+    "No claim is made that every repository has been searched or updated.",
+    "No default-branch changes, merges, OAuth scope changes, provider writes, or deployments are authorized by this inventory."
+  ],
+  "governance": [
+    "VERIFY_BEFORE_INTEGRATION",
+    "USER-PROVIDED != VERIFIED",
+    "UNKNOWN_SOURCE=HOLD"
+  ]
+}
