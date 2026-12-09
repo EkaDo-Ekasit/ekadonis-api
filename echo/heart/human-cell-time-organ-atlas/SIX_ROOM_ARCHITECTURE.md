@@ -50,3 +50,12 @@ Every claim must record source URL/DOI, publication year, primary/secondary stat
 ## MDP ORF / NUMT follow-up audit
 - [MDP_ORF_NUMT_COORDINATE_AUDIT.json](./MDP_ORF_NUMT_COORDINATE_AUDIT.json)
 - Candidate coordinates are literature-derived and conflicting; direct nucleotide extraction/alignment and NUMT exclusion remain pending. Genomic origin remains `U/HOLD`.
+
+
+## Four-System 12 Reciprocal Crosstalk Addendum — 2026-12-09
+
+- [12-direction literature-grounded matrix](../../research/mitochondria-vesicle-cell-time/N001_FOUR_SYSTEM_12_RECIPROCAL_CROSSTALK_MATRIX_NO_VERSION.md)
+- [12-direction machine-readable matrix and review register](../../research/mitochondria-vesicle-cell-time/N001_FOUR_SYSTEM_12_RECIPROCAL_CROSSTALK_MATRIX.json)
+- [Time-series event schema](../../research/mitochondria-vesicle-cell-time/N001_TIME_SERIES_DATA_SCHEMA.json)
+
+The six rooms route cell identity, mitochondrial peptide evidence, energy/ion homeostasis, organelle/vesicle characterization, organ signalling and cell-time metadata. The four systems (HEART, BRAIN, KIDNEY, LYMPHATIC) have 12 directed biological crosstalk edges. A separate 12-entry review register tracks reciprocal data/timeline review; all review statuses begin PENDING. This is metadata routing and research synthesis, not automatic room activation, causal proof, experimental data, or clinical validation.
