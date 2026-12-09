@@ -19,7 +19,8 @@ class KidneyAtlasTests(unittest.TestCase):
 
     def test_non_causal_crosslinks(self):
         links = load("kidney-crosslinks.json")["links"]
-        self.assertTrue(all("NOT_CAUSAL" in x["status"] or "NOT_CAUSAL" in x["status"] or "NOT_CAUSAL" in x["status"] for x in links))
+        self.assertTrue(all("NOT_CAUSAL" in x["status"] for x in links))
+        self.assertTrue(all(x["from"] == "10-kidney-atlas" for x in links))
 
 if __name__ == "__main__":
     unittest.main()
