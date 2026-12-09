@@ -65,7 +65,7 @@ The six rooms route cell identity, mitochondrial peptide evidence, energy/ion ho
 - [Research core](../../research/mitochondria-vesicle-cell-time/N001_MAM_DYNAMIC_EQUILIBRIUM_NO_VERSION.md)
 - [Machine-readable model](../../research/mitochondria-vesicle-cell-time/N001_MAM_DYNAMIC_EQUILIBRIUM.json)
 - [Record schema](../../research/mitochondria-vesicle-cell-time/N001_MAM_DYNAMIC_EQUILIBRIUM_SCHEMA.json)
-- Discussion: https://github.com/EkaDo-Ekasit/ekadonis-api/issues/121
+- Discussion: https://github.com/EkaDo-Ekasit/ekadonis-api/issues/122
 
 MDEI combines context-calibrated suitability scores for ER–mitochondria distance
 distribution (D), contact area (A), mitochondrial calcium flux (C), and ATP
