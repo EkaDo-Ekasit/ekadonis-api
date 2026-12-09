@@ -30,7 +30,9 @@ It is the project's architectural "heart"; it is not by itself an always-on runt
 
 ## Latest NEBULA board update
 
-- [Lymphatic System Synthesis — anatomy, physiology, immunity, lipid transport and simulation specification](docs/NEBULA_N001_LYMPHATIC_SYSTEM_SYNTHESIS.md) — research specification; SIMULATION_ONLY; clinical validation and expert review pending.
+- [Lymphatic System Synthesis — anatomy, physiology, immunity, lipid transport and simulation specification](docs/NEBULA_N001_LYMPHATIC_SYSTEM_SYNTHESIS.md)
+- [Lymph Node Digital Twin — spatial anatomy, stromal niches, lymph/antigen flow, HEV entry and immune-cell trafficking](docs/NEBULA_N001_LYMPH_NODE_DIGITAL_TWIN.md) — research specification; SIMULATION_ONLY; quantitative parameters, expert review and validation pending.
+ — research specification; SIMULATION_ONLY; clinical validation and expert review pending.
 
 - [NEBULA N-001 Board Update — Cardiac Biology & Architecture (2026-12-08)](echo/heart/NEBULA_N001_BOARD_UPDATE_2026-12-08.md) — owner-submitted snapshot; 36-source list and gate claims remain pending independent audit.
 
