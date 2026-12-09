@@ -52,7 +52,7 @@ On 2026-12-09 the user authorized all rooms to use all 17 registered provider ad
 
 This authorization does **not** expand provider OAuth scopes or override provider permissions. The connected account can only perform operations its existing connection allows. Writes remain approval-gated: sending messages, posting externally, calendar changes, travel bookings/payments, trades, production database mutations, secret access/export, deployments/promotions and OAuth/account setting changes require separate action-specific authorization.
 
-Account-wide rollout is defined but not yet installed in every repository. The GitHub inventory returned 100 repositories; this change updates only `EkaDo-Ekasit/ekadonis-api`. The remaining 99 require room inventory and per-repository adoption/validation. Unknown rooms are not assumed to exist or silently modified.
+Account-wide rollout is defined but not yet installed in every repository. Paginated GitHub repository search confirms 176 repositories; this change updates only `EkaDo-Ekasit/ekadonis-api`. The remaining 175 require exact-ID reconciliation, room inventory and per-repository adoption/validation. Unknown rooms are not assumed to exist or silently modified.
 
 
 ## Account-wide inventory reconciliation — 2026-12-09
