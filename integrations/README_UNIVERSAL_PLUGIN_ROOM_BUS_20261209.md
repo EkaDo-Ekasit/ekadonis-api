@@ -37,7 +37,7 @@ These statuses are deliberately conservative. A listed tool, catalog result or O
 
 ## GitHub account coverage
 
-The authenticated repository listing returned 100 repositories for the owner in one page. This pilot changes only this repository on a feature branch. It does not bulk-edit the other 99 repositories. Each additional repository requires an explicit inventory, owner/permission check, room mapping, backup/branch and validation before a separate PR.
+Paginated GitHub repository search reconciles the account inventory at 176 unique repositories (170 private, 6 public, 0 archived; pages 100 / 76 / 0). An earlier list-endpoint call returned only 100 and offset 100 returned zero; this is preserved as an endpoint pagination limitation, not the account total. This pilot changes only this repository on a feature branch; the other 175 repositories remain pending exact-ID reconciliation, room mapping, permission review and per-repository validation. No mass fanout is performed.
 
 ## Governance
 
@@ -53,3 +53,8 @@ On 2026-12-09 the user authorized all rooms to use all 17 registered provider ad
 This authorization does **not** expand provider OAuth scopes or override provider permissions. The connected account can only perform operations its existing connection allows. Writes remain approval-gated: sending messages, posting externally, calendar changes, travel bookings/payments, trades, production database mutations, secret access/export, deployments/promotions and OAuth/account setting changes require separate action-specific authorization.
 
 Account-wide rollout is defined but not yet installed in every repository. The GitHub inventory returned 100 repositories; this change updates only `EkaDo-Ekasit/ekadonis-api`. The remaining 99 require room inventory and per-repository adoption/validation. Unknown rooms are not assumed to exist or silently modified.
+
+
+## Account-wide inventory reconciliation — 2026-12-09
+
+The account total is 176 unique repositories (170 private, 6 public, 0 archived), confirmed by paginated repository search (100 + 76). The earlier 100-only listing is an endpoint limitation. Only `ekadonis-api` contains this Room Bus policy at present; 175 repositories remain pending individual review and adoption. See `GITHUB_ACCOUNT_REPOSITORY_INVENTORY_20261209.json` and Update-Hub Draft PR #25 for the L1–L4 audit context.
