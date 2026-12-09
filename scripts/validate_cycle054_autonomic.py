@@ -33,7 +33,7 @@ def validate():
     assert "parasympathetic pathways" in core["model"]["layers"][3]["outputs"]
     assert "enteric neural circuits" in core["model"]["layers"][4]["outputs"]
     assert "single universal autonomic balance number" in core["model"]["state_representation"]["prohibited"]
-    assert "whole-body autonomic balance" in core["measurement_firewall"]["HRV"]
+    assert "whole-body sympathetic/parasympathetic balance" in core["measurement_firewall"]["HRV"]
     assert core["governance"]["action_gate"] == "MINTRA_AND_ERA_GEMINI_PREAPPROVAL_REQUIRED_FOR_EACH_MOVEMENT_ACTION"
     assert len(core["source_register"]) >= 6
     for room in ROOMS:
