@@ -1,0 +1,164 @@
+{
+  "record_id": "N001:MAM_DYNAMIC_EQUILIBRIUM:NO_VERSION",
+  "date": "2026-12-09",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "append_only": true,
+  "status": "PROPOSED_NOT_VALIDATED",
+  "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/121",
+  "parent_branch": "n001-bridge-live",
+  "dimensions": [
+    {
+      "id": "D",
+      "name": "ER_MITO_CONTACT_DISTANCE_DISTRIBUTION",
+      "unit": "nm",
+      "data_type": "distribution",
+      "notes": "Store quantiles and method; no universal optimum."
+    },
+    {
+      "id": "A",
+      "name": "CONTACT_AREA_OR_FRACTION",
+      "unit": "um2_or_percent",
+      "data_type": "area_or_ratio",
+      "denominator_required": true
+    },
+    {
+      "id": "C",
+      "name": "MITOCHONDRIAL_CALCIUM_TRANSFER_FLUX",
+      "unit": "amount_per_time_per_cell_or_normalized_mass",
+      "data_type": "flux",
+      "notes": "Separate flux from concentration; record pulses and compartment."
+    },
+    {
+      "id": "P",
+      "name": "ATP_SYNTHESIS_RATE",
+      "unit": "amount_per_time_per_cell_or_normalized_protein",
+      "data_type": "rate",
+      "notes": "Separate OXPHOS-linked and glycolytic ATP when assay permits; not OCR or ATP pool."
+    }
+  ],
+  "scores": {
+    "S_D": "Context-specific distance-distribution suitability in [0,1].",
+    "S_A": "Context-specific contact-area suitability in [0,1].",
+    "S_C": "Calcium-transfer suitability relative to workload/homeostasis in [0,1].",
+    "S_P": "ATP supply-demand adequacy with energy-state guardrails in [0,1]."
+  },
+  "mdei": {
+    "formula": "(S_D*S_A*S_C*S_P)^(1/4)",
+    "weighting": "equal_initial_weights",
+    "status": "NOT_CALCULABLE_WITHOUT_CONTEXT_CALIBRATION_AND_ALL_COMPONENTS",
+    "missing_data_policy": "NO_IMPUTATION_NO_SILENT_REWEIGHTING"
+  },
+  "atp_reserve_capacity": {
+    "abbreviation": "ARC",
+    "formula": "J_ATP_max_workload - J_ATP_basal",
+    "unit": "same ATP synthesis rate unit as P",
+    "status": "NOT_MEASURED_UNLESS_DIRECT_OR_VALIDATED_ATP_SYNTHESIS_RATES_AVAILABLE",
+    "constraints": [
+      "same preparation and assay",
+      "same cell/protein normalization",
+      "defined substrate and oxygen",
+      "validated viable physiological workload",
+      "do not substitute maximal OCR or ATP pool",
+      "uncoupler-driven maximal OCR is not ATP synthesis capacity"
+    ]
+  },
+  "phases": [
+    "BASELINE",
+    "WORKLOAD_PERTURBATION",
+    "RESPONSE",
+    "WASHOUT_STOP",
+    "RECOVERY"
+  ],
+  "required_context": [
+    "species",
+    "model",
+    "tissue",
+    "cell_type",
+    "cell_state",
+    "substrate",
+    "oxygenation",
+    "temperature",
+    "workload_or_pacing",
+    "assay",
+    "compartment",
+    "normalization",
+    "event_time",
+    "timezone",
+    "replicate",
+    "uncertainty",
+    "provenance"
+  ],
+  "guardrails": [
+    "SIMULATION_ONLY",
+    "NO_VERSION",
+    "ADD_MORE_NEVER_ERASE",
+    "VERIFY_BEFORE_INTEGRATION",
+    "NO_UNIVERSAL_OPTIMUM",
+    "NO_CLINICAL_VALIDATION_CLAIM"
+  ],
+  "evidence_sources": [
+    {
+      "id": "SRC_MAM_REVIEW_2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12767778/",
+      "scope": "MAM molecular organization, calcium and lipid exchange"
+    },
+    {
+      "id": "SRC_CARDIOVASCULAR_CROSSTALK_2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12329649/",
+      "scope": "Cardiovascular ER-mitochondria crosstalk"
+    },
+    {
+      "id": "SRC_CARDIAC_SR_MITO_CONTACTS_2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41294815/",
+      "scope": "Cardiac SR-mitochondria contact proteins and physiology"
+    },
+    {
+      "id": "SRC_MITO_CA_EXCHANGE_REVIEW",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8816638/",
+      "scope": "Mitochondrial calcium exchange"
+    },
+    {
+      "id": "SRC_CSORDAS_2010",
+      "url": "https://doi.org/10.1016/j.molcel.2010.06.029",
+      "scope": "Local ER-mitochondria calcium microdomains"
+    },
+    {
+      "id": "SRC_RTN4_ERLIN2_MTDNA_2026",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13109723/",
+      "scope": "RTN4, GRP75, ERLIN2, ER-mito contacts and mtDNA in human fibroblasts"
+    }
+  ],
+  "rooms": [
+    {
+      "room": "01",
+      "name": "Genome & Epigenome",
+      "focus": "gene/protein identity, isoform, species, provenance"
+    },
+    {
+      "room": "02",
+      "name": "Mitochondrial Peptide",
+      "focus": "keep MDP origin/translation claims separate from MAM"
+    },
+    {
+      "room": "03",
+      "name": "Energy & Ion Homeostasis",
+      "focus": "calcium, ATP/ADP, phosphate, NADH, respiration, ARC"
+    },
+    {
+      "room": "04",
+      "name": "Organelle & Vesicle",
+      "focus": "ER morphology, MAM geometry, contact proteins, autophagy"
+    },
+    {
+      "room": "05",
+      "name": "Organ-Signal",
+      "focus": "cell/tissue-specific physiology and cardiac workload"
+    },
+    {
+      "room": "06",
+      "name": "Cell Time & Aging",
+      "focus": "event time, circadian phase, perturbation, recovery"
+    }
+  ]
+}
