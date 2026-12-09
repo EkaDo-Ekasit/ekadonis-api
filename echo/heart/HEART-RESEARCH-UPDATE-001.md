@@ -142,3 +142,12 @@ Scope: Isl1 pioneer-factor evidence, nucleosomal Ttn EMSA, Brg1/Smarca4–Baf60c
 - System upgrade: [HEART_ROOM_SYSTEM_UPGRADE_G01_TC_021_2026-12-09.md](HEART_ROOM_SYSTEM_UPGRADE_G01_TC_021_2026-12-09.md)
 - Expanded from four starter gene clusters to 14 research modules; added 2026 CS12 spatial transcriptome/metabolome, human fetal multiomic niche atlas and time-resolved 400-gene CRISPR cardioid screen.
 - Stage, species, spatial niche, lineage ancestry and perturbation evidence remain distinct.
+
+
+## Whole-organism Symphony Audit — G01-TC-023 / RUN023
+
+- Audit: [ORGAN_SYSTEM_SYMPHONY_AUDIT_RUN023_2026-12-09.md](ORGAN_SYSTEM_SYMPHONY_AUDIT_RUN023_2026-12-09.md)
+- Map: [ORGAN_SYSTEM_SYMPHONY_MAP_RUN023_2026-12-09.mmd](ORGAN_SYSTEM_SYMPHONY_MAP_RUN023_2026-12-09.mmd)
+- System upgrade: [HEART_ROOM_SYSTEM_UPGRADE_G01_TC_023_2026-12-09.md](HEART_ROOM_SYSTEM_UPGRADE_G01_TC_023_2026-12-09.md)
+- Adds organ-level feedback loops, mitochondrial ATP/ion coupling and whole-body physiological context.
+- Audit findings are reconciliation/HOLD items, not authorization to rewrite canonical edges.
