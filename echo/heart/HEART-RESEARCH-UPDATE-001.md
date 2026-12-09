@@ -125,3 +125,12 @@ Scope: Isl1 pioneer-factor evidence, nucleosomal Ttn EMSA, Brg1/Smarca4–Baf60c
 - New cross-links: cardiac TF kernel ↔ cis-regulatory enhancers ↔ structural/electrical genes; PPARGC1A/ESRRA/NRF1-associated mitochondrial programs ↔ oxidative metabolism/ATP supply ↔ sarcomere and excitation–contraction function.
 - Stage/model boundaries retained; stem-cell metabolic maturation results are not assumed to be universal embryonic rules.
 - ATP simulation variables remain separate from measured ATP concentration/flux.
+
+
+## Echo Symphony research append — G01-TC-020 / RUN020
+
+- System map: [CARDIOGENESIS_SYSTEM_MAP_RUN020_2026-12-09.mmd](CARDIOGENESIS_SYSTEM_MAP_RUN020_2026-12-09.mmd)
+- Research ledger: [CARDIOGENESIS_SYSTEM_MAP_RESEARCH_RUN020_2026-12-09.md](CARDIOGENESIS_SYSTEM_MAP_RESEARCH_RUN020_2026-12-09.md)
+- System upgrade: [HEART_ROOM_SYSTEM_UPGRADE_G01_TC_020_2026-12-09.md](HEART_ROOM_SYSTEM_UPGRADE_G01_TC_020_2026-12-09.md)
+- Adds 2026 fetal multiomic, ventricular spatial, noncoding-variant and postnatal functional-genomics evidence with model/stage boundaries.
+- Map is a research navigation model, not a validated causal graph; raw datasets were not downloaded or analyzed.
