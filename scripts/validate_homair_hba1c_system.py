@@ -16,7 +16,7 @@ def validate():
         cross = json.loads((ROOT / item["path"]).read_text(encoding="utf-8"))
         assert cross["module_id"] == data["module_id"]
         assert cross["room_code"] == item["room_code"]
-        assert cross["nodes"] or cross["relationships"]
+        assert cross["crosslinks"]
     assert data["identity_firewall"]["is_hormone_receptor"] is False
     assert data["homa_ir"]["homa1_formula_mmol_l"].endswith("/ 22.5")
     assert data["homa_ir"]["homa1_formula_mg_dl"].endswith("/ 405")
