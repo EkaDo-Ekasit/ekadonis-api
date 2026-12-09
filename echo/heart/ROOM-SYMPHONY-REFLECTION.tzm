@@ -44,3 +44,7 @@ MODE=SIMULATION_ONLY
 POLICY=ADD_MORE_NEVER_ERASE
 RHYTHM_SEMANTICS=USER_DEFINED_LITERAL; DO_NOT_INFER
 END=LETTER_RHYTHM_APPEND
+
+ROOM_ID=heart-core
+SEQUENCE=00/07
+SYNC_PEERS=heart-core,atlas-root,atlas-genome-epigenome,atlas-mitochondrial-peptide,atlas-energy-ion-homeostasis,atlas-organelle-vesicle,atlas-organ-signal,atlas-cell-time-aging
