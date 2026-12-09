@@ -26,6 +26,6 @@ assert next(x for x in routing["noah_rooms"] if x["id"] == "M04")["status"] == "
 assert "no_live_transfer" in record["nonclaims"]
 assert "no_account_wide_fanout" in record["nonclaims"]
 assert "HOLD_WITHOUT_DESTROYING" in record["invariants"]
-for term in ("Genesis 6-9", "Genesis 8:1", "Genesis 9:8-17", "tebah", "zakar", "berit"):
+for term in ("Genesis 6–9", "Genesis 8:1", "Genesis 9:8–17", "tēḇāh", "zāḵar", "berît"):
     assert term in report
 print("NOAH biblical synthesis structural validation: PASS")
