@@ -18,3 +18,10 @@ Use stable uppercase IDs. Each relationship must state its type, evidence refere
 
 ## Parent index
 [Six-room architecture](../SIX_ROOM_ARCHITECTURE.md)
+
+
+## RUN023 — Whole-organism Symphony
+
+- [Audit and map](../../ORGAN_SYSTEM_SYMPHONY_AUDIT_RUN023_2026-12-09.md)
+- Mitochondrial peptides: keep MT-RNR1/MT-RNR2 candidate locus, translation, peptide detection, secretion, EV cargo and clinical effect as separate evidence gates; genomic origin remains HOLD pending alignment/NUMT exclusion.
+- Do not infer causality from association; unresolved or source-less edges remain PENDING/HOLD.
