@@ -43,3 +43,9 @@ These are explicit allowlist entries. Their write scope is not promoted to other
 - All changes are staged on a feature branch and require exact-head CI and review before merge.
 
 ADD_MORE_NEVER_ERASE · VERIFY_BEFORE_INTEGRATION · UNKNOWN_SOURCE=HOLD
+
+
+## CI-discovered dependency repair
+The exact-head workflow exposed an invalid npm dependency declaration in `apps/nebula-model-lab/package.json`: `@google/genai ^2.34.0` is not published on npm (the 2.x line ends at 2.32.0), so `npm install` failed with ETARGET. The application uses `ai.interactions.create()` and Gemini 4/3.8 model IDs; the official npm package documentation identifies Interactions as the standard interface and requires Node.js 22+ for SDK 3.x. The manifest is now set to exact `@google/genai 3.8.0` and `engines.node >=22`, matching the workflow's Node 22 runtime. This is staged for exact-head CI; no model API request or secret use was performed.
+
+Evidence: https://www.npmjs.com/package/@google/genai?activeTab=versions
