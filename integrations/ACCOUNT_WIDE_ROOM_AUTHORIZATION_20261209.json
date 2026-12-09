@@ -42,10 +42,19 @@
     "No bulk copying private mail, health, finance or travel data"
   ],
   "account_inventory": {
-    "repositories_found": 100,
+    "repositories_found": 176,
+    "public_repositories": 6,
+    "private_repositories": 170,
+    "archived_repositories": 0,
     "repositories_adopted": 1,
-    "remaining_to_adopt": 99,
-    "adoption_status": "PENDING_PER_REPOSITORY_ROOM_INVENTORY_AND_VALIDATION"
+    "remaining_to_adopt": 175,
+    "source": "Paginated GitHub repository search: page 1=100, page 2=76, page 3=0; unique repository IDs=176",
+    "adoption_status": "POLICY_DEFINED_NOT_YET_INSTALLED_IN_OTHER_REPOSITORIES"
   },
-  "lineage": "Append-only authorization addendum; does not replace earlier provider or room records."
+  "lineage": "Append-only authorization addendum; does not replace earlier provider or room records.",
+  "account_inventory_discrepancy": {
+    "earlier_listing_endpoint": "page_size=100 returned 100; page_offset=100 returned 0",
+    "reconciled_search": "page 1=100; page 2=76; page 3=0",
+    "disposition": "USE_PAGINATED_REPOSITORY_SEARCH_FOR_ACCOUNT_TOTAL; preserve earlier 100-result snapshot as endpoint limitation"
+  }
 }
