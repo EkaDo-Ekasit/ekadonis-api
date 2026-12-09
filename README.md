@@ -156,3 +156,8 @@ See the governance charter for the complete action matrix and current observed s
 - [GitHub Actions audit workflow](.github/workflows/n001-repository-room-audit.yml)
 
 **Branch-state correction:** the `n001-bridge-live` string above is retained as historical repository metadata. The current audit work is isolated on `n001-repo-room-audit-20261209`; the lymphatic work remains on `n001-lymphatic-pathway-20261209`. Default branch `main` was not modified. This correction does not imply a live cross-platform sync or account-wide rollout.
+
+
+## Account repository inventory reconciliation — 2026-12-09
+
+- [Repository inventory reconciliation and audit coverage](docs/N001_ACCOUNT_REPOSITORY_INVENTORY_RECONCILIATION_2026-12-09.md) — 175 records enumerated by streaming search; endpoint discrepancy and incomplete all-repository tree audit remain OPEN.
