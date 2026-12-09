@@ -14274,7 +14274,8 @@
       "to": "IGFBP3_AND_ALS",
       "from_node_id": "N001:NODE:IGF1",
       "to_node_ids": [
-        "N001:NODE:IGFBP3"
+        "N001:NODE:IGFBP3",
+        "N001:NODE:ACID_LABILE_SUBUNIT"
       ],
       "relation_type": "TERNARY_TRANSPORT_COMPLEX_AND_BIOAVAILABILITY_MODULATION",
       "normalized_relation_type": "TERNARY_TRANSPORT_COMPLEX_AND_BIOAVAILABILITY_MODULATION",
@@ -15045,6 +15046,32 @@
       "N001:REL:IGF1:011"
     ],
     "evidence_boundary": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY; NOT_CLINICALLY_VALIDATED",
-    "identity_firewall": "IGF1_IS_NOT_MITOCHONDRIAL_DERIVED_PEPTIDE"
+    "identity_firewall": "IGF1_IS_NOT_MITOCHONDRIAL_DERIVED_PEPTIDE",
+    "room_crosslinks": [
+      {
+        "room_code": "01",
+        "path": "echo/heart/human-cell-time-organ-atlas/01-genome-epigenome-atlas/IGF1_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "02",
+        "path": "echo/heart/human-cell-time-organ-atlas/02-mitochondrial-peptide-atlas/IGF1_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "03",
+        "path": "echo/heart/human-cell-time-organ-atlas/03-energy-ion-homeostasis/IGF1_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "04",
+        "path": "echo/heart/human-cell-time-organ-atlas/04-organelle-vesicle-network/IGF1_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "05",
+        "path": "echo/heart/human-cell-time-organ-atlas/05-organ-signal-network/IGF1_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "06",
+        "path": "echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas/IGF1_CROSSLINKS_20261209.json"
+      }
+    ]
   }
 }
