@@ -107,3 +107,13 @@ The heartbeat has `execution_authorized: false` and cannot authorize device acti
 - New evidence ontology separates protein interaction, DNA occupancy, co-occupancy, chromatin accessibility, enhancer marks/function, RNA expression, perturbation response and lineage/fate.
 - Reconciles ISL1/NKX2.5/GATA4 context-dependent co-occupancy with locus-specific ISL1/NKX2-5 competition; keeps BAF60C from being mislabeled as the obligatory ISL1–BRG1 bridge.
 - RESEARCH_ONLY / SIMULATION_ONLY; no raw data download or reanalysis, experiment, clinical validation, live sync or deployment.
+
+
+## Cardiac genome trace append — G01-TC-018 / RUN018
+
+- [Cardiogenesis genome trace](CARDIOGENESIS_GENOME_TRACE_RUN018_2026-12-09.md)
+- [Heart Room System Upgrade receipt](HEART_ROOM_SYSTEM_UPGRADE_G01_TC_018_2026-12-09.md)
+- Adds staged tracking from gastrulation/TBXT-EOMES through MESP1, chromatin priming, FHF/SHF, heart tube, chamber and specialized cardiac lineages.
+- Separates lineage ancestry, cell state, spatial location, chromatin, enhancer function and perturbation evidence.
+- MELA lineage atlas and 2025 human fetal spatial atlas are complementary resources, not interchangeable evidence.
+- RESEARCH_ONLY; no raw dataset download/reanalysis, clinical validation, live sync or deployment claimed.
