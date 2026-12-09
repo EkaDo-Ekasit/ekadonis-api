@@ -1,0 +1,564 @@
+{
+  "module_id": "N001:MODULE:HOMAIR",
+  "record_id": "N001-HOMAIR-SYSTEM-002",
+  "name": "HOMA-IR Homeostasis Model Assessment Research System",
+  "date": "2026-12-09",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "status": "SOURCE_ATTRIBUTED_RESEARCH_MODULE; SIX_ROOM_CROSS_LINKS; NOT_CLINICALLY_VALIDATED",
+  "naming": {
+    "canonical": "HOMA-IR (Homeostasis Model Assessment of Insulin Resistance)",
+    "relation_to_prior": "Standalone decomposition of the HOMA-IR component already included in N001-HOMAIR-HBA1C-SYSTEM-001. No duplicate canonical nodes are created; HbA1c remains a separate complementary module.",
+    "identity": "HOMA-IR is a calculated surrogate index, not a hormone, receptor, gene or direct measurement."
+  },
+  "model": {
+    "purpose": "Estimate basal steady-state insulin resistance and, in model outputs, beta-cell function/insulin sensitivity from fasting glucose and insulin inputs.",
+    "homa1": {
+      "formula_mmol_l": "HOMA1-IR = fasting plasma insulin (µU/mL) × fasting plasma glucose (mmol/L) / 22.5",
+      "formula_mg_dl": "HOMA1-IR = fasting plasma insulin (µU/mL) × fasting plasma glucose (mg/dL) / 405",
+      "formula_scope": "Linear approximation for the original HOMA1 model; not a HOMA2 equation.",
+      "caveat": "Approximation may differ from computer-solved model outputs, particularly at extreme glucose/insulin values."
+    },
+    "homa2": {
+      "description": "Updated nonlinear computer model. Do not calculate HOMA2 by applying the HOMA1 formula. Use the official Oxford HOMA2 calculator and its documented input conventions.",
+      "outputs": [
+        "HOMA2-IR",
+        "HOMA2-%S",
+        "HOMA2-%B"
+      ],
+      "official_reference": "https://www.rdm.ox.ac.uk/about/our-facilities-and-units/DTU/software/homa/faq",
+      "calculator": "https://process.innovation.ox.ac.uk/software/p/2112/homa2-calculator/1"
+    }
+  },
+  "input_contract": {
+    "required": [
+      "paired fasting plasma glucose",
+      "paired fasting plasma insulin"
+    ],
+    "metadata": [
+      "specimen type",
+      "fasting duration and conditions",
+      "collection date/time and timezone",
+      "glucose unit",
+      "insulin unit",
+      "insulin assay platform/manufacturer",
+      "calibration/traceability information",
+      "acute illness/stress context",
+      "exogenous insulin or glucose-altering medication context when known"
+    ],
+    "unit_rules": [
+      "FPI in µU/mL with FPG in mmol/L for divisor 22.5.",
+      "FPI in µU/mL with FPG in mg/dL for divisor 405.",
+      "µU/mL and mIU/L are numerically equivalent for conventional insulin unit reporting.",
+      "Never mix units or convert without an explicit validated conversion."
+    ],
+    "quality_rules": [
+      "Record fasting status; do not treat nonfasting samples as HOMA inputs.",
+      "Prefer the same insulin assay/platform for longitudinal comparisons.",
+      "Insulin assays show meaningful inter-method variability; record method and avoid assuming harmonization.",
+      "Keep source values, units and derived values separately; retain provenance and calculation formula."
+    ]
+  },
+  "physiology": {
+    "basal_feedback": "Basal glucose and insulin reflect feedback among pancreatic beta-cell secretion, hepatic glucose production/insulin action and peripheral tissue insulin action.",
+    "tissue_context": [
+      "Liver: insulin suppresses hepatic glucose output; basal HOMA is particularly sensitive to hepatic insulin resistance.",
+      "Skeletal muscle: major site of insulin-stimulated peripheral glucose uptake; fasting HOMA does not directly quantify dynamic muscle response.",
+      "Adipose tissue: insulin regulates lipolysis and metabolic substrate flux; represented in broader physiology, not independently measured by HOMA-IR."
+    ],
+    "beta_cell": "HOMA model family can estimate basal beta-cell function as a model-derived percentage; this is not a direct histologic or dynamic beta-cell test.",
+    "reference_methods": "Euglycemic-hyperinsulinemic clamp and dynamic glucose/insulin tests measure different physiological dimensions and are not interchangeable with basal HOMA estimates."
+  },
+  "interpretation": {
+    "no_universal_cutoff": true,
+    "statement": "There is no absolute universal HOMA index value or universally valid diagnostic cutoff. Thresholds vary by population, assay, age, body composition, disease state and study design.",
+    "clinical_boundary": "HOMA-IR is not a diabetes diagnostic criterion and must not be used alone to diagnose diabetes, prediabetes or prescribe treatment. ADA diagnosis uses A1C or plasma-glucose criteria (FPG, 2-hour OGTT, or random plasma glucose with classic symptoms/crisis) and confirmation when hyperglycemia is not unequivocal.",
+    "non_equivalence": "HOMA-IR is not HbA1c, fasting glucose, OGTT, CGM, clamp-derived insulin sensitivity or a diagnosis."
+  },
+  "sources": [
+    {
+      "source_id": "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+      "title": "Matthews DR et al. Homeostasis model assessment: insulin resistance and beta-cell function from fasting plasma glucose and insulin concentrations in man",
+      "year": 1985,
+      "source_type": "foundational_peer_reviewed_model",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3899825/",
+      "scope": "Original HOMA model; basal fasting glucose-insulin feedback; approximate HOMA1 equations and model assumptions."
+    },
+    {
+      "source_id": "SRC_HOMA_LEVY_2004_USE_ABUSE",
+      "title": "Use and Abuse of HOMA Modeling",
+      "year": 2004,
+      "source_type": "peer_reviewed_methodological_review",
+      "url": "https://diabetesjournals.org/care/article-abstract/27/6/1487/22836",
+      "scope": "HOMA1 vs HOMA2 distinction, use in cohorts/epidemiology, assumptions and cautions."
+    },
+    {
+      "source_id": "SRC_HOMA_IR_BIOMARKER_REVIEW_2024",
+      "title": "Biomarkers of insulin sensitivity/resistance",
+      "year": 2024,
+      "source_type": "peer_reviewed_review",
+      "url": "https://journals.sagepub.com/doi/full/10.1177/03000605241285550",
+      "scope": "Insulin assay standardization limitations, biological variability and lack of universal HOMA-IR comparability."
+    },
+    {
+      "source_id": "SRC_OXFORD_HOMA_FAQ_2017",
+      "title": "Oxford Diabetes Trials Unit: HOMA Calculator Frequently Asked Questions",
+      "year": 2017,
+      "source_type": "model_developer_documentation",
+      "url": "https://www.rdm.ox.ac.uk/about/our-facilities-and-units/DTU/software/homa/faq",
+      "scope": "HOMA1 simplified formulae, nonlinear HOMA2, no absolute universal HOMA index value."
+    },
+    {
+      "source_id": "SRC_OXFORD_HOMA2_CALCULATOR_V224",
+      "title": "Oxford University Innovation: HOMA2 Calculator v2.2.4",
+      "year": null,
+      "source_type": "model_developer_calculator_documentation",
+      "url": "https://process.innovation.ox.ac.uk/software/p/2112/homa2-calculator/1",
+      "scope": "HOMA2 model purpose, outputs and intended professional use; not a replacement for medical assessment."
+    },
+    {
+      "source_id": "SRC_INSULIN_ASSAY_STANDARDIZATION_2025_PMID40802520",
+      "title": "The current status of serum insulin measurements and the need for standardization",
+      "year": 2025,
+      "source_type": "peer_reviewed_assay_comparability_study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40802520/",
+      "scope": "Inter-assay variability across commercial insulin immunoassays and need for standardization."
+    }
+  ],
+  "room_paths": [
+    {
+      "room_code": "01",
+      "path": "echo/heart/human-cell-time-organ-atlas/01-genome-epigenome-atlas/HOMAIR_CROSSLINKS_20261209.json"
+    },
+    {
+      "room_code": "02",
+      "path": "echo/heart/human-cell-time-organ-atlas/02-mitochondrial-peptide-atlas/HOMAIR_CROSSLINKS_20261209.json"
+    },
+    {
+      "room_code": "03",
+      "path": "echo/heart/human-cell-time-organ-atlas/03-energy-ion-homeostasis/HOMAIR_CROSSLINKS_20261209.json"
+    },
+    {
+      "room_code": "04",
+      "path": "echo/heart/human-cell-time-organ-atlas/04-organelle-vesicle-network/HOMAIR_CROSSLINKS_20261209.json"
+    },
+    {
+      "room_code": "05",
+      "path": "echo/heart/human-cell-time-organ-atlas/05-organ-signal-network/HOMAIR_CROSSLINKS_20261209.json"
+    },
+    {
+      "room_code": "06",
+      "path": "echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas/HOMAIR_CROSSLINKS_20261209.json"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "N001:NODE:HOMA_MODEL",
+      "canonical_label": "HOMEOSTASIS_MODEL_ASSESSMENT",
+      "legacy_local_id": "HOMEOSTASIS_MODEL_ASSESSMENT",
+      "room_codes": [
+        "03",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+        "SRC_HOMA_LEVY_2004_USE_ABUSE",
+        "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:HOMA1_IR",
+      "canonical_label": "HOMA1_IR_APPROXIMATE_FASTING_INDEX",
+      "legacy_local_id": "HOMA1_IR_APPROXIMATE_FASTING_INDEX",
+      "room_codes": [
+        "03",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+        "SRC_HOMA_LEVY_2004_USE_ABUSE",
+        "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:HOMA2_MODEL",
+      "canonical_label": "HOMA2_COMPUTER_SOLVED_MODEL",
+      "legacy_local_id": "HOMA2_COMPUTER_SOLVED_MODEL",
+      "room_codes": [
+        "03",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+        "SRC_HOMA_LEVY_2004_USE_ABUSE",
+        "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:FASTING_GLUCOSE",
+      "canonical_label": "FASTING_PLASMA_GLUCOSE_INPUT",
+      "legacy_local_id": "FASTING_PLASMA_GLUCOSE_INPUT",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+        "SRC_HOMA_LEVY_2004_USE_ABUSE",
+        "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:FASTING_INSULIN",
+      "canonical_label": "FASTING_PLASMA_INSULIN_INPUT",
+      "legacy_local_id": "FASTING_PLASMA_INSULIN_INPUT",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+        "SRC_HOMA_LEVY_2004_USE_ABUSE",
+        "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:INSULIN_ASSAY",
+      "canonical_label": "INSULIN_ASSAY_METHOD_AND_CALIBRATION",
+      "legacy_local_id": "INSULIN_ASSAY_METHOD_AND_CALIBRATION",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+        "SRC_HOMA_LEVY_2004_USE_ABUSE",
+        "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:INSULIN_RESISTANCE",
+      "canonical_label": "INSULIN_RESISTANCE_PHYSIOLOGICAL_CONSTRUCT",
+      "legacy_local_id": "INSULIN_RESISTANCE_PHYSIOLOGICAL_CONSTRUCT",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+        "SRC_HOMA_LEVY_2004_USE_ABUSE",
+        "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:BETA_CELL_FUNCTION",
+      "canonical_label": "PANCREATIC_BETA_CELL_FUNCTION",
+      "legacy_local_id": "PANCREATIC_BETA_CELL_FUNCTION",
+      "room_codes": [
+        "01",
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+        "SRC_HOMA_LEVY_2004_USE_ABUSE",
+        "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:PANCREATIC_ISLET",
+      "canonical_label": "PANCREATIC_ISLET_ENDOCRINE_CONTEXT",
+      "legacy_local_id": "PANCREATIC_ISLET_ENDOCRINE_CONTEXT",
+      "room_codes": [
+        "01",
+        "05"
+      ],
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+        "SRC_HOMA_LEVY_2004_USE_ABUSE",
+        "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:LIVER_INSULIN_ACTION",
+      "canonical_label": "HEPATIC_INSULIN_ACTION_AND_GLUCOSE_OUTPUT",
+      "legacy_local_id": "HEPATIC_INSULIN_ACTION_AND_GLUCOSE_OUTPUT",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+        "SRC_HOMA_LEVY_2004_USE_ABUSE",
+        "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:SKELETAL_MUSCLE_INSULIN_ACTION",
+      "canonical_label": "SKELETAL_MUSCLE_GLUCOSE_UPTAKE",
+      "legacy_local_id": "SKELETAL_MUSCLE_GLUCOSE_UPTAKE",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+        "SRC_HOMA_LEVY_2004_USE_ABUSE",
+        "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:ADIPOSE_INSULIN_ACTION",
+      "canonical_label": "ADIPOSE_TISSUE_INSULIN_ACTION",
+      "legacy_local_id": "ADIPOSE_TISSUE_INSULIN_ACTION",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+        "SRC_HOMA_LEVY_2004_USE_ABUSE",
+        "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    }
+  ],
+  "relationships": [],
+  "cross_module_links": {
+    "hba1c_module": "N001:MODULE:HOMAIR_HBA1C",
+    "record_id": "N001-HOMAIR-HBA1C-SYSTEM-001",
+    "rule": "Keep HOMA-IR and HbA1c as complementary non-equivalent dimensions; do not derive one from the other."
+  },
+  "identity_firewall": {
+    "is_hormone": false,
+    "is_receptor": false,
+    "is_gene": false,
+    "is_mdp": false,
+    "is_ev_cargo": false,
+    "statement": "HOMA-IR is a calculated physiological surrogate index; do not infer mitochondrial peptide identity, mitochondrial origin, EV/exosome cargo or sample-specific causality."
+  },
+  "safety_guardrails": [
+    "Educational research architecture only; no patient-specific diagnosis, triage, treatment or medication advice.",
+    "No universal HOMA-IR cutoff; do not classify a patient using an arbitrary threshold.",
+    "HOMA1 approximation and HOMA2 computer model are not interchangeable.",
+    "HOMA-IR is not a standalone diabetes diagnostic test.",
+    "Fasting condition, insulin assay and units must be recorded and validated.",
+    "No clinical, analytical or wet-lab validation is claimed."
+  ],
+  "evidence_state": {
+    "original_HOMA_model": "Matthews et al. 1985 source retained in combined module; foundational reference to be independently rechecked before any threshold use.",
+    "HOMA1_formula": "SUPPORTED_BY_OXFORD_HOMA_FAQ_AND_HOMA_MODEL_REVIEW",
+    "HOMA2_model": "SUPPORTED_BY_OXFORD_MODEL_DEVELOPER_DOCUMENTATION",
+    "assay_variability": "SUPPORTED_BY_2025_ASSAY_COMPARABILITY_STUDY",
+    "clinical_diagnostic_role": "NOT_A_DIAGNOSTIC_CRITERION",
+    "clinical_validation": "NOT_PERFORMED",
+    "wet_lab_validation": "NOT_PERFORMED"
+  }
+}
