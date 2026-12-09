@@ -1,0 +1,20 @@
+{
+  "module_id": "N001:MODULE:HOMAIR_HBA1C",
+  "record_id": "N001-HOMAIR-HBA1C-SYSTEM-001",
+  "room_code": "02",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "crosslinks": [],
+  "relationships": [],
+  "source_ids": [
+    "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+    "SRC_HOMA_LEVY_2004_USE_ABUSE",
+    "SRC_HOMA_IR_BIOMARKER_REVIEW_2024",
+    "SRC_ADA_SOC_2026_DIAGNOSIS",
+    "SRC_IFCC_NGSP_MASTER_EQUATION",
+    "SRC_NGSP_VARIANT_INTERFERENCE_2026",
+    "SRC_LAB_DIABETES_ANALYSIS_2023"
+  ],
+  "guardrail": "Literature/guideline-level context only; HOMA-IR is not a diagnostic test, HbA1c is red-cell dependent, no patient-specific diagnosis or MDP/EV-cargo inference."
+}
