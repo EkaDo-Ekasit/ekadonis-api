@@ -63,3 +63,15 @@ python -m unittest discover -s tests -v
 ## Current status
 
 This branch adds the bridge foundation only. It does not change the existing `index.js` or `package.json`; the repository currently contains Python source in a file named `index.js` while `package.json` starts it with Node. Resolve that pre-existing runtime mismatch in a separate reviewed change before deployment.
+
+
+## GitHub Discussions adapter (read-only)
+
+The optional `plugin_bridge.github_discussions` module uses GitHub GraphQL to enumerate repository discussion categories and cursor-paginated discussions. It is bound in the server but is not active until a token is configured and the plugin is explicitly registered. It exposes only:
+- `categories.list`
+- `discussions.list`
+- `discussions.list_all`
+
+No discussion creation, editing, deletion, reactions, or comments are exposed. Configure `EKADONIS_GITHUB_TOKEN` through deployment secrets; never commit the value. A successful token health check does not prove access to all repositories. Each repository must be queried individually and errors must remain HOLD rather than being interpreted as an empty result.
+
+See `workspace/GITHUB_DISCUSSIONS.md` for the contract and permission requirements.
