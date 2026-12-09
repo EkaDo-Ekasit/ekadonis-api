@@ -1,0 +1,38 @@
+name: N001 ATP Cross-System Integration Validation
+
+on:
+  push:
+    branches: [n001-atp-cross-system-20261209]
+    paths:
+      - "research/atp/ATP_CROSS_SYSTEM_INTEGRATION.json"
+      - "echo/heart/human-cell-time-organ-atlas/**/ATP_CROSS_SYSTEM_CROSSLINKS_20261209.json"
+      - "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json"
+      - "research/mitochondria-vesicle-cell-time/HUMAN_MITO_ORGAN_CELLTIME_MASTER_MAP_2026-12-08.json"
+      - "research/mitochondria-vesicle-cell-time/HUMAN_MITO_ORGAN_CELLTIME_RESEARCH_ATLAS_2026-12-08.md"
+      - "scripts/validate_atp_cross_system.py"
+      - "tests/test_atp_cross_system_integration.py"
+      - ".github/workflows/n001_atp_cross_system_validation.yml"
+  pull_request:
+    paths:
+      - "research/atp/ATP_CROSS_SYSTEM_INTEGRATION.json"
+      - "echo/heart/human-cell-time-organ-atlas/**/ATP_CROSS_SYSTEM_CROSSLINKS_20261209.json"
+      - "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json"
+      - "research/mitochondria-vesicle-cell-time/HUMAN_MITO_ORGAN_CELLTIME_MASTER_MAP_2026-12-08.json"
+      - "research/mitochondria-vesicle-cell-time/HUMAN_MITO_ORGAN_CELLTIME_RESEARCH_ATLAS_2026-12-08.md"
+      - "scripts/validate_atp_cross_system.py"
+      - "tests/test_atp_cross_system_integration.py"
+      - ".github/workflows/n001_atp_cross_system_validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate ATP cross-system registry and room links
+        run: python -m unittest tests.test_atp_cross_system_integration -v
