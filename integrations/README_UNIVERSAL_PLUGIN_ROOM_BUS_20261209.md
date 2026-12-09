@@ -1,0 +1,46 @@
+# N001 Universal Plugin ↔ Room Bus
+
+**Date:** 2026-12-09  
+**Mode:** SIMULATION_ONLY  
+**Version:** NO_VERSION  
+**Rule:** ADD_MORE_NEVER_ERASE  
+**Status:** Integration blueprint committed to a feature branch; provider actions are not globally enabled.
+
+## Purpose
+
+Create a common, auditable adapter contract for the 17 named providers and the six currently defined Human Mito/Organ/Cell-Time Atlas rooms. This is a routing and governance blueprint, not a claim that every third-party account has been connected to GitHub or that every repository has been changed.
+
+## Architecture
+
+`room_event → policy/scope gate → provider adapter → external read or explicitly approved write → normalized result → provenance/audit → subscribed rooms`
+
+- Default operation is read-only.
+- Write actions are deny-by-default.
+- Email is draft-first. Sending, Slack posting, calendar changes, bookings/purchases, financial actions, Supabase mutations, deployments and secret changes require explicit action-level approval.
+- Only minimum necessary data and source references should enter GitHub. Do not mirror full private mailboxes, health records, financial account data, travel documents or personal messages into repositories.
+- Never commit OAuth tokens, API keys, passwords, signing keys or private credentials.
+- A ChatGPT connector is not the same as a server-side OAuth app, webhook, GitHub App or production integration. Those require separate provider-side setup.
+
+## Provider registry
+
+See `UNIVERSAL_PLUGIN_ROOM_BUS.json` for all 17 provider adapter contracts, observed connection/permission status, read/write capability class, risk and approval gate.
+
+## Room routing
+
+The six current Atlas rooms subscribe only to relevant topic domains. No indiscriminate all-to-all replication is enabled. Future rooms can register by appending a room ID, owner, topic list, data classification, source policy, retention rule and approved provider adapters.
+
+## Observed connection-state caveats
+
+Permission inspection showed recorded OAuth scopes for Gmail, Outlook, Spotify, Slack, Supabase, Google Calendar and Vercel. GitHub tools are available, but the permission probe returned no scopes. Binance, Skyscanner, Flight Network, Booking.com, Trip.com and Apple Music have relevant connector tools or app entries, but the permission probe did not provide a scope list. Data and Product Design appear in plugin catalog/skill discovery but permission inspection returned a not-installed/conflicting result. Public Equity Investing skill workflows are available, but no matching app connection was confirmed.
+
+These statuses are deliberately conservative. A listed tool, catalog result or OAuth grant does not prove every action is authorized or operational.
+
+## GitHub account coverage
+
+The authenticated repository listing returned 100 repositories for the owner in one page. This pilot changes only this repository on a feature branch. It does not bulk-edit the other 99 repositories. Each additional repository requires an explicit inventory, owner/permission check, room mapping, backup/branch and validation before a separate PR.
+
+## Governance
+
+`SIMULATION_ONLY / NO_VERSION / ADD_MORE_NEVER_ERASE / VERIFY_BEFORE_INTEGRATION`.
+
+No provider OAuth settings were changed, no messages were sent, no reservations/purchases or financial transactions were made, no Supabase schema or secrets were changed, no deployment occurred, and no PR was merged.
