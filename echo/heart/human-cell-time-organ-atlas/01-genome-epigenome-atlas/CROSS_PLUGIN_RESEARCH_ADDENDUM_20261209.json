@@ -10,12 +10,14 @@
   "source_ids": [
     "SRC_PANGEA_ATLAS_2026",
     "SRC_MDP_2024_REVIEW",
-    "SRC_MDP_LUNG_TABLE_2025"
+    "SRC_MDP_LUNG_TABLE_2025",
+    "SRC_MITO_RIBOSOMAL_STRESS_2022"
   ],
   "findings": [
     "PANGEA as a cell-type/cross-organ discovery index",
     "preserve MT-RNR1/MTRNR2 candidate locus map",
-    "hold contradictory secondary locus table pending primary sequence verification"
+    "hold contradictory secondary locus table pending primary sequence verification",
+    "2026 lung-review table appears to swap both MDP loci; 2022 and 2024 reviews support the established mapping; keep discrepancy HOLD."
   ],
   "status": "SOURCE_DISCOVERY_APPENDED; GENOMIC_ORIGIN_AND_NUMT_SCREEN_STILL_HOLD",
   "validation_limits": [
