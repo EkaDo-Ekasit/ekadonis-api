@@ -1,0 +1,22 @@
+name: N001 HOMA-IR Validation
+on:
+  pull_request:
+    paths:
+      - "research/homair/**"
+      - "echo/heart/human-cell-time-organ-atlas/**/HOMAIR_CROSSLINKS_20261209.json"
+      - "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json"
+      - "scripts/validate_homair_system.py"
+      - "tests/test_homair_system.py"
+      - ".github/workflows/n001_homair_validation.yml"
+  push:
+    branches: ["n001-homair-hba1c-system-20261209"]
+jobs:
+  homair:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - run: python scripts/validate_homair_system.py
+      - run: python -m unittest tests.test_homair_system

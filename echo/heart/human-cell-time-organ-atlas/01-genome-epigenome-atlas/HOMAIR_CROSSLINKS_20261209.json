@@ -1,0 +1,106 @@
+{
+  "module_id": "N001:MODULE:HOMAIR",
+  "record_id": "N001-HOMAIR-SYSTEM-002",
+  "room_code": "01",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "nodes": [
+    {
+      "node_id": "N001:NODE:BETA_CELL_FUNCTION",
+      "canonical_label": "PANCREATIC_BETA_CELL_FUNCTION",
+      "legacy_local_id": "PANCREATIC_BETA_CELL_FUNCTION",
+      "room_codes": [
+        "01",
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+        "SRC_HOMA_LEVY_2004_USE_ABUSE",
+        "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:PANCREATIC_ISLET",
+      "canonical_label": "PANCREATIC_ISLET_ENDOCRINE_CONTEXT",
+      "legacy_local_id": "PANCREATIC_ISLET_ENDOCRINE_CONTEXT",
+      "room_codes": [
+        "01",
+        "05"
+      ],
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+        "SRC_HOMA_LEVY_2004_USE_ABUSE",
+        "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_id": "N001:REL:HOMAIR:009",
+      "source_room": "01",
+      "from": "PANCREATIC_ISLET",
+      "to": "BETA_CELL_FUNCTION",
+      "from_node_id": "N001:NODE:PANCREATIC_ISLET",
+      "to_node_ids": [
+        "N001:NODE:BETA_CELL_FUNCTION"
+      ],
+      "relation_type": "CONTAINS_ENDOCRINE_BETA_CELLS",
+      "normalized_relation_type": "CONTAINS_ENDOCRINE_BETA_CELLS",
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "validation_notes": [
+        "General model or guideline relationship only; not patient-specific evidence or direct causality."
+      ],
+      "preserved_original": true
+    }
+  ],
+  "source_ids": [
+    "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+    "SRC_HOMA_LEVY_2004_USE_ABUSE",
+    "SRC_HOMA_IR_BIOMARKER_REVIEW_2024",
+    "SRC_OXFORD_HOMA_FAQ_2017",
+    "SRC_OXFORD_HOMA2_CALCULATOR_V224",
+    "SRC_INSULIN_ASSAY_STANDARDIZATION_2025_PMID40802520"
+  ],
+  "cross_module_link": "N001:MODULE:HOMAIR_HBA1C",
+  "guardrail": "HOMA-IR is a basal surrogate index, not a diabetes diagnosis; no universal cutoff; no MDP or EV-cargo inference."
+}
