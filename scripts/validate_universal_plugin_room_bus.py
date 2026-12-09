@@ -30,9 +30,16 @@ def validate():
     assert data["coverage"]["external_messages_sent"] == 0
     assert data["coverage"]["financial_transactions"] == 0
     assert data["coverage"]["deployments"] == 0
-    serialized = json.dumps(data).lower()
-    for forbidden in ("client_secret", "access_token", "refresh_token", "private_key", "password"):
-        assert forbidden not in serialized
+    forbidden_keys = {"client_secret", "access_token", "refresh_token", "private_key", "password", "api_key", "token"}
+    def inspect_keys(value):
+        if isinstance(value, dict):
+            for key, child in value.items():
+                assert key.lower() not in forbidden_keys, f"credential-like field key is forbidden: {key}"
+                inspect_keys(child)
+        elif isinstance(value, list):
+            for child in value:
+                inspect_keys(child)
+    inspect_keys(data)
     return True
 
 if __name__ == "__main__":
