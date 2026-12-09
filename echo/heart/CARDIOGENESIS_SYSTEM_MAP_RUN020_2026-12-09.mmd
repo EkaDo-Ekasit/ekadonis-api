@@ -1,0 +1,94 @@
+flowchart TB
+  subgraph L0["L0 · Genome / cis-regulatory substrate"]
+    VAR["Genetic variants / haplotypes"]
+    ENH["Promoters · enhancers · silencers"]
+    DOM["Chromatin domains / 3D contacts"]
+  end
+  subgraph L1["L1 · Chromatin state"]
+    ACC["Accessibility · ATAC"]
+    BAF["BAF remodeling · SMARCA4 / SMARCD3"]
+    MARK["Histone marks · H3K27ac / H3K27me3"]
+  end
+  subgraph L2["L2 · Regulatory network"]
+    EARLY["TBXT · EOMES"]
+    MESP["MESP1"]
+    TF["GATA4 · NKX2-5 · TBX5 · MEF2C · SRF"]
+    ISL["ISL1 · TBX1 · HAND1/2"]
+    SIG["WNT · BMP · FGF · NOTCH · NODAL"]
+  end
+  subgraph L3["L3 · Lineage / state / space"]
+    FHF["FHF progenitors"]
+    SHF["SHF progenitors"]
+    CM["Myocardium"]
+    ENDO["Endocardium / cushions / valves"]
+    EPI["Epicardium / EPDC"]
+    NCC["Cardiac neural crest"]
+    COND["Conduction system"]
+  end
+  subgraph L4["L4 · Metabolism / mitochondria"]
+    PGC["PPARGC1A · ESRRA · NRF1"]
+    MITO["Mitochondrial biogenesis / dynamics"]
+    OX["TCA · OXPHOS · FA oxidation"]
+    ATP["ATP ↔ ADP ↔ AMP · energy charge"]
+    GLY["Glycolysis / lactate"]
+  end
+  subgraph L5["L5 · Structure / function / phenotype"]
+    SAR["TTN · MYH7 · TNNT2 · MYBPC3"]
+    CA["RYR2 · ATP2A2 · PLN"]
+    ELEC["SCN5A · GJA5 · HCN4"]
+    MORPH["Looping · chambers · septa · valves"]
+    FUNC["Contraction · conduction · maturation"]
+  end
+  VAR -->|"variant-to-cis; validate"| ENH
+  ENH --> DOM
+  DOM --> ACC
+  MARK --> ACC
+  BAF --> ACC
+  EARLY --> MESP
+  SIG --> MESP
+  MESP --> TF
+  TF --> ENH
+  TF --> ISL
+  SIG -->|"context input"| FHF
+  SIG -->|"context input"| SHF
+  MESP --> FHF
+  MESP --> SHF
+  TF --> FHF
+  ISL --> SHF
+  FHF --> CM
+  SHF --> CM
+  SHF --> ENDO
+  SHF --> EPI
+  SHF --> NCC
+  TF --> COND
+  CM --> SAR
+  CM --> CA
+  COND --> ELEC
+  ENDO --> MORPH
+  EPI --> MORPH
+  NCC --> MORPH
+  SAR --> FUNC
+  CA --> FUNC
+  ELEC --> FUNC
+  MORPH --> FUNC
+  CM --> PGC
+  PGC --> MITO
+  MITO --> OX
+  GLY <--> OX
+  OX --> ATP
+  ATP -->|"energetic support; not fate proof"| SAR
+  ATP --> CA
+  FUNC -->|"activity / workload feedback"| ATP
+  FUNC -->|"mechanical & electrical feedback"| SIG
+  classDef genome fill:#dbeafe,stroke:#2563eb,color:#111827
+  classDef chrom fill:#ede9fe,stroke:#7c3aed,color:#111827
+  classDef reg fill:#fce7f3,stroke:#db2777,color:#111827
+  classDef cell fill:#dcfce7,stroke:#16a34a,color:#111827
+  classDef metab fill:#fef3c7,stroke:#d97706,color:#111827
+  classDef organ fill:#fee2e2,stroke:#dc2626,color:#111827
+  class VAR,ENH,DOM genome
+  class ACC,BAF,MARK chrom
+  class EARLY,MESP,TF,ISL,SIG reg
+  class FHF,SHF,CM,ENDO,EPI,NCC,COND cell
+  class PGC,MITO,OX,ATP,GLY metab
+  class SAR,CA,ELEC,MORPH,FUNC organ
