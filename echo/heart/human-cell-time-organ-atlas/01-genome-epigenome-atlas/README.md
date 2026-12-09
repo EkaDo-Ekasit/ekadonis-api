@@ -18,3 +18,9 @@ Use stable uppercase IDs. Each relationship must state its type, evidence refere
 
 ## Parent index
 [Six-room architecture](../SIX_ROOM_ARCHITECTURE.md)
+
+## Universal room contract
+
+- [Room manifest](room-manifest.json) — stable room identity, source lineage and permission state.
+- [Shared contract](../../../../universal-room/README.md) — offline schema and validator.
+- State: `REGISTERED`; authorization: `NONE`; connectors: none. Registration does not grant read/write access or enable synchronization.
