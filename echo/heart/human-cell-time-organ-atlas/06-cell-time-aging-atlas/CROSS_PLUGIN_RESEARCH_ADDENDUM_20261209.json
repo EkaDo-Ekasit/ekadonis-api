@@ -1,0 +1,29 @@
+{
+  "schema": "N001_ROOM_CROSS_PLUGIN_RESEARCH_ADDENDUM",
+  "record_id": "N001-ROOM-06-CROSS-PLUGIN-ADDENDUM-20261209",
+  "date": "2026-12-09",
+  "room": "Cell Time & Aging Atlas",
+  "room_path": "echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "source_ids": [
+    "SRC_MITO_QC_AGING_2026",
+    "SRC_MDP_EXERCISE_SR_2026",
+    "SRC_PANGEA_ATLAS_2026"
+  ],
+  "findings": [
+    "2026 mitochondrial quality-control review adds ageing/longevity context",
+    "exercise-MDP systematic review is heterogeneous and does not establish circadian rhythm",
+    "circadian claims require repeated phase-aware longitudinal measurements"
+  ],
+  "status": "AGEING_CONTEXT_APPENDED; CIRCADIAN_RHYTHMICITY_NOT_INFERRED",
+  "validation_limits": [
+    "Literature-level synthesis only",
+    "No patient-specific inference",
+    "No wet-lab or clinical validation",
+    "No biological execution",
+    "Do not promote U/HOLD claims without source-level verification"
+  ],
+  "lineage": "Append-only addendum; existing nodes, edges, room files and evidence grades are not replaced."
+}
