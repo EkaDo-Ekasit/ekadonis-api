@@ -1,0 +1,25 @@
+name: N001 NOAH Cycle Contract Validation
+
+on:
+  pull_request:
+    paths:
+      - "portable/noah/**"
+      - ".github/workflows/n001-noah-cycle-validation.yml"
+  push:
+    branches:
+      - "n001-noah-cycle-portable-carrier-20261209"
+    paths:
+      - "portable/noah/**"
+      - ".github/workflows/n001-noah-cycle-validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate-noah-cycle:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Validate contract
+        run: python portable/noah/validate_noah_cycle.py
