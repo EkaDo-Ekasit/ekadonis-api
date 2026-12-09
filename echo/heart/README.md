@@ -126,3 +126,13 @@ The heartbeat has `execution_authorized: false` and cannot authorize device acti
 - Adds typed edges across cis-regulation, chromatin, TFs, lineage, metabolism/ATP flux and organ phenotype.
 - Distinguishes evidence classes and confidence per edge; separates biological ATP measurements from KERR-ATP-ENERGY simulation variables.
 - Literature synthesis only; no raw omics/metabolomics analysis or computed graph claimed.
+
+
+## Cardiogenesis System Map — G01-TC-020 / RUN020
+
+- [System map source (Mermaid)](CARDIOGENESIS_SYSTEM_MAP_RUN020_2026-12-09.mmd)
+- [Research synthesis and source ledger](CARDIOGENESIS_SYSTEM_MAP_RESEARCH_RUN020_2026-12-09.md)
+- [System upgrade receipt](HEART_ROOM_SYSTEM_UPGRADE_G01_TC_020_2026-12-09.md)
+- Map layers: genome/cis → chromatin → regulation → lineage/spatial niches → metabolism/ATP flux → cardiac structure/function.
+- Adds 2026 human fetal multiomic and spatial evidence; keeps postnatal mouse and hiPSC model evidence separately labelled.
+- Documentation/map source only; no raw-data graph computation or live sync.
