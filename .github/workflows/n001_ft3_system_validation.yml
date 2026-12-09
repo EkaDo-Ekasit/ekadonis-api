@@ -1,0 +1,36 @@
+name: N001 fT3 System Validation
+on:
+  push:
+    branches:
+      - "n001-ft3-system-20261209"
+    paths:
+      - "research/ft3/**"
+      - "echo/heart/human-cell-time-organ-atlas/**/FT3_CROSSLINKS_20261209.json"
+      - "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json"
+      - "research/mitochondria-vesicle-cell-time/HUMAN_MITO_ORGAN_CELLTIME_MASTER_MAP_2026-12-08.json"
+      - "research/mitochondria-vesicle-cell-time/HUMAN_MITO_ORGAN_CELLTIME_RESEARCH_ATLAS_2026-12-08.md"
+      - "scripts/validate_ft3_system.py"
+      - "tests/test_ft3_system.py"
+      - ".github/workflows/n001_ft3_system_validation.yml"
+  pull_request:
+    paths:
+      - "research/ft3/**"
+      - "echo/heart/human-cell-time-organ-atlas/**/FT3_CROSSLINKS_20261209.json"
+      - "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json"
+      - "research/mitochondria-vesicle-cell-time/HUMAN_MITO_ORGAN_CELLTIME_MASTER_MAP_2026-12-08.json"
+      - "research/mitochondria-vesicle-cell-time/HUMAN_MITO_ORGAN_CELLTIME_RESEARCH_ATLAS_2026-12-08.md"
+      - "scripts/validate_ft3_system.py"
+      - "tests/test_ft3_system.py"
+      - ".github/workflows/n001_ft3_system_validation.yml"
+jobs:
+  ft3-structure:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate fT3 structure
+        run: python scripts/validate_ft3_system.py
+      - name: Run fT3 system tests
+        run: python -m unittest tests.test_ft3_system -v
