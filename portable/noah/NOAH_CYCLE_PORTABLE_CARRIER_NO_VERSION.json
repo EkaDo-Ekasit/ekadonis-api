@@ -1,0 +1,143 @@
+{
+  "id": "N001-NOAH-CYCLE-PORTABLE-CARRIER",
+  "title": "NOAH CYCLE — Portable Vessel and Letter Capsule Interchange",
+  "version": "NO_VERSION",
+  "status": "SIMULATION_ONLY",
+  "governance": [
+    "ADD_MORE_NEVER_ERASE",
+    "VERIFY_BEFORE_INTEGRATION",
+    "USER_PROVIDED_NOT_VERIFIED",
+    "UNKNOWN_SOURCE_HOLD",
+    "PDPA_ZERO_STORE"
+  ],
+  "purpose": "A conceptual transport cycle for carrying independent portable letter capsules through a reusable vessel manifest without merging or overwriting their source payloads.",
+  "components": {
+    "vessel": "NOAH_CARRIER",
+    "capsule": "LETTER_CAPSULE",
+    "manifest": "CARGO_MANIFEST",
+    "route": "PORTABLE_VESSEL_ROUTE",
+    "receipt": "ARRIVAL_RECEIPT"
+  },
+  "cycle": [
+    "INTAKE",
+    "SOURCE_CHECK",
+    "CAPSULE_SEAL",
+    "MANIFEST_BUILD",
+    "LOAD",
+    "DISPATCH_SIMULATION",
+    "ARRIVAL_SIMULATION",
+    "RECEIVE_CHECK",
+    "UNLOAD",
+    "ARCHIVE"
+  ],
+  "capsule_contract": {
+    "required": [
+      "capsule_id",
+      "original_title",
+      "source_reference",
+      "payload_type",
+      "created_at",
+      "verification_state",
+      "handling_state"
+    ],
+    "verification_states": [
+      "VERIFIED",
+      "USER_PROVIDED_UNVERIFIED",
+      "UNKNOWN_SOURCE_HOLD",
+      "DISPUTED"
+    ],
+    "handling_states": [
+      "READY",
+      "HOLD",
+      "SEALED",
+      "IN_TRANSIT_SIMULATION",
+      "RECEIVED",
+      "ARCHIVED"
+    ],
+    "immutable_fields": [
+      "capsule_id",
+      "original_title",
+      "source_reference",
+      "original_payload"
+    ],
+    "rule": "Capsules remain individually addressable. Interchange composes references and ordering only; it never silently rewrites or concatenates original payloads."
+  },
+  "cargo_types": [
+    "TEXT_LETTER",
+    "RESEARCH_NOTE",
+    "SOURCE_RECORD",
+    "SIMULATION_MODULE",
+    "PORTABLE_INDEX"
+  ],
+  "mixing_modes": {
+    "SEQUENCE": "Carry capsules in a declared order while preserving individual IDs.",
+    "BUNDLE": "Place multiple independent capsules under one manifest; no payload merge.",
+    "CROSS_REFERENCE": "Link capsules by explicit relation edges; preserve each source and status.",
+    "HOLD": "Carry unresolved or unknown-source capsules in an isolated hold compartment."
+  },
+  "room_routes": [
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06"
+  ],
+  "room_routing_rule": "A route is a proposed reference only. Each room must accept an item under its own permission and validation rules. M04 ERA LOST ARCHIVE remains HOLD unless separately authorized.",
+  "manifest_fields": [
+    "manifest_id",
+    "vessel_id",
+    "capsule_ids",
+    "route_rooms",
+    "cargo_count",
+    "source_lineage",
+    "created_at",
+    "dispatch_state",
+    "arrival_state"
+  ],
+  "safety": {
+    "no_secret_payloads": true,
+    "no_patient_or_personal_sensitive_data": true,
+    "no_unapproved_external_writes": true,
+    "no_live_transport_claims": true,
+    "no_checksum_claim_without_computation": true,
+    "no_automatic_provider_sync": true
+  },
+  "acceptance_gates": [
+    "SOURCE",
+    "PERMISSION",
+    "KNOWLEDGE",
+    "EXCHANGE",
+    "INTEGRITY",
+    "HOLD"
+  ],
+  "invariants": [
+    "A vessel carries capsules; it does not become the source of their contents.",
+    "Original names, sources, timestamps and verification states are preserved.",
+    "Missing components may be added append-only; existing records are never erased.",
+    "Unknown source or permission routes to HOLD.",
+    "Simulation status is not evidence of physical transport or live synchronization."
+  ],
+  "example_manifest": {
+    "manifest_id": "NOAH-MANIFEST-EXAMPLE-001",
+    "vessel_id": "NOAH_CARRIER",
+    "capsule_ids": [
+      "CAPSULE-001",
+      "CAPSULE-002"
+    ],
+    "route_rooms": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M06"
+    ],
+    "cargo_count": 2,
+    "source_lineage": [
+      "CAPSULE-001:USER_PROVIDED_UNVERIFIED",
+      "CAPSULE-002:VERIFIED"
+    ],
+    "dispatch_state": "SIMULATION_ONLY",
+    "arrival_state": "SIMULATION_ONLY"
+  }
+}
