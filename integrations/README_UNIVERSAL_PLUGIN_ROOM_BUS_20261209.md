@@ -68,3 +68,19 @@ The account total is 176 unique repositories (170 private, 6 public, 0 archived)
 - **L4:** not ready for account-wide promotion; runtime/deployment and Drive app paths remain HOLD.
 
 The corrected repository identity crosswalk contains 172 unique IDs in numbered batches plus 4 separately tracked core repositories = 176. This is not equivalent to 176 full source-code audits. Room Bus policy adoption remains 1 repository; 175 remain pending.
+
+
+## Umbilical Cord — cross-room connective layer (2026-12-10)
+
+The additive transport/routing specification is in [UMBILICAL_CORD_ARCHITECTURE_20261210.md](./UMBILICAL_CORD_ARCHITECTURE_20261210.md). It extends this canonical Room Bus; it does not create a second provider registry.
+
+The cord defines a minimal event envelope, source provenance, room/topic subscriptions, sensitivity gates, idempotent delivery, replay/retry/dead-letter handling, loop prevention, and per-repository adoption. It also distinguishes Issues from native Discussions and requires a verified GraphQL Discussions capability before using the latter.
+
+External design references:
+- GitHub webhook signature validation: https://docs.github.com/en/webhooks/using-webhooks/validating-webhook-deliveries
+- GitHub webhook best practices: https://docs.github.com/en/webhooks/using-webhooks/best-practices-for-using-webhooks
+- GitHub Discussions GraphQL: https://docs.github.com/en/graphql/guides/using-the-graphql-api-for-discussions
+- Supabase Database Webhooks: https://supabase.com/docs/guides/database/webhooks
+- Supabase security guidance: https://supabase.com/docs/guides/security/product-security
+
+This is an architecture artifact only. No webhook, new provider connection, Supabase project, or Vercel deployment was activated. The existing account-wide authorization and PR #102 review boundary remain in force.
