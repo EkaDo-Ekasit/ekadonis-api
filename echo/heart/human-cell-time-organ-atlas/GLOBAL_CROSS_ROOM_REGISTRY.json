@@ -3,8 +3,8 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; ER68_REFERENCE_DATASET_AND_SIX_ROOM_CROSSLINKS_COMMITTED; CI_NOT_YET_VERIFIED",
-  "generated_on": "2026-12-08",
+  "status": "APPEND_ONLY; ER68_REFERENCE_DATASET_AND_SIX_ROOM_CROSSLINKS_COMMITTED; CI_NOT_YET_VERIFIED; IGF1_SYSTEM_MODULE_APPENDED; SIX_ROOM_CROSSLINKS_ADDED; NO_CLINICAL_VALIDATION",
+  "generated_on": "2026-12-09",
   "repository": {
     "name": "EkaDo-Ekasit/ekadonis-api",
     "branch": "n001-bridge-live",
@@ -1190,6 +1190,46 @@
       "source_type": "government_chemical_reference",
       "url": "https://webbook.nist.gov/cgi/cbook.cgi?Name=Erbium",
       "scope": "Formula, molecular weight, CAS and chemical identifiers."
+    },
+    {
+      "source_id": "SRC_IGF1_LE_ROITH_2021",
+      "title": "Insulin-like growth factors: Ligands, binding proteins, and receptors",
+      "year": 2021,
+      "source_type": "peer_reviewed_review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8513159/",
+      "scope": "Human IGF system, ligands, receptors, IGFBPs, endocrine/local actions, physiology and disease."
+    },
+    {
+      "source_id": "SRC_IGF1_WERNER_2023",
+      "title": "The IGF1 Signaling Pathway: From Basic Concepts to Therapeutic Opportunities",
+      "year": 2023,
+      "source_type": "peer_reviewed_review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10573540/",
+      "scope": "IGF1R signaling, PI3K-AKT and RAS-MAPK pathways, IGFBP modulation, cancer biology context."
+    },
+    {
+      "source_id": "SRC_IGF1_NCBI_GH_PHYSIOLOGY",
+      "title": "Normal Physiology of Growth Hormone in Normal Adults",
+      "year": null,
+      "source_type": "NCBI_Bookshelf_reference",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK279056/",
+      "scope": "GH physiology, liver and local IGF-I production, binding proteins, endocrine and autocrine/paracrine actions."
+    },
+    {
+      "source_id": "SRC_IGF1_ENDOCRINE_SOCIETY_ACROMEGALY_2014",
+      "title": "Acromegaly: An Endocrine Society Clinical Practice Guideline",
+      "year": 2014,
+      "source_type": "clinical_practice_guideline",
+      "url": "https://academic.oup.com/jcem/article/99/11/3933/2836347",
+      "scope": "Clinical context for serum IGF-1 measurement, age-normalized targets, GH suppression confirmation and assay consistency."
+    },
+    {
+      "source_id": "SRC_IGF1_NCBI_CHILDHOOD_GH_DISORDERS",
+      "title": "Disorders of Growth Hormone in Childhood",
+      "year": 2022,
+      "source_type": "NCBI_Bookshelf_reference",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK278971/",
+      "scope": "IGF ligands, IGFBPs, ALS ternary complex, IGF1R structure and signaling."
     }
   ],
   "nodes": [
@@ -3641,10 +3681,13 @@
       "room_codes": [
         "05"
       ],
-      "source_id": [],
+      "source_id": [
+        "SRC_IGF1_NCBI_GH_PHYSIOLOGY",
+        "SRC_IGF1_NCBI_CHILDHOOD_GH_DISORDERS"
+      ],
       "reference_genome": null,
-      "evidence_grade": "U",
-      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_NCBI_PHYSIOLOGY_AND_REVIEW",
       "tissue": [],
       "cell_type": [],
       "cell_time": {
@@ -3691,12 +3734,17 @@
       "canonical_label": "IGF1",
       "legacy_local_id": "IGF1",
       "room_codes": [
-        "05"
+        "05",
+        "02"
       ],
-      "source_id": [],
+      "source_id": [
+        "SRC_IGF1_LE_ROITH_2021",
+        "SRC_IGF1_WERNER_2023",
+        "SRC_IGF1_NCBI_GH_PHYSIOLOGY"
+      ],
       "reference_genome": null,
-      "evidence_grade": "U",
-      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_AUTHORITATIVE_REVIEW; CIRCULATING_AND_LOCAL_LIGAND_CONTEXT",
       "tissue": [],
       "cell_type": [],
       "cell_time": {
@@ -9562,6 +9610,300 @@
       },
       "metadata_completeness": "CODE_AND_TEST_ARTIFACTS_PRESENT",
       "description": "Integration test harness asserting all four He-Ne-Ar layers, species-specific recovery, net-inventory semantics and full upstream validator invocation."
+    },
+    {
+      "node_id": "N001:NODE:IGF1_GENE",
+      "canonical_label": "IGF1_GENE",
+      "room_codes": [
+        "01"
+      ],
+      "source_id": [
+        "SRC_IGF1_LE_ROITH_2021",
+        "SRC_IGF1_WERNER_2023",
+        "SRC_IGF1_NCBI_GH_PHYSIOLOGY"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_AUTHORITATIVE_REVIEW",
+      "legacy_local_id": "IGF1_GENE",
+      "reference_genome": null,
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:GHR_JAK2_STAT5",
+      "canonical_label": "GHR_JAK2_STAT5_SIGNALING",
+      "room_codes": [
+        "01",
+        "05"
+      ],
+      "source_id": [
+        "SRC_IGF1_NCBI_GH_PHYSIOLOGY",
+        "SRC_IGF1_NCBI_CHILDHOOD_GH_DISORDERS"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_PATHWAY_CONTEXT",
+      "legacy_local_id": "GHR_JAK2_STAT5_SIGNALING",
+      "reference_genome": null,
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:IGF1R",
+      "canonical_label": "IGF1_RECEPTOR",
+      "room_codes": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "source_id": [
+        "SRC_IGF1_LE_ROITH_2021",
+        "SRC_IGF1_WERNER_2023",
+        "SRC_IGF1_NCBI_CHILDHOOD_GH_DISORDERS"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_REVIEW",
+      "legacy_local_id": "IGF1_RECEPTOR",
+      "reference_genome": null,
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:IGFBP_FAMILY",
+      "canonical_label": "IGF_BINDING_PROTEIN_FAMILY_1_TO_6",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [
+        "SRC_IGF1_LE_ROITH_2021",
+        "SRC_IGF1_NCBI_CHILDHOOD_GH_DISORDERS"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_REVIEW",
+      "legacy_local_id": "IGF_BINDING_PROTEIN_FAMILY_1_TO_6",
+      "reference_genome": null,
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:IGFBP3",
+      "canonical_label": "IGFBP3",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [
+        "SRC_IGF1_LE_ROITH_2021",
+        "SRC_IGF1_WERNER_2023"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_REVIEW",
+      "legacy_local_id": "IGFBP3",
+      "reference_genome": null,
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:ACID_LABILE_SUBUNIT",
+      "canonical_label": "ACID_LABILE_SUBUNIT_ALS",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [
+        "SRC_IGF1_LE_ROITH_2021",
+        "SRC_IGF1_NCBI_CHILDHOOD_GH_DISORDERS"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_REVIEW",
+      "legacy_local_id": "ACID_LABILE_SUBUNIT_ALS",
+      "reference_genome": null,
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:IRS_SHC_ADAPTORS",
+      "canonical_label": "IRS_AND_SHC_ADAPTORS",
+      "room_codes": [
+        "03"
+      ],
+      "source_id": [
+        "SRC_IGF1_WERNER_2023",
+        "SRC_IGF1_NCBI_CHILDHOOD_GH_DISORDERS"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_REVIEW",
+      "legacy_local_id": "IRS_AND_SHC_ADAPTORS",
+      "reference_genome": null,
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:PI3K_AKT_MTOR",
+      "canonical_label": "PI3K_AKT_MTOR_SIGNALING",
+      "room_codes": [
+        "03"
+      ],
+      "source_id": [
+        "SRC_IGF1_WERNER_2023"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_REVIEW",
+      "legacy_local_id": "PI3K_AKT_MTOR_SIGNALING",
+      "reference_genome": null,
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:RAS_RAF_MEK_ERK",
+      "canonical_label": "RAS_RAF_MEK_ERK_SIGNALING",
+      "room_codes": [
+        "03"
+      ],
+      "source_id": [
+        "SRC_IGF1_WERNER_2023"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_REVIEW",
+      "legacy_local_id": "RAS_RAF_MEK_ERK_SIGNALING",
+      "reference_genome": null,
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:LOCAL_TISSUE_IGF1",
+      "canonical_label": "LOCAL_TISSUE_IGF1_AUTOCRINE_PARACRINE",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [
+        "SRC_IGF1_LE_ROITH_2021",
+        "SRC_IGF1_NCBI_GH_PHYSIOLOGY"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_PHYSIOLOGY_REVIEW",
+      "legacy_local_id": "LOCAL_TISSUE_IGF1_AUTOCRINE_PARACRINE",
+      "reference_genome": null,
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
     }
   ],
   "relationships": [
@@ -13832,6 +14174,257 @@
         "Passing tests do not validate real samples, certified standards, instrument calibration, plant performance, isotope provenance or safety."
       ],
       "validation_status": "GITHUB_ACTIONS_SUCCESS"
+    },
+    {
+      "relationship_id": "N001:REL:IGF1:001",
+      "source_room": "05",
+      "from": "GROWTH_HORMONE",
+      "to": "GHR_JAK2_STAT5_SIGNALING",
+      "from_node_id": "N001:NODE:GROWTH_HORMONE",
+      "to_node_ids": [
+        "N001:NODE:GHR_JAK2_STAT5"
+      ],
+      "relation_type": "RECEPTOR_SIGNALING",
+      "normalized_relation_type": "RECEPTOR_SIGNALING",
+      "source_id": [
+        "SRC_IGF1_NCBI_GH_PHYSIOLOGY",
+        "SRC_IGF1_NCBI_CHILDHOOD_GH_DISORDERS"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_REVIEW; LITERATURE_LEVEL_ONLY",
+      "validation_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Source-attributed pathway context. This edge does not establish activity in a particular person, tissue sample, or experiment."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:IGF1:002",
+      "source_room": "01",
+      "from": "GHR_JAK2_STAT5_SIGNALING",
+      "to": "IGF1_GENE",
+      "from_node_id": "N001:NODE:GHR_JAK2_STAT5",
+      "to_node_ids": [
+        "N001:NODE:IGF1_GENE"
+      ],
+      "relation_type": "TRANSCRIPTIONAL_REGULATION_AND_IGF1_PRODUCTION",
+      "normalized_relation_type": "TRANSCRIPTIONAL_REGULATION_AND_IGF1_PRODUCTION",
+      "source_id": [
+        "SRC_IGF1_NCBI_GH_PHYSIOLOGY",
+        "SRC_IGF1_NCBI_CHILDHOOD_GH_DISORDERS"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_REVIEW; LITERATURE_LEVEL_ONLY",
+      "validation_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Source-attributed pathway context. This edge does not establish activity in a particular person, tissue sample, or experiment."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:IGF1:003",
+      "source_room": "01",
+      "from": "IGF1_GENE",
+      "to": "IGF1",
+      "from_node_id": "N001:NODE:IGF1_GENE",
+      "to_node_ids": [
+        "N001:NODE:IGF1"
+      ],
+      "relation_type": "GENE_EXPRESSION_AND_PEPTIDE_PRODUCTION",
+      "normalized_relation_type": "GENE_EXPRESSION_AND_PEPTIDE_PRODUCTION",
+      "source_id": [
+        "SRC_IGF1_LE_ROITH_2021",
+        "SRC_IGF1_WERNER_2023"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_REVIEW; LITERATURE_LEVEL_ONLY",
+      "validation_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Source-attributed pathway context. This edge does not establish activity in a particular person, tissue sample, or experiment."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:IGF1:004",
+      "source_room": "05",
+      "from": "LIVER",
+      "to": "IGF1",
+      "from_node_id": "N001:NODE:LIVER",
+      "to_node_ids": [
+        "N001:NODE:IGF1"
+      ],
+      "relation_type": "MAJOR_CIRCULATING_ENDOCRINE_SOURCE",
+      "normalized_relation_type": "MAJOR_CIRCULATING_ENDOCRINE_SOURCE",
+      "source_id": [
+        "SRC_IGF1_LE_ROITH_2021",
+        "SRC_IGF1_NCBI_GH_PHYSIOLOGY"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_REVIEW; LITERATURE_LEVEL_ONLY",
+      "validation_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Source-attributed pathway context. This edge does not establish activity in a particular person, tissue sample, or experiment."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:IGF1:005",
+      "source_room": "05",
+      "from": "IGF1",
+      "to": "IGFBP3_AND_ALS",
+      "from_node_id": "N001:NODE:IGF1",
+      "to_node_ids": [
+        "N001:NODE:IGFBP3"
+      ],
+      "relation_type": "TERNARY_TRANSPORT_COMPLEX_AND_BIOAVAILABILITY_MODULATION",
+      "normalized_relation_type": "TERNARY_TRANSPORT_COMPLEX_AND_BIOAVAILABILITY_MODULATION",
+      "source_id": [
+        "SRC_IGF1_LE_ROITH_2021",
+        "SRC_IGF1_NCBI_CHILDHOOD_GH_DISORDERS"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_REVIEW; LITERATURE_LEVEL_ONLY",
+      "validation_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Source-attributed pathway context. This edge does not establish activity in a particular person, tissue sample, or experiment."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:IGF1:006",
+      "source_room": "05",
+      "from": "IGF1",
+      "to": "IGF1_RECEPTOR",
+      "from_node_id": "N001:NODE:IGF1",
+      "to_node_ids": [
+        "N001:NODE:IGF1R"
+      ],
+      "relation_type": "LIGAND_RECEPTOR_BINDING",
+      "normalized_relation_type": "LIGAND_RECEPTOR_BINDING",
+      "source_id": [
+        "SRC_IGF1_LE_ROITH_2021",
+        "SRC_IGF1_WERNER_2023"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_REVIEW; LITERATURE_LEVEL_ONLY",
+      "validation_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Source-attributed pathway context. This edge does not establish activity in a particular person, tissue sample, or experiment."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:IGF1:007",
+      "source_room": "03",
+      "from": "IGF1_RECEPTOR",
+      "to": "IRS_AND_SHC_ADAPTORS",
+      "from_node_id": "N001:NODE:IGF1R",
+      "to_node_ids": [
+        "N001:NODE:IRS_SHC_ADAPTORS"
+      ],
+      "relation_type": "RECEPTOR_TYROSINE_KINASE_SIGNALING",
+      "normalized_relation_type": "RECEPTOR_TYROSINE_KINASE_SIGNALING",
+      "source_id": [
+        "SRC_IGF1_WERNER_2023",
+        "SRC_IGF1_NCBI_CHILDHOOD_GH_DISORDERS"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_REVIEW; LITERATURE_LEVEL_ONLY",
+      "validation_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Source-attributed pathway context. This edge does not establish activity in a particular person, tissue sample, or experiment."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:IGF1:008",
+      "source_room": "03",
+      "from": "IRS_AND_SHC_ADAPTORS",
+      "to": "PI3K_AKT_MTOR_SIGNALING",
+      "from_node_id": "N001:NODE:IRS_SHC_ADAPTORS",
+      "to_node_ids": [
+        "N001:NODE:PI3K_AKT_MTOR"
+      ],
+      "relation_type": "INTRACELLULAR_SIGNALING_BRANCH",
+      "normalized_relation_type": "INTRACELLULAR_SIGNALING_BRANCH",
+      "source_id": [
+        "SRC_IGF1_WERNER_2023"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_REVIEW; LITERATURE_LEVEL_ONLY",
+      "validation_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Source-attributed pathway context. This edge does not establish activity in a particular person, tissue sample, or experiment."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:IGF1:009",
+      "source_room": "03",
+      "from": "IGF1_RECEPTOR",
+      "to": "RAS_RAF_MEK_ERK_SIGNALING",
+      "from_node_id": "N001:NODE:IGF1R",
+      "to_node_ids": [
+        "N001:NODE:RAS_RAF_MEK_ERK"
+      ],
+      "relation_type": "INTRACELLULAR_SIGNALING_BRANCH",
+      "normalized_relation_type": "INTRACELLULAR_SIGNALING_BRANCH",
+      "source_id": [
+        "SRC_IGF1_WERNER_2023"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_REVIEW; LITERATURE_LEVEL_ONLY",
+      "validation_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Source-attributed pathway context. This edge does not establish activity in a particular person, tissue sample, or experiment."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:IGF1:010",
+      "source_room": "05",
+      "from": "IGF1",
+      "to": "GROWTH_HORMONE",
+      "from_node_id": "N001:NODE:IGF1",
+      "to_node_ids": [
+        "N001:NODE:GROWTH_HORMONE"
+      ],
+      "relation_type": "NEGATIVE_FEEDBACK_TO_HYPOTHALAMIC_PITUITARY_AXIS",
+      "normalized_relation_type": "NEGATIVE_FEEDBACK_TO_HYPOTHALAMIC_PITUITARY_AXIS",
+      "source_id": [
+        "SRC_IGF1_LE_ROITH_2021",
+        "SRC_IGF1_NCBI_GH_PHYSIOLOGY"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_REVIEW; LITERATURE_LEVEL_ONLY",
+      "validation_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Source-attributed pathway context. This edge does not establish activity in a particular person, tissue sample, or experiment."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:IGF1:011",
+      "source_room": "05",
+      "from": "LOCAL_TISSUE_IGF1_AUTOCRINE_PARACRINE",
+      "to": "IGF1_RECEPTOR",
+      "from_node_id": "N001:NODE:LOCAL_TISSUE_IGF1",
+      "to_node_ids": [
+        "N001:NODE:IGF1R"
+      ],
+      "relation_type": "LOCAL_AUTOCRINE_PARACRINE_SIGNALING_CONTEXT",
+      "normalized_relation_type": "LOCAL_AUTOCRINE_PARACRINE_SIGNALING_CONTEXT",
+      "source_id": [
+        "SRC_IGF1_LE_ROITH_2021",
+        "SRC_IGF1_NCBI_GH_PHYSIOLOGY"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_REVIEW; LITERATURE_LEVEL_ONLY",
+      "validation_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Source-attributed pathway context. This edge does not establish activity in a particular person, tissue sample, or experiment."
+      ],
+      "preserved_original": true
     }
   ],
   "audit_summary": {
@@ -14020,9 +14613,9 @@
     "rooms_updated": 6,
     "status": "CODE_AUTHORED; CI_NOT_YET_VERIFIED; NO_EXPERIMENTAL_DATA"
   },
-  "node_count": 263,
-  "relationship_count": 175,
-  "source_count": 131,
+  "node_count": 273,
+  "relationship_count": 186,
+  "source_count": 140,
   "argon_validation_module": {
     "cycle_id": "N001-ARGON-RESEARCH-2026-12-08",
     "engine": "research/mitochondria-vesicle-cell-time/n001_argon_data_validation.py",
@@ -14424,5 +15017,34 @@
       "Isotope values retain source-specific precision and rounding."
     ],
     "workflow_execution_note": "Workflow exists on n001-bridge-live. No Actions run was returned for the registry commit; do not report tests as passed. Workflow execution may require the workflow to be available on the repository default branch or an authorized manual dispatch."
+  },
+  "igf1_system_module": {
+    "record_id": "N001-IGF1-SYSTEM-001",
+    "path": "research/igf1/IGF1_SYSTEM.json",
+    "readme": "research/igf1/README_IGF1_SYSTEM.md",
+    "six_room_integration": true,
+    "room_codes": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ],
+    "relationship_ids": [
+      "N001:REL:IGF1:001",
+      "N001:REL:IGF1:002",
+      "N001:REL:IGF1:003",
+      "N001:REL:IGF1:004",
+      "N001:REL:IGF1:005",
+      "N001:REL:IGF1:006",
+      "N001:REL:IGF1:007",
+      "N001:REL:IGF1:008",
+      "N001:REL:IGF1:009",
+      "N001:REL:IGF1:010",
+      "N001:REL:IGF1:011"
+    ],
+    "evidence_boundary": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY; NOT_CLINICALLY_VALIDATED",
+    "identity_firewall": "IGF1_IS_NOT_MITOCHONDRIAL_DERIVED_PEPTIDE"
   }
 }
