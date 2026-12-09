@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>N001 Four-System Response Dashboard</title>
+<style>
+:root{color-scheme:dark;--bg:#10151d;--panel:#192331;--line:#334357;--muted:#aab8c8;--text:#edf3fa;--accent:#8cc8ff;--warn:#e9c477}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 system-ui,sans-serif}main{max-width:1180px;margin:auto;padding:24px}
+h1{font-size:clamp(22px,4vw,32px);margin:0 0 6px}.sub{color:var(--muted);margin:0 0 20px}.toolbar,.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px;margin:12px 0}
+.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center}button,input,select{background:#101923;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:9px}button{cursor:pointer}button:hover{border-color:var(--accent)}.status{color:var(--warn);font-weight:600}.small{font-size:12px;color:var(--muted)}
+.lanes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.lane{border:1px solid var(--line);border-radius:10px;padding:12px;min-width:0}.lane h2{font-size:16px;margin:0 0 8px}
+.events{display:flex;gap:8px;overflow-x:auto;padding:8px 0 4px;min-height:64px}.event{flex:0 0 150px;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:8px;padding:8px;background:#121b27;text-align:left}.event strong{display:block}.event .small{display:block;overflow-wrap:anywhere}.phase{display:inline-block;border-radius:20px;background:#29394b;padding:2px 7px;font-size:11px;margin-bottom:4px}
+table{border-collapse:collapse;width:100%;font-size:13px}th,td{border:1px solid var(--line);padding:8px;text-align:left}th{background:#202d3d}.good{color:#8fe0b0}.pending{color:var(--warn)}.bad{color:#ff9f9f}.detail{white-space:pre-wrap;overflow-wrap:anywhere;max-height:280px;overflow:auto;background:#101923;padding:10px;border-radius:8px}
+@media(max-width:700px){main{padding:14px}.lanes{grid-template-columns:1fr}table{font-size:11px}th,td{padding:5px}}
+</style></head><body><main>
+<h1>N001 — Four-System Response Dashboard</h1><p class="sub">One shared time axis · HEART / BRAIN / KIDNEY / LYMPHATIC · local viewer · append-only source records</p>
+<section class="toolbar"><div class="controls">
+<label>Import event JSON <input id="file" type="file" accept=".json,application/json"></label>
+<label>Phase <select id="phase"><option value="ALL">All phases</option><option>BASELINE</option><option>PERTURBATION</option><option>RESPONSE</option><option>WASHOUT_STOP</option><option>RECOVERY</option></select></label>
+<label>System <select id="system"><option value="ALL">All systems</option><option>HEART</option><option>BRAIN</option><option>KIDNEY</option><option>LYMPHATIC</option></select></label>
+<button id="clear">Clear imported view</button></div>
+<p id="state" class="status">EMPTY — no observations loaded</p><p class="small">Import a JSON array of event objects. This page does not upload data, edit GitHub, or store reviewer decisions.</p></section>
+<section class="panel"><h2>Shared timeline lanes</h2><p class="small">Events are sorted by event_time; relative time is displayed when present. No interpolation is performed.</p><div id="lanes" class="lanes"></div></section>
+<section class="panel"><h2>Reciprocal review matrix</h2><p class="small">Rows = reviewer; columns = system reviewed. Diagonal is not applicable. Twelve directed cross-reviews are expected. Approval is only for timeline/data compatibility.</p><div id="reviews"></div></section>
+<section class="panel"><h2>Selected event</h2><div id="detail" class="detail">Select an event card to inspect its complete record.</div></section>
+<p class="small">SIMULATION_ONLY · NO_VERSION · ADD_MORE_NEVER_ERASE · Design artifact only; not clinical validation.</p></main>
+<script>
+const systems=["HEART","BRAIN","KIDNEY","LYMPHATIC"];let records=[];
+const el=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function reviewsFor(a,b){let out=[];records.forEach(r=>(r.cross_review?.reviews||[]).forEach(x=>{if(x.reviewer_system===a&&x.reviewed_system===b)out.push(x)}));return out}
+function render(){
+const phase=el("phase").value,system=el("system").value;
+const visible=records.filter(r=>(phase==="ALL"||r.phase===phase)&&(system==="ALL"||r.system===system)).sort((a,b)=>Date.parse(a.time?.event_time||0)-Date.parse(b.time?.event_time||0));
+el("state").textContent=records.length?records.length+" event(s) loaded · "+visible.length+" visible · imported locally":"EMPTY — no observations loaded";
+el("lanes").innerHTML=systems.map(s=>{const rows=visible.filter(r=>r.system===s);const cards=rows.map(r=>'<button class="event" data-id="'+esc(r.record_id)+'"><span class="phase">'+esc(r.phase)+'</span><strong>'+esc(r.time?.timepoint_label||r.record_id)+'</strong><span class="small">'+esc(r.time?.event_time||"time unknown")+'</span><span class="small">t='+esc(r.time?.relative_time_seconds??"—")+' s</span></button>').join("");return '<div class="lane"><h2>'+s+' <span class="small">('+rows.length+')</span></h2><div class="events">'+(cards||'<span class="small">No records for current filter.</span>')+'</div></div>'}).join("");
+el("lanes").querySelectorAll("[data-id]").forEach(b=>b.addEventListener("click",()=>{const r=records.find(x=>x.record_id===b.dataset.id);el("detail").textContent=JSON.stringify(r,null,2)}));
+let table='<table><thead><tr><th>Reviewer ↓ / Reviewed →</th>'+systems.map(s=>'<th>'+s+'</th>').join("")+'</tr></thead><tbody>';
+systems.forEach(a=>{table+='<tr><th>'+a+'</th>';systems.forEach(b=>{if(a===b){table+='<td>—</td>';return}const rs=reviewsFor(a,b).sort((x,y)=>Date.parse(y.reviewed_at||0)-Date.parse(x.reviewed_at||0));const v=rs.length?rs[0].status:"PENDING";const cls=v==="APPROVE"?"good":v==="PENDING"?"pending":"bad";table+='<td class="'+cls+'">'+v+(rs.length>1?' ('+rs.length+')':'')+'</td>'});table+='</tr>'});
+el("reviews").innerHTML=table+"</tbody></table>";
+}
+el("file").addEventListener("change",async e=>{const f=e.target.files[0];if(!f)return;try{const parsed=JSON.parse(await f.text());if(!Array.isArray(parsed))throw new Error("Expected a JSON array of event records.");records=parsed;render()}catch(err){el("state").textContent="IMPORT ERROR — "+err.message}});
+el("phase").addEventListener("change",render);el("system").addEventListener("change",render);
+el("clear").addEventListener("click",()=>{records=[];el("file").value="";el("detail").textContent="Select an event card to inspect its complete record.";render()});render();
+</script></body></html>
