@@ -1,0 +1,20 @@
+{
+  "module_id": "N001:MODULE:HOMAIR",
+  "record_id": "N001-HOMAIR-SYSTEM-002",
+  "room_code": "02",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "nodes": [],
+  "relationships": [],
+  "source_ids": [
+    "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+    "SRC_HOMA_LEVY_2004_USE_ABUSE",
+    "SRC_HOMA_IR_BIOMARKER_REVIEW_2024",
+    "SRC_OXFORD_HOMA_FAQ_2017",
+    "SRC_OXFORD_HOMA2_CALCULATOR_V224",
+    "SRC_INSULIN_ASSAY_STANDARDIZATION_2025_PMID40802520"
+  ],
+  "cross_module_link": "N001:MODULE:HOMAIR_HBA1C",
+  "guardrail": "HOMA-IR is a basal surrogate index, not a diabetes diagnosis; no universal cutoff; no MDP or EV-cargo inference."
+}
