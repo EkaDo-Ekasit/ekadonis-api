@@ -3,7 +3,7 @@
 import json
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 CORE = ROOT / "research/autonomic/N001_CYCLE054_CONTINUOUS_ADAPTIVE_AUTONOMIC_MOVEMENT_2026-12-09.json"
 ROOMS = [
     "01-genome-epigenome-atlas",
