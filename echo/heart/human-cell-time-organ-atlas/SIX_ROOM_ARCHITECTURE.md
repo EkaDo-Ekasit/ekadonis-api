@@ -75,3 +75,7 @@ Governance: ADD_MORE_NEVER_ERASE; VERIFY_BEFORE_INTEGRATION; USER_PROVIDED != VE
 
 The original six shared rooms remain unchanged in identity and scope. A separate seventh organ-domain module is added at [07-liver-atlas](./07-liver-atlas/README.md). It records human liver microanatomy, portal-to-central blood flow, counter-directional bile flow, cell populations, zonation, metabolism, immune niches and regeneration literature. Its cross-links to the six rooms are typed, non-causal research references. The 2026 human live-donor spatial atlas is used with donor/species/assay limitations; mouse zonation is not silently transferred to humans. Structural CI is read-only and does not validate biological or clinical claims.
 
+
+## Additional organ-domain module — Human Esophagus Atlas (2026-12-09)
+
+The original six shared rooms and the seventh Liver Atlas remain unchanged. A separate eighth module is added at [08-esophagus-atlas](./08-esophagus-atlas/README.md). It documents human esophageal wall layers, epithelial cell populations, regional striated-to-smooth muscle gradient, primary/secondary peristalsis, upper/lower sphincter physiology and mucosal immune barrier. Cross-links to the six rooms and Liver Atlas are typed research-context references, not causal claims. Human-versus-rodent epithelial differences are explicit. Structural CI is read-only and does not validate biological or clinical claims.
