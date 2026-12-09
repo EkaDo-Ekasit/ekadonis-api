@@ -4,12 +4,12 @@
   "version_policy": "NO_VERSION",
   "change_rule": "ADD_MORE_NEVER_ERASE",
   "source_roster": "research/bdms/bdms_network_facilities_3q2026.json",
-  "observation_date": "2026-12-08",
+  "observation_date": "2026-12-09",
   "interpretation": "Coverage worklist only. NOT_ASSESSED means not yet checked, not absence of a heart service.",
   "status_counts": {
-    "confirmed_public_heart_service": 13,
+    "confirmed_public_heart_service": 14,
     "partial_cardiac_diagnostic_evidence": 1,
-    "not_assessed": 46
+    "not_assessed": 45
   },
   "facilities": [
     {
@@ -467,10 +467,11 @@
       "portfolio_number": 46,
       "name": "Phyathai Paholyothin (PTP)",
       "brand": "Phyathai",
-      "heart_service_status": "NOT_ASSESSED",
-      "evidence_ref": null,
-      "next_action": "SEARCH_OFFICIAL_FACILITY_PAGE_FOR_HEART/CARDIOLOGY_SERVICE",
-      "status_date": "2026-12-07"
+      "heart_service_status": "CONFIRMED_PUBLIC_HEART_SERVICE",
+      "evidence_ref": "https://www.phyathai.com/en/pytp/center",
+      "next_action": "RECHECK_OFFICIAL_PAGE_AND_NORMALIZE_SERVICE_CATEGORIES",
+      "status_date": "2026-12-09",
+      "verification_note": "Official Phyathai Phaholyothin medical-centers page explicitly lists Heart center — catheterization, bypass surgery, cardiology."
     },
     {
       "facility_id": "BDMS-PORT-047",
@@ -614,17 +615,12 @@
     }
   ],
   "latest_review": {
-    "observed_at": "2026-12-08T08:24:18+07:00",
-    "scope": "NETWORK_WIDE_PARALLEL_PUBLIC_SOURCE_RECHECK",
-    "official_network_summary_url": "https://investor.bdms.co.th/en/general/bdms-network",
-    "official_network_page_as_of": "2026-08",
-    "status_counts_preserved": {
-      "confirmed_public_heart_service": 13,
-      "partial_cardiac_diagnostic_evidence": 1,
-      "not_assessed": 46
-    },
-    "new_or_rechecked_facility_records": 6,
-    "coverage_note": "The 6 reobserved records are already included in the 13 confirmed records; do not add them again. No verified facility-level material service change was established; this pass records source re-observation only.",
-    "roster_note": "60 is the BDMS aggregate denominator, while the 3Q26 appendix contains numbered entries plus an unnumbered associated row; reconcile before claiming a fully normalized 60 distinct clinical-site list."
+    "observed_at": "2026-12-09T08:39:54+07:00",
+    "review_scope": "NETWORK_WIDE_PARALLEL_PUBLIC_SOURCE_REVIEW",
+    "newly_verified": [
+      "Phyathai Paholyothin (PTP)"
+    ],
+    "roster_denominator": 60,
+    "roster_reconciliation": "HOLD: current corporate brand totals are verified, but named facility roster includes duplicate campus/building entries and unnumbered international listing in older appendix; no forced reconciliation."
   }
 }
