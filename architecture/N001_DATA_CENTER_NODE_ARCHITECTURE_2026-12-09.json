@@ -1,0 +1,226 @@
+{
+  "schema": "N001_DATA_CENTER_NODE_ARCHITECTURE",
+  "record_id": "N001-DATA-CENTER-NODE-ARCH-20261209",
+  "date": "2026-12-09",
+  "root": "1co-TGPSC-Hold",
+  "project": "NEBULA N-001",
+  "concept": "THE LUMINOUS BLACK HOLE",
+  "node": "N001-DATA-CENTER-NODE",
+  "mode": "SIMULATION_ONLY",
+  "status": "CONCEPTUAL_ARCHITECTURE_DRAFT",
+  "version": "NO_VERSION",
+  "policy": [
+    "ADD_MORE_NEVER_ERASE",
+    "VERIFY_BEFORE_INTEGRATION",
+    "USER_PROVIDED_NOT_VERIFIED",
+    "UNKNOWN_SOURCE_HOLD",
+    "LEAST_PRIVILEGE",
+    "NO_AUTONOMOUS_EXECUTION"
+  ],
+  "design_intent": "A governed, modular, observable and recoverable data-centre node concept for NEBULA N-001; physical deployment is out of scope.",
+  "planes": {
+    "control_plane": [
+      "identity_and_access_management",
+      "policy_and_configuration_registry",
+      "asset_inventory_and_capacity_control",
+      "orchestration_and_scheduling",
+      "audit_and_change_approval",
+      "telemetry_control_and_alert_routing"
+    ],
+    "data_plane": [
+      "authenticated_ingress_and_egress",
+      "data_transfer_and_api_gateway",
+      "compute_and_accelerator_workloads",
+      "storage_and_replication_flows",
+      "application_and_service_traffic"
+    ],
+    "separation_rules": [
+      "management traffic uses a separately controlled path from workload traffic",
+      "no direct public ingress to management interfaces",
+      "service identity and least privilege are required at each boundary",
+      "control plane cannot read payload data by default"
+    ]
+  },
+  "zones": [
+    {
+      "id": "Z01_ACCESS_EDGE",
+      "purpose": "Authenticated user, API and transfer ingress; DMZ or equivalent boundary; rate limits and request validation."
+    },
+    {
+      "id": "Z02_MANAGEMENT",
+      "purpose": "Identity, inventory, configuration, orchestration, audit and monitoring control services."
+    },
+    {
+      "id": "Z03_COMPUTE",
+      "purpose": "CPU/GPU/accelerator pools; sandboxed workloads; scheduler-mediated allocation."
+    },
+    {
+      "id": "Z04_STORAGE",
+      "purpose": "Object, block and file storage tiers; metadata/catalog; encryption; retention and replication policy."
+    },
+    {
+      "id": "Z05_NETWORK_FABRIC",
+      "purpose": "Separate management, storage, workload and external connectivity paths with explicit segmentation."
+    },
+    {
+      "id": "Z06_FACILITY",
+      "purpose": "Power, UPS, backup generation, cooling, fire/water protection and physical access; engineering design remains HOLD."
+    },
+    {
+      "id": "Z07_OBSERVABILITY",
+      "purpose": "Metrics, logs, traces, events, security telemetry and facility telemetry with provenance and retention controls."
+    },
+    {
+      "id": "Z08_RECOVERY",
+      "purpose": "Isolated backup copies, recovery orchestration, restore verification and continuity runbooks; no recovery test claimed."
+    }
+  ],
+  "data_lifecycle": [
+    "SOURCE",
+    "PERMISSION",
+    "IDENTITY_AND_PROVENANCE",
+    "CLASSIFY",
+    "VALIDATE_AND_SANITIZE",
+    "PROCESS",
+    "STORE",
+    "REPLICATE",
+    "ACCESS_AND_AUDIT",
+    "ARCHIVE_OR_HOLD"
+  ],
+  "security": {
+    "framework": "NIST_CSF_2_0",
+    "functions": [
+      "GOVERN",
+      "IDENTIFY",
+      "PROTECT",
+      "DETECT",
+      "RESPOND",
+      "RECOVER"
+    ],
+    "controls": [
+      "MFA_for_privileged_access",
+      "RBAC_and_service_identity",
+      "zero_trust_policy_evaluation",
+      "encryption_in_transit_and_at_rest",
+      "secret_manager_not_repository",
+      "network_segmentation",
+      "immutable_audit_events",
+      "dependency_and_SBOM_review",
+      "patch_and_vulnerability_management",
+      "incident_response_and_restore_drills"
+    ],
+    "supabase_guardrails": [
+      "RLS_required_for_all_exposed_tables",
+      "service_role_or_secret_keys_never_in_client_or_repository",
+      "authorization_data_not_from_user_editable_metadata",
+      "views_reviewed_for_RLS_bypass",
+      "no_database_or_auth_mutation_in_this_change"
+    ]
+  },
+  "reliability": {
+    "patterns": [
+      "failure_domain_isolation",
+      "redundant_paths_as_requirement_not_claim",
+      "health_checks_and_alerts",
+      "backup_separation",
+      "restore_testing_before_recovery_claim",
+      "capacity_and_change_reviews"
+    ],
+    "unset_parameters": [
+      "availability_target",
+      "RPO",
+      "RTO",
+      "power_capacity",
+      "cooling_capacity",
+      "rack_density",
+      "network_bandwidth",
+      "storage_capacity",
+      "site_location",
+      "Tier_classification"
+    ],
+    "note": "No availability, redundancy, recovery, facility capacity or certification level is asserted without measured design evidence."
+  },
+  "sustainability": {
+    "metrics": [
+      "PUE",
+      "energy_consumption_kWh",
+      "IT_load_kWh",
+      "cooling_energy_kWh",
+      "water_metrics_if_measured",
+      "renewable_energy_fraction_if_measured",
+      "compute_utilization",
+      "carbon_intensity_if_source_available"
+    ],
+    "pue_definition": "PUE = total data-centre energy consumption / IT equipment energy consumption, measured over the same defined boundary and period; ISO/IEC 30134-2:2026 specifies continuous 12-month PUE reporting.",
+    "guardrail": "PUE is one energy KPI, not a complete measure of workload productivity, water use, carbon impact or overall resource efficiency. No target is assigned."
+  },
+  "ai_hpc": [
+    "scheduler-mediated CPU/GPU allocation",
+    "training and inference workloads isolated by policy",
+    "data locality and storage bandwidth recorded",
+    "model/data lineage retained",
+    "no model or workload is deployed by this design record"
+  ],
+  "room_map": [
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06"
+  ],
+  "integration_policy": "Only GitHub source/review, Slack public audit and Vercel discussion-board status are used in this pass. Other named providers are mapped by scope only; no private personal data is imported.",
+  "non_goals": [
+    "no physical construction or wiring plan",
+    "no equipment procurement or sizing",
+    "no production database mutation",
+    "no credentials or secrets in GitHub",
+    "no deployment or hardware actuation",
+    "no default-branch write or merge",
+    "no claim of Tier certification or ISO conformity"
+  ],
+  "sources": [
+    {
+      "id": "SRC_ISO_22237_1_2021",
+      "title": "ISO/IEC 22237-1:2021 — Data centre facilities and infrastructures, Part 1: General concepts",
+      "url": "https://www.iso.org/standard/78550.html",
+      "supports": "Availability, security and energy-efficiency classification; general facility and infrastructure concepts."
+    },
+    {
+      "id": "SRC_ISO_22237_2_2024",
+      "title": "ISO/IEC 22237-2:2024 — Building construction",
+      "url": "https://www.iso.org/standard/82248.html",
+      "supports": "Site selection, building configuration, physical intrusion, fire and water protection."
+    },
+    {
+      "id": "SRC_NIST_CSF_2_0",
+      "title": "NIST Cybersecurity Framework 2.0",
+      "url": "https://www.nist.gov/publications/nist-cybersecurity-framework-csf-20",
+      "supports": "Govern, Identify, Protect, Detect, Respond, Recover."
+    },
+    {
+      "id": "SRC_NIST_SP_800_207",
+      "title": "NIST SP 800-207 — Zero Trust Architecture",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "supports": "Zero-trust access model and separation of control-plane and data-plane communications."
+    },
+    {
+      "id": "SRC_NIST_SP_800_223",
+      "title": "NIST SP 800-223 — High-Performance Computing Security",
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-223.pdf",
+      "supports": "Access, management, compute and storage zones for HPC environments."
+    },
+    {
+      "id": "SRC_UPTIME_TIER",
+      "title": "Uptime Institute — Tier Certification Overview",
+      "url": "https://uptimeinstitute.com/tier-certification/",
+      "supports": "Tier I–IV topology and operational sustainability definitions; certification requires evidence."
+    },
+    {
+      "id": "SRC_ISO_30134_2_2026",
+      "title": "ISO/IEC 30134-2:2026 — Power Usage Effectiveness (PUE)",
+      "url": "https://www.iso.org/standard/30134-2",
+      "supports": "PUE measurement, categories and reporting; continuous 12-month measurement period."
+    }
+  ]
+}
