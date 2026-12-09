@@ -7,13 +7,12 @@ def validate():
     assert d["module_id"] == "N001:MODULE:HOMAIR"
     assert d["mode"] == "SIMULATION_ONLY" and d["version"] == "NO_VERSION"
     assert len(d["room_paths"]) == 6
-    ids = {n["canonical_label"] for n in d["nodes"]}
-    assert {"HOMA1_IR_APPROXIMATE_FASTING_INDEX","HOMA2_COMPUTER_SOLVED_MODEL","FASTING_PLASMA_GLUCOSE_INPUT","FASTING_PLASMA_INSULIN_INPUT","INSULIN_ASSAY_METHOD_AND_CALIBRATION"} <= ids
+    ids = {n["node_id"].split(":")[-1] for n in d["nodes"]}
+    assert {"HOMA1_IR","HOMA2_MODEL","FASTING_GLUCOSE","FASTING_INSULIN","INSULIN_ASSAY"} <= ids
     for r in d["relationships"]:
         assert r["from"] in ids and r["to"] in ids and r["source_id"]
     for item in d["room_paths"]:
-        p = ROOT / item["path"]
-        c = json.loads(p.read_text(encoding="utf-8"))
+        c = json.loads((ROOT / item["path"]).read_text(encoding="utf-8"))
         assert c["module_id"] == d["module_id"] and c["room_code"] == item["room_code"]
         assert c["nodes"] or c["relationships"]
     assert "/ 22.5" in d["model"]["homa1"]["formula_mmol_l"]
