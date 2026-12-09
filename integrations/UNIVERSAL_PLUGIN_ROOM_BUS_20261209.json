@@ -1,0 +1,407 @@
+{
+  "schema": "N001_UNIVERSAL_PLUGIN_ROOM_BUS",
+  "record_id": "N001-UNIVERSAL-PLUGIN-ROOM-BUS-001",
+  "created": "2026-12-09",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "status": "INTEGRATION_BLUEPRINT_COMMITTED_TO_FEATURE_BRANCH; PROVIDER_ACTIONS_NOT_GLOBALLY_ENABLED",
+  "repository_scope": "Pilot registry in EkaDo-Ekasit/ekadonis-api. GitHub inventory returned 100 repositories for this owner in one page. This commit does not edit all repositories.",
+  "architecture": {
+    "pattern": "ROOM_EVENT_BUS_WITH_PROVIDER_ADAPTERS",
+    "flow": [
+      "room_event",
+      "policy_and_scope_gate",
+      "provider_adapter",
+      "external_read_or_approved_write",
+      "normalize_result",
+      "source_provenance_and_audit",
+      "route_to_subscribed_rooms"
+    ],
+    "no_secret_policy": "No OAuth tokens, API keys, passwords, signing keys, account IDs or private data in Git. Use each provider's managed connection/secret store and least privilege.",
+    "default_mode": "READ_ONLY",
+    "write_policy": "Writes are deny-by-default. Draft-first for communications; explicit per-action confirmation for send, post, calendar mutation, booking, purchase, financial action, schema/data mutation, deployment, production promotion and secret changes.",
+    "provenance_fields": [
+      "provider",
+      "connection_status",
+      "external_record_id",
+      "source_url",
+      "retrieved_at",
+      "content_hash_only_if_actually_computed",
+      "permission_scope",
+      "room_id",
+      "evidence_status",
+      "transform_version",
+      "actor",
+      "approval_reference"
+    ],
+    "identity_firewall": [
+      "USER_PROVIDED != VERIFIED",
+      "UNKNOWN_SOURCE = HOLD",
+      "NO_AUTOMATIC_CLINICAL_DECISION",
+      "NO_AUTOMATIC_FINANCIAL_TRANSACTION",
+      "NO_AUTOMATIC_BOOKING_OR_PURCHASE"
+    ],
+    "governance": [
+      "SIMULATION_ONLY",
+      "NO_VERSION",
+      "ADD_MORE_NEVER_ERASE",
+      "VERIFY_BEFORE_INTEGRATION",
+      "PDPA_ZERO_STORE: store references and minimum necessary data, not full mailbox/health/finance payloads"
+    ]
+  },
+  "providers": [
+    {
+      "id": "gmail",
+      "name": "Gmail",
+      "domain": "communications",
+      "status": "connected_scope_recorded",
+      "scopes": [
+        "gmail.modify",
+        "userinfo.email",
+        "userinfo.profile"
+      ],
+      "read": "mail search/read/labels",
+      "write": "draft/create/update/send/label",
+      "risk": "high",
+      "gate": "draft-first; sending requires explicit per-message confirmation"
+    },
+    {
+      "id": "outlook",
+      "name": "Microsoft Outlook Email",
+      "domain": "communications",
+      "status": "connected_scope_recorded",
+      "scopes": [
+        "mail.read",
+        "mail.readwrite",
+        "mail.send",
+        "contacts.read",
+        "contacts.readwrite",
+        "mailboxsettings.read",
+        "mailboxsettings.readwrite"
+      ],
+      "read": "mail, folders, contacts, mailbox settings",
+      "write": "draft/move/label/contact/send",
+      "risk": "high",
+      "gate": "draft-first; sending and contact changes require explicit confirmation"
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify",
+      "domain": "media",
+      "status": "connected_scope_recorded",
+      "scopes": [
+        "user-library-read",
+        "user-library-modify",
+        "playlist-modify-private",
+        "user-read-playback-state",
+        "user-modify-playback-state"
+      ],
+      "read": "library, playlists, playback state",
+      "write": "playlist/library/playback",
+      "risk": "medium",
+      "gate": "no playback or playlist mutation without explicit request"
+    },
+    {
+      "id": "apple_music",
+      "name": "Apple Music",
+      "domain": "media",
+      "status": "connector_available_permission_scope_not_returned",
+      "scopes": [],
+      "read": "music discovery/library when connector exposes it",
+      "write": "playlist/library actions where supported",
+      "risk": "medium",
+      "gate": "no purchase or library mutation without explicit request"
+    },
+    {
+      "id": "slack",
+      "name": "Slack",
+      "domain": "collaboration",
+      "status": "connected_scope_recorded",
+      "scopes": [
+        "channels:history",
+        "groups:history",
+        "im:history",
+        "files:read",
+        "canvases:read",
+        "search:read.public",
+        "search:read.private",
+        "channels:write",
+        "chat:write",
+        "files:write",
+        "canvases:write",
+        "reminders:write"
+      ],
+      "read": "messages, channels, files, canvases, search",
+      "write": "messages, files, canvases, reminders",
+      "risk": "high",
+      "gate": "read broadly only within connected workspace; post/update only on explicit request"
+    },
+    {
+      "id": "data",
+      "name": "Data",
+      "domain": "analytics",
+      "status": "catalog_says_installed_permission_probe_conflict",
+      "scopes": [],
+      "read": "business/product metrics analysis",
+      "write": "reports/analytics artifacts only through available tools",
+      "risk": "medium",
+      "gate": "confirm source, grain, freshness and quality; no write to source data"
+    },
+    {
+      "id": "binance",
+      "name": "Binance",
+      "domain": "market_data",
+      "status": "connector_available_scope_record_not_returned",
+      "scopes": [],
+      "read": "public/read-only market data",
+      "write": "none; read-only",
+      "risk": "low",
+      "gate": "no trading or account mutation; investment decision requires disclosure"
+    },
+    {
+      "id": "skyscanner",
+      "name": "Skyscanner",
+      "domain": "travel",
+      "status": "connector_available_scope_not_returned",
+      "scopes": [],
+      "read": "flight search and comparison",
+      "write": "booking handoff only where supported",
+      "risk": "high",
+      "gate": "never purchase/book without explicit trip-specific confirmation"
+    },
+    {
+      "id": "flight_network",
+      "name": "Flight Network",
+      "domain": "travel",
+      "status": "connector_available_scope_not_returned",
+      "scopes": [],
+      "read": "flight search and comparison",
+      "write": "booking handoff only where supported",
+      "risk": "high",
+      "gate": "never purchase/book without explicit trip-specific confirmation"
+    },
+    {
+      "id": "supabase",
+      "name": "Supabase",
+      "domain": "backend_data",
+      "status": "connected_scope_recorded",
+      "scopes": [
+        "organizations:read",
+        "projects:read",
+        "projects:write",
+        "database:read",
+        "database:write",
+        "analytics:read",
+        "secrets:read",
+        "edge_functions:read",
+        "edge_functions:write",
+        "environment:read",
+        "environment:write",
+        "storage:read"
+      ],
+      "read": "project/schema/data/analytics/secrets metadata",
+      "write": "database/project/edge function/environment",
+      "risk": "critical",
+      "gate": "read-only audit first; no schema, SQL mutation, secrets or deployment without explicit approval; never store tokens in Git"
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "domain": "source_control",
+      "status": "connected_tool_scope_probe_empty",
+      "scopes": [],
+      "read": "repos, files, branches, issues, PRs, Actions",
+      "write": "branches, files, issues, PRs",
+      "risk": "critical",
+      "gate": "feature branches and draft PRs only; never merge to main or rewrite history without explicit approval"
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel",
+      "domain": "deployment_observability",
+      "status": "connected_scope_recorded_limited_oauth_scopes",
+      "scopes": [
+        "openid",
+        "email",
+        "offline_access"
+      ],
+      "read": "available project/deployment/observability tools subject to account access",
+      "write": "deployments, env, routing, domains",
+      "risk": "critical",
+      "gate": "read-only first; no deploy, production promotion, domain/DNS or env changes without explicit approval"
+    },
+    {
+      "id": "google_calendar",
+      "name": "Google Calendar",
+      "domain": "scheduling",
+      "status": "connected_scope_recorded",
+      "scopes": [
+        "calendar.readonly",
+        "calendar.events.freebusy",
+        "calendar.events",
+        "userinfo.email",
+        "userinfo.profile"
+      ],
+      "read": "calendar events and availability",
+      "write": "create/update/delete/respond",
+      "risk": "high",
+      "gate": "read-only by default; no event create/change without explicit request"
+    },
+    {
+      "id": "public_equity_investing",
+      "name": "Public Equity Investing",
+      "domain": "research",
+      "status": "installed_skill_available_no_matching_app_connection_confirmed",
+      "scopes": [],
+      "read": "issuer/earnings/valuation/portfolio research workflows",
+      "write": "research artifacts only",
+      "risk": "high",
+      "gate": "no trades or portfolio actions; research only; financial-advisor disclosure required for investment decisions"
+    },
+    {
+      "id": "booking",
+      "name": "Booking.com",
+      "domain": "travel",
+      "status": "connector_available_permission_scope_not_returned",
+      "scopes": [],
+      "read": "stays/attractions/car search",
+      "write": "reservation handoff where supported",
+      "risk": "high",
+      "gate": "no reservation or payment without explicit trip-specific confirmation"
+    },
+    {
+      "id": "trip_com",
+      "name": "Trip.com",
+      "domain": "travel",
+      "status": "connector_available_permission_scope_not_returned",
+      "scopes": [],
+      "read": "flights/hotels/rail/attractions search",
+      "write": "booking handoff where supported",
+      "risk": "high",
+      "gate": "no booking/payment without explicit trip-specific confirmation"
+    },
+    {
+      "id": "product_design",
+      "name": "Product Design",
+      "domain": "design",
+      "status": "catalog_says_installed_permission_probe_conflict_skill_available",
+      "scopes": [],
+      "read": "design brief, UX research, flow audit, prototype",
+      "write": "design artifacts/prototypes through supported design tools",
+      "risk": "medium",
+      "gate": "brief gate before product UI work; do not publish externally without confirmation"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "01",
+      "name": "Genome & Epigenome Atlas",
+      "domains": [
+        "research",
+        "data",
+        "github",
+        "slack"
+      ],
+      "rules": [
+        "source provenance",
+        "gene identity",
+        "data lineage"
+      ]
+    },
+    {
+      "id": "02",
+      "name": "Mitochondrial Peptide Atlas",
+      "domains": [
+        "research",
+        "data",
+        "github",
+        "slack"
+      ],
+      "rules": [
+        "MDP versus metabolite identity firewall",
+        "no EV cargo inference"
+      ]
+    },
+    {
+      "id": "03",
+      "name": "Energy & Ion Homeostasis",
+      "domains": [
+        "research",
+        "data",
+        "binance",
+        "github"
+      ],
+      "rules": [
+        "unit/assay normalization",
+        "no surrogate-to-flux equivalence"
+      ]
+    },
+    {
+      "id": "04",
+      "name": "Organelle & Vesicle Network",
+      "domains": [
+        "research",
+        "data",
+        "github"
+      ],
+      "rules": [
+        "compartment and cargo provenance",
+        "no implied transport causality"
+      ]
+    },
+    {
+      "id": "05",
+      "name": "Organ–Signal Network",
+      "domains": [
+        "research",
+        "data",
+        "gmail",
+        "outlook",
+        "slack"
+      ],
+      "rules": [
+        "biomarker interpretation boundaries",
+        "clinical privacy and minimum necessary data"
+      ]
+    },
+    {
+      "id": "06",
+      "name": "Cell Time & Aging Atlas",
+      "domains": [
+        "research",
+        "data",
+        "google_calendar",
+        "github"
+      ],
+      "rules": [
+        "timestamp/timezone/zeitgeber metadata",
+        "longitudinal evidence only for rhythm inference"
+      ]
+    }
+  ],
+  "routing": {
+    "shared_topics": [
+      "research",
+      "knowledge",
+      "data_quality",
+      "audit",
+      "project_status",
+      "meeting_notes",
+      "approved_announcements"
+    ],
+    "room_subscription": "Room subscription is opt-in by domain and provider capability. No all-to-all replication of private messages, personal mail, health records, financial account details or travel documents.",
+    "connector_limit": "A ChatGPT plugin connection is not equivalent to a GitHub OAuth app/webhook installation. This registry describes adapter contracts; provider credentials and server-side webhooks must be configured separately by the account owner."
+  },
+  "coverage": {
+    "provider_count": 17,
+    "room_count": 6,
+    "github_owner_repositories_returned": 100,
+    "github_repository_mutations": "NONE_OUTSIDE_THIS_REPOSITORY",
+    "provider_oauth_changes": "NONE",
+    "external_messages_sent": 0,
+    "reservations_or_purchases": 0,
+    "financial_transactions": 0,
+    "deployments": 0
+  }
+}
