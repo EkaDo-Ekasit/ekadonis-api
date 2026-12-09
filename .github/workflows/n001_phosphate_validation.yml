@@ -1,0 +1,24 @@
+name: N001 Phosphate System Validation
+on:
+  pull_request:
+    paths:
+      - "research/phosphate/**"
+      - "echo/heart/human-cell-time-organ-atlas/**/PHOSPHATE_CROSSLINKS_20261209.json"
+      - "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json"
+      - "research/mitochondria-vesicle-cell-time/HUMAN_MITO_ORGAN_CELLTIME_MASTER_MAP_2026-12-08.json"
+      - "research/mitochondria-vesicle-cell-time/HUMAN_MITO_ORGAN_CELLTIME_RESEARCH_ATLAS_2026-12-08.md"
+      - "scripts/validate_phosphate_system.py"
+      - "tests/test_phosphate_system.py"
+      - ".github/workflows/n001_phosphate_validation.yml"
+  push:
+    branches: ["n001-phosphate-system-20261209"]
+jobs:
+  phosphate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - run: python scripts/validate_phosphate_system.py
+      - run: python -m unittest tests.test_phosphate_system
