@@ -96,3 +96,14 @@ Scope: Isl1 pioneer-factor evidence, nucleosomal Ttn EMSA, Brg1/Smarca4–Baf60c
 - GEO correction: GSE126398=embryo Isl1 ChIP-seq; GSE126400=CPC Isl1 ChIP-seq; CPC ATAC=GSE81815; embryo ATAC=GSE110436.
 - Baf60c is not required for Isl1–Brg1 association in the reported co-IP experiment.
 - RESEARCH_ONLY; no raw-data reanalysis, execution, clinical validation, workflow activation, or live sync claimed.
+
+
+## Echo Symphony append — G01-TC-017 / RUN017
+
+- Research record: [CARDIAC_REGULATORY_NETWORK_ISL1_NKX2_5_GATA4_BAF_RUN017_2026-12-09.md](CARDIAC_REGULATORY_NETWORK_ISL1_NKX2_5_GATA4_BAF_RUN017_2026-12-09.md)
+- System upgrade receipt: [HEART_ROOM_SYSTEM_UPGRADE_G01_TC_017_2026-12-09.md](HEART_ROOM_SYSTEM_UPGRADE_G01_TC_017_2026-12-09.md)
+- External review: Cordero et al. 2019; Lickert et al. 2004; He et al. 2011; Watanabe et al. 2012; Maven et al. 2023.
+- New evidence ontology distinguishes protein interaction, DNA occupancy, co-occupancy, accessibility, enhancer function, RNA expression, perturbation and lineage/fate.
+- ISL1/NKX2.5/GATA4 co-occupancy is context-dependent; locus-specific motif competition at Fgf10 is retained as a separate finding.
+- BAF60C is not labeled the obligatory physical bridge for ISL1–BRG1 association.
+- No raw sequencing reanalysis, experiments, clinical validation, workflow activation or live synchronization claimed.
