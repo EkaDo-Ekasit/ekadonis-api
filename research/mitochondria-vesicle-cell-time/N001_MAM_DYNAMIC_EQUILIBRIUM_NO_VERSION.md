@@ -5,7 +5,7 @@ Version: NO_VERSION
 Branch: n001-mam-mdei-atp-reserve-20261209
 Rule: ADD_MORE_NEVER_ERASE
 Parent branch: n001-bridge-live
-Discussion: https://github.com/EkaDo-Ekasit/ekadonis-api/issues/121
+Discussion: https://github.com/EkaDo-Ekasit/ekadonis-api/issues/122
 
 ## 1. Purpose
 Establish a shared, time-resolved research contract for ER–mitochondria contact
