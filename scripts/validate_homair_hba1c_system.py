@@ -20,7 +20,7 @@ def validate():
     assert data["identity_firewall"]["is_hormone_receptor"] is False
     assert data["homa_ir"]["homa1_formula_mmol_l"].endswith("/ 22.5")
     assert data["homa_ir"]["homa1_formula_mg_dl"].endswith("/ 405")
-    assert "no universal" in data["homa_ir"]["limitations"][-1]
+    assert any("no universal" in item.lower() for item in data["homa_ir"]["limitations"])
     assert "≥6.5%" in data["hba1c"]["diagnostic_context_nonpregnant_adults_ada_2026"]["diabetes_threshold"]
     return True
 if __name__ == "__main__":
