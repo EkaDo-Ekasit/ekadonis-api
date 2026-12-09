@@ -1,0 +1,227 @@
+{
+  "record_id": "N001-HG80-REF-001",
+  "title": "Mercury (Hg) — Element, Speciation, Toxicology and Environmental Reference",
+  "mode": "REFERENCE_ONLY_SIMULATION_ONLY",
+  "status": "DRAFT_EVIDENCE_REGISTER",
+  "identifiers": {
+    "symbol": "Hg",
+    "atomic_number": 80,
+    "atomic_weight": 200.592,
+    "cas": "7439-97-6",
+    "pubchem_element_url": "https://pubchem.ncbi.nlm.nih.gov/element/Mercury",
+    "pubchem_compound_cid": 23931,
+    "pubchem_compound_url": "https://pubchem.ncbi.nlm.nih.gov/compound/23931"
+  },
+  "element_identity": {
+    "category": "transition_metal",
+    "state_at_25C": "liquid",
+    "common_oxidation_states": [
+      0,
+      1,
+      2
+    ],
+    "note": "Chemical behavior and toxicokinetics depend on chemical species, oxidation state, ligands and exposure route."
+  },
+  "species_firewall": [
+    {
+      "species_id": "HG0",
+      "name": "Elemental mercury",
+      "formula": "Hg(0)",
+      "oxidation_state": 0,
+      "description": "Elemental metallic mercury; volatile at room temperature. Vapor exposure is a major inhalation concern.",
+      "dominant_exposure_context": "inhalation of vapor",
+      "toxicology": "Can affect central and peripheral nervous systems and kidneys; risk depends on exposure level and duration."
+    },
+    {
+      "species_id": "HG_I",
+      "name": "Mercurous mercury",
+      "formula": "Hg2(2+)",
+      "oxidation_state": 1,
+      "description": "Mercurous compounds contain the dimeric cation Hg2(2+); do not represent it as an ordinary isolated Hg+ ion.",
+      "dominant_exposure_context": "compound-specific; route depends on salt and setting",
+      "toxicology": "Inorganic mercury toxicology varies by compound, solubility and exposure route."
+    },
+    {
+      "species_id": "HG_II",
+      "name": "Mercuric mercury",
+      "formula": "Hg(2+)",
+      "oxidation_state": 2,
+      "description": "Mercuric compounds include inorganic salts such as mercuric chloride; compound-specific properties differ.",
+      "dominant_exposure_context": "compound-specific ingestion, inhalation or dermal exposure",
+      "toxicology": "Some inorganic salts are corrosive and nephrotoxic; do not generalize all salts as having identical toxicity."
+    },
+    {
+      "species_id": "METHYLMERCURY",
+      "name": "Methylmercury",
+      "formula": "CH3Hg+",
+      "oxidation_state": 2,
+      "description": "Organomercury species in which Hg is bonded to carbon; formed in aquatic and other environments through microbial processes.",
+      "dominant_exposure_context": "dietary exposure, especially contaminated fish and seafood",
+      "toxicology": "Neurotoxic and particularly concerning for fetal and early-childhood neurodevelopment; bioaccumulates and biomagnifies in food webs."
+    },
+    {
+      "species_id": "ETHYLMERCURY",
+      "name": "Ethylmercury",
+      "formula": "C2H5Hg+",
+      "oxidation_state": 2,
+      "description": "An organomercury species chemically distinct from methylmercury; do not infer identical toxicokinetics or risk from name similarity.",
+      "dominant_exposure_context": "product- and context-specific",
+      "toxicology": "Assess the specific compound and exposure context; no equivalence assumption with methylmercury."
+    }
+  ],
+  "biology_and_environment": {
+    "no_nutritional_role": "Mercury is not an essential nutrient and has no beneficial role to add to the N001 ion/trace-element nutrition matrix.",
+    "toxicological_targets": [
+      "central_nervous_system",
+      "peripheral_nervous_system",
+      "kidneys",
+      "lungs",
+      "digestive_system",
+      "immune_system",
+      "skin",
+      "eyes",
+      "fetal_neurodevelopment"
+    ],
+    "environmental_cycle": [
+      "emission_or_release",
+      "transport_between_air_water_soil",
+      "microbial_transformation_in_some_environments",
+      "methylmercury_bioaccumulation_in_aquatic_food_webs",
+      "human_and_wildlife_exposure"
+    ],
+    "evidence_note": "The environmental transformation and bioaccumulation chain is a conceptual pathway, not a prediction for a specific site or food sample."
+  },
+  "health_and_public_health": {
+    "priority_risk_groups": [
+      "fetus",
+      "infants_and_children",
+      "populations_with_high_consumption_of_contaminated_fish",
+      "workers_in_relevant_occupational_settings"
+    ],
+    "prevention_principles": [
+      "reduce avoidable mercury releases",
+      "prefer mercury-free alternatives where feasible",
+      "follow competent public-health and environmental authority guidance",
+      "use species- and route-specific assessment"
+    ],
+    "clinical_boundary": "This reference is not a diagnostic tool, exposure threshold calculator, treatment protocol or medical advice."
+  },
+  "regulatory_context": {
+    "treaty": "Minamata Convention on Mercury",
+    "purpose": "Protect human health and the environment from anthropogenic emissions and releases of mercury and mercury compounds across the mercury life cycle.",
+    "note": "This record summarizes the treaty context and does not provide jurisdiction-specific legal advice."
+  },
+  "cross_links": [
+    {
+      "target": "N001-ELEMENT-SET-001",
+      "relation": "SPECIES_FIREWALL_EXTENSION",
+      "note": "Mercury atomic number 80; distinct from prior requested element set and not a nutrient."
+    },
+    {
+      "target": "N001-ION-MATRIX-001",
+      "relation": "TOXICOLOGY_ONLY_NOT_NUTRIENT_NODE",
+      "note": "Do not add Hg to essential mineral or physiological ion nodes."
+    },
+    {
+      "target": "N001-MN-REF-001",
+      "relation": "NO_SUBSTITUTION",
+      "note": "Mercury has no interchangeable role with Mn or MnSOD."
+    },
+    {
+      "target": "N001-FE2-REF-001",
+      "relation": "NO_SUBSTITUTION",
+      "note": "Mercury is not an iron cofactor or physiological substitute."
+    },
+    {
+      "target": "N001-ZN2-REF-001",
+      "relation": "NO_SUBSTITUTION",
+      "note": "Mercury is not a zinc cofactor or physiological substitute."
+    }
+  ],
+  "safety_exclusions": [
+    "no mercury extraction, distillation, purification or recovery procedures",
+    "no mercury vapor generation, heating or volatilization instructions",
+    "no mercury compound synthesis or reaction recipes",
+    "no amalgamation, gold recovery or metal separation instructions",
+    "no exposure generation or experimental exposure protocol",
+    "no household spill cleanup, vacuuming, sweeping or disposal how-to",
+    "no dosing, therapeutic, cosmetic or nutritional use recommendations",
+    "no site-specific contamination clearance or food safety determination without validated measurements",
+    "no substitution of methylmercury risk assumptions for elemental, inorganic or ethylmercury species"
+  ],
+  "governance": [
+    "ADD_MORE_NEVER_ERASE",
+    "VERIFY_BEFORE_INTEGRATION",
+    "USER_PROVIDED_NOT_EQUAL_VERIFIED",
+    "UNKNOWN_SOURCE_HOLD",
+    "SIMULATION_ONLY",
+    "SYNTHETIC_DATA_SEPARATE_FROM_MEASURED_DATA"
+  ],
+  "sources": [
+    {
+      "id": "SRC-WHO-MERCURY-2024",
+      "organization": "World Health Organization",
+      "title": "Mercury and health",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/mercury-and-health",
+      "supports": [
+        "elemental/inorganic/organic species",
+        "health effects",
+        "fetal and child vulnerability",
+        "exposure pathways"
+      ]
+    },
+    {
+      "id": "SRC-PUBCHEM-HG-ELEMENT",
+      "organization": "PubChem",
+      "title": "Mercury element record",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/element/Mercury",
+      "supports": [
+        "atomic number 80",
+        "symbol Hg",
+        "atomic weight",
+        "oxidation states"
+      ]
+    },
+    {
+      "id": "SRC-PUBCHEM-HG-CID23931",
+      "organization": "PubChem",
+      "title": "Mercury compound record CID 23931",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/23931",
+      "supports": [
+        "elemental mercury identifiers",
+        "CAS 7439-97-6",
+        "physical and chemical overview"
+      ]
+    },
+    {
+      "id": "SRC-MINAMATA-ABOUT",
+      "organization": "Minamata Convention Secretariat",
+      "title": "About the Minamata Convention on Mercury",
+      "url": "https://minamataconvention.org/en/about",
+      "supports": [
+        "treaty purpose",
+        "life-cycle controls",
+        "emissions and releases",
+        "waste and contaminated sites"
+      ]
+    },
+    {
+      "id": "SRC-WHO-EU-2024",
+      "organization": "WHO Regional Office for Europe",
+      "title": "Environmental health risk assessment material — mercury",
+      "url": "https://iris.who.int/bitstream/handle/10665/375606/WHO-EURO-2024-8983-48755-72523-eng.pdf",
+      "supports": [
+        "oxidation states 0,+1,+2",
+        "species terminology"
+      ]
+    }
+  ],
+  "validation": {
+    "schema": "n001-toxic-element-reference-v1",
+    "require_species_firewall": true,
+    "require_public_health_context": true,
+    "require_safety_exclusions": true,
+    "require_authoritative_sources": true,
+    "forbid_nutritional_classification": true
+  }
+}
