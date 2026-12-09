@@ -1,0 +1,105 @@
+{
+  "schema": "nebula-connector-capability-register/1",
+  "observed_at": "2026-12-09",
+  "scope": "Connected tools visible in this ChatGPT session; not a persistent account integration audit",
+  "policy": {
+    "default_mode": "READ_ONLY",
+    "no_secrets_in_repository": true,
+    "no_private_content_export_to_public_github": true,
+    "no_automatic_external_writes": true,
+    "no_continuous_runtime_claim": true
+  },
+  "connectors": [
+    {
+      "provider": "GitHub",
+      "tool_available": true,
+      "observed_state": "CONNECTED",
+      "verified_scope": "Repository metadata and contents for EkaDo-Ekasit/ekadonis-api; repository listing returned 100 entries and offsets 100/200 returned none",
+      "pipeline_state": "CURRENT_REPOSITORY_ONLY",
+      "limitations": ["No account-wide private-content scan", "No GitHub App or fine-grained token provisioned by this change"]
+    },
+    {
+      "provider": "Gmail",
+      "tool_available": true,
+      "observed_state": "SEARCH_ACTION_AVAILABLE",
+      "verified_scope": "Targeted read-only search performed for this task",
+      "pipeline_state": "NOT_SYNCHRONIZED",
+      "limitations": ["No message export", "No write or send action"]
+    },
+    {
+      "provider": "Outlook Email",
+      "tool_available": true,
+      "observed_state": "SEARCH_ACTION_AVAILABLE",
+      "verified_scope": "Targeted read-only search performed for this task",
+      "pipeline_state": "NOT_SYNCHRONIZED",
+      "limitations": ["No message export", "No write or send action"]
+    },
+    {
+      "provider": "Spotify",
+      "tool_available": false,
+      "observed_state": "NOT_AVAILABLE_IN_SESSION",
+      "verified_scope": "No Spotify connector action exposed",
+      "pipeline_state": "NOT_CONNECTED"
+    },
+    {
+      "provider": "Slack",
+      "tool_available": true,
+      "observed_state": "SEARCH_ACTION_AVAILABLE",
+      "verified_scope": "Targeted read-only search performed for this task",
+      "pipeline_state": "NOT_SYNCHRONIZED",
+      "limitations": ["No channel-wide archive export", "No messages posted"]
+    },
+    {
+      "provider": "Data",
+      "tool_available": true,
+      "observed_state": "ANALYSIS_TOOLS_AVAILABLE",
+      "verified_scope": "Data analysis skill/tools exposed",
+      "pipeline_state": "NOT_CONNECTED_TO_DISCOVERY_PIPELINE"
+    },
+    {
+      "provider": "Binance",
+      "tool_available": true,
+      "observed_state": "PUBLIC_MARKET_DATA_TOOLS_AVAILABLE",
+      "verified_scope": "Read-only market-data tool namespace exposed",
+      "pipeline_state": "NOT_CONNECTED_TO_DISCOVERY_PIPELINE"
+    },
+    {
+      "provider": "Skyscanner",
+      "tool_available": true,
+      "observed_state": "FLIGHT_SEARCH_TOOLS_AVAILABLE",
+      "verified_scope": "Flight search tool namespace exposed",
+      "pipeline_state": "NOT_CONNECTED_TO_DISCOVERY_PIPELINE"
+    },
+    {
+      "provider": "Flight Network",
+      "tool_available": true,
+      "observed_state": "FLIGHT_SEARCH_TOOL_AVAILABLE",
+      "verified_scope": "Flight search tool namespace exposed",
+      "pipeline_state": "NOT_CONNECTED_TO_DISCOVERY_PIPELINE"
+    },
+    {
+      "provider": "Supabase",
+      "tool_available": true,
+      "observed_state": "ORGANIZATION_VISIBLE_NO_PROJECTS_RETURNED",
+      "verified_scope": "One organization listed; project listing returned an empty array",
+      "pipeline_state": "NOT_CONFIGURED_FOR_PROJECT_DATA"
+    },
+    {
+      "provider": "Vercel",
+      "tool_available": true,
+      "observed_state": "BOARD_READ_AVAILABLE",
+      "verified_scope": "General board identity and dev/general channels listed; targeted search returned no matching threads",
+      "pipeline_state": "NOT_SYNCHRONIZED",
+      "limitations": ["No messages posted", "No continuous board monitor"]
+    },
+    {
+      "provider": "Google Calendar",
+      "tool_available": true,
+      "observed_state": "SEARCH_ACTION_AVAILABLE",
+      "verified_scope": "Targeted read-only search performed for this task",
+      "pipeline_state": "NOT_SYNCHRONIZED",
+      "limitations": ["No events created or modified"]
+    }
+  ],
+  "evidence_boundary": "Tool availability and targeted search results do not establish persistent OAuth integration, full account coverage, or autonomous background operation."
+}

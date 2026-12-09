@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nebula.invalid/schemas/nebula-source-register.schema.json",
+  "title": "NEBULA source register",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": true,
+    "required": [
+      "source_id",
+      "title",
+      "url",
+      "publisher",
+      "published_at",
+      "retrieved_at",
+      "evidence_status",
+      "scope"
+    ],
+    "properties": {
+      "source_id": {"type": "string", "minLength": 1},
+      "title": {"type": "string", "minLength": 1},
+      "url": {"type": "string", "format": "uri", "pattern": "^https://"},
+      "publisher": {"type": "string", "minLength": 1},
+      "published_at": {"type": ["string", "null"]},
+      "retrieved_at": {"type": "string", "minLength": 1},
+      "evidence_status": {
+        "enum": [
+          "SOURCE_VERIFIED",
+          "GITHUB_OBSERVED",
+          "USER_REPORTED",
+          "INFERRED",
+          "NOT_FOUND_IN_SCOPE",
+          "NOT_QUERIED",
+          "HOLD"
+        ]
+      },
+      "scope": {"type": "string", "minLength": 1},
+      "notes": {"type": "string"}
+    }
+  }
+}
