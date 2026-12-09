@@ -1201,5 +1201,44 @@
       "sources": 131
     },
     "status": "CI_SUCCESS; SYNTHETIC_ONLY; NO_REAL_SAMPLE_DATA"
+  },
+  "igf1_module": {
+    "record_id": "N001-IGF1-SYSTEM-001",
+    "status": "SOURCE_ATTRIBUTED_RESEARCH_MODULE_SIX_ROOM_INTEGRATION_NOT_CLINICALLY_VALIDATED",
+    "mode": "SIMULATION_ONLY",
+    "version": "NO_VERSION",
+    "paths": {
+      "readme": "research/igf1/README_IGF1_SYSTEM.md",
+      "json": "research/igf1/IGF1_SYSTEM.json",
+      "global_registry": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json"
+    },
+    "room_codes": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ],
+    "sources": [
+      "SRC_IGF1_LE_ROITH_2021",
+      "SRC_IGF1_WERNER_2023",
+      "SRC_IGF1_NCBI_GH_PHYSIOLOGY",
+      "SRC_IGF1_ENDOCRINE_SOCIETY_ACROMEGALY_2014",
+      "SRC_IGF1_NCBI_CHILDHOOD_GH_DISORDERS"
+    ],
+    "core_axis": [
+      "ANTERIOR_PITUITARY_GH",
+      "GHR_JAK2_STAT5",
+      "IGF1_GENE_TRANSCRIPTION",
+      "HEPATIC_AND_LOCAL_IGF1_PRODUCTION",
+      "IGFBP_TRANSPORT_AND_ALS_TERNARY_COMPLEX",
+      "IGF1R",
+      "IRS_SHC_ADAPTORS",
+      "PI3K_AKT_MTOR",
+      "RAS_RAF_MEK_ERK",
+      "NEGATIVE_FEEDBACK_TO_GH_AXIS"
+    ],
+    "safety": "No hormone dosing, self-administration, enhancement target, diagnosis, or treatment advice."
   }
 }
