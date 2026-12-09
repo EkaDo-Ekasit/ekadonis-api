@@ -1,0 +1,76 @@
+{
+  "module_id": "N001:MODULE:LYMPHATIC_PATHWAY",
+  "record_id": "N001-LYMPHATIC-PATHWAY-SYSTEM-001",
+  "room_code": "02",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "nodes": [
+    {
+      "node_id": "N001:NODE:LYMPHATIC_EV_FIREWALL",
+      "canonical_label": "LYMPHATIC_CARGO_NOT_AUTOMATICALLY_EXTRACELLULAR_VESICLE_CARGO",
+      "legacy_local_id": "LYMPHATIC_CARGO_NOT_AUTOMATICALLY_EXTRACELLULAR_VESICLE_CARGO",
+      "room_codes": [
+        "02",
+        "04"
+      ],
+      "source_id": [
+        "SRC_LYMPH_STATPEARLS_ANATOMY_2023",
+        "SRC_LYMPH_ANATOMY_PHYSIOLOGY_REVIEW_2020"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_CONCEPTUAL_MAP; NO_LOCAL_SAMPLE_OR_CLINICAL_VALIDATION",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_id": "N001:REL:LYMPHATIC:016",
+      "source_room": "04",
+      "from": "LYMPHATIC_CARGO_NOT_AUTOMATICALLY_EXTRACELLULAR_VESICLE_CARGO",
+      "to": "LYMPH_NODE_FILTER_AND_IMMUNE_SURVEILLANCE",
+      "from_node_id": "N001:NODE:LYMPHATIC_EV_FIREWALL",
+      "to_node_ids": [
+        "N001:NODE:LYMPH_NODE"
+      ],
+      "relation_type": "LYMPH_TRANSPORT_AND_EXTRACELLULAR_VESICLE_CARGO_ARE_DISTINCT_EVIDENCE_CLASSES",
+      "normalized_relation_type": "LYMPH_TRANSPORT_AND_EXTRACELLULAR_VESICLE_CARGO_ARE_DISTINCT_EVIDENCE_CLASSES",
+      "source_id": [
+        "SRC_LYMPH_STATPEARLS_ANATOMY_2023",
+        "SRC_LYMPH_ANATOMY_PHYSIOLOGY_REVIEW_2020"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_CONCEPTUAL_RELATION; NOT_CAUSAL_OR_SAMPLE_SPECIFIC",
+      "validation_notes": [
+        "Structural relationship based on cited anatomy/physiology sources.",
+        "No patient-specific, sample-specific, experimental or clinical validation is implied."
+      ],
+      "preserved_original": true
+    }
+  ],
+  "source_ids": [
+    "SRC_LYMPH_STATPEARLS_ANATOMY_2023",
+    "SRC_LYMPH_ANATOMY_PHYSIOLOGY_REVIEW_2020"
+  ],
+  "cross_module_link": "N001:MODULE:LYMPHATIC_PATHWAY",
+  "room_focus": [
+    "lymphatic immune-cell metabolism as a future cross-reference",
+    "extracellular-vesicle identity firewall"
+  ],
+  "room_note": "No mitochondrial peptide, mtDNA origin, or EV/exosome cargo relationship is inferred from lymphatic transport.",
+  "guardrail": "Literature-level anatomical synthesis only; no patient-specific, sample-specific or clinical validation."
+}
