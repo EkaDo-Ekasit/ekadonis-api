@@ -151,3 +151,12 @@ Scope: Isl1 pioneer-factor evidence, nucleosomal Ttn EMSA, Brg1/Smarca4–Baf60c
 - System upgrade: [HEART_ROOM_SYSTEM_UPGRADE_G01_TC_023_2026-12-09.md](HEART_ROOM_SYSTEM_UPGRADE_G01_TC_023_2026-12-09.md)
 - Adds organ-level feedback loops, mitochondrial ATP/ion coupling and whole-body physiological context.
 - Audit findings are reconciliation/HOLD items, not authorization to rewrite canonical edges.
+
+
+## Whole-organism Symphony Audit — G01-TC-023 / RUN023
+
+- Audit: [ORGAN_SYSTEM_SYMPHONY_AUDIT_RUN023_2026-12-09.md](ORGAN_SYSTEM_SYMPHONY_AUDIT_RUN023_2026-12-09.md)
+- Map: [ORGAN_SYSTEM_SYMPHONY_MAP_RUN023_2026-12-09.mmd](ORGAN_SYSTEM_SYMPHONY_MAP_RUN023_2026-12-09.mmd)
+- System upgrade: [HEART_ROOM_SYSTEM_UPGRADE_G01_TC_023_2026-12-09.md](HEART_ROOM_SYSTEM_UPGRADE_G01_TC_023_2026-12-09.md)
+- Adds organ-level feedback loops, mitochondrial ATP/ion coupling and whole-body physiological context.
+- Audit findings are reconciliation/HOLD items, not authorization to rewrite canonical edges.
