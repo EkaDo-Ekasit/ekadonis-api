@@ -294,7 +294,7 @@
       "from": "INTERSTITIAL_FLUID",
       "to": "LYMPHATIC_CAPILLARY",
       "to_node_ids": [
-        null
+        "N001:NODE:LYMPHATIC_CAPILLARY"
       ],
       "relation_type": "INTERSTITIAL_FLUID_ENTERS_INITIAL_LYMPHATIC_CAPILLARIES",
       "normalized_relation_type": "INTERSTITIAL_FLUID_ENTERS_INITIAL_LYMPHATIC_CAPILLARIES",
@@ -308,7 +308,8 @@
         "Structural relationship based on cited anatomy/physiology sources.",
         "No patient-specific, sample-specific, experimental or clinical validation is implied."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:INTERSTITIAL_FLUID"
     },
     {
       "relationship_id": "N001:REL:LYMPHATIC:002",
@@ -316,7 +317,7 @@
       "from": "LYMPHATIC_CAPILLARY",
       "to": "COLLECTING_LYMPHATIC_VESSEL_WITH_VALVES",
       "to_node_ids": [
-        "N001:NODE:COLLECTING_LYMPHATIC_VESSEL"
+        null
       ],
       "relation_type": "INITIAL_CAPILLARIES_DRAIN_TO_COLLECTING_VESSELS",
       "normalized_relation_type": "INITIAL_CAPILLARIES_DRAIN_TO_COLLECTING_VESSELS",
@@ -330,16 +331,16 @@
         "Structural relationship based on cited anatomy/physiology sources.",
         "No patient-specific, sample-specific, experimental or clinical validation is implied."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:LYMPHATIC_CAPILLARY"
     },
     {
       "relationship_id": "N001:REL:LYMPHATIC:003",
       "source_room": "04",
       "from": "COLLECTING_LYMPHATIC_VESSEL_WITH_VALVES",
       "to": "AFFERENT_LYMPHATIC_VESSEL_TO_NODE",
-      "from_node_id": "N001:NODE:COLLECTING_LYMPHATIC_VESSEL",
       "to_node_ids": [
-        "N001:NODE:AFFERENT_LYMPHATIC_VESSEL"
+        null
       ],
       "relation_type": "COLLECTING_VESSELS_DELIVER_LYMPH_TO_NODES",
       "normalized_relation_type": "COLLECTING_VESSELS_DELIVER_LYMPH_TO_NODES",
@@ -360,9 +361,8 @@
       "source_room": "05",
       "from": "SMALL_INTESTINAL_LACTEAL",
       "to": "CHYLE_DIETARY_LIPID_RICH_LYMPH",
-      "from_node_id": "N001:NODE:LACTEAL",
       "to_node_ids": [
-        "N001:NODE:CHYLE"
+        null
       ],
       "relation_type": "LACTEALS_ABSORB_DIETARY_LIPIDS_AND_FORM_CHYLE",
       "normalized_relation_type": "LACTEALS_ABSORB_DIETARY_LIPIDS_AND_FORM_CHYLE",
@@ -383,9 +383,8 @@
       "source_room": "05",
       "from": "CHYLE_DIETARY_LIPID_RICH_LYMPH",
       "to": "CISTERNA_CHYLI_ABDOMINAL_LYMPHATIC_RESERVOIR",
-      "from_node_id": "N001:NODE:CHYLE",
       "to_node_ids": [
-        "N001:NODE:CISTERNA_CHYLI"
+        null
       ],
       "relation_type": "INTESTINAL_CHYLE_DRAINS_TOWARD_CISTERNA_CHYLI_AND_THORACIC_DUCT",
       "normalized_relation_type": "INTESTINAL_CHYLE_DRAINS_TOWARD_CISTERNA_CHYLI_AND_THORACIC_DUCT",
@@ -406,9 +405,8 @@
       "source_room": "01",
       "from": "LYMPHATIC_ENDOTHELIAL_CELL_INTERFACE",
       "to": "INITIAL_LYMPHATIC_CAPILLARY",
-      "from_node_id": "N001:NODE:LYMPHATIC_ENDOTHELIAL_CELL",
       "to_node_ids": [
-        "N001:NODE:LYMPHATIC_CAPILLARY"
+        null
       ],
       "relation_type": "LYMPHATIC_ENDOTHELIUM_FORMS_INITIAL_CAPILLARY_INTERFACE",
       "normalized_relation_type": "LYMPHATIC_ENDOTHELIUM_FORMS_INITIAL_CAPILLARY_INTERFACE",
@@ -429,9 +427,8 @@
       "source_room": "06",
       "from": "SKELETAL_MUSCLE_AND_RESPIRATORY_LYMPH_FLOW_ASSISTANCE",
       "to": "COLLECTING_LYMPHATIC_VESSEL_WITH_VALVES",
-      "from_node_id": "N001:NODE:LYMPH_FLOW_ASSISTANCE",
       "to_node_ids": [
-        "N001:NODE:COLLECTING_LYMPHATIC_VESSEL"
+        null
       ],
       "relation_type": "SKELETAL_MUSCLE_AND_RESPIRATORY_MOTION_ASSIST_LYMP_FLOW",
       "normalized_relation_type": "SKELETAL_MUSCLE_AND_RESPIRATORY_MOTION_ASSIST_LYMP_FLOW",
