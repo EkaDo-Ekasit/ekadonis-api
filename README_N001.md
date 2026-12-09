@@ -88,3 +88,11 @@ BIOLOGICAL_ACTION=FALSE
 RUNTIME_ACTIVATION=FALSE
 CROSS_ROOM_BROADCAST=NOT_PERFORMED
 POLICY=ADD_MORE_NEVER_ERASE; VERIFY_BEFORE_INTEGRATION
+
+
+## Append-only module: ATP Synthesis System (2026-12-09)
+
+- Research module: `research/atp/ATP_SYNTHESIS_SYSTEM.json` and `research/atp/README_ATP_SYNTHESIS_SYSTEM.md`.
+- Six-room cross-links: `ATP_CROSSLINKS_20261209.json` in rooms 01–06.
+- Reuses existing canonical glycolysis, TCA, electron transport, proton gradient, oxidative phosphorylation, ATP/ADP/AMP, phosphate, mitochondrial matrix phosphate and phosphocreatine-shuttle nodes; adds 5 nodes, 14 relationships and 6 source records.
+- SIMULATION_ONLY / NO_VERSION; no clinical, wet-lab or sample-specific ATP-flux validation.
