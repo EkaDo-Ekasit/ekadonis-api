@@ -58,3 +58,13 @@ Account-wide rollout is defined but not yet installed in every repository. Pagin
 ## Account-wide inventory reconciliation — 2026-12-09
 
 The account total is 176 unique repositories (170 private, 6 public, 0 archived), confirmed by paginated repository search (100 + 76). The earlier 100-only listing is an endpoint limitation. Only `ekadonis-api` contains this Room Bus policy at present; 175 repositories remain pending individual review and adoption. See `GITHUB_ACCOUNT_REPOSITORY_INVENTORY_20261209.json` and Update-Hub Draft PR #25 for the L1–L4 audit context.
+
+
+## Account audit depth — 2026-12-09
+
+- **L1:** 176 repository identities reconciled (170 private, 6 public).
+- **L2:** prior root-tree snapshot covers 176 repositories with zero listing failures; 173 were README-only and 3 had multiple root entries. Current targeted refresh records 30 repositories, including 26 generic AI Studio README cases.
+- **L3:** content-level review remains targeted to 8 repositories; 15 prior findings (11 high, 4 medium) plus 2 additional high findings concerning duplicate/unregistered room directories and workflow permission/tag-pinning controls.
+- **L4:** not ready for account-wide promotion; runtime/deployment and Drive app paths remain HOLD.
+
+The corrected repository identity crosswalk contains 172 unique IDs in numbered batches plus 4 separately tracked core repositories = 176. This is not equivalent to 176 full source-code audits. Room Bus policy adoption remains 1 repository; 175 remain pending.
