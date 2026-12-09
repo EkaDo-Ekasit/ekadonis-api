@@ -1,0 +1,34 @@
+name: N001 CRP System Validation
+on:
+  push:
+    branches: ["n001-crp-system-20261209"]
+    paths:
+      - "research/crp/**"
+      - "echo/heart/human-cell-time-organ-atlas/**/CRP_CROSSLINKS_20261209.json"
+      - "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json"
+      - "research/mitochondria-vesicle-cell-time/HUMAN_MITO_ORGAN_CELLTIME_MASTER_MAP_2026-12-08.json"
+      - "research/mitochondria-vesicle-cell-time/HUMAN_MITO_ORGAN_CELLTIME_RESEARCH_ATLAS_2026-12-08.md"
+      - "scripts/validate_crp_system.py"
+      - "tests/test_crp_system.py"
+      - ".github/workflows/n001_crp_system_validation.yml"
+  pull_request:
+    paths:
+      - "research/crp/**"
+      - "echo/heart/human-cell-time-organ-atlas/**/CRP_CROSSLINKS_20261209.json"
+      - "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json"
+      - "research/mitochondria-vesicle-cell-time/HUMAN_MITO_ORGAN_CELLTIME_MASTER_MAP_2026-12-08.json"
+      - "research/mitochondria-vesicle-cell-time/HUMAN_MITO_ORGAN_CELLTIME_RESEARCH_ATLAS_2026-12-08.md"
+      - "scripts/validate_crp_system.py"
+      - "tests/test_crp_system.py"
+      - ".github/workflows/n001_crp_system_validation.yml"
+jobs:
+  crp-structure:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python scripts/validate_crp_system.py
+        name: Validate CRP system structure
+      - run: python -m unittest tests.test_crp_system -v
+        name: Run CRP system tests
