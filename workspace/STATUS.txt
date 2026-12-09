@@ -1,0 +1,23 @@
+EKADONIS UNIVERSAL WORKSPACE — STATUS
+Checked: 2026-12-10
+
+GitHub account connection: available (repository inventory retrieved).
+Target repository: EkaDo-Ekasit/ekadonis-api
+Default branch: main
+Bridge branch: feature/ekadonis-universal-plugin-bridge-20261210
+Pull request: #132 (OPEN, DRAFT, NOT MERGED)
+
+Plugin discovery:
+- GitHub: already connected.
+- Canva: already connected.
+- Gmail, Outlook Email, Slack, Supabase, Vercel, Google Calendar, Data,
+  Product Design: available for user connection; not confirmed connected.
+- Spotify, Apple Music, Binance, Skyscanner, Booking.com, Trip.com:
+  no matching connectable integration confirmed in this discovery pass.
+
+Not performed:
+- No account-wide repository rewrite.
+- No changes to main.
+- No provider OAuth or API credentials configured.
+- No live external adapter health checks.
+- No production deploy, booking, message send, or trade.
