@@ -4,20 +4,40 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "source": "Authenticated GitHub repository listing for owner EkaDo-Ekasit",
+  "source": "Paginated GitHub repository search for user:EkaDo-Ekasit, reconciled with the account-wide L1-L4 audit inventory",
   "inventory": {
-    "repositories_visible": 100,
-    "public_repositories": 4,
-    "private_repositories": 96,
+    "repositories_visible": 176,
+    "public_repositories": 6,
+    "private_repositories": 170,
     "archived_repositories": 0,
+    "search_pages": [
+      100,
+      76,
+      0
+    ],
+    "unique_repository_ids": 176,
     "code_search_indexed": 2,
-    "not_code_search_indexed": 98
+    "not_code_search_indexed": 174,
+    "code_search_status_note": "Index counts are from the metadata-enriched L1 inventory snapshot; do not treat unindexed repositories as empty or unaudited."
   },
   "rollout": {
     "repositories_with_universal_plugin_room_bus_policy": 1,
-    "repositories_pending_individual_review": 99,
+    "repositories_pending_individual_review_and_adoption": 175,
     "status": "POLICY_DEFINED_NOT_YET_INSTALLED_ACCOUNT_WIDE",
-    "next_step": "Review each repository's metadata and room inventory; adopt only repositories with confirmed project scope and a safe feature-branch validation path."
+    "control_plane_pr": "https://github.com/EkaDo-Ekasit/Update-Hub/pull/25",
+    "room_bus_pr": "https://github.com/EkaDo-Ekasit/ekadonis-api/pull/102",
+    "next_step": "Reconcile exact repository IDs against prior audit batches, inspect actual room paths and permission boundaries, then adopt only applicable repositories with feature-branch validation."
+  },
+  "discrepancy_resolution": {
+    "list_repositories_endpoint_snapshot": 100,
+    "list_repositories_offset_100_result": 0,
+    "paginated_search_pages": [
+      100,
+      76,
+      0
+    ],
+    "resolved_total": 176,
+    "interpretation": "The earlier 100-only count was an endpoint pagination/visibility result, not the account total."
   },
   "privacy": {
     "private_repository_names_embedded": false,
@@ -26,10 +46,12 @@
     "note": "This public governance record contains aggregate metadata only. Private repository names and contents are intentionally excluded."
   },
   "limitations": [
-    "Repository listing confirms metadata and visibility, not the existence or contents of project rooms.",
-    "Code search indexing is available for only 2 of the 100 listed repositories in this snapshot.",
-    "No claim is made that every repository has been searched or updated.",
-    "No default-branch changes, merges, OAuth scope changes, provider writes, or deployments are authorized by this inventory."
+    "Repository identity discovery is not a complete code/security audit.",
+    "The L1-L4 audit records 30 targeted repositories, 26 generic AI Studio README findings, and 8 partial content-review repositories; the 176-repository deep audit is incomplete.",
+    "The older 16/160 and 8/168 inspection counts are different snapshots/definitions and remain subject to exact-ID reconciliation.",
+    "Code-search non-indexing is not proof of absence.",
+    "No claim is made that all 176 repositories contain rooms or have been modified.",
+    "No default-branch changes, merges, OAuth scope changes, provider writes, production mutations, or deployments occurred."
   ],
   "governance": [
     "VERIFY_BEFORE_INTEGRATION",
