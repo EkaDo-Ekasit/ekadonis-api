@@ -1,0 +1,128 @@
+{
+  "module_id": "N001:MODULE:CKMB",
+  "room_code": "03",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "crosslinks": [
+    {
+      "node_id": "N001:NODE:CKM_GENE",
+      "label": "CKM_GENE_CHROMOSOME_19Q13_32",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY"
+    },
+    {
+      "node_id": "N001:NODE:CKB_GENE",
+      "label": "CKB_GENE_CHROMOSOME_14Q32_33",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY"
+    },
+    {
+      "node_id": "N001:NODE:CKM_SUBUNIT",
+      "label": "M_TYPE_CREATINE_KINASE_SUBUNIT",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY"
+    },
+    {
+      "node_id": "N001:NODE:CKB_SUBUNIT",
+      "label": "B_TYPE_CREATINE_KINASE_SUBUNIT",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY"
+    },
+    {
+      "node_id": "N001:NODE:CKMB_HETERODIMER",
+      "label": "CK_MB_HETERODIMER_MUSCLE_BRAIN_SUBUNITS",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY"
+    },
+    {
+      "node_id": "N001:NODE:PHOSPHOCREATINE_SHUTTLE",
+      "label": "ATP_PHOSPHOCREATINE_ENERGY_BUFFERING_SYSTEM",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY"
+    },
+    {
+      "node_id": "N001:NODE:MYOCARDIAL_INJURY",
+      "label": "MYOCARDIAL_CELL_INJURY_RELEASE_CONTEXT",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY"
+    },
+    {
+      "node_id": "N001:NODE:MACRO_CK_INTERFERENCE",
+      "label": "MACRO_CK_CKBB_AND_ANALYTICAL_INTERFERENCE",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY"
+    },
+    {
+      "node_id": "N001:NODE:SKELETAL_MUSCLE_CONFUNDER",
+      "label": "SKELETAL_MUSCLE_AND_SYSTEMIC_CONFUNDER",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY"
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_id": "N001:REL:CKMB:001",
+      "from": "CKM_GENE",
+      "to": "CKM_SUBUNIT",
+      "relation_type": "ENCODES_M_TYPE_SUBUNIT",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+    },
+    {
+      "relationship_id": "N001:REL:CKMB:002",
+      "from": "CKB_GENE",
+      "to": "CKB_SUBUNIT",
+      "relation_type": "ENCODES_B_TYPE_SUBUNIT",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+    },
+    {
+      "relationship_id": "N001:REL:CKMB:003",
+      "from": "CKM_SUBUNIT",
+      "to": "CKMB_HETERODIMER",
+      "relation_type": "ASSEMBLES_M_B_ISOENZYME",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+    },
+    {
+      "relationship_id": "N001:REL:CKMB:004",
+      "from": "CKB_SUBUNIT",
+      "to": "CKMB_HETERODIMER",
+      "relation_type": "ASSEMBLES_M_B_ISOENZYME",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+    },
+    {
+      "relationship_id": "N001:REL:CKMB:005",
+      "from": "PHOSPHOCREATINE_SHUTTLE",
+      "to": "CKMB_HETERODIMER",
+      "relation_type": "REVERSIBLE_PHOSPHATE_TRANSFER_ENZYME_CONTEXT",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+    },
+    {
+      "relationship_id": "N001:REL:CKMB:006",
+      "from": "MYOCARDIAL_INJURY",
+      "to": "CKMB_HETERODIMER",
+      "relation_type": "CAN_RELEASE_CKMB_TO_CIRCULATION",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+    },
+    {
+      "relationship_id": "N001:REL:CKMB:007",
+      "from": "CKMB_HETERODIMER",
+      "to": "CKMB_MASS_ASSAY",
+      "relation_type": "QUANTIFIED_AS_PROTEIN_MASS",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+    },
+    {
+      "relationship_id": "N001:REL:CKMB:008",
+      "from": "CKMB_HETERODIMER",
+      "to": "CKMB_ACTIVITY_ASSAY",
+      "relation_type": "ESTIMATED_BY_CATALYTIC_ACTIVITY",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+    },
+    {
+      "relationship_id": "N001:REL:CKMB:010",
+      "from": "SKELETAL_MUSCLE_CONFUNDER",
+      "to": "CKMB_HETERODIMER",
+      "relation_type": "NON_CARDIAC_SOURCE_OR_CONFUNDER",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+    }
+  ],
+  "source_ids": [
+    "SRC_CKMB_NCBI_CKM_1158",
+    "SRC_CKMB_NCBI_CKB_1152",
+    "SRC_CKMB_STATPEARLS_2025",
+    "SRC_CKMB_CARDIAC_BIOMARKERS_2026",
+    "SRC_CKMB_ACS_GUIDELINE_2025",
+    "SRC_CKMB_UDMI_2026"
+  ],
+  "guardrail": "Typed literature-level cross-links only; no sample-specific causality, mitochondrial origin, EV cargo or clinical inference."
+}
