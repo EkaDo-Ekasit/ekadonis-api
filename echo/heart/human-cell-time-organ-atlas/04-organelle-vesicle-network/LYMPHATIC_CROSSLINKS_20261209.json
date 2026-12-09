@@ -1,0 +1,580 @@
+{
+  "module_id": "N001:MODULE:LYMPHATIC_PATHWAY",
+  "record_id": "N001-LYMPHATIC-PATHWAY-SYSTEM-001",
+  "room_code": "04",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "nodes": [
+    {
+      "node_id": "N001:NODE:LYMPHATIC_SYSTEM",
+      "canonical_label": "LYMPHATIC_SYSTEM_DRAINAGE_AND_IMMUNE_NETWORK",
+      "legacy_local_id": "LYMPHATIC_SYSTEM_DRAINAGE_AND_IMMUNE_NETWORK",
+      "room_codes": [
+        "01",
+        "03",
+        "04",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_LYMPH_STATPEARLS_ANATOMY_2023",
+        "SRC_LYMPH_STATPEARLS_PHYSIOLOGY_2023"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_CONCEPTUAL_MAP; NO_LOCAL_SAMPLE_OR_CLINICAL_VALIDATION",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:LYMPHATIC_CAPILLARY",
+      "canonical_label": "INITIAL_LYMPHATIC_CAPILLARY",
+      "legacy_local_id": "INITIAL_LYMPHATIC_CAPILLARY",
+      "room_codes": [
+        "01",
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_LYMPH_STATPEARLS_ANATOMY_2023",
+        "SRC_LYMPH_STATPEARLS_PHYSIOLOGY_2023"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_CONCEPTUAL_MAP; NO_LOCAL_SAMPLE_OR_CLINICAL_VALIDATION",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:COLLECTING_LYMPHATIC_VESSEL",
+      "canonical_label": "COLLECTING_LYMPHATIC_VESSEL_WITH_VALVES",
+      "legacy_local_id": "COLLECTING_LYMPHATIC_VESSEL_WITH_VALVES",
+      "room_codes": [
+        "03",
+        "04",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_LYMPH_STATPEARLS_PHYSIOLOGY_2023",
+        "SRC_LYMPH_ANATOMY_PHYSIOLOGY_REVIEW_2020"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_CONCEPTUAL_MAP; NO_LOCAL_SAMPLE_OR_CLINICAL_VALIDATION",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:AFFERENT_LYMPHATIC_VESSEL",
+      "canonical_label": "AFFERENT_LYMPHATIC_VESSEL_TO_NODE",
+      "legacy_local_id": "AFFERENT_LYMPHATIC_VESSEL_TO_NODE",
+      "room_codes": [
+        "04",
+        "05"
+      ],
+      "source_id": [
+        "SRC_LYMPH_STATPEARLS_ANATOMY_2023",
+        "SRC_LYMPH_NODE_ANATOMY_2026"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_CONCEPTUAL_MAP; NO_LOCAL_SAMPLE_OR_CLINICAL_VALIDATION",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:EFFERENT_LYMPHATIC_VESSEL",
+      "canonical_label": "EFFERENT_LYMPHATIC_VESSEL_FROM_NODE",
+      "legacy_local_id": "EFFERENT_LYMPHATIC_VESSEL_FROM_NODE",
+      "room_codes": [
+        "04",
+        "05"
+      ],
+      "source_id": [
+        "SRC_LYMPH_STATPEARLS_ANATOMY_2023",
+        "SRC_LYMPH_NODE_ANATOMY_2026"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_CONCEPTUAL_MAP; NO_LOCAL_SAMPLE_OR_CLINICAL_VALIDATION",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:LYMPH_NODE",
+      "canonical_label": "LYMPH_NODE_FILTER_AND_IMMUNE_SURVEILLANCE",
+      "legacy_local_id": "LYMPH_NODE_FILTER_AND_IMMUNE_SURVEILLANCE",
+      "room_codes": [
+        "01",
+        "04",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_LYMPH_NODE_ANATOMY_2026",
+        "SRC_LYMPH_STATPEARLS_PHYSIOLOGY_2023"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_CONCEPTUAL_MAP; NO_LOCAL_SAMPLE_OR_CLINICAL_VALIDATION",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:LACTEAL",
+      "canonical_label": "SMALL_INTESTINAL_LACTEAL",
+      "legacy_local_id": "SMALL_INTESTINAL_LACTEAL",
+      "room_codes": [
+        "03",
+        "04",
+        "05"
+      ],
+      "source_id": [
+        "SRC_LYMPH_STATPEARLS_ANATOMY_2023",
+        "SRC_LYMPH_ABDOMEN_PELVIS_2023",
+        "SRC_LYMPH_ANATOMY_PHYSIOLOGY_REVIEW_2020"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_CONCEPTUAL_MAP; NO_LOCAL_SAMPLE_OR_CLINICAL_VALIDATION",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:CHYLE",
+      "canonical_label": "CHYLE_DIETARY_LIPID_RICH_LYMPH",
+      "legacy_local_id": "CHYLE_DIETARY_LIPID_RICH_LYMPH",
+      "room_codes": [
+        "03",
+        "04",
+        "05"
+      ],
+      "source_id": [
+        "SRC_LYMPH_ABDOMEN_PELVIS_2023",
+        "SRC_LYMPH_ANATOMY_PHYSIOLOGY_REVIEW_2020"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_CONCEPTUAL_MAP; NO_LOCAL_SAMPLE_OR_CLINICAL_VALIDATION",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:LYMPHATIC_ENDOTHELIAL_CELL",
+      "canonical_label": "LYMPHATIC_ENDOTHELIAL_CELL_INTERFACE",
+      "legacy_local_id": "LYMPHATIC_ENDOTHELIAL_CELL_INTERFACE",
+      "room_codes": [
+        "01",
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_LYMPH_STATPEARLS_ANATOMY_2023",
+        "SRC_LYMPH_STATPEARLS_PHYSIOLOGY_2023"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_CONCEPTUAL_MAP; NO_LOCAL_SAMPLE_OR_CLINICAL_VALIDATION",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:LYMPH_IMMUNE_TRAFFIC",
+      "canonical_label": "ANTIGEN_AND_IMMUNE_CELL_TRAFFIC_VIA_LYMPH",
+      "legacy_local_id": "ANTIGEN_AND_IMMUNE_CELL_TRAFFIC_VIA_LYMPH",
+      "room_codes": [
+        "01",
+        "04",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_LYMPH_NODE_ANATOMY_2026",
+        "SRC_LYMPH_STATPEARLS_PHYSIOLOGY_2023"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_CONCEPTUAL_MAP; NO_LOCAL_SAMPLE_OR_CLINICAL_VALIDATION",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:LYMPHATIC_EV_FIREWALL",
+      "canonical_label": "LYMPHATIC_CARGO_NOT_AUTOMATICALLY_EXTRACELLULAR_VESICLE_CARGO",
+      "legacy_local_id": "LYMPHATIC_CARGO_NOT_AUTOMATICALLY_EXTRACELLULAR_VESICLE_CARGO",
+      "room_codes": [
+        "02",
+        "04"
+      ],
+      "source_id": [
+        "SRC_LYMPH_STATPEARLS_ANATOMY_2023",
+        "SRC_LYMPH_ANATOMY_PHYSIOLOGY_REVIEW_2020"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_CONCEPTUAL_MAP; NO_LOCAL_SAMPLE_OR_CLINICAL_VALIDATION",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_id": "N001:REL:LYMPHATIC:003",
+      "source_room": "04",
+      "from": "COLLECTING_LYMPHATIC_VESSEL_WITH_VALVES",
+      "to": "AFFERENT_LYMPHATIC_VESSEL_TO_NODE",
+      "from_node_id": "N001:NODE:COLLECTING_LYMPHATIC_VESSEL",
+      "to_node_ids": [
+        "N001:NODE:AFFERENT_LYMPHATIC_VESSEL"
+      ],
+      "relation_type": "COLLECTING_VESSELS_DELIVER_LYMPH_TO_NODES",
+      "normalized_relation_type": "COLLECTING_VESSELS_DELIVER_LYMPH_TO_NODES",
+      "source_id": [
+        "SRC_LYMPH_STATPEARLS_ANATOMY_2023",
+        "SRC_LYMPH_NODE_ANATOMY_2026"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_CONCEPTUAL_RELATION; NOT_CAUSAL_OR_SAMPLE_SPECIFIC",
+      "validation_notes": [
+        "Structural relationship based on cited anatomy/physiology sources.",
+        "No patient-specific, sample-specific, experimental or clinical validation is implied."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:LYMPHATIC:004",
+      "source_room": "04",
+      "from": "AFFERENT_LYMPHATIC_VESSEL_TO_NODE",
+      "to": "LYMPH_NODE_FILTER_AND_IMMUNE_SURVEILLANCE",
+      "from_node_id": "N001:NODE:AFFERENT_LYMPHATIC_VESSEL",
+      "to_node_ids": [
+        "N001:NODE:LYMPH_NODE"
+      ],
+      "relation_type": "AFFERENT_VESSELS_ENTER_LYMPH_NODES",
+      "normalized_relation_type": "AFFERENT_VESSELS_ENTER_LYMPH_NODES",
+      "source_id": [
+        "SRC_LYMPH_STATPEARLS_ANATOMY_2023",
+        "SRC_LYMPH_NODE_ANATOMY_2026"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_CONCEPTUAL_RELATION; NOT_CAUSAL_OR_SAMPLE_SPECIFIC",
+      "validation_notes": [
+        "Structural relationship based on cited anatomy/physiology sources.",
+        "No patient-specific, sample-specific, experimental or clinical validation is implied."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:LYMPHATIC:005",
+      "source_room": "04",
+      "from": "LYMPH_NODE_FILTER_AND_IMMUNE_SURVEILLANCE",
+      "to": "EFFERENT_LYMPHATIC_VESSEL_FROM_NODE",
+      "from_node_id": "N001:NODE:LYMPH_NODE",
+      "to_node_ids": [
+        "N001:NODE:EFFERENT_LYMPHATIC_VESSEL"
+      ],
+      "relation_type": "EFFERENT_VESSELS_EXIT_FILTERED_LYMPH_FROM_NODES",
+      "normalized_relation_type": "EFFERENT_VESSELS_EXIT_FILTERED_LYMPH_FROM_NODES",
+      "source_id": [
+        "SRC_LYMPH_STATPEARLS_ANATOMY_2023",
+        "SRC_LYMPH_NODE_ANATOMY_2026"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_CONCEPTUAL_RELATION; NOT_CAUSAL_OR_SAMPLE_SPECIFIC",
+      "validation_notes": [
+        "Structural relationship based on cited anatomy/physiology sources.",
+        "No patient-specific, sample-specific, experimental or clinical validation is implied."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:LYMPHATIC:006",
+      "source_room": "05",
+      "from": "EFFERENT_LYMPHATIC_VESSEL_FROM_NODE",
+      "to": "LYMPHATIC_TRUNK_CONVERGING_DRAINAGE",
+      "from_node_id": "N001:NODE:EFFERENT_LYMPHATIC_VESSEL",
+      "to_node_ids": [
+        "N001:NODE:LYMPHATIC_TRUNK"
+      ],
+      "relation_type": "EFFERENT_VESSELS_CONVERGE_INTO_LARGER_TRUNKS",
+      "normalized_relation_type": "EFFERENT_VESSELS_CONVERGE_INTO_LARGER_TRUNKS",
+      "source_id": [
+        "SRC_LYMPH_STATPEARLS_ANATOMY_2023",
+        "SRC_LYMPH_THORACIC_DUCT_2023"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_CONCEPTUAL_RELATION; NOT_CAUSAL_OR_SAMPLE_SPECIFIC",
+      "validation_notes": [
+        "Structural relationship based on cited anatomy/physiology sources.",
+        "No patient-specific, sample-specific, experimental or clinical validation is implied."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:LYMPHATIC:011",
+      "source_room": "05",
+      "from": "SMALL_INTESTINAL_LACTEAL",
+      "to": "CHYLE_DIETARY_LIPID_RICH_LYMPH",
+      "from_node_id": "N001:NODE:LACTEAL",
+      "to_node_ids": [
+        "N001:NODE:CHYLE"
+      ],
+      "relation_type": "LACTEALS_ABSORB_DIETARY_LIPIDS_AND_FORM_CHYLE",
+      "normalized_relation_type": "LACTEALS_ABSORB_DIETARY_LIPIDS_AND_FORM_CHYLE",
+      "source_id": [
+        "SRC_LYMPH_STATPEARLS_ANATOMY_2023",
+        "SRC_LYMPH_ABDOMEN_PELVIS_2023"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_CONCEPTUAL_RELATION; NOT_CAUSAL_OR_SAMPLE_SPECIFIC",
+      "validation_notes": [
+        "Structural relationship based on cited anatomy/physiology sources.",
+        "No patient-specific, sample-specific, experimental or clinical validation is implied."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:LYMPHATIC:012",
+      "source_room": "05",
+      "from": "CHYLE_DIETARY_LIPID_RICH_LYMPH",
+      "to": "CISTERNA_CHYLI_ABDOMINAL_LYMPHATIC_RESERVOIR",
+      "from_node_id": "N001:NODE:CHYLE",
+      "to_node_ids": [
+        "N001:NODE:CISTERNA_CHYLI"
+      ],
+      "relation_type": "INTESTINAL_CHYLE_DRAINS_TOWARD_CISTERNA_CHYLI_AND_THORACIC_DUCT",
+      "normalized_relation_type": "INTESTINAL_CHYLE_DRAINS_TOWARD_CISTERNA_CHYLI_AND_THORACIC_DUCT",
+      "source_id": [
+        "SRC_LYMPH_ABDOMEN_PELVIS_2023",
+        "SRC_LYMPH_ANATOMY_PHYSIOLOGY_REVIEW_2020"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_CONCEPTUAL_RELATION; NOT_CAUSAL_OR_SAMPLE_SPECIFIC",
+      "validation_notes": [
+        "Structural relationship based on cited anatomy/physiology sources.",
+        "No patient-specific, sample-specific, experimental or clinical validation is implied."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:LYMPHATIC:013",
+      "source_room": "05",
+      "from": "LYMPH_NODE_FILTER_AND_IMMUNE_SURVEILLANCE",
+      "to": "ANTIGEN_AND_IMMUNE_CELL_TRAFFIC_VIA_LYMPH",
+      "from_node_id": "N001:NODE:LYMPH_NODE",
+      "to_node_ids": [
+        "N001:NODE:LYMPH_IMMUNE_TRAFFIC"
+      ],
+      "relation_type": "LYMPH_NODES_SUPPORT_ANTIGEN_PRESENTATION_AND_IMMUNE_CELL_TRAFFIC",
+      "normalized_relation_type": "LYMPH_NODES_SUPPORT_ANTIGEN_PRESENTATION_AND_IMMUNE_CELL_TRAFFIC",
+      "source_id": [
+        "SRC_LYMPH_NODE_ANATOMY_2026",
+        "SRC_LYMPH_STATPEARLS_PHYSIOLOGY_2023"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_CONCEPTUAL_RELATION; NOT_CAUSAL_OR_SAMPLE_SPECIFIC",
+      "validation_notes": [
+        "Structural relationship based on cited anatomy/physiology sources.",
+        "No patient-specific, sample-specific, experimental or clinical validation is implied."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:LYMPHATIC:014",
+      "source_room": "01",
+      "from": "LYMPHATIC_ENDOTHELIAL_CELL_INTERFACE",
+      "to": "INITIAL_LYMPHATIC_CAPILLARY",
+      "from_node_id": "N001:NODE:LYMPHATIC_ENDOTHELIAL_CELL",
+      "to_node_ids": [
+        "N001:NODE:LYMPHATIC_CAPILLARY"
+      ],
+      "relation_type": "LYMPHATIC_ENDOTHELIUM_FORMS_INITIAL_CAPILLARY_INTERFACE",
+      "normalized_relation_type": "LYMPHATIC_ENDOTHELIUM_FORMS_INITIAL_CAPILLARY_INTERFACE",
+      "source_id": [
+        "SRC_LYMPH_STATPEARLS_ANATOMY_2023",
+        "SRC_LYMPH_STATPEARLS_PHYSIOLOGY_2023"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_CONCEPTUAL_RELATION; NOT_CAUSAL_OR_SAMPLE_SPECIFIC",
+      "validation_notes": [
+        "Structural relationship based on cited anatomy/physiology sources.",
+        "No patient-specific, sample-specific, experimental or clinical validation is implied."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:LYMPHATIC:016",
+      "source_room": "04",
+      "from": "LYMPHATIC_CARGO_NOT_AUTOMATICALLY_EXTRACELLULAR_VESICLE_CARGO",
+      "to": "LYMPH_NODE_FILTER_AND_IMMUNE_SURVEILLANCE",
+      "from_node_id": "N001:NODE:LYMPHATIC_EV_FIREWALL",
+      "to_node_ids": [
+        "N001:NODE:LYMPH_NODE"
+      ],
+      "relation_type": "LYMPH_TRANSPORT_AND_EXTRACELLULAR_VESICLE_CARGO_ARE_DISTINCT_EVIDENCE_CLASSES",
+      "normalized_relation_type": "LYMPH_TRANSPORT_AND_EXTRACELLULAR_VESICLE_CARGO_ARE_DISTINCT_EVIDENCE_CLASSES",
+      "source_id": [
+        "SRC_LYMPH_STATPEARLS_ANATOMY_2023",
+        "SRC_LYMPH_ANATOMY_PHYSIOLOGY_REVIEW_2020"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_SUPPORTED_CONCEPTUAL_RELATION; NOT_CAUSAL_OR_SAMPLE_SPECIFIC",
+      "validation_notes": [
+        "Structural relationship based on cited anatomy/physiology sources.",
+        "No patient-specific, sample-specific, experimental or clinical validation is implied."
+      ],
+      "preserved_original": true
+    }
+  ],
+  "source_ids": [
+    "SRC_LYMPH_STATPEARLS_ANATOMY_2023",
+    "SRC_LYMPH_STATPEARLS_PHYSIOLOGY_2023",
+    "SRC_LYMPH_ANATOMY_PHYSIOLOGY_REVIEW_2020",
+    "SRC_LYMPH_NODE_ANATOMY_2026",
+    "SRC_LYMPH_ABDOMEN_PELVIS_2023",
+    "SRC_LYMPH_THORACIC_DUCT_2023"
+  ],
+  "cross_module_link": "N001:MODULE:LYMPHATIC_PATHWAY",
+  "room_focus": [
+    "lymphatic capillary and collecting vessel architecture",
+    "afferent/efferent node transport",
+    "lymph node filtering",
+    "cargo identity boundaries"
+  ],
+  "room_note": "Lymph and extracellular vesicles are distinct entities; no cargo or biogenesis claim without independent characterization.",
+  "guardrail": "Literature-level anatomical synthesis only; no patient-specific, sample-specific or clinical validation."
+}
