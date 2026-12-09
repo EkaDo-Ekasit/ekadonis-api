@@ -17,6 +17,9 @@ def validate():
     ids={n["node_id"] for n in r["nodes"]}
     assert "N001:NODE:HS_CRP" in ids
     for n in m["nodes"]: assert n["node_id"] in ids
+    for rel in m["relationships"]:
+        assert f'N001:NODE:{rel["from"]}' in ids, rel
+        assert f'N001:NODE:{rel["to"]}' in ids, rel
     source_ids={s["source_id"] for s in r["sources"]}
     assert set(s["source_id"] for s in m["sources"]).issubset(source_ids)
     for room in m["room_paths"]:
