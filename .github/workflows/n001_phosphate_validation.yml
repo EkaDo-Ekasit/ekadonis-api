@@ -3,13 +3,19 @@ on:
   pull_request:
     paths:
       - "research/phosphate/**"
+      - "research/atp/**"
       - "echo/heart/human-cell-time-organ-atlas/**/PHOSPHATE_CROSSLINKS_20261209.json"
+      - "echo/heart/human-cell-time-organ-atlas/**/ATP_CROSSLINKS_20261209.json"
       - "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json"
       - "research/mitochondria-vesicle-cell-time/HUMAN_MITO_ORGAN_CELLTIME_MASTER_MAP_2026-12-08.json"
       - "research/mitochondria-vesicle-cell-time/HUMAN_MITO_ORGAN_CELLTIME_RESEARCH_ATLAS_2026-12-08.md"
       - "scripts/validate_phosphate_system.py"
+      - "scripts/validate_atp_synthesis_system.py"
       - "tests/test_phosphate_system.py"
+      - "tests/test_atp_synthesis_system.py"
       - ".github/workflows/n001_phosphate_validation.yml"
+      - ".github/workflows/n001_atp_synthesis_validation.yml"
+      - "README_N001.md"
   push:
     branches: ["n001-phosphate-system-20261209"]
 jobs:
@@ -22,3 +28,5 @@ jobs:
           python-version: "3.x"
       - run: python scripts/validate_phosphate_system.py
       - run: python -m unittest tests.test_phosphate_system
+      - run: python scripts/validate_atp_synthesis_system.py
+      - run: python -m unittest tests.test_atp_synthesis_system
