@@ -1321,5 +1321,62 @@
       "SRC_FT3_ASSAY_RELIABILITY_2016"
     ],
     "safety": "No patient-specific diagnosis, treatment, hormone dosing, self-administration or enhancement target; fT3 assay limitations explicitly recorded."
+  },
+  "crp_module": {
+    "record_id": "N001-CRP-SYSTEM-001",
+    "status": "SOURCE_ATTRIBUTED_CRP_RESEARCH_MODULE_SIX_ROOM_INTEGRATION_NOT_CLINICALLY_VALIDATED",
+    "mode": "SIMULATION_ONLY",
+    "version": "NO_VERSION",
+    "paths": {
+      "readme": "research/crp/README_CRP_SYSTEM.md",
+      "json": "research/crp/CRP_SYSTEM.json",
+      "global_registry": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json"
+    },
+    "room_codes": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ],
+    "room_crosslinks": [
+      {
+        "room_code": "01",
+        "path": "echo/heart/human-cell-time-organ-atlas/01-genome-epigenome-atlas/CRP_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "02",
+        "path": "echo/heart/human-cell-time-organ-atlas/02-mitochondrial-peptide-atlas/CRP_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "03",
+        "path": "echo/heart/human-cell-time-organ-atlas/03-energy-ion-homeostasis/CRP_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "04",
+        "path": "echo/heart/human-cell-time-organ-atlas/04-organelle-vesicle-network/CRP_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "05",
+        "path": "echo/heart/human-cell-time-organ-atlas/05-organ-signal-network/CRP_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "06",
+        "path": "echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas/CRP_CROSSLINKS_20261209.json"
+      }
+    ],
+    "sources": [
+      "SRC_CRP_NCBI_GENE_1401",
+      "SRC_CRP_MAYO_LAB_9731",
+      "SRC_CRP_IL6_HEPATOCYTE_2023",
+      "SRC_CRP_NCBI_CLINICAL_2025",
+      "SRC_CRP_STRUCTURE_REVIEW_2024",
+      "SRC_CRP_MAYO_ASSAY_METHOD",
+      "SRC_CRP_ACC_2025_HSCRP",
+      "SRC_CRP_AHA_HSCRP_TOOLKIT",
+      "SRC_CRP_ASSAY_INTERFERENCE_2024"
+    ],
+    "safety": "CRP is nonspecific; conventional CRP and hsCRP are distinct assay-use contexts; no diagnosis or treatment inferred."
   }
 }
