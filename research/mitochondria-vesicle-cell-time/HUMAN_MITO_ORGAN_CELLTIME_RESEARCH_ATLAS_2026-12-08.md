@@ -183,3 +183,8 @@ See [N001 Troponin I System](../troponini/README_TROPONINI_SYSTEM.md) and [machi
 ## Append-only module: HOMA-IR + HbA1c Integrated Metabolic Assessment (2026-12-09)
 
 See [HOMA-IR + HbA1c System](../homair_hba1c/README_HOMAIR_HBA1C_SYSTEM.md) and [machine-readable model](../homair_hba1c/HOMAIR_HBA1C_SYSTEM.json). User wording "HomoIR HbA1C" is preserved as provenance and normalized to likely intended HOMA-IR + HbA1c. HOMA1-IR uses fasting insulin × fasting glucose / 22.5 (mmol/L) or /405 (mg/dL); HOMA2 is a separate nonlinear computer model. No universal HOMA-IR cutoff is asserted. HbA1c captures weighted glycemic exposure over ~2–3 months and requires NGSP/DCCT traceability; method-specific hemoglobin-variant interference and altered RBC turnover are recorded. Six-room links appended. SIMULATION_ONLY; no patient-specific diagnosis or clinical validation.
+
+
+## Append-only module: standalone HOMA-IR (2026-12-09)
+
+See [HOMA-IR Research System](../homair/README_HOMAIR_SYSTEM.md) and [machine-readable model](../homair/HOMAIR_SYSTEM.json). HOMA-IR is a basal fasting glucose–insulin surrogate index, not a hormone/receptor or diabetes diagnostic criterion. HOMA1 formulas use FPI × FPG / 22.5 (mmol/L) or /405 (mg/dL); HOMA2 is a separate nonlinear computer model. Oxford documentation states there is no absolute universal HOMA index value. Insulin assay inter-method variability and input provenance are explicit. Six-room links appended; canonical nodes reused from the combined HOMA-IR + HbA1c module. SIMULATION_ONLY; not clinically validated.
