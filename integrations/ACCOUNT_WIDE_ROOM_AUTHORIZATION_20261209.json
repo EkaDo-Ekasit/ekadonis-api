@@ -1,0 +1,51 @@
+{
+  "schema": "N001_ACCOUNT_WIDE_ROOM_AUTHORIZATION",
+  "authorization_id": "USER-AUTH-ALL-ROOMS-2026-12-09",
+  "date": "2026-12-09",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "owner": "EkaDo-Ekasit",
+  "authorization": "All rooms may use all 17 registered providers for external discovery/search, authorized reads, internal analysis, source-cited synthesis and approved knowledge routing.",
+  "providers": [
+    "gmail",
+    "outlook",
+    "spotify",
+    "apple_music",
+    "slack",
+    "data",
+    "binance",
+    "skyscanner",
+    "flight_network",
+    "supabase",
+    "github",
+    "vercel",
+    "google_calendar",
+    "public_equity_investing",
+    "booking",
+    "trip_com",
+    "product_design"
+  ],
+  "room_scope": "All existing and future rooms after policy adoption and verified room inventory.",
+  "default_access": "READ_AND_ANALYZE",
+  "write_access": "APPROVAL_GATED",
+  "hard_boundaries": [
+    "No OAuth scope expansion by inference",
+    "No email/message send without separate approval",
+    "No external posting without separate approval",
+    "No calendar modification without separate approval",
+    "No booking/payment/purchase without separate approval",
+    "No financial trade or portfolio transaction",
+    "No production database/schema mutation",
+    "No secrets export or credential storage in Git",
+    "No deployment or production promotion",
+    "No bulk copying private mail, health, finance or travel data"
+  ],
+  "account_inventory": {
+    "repositories_found": 100,
+    "repositories_adopted": 1,
+    "remaining_to_adopt": 99,
+    "adoption_status": "PENDING_PER_REPOSITORY_ROOM_INVENTORY_AND_VALIDATION"
+  },
+  "lineage": "Append-only authorization addendum; does not replace earlier provider or room records."
+}
