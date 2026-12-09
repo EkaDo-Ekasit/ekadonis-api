@@ -96,3 +96,10 @@ POLICY=ADD_MORE_NEVER_ERASE; VERIFY_BEFORE_INTEGRATION
 - Six-room cross-links: `ATP_CROSSLINKS_20261209.json` in rooms 01–06.
 - Reuses existing canonical glycolysis, TCA, electron transport, proton gradient, oxidative phosphorylation, ATP/ADP/AMP, phosphate, mitochondrial matrix phosphate and phosphocreatine-shuttle nodes; adds 5 nodes, 14 relationships and 6 source records.
 - SIMULATION_ONLY / NO_VERSION; no clinical, wet-lab or sample-specific ATP-flux validation.
+
+
+## ATP Cross-System Integration (2026-12-09)
+- Cross-system synthesis: `research/atp/ATP_CROSS_SYSTEM_INTEGRATION.json` and `README_ATP_CROSS_SYSTEM_INTEGRATION.md`.
+- Connects existing ATP, phosphate, CK-MB, CRP, HOMA-IR/HbA1c and Cell-Time modules; adds six room addenda and structural validation.
+- Adds 3 context/firewall nodes, 10 relationships and 1 source record; preserves all existing canonical node identities and lineage.
+- SIMULATION_ONLY / NO_VERSION; no patient-specific ATP-flux, clinical or wet-lab validation.
