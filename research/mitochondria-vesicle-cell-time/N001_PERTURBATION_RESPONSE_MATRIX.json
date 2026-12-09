@@ -1,0 +1,225 @@
+{
+  "record_id": "N001:PERTURBATION_RESPONSE_MATRIX:NO_VERSION",
+  "date": "2026-12-09",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "branch": "n001-bridge-live",
+  "append_only": true,
+  "parents": [
+    "research/mitochondria-vesicle-cell-time/N001_ATP_ELECTRON_SYMPHONY_NO_VERSION.md",
+    "research/mitochondria-vesicle-cell-time/N001_CELLULAR_WORKLOAD_ATP_DEMAND_SYMPHONY_NO_VERSION.md",
+    "research/mitochondria-vesicle-cell-time/N001_ATP_DEMAND_SUPPLY_COUPLING_MATRIX_NO_VERSION.md"
+  ],
+  "phases": [
+    "BASELINE",
+    "PERTURBATION",
+    "RESPONSE_TIMECOURSE",
+    "WASHOUT_OR_STOP",
+    "RECOVERY"
+  ],
+  "tissue_arms": [
+    {
+      "id": "HEART_CARDIOMYOCYTE",
+      "workload_perturbation": "CONTROLLED_ELECTRICAL_PACING",
+      "proxies": [
+        "BEAT_RATE",
+        "CA2_TRANSIENT",
+        "FORCE_OR_SHORTENING",
+        "RELAXATION"
+      ],
+      "supply_probes": [
+        "SUBSTRATE_AVAILABILITY",
+        "VALIDATED_CA2_HANDLING_PROBES",
+        "MITOCHONDRIAL_RESPIRATION_PROBES"
+      ],
+      "readouts": [
+        "ATP_TURNOVER",
+        "ATP_ADP",
+        "PCr_ATP",
+        "OCR",
+        "CORRECTED_GLYCOPER",
+        "LACTATE",
+        "CA2_MITO"
+      ],
+      "confounders": [
+        "MATURATION",
+        "O2_DELIVERY",
+        "TEMPERATURE",
+        "ARRHYTHMIA_OR_CELL_INJURY"
+      ],
+      "expected": "Workload may raise ATP turnover and respiratory demand; mitochondrial Ca2+ can help match supply; overload can impair recovery."
+    },
+    {
+      "id": "BRAIN_NEURON_ASTROCYTE",
+      "workload_perturbation": "DEFINED_ELECTRICAL_FIELD_OR_OPTOGENETIC_STIMULATION",
+      "proxies": [
+        "FIRING",
+        "SYNAPTIC_OUTPUT",
+        "VESICLE_CYCLE",
+        "ASTROCYTE_K_CLEARANCE",
+        "GLUTAMATE_UPTAKE"
+      ],
+      "supply_probes": [
+        "CONTROLLED_GLUCOSE_AND_ALTERNATIVE_SUBSTRATES",
+        "VALIDATED_GLYCOLYSIS_OR_OXPHOS_PROBES"
+      ],
+      "readouts": [
+        "CELL_RESOLVED_ATP_ADP",
+        "OCR",
+        "CORRECTED_GLYCOPER",
+        "LACTATE_GLUCOSE_FLUX",
+        "VESICLE_TURNOVER"
+      ],
+      "confounders": [
+        "CELL_COMPOSITION",
+        "MATURATION",
+        "STIMULUS_EFFICACY",
+        "O2_AND_TEMPERATURE"
+      ],
+      "expected": "Activity increases ion-gradient and vesicle energy demand; neuron and astrocyte responses must be resolved separately."
+    },
+    {
+      "id": "KIDNEY_NEphRON_SEGMENTS",
+      "workload_perturbation": "SEGMENT_SPECIFIC_NA_TRANSPORT_MODULATION",
+      "proxies": [
+        "NA_FLUX",
+        "TRANSPORTER_ACTIVITY",
+        "TRANSEPITHELIAL_TRANSPORT"
+      ],
+      "supply_probes": [
+        "NHE3_PROXIMAL",
+        "NKCC2_TAL",
+        "NCC_DCT",
+        "ENAC_COLLECTING_DUCT",
+        "CONTROLLED_O2"
+      ],
+      "readouts": [
+        "NA_K_ATPASE",
+        "ATP_TURNOVER",
+        "OCR",
+        "CORRECTED_GLYCOPER",
+        "O2_PER_NA_TRANSPORT"
+      ],
+      "confounders": [
+        "SEGMENT_IDENTITY",
+        "O2_GRADIENT",
+        "POLARITY",
+        "PARACELLULAR_FLUX"
+      ],
+      "expected": "Changing apical Na+ entry changes basolateral pump workload and oxygen cost; effects are segment-specific."
+    },
+    {
+      "id": "LYMPHATIC_LEC",
+      "workload_perturbation": "DEFINED_MIGRATION_GUIDANCE_OR_GROWTH_FACTOR",
+      "proxies": [
+        "SPEED",
+        "PERSISTENCE",
+        "DIRECTIONALITY",
+        "PROTRUSION",
+        "ADHESION_TURNOVER"
+      ],
+      "supply_probes": [
+        "CONTROLLED_GLUCOSE",
+        "GLYCOLYSIS_PERTURBATION",
+        "FAO_CPT1A_ARM",
+        "FGFR_SIGNALING_ARM"
+      ],
+      "readouts": [
+        "ATP_TURNOVER",
+        "ATP_ADP",
+        "OCR",
+        "CORRECTED_GLYCOPER",
+        "LACTATE",
+        "ISOTOPE_TRACING",
+        "MIGRATION"
+      ],
+      "confounders": [
+        "PROLIFERATION",
+        "CELL_VIABILITY",
+        "MATRIX_STIFFNESS",
+        "LEC_IDENTITY"
+      ],
+      "expected": "Migration strongly uses glycolytic ATP; FAO and mitochondrial roles vary by growth and signalling state."
+    }
+  ],
+  "response_signatures": [
+    "DEMAND_MATCHED",
+    "SUPPLY_LIMITED",
+    "GLYCOLYTIC_COMPENSATION",
+    "MITOCHONDRIAL_CAPACITY_LIMITATION",
+    "ADAPTATION"
+  ],
+  "data_schema": [
+    "sample_id",
+    "species",
+    "model",
+    "tissue",
+    "region",
+    "cell_type",
+    "segment",
+    "condition_id",
+    "perturbation_class",
+    "perturbation_identity",
+    "perturbation_level",
+    "exposure_duration",
+    "recovery_time",
+    "workload_proxy",
+    "ATP_turnover_method",
+    "ATP_turnover_value",
+    "ATP_pool",
+    "ADP_pool",
+    "AMP_pool",
+    "OCR_total",
+    "OCR_nonmitochondrial",
+    "OCR_mitochondrial",
+    "OCR_ATP_linked",
+    "ECAR",
+    "PER",
+    "glycoPER",
+    "lactate_flux",
+    "glucose_uptake",
+    "substrate_tracer",
+    "substrate_oxidation",
+    "oxygen_level",
+    "temperature",
+    "pH",
+    "cell_viability",
+    "cell_count",
+    "normalization_method",
+    "assay_platform",
+    "biological_replicate",
+    "technical_replicate",
+    "source",
+    "limitations"
+  ],
+  "guards": [
+    "ATP_POOL_NOT_ATP_TURNOVER",
+    "OCR_NOT_ATP_SYNTHESIS_WITHOUT_COUPLING_CONTEXT",
+    "ECAR_NOT_GLYCOLYSIS_SPECIFIC",
+    "ADP_CAPACITY_ASSAY_NOT_INTACT_CELL_DEMAND",
+    "NO_UNIVERSAL_INHIBITOR_DOSE",
+    "NO_SINGLE_TIMEPOINT_RHYTHM_CLAIM"
+  ],
+  "source_urls": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3153943/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5350475/",
+    "https://journals.physiology.org/doi/full/10.1152/ajpheart.00536.2024",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5559896/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3948126/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5816174/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5210208/",
+    "https://pubmed.ncbi.nlm.nih.gov/27707706/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6693514/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8498002/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10725466/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11374971/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10561364/"
+  ],
+  "status": [
+    "SIMULATION_ONLY",
+    "NO_VERSION",
+    "APPEND_ONLY",
+    "EXPERIMENTAL_DESIGN"
+  ],
+  "lineage_note": "Extends previous matrix and tissue maps. No experiment or measured response values claimed."
+}
