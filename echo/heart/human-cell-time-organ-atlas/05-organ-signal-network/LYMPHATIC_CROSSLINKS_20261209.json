@@ -469,9 +469,8 @@
       "source_room": "04",
       "from": "COLLECTING_LYMPHATIC_VESSEL_WITH_VALVES",
       "to": "AFFERENT_LYMPHATIC_VESSEL_TO_NODE",
-      "from_node_id": "N001:NODE:COLLECTING_LYMPHATIC_VESSEL",
       "to_node_ids": [
-        "N001:NODE:AFFERENT_LYMPHATIC_VESSEL"
+        null
       ],
       "relation_type": "COLLECTING_VESSELS_DELIVER_LYMPH_TO_NODES",
       "normalized_relation_type": "COLLECTING_VESSELS_DELIVER_LYMPH_TO_NODES",
@@ -492,9 +491,8 @@
       "source_room": "04",
       "from": "AFFERENT_LYMPHATIC_VESSEL_TO_NODE",
       "to": "LYMPH_NODE_FILTER_AND_IMMUNE_SURVEILLANCE",
-      "from_node_id": "N001:NODE:AFFERENT_LYMPHATIC_VESSEL",
       "to_node_ids": [
-        "N001:NODE:LYMPH_NODE"
+        null
       ],
       "relation_type": "AFFERENT_VESSELS_ENTER_LYMPH_NODES",
       "normalized_relation_type": "AFFERENT_VESSELS_ENTER_LYMPH_NODES",
@@ -515,9 +513,8 @@
       "source_room": "04",
       "from": "LYMPH_NODE_FILTER_AND_IMMUNE_SURVEILLANCE",
       "to": "EFFERENT_LYMPHATIC_VESSEL_FROM_NODE",
-      "from_node_id": "N001:NODE:LYMPH_NODE",
       "to_node_ids": [
-        "N001:NODE:EFFERENT_LYMPHATIC_VESSEL"
+        null
       ],
       "relation_type": "EFFERENT_VESSELS_EXIT_FILTERED_LYMPH_FROM_NODES",
       "normalized_relation_type": "EFFERENT_VESSELS_EXIT_FILTERED_LYMPH_FROM_NODES",
@@ -538,9 +535,8 @@
       "source_room": "05",
       "from": "EFFERENT_LYMPHATIC_VESSEL_FROM_NODE",
       "to": "LYMPHATIC_TRUNK_CONVERGING_DRAINAGE",
-      "from_node_id": "N001:NODE:EFFERENT_LYMPHATIC_VESSEL",
       "to_node_ids": [
-        "N001:NODE:LYMPHATIC_TRUNK"
+        null
       ],
       "relation_type": "EFFERENT_VESSELS_CONVERGE_INTO_LARGER_TRUNKS",
       "normalized_relation_type": "EFFERENT_VESSELS_CONVERGE_INTO_LARGER_TRUNKS",
@@ -561,9 +557,8 @@
       "source_room": "05",
       "from": "CISTERNA_CHYLI_ABDOMINAL_LYMPHATIC_RESERVOIR",
       "to": "THORACIC_DUCT_MAIN_SYSTEMIC_LYMPH_RETURN",
-      "from_node_id": "N001:NODE:CISTERNA_CHYLI",
       "to_node_ids": [
-        "N001:NODE:THORACIC_DUCT"
+        null
       ],
       "relation_type": "CISTERNA_CHYLI_CONTINUES_AS_THORACIC_DUCT",
       "normalized_relation_type": "CISTERNA_CHYLI_CONTINUES_AS_THORACIC_DUCT",
@@ -583,9 +578,8 @@
       "source_room": "05",
       "from": "THORACIC_DUCT_MAIN_SYSTEMIC_LYMPH_RETURN",
       "to": "LYMPHOVENOUS_JUNCTION_VENOUS_RETURN",
-      "from_node_id": "N001:NODE:THORACIC_DUCT",
       "to_node_ids": [
-        "N001:NODE:LYMPHOVENOUS_JUNCTION"
+        null
       ],
       "relation_type": "THORACIC_DUCT_RETURNS_LYMPH_TO_LEFT_VENOUS_ANGLE_TYPICALLY",
       "normalized_relation_type": "THORACIC_DUCT_RETURNS_LYMPH_TO_LEFT_VENOUS_ANGLE_TYPICALLY",
@@ -605,9 +599,8 @@
       "source_room": "05",
       "from": "RIGHT_UPPER_QUADRANT_LYMPHATIC_TERRITORY",
       "to": "RIGHT_LYMPHATIC_DUCT_RIGHT_UPPER_QUADRANT_DRAINAGE",
-      "from_node_id": "N001:NODE:RIGHT_UPPER_QUADRANT_DRAINAGE",
       "to_node_ids": [
-        "N001:NODE:RIGHT_LYMPHATIC_DUCT"
+        null
       ],
       "relation_type": "RIGHT_UPPER_QUADRANT_DRAINS_TO_RIGHT_LYMPHATIC_DUCT",
       "normalized_relation_type": "RIGHT_UPPER_QUADRANT_DRAINS_TO_RIGHT_LYMPHATIC_DUCT",
@@ -627,9 +620,8 @@
       "source_room": "05",
       "from": "RIGHT_LYMPHATIC_DUCT_RIGHT_UPPER_QUADRANT_DRAINAGE",
       "to": "LYMPHOVENOUS_JUNCTION_VENOUS_RETURN",
-      "from_node_id": "N001:NODE:RIGHT_LYMPHATIC_DUCT",
       "to_node_ids": [
-        "N001:NODE:LYMPHOVENOUS_JUNCTION"
+        null
       ],
       "relation_type": "RIGHT_LYMPHATIC_DUCT_RETURNS_LYMPH_TO_RIGHT_VENOUS_ANGLE",
       "normalized_relation_type": "RIGHT_LYMPHATIC_DUCT_RETURNS_LYMPH_TO_RIGHT_VENOUS_ANGLE",
@@ -649,9 +641,8 @@
       "source_room": "05",
       "from": "SMALL_INTESTINAL_LACTEAL",
       "to": "CHYLE_DIETARY_LIPID_RICH_LYMPH",
-      "from_node_id": "N001:NODE:LACTEAL",
       "to_node_ids": [
-        "N001:NODE:CHYLE"
+        null
       ],
       "relation_type": "LACTEALS_ABSORB_DIETARY_LIPIDS_AND_FORM_CHYLE",
       "normalized_relation_type": "LACTEALS_ABSORB_DIETARY_LIPIDS_AND_FORM_CHYLE",
@@ -672,9 +663,8 @@
       "source_room": "05",
       "from": "CHYLE_DIETARY_LIPID_RICH_LYMPH",
       "to": "CISTERNA_CHYLI_ABDOMINAL_LYMPHATIC_RESERVOIR",
-      "from_node_id": "N001:NODE:CHYLE",
       "to_node_ids": [
-        "N001:NODE:CISTERNA_CHYLI"
+        null
       ],
       "relation_type": "INTESTINAL_CHYLE_DRAINS_TOWARD_CISTERNA_CHYLI_AND_THORACIC_DUCT",
       "normalized_relation_type": "INTESTINAL_CHYLE_DRAINS_TOWARD_CISTERNA_CHYLI_AND_THORACIC_DUCT",
@@ -695,9 +685,8 @@
       "source_room": "05",
       "from": "LYMPH_NODE_FILTER_AND_IMMUNE_SURVEILLANCE",
       "to": "ANTIGEN_AND_IMMUNE_CELL_TRAFFIC_VIA_LYMPH",
-      "from_node_id": "N001:NODE:LYMPH_NODE",
       "to_node_ids": [
-        "N001:NODE:LYMPH_IMMUNE_TRAFFIC"
+        null
       ],
       "relation_type": "LYMPH_NODES_SUPPORT_ANTIGEN_PRESENTATION_AND_IMMUNE_CELL_TRAFFIC",
       "normalized_relation_type": "LYMPH_NODES_SUPPORT_ANTIGEN_PRESENTATION_AND_IMMUNE_CELL_TRAFFIC",
