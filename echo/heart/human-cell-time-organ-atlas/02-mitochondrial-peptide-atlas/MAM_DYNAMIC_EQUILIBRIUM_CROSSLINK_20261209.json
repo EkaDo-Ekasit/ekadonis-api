@@ -1,10 +1,10 @@
 {
   "room": "02 02-mitochondrial-peptide-atlas",
   "relation": "RESEARCH_POINTER_NOT_CAUSAL_ASSERTION",
-  "canonical_module": "../../../../research/mitochondria-vesicle-cell-time/N001_MAM_DYNAMIC_EQUILIBRIUM_NO_VERSION.md",
-  "structured_record": "../../../../research/mitochondria-vesicle-cell-time/N001_MAM_DYNAMIC_EQUILIBRIUM.json",
-  "schema": "../../../../research/mitochondria-vesicle-cell-time/N001_MAM_DYNAMIC_EQUILIBRIUM_SCHEMA.json",
-  "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/121",
+  "canonical_module": "../../../../../research/mitochondria-vesicle-cell-time/N001_MAM_DYNAMIC_EQUILIBRIUM_NO_VERSION.md",
+  "structured_record": "../../../../../research/mitochondria-vesicle-cell-time/N001_MAM_DYNAMIC_EQUILIBRIUM.json",
+  "schema": "../../../../../research/mitochondria-vesicle-cell-time/N001_MAM_DYNAMIC_EQUILIBRIUM_SCHEMA.json",
+  "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/122",
   "mdei_role": "keep MDP origin/translation claims separate from MAM",
   "evidence_status": "LITERATURE_CONTEXT; ROOM_SPECIFIC_VALIDATION_PENDING",
   "guardrails": [
