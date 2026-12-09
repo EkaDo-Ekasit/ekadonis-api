@@ -867,6 +867,32 @@
       },
       "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
       "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:HOMAIR_HBA1C_MITOCHONDRIAL_FIREWALL",
+      "canonical_label": "HOMAIR_HBA1C_MITOCHONDRIAL_IDENTITY_FIREWALL_NO_DIRECT_MDP_OR_MITOCHONDRIAL_CAUSALITY_INFERRED",
+      "legacy_local_id": "HOMAIR_HBA1C_MITOCHONDRIAL_IDENTITY_FIREWALL",
+      "room_codes": [
+        "02"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PROJECT_SCOPE_FIREWALL_NOT_A_BIOLOGICAL_CLAIM",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "GOVERNANCE_NODE; NOT_A_BIOLOGICAL_OBSERVATION",
+      "species": "Homo sapiens"
     }
   ],
   "relationships": [
