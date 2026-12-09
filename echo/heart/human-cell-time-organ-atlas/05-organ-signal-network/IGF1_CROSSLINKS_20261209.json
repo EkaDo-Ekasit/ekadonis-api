@@ -1,0 +1,120 @@
+{
+  "record_id": "N001-IGF1-ROOM-05-20261209",
+  "module_id": "N001-IGF1-SYSTEM-001",
+  "room_code": "05",
+  "room_name": "Organ–Signal Network",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "link_semantics": "LITERATURE_CONTEXT_OR_RESEARCH_HYPOTHESIS; NOT_AUTOMATIC_CAUSATION",
+  "links": [
+    {
+      "from": "GROWTH_HORMONE",
+      "to": "LIVER",
+      "type": "GH_STIMULATES_HEPATIC_IGF1_PRODUCTION",
+      "evidence_status": "SUPPORTED_BY_NCBI_PHYSIOLOGY_AND_REVIEW",
+      "from_node_id": "N001:NODE:GROWTH_HORMONE",
+      "to_node_ids": [
+        "N001:NODE:LIVER"
+      ],
+      "validation_status": "LITERATURE_LEVEL_ONLY",
+      "validation_notes": [
+        "Liver is the major source of circulating IGF-1; local tissue production also occurs."
+      ],
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_IGF1_LE_ROITH_2021",
+        "SRC_IGF1_NCBI_GH_PHYSIOLOGY"
+      ]
+    },
+    {
+      "from": "LIVER",
+      "to": "IGF1",
+      "type": "MAJOR_CIRCULATING_ENDOCRINE_SOURCE",
+      "evidence_status": "SUPPORTED_BY_NCBI_PHYSIOLOGY_AND_REVIEW",
+      "from_node_id": "N001:NODE:LIVER",
+      "to_node_ids": [
+        "N001:NODE:IGF1"
+      ],
+      "validation_status": "LITERATURE_LEVEL_ONLY",
+      "validation_notes": [
+        "Do not infer serum concentration from tissue source alone."
+      ],
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_IGF1_LE_ROITH_2021",
+        "SRC_IGF1_NCBI_GH_PHYSIOLOGY"
+      ]
+    },
+    {
+      "from": "IGF1",
+      "to": "IGFBP3_AND_ALS",
+      "type": "TERNARY_TRANSPORT_COMPLEX",
+      "evidence_status": "SUPPORTED_BY_REVIEW",
+      "from_node_id": "N001:NODE:IGF1",
+      "to_node_ids": [
+        "N001:NODE:IGFBP3",
+        "N001:NODE:ACID_LABILE_SUBUNIT"
+      ],
+      "validation_status": "LITERATURE_LEVEL_ONLY",
+      "validation_notes": [
+        "IGFBP-3 and ALS participate in a major circulating ternary complex; binding modulates half-life and tissue access."
+      ],
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_IGF1_LE_ROITH_2021",
+        "SRC_IGF1_NCBI_CHILDHOOD_GH_DISORDERS"
+      ]
+    },
+    {
+      "from": "IGF1",
+      "to": "GROWTH_HORMONE",
+      "type": "NEGATIVE_FEEDBACK",
+      "evidence_status": "SUPPORTED_BY_NCBI_PHYSIOLOGY",
+      "from_node_id": "N001:NODE:IGF1",
+      "to_node_ids": [
+        "N001:NODE:GROWTH_HORMONE"
+      ],
+      "validation_status": "LITERATURE_LEVEL_ONLY",
+      "validation_notes": [
+        "Negative feedback is a physiological axis relationship; no individual hormone status is inferred."
+      ],
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_IGF1_LE_ROITH_2021",
+        "SRC_IGF1_NCBI_GH_PHYSIOLOGY"
+      ]
+    },
+    {
+      "from": "LOCAL_TISSUE_IGF1",
+      "to": "IGF1R",
+      "type": "AUTOCRINE_PARACRINE_SIGNALING",
+      "evidence_status": "SUPPORTED_BY_REVIEW",
+      "from_node_id": "N001:NODE:LOCAL_TISSUE_IGF1",
+      "to_node_ids": [
+        "N001:NODE:IGF1R"
+      ],
+      "validation_status": "LITERATURE_LEVEL_ONLY",
+      "validation_notes": [
+        "Peripheral tissues can synthesize IGF-1 for local signaling; tissue and cell type must be recorded."
+      ],
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_IGF1_LE_ROITH_2021",
+        "SRC_IGF1_NCBI_GH_PHYSIOLOGY"
+      ]
+    }
+  ],
+  "constraints": [
+    "No sample-specific activity or causal inference without direct data.",
+    "IGF1 is not an MDP and is not encoded by mitochondrial rRNA.",
+    "No clinical diagnosis, treatment or hormone manipulation advice."
+  ],
+  "sources": [
+    "SRC_IGF1_LE_ROITH_2021",
+    "SRC_IGF1_WERNER_2023",
+    "SRC_IGF1_NCBI_GH_PHYSIOLOGY",
+    "SRC_IGF1_ENDOCRINE_SOCIETY_ACROMEGALY_2014",
+    "SRC_IGF1_NCBI_CHILDHOOD_GH_DISORDERS"
+  ]
+}
