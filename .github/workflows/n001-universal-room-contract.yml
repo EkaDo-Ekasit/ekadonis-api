@@ -11,6 +11,7 @@ on:
   push:
     branches:
       - "n001-universal-room-contract-20261209"
+      - "n001-portable-room-capsules-r2-20261209"
     paths:
       - "universal-room/**"
       - ".github/workflows/n001-universal-room-contract.yml"
