@@ -183,3 +183,114 @@ NO_AUTOMATIC_APPROVAL
 This is a literature-grounded documentary synthesis only. No experiment,
 clinical assessment, live biological monitoring, database migration,
 external synchronization or autonomous room-wide fanout was performed.
+
+
+## 9. External literature refresh — 2026-12-09
+
+This section appends newer literature context. It does not change the canonical
+12-edge matrix, does not duplicate its existing source IDs, and does not
+promote any of the 12 reciprocal reviews.
+
+- SRC_BRAIN_HEART_VAN_WEPEREN_VASEGHI_2025_2026
+  van Weperen VYH, Vaseghi M. "The brain–heart axis: effects of cardiovascular
+  disease on the CNS and opportunities for central neuromodulation."
+  Nature Reviews Neuroscience 27, 159–177 (2026). Published online
+  11 December 2025. https://doi.org/10.1038/s41583-025-01000-6
+  Adds current review context for bidirectional brain-heart autonomic
+  regulation and maladaptive feedback in cardiovascular disease.
+
+- SRC_BRAIN_HEART_INTERACTIONS_2026
+  "Bidirectional brain–heart interactions in health and disease."
+  Nature Reviews Neurology 22, 209–225 (2026), published 2 April 2026.
+  https://doi.org/10.1038/s41582-025-01180-w
+  Supports two-way communication and highlights neurological and cardiac
+  outcomes; does not provide a validated unified four-organ assay.
+
+- SRC_CARDIAC_LYMPHATIC_DYSFUNCTION_REPAIR_2026
+  Brakenhielm E. "Cardiac lymphatic dysfunction and repair in cardiovascular
+  disease." Nature Reviews Cardiology 23, 687–700 (2026), published
+  12 March 2026. https://doi.org/10.1038/s41569-026-01271-1
+  Supports the cardiac lymphatic drainage / immune microenvironment axis and
+  the context-dependent consequences of impaired lymphatic transport.
+
+- SRC_LYMPHATIC_MATTERS_HEART_DISEASE_2026
+  Kelly B, Wang T, Hjortdal VE, Boedtkjer DMB. "Lymphatic Matters in Heart
+  Disease: Systemic and Cardiac Perspectives." Physiology 42(1) (2027);
+  published online 13 May 2026. https://doi.org/10.1152/physiol.00057.2025
+  Supports lymphatic contributions to whole-body fluid balance, immune
+  trafficking, lipid transport and cardiovascular pathology. Publication
+  issue year and online publication date are preserved separately.
+
+- SRC_RENAL_LYMPHATICS_CHALLENGES_2025
+  Zhong J et al. "Moving toward a better understanding of renal lymphatics:
+  challenges and opportunities." Pediatric Nephrology 40, 3023–3036 (2025),
+  published 3 February 2025. https://doi.org/10.1007/s00467-025-06692-7
+  Supports renal lymphatic removal of interstitial fluid, solutes,
+  macromolecules and cells, while identifying regulatory and measurement
+  gaps.
+
+- SRC_HEART_KIDNEY_BRAIN_CROSS_TALK_STEINBACH_2026
+  Steinbach EJS et al. "Clinical perspectives on heart-kidney-brain cross
+  talk." American Journal of Physiology-Heart and Circulatory Physiology
+  331(6), H2422–H2437 (2026), article date 18 November 2026.
+  https://doi.org/10.1152/ajpheart.90327.2026
+  Supports a shared circulation, neurohormonal, inflammatory and metabolic
+  heart-kidney-brain framework. It is a review, not a validated clinical
+  prediction model or proof of every proposed causal pathway.
+
+## 10. Updated synthesis and evidence maturity
+
+The Four-Organ Symphony should model four coupled physiological domains,
+not a single undifferentiated "organism bus":
+
+- HEMODYNAMIC: cardiac output, arterial/venous pressure, perfusion,
+  capillary filtration and venous congestion.
+- NEURAL_ENDOCRINE: central autonomic network, baroreflex, sympathetic and
+  parasympathetic pathways, renal nerves, RAAS, vasopressin and natriuretic
+  peptides.
+- INTERSTITIAL_LYMPHATIC: organ-specific interstitial fluid, lymph formation,
+  lymphatic pumping, lymphovenous return and immune-cell trafficking.
+- CELLULAR_ENERGY: tissue- and cell-specific ATP pools and turnover,
+  mitochondrial respiration, glycolytic contribution and oxygen/substrate
+  availability.
+
+Evidence maturity must be assigned per edge and per context:
+- BRAIN↔HEART and HEART↔KIDNEY: established physiological axes, with
+  disease-specific pathways and readouts still requiring qualification.
+- HEART↔LYMPHATIC and KIDNEY↔LYMPHATIC: organ-specific lymphatic anatomy and
+  fluid/immune roles supported; disease effects and causal direction can be
+  context-dependent.
+- BRAIN↔KIDNEY: neurohumoral and autonomic links are established; endpoint-
+  specific brain effects and developmental contexts require separate review.
+- BRAIN↔LYMPHATIC: distinguish CNS glymphatic/CSF pathways, meningeal
+  lymphatic vessels and peripheral lymphatic drainage. Do not treat them as
+  interchangeable structures.
+
+The heart-kidney-brain review is a three-organ synthesis. It must not be
+mislabelled as direct proof for all four organs. The lymphatic review sources
+supply the fourth system's complementary context.
+
+## 11. Research and data firewall
+
+- Do not infer causality from co-occurrence, shared timestamp, cross-link,
+  review article or anatomical proximity.
+- Keep healthy physiology, acute perturbation, chronic disease, animal model,
+  cell culture and human clinical data in separate strata.
+- Preserve assay identity, sample type, species, tissue, cell type,
+  compartment, units, calibration, sampling phase and source event time.
+- ATP concentration/pool, ATP production rate, ATP turnover, oxygen
+  consumption rate and glycolytic rate are distinct variables.
+- Lymphatic flow is not a route for ATP transfer between organs.
+- No patient-level inference, clinical recommendation or diagnostic threshold
+  is created by this synthesis.
+
+## 12. Current review state
+
+- Existing matrix: 12 directed biological edges; unchanged.
+- Reciprocal data/provenance reviews: 12; ALL PENDING.
+- New literature references in this section: 6; source records are
+  supplementary and not yet independently reviewed by named reviewers.
+- Primary matched four-organ assays: NOT PROVIDED.
+- Clinical validation: NOT ESTABLISHED.
+- Integration: PENDING_RECIPROCAL_REVIEW.
+- Mode: RESEARCH_ONLY / SIMULATION_ONLY / NO_VERSION.
