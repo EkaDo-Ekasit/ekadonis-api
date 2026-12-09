@@ -13,7 +13,7 @@ Mode: `SIMULATION_ONLY` · Version: `NO_VERSION` · Rule: `ADD_MORE_NEVER_ERASE`
 
 ## Important source conflict — HOLD
 
-A search-visible table in a 2025 lung-disease review appears to place Humanin and SHLP1–6 under MT-RNR1, conflicting with the established mapping in the 2024 MDP review: Humanin/SHLP1–6 → MT-RNR2; MOTS-c → MT-RNR1. The conflicting table is **not** used to rewrite the canonical atlas. Keep it on HOLD pending inspection of the full paper and primary-sequence verification against NC_012920.1. NUMT and MTRNR2L screening remain separate gates.
+A table in the 2026 lung-disease review (DOI suffix 2025) appears to swap both locus assignments: MOTS-c → MT-RNR2 and Humanin/SHLP1–6 → MT-RNR1. This conflicts with the 2024 MDP review and a 2022 mitochondrial-ribosomal review, both of which place MOTS-c → MT-RNR1 and Humanin/SHLP1–6 → MT-RNR2. The conflicting table is **not** used to rewrite the canonical atlas. Keep it on HOLD pending primary-sequence verification against NC_012920.1. NUMT and MTRNR2L screening remain separate gates.
 
 ## Six-room routing
 
