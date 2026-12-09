@@ -117,3 +117,12 @@ The heartbeat has `execution_authorized: false` and cannot authorize device acti
 - Separates lineage ancestry, cell state, spatial location, chromatin, enhancer function and perturbation evidence.
 - MELA lineage atlas and 2025 human fetal spatial atlas are complementary resources, not interchangeable evidence.
 - RESEARCH_ONLY; no raw dataset download/reanalysis, clinical validation, live sync or deployment claimed.
+
+
+## Cross-linked network append — G01-TC-019 / RUN019
+
+- [Cross-linked cardiac genome–regulome–lineage–ATP network](CARDIAC_CROSSLINKED_GENOME_REGULOME_ATP_NETWORK_RUN019_2026-12-09.md)
+- [System upgrade receipt](HEART_ROOM_SYSTEM_UPGRADE_G01_TC_019_2026-12-09.md)
+- Adds typed edges across cis-regulation, chromatin, TFs, lineage, metabolism/ATP flux and organ phenotype.
+- Distinguishes evidence classes and confidence per edge; separates biological ATP measurements from KERR-ATP-ENERGY simulation variables.
+- Literature synthesis only; no raw omics/metabolomics analysis or computed graph claimed.
