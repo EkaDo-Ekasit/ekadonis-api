@@ -23,7 +23,9 @@ def validate():
 
     assert len(registry_node_ids) == len(registry["nodes"])
     assert len(registry_rel_ids) == len(registry["relationships"])
-    assert len(registry_source_ids) == len(registry["sources"])
+    module_source_ids = [s["source_id"] for s in module["sources"]]
+    assert len(module_source_ids) == len(set(module_source_ids))
+    assert set(module_source_ids).issubset(registry_source_ids)
 
     for node in module["nodes"]:
         assert node["node_id"] in registry_node_ids
