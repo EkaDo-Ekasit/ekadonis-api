@@ -358,7 +358,7 @@
     },
     {
       "node_id": "N001:NODE:ACTIVE_VITAMIN_D_CALCITRIOL",
-      "canonical_label": "ACTIVE_VITAMIN_D_1_25_DI_HYDROXYVITAMIN_D_CALCITRIOL",
+      "canonical_label": "ACTIVE_VITAMIN_D_1_25_DIHYDROXYVITAMIN_D_CALCITRIOL",
       "legacy_local_id": "ACTIVE_VITAMIN_D_CALCITRIOL",
       "room_codes": [
         "05"
