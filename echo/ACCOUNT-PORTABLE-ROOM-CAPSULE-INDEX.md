@@ -71,3 +71,7 @@ Slack membership previously surfaced four joined public channels: `#-ekad`, `#ge
 ## Non-actions
 
 No main/default-branch write, merge, production deployment, provider sync, Slack post, email send, database mutation, trade, booking, calendar change, secret export or private-data import.
+
+
+## Heart research extension
+The Heart Room capsule now carries a cardiac-specific MDEI/ATP-reserve research layer on its own feature branch. This is one-room research metadata, not a biological integration or account-wide rollout. Cardiac SR–mitochondria contact sites, MDEI candidate components, ATP reserve validation sequence, evidence sources and HOLD boundaries are recorded in the Heart Room capsule. The six Atlas room files and their existing lineage remain unchanged by this addendum.
