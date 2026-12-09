@@ -1,0 +1,26 @@
+name: N001 Esophagus Atlas Structural Audit
+
+on:
+  pull_request:
+    paths:
+      - "echo/heart/human-cell-time-organ-atlas/08-esophagus-atlas/**"
+      - "schemas/esophagus-atlas-record.schema.json"
+      - "tools/audit_esophagus_atlas.py"
+      - "tests/test_esophagus_atlas.py"
+      - ".github/workflows/esophagus-atlas-audit.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  structural-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run structural audit
+        run: python tools/audit_esophagus_atlas.py
+      - name: Run synthetic tests
+        run: python -m unittest discover -s tests -p 'test_esophagus_atlas.py' -v
