@@ -1,0 +1,37 @@
+name: N001 AutoResearch Artifact Validation
+
+on:
+  push:
+    branches: [autoresearch/n001-four-organ-20261209]
+    paths:
+      - "research/autoresearch/**"
+      - "scripts/validate_n001_autoresearch.py"
+      - "tests/test_n001_autoresearch.py"
+      - ".github/workflows/n001_autoresearch_validation.yml"
+  pull_request:
+    branches: [n001-bridge-live]
+    paths:
+      - "research/autoresearch/**"
+      - "scripts/validate_n001_autoresearch.py"
+      - "tests/test_n001_autoresearch.py"
+      - ".github/workflows/n001_autoresearch_validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: "3.12"
+      - name: Validate AutoResearch artifact contract
+        run: python scripts/validate_n001_autoresearch.py
+      - name: Run AutoResearch unit tests
+        run: python -m unittest discover -s tests -p "test_n001_autoresearch.py" -v
