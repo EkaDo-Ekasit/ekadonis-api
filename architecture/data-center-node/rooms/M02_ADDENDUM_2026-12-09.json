@@ -1,0 +1,22 @@
+{
+  "schema": "N001_DATA_CENTER_NODE_ROOM_ADDENDUM",
+  "record_id": "N001-DATA-CENTER-NODE-M02-20261209",
+  "date": "2026-12-09",
+  "room_id": "M02",
+  "name": "STARLIGHT ONE",
+  "node": "N001-DATA-CENTER-NODE",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "status": "CONCEPTUAL_ROUTE_ONLY",
+  "role": "NETWORK_AND_ACCESS",
+  "focus": [
+    "access_edge_and_dmz",
+    "segmented_network_fabrics",
+    "identity_aware_api_gateway",
+    "secure_data_transfer"
+  ],
+  "boundary": "No live network topology, IP plan, firewall rule or external ingress is configured.",
+  "routing": "REFERENCE_ONLY_NO_AUTOMATIC_FANOUT",
+  "lineage": "Append-only room route. Existing room identity and prior content remain unchanged."
+}

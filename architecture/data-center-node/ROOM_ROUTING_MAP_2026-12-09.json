@@ -1,0 +1,89 @@
+{
+  "schema": "N001_DATA_CENTER_NODE_ROOM_ROUTING_MAP",
+  "record_id": "N001-DATA-CENTER-NODE-ROOM-MAP-20261209",
+  "date": "2026-12-09",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "routing": "REFERENCE_ONLY_NO_AUTOMATIC_FANOUT",
+  "rooms": [
+    {
+      "id": "M01",
+      "name": "SPACE STATION SURVIVAL",
+      "role": "FACILITY_RESILIENCE",
+      "focus": [
+        "power_and_ups_requirements",
+        "cooling_and_thermal_observability",
+        "fire_water_and_physical_safety",
+        "facility_failure_domains"
+      ],
+      "status": "CONCEPTUAL_ROUTE_ONLY",
+      "hold": "No site, power train, cooling loop, generator or physical facility design is specified."
+    },
+    {
+      "id": "M02",
+      "name": "STARLIGHT ONE",
+      "role": "NETWORK_AND_ACCESS",
+      "focus": [
+        "access_edge_and_dmz",
+        "segmented_network_fabrics",
+        "identity_aware_api_gateway",
+        "secure_data_transfer"
+      ],
+      "status": "CONCEPTUAL_ROUTE_ONLY",
+      "hold": "No live network topology, IP plan, firewall rule or external ingress is configured."
+    },
+    {
+      "id": "M03",
+      "name": "NEBULA BRAIN",
+      "role": "COMPUTE_AND_ORCHESTRATION",
+      "focus": [
+        "cpu_gpu_accelerator_pools",
+        "scheduler_and_resource_quotas",
+        "sandboxed_workloads",
+        "data_locality_and_model_lineage"
+      ],
+      "status": "CONCEPTUAL_ROUTE_ONLY",
+      "hold": "No compute node, GPU allocation, model serving or workload execution is active."
+    },
+    {
+      "id": "M04",
+      "name": "ERA LOST ARCHIVE",
+      "role": "STORAGE_AND_RECOVERY",
+      "focus": [
+        "object_block_file_storage_tiers",
+        "immutable_archive_and_provenance",
+        "backup_isolation",
+        "restore_validation_and_rpo_rto"
+      ],
+      "status": "HOLD",
+      "hold": "Preserve the existing ERA LOST ARCHIVE HOLD. Storage, restore and recovery are conceptual only until separate source, permission and verification gates pass."
+    },
+    {
+      "id": "M05",
+      "name": "SCIENCE LAB",
+      "role": "DATA_QUALITY_AND_OBSERVABILITY",
+      "focus": [
+        "schema_and_lineage_validation",
+        "metrics_logs_traces",
+        "synthetic_test_fixtures",
+        "capacity_and_energy_measurement"
+      ],
+      "status": "CONCEPTUAL_ROUTE_ONLY",
+      "hold": "No production telemetry dataset, sensor calibration or measured KPI is available."
+    },
+    {
+      "id": "M06",
+      "name": "COSMIC EXPLORATION",
+      "role": "FEDERATED_AND_EDGE_SERVICES",
+      "focus": [
+        "multi_site_and_cloud_federation",
+        "edge_gateway_patterns",
+        "workload_portability",
+        "provider_adapter_governance"
+      ],
+      "status": "CONCEPTUAL_ROUTE_ONLY",
+      "hold": "No external cloud account, provider federation, cross-region replication or public service is configured."
+    }
+  ]
+}
