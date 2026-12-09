@@ -82,6 +82,36 @@ direct causation, fixed temporal order or universal behavior across cell types.
 The capsule's stated AD/PD/ALS directional trends are not promoted to general
 disease rules. All six disease domains remain HOLD.
 
+
+
+## 4A. Initial source-backed observations (limited scope; not clinical validation)
+
+1. Friedman et al., Science (2011), PMID 21885730, DOI
+   10.1126/science.1207385. In yeast and mammalian cell experiments, ER
+   tubules marked mitochondrial constriction/division sites, with Drp1
+   recruitment at contact-associated sites. This supports a role for ER
+   contacts in positioning fission in the studied systems; it does not prove
+   every MAM contact causes fission or that fission is always beneficial.
+   Source: https://pubmed.ncbi.nlm.nih.gov/21885730/
+
+2. Wu et al., EMBO Journal (2016), PMID 27145933, DOI
+   10.15252/embj.201593102. Under hypoxic conditions in the studied mammalian
+   cell systems, FUNDC1 accumulated at ER-mitochondria contact sites through
+   association with calnexin; during mitophagy this association attenuated,
+   FUNDC1 interacted with DRP1, and knockdown of FUNDC1, DRP1 or calnexin
+   impaired fission/mitophagy readouts. This is direct mechanistic evidence
+   in those experimental contexts, not a universal rule for all cell types,
+   diseases or oxygen conditions.
+   Source: https://pubmed.ncbi.nlm.nih.gov/27145933/
+   Full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC4864280/
+
+These papers provide preliminary source support for selected DRP1/ER-contact
+and FUNDC1/calnexin/DRP1/hypoxia claims. They do not validate the full Grok
+capsule, the MDEI equation, disease-wide directional claims, ATP production
+effects or ATP reserve capacity. FUNDC1 residue-specific phosphorylation
+claims (Ser13, Tyr18, Ser17), the LIR sequence and exact kinase/phosphatase
+assignments remain separately queued for primary-source verification.
+
 ## 5. Evidence record schema
 
 Every returned paper or dataset must be registered with:
