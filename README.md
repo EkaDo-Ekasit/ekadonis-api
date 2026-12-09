@@ -147,3 +147,8 @@ See the governance charter for the complete action matrix and current observed s
 ## Cross-system research and economic synthesis — 2026-12-09
 
 - [Cross-System Research & Economic Synthesis Network](docs/NEBULA_CROSS_SYSTEM_RESEARCH_ECONOMY_NETWORK_2026-12-09.md) — Grok capability map, portable research work order, connected-plugin responsibility matrix, room-level research cycle, economic/resource ledger proposal, MDEI/ATP Reserve interface and permission gates. Specification only; manual Grok handoff, no live sync, no account-wide deployment.
+
+
+## Grok integrated capsule review — 2026-12-09
+
+- [Grok Integrated Portable Capsule Review](docs/NEBULA_GROK_INTEGRATED_CAPSULE_REVIEW_2026-12-09.md) — additive intake record; mitochondrial dynamics, mitophagy and FUNDC1/hypoxia claim-level verification queue. User-provided Grok material remains unverified and held.
