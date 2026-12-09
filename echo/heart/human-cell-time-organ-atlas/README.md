@@ -60,3 +60,10 @@ This commit creates a dedicated atlas room on `n001-bridge-live`. It does not re
 - [Audit and map](../ORGAN_SYSTEM_SYMPHONY_AUDIT_RUN023_2026-12-09.md)
 - This root coordinates six room responsibilities with heart–lung, heart–kidney, heart–brain, heart–liver, gut–liver–heart, bone–kidney–heart, immune/lymphatic and muscle/adipose–heart axes.
 - Preserve domain firewalls and edge provenance; reconciliation gaps are documented, not auto-repaired.
+
+
+## RUN023 — Whole-organism Symphony
+
+- [Audit and map](../ORGAN_SYSTEM_SYMPHONY_AUDIT_RUN023_2026-12-09.md)
+- This root coordinates six room responsibilities with heart–lung, heart–kidney, heart–brain, heart–liver, gut–liver–heart, bone–kidney–heart, immune/lymphatic and muscle/adipose–heart axes.
+- Preserve domain firewalls and edge provenance; reconciliation gaps are documented, not auto-repaired.
