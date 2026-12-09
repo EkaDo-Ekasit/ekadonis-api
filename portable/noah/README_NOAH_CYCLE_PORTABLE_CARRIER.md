@@ -38,3 +38,10 @@ The route registry names M01–M06 as possible destinations. Routing is a propos
 A manifest can carry `CAPSULE-001` and `CAPSULE-002` together while preserving both capsule IDs, titles, source references, and verification states. On arrival, each capsule is checked and archived independently.
 
 **Interpretation:** The vessel is the carrier; the capsule is the portable unit; the manifest is the cargo index; the receipt is the arrival record.
+
+## Biblical and historical synthesis
+
+- [Biblical and historical synthesis](research/NOAH_BIBLICAL_SYNTHESIS_NO_VERSION.md) — bounded study of Genesis 6–9, Hebrew terms tēḇāh / zāḵar / berît, historical comparisons and preservation principles.
+- [Machine-readable synthesis](research/NOAH_BIBLICAL_SYNTHESIS_NO_VERSION.json)
+- [Separated room-routing register](rooms/NOAH_CROSS_ROOM_ROUTING_NO_VERSION.json) — NOAH M01–M06 are distinct from the six Human Cell-Time-Organ Atlas rooms; all routes are proposals and M04 remains HOLD.
+- [Biblical synthesis validator](research/validate_noah_biblical_synthesis.py) — structural checks only; not a theological or historical truth validator.
