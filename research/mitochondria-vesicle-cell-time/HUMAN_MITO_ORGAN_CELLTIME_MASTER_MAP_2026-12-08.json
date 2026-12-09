@@ -1201,5 +1201,26 @@
       "sources": 131
     },
     "status": "CI_SUCCESS; SYNTHETIC_ONLY; NO_REAL_SAMPLE_DATA"
+  },
+  "mam_dynamic_equilibrium_module": {
+    "record_id": "N001:MAM_DYNAMIC_EQUILIBRIUM:NO_VERSION",
+    "mode": "SIMULATION_ONLY",
+    "version": "NO_VERSION",
+    "status": "PROPOSED_NOT_VALIDATED",
+    "research_core": "research/mitochondria-vesicle-cell-time/N001_MAM_DYNAMIC_EQUILIBRIUM_NO_VERSION.md",
+    "structured_record": "research/mitochondria-vesicle-cell-time/N001_MAM_DYNAMIC_EQUILIBRIUM.json",
+    "schema": "research/mitochondria-vesicle-cell-time/N001_MAM_DYNAMIC_EQUILIBRIUM_SCHEMA.json",
+    "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/122",
+    "index": "MDEI=(S_D*S_A*S_C*S_P)^(1/4); context-specific, calibrated component scores; missing component => NOT_CALCULABLE.",
+    "companion_metric": "ATP Reserve Capacity = J_ATP,max_workload - J_ATP,basal; direct/validated ATP synthesis rates only.",
+    "rooms_updated": 6,
+    "guardrails": [
+      "NO_UNIVERSAL_OPTIMUM",
+      "NO_IMPUTATION",
+      "ATP_POOL_NOT_FLUX",
+      "OCR_NOT_ATP_SYNTHESIS_RATE",
+      "SIMULATION_ONLY",
+      "NO_CLINICAL_VALIDATION"
+    ]
   }
 }
