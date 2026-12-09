@@ -1,0 +1,326 @@
+{
+  "record_id": "N001:COMPLEX_I_IV_ATP_SYNTHASE_TISSUE_RHYTHM_MAP:NO_VERSION",
+  "date": "2026-12-09",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "branch": "n001-bridge-live",
+  "append_only": true,
+  "parent": "research/mitochondria-vesicle-cell-time/N001_ATP_ELECTRON_SYMPHONY_NO_VERSION.md",
+  "source_anchor": "research/mitochondria-vesicle-cell-time/HUMAN_MITO_ORGAN_CELLTIME_RESEARCH_ATLAS_2026-12-08.md",
+  "shared_pathway": [
+    {
+      "step": 1,
+      "from": "NADH",
+      "to": "COMPLEX_I",
+      "relation": "ELECTRON_TRANSFER",
+      "proton_pumping": true
+    },
+    {
+      "step": 2,
+      "from": "SUCCINATE_FAD_ENZYME",
+      "to": "COMPLEX_II",
+      "relation": "ELECTRON_TRANSFER",
+      "proton_pumping": false
+    },
+    {
+      "step": 3,
+      "from": "ETF_ETFQO",
+      "to": "COQ",
+      "relation": "ELECTRON_TRANSFER",
+      "proton_pumping": false
+    },
+    {
+      "step": 4,
+      "from": "COMPLEX_I_OR_II_OR_ETFQO",
+      "to": "COQ_COQH2",
+      "relation": "ELECTRON_TRANSFER"
+    },
+    {
+      "step": 5,
+      "from": "COQH2",
+      "to": "COMPLEX_III",
+      "relation": "ELECTRON_TRANSFER",
+      "proton_pumping": true
+    },
+    {
+      "step": 6,
+      "from": "COMPLEX_III",
+      "to": "CYTOCHROME_C",
+      "relation": "ELECTRON_TRANSFER"
+    },
+    {
+      "step": 7,
+      "from": "CYTOCHROME_C",
+      "to": "COMPLEX_IV",
+      "relation": "ELECTRON_TRANSFER",
+      "proton_pumping": true
+    },
+    {
+      "step": 8,
+      "from": "COMPLEX_IV",
+      "to": "O2_TO_H2O",
+      "relation": "TERMINAL_ELECTRON_ACCEPTANCE"
+    },
+    {
+      "step": 9,
+      "from": "COMPLEX_I_III_IV",
+      "to": "PROTON_MOTIVE_FORCE",
+      "relation": "PROTON_TRANSLOCATION"
+    },
+    {
+      "step": 10,
+      "from": "PROTON_MOTIVE_FORCE",
+      "to": "ATP_SYNTHASE_COMPLEX_V",
+      "relation": "ROTATIONAL_CHEMIOSMOSIS"
+    },
+    {
+      "step": 11,
+      "from": "ADP_PLUS_PI",
+      "to": "ATP",
+      "via": "ATP_SYNTHASE_COMPLEX_V",
+      "relation": "OXIDATIVE_PHOSPHORYLATION"
+    }
+  ],
+  "tissues": [
+    {
+      "id": "T01",
+      "tissue": "HEART",
+      "cells": [
+        "CARDIOMYOCYTE",
+        "ENDOTHELIAL_CELL",
+        "FIBROBLAST",
+        "VASCULAR_SMOOTH_MUSCLE",
+        "RESIDENT_IMMUNE_CELL"
+      ],
+      "fuel_context": [
+        "FATTY_ACID",
+        "GLUCOSE",
+        "LACTATE",
+        "KETONE_BODY",
+        "AMINO_ACID"
+      ],
+      "electron_entries": [
+        "COMPLEX_I",
+        "COMPLEX_II",
+        "ETF_TO_COQ"
+      ],
+      "ATP_demands": [
+        "MYOSIN_ATPASE",
+        "SERCA",
+        "NA_K_ATPASE",
+        "ION_HOMEOSTASIS"
+      ],
+      "buffers": [
+        "CREATINE_KINASE_PHOSPHOCREATINE",
+        "ADENYLATE_KINASE"
+      ],
+      "special_context": [
+        "BEAT_TO_BEAT_CA2_CYCLING",
+        "WORKLOAD",
+        "OXYGEN_DELIVERY"
+      ],
+      "evidence": "TISSUE_REVIEW_SUPPORTED"
+    },
+    {
+      "id": "T02",
+      "tissue": "BRAIN",
+      "cells": [
+        "NEURON",
+        "ASTROCYTE",
+        "OLIGODENDROCYTE",
+        "MICROGLIA",
+        "ENDOTHELIAL_CELL",
+        "PERICYTE"
+      ],
+      "fuel_context": [
+        "GLUCOSE",
+        "LACTATE_EXCHANGE_CONTEXT_DEPENDENT",
+        "OTHER_OXIDATIVE_SUBSTRATES"
+      ],
+      "electron_entries": [
+        "COMPLEX_I",
+        "COMPLEX_II",
+        "COQ_ENTRY"
+      ],
+      "ATP_demands": [
+        "NA_K_ATPASE",
+        "ACTION_POTENTIALS",
+        "SYNAPTIC_VESICLE_CYCLE",
+        "NEUROTRANSMITTER_HANDLING"
+      ],
+      "buffers": [
+        "CREATINE_KINASE_PHOSPHOCREATINE",
+        "ADENYLATE_KINASE"
+      ],
+      "special_context": [
+        "NEURON_ASTROCYTE_COUPLING",
+        "REGION_AND_ACTIVITY_DEPENDENT"
+      ],
+      "evidence": "TISSUE_REVIEW_SUPPORTED"
+    },
+    {
+      "id": "T03",
+      "tissue": "KIDNEY",
+      "cells": [
+        "PROXIMAL_TUBULE_S1_S2",
+        "PROXIMAL_TUBULE_S3",
+        "THICK_ASCENDING_LIMB",
+        "DISTAL_CONVOLUTED_TUBULE",
+        "COLLECTING_DUCT",
+        "PODOCYTE",
+        "GLOMERULAR_ENDOTHELIUM",
+        "MESANGIAL_CELL"
+      ],
+      "fuel_context": [
+        "FATTY_ACID_OXIDATION",
+        "GLUTAMINE",
+        "PYRUVATE",
+        "GLUCOSE_GLYCOLYSIS_SEGMENT_DEPENDENT"
+      ],
+      "electron_entries": [
+        "COMPLEX_I",
+        "COMPLEX_II",
+        "ETF_TO_COQ"
+      ],
+      "ATP_demands": [
+        "NA_K_ATPASE",
+        "SOLUTE_REABSORPTION",
+        "ACID_BASE_TRANSPORT"
+      ],
+      "special_context": [
+        "CORTEX_MEDULLA_O2_GRADIENT",
+        "SEGMENT_SPECIFIC_METABOLISM",
+        "ISCHEMIA_SENSITIVITY"
+      ],
+      "evidence": "TISSUE_REVIEW_SUPPORTED_MODEL_DEPENDENT"
+    },
+    {
+      "id": "T04",
+      "tissue": "LYMPHATIC_SYSTEM",
+      "cells": [
+        "LYMPHATIC_ENDOTHELIAL_CELL_INITIAL_LYMPHATIC",
+        "LYMPHATIC_ENDOTHELIAL_CELL_COLLECTING_VESSEL",
+        "LYMPHATIC_VALVE_CELL_CONTEXT",
+        "LYMPH_NODE_STROMAL_CELL",
+        "MACROPHAGE",
+        "DENDRITIC_CELL",
+        "LYMPHOCYTE"
+      ],
+      "fuel_context": [
+        "GLYCOLYSIS_OFTEN_PREFERRED_IN_LEC",
+        "FATTY_ACID_BETA_OXIDATION",
+        "KETONE_BODY_OXIDATION",
+        "MITOCHONDRIAL_RESPIRATION"
+      ],
+      "electron_entries": [
+        "COMPLEX_I",
+        "COMPLEX_II",
+        "ETF_TO_COQ"
+      ],
+      "ATP_demands": [
+        "ENDOTHELIAL_BARRIER",
+        "JUNCTION_REMODELING",
+        "CELL_MIGRATION",
+        "VALVE_FUNCTION",
+        "LYMPHANGIOGENESIS"
+      ],
+      "special_context": [
+        "SEPARATE_LEC_FROM_IMMUNE_SUBSETS",
+        "MATURE_VESSEL_MAINTENANCE_VS_LYMPHANGIOGENESIS"
+      ],
+      "evidence": "TISSUE_REVIEW_SUPPORTED_CONTEXT_DEPENDENT"
+    }
+  ],
+  "data_contract": [
+    "species",
+    "organ",
+    "anatomical_region",
+    "cell_type",
+    "nephron_segment_or_lymphatic_vessel_class",
+    "mitochondrial_compartment",
+    "complex_or_transporter",
+    "substrate",
+    "inhibitor_condition",
+    "assay",
+    "value",
+    "unit",
+    "normalization",
+    "flux_or_concentration",
+    "oxygen_and_substrate_conditions",
+    "timestamp",
+    "timezone",
+    "circadian_phase",
+    "feeding_or_workload_context",
+    "model",
+    "source_id",
+    "evidence_grade",
+    "validation_status",
+    "limitations"
+  ],
+  "measurement_guardrails": [
+    "OCR_is_not_ATP_synthesis_rate_without_assay_controls",
+    "ATP_concentration_is_not_ATP_flux",
+    "total_OCR_does_not_assign_complex_specific_activity_without_inhibitors_and_substrate_controls",
+    "single_timepoint_does_not_establish_rhythm_or_circadian_oscillation",
+    "do_not_assume_same_tissue_profile_for_all_cell_types"
+  ],
+  "sources": [
+    {
+      "id": "SRC_ETC_ZHAO_2019",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6559295/",
+      "supports": "complex I-IV electron flow and ATP synthase core"
+    },
+    {
+      "id": "SRC_RESP_CHAIN_VERCELLINO_SAZANOV_2022",
+      "url": "https://www.nature.com/articles/s41580-021-00415-0",
+      "supports": "respiratory chain assembly and regulation"
+    },
+    {
+      "id": "SRC_PHYSREV_MITO_2021",
+      "url": "https://journals.physiology.org/doi/10.1152/physrev.00058.2021",
+      "supports": "general mitochondrial metabolism"
+    },
+    {
+      "id": "SRC_CARDIAC_MITO_REVIEW_2022",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9125524/",
+      "supports": "cardiac mitochondrial dynamics and OXPHOS context"
+    },
+    {
+      "id": "SRC_NEURON_ASTROCYTE_NATURE_METAB_2025",
+      "url": "https://www.nature.com/articles/s42255-025-01404-9",
+      "supports": "neuron-astrocyte metabolic unit"
+    },
+    {
+      "id": "SRC_KIDNEY_MITO_ENERGETICS_2018",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5965678/",
+      "supports": "renal ETC and proximal tubule energetics"
+    },
+    {
+      "id": "SRC_KIDNEY_BIOENERGETICS_2022",
+      "url": "https://journals.physiology.org/doi/10.1152/physrev.00029.2022",
+      "supports": "nephron segment energetics and hypoxia"
+    },
+    {
+      "id": "SRC_RENAL_TUBULE_METAB_2024",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11145760/",
+      "supports": "transport-coupled tubular mitochondrial metabolism"
+    },
+    {
+      "id": "SRC_LYMPHATIC_VASCULATURE_2023",
+      "url": "https://www.nature.com/articles/s41467-023-44133-x",
+      "supports": "lymphatic endothelial metabolic pathways"
+    },
+    {
+      "id": "SRC_LEC_METAB_2024",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11119333/",
+      "supports": "LEC glycolysis and other metabolic pathways"
+    }
+  ],
+  "status": {
+    "mode": "SIMULATION_ONLY",
+    "local_assay_data": "NOT_SUPPLIED",
+    "experimental_validation": "NOT_RUN",
+    "clinical_claims": "NOT_ESTABLISHED",
+    "primary_source_review": "LITERATURE_ANCHORED_PENDING_EDGE_LEVEL_REVIEW"
+  }
+}
