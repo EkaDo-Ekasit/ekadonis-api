@@ -1,0 +1,160 @@
+{
+  "schema": "N001_HUMAN_LARGE_INTESTINE_CELL_ATLAS/1",
+  "species": "Homo sapiens",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "cell_populations": [
+    {
+      "id": "LI-CELL-STEM",
+      "name": "Crypt-base epithelial stem cells",
+      "compartment": "colonic_crypt_base",
+      "markers_context": [
+        "LGR5_associated_stem_cell_program"
+      ],
+      "roles": [
+        "epithelial_self_renewal",
+        "lineage_generation"
+      ],
+      "evidence": "HUMAN_AND_MODEL_LITERATURE_SUPPORTED; marker expression alone is not lineage proof"
+    },
+    {
+      "id": "LI-CELL-TA",
+      "name": "Transit-amplifying progenitors",
+      "compartment": "lower_to_mid_crypt",
+      "roles": [
+        "epithelial_expansion",
+        "differentiation_supply"
+      ],
+      "evidence": "HISTOLOGY_AND_RESEARCH_SUPPORTED"
+    },
+    {
+      "id": "LI-CELL-COLONOCYTE",
+      "name": "Absorptive colonocytes",
+      "compartment": "surface_and_upper_crypt_epithelium",
+      "roles": [
+        "NaCl_and_water_transport",
+        "SCFA_absorption_and_metabolism",
+        "epithelial_barrier"
+      ],
+      "evidence": "PHYSIOLOGY_SUPPORTED; transporter profiles vary by region"
+    },
+    {
+      "id": "LI-CELL-GOBLET",
+      "name": "Goblet cells",
+      "compartment": "crypt_and_surface_epithelium",
+      "markers_context": [
+        "MUC2_mucin_program"
+      ],
+      "roles": [
+        "mucus_secretion",
+        "epithelial_surface_protection"
+      ],
+      "evidence": "HUMAN_HISTOLOGY_AND_REVIEW_SUPPORTED"
+    },
+    {
+      "id": "LI-CELL-ENTEROENDOCRINE",
+      "name": "Enteroendocrine cells",
+      "compartment": "crypt_and_surface_epithelium",
+      "roles": [
+        "luminal_sensing",
+        "hormone_and_peptide_secretion",
+        "motility_and_secretory_modulation"
+      ],
+      "evidence": "GENERAL_GI_RESEARCH_SUPPORTED; subtype distribution varies"
+    },
+    {
+      "id": "LI-CELL-TUFT",
+      "name": "Tuft cells",
+      "compartment": "sparse_colonic_epithelium",
+      "roles": [
+        "chemosensory_signaling",
+        "immune_interaction_context"
+      ],
+      "evidence": "RESEARCH_SUPPORTED; abundance and function context-dependent"
+    },
+    {
+      "id": "LI-CELL-M",
+      "name": "Microfold / M cells",
+      "compartment": "specialized_lymphoid_associated_epithelium",
+      "roles": [
+        "antigen_sampling"
+      ],
+      "evidence": "SPECIALIZED_REGION_ONLY; not uniformly distributed"
+    },
+    {
+      "id": "LI-CELL-IMMUNE",
+      "name": "Immune populations",
+      "compartment": "epithelium_and_lamina_propria",
+      "roles": [
+        "immune_surveillance",
+        "tolerance",
+        "inflammatory_response"
+      ],
+      "evidence": "HUMAN_REVIEW_SUPPORTED; cell composition depends on region and state"
+    },
+    {
+      "id": "LI-CELL-STROMAL",
+      "name": "Fibroblasts and myofibroblasts",
+      "compartment": "lamina_propria_and_submucosa",
+      "roles": [
+        "extracellular_matrix_support",
+        "epithelial_niche_signaling",
+        "repair"
+      ],
+      "evidence": "REVIEW_SUPPORTED; subtype annotation varies"
+    },
+    {
+      "id": "LI-CELL-ENDOTHELIAL",
+      "name": "Blood and lymphatic endothelial cells",
+      "compartment": "mucosa_submucosa_and_serosa",
+      "roles": [
+        "vascular_exchange",
+        "lymphatic_drainage"
+      ],
+      "evidence": "HISTOLOGY_SUPPORTED"
+    },
+    {
+      "id": "LI-CELL-ENS",
+      "name": "Enteric neurons and glia",
+      "compartment": "submucosal_and_myenteric_plexuses",
+      "roles": [
+        "motility_coordination",
+        "local_reflexes",
+        "secretomotor_control"
+      ],
+      "evidence": "ANATOMY_AND_PHYSIOLOGY_SUPPORTED"
+    },
+    {
+      "id": "LI-CELL-SMOOTH",
+      "name": "Smooth muscle cells",
+      "compartment": "muscularis_mucosae_and_muscularis_propria",
+      "roles": [
+        "haustral_mixing",
+        "propulsive_contraction",
+        "sphincter_tone"
+      ],
+      "evidence": "ANATOMY_AND_PHYSIOLOGY_SUPPORTED"
+    },
+    {
+      "id": "LI-CELL-INTERSTITIAL",
+      "name": "Interstitial cells of Cajal and related pacemaker cells",
+      "compartment": "muscularis_propria_and_intramuscular_regions",
+      "roles": [
+        "electrical_slow_wave_and_neuromuscular_coordination"
+      ],
+      "evidence": "GENERAL_GI_PHYSIOLOGY_SUPPORTED; regional colonic network details vary"
+    }
+  ],
+  "excluded_assumptions": [
+    "Paneth_cells_not_assumed_abundant_in_normal_adult_colon",
+    "M_cells_not_uniformly_distributed",
+    "stool_microbiome_not_equivalent_to_mucosa_associated_microbiome"
+  ],
+  "safeguards": [
+    "human_vs_rodent_species_firewall",
+    "single_cell_cluster_is_not_lineage_proof",
+    "marker_expression_is_not_functional_proof",
+    "regional_cell_abundance_varies",
+    "no_patient_specific_inference"
+  ]
+}
