@@ -987,6 +987,28 @@
       "mode": "SIMULATION_ONLY",
       "version": "NO_VERSION",
       "appended": true
+    },
+    {
+      "relation_id": "N001:REL:FOUR_SYSTEM_MATRIX_REFERENCE:05",
+      "from": "Organ–Signal Network",
+      "to": "N001_FOUR_SYSTEM_12_RECIPROCAL_CROSSTALK_MATRIX",
+      "type": "DOCUMENTARY_CROSS_ROOM_RESEARCH_INDEX_REFERENCE",
+      "evidence_status": "GITHUB_DOCUMENTATION_PRESENT; BIOLOGICAL_EDGE_REVIEW_PENDING",
+      "resource_paths": [
+        "research/mitochondria-vesicle-cell-time/N001_FOUR_SYSTEM_12_RECIPROCAL_CROSSTALK_MATRIX_NO_VERSION.md",
+        "research/mitochondria-vesicle-cell-time/N001_FOUR_SYSTEM_12_RECIPROCAL_CROSSTALK_MATRIX.json",
+        "research/mitochondria-vesicle-cell-time/N001_TIME_SERIES_DATA_SCHEMA.json",
+        "research/mitochondria-vesicle-cell-time/N001_FOUR_ORGAN_SYMPHONY_EVIDENCE_ADDENDUM_2026-12-09.md",
+        "research/mitochondria-vesicle-cell-time/N001_FOUR_ORGAN_SYMPHONY_ECHO_2026-12-09.tzm"
+      ],
+      "validation_status": "DOCUMENTARY_POINTER_ONLY; NO_CAUSALITY_OR_RUNTIME_CLAIM",
+      "validation_notes": [
+        "This entry routes the room to the canonical four-system research matrix and evidence addendum.",
+        "It is an index reference, not a new biological edge or an approval.",
+        "The 12 directed reciprocal data/provenance reviews remain PENDING.",
+        "No primary organ assays or measured multi-organ time series were supplied by this update."
+      ],
+      "appended": true
     }
   ],
   "global_constraints": [
