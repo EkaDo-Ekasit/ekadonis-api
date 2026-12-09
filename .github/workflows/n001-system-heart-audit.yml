@@ -1,0 +1,23 @@
+name: NEBULA System Heart Audit
+on:
+  pull_request:
+    paths:
+      - "simulator/n001_system_heart.py"
+      - "tests/test_n001_system_heart.py"
+      - "docs/NEBULA_SYSTEM_HEART_CORE_GOVERNOR_NO_VERSION.md"
+      - ".github/workflows/n001-system-heart-audit.yml"
+  push:
+    branches:
+      - "n001-system-heart-core-20261209"
+permissions:
+  contents: read
+jobs:
+  offline-governor-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run System Heart tests
+        run: python -m unittest tests.test_n001_system_heart -v
