@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NEBULA N-001 — Triple Device Compass Network</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,sans-serif;background:#07111f;color:#e8f2ff}
+body{margin:0;padding:2rem;max-width:960px;margin-inline:auto}
+h1{color:#72d8ff}.status{color:#ffd27a;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+article{border:1px solid #28618a;border-radius:14px;padding:1rem;background:#0d1d30}
+code{color:#9ee7ff}.flow{padding:1rem;border-left:3px solid #55c9ff;margin:1rem 0}
+small{color:#9db1c7}
+</style>
+</head>
+<body>
+<h1>NEBULA N-001</h1>
+<p>TRIPLE_DEVICE_COMPASS_NETWORK · <span class="status">SIMULATION ONLY</span></p>
+<p>VERSION=NO_VERSION · LIVE_SYNC=NOT_ENABLED</p>
+<section class="grid">
+<article><h2>1. BLACK BOX</h2><p>Power: electric cells</p><p>Role: processing hub</p><p>Time: master clock</p></article>
+<article><h2>2. RING WATCH</h2><p>Role: signal receiver</p><p>Link: black box</p></article>
+<article><h2>3. STEREO COMPASS HEADSET</h2><p>Sensor: compass</p><p>Audio: left/right stereo</p><p>Role: directional audio output</p></article>
+</section>
+<h2>Signal routes</h2>
+<div class="flow"><code>RING → BLACK BOX → HEADSET</code></div>
+<div class="flow"><code>COMPASS → BLACK BOX → STEREO</code></div>
+<h2>Validation gates</h2>
+<ul><li>Compass calibration</li><li>Magnetic interference check</li>
+<li>Left/right channel sync</li><li>Signal latency check</li><li>Battery monitoring</li></ul>
+<p class="status">Hardware connected: NO · Live sync: NOT ENABLED</p>
+<small>Simulation dashboard only. No real hardware control, navigation guarantee, or clinical function.</small>
+</body>
+</html>
