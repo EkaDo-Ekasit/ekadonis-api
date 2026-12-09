@@ -4,6 +4,7 @@ on:
   pull_request:
     paths:
       - "portable/noah/**"
+      - "echo/heart/human-cell-time-organ-atlas/**"
       - ".github/workflows/n001-noah-cycle-validation.yml"
   push:
     branches:
@@ -11,6 +12,7 @@ on:
       - "n001-noah-cycle-deep-research-20261209"
     paths:
       - "portable/noah/**"
+      - "echo/heart/human-cell-time-organ-atlas/**"
       - ".github/workflows/n001-noah-cycle-validation.yml"
 
 permissions:
