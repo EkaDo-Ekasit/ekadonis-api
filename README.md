@@ -173,3 +173,13 @@ See the governance charter for the complete action matrix and current observed s
 - [Unit tests](research/rakkaew_time_trace/tests/test_rakkaew_time_trace.py)
 
 **Scope:** offline, append-only research prototype. No connection to the Foundation, no live crawling, no external writes, and no account-wide rollout. Product Design UI work is not part of this branch.
+
+
+## NEBULA SYSTEM HEART — Core Governor (NO_VERSION)
+
+- [System Heart architecture and six-gate contract](docs/NEBULA_SYSTEM_HEART_CORE_GOVERNOR_NO_VERSION.md)
+- [Offline governance core](simulator/n001_system_heart.py) — local-only envelope validation, timestamp provenance, evidence/permission/action gates, append-only SHA-256 ledger.
+- [System Heart unit tests](tests/test_n001_system_heart.py)
+- [System Heart CI workflow](.github/workflows/n001-system-heart-audit.yml)
+
+Status: additive offline prototype. It does not run continuously, connect every room, transmit signals, execute external actions, or deploy. Existing NPC Engine, Time-Cell Echo and Rakkaew Time-Trace components remain preserved; adapters and room-by-room integration are pending.
