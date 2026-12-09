@@ -1,0 +1,346 @@
+{
+  "module_id": "N001:MODULE:HOMOCYSTEINE",
+  "record_id": "N001-HOMOCYSTEINE-SYSTEM-001",
+  "room_code": "01",
+  "room_name": "Genome & Epigenome Atlas",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "nodes": [
+    {
+      "node_id": "N001:NODE:METHIONINE_CYCLE",
+      "canonical_label": "METHIONINE–HOMOCYSTEINE CYCLE",
+      "legacy_local_id": "METHIONINE_CYCLE",
+      "room_codes": [
+        "01",
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_HCY_REMT_GUIDELINE_2026",
+        "SRC_HOMOCYSTINURIA_REVIEW_2022"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_LEVEL_ONLY_NOT_SAMPLE_SPECIFIC",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:REMETHYLATION_PATHWAY",
+      "canonical_label": "HOMOCYSTEINE REMETHYLATION PATHWAY",
+      "legacy_local_id": "REMETHYLATION_PATHWAY",
+      "room_codes": [
+        "01",
+        "03"
+      ],
+      "source_id": [
+        "SRC_HCY_REMT_GUIDELINE_2026",
+        "SRC_B12_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_LEVEL_ONLY_NOT_SAMPLE_SPECIFIC",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:TRANSSULFURATION_PATHWAY",
+      "canonical_label": "HOMOCYSTEINE TRANSSULFURATION PATHWAY",
+      "legacy_local_id": "TRANSSULFURATION_PATHWAY",
+      "room_codes": [
+        "01",
+        "03"
+      ],
+      "source_id": [
+        "SRC_HOMOCYSTINURIA_REVIEW_2022",
+        "SRC_B12_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_LEVEL_ONLY_NOT_SAMPLE_SPECIFIC",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:MTHFR",
+      "canonical_label": "METHYLENETETRAHYDROFOLATE REDUCTASE (MTHFR)",
+      "legacy_local_id": "MTHFR",
+      "room_codes": [
+        "01",
+        "03"
+      ],
+      "source_id": [
+        "SRC_B12_BIOMARKER_REVIEW_2024",
+        "SRC_HOMOCYSTINURIA_REVIEW_2022"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_LEVEL_ONLY_NOT_SAMPLE_SPECIFIC",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:MTR_METHIONINE_SYNTHASE",
+      "canonical_label": "METHIONINE SYNTHASE (MTR)",
+      "legacy_local_id": "MTR_METHIONINE_SYNTHASE",
+      "room_codes": [
+        "01",
+        "03"
+      ],
+      "source_id": [
+        "SRC_HCY_REMT_GUIDELINE_2026",
+        "SRC_B12_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_LEVEL_ONLY_NOT_SAMPLE_SPECIFIC",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:MTRR",
+      "canonical_label": "METHIONINE SYNTHASE REDUCTASE (MTRR)",
+      "legacy_local_id": "MTRR",
+      "room_codes": [
+        "01",
+        "03"
+      ],
+      "source_id": [
+        "SRC_HCY_REMT_GUIDELINE_2026",
+        "SRC_HOMOCYSTINURIA_REVIEW_2022"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_LEVEL_ONLY_NOT_SAMPLE_SPECIFIC",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:CBS",
+      "canonical_label": "CYSTATHIONINE BETA-SYNTHASE (CBS)",
+      "legacy_local_id": "CBS",
+      "room_codes": [
+        "01",
+        "03"
+      ],
+      "source_id": [
+        "SRC_HOMOCYSTINURIA_REVIEW_2022"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_LEVEL_ONLY_NOT_SAMPLE_SPECIFIC",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:HOMOCYSTINURIA_INHERITED_DISORDERS",
+      "canonical_label": "INHERITED HOMOCYSTEINE METABOLISM DISORDERS",
+      "legacy_local_id": "HOMOCYSTINURIA_INHERITED_DISORDERS",
+      "room_codes": [
+        "01",
+        "05"
+      ],
+      "source_id": [
+        "SRC_HCY_REMT_GUIDELINE_2026",
+        "SRC_HOMOCYSTINURIA_REVIEW_2022"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_LEVEL_ONLY_NOT_SAMPLE_SPECIFIC",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_id": "N001:REL:HCY002",
+      "from": "METHIONINE_CYCLE",
+      "to": "REMETHYLATION_PATHWAY",
+      "relation_type": "INCLUDES_RECYCLING_HOMOCYSTEINE_TO_METHIONINE",
+      "normalized_relation_type": "INCLUDES_RECYCLING_HOMOCYSTEINE_TO_METHIONINE",
+      "source_id": [
+        "SRC_HCY_REMT_GUIDELINE_2026"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "GENERAL_LITERATURE_LEVEL; NOT_PATIENT_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Do not infer sample-specific causality or treatment effect from this relationship."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:HCY003",
+      "from": "METHIONINE_CYCLE",
+      "to": "TRANSSULFURATION_PATHWAY",
+      "relation_type": "INCLUDES_CATABOLIC_ROUTE_TOWARD_CYSTATHIONINE",
+      "normalized_relation_type": "INCLUDES_CATABOLIC_ROUTE_TOWARD_CYSTATHIONINE",
+      "source_id": [
+        "SRC_HOMOCYSTINURIA_REVIEW_2022"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "GENERAL_LITERATURE_LEVEL; NOT_PATIENT_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Do not infer sample-specific causality or treatment effect from this relationship."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:HCY006",
+      "from": "MTR_METHIONINE_SYNTHASE",
+      "to": "REMETHYLATION_PATHWAY",
+      "relation_type": "CATALYZES_HOMOCYSTEINE_REMETHYLATION_TO_METHIONINE",
+      "normalized_relation_type": "CATALYZES_HOMOCYSTEINE_REMETHYLATION_TO_METHIONINE",
+      "source_id": [
+        "SRC_HCY_REMT_GUIDELINE_2026"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "GENERAL_LITERATURE_LEVEL; NOT_PATIENT_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Do not infer sample-specific causality or treatment effect from this relationship."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:HCY007",
+      "from": "MTRR",
+      "to": "MTR_METHIONINE_SYNTHASE",
+      "relation_type": "SUPPORTS_METHIONINE_SYNTHASE_COFAC­TOR_REGENERATION",
+      "normalized_relation_type": "SUPPORTS_METHIONINE_SYNTHASE_COFAC­TOR_REGENERATION",
+      "source_id": [
+        "SRC_HCY_REMT_GUIDELINE_2026"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "GENERAL_LITERATURE_LEVEL; NOT_PATIENT_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Do not infer sample-specific causality or treatment effect from this relationship."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:HCY008",
+      "from": "CBS",
+      "to": "TRANSSULFURATION_PATHWAY",
+      "relation_type": "INITIATES_TRANSSULFURATION_AND_REQUIRES_B6",
+      "normalized_relation_type": "INITIATES_TRANSSULFURATION_AND_REQUIRES_B6",
+      "source_id": [
+        "SRC_HOMOCYSTINURIA_REVIEW_2022"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "GENERAL_LITERATURE_LEVEL; NOT_PATIENT_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Do not infer sample-specific causality or treatment effect from this relationship."
+      ],
+      "preserved_original": true
+    }
+  ],
+  "source_ids": [
+    "SRC_HCY_REMT_GUIDELINE_2026",
+    "SRC_HOMOCYSTINURIA_REVIEW_2022",
+    "SRC_B12_BIOMARKER_REVIEW_2024"
+  ],
+  "cross_module_links": [
+    "N001:MODULE:HOMAIR",
+    "N001:MODULE:HOMAIR_HBA1C",
+    "N001:MODULE:CRP",
+    "N001:MODULE:CKMB",
+    "N001:MODULE:TROPONINI"
+  ],
+  "guardrail": "Literature-level links only. No patient-specific causality; no clinical validation; tHcy is not a mitochondrial-derived peptide or EV cargo."
+}
