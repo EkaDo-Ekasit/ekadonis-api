@@ -1,0 +1,1505 @@
+{
+  "schema": "N001_PHOSPHATE_SYSTEM",
+  "record_id": "N001-PHOSPHATE-SYSTEM-001",
+  "date": "2026-12-09",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "status": "SOURCE_ATTRIBUTED_PHOSPHATE_HOMEOSTASIS_MODULE_SIX_ROOM_CROSSLINKS_NOT_CLINICALLY_VALIDATED",
+  "scope": "Human inorganic phosphate (Pi) homeostasis, endocrine regulation, renal handling, intracellular and mitochondrial transport, laboratory interpretation and CKD-MBD context. Not industrial phosphate chemistry or a patient-specific decision system.",
+  "core_axis": [
+    "DIETARY_PHOSPHATE_INTAKE",
+    "INTESTINAL_ABSORPTION_NaPi2b_SLC34A2",
+    "CIRCULATING_PHOSPHATE_POOL",
+    "RENAL_FILTERING_AND_PROXIMAL_TUBULE_REABSORPTION_NaPi2a_SLC34A1_NaPi2c_SLC34A3",
+    "BONE_MINERAL_EXCHANGE_AND_OSTEOCYTE_FGF23",
+    "PTH_FGF23_KLOTHO_CALCITRIOL_FEEDBACK",
+    "INTRACELLULAR_AND_MITOCHONDRIAL_PHOSPHATE_TRANSPORT_SLC20A1_SLC20A2_SLC25A3",
+    "ATP_SYNTHESIS_AND_LABORATORY_MEASUREMENT"
+  ],
+  "physiology": {
+    "definition": "Phosphate (Pi) is an essential inorganic anion and a component of ATP, nucleic acids, phospholipids and mineralized bone. Circulating serum phosphate is a regulated compartment and is not a direct measurement of total-body phosphorus stores.",
+    "system_balance": "Whole-body phosphate balance reflects intestinal absorption, renal filtration and tubular reabsorption/excretion, exchange with bone mineral and intracellular pools. The kidney is a major adjustable route for phosphate excretion.",
+    "intestine": "Dietary phosphate is absorbed in the small intestine by paracellular pathways and sodium-coupled transport including NaPi-IIb (SLC34A2). Active vitamin D increases intestinal mineral absorption; the magnitude depends on diet and physiological context.",
+    "kidney": "Filtered phosphate is reabsorbed predominantly in the proximal tubule. NaPi-IIa (SLC34A1) and NaPi-IIc (SLC34A3) are key sodium-phosphate cotransporters. PTH and FGF23 reduce proximal phosphate reabsorption and promote phosphaturia.",
+    "bone": "Bone hydroxyapatite is the major mineral reservoir for phosphate. Osteocytes are a major source of circulating FGF23; bone turnover and mineral exchange contribute to systemic balance.",
+    "endocrine": "PTH promotes renal phosphate excretion and supports renal calcitriol synthesis. FGF23 signals through FGFR complexes with α-Klotho in target tissues, especially kidney; it promotes phosphaturia and suppresses active vitamin D production. Calcitriol increases intestinal phosphate absorption. These feedbacks must be interpreted as a coordinated axis rather than isolated one-way switches.",
+    "cellular": "PiT1 (SLC20A1) and PiT2 (SLC20A2) participate in cellular phosphate transport. Intracellular phosphate supports phosphorylation reactions and nucleotide metabolism; a circulating value does not reveal intracellular concentration or flux.",
+    "mitochondria": "The nuclear-encoded SLC25A3 mitochondrial phosphate carrier (PiC) transports inorganic phosphate across the inner mitochondrial membrane into the matrix, supplying substrate for oxidative phosphorylation. This transport function does not mean phosphate itself is a mitochondrial-derived peptide or that serum phosphate directly measures mitochondrial ATP production.",
+    "time": "Serum phosphate has substantial diurnal/circadian variation. Collection time, age, feeding state and clinical context can affect interpretation; retain timestamp and local laboratory reference interval."
+  },
+  "laboratory": {
+    "assay": "Serum inorganic phosphorus/phosphate is commonly measured by colorimetric chemistry; the actual method and specimen requirements are platform/laboratory-specific.",
+    "reference_interval": "Mayo adult reference interval is 2.5–4.5 mg/dL; pediatric intervals are higher and age/sex-specific. Do not universalize this interval; use the performing laboratory's validated range.",
+    "conversion": "Phosphorus mg/dL × 0.323 = mmol/L (approximate; confirm reporting convention and molecular basis used by the laboratory).",
+    "interpretation": "Low or high serum phosphate is a finding, not a diagnosis. Interpret with age, collection time, renal function/eGFR, calcium, PTH, alkaline phosphatase, 25(OH)D/1,25(OH)2D when indicated, nutrition, medications, acid-base state and urinary phosphate handling.",
+    "preanalytics": [
+      "Follow the performing laboratory's specimen type, tube, processing, stability and rejection criteria.",
+      "Record collection timestamp, fasting/feeding state when relevant, units, method, reference interval and hemolysis/lipemia/icterus flags.",
+      "Serum phosphate has marked time-of-day variation; compare serial results with collection timing in mind.",
+      "Do not assume serum concentration equals total body stores or intracellular/mitochondrial phosphate flux."
+    ]
+  },
+  "ckd_mbd": {
+    "framework": "In CKD, interpret serial phosphate, calcium, PTH and alkaline phosphatase together, with kidney function and clinical context.",
+    "guideline": "KDIGO recommends monitoring calcium, phosphate, PTH and alkaline phosphatase beginning in CKD G3a in adults; decisions should be based on trends and progressively or persistently elevated phosphate rather than a single isolated value.",
+    "boundary": "This module summarizes guideline context only; it does not select a binder, dose supplements, prescribe diet or provide patient-specific CKD management."
+  },
+  "existing_node_refs": [
+    "N001:NODE:PHOSPHATE",
+    "N001:NODE:PHOSPHATE_BALANCE",
+    "N001:NODE:FGF23",
+    "N001:NODE:KLOTHO",
+    "N001:NODE:VITAMIN_D",
+    "N001:NODE:KIDNEY",
+    "N001:NODE:GUT",
+    "N001:NODE:BONE_OSTEOCYTE",
+    "N001:NODE:ATP",
+    "N001:NODE:ADP"
+  ],
+  "room_codes": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06"
+  ],
+  "room_paths": [
+    {
+      "room_code": "01",
+      "path": "echo/heart/human-cell-time-organ-atlas/01-genome-epigenome-atlas/PHOSPHATE_CROSSLINKS_20261209.json"
+    },
+    {
+      "room_code": "02",
+      "path": "echo/heart/human-cell-time-organ-atlas/02-mitochondrial-peptide-atlas/PHOSPHATE_CROSSLINKS_20261209.json"
+    },
+    {
+      "room_code": "03",
+      "path": "echo/heart/human-cell-time-organ-atlas/03-energy-ion-homeostasis/PHOSPHATE_CROSSLINKS_20261209.json"
+    },
+    {
+      "room_code": "04",
+      "path": "echo/heart/human-cell-time-organ-atlas/04-organelle-vesicle-network/PHOSPHATE_CROSSLINKS_20261209.json"
+    },
+    {
+      "room_code": "05",
+      "path": "echo/heart/human-cell-time-organ-atlas/05-organ-signal-network/PHOSPHATE_CROSSLINKS_20261209.json"
+    },
+    {
+      "room_code": "06",
+      "path": "echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas/PHOSPHATE_CROSSLINKS_20261209.json"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "N001:NODE:DIETARY_PHOSPHATE_INTAKE",
+      "canonical_label": "DIETARY_INORGANIC_AND_ORGANIC_PHOSPHATE_INPUT",
+      "legacy_local_id": "DIETARY_PHOSPHATE_INTAKE",
+      "room_codes": [
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_PHOSPHATE_HOMEOSTASIS_MARKS_UNWIN_2022",
+        "SRC_PHOSPHORUS_CKD_REVIEW_2024",
+        "SRC_PHOSPHATE_HOMEOSTASIS_2026"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_LEVEL_ONLY_NOT_SAMPLE_SPECIFIC",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:PHOSPHATE_HOMEOSTASIS_SYSTEM",
+      "canonical_label": "SYSTEMIC_PHOSPHATE_HOMEOSTASIS_NETWORK",
+      "legacy_local_id": "PHOSPHATE_HOMEOSTASIS_SYSTEM",
+      "room_codes": [
+        "03",
+        "04",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_PHOSPHATE_HOMEOSTASIS_MARKS_UNWIN_2022",
+        "SRC_PHOSPHORUS_CKD_REVIEW_2024",
+        "SRC_PHOSPHATE_HOMEOSTASIS_2026"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_LEVEL_ONLY_NOT_SAMPLE_SPECIFIC",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:INTESTINAL_PHOSPHATE_ABSORPTION",
+      "canonical_label": "INTESTINAL_PHOSPHATE_ABSORPTION",
+      "legacy_local_id": "INTESTINAL_PHOSPHATE_ABSORPTION",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [
+        "SRC_PHOSPHATE_HOMEOSTASIS_MARKS_UNWIN_2022",
+        "SRC_PHOSPHATE_HOMEOSTASIS_2026"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_LEVEL_ONLY",
+      "tissue": [
+        "small intestine"
+      ],
+      "cell_type": [
+        "intestinal epithelial cell"
+      ],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:SLC34A2_NAPI2B",
+      "canonical_label": "SLC34A2_NAPI2B_INTESTINAL_SODIUM_PHOSPHATE_COTRANSPORTER",
+      "legacy_local_id": "SLC34A2_NAPI2B",
+      "room_codes": [
+        "01",
+        "05"
+      ],
+      "source_id": [
+        "SRC_PHOSPHATE_HOMEOSTASIS_2026"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "REVIEW_LEVEL_TRANSPORTER_CONTEXT",
+      "tissue": [
+        "small intestine"
+      ],
+      "cell_type": [
+        "intestinal epithelial cell"
+      ],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:RENAL_PHOSPHATE_REABSORPTION",
+      "canonical_label": "PROXIMAL_TUBULE_PHOSPHATE_REABSORPTION_AND_PHOSPHATURIA",
+      "legacy_local_id": "RENAL_PHOSPHATE_REABSORPTION",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [
+        "SRC_PHOSPHATE_HOMEOSTASIS_MARKS_UNWIN_2022",
+        "SRC_PHOSPHORUS_CKD_REVIEW_2024",
+        "SRC_PHOSPHATE_HOMEOSTASIS_2026"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_LEVEL_ONLY",
+      "tissue": [
+        "kidney"
+      ],
+      "cell_type": [
+        "renal proximal tubule epithelial cell"
+      ],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:SLC34A1_NAPI2A",
+      "canonical_label": "SLC34A1_NAPI2A_RENAL_SODIUM_PHOSPHATE_COTRANSPORTER",
+      "legacy_local_id": "SLC34A1_NAPI2A",
+      "room_codes": [
+        "01",
+        "05"
+      ],
+      "source_id": [
+        "SRC_PHOSPHATE_HOMEOSTASIS_2026"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "REVIEW_LEVEL_TRANSPORTER_CONTEXT",
+      "tissue": [
+        "kidney"
+      ],
+      "cell_type": [
+        "renal proximal tubule epithelial cell"
+      ],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:SLC34A3_NAPI2C",
+      "canonical_label": "SLC34A3_NAPI2C_RENAL_SODIUM_PHOSPHATE_COTRANSPORTER",
+      "legacy_local_id": "SLC34A3_NAPI2C",
+      "room_codes": [
+        "01",
+        "05"
+      ],
+      "source_id": [
+        "SRC_PHOSPHATE_HOMEOSTASIS_2026"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "REVIEW_LEVEL_TRANSPORTER_CONTEXT",
+      "tissue": [
+        "kidney"
+      ],
+      "cell_type": [
+        "renal proximal tubule epithelial cell"
+      ],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:PARATHYROID_HORMONE_PTH",
+      "canonical_label": "PARATHYROID_HORMONE_PTH",
+      "legacy_local_id": "PARATHYROID_HORMONE_PTH",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [
+        "SRC_PHOSPHATE_HOMEOSTASIS_MARKS_UNWIN_2022",
+        "SRC_PHOSPHORUS_CKD_REVIEW_2024",
+        "SRC_KDIGO_CKDMBD_2017"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_LEVEL_ENDOCRINE_REGULATOR",
+      "tissue": [
+        "parathyroid gland"
+      ],
+      "cell_type": [
+        "parathyroid chief cell"
+      ],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:ACTIVE_VITAMIN_D_CALCITRIOL",
+      "canonical_label": "ACTIVE_VITAMIN_D_1_25_DI_HYDROXYVITAMIN_D_CALCITRIOL",
+      "legacy_local_id": "ACTIVE_VITAMIN_D_CALCITRIOL",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [
+        "SRC_PHOSPHATE_HOMEOSTASIS_MARKS_UNWIN_2022",
+        "SRC_PHOSPHORUS_CKD_REVIEW_2024",
+        "SRC_FGF23_VITD_2003"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "B",
+      "evidence_status": "PRIMARY_PRECLINICAL_AND_REVIEW_SUPPORT; HUMAN_CLINICAL_EFFECT_NOT_INFERRED",
+      "tissue": [
+        "kidney",
+        "small intestine",
+        "bone"
+      ],
+      "cell_type": [
+        "renal proximal tubule epithelial cell",
+        "intestinal epithelial cell"
+      ],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:BONE_HYDROXYAPATITE_MINERAL",
+      "canonical_label": "BONE_MINERAL_HYDROXYAPATITE_PHOSPHATE_RESERVOIR",
+      "legacy_local_id": "BONE_HYDROXYAPATITE_MINERAL",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [
+        "SRC_PHOSPHATE_HOMEOSTASIS_MARKS_UNWIN_2022",
+        "SRC_PHOSPHORUS_CKD_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_LEVEL_MINERAL_RESERVOIR",
+      "tissue": [
+        "bone"
+      ],
+      "cell_type": [
+        "osteoblast",
+        "osteocyte",
+        "osteoclast"
+      ],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:INTRACELLULAR_PHOSPHATE_POOL",
+      "canonical_label": "INTRACELLULAR_INORGANIC_PHOSPHATE_POOL",
+      "legacy_local_id": "INTRACELLULAR_PHOSPHATE_POOL",
+      "room_codes": [
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_PHOSPHATE_SENSING_2024",
+        "SRC_PHOSPHATE_HOMEOSTASIS_2026"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "REVIEW_LEVEL_CELLULAR_PHOSPHATE_SENSING",
+      "tissue": [
+        "multiple tissues"
+      ],
+      "cell_type": [
+        "multiple cell types"
+      ],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:SLC20A1_PIT1",
+      "canonical_label": "SLC20A1_PIT1_INORGANIC_PHOSPHATE_TRANSPORTER",
+      "legacy_local_id": "SLC20A1_PIT1",
+      "room_codes": [
+        "01",
+        "03"
+      ],
+      "source_id": [
+        "SRC_PHOSPHATE_SENSING_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "REVIEW_LEVEL_CELLULAR_TRANSPORTER_CONTEXT",
+      "tissue": [
+        "multiple tissues"
+      ],
+      "cell_type": [
+        "multiple cell types"
+      ],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:SLC20A2_PIT2",
+      "canonical_label": "SLC20A2_PIT2_INORGANIC_PHOSPHATE_TRANSPORTER",
+      "legacy_local_id": "SLC20A2_PIT2",
+      "room_codes": [
+        "01",
+        "03"
+      ],
+      "source_id": [
+        "SRC_PHOSPHATE_SENSING_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "REVIEW_LEVEL_CELLULAR_TRANSPORTER_CONTEXT",
+      "tissue": [
+        "multiple tissues"
+      ],
+      "cell_type": [
+        "multiple cell types"
+      ],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:MITOCHONDRIAL_PHOSPHATE_CARRIER_SLC25A3",
+      "canonical_label": "MITOCHONDRIAL_INNER_MEMBRANE_PHOSPHATE_CARRIER_PIC_SLC25A3",
+      "legacy_local_id": "MITOCHONDRIAL_PHOSPHATE_CARRIER_SLC25A3",
+      "room_codes": [
+        "01",
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_SLC25A3_NCBI_GENE_5250",
+        "SRC_MITO_PHOSPHATE_CARRIER_2015",
+        "SRC_CONCISE_GUIDE_TRANSPORTERS_2025_26"
+      ],
+      "reference_genome": {
+        "assembly": "GRCh38.p14",
+        "chromosome": "12",
+        "location": "12q23.1",
+        "accession": "NC_000012.12"
+      },
+      "evidence_grade": "B",
+      "evidence_status": "GENE_ANNOTATION_AND_REVIEW_SUPPORTED_TRANSPORT_FUNCTION",
+      "tissue": [
+        "mitochondria; heart and skeletal muscle isoform context"
+      ],
+      "cell_type": [
+        "mitochondrion-containing cells"
+      ],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:MITOCHONDRIAL_MATRIX_PHOSPHATE_POOL",
+      "canonical_label": "MITOCHONDRIAL_MATRIX_INORGANIC_PHOSPHATE_POOL",
+      "legacy_local_id": "MITOCHONDRIAL_MATRIX_PHOSPHATE_POOL",
+      "room_codes": [
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_MITO_PHOSPHATE_CARRIER_2015",
+        "SRC_CONCISE_GUIDE_TRANSPORTERS_2025_26"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "REVIEW_LEVEL_COMPARTMENT_CONTEXT",
+      "tissue": [
+        "mitochondrial matrix"
+      ],
+      "cell_type": [
+        "mitochondrion-containing cells"
+      ],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:SERUM_INORGANIC_PHOSPHATE_ASSAY",
+      "canonical_label": "SERUM_INORGANIC_PHOSPHORUS_LABORATORY_ASSAY",
+      "legacy_local_id": "SERUM_INORGANIC_PHOSPHATE_ASSAY",
+      "room_codes": [
+        "03",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_MAYO_PHOS_8408"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LABORATORY_CATALOG_REFERENCE; PLATFORM_SPECIFIC",
+      "tissue": [
+        "serum"
+      ],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:PHOSPHATE_CIRCADIAN_VARIATION",
+      "canonical_label": "DIURNAL_AND_CIRCADIAN_VARIATION_IN_SERUM_PHOSPHATE",
+      "legacy_local_id": "PHOSPHATE_CIRCADIAN_VARIATION",
+      "room_codes": [
+        "06"
+      ],
+      "source_id": [
+        "SRC_MAYO_PHOS_8408",
+        "SRC_PHOSPHORUS_CKD_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LABORATORY_CATALOG_AND_REVIEW_CONTEXT",
+      "tissue": [
+        "serum"
+      ],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:PHOSPHATE_SPECIMEN_INTERPRETATION",
+      "canonical_label": "PHOSPHATE_PREANALYTICAL_AND_INTERPRETIVE_CONTEXT",
+      "legacy_local_id": "PHOSPHATE_SPECIMEN_INTERPRETATION",
+      "room_codes": [
+        "03",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_MAYO_PHOS_8408",
+        "SRC_KDIGO_CKDMBD_2017"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LABORATORY_SPECIFIC; REQUIRES_METHOD_AND_COLLECTION_METADATA",
+      "tissue": [
+        "serum or plasma as validated by performing laboratory"
+      ],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:HYPOPHOSPHATEMIA",
+      "canonical_label": "LOW_SERUM_PHOSPHATE_STATE_HYPOPHOSPHATEMIA",
+      "legacy_local_id": "HYPOPHOSPHATEMIA",
+      "room_codes": [
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_MAYO_PHOS_8408",
+        "SRC_PHOSPHORUS_CKD_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "CLINICAL_LABORATORY_CONTEXT_NOT_DIAGNOSIS_ALONE",
+      "tissue": [
+        "serum"
+      ],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:HYPERPHOSPHATEMIA",
+      "canonical_label": "HIGH_SERUM_PHOSPHATE_STATE_HYPERPHOSPHATEMIA",
+      "legacy_local_id": "HYPERPHOSPHATEMIA",
+      "room_codes": [
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_MAYO_PHOS_8408",
+        "SRC_PHOSPHORUS_CKD_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "CLINICAL_LABORATORY_CONTEXT_NOT_DIAGNOSIS_ALONE",
+      "tissue": [
+        "serum"
+      ],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:CKD_MINERAL_BONE_DISORDER",
+      "canonical_label": "CHRONIC_KIDNEY_DISEASE_MINERAL_AND_BONE_DISORDER_CKD_MBD",
+      "legacy_local_id": "CKD_MINERAL_BONE_DISORDER",
+      "room_codes": [
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_KDIGO_CKDMBD_2017",
+        "SRC_PHOSPHORUS_CKD_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "GUIDELINE_AND_REVIEW_CONTEXT; SERIAL_ASSESSMENT_REQUIRED",
+      "tissue": [
+        "kidney",
+        "bone",
+        "vascular tissue"
+      ],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_id": "N001:REL:PHOS001",
+      "from": "DIETARY_PHOSPHATE_INTAKE",
+      "to": "INTESTINAL_PHOSPHATE_ABSORPTION",
+      "from_node_id": "N001:NODE:DIETARY_PHOSPHATE_INTAKE",
+      "to_node_ids": [
+        "N001:NODE:INTESTINAL_PHOSPHATE_ABSORPTION"
+      ],
+      "relation_type": "SUPPLIES_SUBSTRATE_FOR_INTESTINAL_ABSORPTION",
+      "normalized_relation_type": "SUPPLIES_SUBSTRATE_FOR_INTESTINAL_ABSORPTION",
+      "source_id": [
+        "SRC_PHOSPHATE_HOMEOSTASIS_MARKS_UNWIN_2022",
+        "SRC_PHOSPHORUS_CKD_REVIEW_2024"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level relationship; do not infer patient-specific causality, clinical efficacy or an unmeasured transport flux."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:PHOS002",
+      "from": "INTESTINAL_PHOSPHATE_ABSORPTION",
+      "to": "SLC34A2_NAPI2B",
+      "from_node_id": "N001:NODE:INTESTINAL_PHOSPHATE_ABSORPTION",
+      "to_node_ids": [
+        "N001:NODE:SLC34A2_NAPI2B"
+      ],
+      "relation_type": "USES_SODIUM_COUPLED_INTESTINAL_PHOSPHATE_TRANSPORT",
+      "normalized_relation_type": "USES_SODIUM_COUPLED_INTESTINAL_PHOSPHATE_TRANSPORT",
+      "source_id": [
+        "SRC_PHOSPHATE_HOMEOSTASIS_2026"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level relationship; do not infer patient-specific causality, clinical efficacy or an unmeasured transport flux."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:PHOS003",
+      "from": "SLC34A2_NAPI2B",
+      "to": "PHOSPHATE_BALANCE",
+      "from_node_id": "N001:NODE:SLC34A2_NAPI2B",
+      "to_node_ids": [
+        "N001:NODE:PHOSPHATE_BALANCE"
+      ],
+      "relation_type": "CONTRIBUTES_TO_INTESTINAL_PHOSPHATE_UPTAKE",
+      "normalized_relation_type": "CONTRIBUTES_TO_INTESTINAL_PHOSPHATE_UPTAKE",
+      "source_id": [
+        "SRC_PHOSPHATE_HOMEOSTASIS_2026"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level relationship; do not infer patient-specific causality, clinical efficacy or an unmeasured transport flux."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:PHOS004",
+      "from": "PHOSPHATE_BALANCE",
+      "to": "KIDNEY",
+      "from_node_id": "N001:NODE:PHOSPHATE_BALANCE",
+      "to_node_ids": [
+        "N001:NODE:KIDNEY"
+      ],
+      "relation_type": "FILTERED_PHOSPHATE_LOAD_HANDLED_BY_KIDNEY",
+      "normalized_relation_type": "FILTERED_PHOSPHATE_LOAD_HANDLED_BY_KIDNEY",
+      "source_id": [
+        "SRC_PHOSPHATE_HOMEOSTASIS_MARKS_UNWIN_2022",
+        "SRC_PHOSPHORUS_CKD_REVIEW_2024"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level relationship; do not infer patient-specific causality, clinical efficacy or an unmeasured transport flux."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:PHOS005",
+      "from": "KIDNEY",
+      "to": "RENAL_PHOSPHATE_REABSORPTION",
+      "from_node_id": "N001:NODE:KIDNEY",
+      "to_node_ids": [
+        "N001:NODE:RENAL_PHOSPHATE_REABSORPTION"
+      ],
+      "relation_type": "PROXIMAL_TUBULE_REABSORBS_FILTERED_PHOSPHATE",
+      "normalized_relation_type": "PROXIMAL_TUBULE_REABSORBS_FILTERED_PHOSPHATE",
+      "source_id": [
+        "SRC_PHOSPHATE_HOMEOSTASIS_2026"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level relationship; do not infer patient-specific causality, clinical efficacy or an unmeasured transport flux."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:PHOS006",
+      "from": "SLC34A1_NAPI2A",
+      "to": "RENAL_PHOSPHATE_REABSORPTION",
+      "from_node_id": "N001:NODE:SLC34A1_NAPI2A",
+      "to_node_ids": [
+        "N001:NODE:RENAL_PHOSPHATE_REABSORPTION"
+      ],
+      "relation_type": "MEDIATES_PROXIMAL_TUBULE_PHOSPHATE_REABSORPTION",
+      "normalized_relation_type": "MEDIATES_PROXIMAL_TUBULE_PHOSPHATE_REABSORPTION",
+      "source_id": [
+        "SRC_PHOSPHATE_HOMEOSTASIS_2026"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level relationship; do not infer patient-specific causality, clinical efficacy or an unmeasured transport flux."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:PHOS007",
+      "from": "SLC34A3_NAPI2C",
+      "to": "RENAL_PHOSPHATE_REABSORPTION",
+      "from_node_id": "N001:NODE:SLC34A3_NAPI2C",
+      "to_node_ids": [
+        "N001:NODE:RENAL_PHOSPHATE_REABSORPTION"
+      ],
+      "relation_type": "MEDIATES_PROXIMAL_TUBULE_PHOSPHATE_REABSORPTION",
+      "normalized_relation_type": "MEDIATES_PROXIMAL_TUBULE_PHOSPHATE_REABSORPTION",
+      "source_id": [
+        "SRC_PHOSPHATE_HOMEOSTASIS_2026"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level relationship; do not infer patient-specific causality, clinical efficacy or an unmeasured transport flux."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:PHOS008",
+      "from": "PARATHYROID_HORMONE_PTH",
+      "to": "RENAL_PHOSPHATE_REABSORPTION",
+      "from_node_id": "N001:NODE:PARATHYROID_HORMONE_PTH",
+      "to_node_ids": [
+        "N001:NODE:RENAL_PHOSPHATE_REABSORPTION"
+      ],
+      "relation_type": "REDUCES_PROXIMAL_TUBULE_PHOSPHATE_REABSORPTION_AND_PROMOTES_PHOSPHATURIA",
+      "normalized_relation_type": "REDUCES_PROXIMAL_TUBULE_PHOSPHATE_REABSORPTION_AND_PROMOTES_PHOSPHATURIA",
+      "source_id": [
+        "SRC_PHOSPHATE_HOMEOSTASIS_MARKS_UNWIN_2022",
+        "SRC_PHOSPHORUS_CKD_REVIEW_2024"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level relationship; do not infer patient-specific causality, clinical efficacy or an unmeasured transport flux."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:PHOS009",
+      "from": "FGF23",
+      "to": "RENAL_PHOSPHATE_REABSORPTION",
+      "from_node_id": "N001:NODE:FGF23",
+      "to_node_ids": [
+        "N001:NODE:RENAL_PHOSPHATE_REABSORPTION"
+      ],
+      "relation_type": "PROMOTES_PHOSPHATURIA_VIA_RENAL_NAPI_TRANSPORTER_REGULATION",
+      "normalized_relation_type": "PROMOTES_PHOSPHATURIA_VIA_RENAL_NAPI_TRANSPORTER_REGULATION",
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW",
+        "SRC_FGF23_RENAL_TUBULE_2012"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level relationship; do not infer patient-specific causality, clinical efficacy or an unmeasured transport flux."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:PHOS010",
+      "from": "FGF23",
+      "to": "KLOTHO",
+      "from_node_id": "N001:NODE:FGF23",
+      "to_node_ids": [
+        "N001:NODE:KLOTHO"
+      ],
+      "relation_type": "REQUIRES_KLOTHO_FGFR_CORECEPTOR_CONTEXT_FOR_CANONICAL_SIGNALING",
+      "normalized_relation_type": "REQUIRES_KLOTHO_FGFR_CORECEPTOR_CONTEXT_FOR_CANONICAL_SIGNALING",
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW",
+        "SRC_KLOTHO_FGFR1_FGF23_2006"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level relationship; do not infer patient-specific causality, clinical efficacy or an unmeasured transport flux."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:PHOS011",
+      "from": "FGF23",
+      "to": "ACTIVE_VITAMIN_D_CALCITRIOL",
+      "from_node_id": "N001:NODE:FGF23",
+      "to_node_ids": [
+        "N001:NODE:ACTIVE_VITAMIN_D_CALCITRIOL"
+      ],
+      "relation_type": "SUPPRESSES_ACTIVE_VITAMIN_D_PRODUCTION_AND_PROMOTES_CATABOLISM",
+      "normalized_relation_type": "SUPPRESSES_ACTIVE_VITAMIN_D_PRODUCTION_AND_PROMOTES_CATABOLISM",
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW",
+        "SRC_FGF23_VITD_2003"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level relationship; do not infer patient-specific causality, clinical efficacy or an unmeasured transport flux."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:PHOS012",
+      "from": "PARATHYROID_HORMONE_PTH",
+      "to": "ACTIVE_VITAMIN_D_CALCITRIOL",
+      "from_node_id": "N001:NODE:PARATHYROID_HORMONE_PTH",
+      "to_node_ids": [
+        "N001:NODE:ACTIVE_VITAMIN_D_CALCITRIOL"
+      ],
+      "relation_type": "PROMOTES_RENAL_ACTIVE_VITAMIN_D_SYNTHESIS",
+      "normalized_relation_type": "PROMOTES_RENAL_ACTIVE_VITAMIN_D_SYNTHESIS",
+      "source_id": [
+        "SRC_PHOSPHATE_HOMEOSTASIS_MARKS_UNWIN_2022"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level relationship; do not infer patient-specific causality, clinical efficacy or an unmeasured transport flux."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:PHOS013",
+      "from": "ACTIVE_VITAMIN_D_CALCITRIOL",
+      "to": "INTESTINAL_PHOSPHATE_ABSORPTION",
+      "from_node_id": "N001:NODE:ACTIVE_VITAMIN_D_CALCITRIOL",
+      "to_node_ids": [
+        "N001:NODE:INTESTINAL_PHOSPHATE_ABSORPTION"
+      ],
+      "relation_type": "INCREASES_INTESTINAL_PHOSPHATE_ABSORPTION",
+      "normalized_relation_type": "INCREASES_INTESTINAL_PHOSPHATE_ABSORPTION",
+      "source_id": [
+        "SRC_PHOSPHATE_HOMEOSTASIS_MARKS_UNWIN_2022",
+        "SRC_PHOSPHORUS_CKD_REVIEW_2024"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level relationship; do not infer patient-specific causality, clinical efficacy or an unmeasured transport flux."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:PHOS014",
+      "from": "BONE_OSTEOCYTE",
+      "to": "FGF23",
+      "from_node_id": "N001:NODE:BONE_OSTEOCYTE",
+      "to_node_ids": [
+        "N001:NODE:FGF23"
+      ],
+      "relation_type": "BONE_OSTEOCYTE_SOURCE_OF_CIRCULATING_FGF23",
+      "normalized_relation_type": "BONE_OSTEOCYTE_SOURCE_OF_CIRCULATING_FGF23",
+      "source_id": [
+        "SRC_FGF23_2023_REVIEW",
+        "SRC_FGF23_OSTEOCYTE_2011"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level relationship; do not infer patient-specific causality, clinical efficacy or an unmeasured transport flux."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:PHOS015",
+      "from": "BONE_HYDROXYAPATITE_MINERAL",
+      "to": "PHOSPHATE_BALANCE",
+      "from_node_id": "N001:NODE:BONE_HYDROXYAPATITE_MINERAL",
+      "to_node_ids": [
+        "N001:NODE:PHOSPHATE_BALANCE"
+      ],
+      "relation_type": "BONE_MINERAL_IS_A_MAJOR_PHOSPHATE_RESERVOIR",
+      "normalized_relation_type": "BONE_MINERAL_IS_A_MAJOR_PHOSPHATE_RESERVOIR",
+      "source_id": [
+        "SRC_PHOSPHATE_HOMEOSTASIS_MARKS_UNWIN_2022",
+        "SRC_PHOSPHORUS_CKD_REVIEW_2024"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level relationship; do not infer patient-specific causality, clinical efficacy or an unmeasured transport flux."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:PHOS016",
+      "from": "PHOSPHATE_BALANCE",
+      "to": "INTRACELLULAR_PHOSPHATE_POOL",
+      "from_node_id": "N001:NODE:PHOSPHATE_BALANCE",
+      "to_node_ids": [
+        "N001:NODE:INTRACELLULAR_PHOSPHATE_POOL"
+      ],
+      "relation_type": "DISTRIBUTED_BETWEEN_EXTRACELLULAR_AND_INTRACELLULAR_COMPARTMENTS",
+      "normalized_relation_type": "DISTRIBUTED_BETWEEN_EXTRACELLULAR_AND_INTRACELLULAR_COMPARTMENTS",
+      "source_id": [
+        "SRC_PHOSPHATE_HOMEOSTASIS_2026"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level relationship; do not infer patient-specific causality, clinical efficacy or an unmeasured transport flux."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:PHOS017",
+      "from": "SLC20A1_PIT1",
+      "to": "INTRACELLULAR_PHOSPHATE_POOL",
+      "from_node_id": "N001:NODE:SLC20A1_PIT1",
+      "to_node_ids": [
+        "N001:NODE:INTRACELLULAR_PHOSPHATE_POOL"
+      ],
+      "relation_type": "CONTRIBUTES_TO_CELLULAR_PHOSPHATE_TRANSPORT",
+      "normalized_relation_type": "CONTRIBUTES_TO_CELLULAR_PHOSPHATE_TRANSPORT",
+      "source_id": [
+        "SRC_PHOSPHATE_SENSING_2024"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level relationship; do not infer patient-specific causality, clinical efficacy or an unmeasured transport flux."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:PHOS018",
+      "from": "SLC20A2_PIT2",
+      "to": "INTRACELLULAR_PHOSPHATE_POOL",
+      "from_node_id": "N001:NODE:SLC20A2_PIT2",
+      "to_node_ids": [
+        "N001:NODE:INTRACELLULAR_PHOSPHATE_POOL"
+      ],
+      "relation_type": "CONTRIBUTES_TO_CELLULAR_PHOSPHATE_TRANSPORT",
+      "normalized_relation_type": "CONTRIBUTES_TO_CELLULAR_PHOSPHATE_TRANSPORT",
+      "source_id": [
+        "SRC_PHOSPHATE_SENSING_2024"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level relationship; do not infer patient-specific causality, clinical efficacy or an unmeasured transport flux."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:PHOS019",
+      "from": "INTRACELLULAR_PHOSPHATE_POOL",
+      "to": "ATP",
+      "from_node_id": "N001:NODE:INTRACELLULAR_PHOSPHATE_POOL",
+      "to_node_ids": [
+        "N001:NODE:ATP"
+      ],
+      "relation_type": "INORGANIC_PHOSPHATE_IS_SUBSTRATE_FOR_ATP_SYNTHESIS",
+      "normalized_relation_type": "INORGANIC_PHOSPHATE_IS_SUBSTRATE_FOR_ATP_SYNTHESIS",
+      "source_id": [
+        "SRC_MITO_PHOSPHATE_CARRIER_2015",
+        "SRC_CONCISE_GUIDE_TRANSPORTERS_2025_26"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level relationship; do not infer patient-specific causality, clinical efficacy or an unmeasured transport flux."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:PHOS020",
+      "from": "MITOCHONDRIAL_PHOSPHATE_CARRIER_SLC25A3",
+      "to": "MITOCHONDRIAL_MATRIX_PHOSPHATE_POOL",
+      "from_node_id": "N001:NODE:MITOCHONDRIAL_PHOSPHATE_CARRIER_SLC25A3",
+      "to_node_ids": [
+        "N001:NODE:MITOCHONDRIAL_MATRIX_PHOSPHATE_POOL"
+      ],
+      "relation_type": "IMPORTS_PHOSPHATE_ACROSS_INNER_MITOCHONDRIAL_MEMBRANE",
+      "normalized_relation_type": "IMPORTS_PHOSPHATE_ACROSS_INNER_MITOCHONDRIAL_MEMBRANE",
+      "source_id": [
+        "SRC_SLC25A3_NCBI_GENE_5250",
+        "SRC_MITO_PHOSPHATE_CARRIER_2015"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level relationship; do not infer patient-specific causality, clinical efficacy or an unmeasured transport flux."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:PHOS021",
+      "from": "MITOCHONDRIAL_MATRIX_PHOSPHATE_POOL",
+      "to": "ATP",
+      "from_node_id": "N001:NODE:MITOCHONDRIAL_MATRIX_PHOSPHATE_POOL",
+      "to_node_ids": [
+        "N001:NODE:ATP"
+      ],
+      "relation_type": "SUPPLIES_MATRIX_PHOSPHATE_FOR_OXIDATIVE_PHOSPHORYLATION",
+      "normalized_relation_type": "SUPPLIES_MATRIX_PHOSPHATE_FOR_OXIDATIVE_PHOSPHORYLATION",
+      "source_id": [
+        "SRC_MITO_PHOSPHATE_CARRIER_2015",
+        "SRC_CONCISE_GUIDE_TRANSPORTERS_2025_26"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level relationship; do not infer patient-specific causality, clinical efficacy or an unmeasured transport flux."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:PHOS022",
+      "from": "SERUM_INORGANIC_PHOSPHATE_ASSAY",
+      "to": "PHOSPHATE_BALANCE",
+      "from_node_id": "N001:NODE:SERUM_INORGANIC_PHOSPHATE_ASSAY",
+      "to_node_ids": [
+        "N001:NODE:PHOSPHATE_BALANCE"
+      ],
+      "relation_type": "MEASURES_CIRCULATING_INORGANIC_PHOSPHATE_CONCENTRATION_NOT_TOTAL_BODY_STORES",
+      "normalized_relation_type": "MEASURES_CIRCULATING_INORGANIC_PHOSPHATE_CONCENTRATION_NOT_TOTAL_BODY_STORES",
+      "source_id": [
+        "SRC_MAYO_PHOS_8408"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level relationship; do not infer patient-specific causality, clinical efficacy or an unmeasured transport flux."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:PHOS023",
+      "from": "PHOSPHATE_CIRCADIAN_VARIATION",
+      "to": "SERUM_INORGANIC_PHOSPHATE_ASSAY",
+      "from_node_id": "N001:NODE:PHOSPHATE_CIRCADIAN_VARIATION",
+      "to_node_ids": [
+        "N001:NODE:SERUM_INORGANIC_PHOSPHATE_ASSAY"
+      ],
+      "relation_type": "COLLECTION_TIME_CAN_INFLUENCE_MEASURED_SERUM_CONCENTRATION",
+      "normalized_relation_type": "COLLECTION_TIME_CAN_INFLUENCE_MEASURED_SERUM_CONCENTRATION",
+      "source_id": [
+        "SRC_MAYO_PHOS_8408",
+        "SRC_PHOSPHORUS_CKD_REVIEW_2024"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level relationship; do not infer patient-specific causality, clinical efficacy or an unmeasured transport flux."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:PHOS024",
+      "from": "PHOSPHATE_SPECIMEN_INTERPRETATION",
+      "to": "SERUM_INORGANIC_PHOSPHATE_ASSAY",
+      "from_node_id": "N001:NODE:PHOSPHATE_SPECIMEN_INTERPRETATION",
+      "to_node_ids": [
+        "N001:NODE:SERUM_INORGANIC_PHOSPHATE_ASSAY"
+      ],
+      "relation_type": "REQUIRES_METHOD_SPECIMEN_UNITS_AND_LAB_REFERENCE_INTERVAL",
+      "normalized_relation_type": "REQUIRES_METHOD_SPECIMEN_UNITS_AND_LAB_REFERENCE_INTERVAL",
+      "source_id": [
+        "SRC_MAYO_PHOS_8408",
+        "SRC_KDIGO_CKDMBD_2017"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level relationship; do not infer patient-specific causality, clinical efficacy or an unmeasured transport flux."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:PHOS025",
+      "from": "HYPOPHOSPHATEMIA",
+      "to": "PHOSPHATE_BALANCE",
+      "from_node_id": "N001:NODE:HYPOPHOSPHATEMIA",
+      "to_node_ids": [
+        "N001:NODE:PHOSPHATE_BALANCE"
+      ],
+      "relation_type": "LOW_RESULT_REQUIRES_CONTEXT_AND_CAUSE_ASSESSMENT",
+      "normalized_relation_type": "LOW_RESULT_REQUIRES_CONTEXT_AND_CAUSE_ASSESSMENT",
+      "source_id": [
+        "SRC_MAYO_PHOS_8408"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level relationship; do not infer patient-specific causality, clinical efficacy or an unmeasured transport flux."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:PHOS026",
+      "from": "HYPERPHOSPHATEMIA",
+      "to": "PHOSPHATE_BALANCE",
+      "from_node_id": "N001:NODE:HYPERPHOSPHATEMIA",
+      "to_node_ids": [
+        "N001:NODE:PHOSPHATE_BALANCE"
+      ],
+      "relation_type": "HIGH_RESULT_REQUIRES_CONTEXT_AND_CAUSE_ASSESSMENT",
+      "normalized_relation_type": "HIGH_RESULT_REQUIRES_CONTEXT_AND_CAUSE_ASSESSMENT",
+      "source_id": [
+        "SRC_MAYO_PHOS_8408"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level relationship; do not infer patient-specific causality, clinical efficacy or an unmeasured transport flux."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:PHOS027",
+      "from": "CKD_MINERAL_BONE_DISORDER",
+      "to": "PHOSPHATE_BALANCE",
+      "from_node_id": "N001:NODE:CKD_MINERAL_BONE_DISORDER",
+      "to_node_ids": [
+        "N001:NODE:PHOSPHATE_BALANCE"
+      ],
+      "relation_type": "CKD_MBD_ASSESSED_WITH_SERIAL_PHOSPHATE_CALCIUM_PTH_AND_ALP",
+      "normalized_relation_type": "CKD_MBD_ASSESSED_WITH_SERIAL_PHOSPHATE_CALCIUM_PTH_AND_ALP",
+      "source_id": [
+        "SRC_KDIGO_CKDMBD_2017",
+        "SRC_PHOSPHORUS_CKD_REVIEW_2024"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level relationship; do not infer patient-specific causality, clinical efficacy or an unmeasured transport flux."
+      ],
+      "preserved_original": false
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "SRC_PHOSPHATE_HOMEOSTASIS_MARKS_UNWIN_2022",
+      "title": "Physiological regulation of phosphate homeostasis",
+      "year": 2022,
+      "source_type": "peer_reviewed_review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35953117/",
+      "scope": "Four-organ coordination: parathyroid, gastrointestinal tract, bone and kidney; PTH, calcitriol, FGF23 and Klotho."
+    },
+    {
+      "source_id": "SRC_PHOSPHATE_SENSING_2024",
+      "title": "Phosphate sensing in health and disease",
+      "year": 2024,
+      "source_type": "peer_reviewed_review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38572729/",
+      "scope": "Cellular and organ-level phosphate sensing; kidney glycolysis, glycerol-3-phosphate, bone FGF23, liver postprandial buffering and PiT1/PiT2 regulation."
+    },
+    {
+      "source_id": "SRC_KDIGO_CKDMBD_2017",
+      "title": "KDIGO 2017 Clinical Practice Guideline Update for CKD-MBD",
+      "year": 2017,
+      "source_type": "evidence_based_clinical_guideline",
+      "url": "https://kdigo.org/guidelines/ckd-mbd/",
+      "scope": "Serial calcium, phosphate, PTH and alkaline phosphatase assessment; decisions based on trends and progressively or persistently elevated phosphate in CKD."
+    },
+    {
+      "source_id": "SRC_MAYO_PHOS_8408",
+      "title": "Mayo Clinic Laboratories: Phosphorus (Inorganic), Serum (PHOS)",
+      "year": null,
+      "source_type": "clinical_laboratory_test_catalog",
+      "url": "https://www.mayocliniclabs.com/test-catalog/Overview/8408",
+      "scope": "Age- and sex-specific reference intervals, interpretation, clinical significance and strong biphasic circadian variation."
+    },
+    {
+      "source_id": "SRC_PHOSPHORUS_CKD_REVIEW_2024",
+      "title": "Phosphorous metabolism and manipulation in chronic kidney disease",
+      "year": 2024,
+      "source_type": "peer_reviewed_review",
+      "url": "https://doi.org/10.1111/nep.14407",
+      "scope": "Intestinal absorption, bone exchange, renal elimination, endocrine regulation, circadian variation and CKD-MBD context."
+    },
+    {
+      "source_id": "SRC_PHOSPHATE_HOMEOSTASIS_2026",
+      "title": "Phosphate homeostasis and endocrine regulators",
+      "year": 2026,
+      "source_type": "peer_reviewed_review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42322396/",
+      "scope": "Dietary absorption, bone and intracellular pools, renal proximal-tubule transporters and PTH/FGF23/calcitriol regulation."
+    },
+    {
+      "source_id": "SRC_SLC25A3_NCBI_GENE_5250",
+      "title": "NCBI Gene 5250: SLC25A3 solute carrier family 25 member 3",
+      "year": 2025,
+      "source_type": "authoritative_gene_annotation",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/5250",
+      "scope": "Human SLC25A3 gene annotation and mitochondrial phosphate carrier function; GRCh38.p14 location 12q23.1."
+    },
+    {
+      "source_id": "SRC_MITO_PHOSPHATE_CARRIER_2015",
+      "title": "The mitochondrial phosphate carrier: role in oxidative metabolism, calcium handling and mitochondrial disease",
+      "year": 2015,
+      "source_type": "peer_reviewed_review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8011645/",
+      "scope": "SLC25A3/PiC transports phosphate across the inner mitochondrial membrane as substrate for oxidative phosphorylation."
+    },
+    {
+      "source_id": "SRC_CONCISE_GUIDE_TRANSPORTERS_2025_26",
+      "title": "The Concise Guide to PHARMACOLOGY 2025/26: Transporters",
+      "year": 2025,
+      "source_type": "peer_reviewed_reference_review",
+      "url": "https://doi.org/10.1111/bph.70235",
+      "scope": "Mitochondrial phosphate carrier nomenclature and import of inorganic phosphate for ATP production."
+    },
+    {
+      "source_id": "SRC_FGF23_2023_REVIEW",
+      "title": "Regulation of FGF23 production and phosphate metabolism by bone–kidney interactions",
+      "year": 2023,
+      "source_type": "peer_reviewed_review",
+      "url": "https://www.nature.com/articles/s41581-022-00665-x",
+      "scope": "Bone–kidney FGF23 axis and α-Klotho-dependent signaling."
+    },
+    {
+      "source_id": "SRC_KLOTHO_FGFR1_FGF23_2006",
+      "title": "Klotho converts canonical FGF receptor into a specific receptor for FGF23",
+      "year": 2006,
+      "source_type": "primary_research",
+      "url": "https://www.nature.com/articles/nature05315",
+      "scope": "Klotho-FGFR receptor complex for FGF23 signaling."
+    },
+    {
+      "source_id": "SRC_FGF23_RENAL_TUBULE_2012",
+      "title": "FGF23 acts directly on renal proximal tubules to induce phosphaturia through activation of the ERK1/2-SGK1 signaling pathway",
+      "year": 2012,
+      "source_type": "primary_research",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3419258/",
+      "scope": "Experimental renal proximal tubule FGF23 signaling and NaPi-2a regulation."
+    },
+    {
+      "source_id": "SRC_FGF23_OSTEOCYTE_2011",
+      "title": "Parathyroid hormone receptor signaling in osteocytes increases the expression of fibroblast growth factor-23 in vitro and in vivo",
+      "year": 2011,
+      "source_type": "primary_research",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3167030/",
+      "scope": "Osteocyte PTH signaling and FGF23 expression in cell and mouse models."
+    },
+    {
+      "source_id": "SRC_FGF23_VITD_2003",
+      "title": "FGF-23 is a potent regulator of vitamin D metabolism and phosphate homeostasis",
+      "year": 2003,
+      "source_type": "primary_research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15040831/",
+      "scope": "Experimental FGF23 effects on renal phosphate handling and vitamin D metabolism."
+    },
+    {
+      "source_id": "SRC_NCBI_CALCIUM_PHOSPHATE",
+      "title": "NCBI Bookshelf: Calcium and Phosphate Homeostasis",
+      "year": null,
+      "source_type": "authoritative_reference",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK279023/",
+      "scope": "Calcium/phosphate endocrine physiology reference already present in atlas."
+    }
+  ],
+  "identity_firewall": {
+    "phosphate_is_mdp": false,
+    "phosphate_is_ev_cargo": false,
+    "serum_phosphate_is_mitochondrial_flux_measure": false,
+    "rule": "Inorganic phosphate is a metabolite/anion and ATP substrate. SLC25A3 is a nuclear-encoded mitochondrial carrier; do not conflate its mitochondrial location with mitochondrial-genome origin or classify phosphate as an MDP."
+  },
+  "safety_guardrails": [
+    "SIMULATION_ONLY; literature synthesis, not a clinical decision system.",
+    "No patient-specific diagnosis, triage, treatment, supplement dose or medication change.",
+    "No universal serum phosphate reference interval; use the local age-appropriate assay range.",
+    "Do not infer total body stores, intracellular concentration or mitochondrial ATP flux from one serum phosphate result.",
+    "Association is not causation; model and species boundaries remain attached.",
+    "No clinical, analytical or wet-lab validation is claimed."
+  ],
+  "evidence_state": {
+    "external_sources": 14,
+    "source_review": "Peer-reviewed reviews, primary FGF23/SLC25A3 studies, KDIGO guideline, NCBI gene annotation and clinical laboratory catalog.",
+    "status": "SOURCE_ATTRIBUTED_LITERATURE_SYNTHESIS",
+    "limitations": [
+      "Transporter mechanisms are largely review-level synthesis; model-specific findings must remain labeled.",
+      "KDIGO 2017 is a guideline reference, not a claim of a newer 2026 CKD-MBD update.",
+      "Laboratory reference intervals and pre-analytical requirements vary by platform and age.",
+      "No patient data or clinical performance dataset was analyzed."
+    ]
+  }
+}
