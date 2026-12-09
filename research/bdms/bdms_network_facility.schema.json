@@ -1,0 +1,119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BDMS Network Synthesis Facility Record",
+  "type": "object",
+  "required": [
+    "facility_id",
+    "facility_name",
+    "brand",
+    "source_urls",
+    "heart_service_status",
+    "observed_at",
+    "verification_status"
+  ],
+  "properties": {
+    "facility_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "facility_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "brand": {
+      "type": "string",
+      "minLength": 1
+    },
+    "region_official": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "location_official": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_urls": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uri"
+      },
+      "minItems": 1
+    },
+    "heart_service_status": {
+      "enum": [
+        "CONFIRMED_PUBLIC_HEART_SERVICE",
+        "NO_PUBLIC_PAGE_FOUND",
+        "NOT_QUERIED",
+        "HOLD"
+      ]
+    },
+    "heart_service_evidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "public_hours": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "public_contact": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "directory_available": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "directory_count": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "observed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "source_published_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "verification_status": {
+      "enum": [
+        "CONFIRMED",
+        "PARTIAL",
+        "NOT_QUERIED",
+        "HOLD"
+      ]
+    },
+    "hold_reason": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "additionalProperties": false
+}
