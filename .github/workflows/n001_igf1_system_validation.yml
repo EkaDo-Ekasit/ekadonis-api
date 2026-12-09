@@ -1,5 +1,17 @@
 name: N001 IGF1 System Validation
 on:
+  push:
+    branches:
+      - "n001-igf1-system-20261209"
+    paths:
+      - "research/igf1/**"
+      - "echo/heart/human-cell-time-organ-atlas/**/IGF1_CROSSLINKS_20261209.json"
+      - "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json"
+      - "research/mitochondria-vesicle-cell-time/HUMAN_MITO_ORGAN_CELLTIME_MASTER_MAP_2026-12-08.json"
+      - "research/mitochondria-vesicle-cell-time/HUMAN_MITO_ORGAN_CELLTIME_RESEARCH_ATLAS_2026-12-08.md"
+      - "scripts/validate_igf1_system.py"
+      - "tests/test_igf1_system.py"
+      - ".github/workflows/n001_igf1_system_validation.yml"
   pull_request:
     paths:
       - "research/igf1/**"
