@@ -14855,12 +14855,15 @@
         "05",
         "06"
       ],
-      "normalized_relation_type": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
       "validation_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
       "validation_notes": [
         "Literature-level pathway relationship only; no sample-specific hormone concentration, enzyme activity or causal effect is inferred."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:T4_HORMONE",
+      "to_node_ids": [
+        "N001:NODE:T3_HORMONE"
+      ]
     },
     {
       "relationship_id": "N001:REL:FT3:002",
@@ -14878,12 +14881,15 @@
         "05",
         "06"
       ],
-      "normalized_relation_type": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
       "validation_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
       "validation_notes": [
         "Literature-level pathway relationship only; no sample-specific hormone concentration, enzyme activity or causal effect is inferred."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:T4_HORMONE",
+      "to_node_ids": [
+        "N001:NODE:REVERSE_T3"
+      ]
     },
     {
       "relationship_id": "N001:REL:FT3:003",
@@ -14901,12 +14907,15 @@
         "05",
         "06"
       ],
-      "normalized_relation_type": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
       "validation_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
       "validation_notes": [
         "Literature-level pathway relationship only; no sample-specific hormone concentration, enzyme activity or causal effect is inferred."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:DIO2",
+      "to_node_ids": [
+        "N001:NODE:T3_HORMONE"
+      ]
     },
     {
       "relationship_id": "N001:REL:FT3:004",
@@ -14924,12 +14933,15 @@
         "05",
         "06"
       ],
-      "normalized_relation_type": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
       "validation_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
       "validation_notes": [
         "Literature-level pathway relationship only; no sample-specific hormone concentration, enzyme activity or causal effect is inferred."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:DIO3",
+      "to_node_ids": [
+        "N001:NODE:T3_HORMONE"
+      ]
     },
     {
       "relationship_id": "N001:REL:FT3:005",
@@ -14947,12 +14959,15 @@
         "05",
         "06"
       ],
-      "normalized_relation_type": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
       "validation_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
       "validation_notes": [
         "Literature-level pathway relationship only; no sample-specific hormone concentration, enzyme activity or causal effect is inferred."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:T3_HORMONE",
+      "to_node_ids": [
+        "N001:NODE:THYROID_HORMONE_BINDING_PROTEINS"
+      ]
     },
     {
       "relationship_id": "N001:REL:FT3:006",
@@ -14971,12 +14986,15 @@
         "05",
         "06"
       ],
-      "normalized_relation_type": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
       "validation_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
       "validation_notes": [
         "Literature-level pathway relationship only; no sample-specific hormone concentration, enzyme activity or causal effect is inferred."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:T3_HORMONE",
+      "to_node_ids": [
+        "N001:NODE:FT3"
+      ]
     },
     {
       "relationship_id": "N001:REL:FT3:007",
@@ -14994,12 +15012,15 @@
         "05",
         "06"
       ],
-      "normalized_relation_type": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
       "validation_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
       "validation_notes": [
         "Literature-level pathway relationship only; no sample-specific hormone concentration, enzyme activity or causal effect is inferred."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:THYROID_HORMONE_TRANSPORTERS",
+      "to_node_ids": [
+        "N001:NODE:T3_HORMONE"
+      ]
     },
     {
       "relationship_id": "N001:REL:FT3:008",
@@ -15017,12 +15038,15 @@
         "05",
         "06"
       ],
-      "normalized_relation_type": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
       "validation_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
       "validation_notes": [
         "Literature-level pathway relationship only; no sample-specific hormone concentration, enzyme activity or causal effect is inferred."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:T3_HORMONE",
+      "to_node_ids": [
+        "N001:NODE:THRA_THRB"
+      ]
     },
     {
       "relationship_id": "N001:REL:FT3:009",
@@ -15041,12 +15065,15 @@
         "05",
         "06"
       ],
-      "normalized_relation_type": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
       "validation_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
       "validation_notes": [
         "Literature-level pathway relationship only; no sample-specific hormone concentration, enzyme activity or causal effect is inferred."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:HPT_AXIS",
+      "to_node_ids": [
+        "N001:NODE:T4_HORMONE"
+      ]
     },
     {
       "relationship_id": "N001:REL:FT3:010",
@@ -15064,12 +15091,15 @@
         "05",
         "06"
       ],
-      "normalized_relation_type": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
       "validation_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
       "validation_notes": [
         "Literature-level pathway relationship only; no sample-specific hormone concentration, enzyme activity or causal effect is inferred."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:HPT_AXIS",
+      "to_node_ids": [
+        "N001:NODE:T3_HORMONE"
+      ]
     },
     {
       "relationship_id": "N001:REL:FT3:011",
@@ -15088,12 +15118,15 @@
         "05",
         "06"
       ],
-      "normalized_relation_type": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
       "validation_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
       "validation_notes": [
         "Literature-level pathway relationship only; no sample-specific hormone concentration, enzyme activity or causal effect is inferred."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:FT3_ASSAY_LIMITATIONS",
+      "to_node_ids": [
+        "N001:NODE:FT3"
+      ]
     },
     {
       "relationship_id": "N001:REL:FT3:012",
@@ -15111,12 +15144,15 @@
         "05",
         "06"
       ],
-      "normalized_relation_type": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
       "validation_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
       "validation_notes": [
         "Literature-level pathway relationship only; no sample-specific hormone concentration, enzyme activity or causal effect is inferred."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:DIO1",
+      "to_node_ids": [
+        "N001:NODE:T3_HORMONE"
+      ]
     }
   ],
   "audit_summary": {
