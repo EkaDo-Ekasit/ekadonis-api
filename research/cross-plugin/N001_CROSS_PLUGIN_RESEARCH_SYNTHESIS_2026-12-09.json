@@ -267,7 +267,52 @@
     "room_bus_pr": "https://github.com/EkaDo-Ekasit/ekadonis-api/pull/102",
     "repositories_with_room_bus_policy": 1,
     "other_repositories_pending": 175,
-    "audit_state": "L1_METADATA_COMPLETE; L2_TREE_COVERAGE_AND_L3_CONTENT_REVIEW_SNAPSHOTS_REQUIRE_EXACT_ID_RECONCILIATION; L4_NOT_READY_FOR_ACCOUNT_WIDE_PROMOTION"
+    "audit_state": "L1_METADATA_COMPLETE; L2_TREE_COVERAGE_AND_L3_CONTENT_REVIEW_SNAPSHOTS_REQUIRE_EXACT_ID_RECONCILIATION; L4_NOT_READY_FOR_ACCOUNT_WIDE_PROMOTION",
+    "audit_depth": {
+      "L1": {
+        "status": "COMPLETE_METADATA",
+        "repositories": 176,
+        "private": 170,
+        "public": 6,
+        "archived": 0
+      },
+      "L2": {
+        "status": "PRIOR_ROOT_TREE_SNAPSHOT_COMPLETE_CURRENT_REFRESH_REQUIRED",
+        "root_listings": 176,
+        "root_failures": 0,
+        "readme_only": 173,
+        "multiple_root_entries": 3,
+        "branch_count": 267,
+        "repositories_with_multiple_branches": 32,
+        "current_targeted_repositories": 30,
+        "current_generic_ai_studio_readmes": 26
+      },
+      "L3": {
+        "status": "PARTIAL_TARGETED",
+        "repositories_content_reviewed": 8,
+        "prior_findings": 15,
+        "prior_high": 11,
+        "prior_medium": 4,
+        "new_high_findings": [
+          "PHOSPHATE_DUPLICATE_UNREGISTERED_001_ROOM_DIRECTORIES",
+          "PHOSPHATE_WORKFLOW_NO_EXPLICIT_PERMISSIONS_AND_TAG_PINNING"
+        ]
+      },
+      "L4": {
+        "status": "NOT_READY_FOR_ACCOUNT_WIDE_PROMOTION",
+        "runtime_deployment": "HOLD",
+        "drive_apps": "HOLD",
+        "account_wide": "NOT_READY"
+      }
+    },
+    "identity_reconciliation": {
+      "batch_crosswalk_unique_ids": 172,
+      "separately_tracked_core_repositories": 4,
+      "total_reconciled": 176,
+      "batch_overlap_records": 7,
+      "unmatched_batch_names": 0
+    },
+    "note": "176 L1/L2 records do not mean 176 L3/L4 source-code audits. Only ekadonis-api currently has the Room Bus policy; 175 repositories remain pending policy adoption."
   },
   "boundaries": [
     "USER-PROVIDED != VERIFIED",
