@@ -1,0 +1,77 @@
+{
+  "record_id": "N001-ATP-CROSS-SYSTEM-ROOM-03-20261209",
+  "module_id": "N001-ATP-CROSS-SYSTEM-INTEGRATION-001",
+  "room_code": "03",
+  "room_name": "Energy & Ion Homeostasis",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "link_semantics": "LITERATURE_CONTEXT_ONLY; NOT_AUTOMATIC_CAUSATION",
+  "links": [
+    {
+      "from": "N001-ATP-CROSS-SYSTEM-INTEGRATION-001",
+      "to": "SLC25A3 imports inorganic phosphate into the mitochondrial matrix as a substrate for oxidative phosphorylation.",
+      "type": "SUBSTRATE_TRANSPORT_CONTEXT",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_CONTEXT; NOT_SAMPLE_SPECIFIC",
+      "validation_status": "NO_PATIENT_SPECIFIC_CAUSALITY",
+      "source_id": [
+        "SRC_SLC25A3_NCBI_GENE_5250",
+        "SRC_MITO_PHOSPHATE_CARRIER_2015"
+      ]
+    },
+    {
+      "from": "N001-ATP-CROSS-SYSTEM-INTEGRATION-001",
+      "to": "Creatine kinase/phosphocreatine buffers rapid ATP demand by reversible phosphate transfer; CK-MB is one isoenzyme, not a direct ATP-flux assay.",
+      "type": "ATP_BUFFERING_CONTEXT",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_CONTEXT; NOT_SAMPLE_SPECIFIC",
+      "validation_status": "NO_PATIENT_SPECIFIC_CAUSALITY",
+      "source_id": [
+        "SRC_CKMB_NCBI_CKM_1158",
+        "SRC_CKMB_NCBI_CKB_1152",
+        "SRC_CKMB_STATPEARLS_2025"
+      ]
+    },
+    {
+      "from": "N001-ATP-CROSS-SYSTEM-INTEGRATION-001",
+      "to": "HOMA-IR is a fasting glucose–insulin surrogate; it does not quantify mitochondrial ATP synthesis or flux.",
+      "type": "SURROGATE_MEASURE_FIREWALL",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_CONTEXT; NOT_SAMPLE_SPECIFIC",
+      "validation_status": "NO_PATIENT_SPECIFIC_CAUSALITY",
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+        "SRC_HOMA_LEVY_2004_USE_ABUSE"
+      ]
+    },
+    {
+      "from": "N001-ATP-CROSS-SYSTEM-INTEGRATION-001",
+      "to": "CRP is a nonspecific acute-phase marker and is not a direct readout of cellular energy production.",
+      "type": "BIOMARKER_FIREWALL",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_CONTEXT; NOT_SAMPLE_SPECIFIC",
+      "validation_status": "NO_PATIENT_SPECIFIC_CAUSALITY",
+      "source_id": [
+        "SRC_CRP_MAYO_LAB_9731",
+        "SRC_CRP_NCBI_CLINICAL_2025"
+      ]
+    }
+  ],
+  "constraints": [
+    "Append-only room addendum; do not overwrite original ATP, CRP, CK-MB, HOMA-IR or phosphate room files.",
+    "Cross-links are context routing, not evidence of patient-specific causality.",
+    "Do not treat CK-MB, CRP, HOMA-IR or serum phosphate as direct ATP flux measures.",
+    "Preserve MDP/EV identity firewall and sample-time metadata boundaries.",
+    "No clinical, wet-lab or biological validation is implied."
+  ],
+  "sources": [
+    "SRC_SLC25A3_NCBI_GENE_5250",
+    "SRC_MITO_PHOSPHATE_CARRIER_2015",
+    "SRC_CKMB_NCBI_CKM_1158",
+    "SRC_CKMB_NCBI_CKB_1152",
+    "SRC_CKMB_STATPEARLS_2025",
+    "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+    "SRC_HOMA_LEVY_2004_USE_ABUSE",
+    "SRC_CRP_MAYO_LAB_9731",
+    "SRC_CRP_NCBI_CLINICAL_2025"
+  ],
+  "status": "CANONICAL_CROSS_SYSTEM_ROOM_ADDENDUM",
+  "canonical_path": "echo/heart/human-cell-time-organ-atlas/03-energy-ion-homeostasis/ATP_CROSS_SYSTEM_CROSSLINKS_20261209.json"
+}

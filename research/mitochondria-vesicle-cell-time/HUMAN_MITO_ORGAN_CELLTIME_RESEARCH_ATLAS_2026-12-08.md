@@ -215,3 +215,14 @@ See [HOMA-IR Research System](../homair/README_HOMAIR_SYSTEM.md) and [machine-re
 ## Append-only module: Cellular Energy and ATP Synthesis System (2026-12-09)
 
 See [N001 Cellular Energy and ATP Synthesis System](../atp/README_ATP_SYNTHESIS_SYSTEM.md) and [machine-readable model](../atp/ATP_SYNTHESIS_SYSTEM.json). The module distinguishes substrate-level phosphorylation from oxidative phosphorylation; maps glycolysis, TCA cycle, respiratory electron transfer, proton-motive force and FOF1 ATP synthase; and records ATP hydrolysis, adenylate kinase interconversion, mitochondrial ATP/ADP exchange and phosphocreatine buffering. Six room cross-links are appended. Existing canonical glycolysis, TCA, electron transport, proton gradient, oxidative phosphorylation, ATP, ADP, AMP, phosphate, mitochondrial matrix phosphate and phosphocreatine-shuttle nodes are reused; no duplicate canonical nodes are created. ATP concentration, production rate, turnover, energy charge and availability remain separate quantities. The user-provided `ATP=1.696 (SIM)` is preserved with unspecified units and excluded from biochemical equations. Literature synthesis only; no sample-specific ATP flux, wet-lab or clinical validation is claimed.
+
+
+## ATP Cross-System Integration — 2026-12-09
+
+- Module: `research/atp/ATP_CROSS_SYSTEM_INTEGRATION.json` and `research/atp/README_ATP_CROSS_SYSTEM_INTEGRATION.md`.
+- Six append-only room addenda: `ATP_CROSS_SYSTEM_CROSSLINKS_20261209.json` in rooms 01–06; original ATP/CRP/CK-MB/HOMA/phosphate room files remain unchanged.
+- Integrates existing ATP, phosphate, CK-MB, CRP, HOMA-IR/HbA1c and mitochondrial/cell-time modules without duplicating canonical node identities.
+- Adds 3 interpretive/context nodes, 10 cross-system relationships and 1 new circadian review source; all other source references reuse the existing source ledger.
+- Key boundaries: serum phosphate ≠ matrix Pi or ATP flux; CK-MB assay ≠ ATP flux and hs-cTn remains preferred for myocardial injury; CRP is nonspecific; HOMA-IR is a fasting surrogate, not a diabetes diagnosis or mitochondrial ATP measurement; one timepoint does not establish circadian rhythm.
+- Source: [2024 circadian coordination review](https://pubmed.ncbi.nlm.nih.gov/38721230/).
+- SIMULATION_ONLY / NO_VERSION / ADD_MORE_NEVER_ERASE; no patient-specific, wet-lab or clinical validation.

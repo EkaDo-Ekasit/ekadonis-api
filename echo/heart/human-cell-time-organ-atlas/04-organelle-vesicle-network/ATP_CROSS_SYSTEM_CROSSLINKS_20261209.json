@@ -1,0 +1,36 @@
+{
+  "record_id": "N001-ATP-CROSS-SYSTEM-ROOM-04-20261209",
+  "module_id": "N001-ATP-CROSS-SYSTEM-INTEGRATION-001",
+  "room_code": "04",
+  "room_name": "Organelle & Vesicle Network",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "link_semantics": "LITERATURE_CONTEXT_ONLY; NOT_AUTOMATIC_CAUSATION",
+  "links": [
+    {
+      "from": "N001-ATP-CROSS-SYSTEM-INTEGRATION-001",
+      "to": "ATP synthesis and ATP/ADP exchange are mitochondrial inner-membrane processes; no ATP or enzyme EV/exosome cargo is assumed.",
+      "type": "ORGANELLE_CONTEXT_NO_CARGO_INFERENCE",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_CONTEXT; NOT_SAMPLE_SPECIFIC",
+      "validation_status": "NO_PATIENT_SPECIFIC_CAUSALITY",
+      "source_id": [
+        "SRC_NCBI_OXPHOS_NBK9885",
+        "SRC_MITO_PHOSPHATE_CARRIER_2015"
+      ]
+    }
+  ],
+  "constraints": [
+    "Append-only room addendum; do not overwrite original ATP, CRP, CK-MB, HOMA-IR or phosphate room files.",
+    "Cross-links are context routing, not evidence of patient-specific causality.",
+    "Do not treat CK-MB, CRP, HOMA-IR or serum phosphate as direct ATP flux measures.",
+    "Preserve MDP/EV identity firewall and sample-time metadata boundaries.",
+    "No clinical, wet-lab or biological validation is implied."
+  ],
+  "sources": [
+    "SRC_NCBI_OXPHOS_NBK9885",
+    "SRC_MITO_PHOSPHATE_CARRIER_2015"
+  ],
+  "status": "CANONICAL_CROSS_SYSTEM_ROOM_ADDENDUM",
+  "canonical_path": "echo/heart/human-cell-time-organ-atlas/04-organelle-vesicle-network/ATP_CROSS_SYSTEM_CROSSLINKS_20261209.json"
+}
