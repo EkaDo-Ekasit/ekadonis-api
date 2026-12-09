@@ -68,3 +68,19 @@ The account total is 176 unique repositories (170 private, 6 public, 0 archived)
 - **L4:** not ready for account-wide promotion; runtime/deployment and Drive app paths remain HOLD.
 
 The corrected repository identity crosswalk contains 172 unique IDs in numbered batches plus 4 separately tracked core repositories = 176. This is not equivalent to 176 full source-code audits. Room Bus policy adoption remains 1 repository; 175 remain pending.
+
+
+## SYSTEM HEART integration gate — 2026-12-09
+
+The shared System Heart core is now copied into this Room Bus integration branch:
+- \`simulator/n001_system_heart.py\`
+- \`tests/test_n001_system_heart.py\`
+- \`docs/NEBULA_SYSTEM_HEART_CORE_GOVERNOR_NO_VERSION.md\`
+- \`integrations/N001_SYSTEM_HEART_ROOM_BUS_CONTRACT_20261209.json\`
+
+The System Heart is the proposed pre-adapter governance decision point. It checks source, permission, knowledge, exchange, integrity and hold states. The current implementation only supports local \`RECORD_ONLY\`. A \`LOCAL_ACCEPTED\` decision does not authorize an external provider call, room broadcast, booking, trade, email send, calendar write, Supabase mutation, deployment or secret access.
+
+**Important implementation boundary:** provider adapter call sites, verified room subscriptions, live synchronization and account-wide rollout are still \`NOT_IMPLEMENTED / HOLD\`. The 17-provider and six-room registry remains a contract, not evidence that all providers are connected or all 176 repositories have adopted the bus.
+
+The source core was previously validated on its separate source branch by GitHub Actions run \`48269939532\` at commit \`70f7564e4b80cdc177842c033eeb06242ce717e\`. This branch adds an additional Room Bus contract test and re-runs both test suites. CI on this integration branch is required before this stacked draft is considered validated.
+
