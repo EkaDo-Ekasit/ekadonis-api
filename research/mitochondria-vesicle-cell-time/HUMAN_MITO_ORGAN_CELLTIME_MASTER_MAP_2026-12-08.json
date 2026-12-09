@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; NOBLE_GAS_SYNTHETIC_REFERENCE_DATASET_ADDED; FOUR_LAYERS_AND_FULL_UPSTREAM_CI_SUCCESS; NO_REAL_NOBLE_GAS_DATA",
+  "status": "APPEND_ONLY; NOBLE_GAS_SYNTHETIC_REFERENCE_DATASET_ADDED; FOUR_LAYERS_AND_FULL_UPSTREAM_CI_SUCCESS; NO_REAL_NOBLE_GAS_DATA; HOMOCYSTEINE_RESEARCH_MODULE_ADDED; SIX_ROOM_CROSSLINKS; NO_CLINICAL_VALIDATION",
   "original_terms_preserved": [
     "Humanin",
     "SHLP1–6",
@@ -53,7 +53,8 @@
     "รก",
     "สังเคราะห์กรดอะมิโน",
     "Amino Acid Biosynthesis",
-    "สังเคราะห์O2จากCO2"
+    "สังเคราะห์O2จากCO2",
+    "Homocysteine"
   ],
   "normalized_terms": [
     {
@@ -202,6 +203,11 @@
       "original": "สังเคราะห์O2จากCO2",
       "normalized": "OXYGENIC_PHOTOSYNTHESIS_WITH_DISTINCT_WATER_OXIDATION_AND_CO2_FIXATION",
       "status": "SCIENTIFICALLY_DISAMBIGUATED; ORIGINAL_TERM_PRESERVED"
+    },
+    {
+      "original": "Homocysteine",
+      "normalized": "TOTAL_HOMOCYSTEINE (tHcy)",
+      "status": "METHIONINE_CYCLE_BIOMARKER; REMETHYLATION_AND_TRANSSULFURATION; ASSAY_AND_SPECIMEN_CONTEXT_REQUIRED; NOT_MDP"
     }
   ],
   "rooms": {
@@ -1569,5 +1575,21 @@
       "SRC_INSULIN_ASSAY_STANDARDIZATION_2025_PMID40802520"
     ],
     "canonical_nodes_reused": true
+  },
+  "homocysteine_module": {
+    "record_id": "N001-HOMOCYSTEINE-SYSTEM-001",
+    "module_id": "N001:MODULE:HOMOCYSTEINE",
+    "mode": "SIMULATION_ONLY",
+    "version": "NO_VERSION",
+    "rule": "ADD_MORE_NEVER_ERASE",
+    "paths": [
+      "echo/heart/human-cell-time-organ-atlas/01-genome-epigenome-atlas/HOMOCYSTEINE_CROSSLINKS_20261209.json",
+      "echo/heart/human-cell-time-organ-atlas/02-mitochondrial-peptide-atlas/HOMOCYSTEINE_CROSSLINKS_20261209.json",
+      "echo/heart/human-cell-time-organ-atlas/03-energy-ion-homeostasis/HOMOCYSTEINE_CROSSLINKS_20261209.json",
+      "echo/heart/human-cell-time-organ-atlas/04-organelle-vesicle-network/HOMOCYSTEINE_CROSSLINKS_20261209.json",
+      "echo/heart/human-cell-time-organ-atlas/05-organ-signal-network/HOMOCYSTEINE_CROSSLINKS_20261209.json",
+      "echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas/HOMOCYSTEINE_CROSSLINKS_20261209.json"
+    ],
+    "identity_firewall": "Homocysteine is a methionine-cycle metabolite; not a mitochondrial-derived peptide or EV cargo."
   }
 }

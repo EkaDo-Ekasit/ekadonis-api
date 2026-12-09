@@ -188,3 +188,13 @@ See [HOMA-IR + HbA1c System](../homair_hba1c/README_HOMAIR_HBA1C_SYSTEM.md) and 
 ## Append-only module: standalone HOMA-IR (2026-12-09)
 
 See [HOMA-IR Research System](../homair/README_HOMAIR_SYSTEM.md) and [machine-readable model](../homair/HOMAIR_SYSTEM.json). HOMA-IR is a basal fasting glucose–insulin surrogate index, not a hormone/receptor or diabetes diagnostic criterion. HOMA1 formulas use FPI × FPG / 22.5 (mmol/L) or /405 (mg/dL); HOMA2 is a separate nonlinear computer model. Oxford documentation states there is no absolute universal HOMA index value. Insulin assay inter-method variability and input provenance are explicit. Six-room links appended; canonical nodes reused from the combined HOMA-IR + HbA1c module. SIMULATION_ONLY; not clinically validated.
+
+
+## Homocysteine / methionine-cycle module (2026-12-09)
+- Total homocysteine (tHcy) is a circulating biomarker of methionine-cycle status, not a hormone or mitochondrial-derived peptide.
+- Remethylation uses 5-MTHF and B12-dependent MTR; MTHFR generates 5-MTHF and MTRR supports MTR cofactor regeneration. Transsulfuration begins with CBS and is B6-dependent; B2 is relevant to MTHFR cofactor biology.
+- Interpret tHcy with folate, B12, B6, renal function, age, smoking, thyroid, medications and clinical context; MMA can help evaluate B12-related functional deficiency.
+- The 2026 remethylation guideline recommends plasma centrifugation within one hour and storage at +4°C or frozen until analysis; follow the performing laboratory's validated specimen instructions.
+- No universal tHcy cutoff; do not infer cardiovascular causality or event prevention from lowering tHcy in unselected populations.
+- Six-room cross-links and source provenance: `research/homocysteine/HOMOCYSTEINE_SYSTEM.json` and `echo/heart/human-cell-time-organ-atlas/**/HOMOCYSTEINE_CROSSLINKS_20261209.json`.
+- Sources: [2026 remethylation guideline](https://doi.org/10.1002/jimd.70177), [2025 cardiovascular review](https://pmc.ncbi.nlm.nih.gov/articles/PMC12564181/), [Mayo HCYSP catalog](https://www.mayocliniclabs.com/test-catalog/overview/80379), [2024 B12 biomarker review](https://journals.sagepub.com/doi/10.1177/00045632241292432), [2022 homocystinuria review](https://jcp.bmj.com/content/75/11/744.full.pdf).

@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; HOMAIR_HBA1C_MODULE_APPENDED; SIX_ROOM_CROSSLINKS_ADDED; NO_CLINICAL_VALIDATION",
+  "status": "APPEND_ONLY; HOMAIR_HBA1C_MODULE_APPENDED; HOMOCYSTEINE_MODULE_APPENDED; SIX_ROOM_CROSSLINKS_ADDED; NO_CLINICAL_VALIDATION",
   "generated_on": "2026-12-09",
   "repository": {
     "name": "EkaDo-Ekasit/ekadonis-api",
@@ -1542,6 +1542,46 @@
       "source_type": "peer_reviewed_assay_comparability_study",
       "url": "https://pubmed.ncbi.nlm.nih.gov/40802520/",
       "scope": "Inter-assay variability across commercial insulin immunoassays and need for standardization."
+    },
+    {
+      "source_id": "SRC_HCY_REMT_GUIDELINE_2026",
+      "title": "First Revision of the Guidelines for the Diagnosis and Management of Remethylation Disorders",
+      "year": 2026,
+      "source_type": "clinical_guideline",
+      "url": "https://doi.org/10.1002/jimd.70177",
+      "scope": "Total homocysteine testing, specimen handling, follow-up analytes including methionine, folate, B12, holoTC, MMA and renal function in suspected remethylation disorders."
+    },
+    {
+      "source_id": "SRC_HCY_CV_REVIEW_2025",
+      "title": "Homocysteine in the Cardiovascular Setting: What to Know, What to Do, and What Not to Do",
+      "year": 2025,
+      "source_type": "peer_reviewed_review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12564181/",
+      "scope": "Cardiovascular mechanisms, clinical evidence, limits of homocysteine-lowering interventions and avoiding routine intervention in unselected populations."
+    },
+    {
+      "source_id": "SRC_MAYO_HCYSP_2026",
+      "title": "Mayo Clinic Laboratories: Homocysteine, Total, Plasma (HCYSP)",
+      "year": 2026,
+      "source_type": "clinical_laboratory_test_catalog",
+      "url": "https://www.mayocliniclabs.com/test-catalog/overview/80379",
+      "scope": "Clinical interpretation, vitamin B12/folate deficiency context, MMA, renal function, age, smoking, thyroid and medication influences; assay-specific reference information."
+    },
+    {
+      "source_id": "SRC_B12_BIOMARKER_REVIEW_2024",
+      "title": "The application and interpretation of laboratory biomarkers for the evaluation of vitamin B12 status",
+      "year": 2024,
+      "source_type": "peer_reviewed_review",
+      "url": "https://journals.sagepub.com/doi/10.1177/00045632241292432",
+      "scope": "Homocysteine metabolism, folate/B12/B6/B2 dependencies, pre-analytical separation and interpretive limitations."
+    },
+    {
+      "source_id": "SRC_HOMOCYSTINURIA_REVIEW_2022",
+      "title": "Homocystinuria diagnosis and management: it is not all classical",
+      "year": 2022,
+      "source_type": "peer_reviewed_review",
+      "url": "https://jcp.bmj.com/content/75/11/744.full.pdf",
+      "scope": "Differential diagnosis, inherited metabolic disorders, secondary causes, overlap of tHcy concentrations and clinical context."
     }
   ],
   "nodes": [
@@ -12718,6 +12758,544 @@
       },
       "metadata_completeness": "GOVERNANCE_NODE; NOT_A_BIOLOGICAL_OBSERVATION",
       "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:TOTAL_HOMOCYSTEINE",
+      "canonical_label": "TOTAL_HOMOCYSTEINE (tHcy)",
+      "legacy_local_id": "TOTAL_HOMOCYSTEINE",
+      "room_codes": [
+        "03",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_HCY_REMT_GUIDELINE_2026",
+        "SRC_MAYO_HCYSP_2026",
+        "SRC_B12_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "B",
+      "evidence_status": "CLINICAL_BIOMARKER; INTERPRET_WITH_SPECIMEN_AND_CLINICAL_CONTEXT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:METHIONINE_CYCLE",
+      "canonical_label": "METHIONINE–HOMOCYSTEINE CYCLE",
+      "legacy_local_id": "METHIONINE_CYCLE",
+      "room_codes": [
+        "01",
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_HCY_REMT_GUIDELINE_2026",
+        "SRC_HOMOCYSTINURIA_REVIEW_2022"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_LEVEL_ONLY_NOT_SAMPLE_SPECIFIC",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:REMETHYLATION_PATHWAY",
+      "canonical_label": "HOMOCYSTEINE REMETHYLATION PATHWAY",
+      "legacy_local_id": "REMETHYLATION_PATHWAY",
+      "room_codes": [
+        "01",
+        "03"
+      ],
+      "source_id": [
+        "SRC_HCY_REMT_GUIDELINE_2026",
+        "SRC_B12_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_LEVEL_ONLY_NOT_SAMPLE_SPECIFIC",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:TRANSSULFURATION_PATHWAY",
+      "canonical_label": "HOMOCYSTEINE TRANSSULFURATION PATHWAY",
+      "legacy_local_id": "TRANSSULFURATION_PATHWAY",
+      "room_codes": [
+        "01",
+        "03"
+      ],
+      "source_id": [
+        "SRC_HOMOCYSTINURIA_REVIEW_2022",
+        "SRC_B12_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_LEVEL_ONLY_NOT_SAMPLE_SPECIFIC",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:MTHFR",
+      "canonical_label": "METHYLENETETRAHYDROFOLATE REDUCTASE (MTHFR)",
+      "legacy_local_id": "MTHFR",
+      "room_codes": [
+        "01",
+        "03"
+      ],
+      "source_id": [
+        "SRC_B12_BIOMARKER_REVIEW_2024",
+        "SRC_HOMOCYSTINURIA_REVIEW_2022"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_LEVEL_ONLY_NOT_SAMPLE_SPECIFIC",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:MTR_METHIONINE_SYNTHASE",
+      "canonical_label": "METHIONINE SYNTHASE (MTR)",
+      "legacy_local_id": "MTR_METHIONINE_SYNTHASE",
+      "room_codes": [
+        "01",
+        "03"
+      ],
+      "source_id": [
+        "SRC_HCY_REMT_GUIDELINE_2026",
+        "SRC_B12_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_LEVEL_ONLY_NOT_SAMPLE_SPECIFIC",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:MTRR",
+      "canonical_label": "METHIONINE SYNTHASE REDUCTASE (MTRR)",
+      "legacy_local_id": "MTRR",
+      "room_codes": [
+        "01",
+        "03"
+      ],
+      "source_id": [
+        "SRC_HCY_REMT_GUIDELINE_2026",
+        "SRC_HOMOCYSTINURIA_REVIEW_2022"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_LEVEL_ONLY_NOT_SAMPLE_SPECIFIC",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:CBS",
+      "canonical_label": "CYSTATHIONINE BETA-SYNTHASE (CBS)",
+      "legacy_local_id": "CBS",
+      "room_codes": [
+        "01",
+        "03"
+      ],
+      "source_id": [
+        "SRC_HOMOCYSTINURIA_REVIEW_2022"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_LEVEL_ONLY_NOT_SAMPLE_SPECIFIC",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:FOLATE_5MTHF",
+      "canonical_label": "FOLATE / 5-METHYLTETRAHYDROFOLATE",
+      "legacy_local_id": "FOLATE_5MTHF",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_HCY_REMT_GUIDELINE_2026",
+        "SRC_B12_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_LEVEL_ONLY_NOT_SAMPLE_SPECIFIC",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:VITAMIN_B12",
+      "canonical_label": "VITAMIN B12 / COBALAMIN",
+      "legacy_local_id": "VITAMIN_B12",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_HCY_REMT_GUIDELINE_2026",
+        "SRC_MAYO_HCYSP_2026",
+        "SRC_B12_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_LEVEL_ONLY_NOT_SAMPLE_SPECIFIC",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:VITAMIN_B6",
+      "canonical_label": "VITAMIN B6 / PYRIDOXAL PHOSPHATE",
+      "legacy_local_id": "VITAMIN_B6",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_B12_BIOMARKER_REVIEW_2024",
+        "SRC_HOMOCYSTINURIA_REVIEW_2022"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_LEVEL_ONLY_NOT_SAMPLE_SPECIFIC",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:VITAMIN_B2",
+      "canonical_label": "VITAMIN B2 / RIBOFLAVIN",
+      "legacy_local_id": "VITAMIN_B2",
+      "room_codes": [
+        "03"
+      ],
+      "source_id": [
+        "SRC_B12_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_LEVEL_ONLY_NOT_SAMPLE_SPECIFIC",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:METHYLMALONIC_ACID",
+      "canonical_label": "METHYLMALONIC ACID (MMA)",
+      "legacy_local_id": "METHYLMALONIC_ACID",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_HCY_REMT_GUIDELINE_2026",
+        "SRC_MAYO_HCYSP_2026"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_LEVEL_ONLY_NOT_SAMPLE_SPECIFIC",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:HCY_SPECIMEN_HANDLING",
+      "canonical_label": "TOTAL HOMOCYSTEINE SPECIMEN HANDLING",
+      "legacy_local_id": "HCY_SPECIMEN_HANDLING",
+      "room_codes": [
+        "03",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_HCY_REMT_GUIDELINE_2026",
+        "SRC_B12_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "B",
+      "evidence_status": "PREANALYTICAL_REQUIREMENT; LABORATORY_METHOD_SPECIFIC",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:HYPERHOMOCYSTEINEMIA_SECONDARY_CAUSES",
+      "canonical_label": "SECONDARY HYPERHOMOCYSTEINEMIA CONTEXT",
+      "legacy_local_id": "HYPERHOMOCYSTEINEMIA_SECONDARY_CAUSES",
+      "room_codes": [
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_MAYO_HCYSP_2026",
+        "SRC_HOMOCYSTINURIA_REVIEW_2022"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_LEVEL_ONLY_NOT_SAMPLE_SPECIFIC",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:HOMOCYSTINURIA_INHERITED_DISORDERS",
+      "canonical_label": "INHERITED HOMOCYSTEINE METABOLISM DISORDERS",
+      "legacy_local_id": "HOMOCYSTINURIA_INHERITED_DISORDERS",
+      "room_codes": [
+        "01",
+        "05"
+      ],
+      "source_id": [
+        "SRC_HCY_REMT_GUIDELINE_2026",
+        "SRC_HOMOCYSTINURIA_REVIEW_2022"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_LEVEL_ONLY_NOT_SAMPLE_SPECIFIC",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:HCY_CARDIOVASCULAR_EVIDENCE",
+      "canonical_label": "HOMOCYSTEINE CARDIOVASCULAR EVIDENCE CONTEXT",
+      "legacy_local_id": "HCY_CARDIOVASCULAR_EVIDENCE",
+      "room_codes": [
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_HCY_CV_REVIEW_2025"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "ASSOCIATION_AND_MECHANISTIC_EVIDENCE; INTERVENTION_BENEFIT_NOT_ESTABLISHED_IN_UNSELECTED_POPULATIONS",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:HOMOCYSTEINE_MITOCHONDRIAL_IDENTITY_FIREWALL",
+      "canonical_label": "HOMOCYSTEINE_IS_NOT_MDP_OR_EV_CARGO; NO_MITOCHONDRIAL_ORIGIN_INFERENCE",
+      "legacy_local_id": "HOMOCYSTEINE_MITOCHONDRIAL_IDENTITY_FIREWALL",
+      "room_codes": [
+        "02",
+        "04"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PROJECT_SCOPE_FIREWALL_NOT_A_BIOLOGICAL_CLAIM",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "GOVERNANCE_NODE; NOT_A_BIOLOGICAL_OBSERVATION",
+      "species": "Homo sapiens"
     }
   ],
   "relationships": [
@@ -18985,6 +19563,323 @@
         "General model or guideline relationship only; not patient-specific evidence or direct causality."
       ],
       "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:HCY001",
+      "from": "TOTAL_HOMOCYSTEINE",
+      "to": "METHIONINE_CYCLE",
+      "relation_type": "BIOMARKER_OF_METHIONINE_CYCLE_STATUS",
+      "normalized_relation_type": "BIOMARKER_OF_METHIONINE_CYCLE_STATUS",
+      "source_id": [
+        "SRC_HCY_REMT_GUIDELINE_2026"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "GENERAL_LITERATURE_LEVEL; NOT_PATIENT_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Do not infer sample-specific causality or treatment effect from this relationship."
+      ],
+      "preserved_original": true,
+      "source_room": "03",
+      "from_node_id": "N001:NODE:TOTAL_HOMOCYSTEINE",
+      "to_node_ids": [
+        "N001:NODE:METHIONINE_CYCLE"
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:HCY002",
+      "from": "METHIONINE_CYCLE",
+      "to": "REMETHYLATION_PATHWAY",
+      "relation_type": "INCLUDES_RECYCLING_HOMOCYSTEINE_TO_METHIONINE",
+      "normalized_relation_type": "INCLUDES_RECYCLING_HOMOCYSTEINE_TO_METHIONINE",
+      "source_id": [
+        "SRC_HCY_REMT_GUIDELINE_2026"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "GENERAL_LITERATURE_LEVEL; NOT_PATIENT_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Do not infer sample-specific causality or treatment effect from this relationship."
+      ],
+      "preserved_original": true,
+      "source_room": "01",
+      "from_node_id": "N001:NODE:METHIONINE_CYCLE",
+      "to_node_ids": [
+        "N001:NODE:REMETHYLATION_PATHWAY"
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:HCY003",
+      "from": "METHIONINE_CYCLE",
+      "to": "TRANSSULFURATION_PATHWAY",
+      "relation_type": "INCLUDES_CATABOLIC_ROUTE_TOWARD_CYSTATHIONINE",
+      "normalized_relation_type": "INCLUDES_CATABOLIC_ROUTE_TOWARD_CYSTATHIONINE",
+      "source_id": [
+        "SRC_HOMOCYSTINURIA_REVIEW_2022"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "GENERAL_LITERATURE_LEVEL; NOT_PATIENT_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Do not infer sample-specific causality or treatment effect from this relationship."
+      ],
+      "preserved_original": true,
+      "source_room": "01",
+      "from_node_id": "N001:NODE:METHIONINE_CYCLE",
+      "to_node_ids": [
+        "N001:NODE:TRANSSULFURATION_PATHWAY"
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:HCY004",
+      "from": "MTHFR",
+      "to": "FOLATE_5MTHF",
+      "relation_type": "GENERATES_5_METHYLTETRAHYDROFOLATE_FOR_REMETHYLATION",
+      "normalized_relation_type": "GENERATES_5_METHYLTETRAHYDROFOLATE_FOR_REMETHYLATION",
+      "source_id": [
+        "SRC_B12_BIOMARKER_REVIEW_2024"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "GENERAL_LITERATURE_LEVEL; NOT_PATIENT_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Do not infer sample-specific causality or treatment effect from this relationship."
+      ],
+      "preserved_original": true,
+      "source_room": "03",
+      "from_node_id": "N001:NODE:MTHFR",
+      "to_node_ids": [
+        "N001:NODE:FOLATE_5MTHF"
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:HCY005",
+      "from": "MTR_METHIONINE_SYNTHASE",
+      "to": "VITAMIN_B12",
+      "relation_type": "REQUIRES_COBALAMIN_COFACTOR",
+      "normalized_relation_type": "REQUIRES_COBALAMIN_COFACTOR",
+      "source_id": [
+        "SRC_HCY_REMT_GUIDELINE_2026",
+        "SRC_B12_BIOMARKER_REVIEW_2024"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "GENERAL_LITERATURE_LEVEL; NOT_PATIENT_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Do not infer sample-specific causality or treatment effect from this relationship."
+      ],
+      "preserved_original": true,
+      "source_room": "03",
+      "from_node_id": "N001:NODE:MTR_METHIONINE_SYNTHASE",
+      "to_node_ids": [
+        "N001:NODE:VITAMIN_B12"
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:HCY006",
+      "from": "MTR_METHIONINE_SYNTHASE",
+      "to": "REMETHYLATION_PATHWAY",
+      "relation_type": "CATALYZES_HOMOCYSTEINE_REMETHYLATION_TO_METHIONINE",
+      "normalized_relation_type": "CATALYZES_HOMOCYSTEINE_REMETHYLATION_TO_METHIONINE",
+      "source_id": [
+        "SRC_HCY_REMT_GUIDELINE_2026"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "GENERAL_LITERATURE_LEVEL; NOT_PATIENT_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Do not infer sample-specific causality or treatment effect from this relationship."
+      ],
+      "preserved_original": true,
+      "source_room": "01",
+      "from_node_id": "N001:NODE:MTR_METHIONINE_SYNTHASE",
+      "to_node_ids": [
+        "N001:NODE:REMETHYLATION_PATHWAY"
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:HCY007",
+      "from": "MTRR",
+      "to": "MTR_METHIONINE_SYNTHASE",
+      "relation_type": "SUPPORTS_METHIONINE_SYNTHASE_COFACTOR_REGENERATION",
+      "normalized_relation_type": "SUPPORTS_METHIONINE_SYNTHASE_COFACTOR_REGENERATION",
+      "source_id": [
+        "SRC_HCY_REMT_GUIDELINE_2026"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "GENERAL_LITERATURE_LEVEL; NOT_PATIENT_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Do not infer sample-specific causality or treatment effect from this relationship."
+      ],
+      "preserved_original": true,
+      "source_room": "01",
+      "from_node_id": "N001:NODE:MTRR",
+      "to_node_ids": [
+        "N001:NODE:MTR_METHIONINE_SYNTHASE"
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:HCY008",
+      "from": "CBS",
+      "to": "TRANSSULFURATION_PATHWAY",
+      "relation_type": "INITIATES_TRANSSULFURATION_AND_REQUIRES_B6",
+      "normalized_relation_type": "INITIATES_TRANSSULFURATION_AND_REQUIRES_B6",
+      "source_id": [
+        "SRC_HOMOCYSTINURIA_REVIEW_2022"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "GENERAL_LITERATURE_LEVEL; NOT_PATIENT_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Do not infer sample-specific causality or treatment effect from this relationship."
+      ],
+      "preserved_original": true,
+      "source_room": "01",
+      "from_node_id": "N001:NODE:CBS",
+      "to_node_ids": [
+        "N001:NODE:TRANSSULFURATION_PATHWAY"
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:HCY009",
+      "from": "VITAMIN_B6",
+      "to": "TRANSSULFURATION_PATHWAY",
+      "relation_type": "COFACTOR_REQUIREMENT",
+      "normalized_relation_type": "COFACTOR_REQUIREMENT",
+      "source_id": [
+        "SRC_B12_BIOMARKER_REVIEW_2024"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "GENERAL_LITERATURE_LEVEL; NOT_PATIENT_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Do not infer sample-specific causality or treatment effect from this relationship."
+      ],
+      "preserved_original": true,
+      "source_room": "03",
+      "from_node_id": "N001:NODE:VITAMIN_B6",
+      "to_node_ids": [
+        "N001:NODE:TRANSSULFURATION_PATHWAY"
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:HCY010",
+      "from": "VITAMIN_B2",
+      "to": "MTHFR",
+      "relation_type": "RIBOFLAVIN_DEPENDENT_ENZYME_COFACTOR_CONTEXT",
+      "normalized_relation_type": "RIBOFLAVIN_DEPENDENT_ENZYME_COFACTOR_CONTEXT",
+      "source_id": [
+        "SRC_B12_BIOMARKER_REVIEW_2024"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "GENERAL_LITERATURE_LEVEL; NOT_PATIENT_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Do not infer sample-specific causality or treatment effect from this relationship."
+      ],
+      "preserved_original": true,
+      "source_room": "03",
+      "from_node_id": "N001:NODE:VITAMIN_B2",
+      "to_node_ids": [
+        "N001:NODE:MTHFR"
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:HCY011",
+      "from": "TOTAL_HOMOCYSTEINE",
+      "to": "METHYLMALONIC_ACID",
+      "relation_type": "COMBINED_INTERPRETATION_CAN_HELP_DISTINGUISH_B12_FROM_FOLATE_DEFICIENCY",
+      "normalized_relation_type": "COMBINED_INTERPRETATION_CAN_HELP_DISTINGUISH_B12_FROM_FOLATE_DEFICIENCY",
+      "source_id": [
+        "SRC_MAYO_HCYSP_2026"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "GENERAL_LITERATURE_LEVEL; NOT_PATIENT_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Do not infer sample-specific causality or treatment effect from this relationship."
+      ],
+      "preserved_original": true,
+      "source_room": "03",
+      "from_node_id": "N001:NODE:TOTAL_HOMOCYSTEINE",
+      "to_node_ids": [
+        "N001:NODE:METHYLMALONIC_ACID"
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:HCY012",
+      "from": "TOTAL_HOMOCYSTEINE",
+      "to": "HCY_SPECIMEN_HANDLING",
+      "relation_type": "PREANALYTICAL_SEPARATION_AND_COLD_STORAGE_AFFECT_RESULT",
+      "normalized_relation_type": "PREANALYTICAL_SEPARATION_AND_COLD_STORAGE_AFFECT_RESULT",
+      "source_id": [
+        "SRC_HCY_REMT_GUIDELINE_2026"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "GENERAL_LITERATURE_LEVEL; NOT_PATIENT_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Do not infer sample-specific causality or treatment effect from this relationship."
+      ],
+      "preserved_original": true,
+      "source_room": "03",
+      "from_node_id": "N001:NODE:TOTAL_HOMOCYSTEINE",
+      "to_node_ids": [
+        "N001:NODE:HCY_SPECIMEN_HANDLING"
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:HCY013",
+      "from": "TOTAL_HOMOCYSTEINE",
+      "to": "HYPERHOMOCYSTEINEMIA_SECONDARY_CAUSES",
+      "relation_type": "INTERPRET_WITH_RENAL_THYROID_NUTRITIONAL_AGE_SMOKING_AND_MEDICATION_CONTEXT",
+      "normalized_relation_type": "INTERPRET_WITH_RENAL_THYROID_NUTRITIONAL_AGE_SMOKING_AND_MEDICATION_CONTEXT",
+      "source_id": [
+        "SRC_MAYO_HCYSP_2026"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "GENERAL_LITERATURE_LEVEL; NOT_PATIENT_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Do not infer sample-specific causality or treatment effect from this relationship."
+      ],
+      "preserved_original": true,
+      "source_room": "05",
+      "from_node_id": "N001:NODE:TOTAL_HOMOCYSTEINE",
+      "to_node_ids": [
+        "N001:NODE:HYPERHOMOCYSTEINEMIA_SECONDARY_CAUSES"
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:HCY014",
+      "from": "TOTAL_HOMOCYSTEINE",
+      "to": "HOMOCYSTINURIA_INHERITED_DISORDERS",
+      "relation_type": "MARKED_OR_PERSISTENT_ELEVATION_WITH_CLINICAL_FLAGS_PROMPTS_SPECIALIST_EVALUATION",
+      "normalized_relation_type": "MARKED_OR_PERSISTENT_ELEVATION_WITH_CLINICAL_FLAGS_PROMPTS_SPECIALIST_EVALUATION",
+      "source_id": [
+        "SRC_HCY_REMT_GUIDELINE_2026",
+        "SRC_HOMOCYSTINURIA_REVIEW_2022"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "GENERAL_LITERATURE_LEVEL; NOT_PATIENT_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Do not infer sample-specific causality or treatment effect from this relationship."
+      ],
+      "preserved_original": true,
+      "source_room": "05",
+      "from_node_id": "N001:NODE:TOTAL_HOMOCYSTEINE",
+      "to_node_ids": [
+        "N001:NODE:HOMOCYSTINURIA_INHERITED_DISORDERS"
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:HCY015",
+      "from": "TOTAL_HOMOCYSTEINE",
+      "to": "HCY_CARDIOVASCULAR_EVIDENCE",
+      "relation_type": "ASSOCIATED_WITH_CV_RISK_BUT_NOT_A_STANDALONE_CAUSAL_OR_TREATMENT_TARGET",
+      "normalized_relation_type": "ASSOCIATED_WITH_CV_RISK_BUT_NOT_A_STANDALONE_CAUSAL_OR_TREATMENT_TARGET",
+      "source_id": [
+        "SRC_HCY_CV_REVIEW_2025"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "GENERAL_LITERATURE_LEVEL; NOT_PATIENT_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Do not infer sample-specific causality or treatment effect from this relationship."
+      ],
+      "preserved_original": true,
+      "source_room": "05",
+      "from_node_id": "N001:NODE:TOTAL_HOMOCYSTEINE",
+      "to_node_ids": [
+        "N001:NODE:HCY_CARDIOVASCULAR_EVIDENCE"
+      ]
     }
   ],
   "audit_summary": {
@@ -19150,7 +20045,15 @@
       "rooms_updated": 6,
       "scientific_correction": "O2 originates from water oxidation; CO2 fixation is a distinct reaction network."
     },
-    "last_cycle": "N001-HYDROGEN-RESEARCH-SYSTEM-2026-12-08"
+    "last_cycle": "N001-HYDROGEN-RESEARCH-SYSTEM-2026-12-08",
+    "homocysteine_append": {
+      "date": "2026-12-09",
+      "nodes_added": 18,
+      "relationships_added": 15,
+      "sources_added": 5,
+      "room_crosslinks": 6,
+      "append_only": true
+    }
   },
   "hydrogen_validation_module": {
     "cycle_id": "N001-HYDROGEN-DATA-VALIDATION-2026-12-08",
@@ -19173,9 +20076,9 @@
     "rooms_updated": 6,
     "status": "CODE_AUTHORED; CI_NOT_YET_VERIFIED; NO_EXPERIMENTAL_DATA"
   },
-  "node_count": 354,
-  "relationship_count": 266,
-  "source_count": 179,
+  "node_count": 372,
+  "relationship_count": 281,
+  "source_count": 184,
   "argon_validation_module": {
     "cycle_id": "N001-ARGON-RESEARCH-2026-12-08",
     "engine": "research/mitochondria-vesicle-cell-time/n001_argon_data_validation.py",
@@ -19842,5 +20745,69 @@
       "SRC_INSULIN_ASSAY_STANDARDIZATION_2025_PMID40802520"
     ],
     "canonical_nodes_reused": true
+  },
+  "homocysteine_module": {
+    "record_id": "N001-HOMOCYSTEINE-SYSTEM-001",
+    "status": "SOURCE_ATTRIBUTED_RESEARCH_MODULE; SIX_ROOM_CROSSLINKS; NOT_CLINICALLY_VALIDATED",
+    "mode": "SIMULATION_ONLY",
+    "version": "NO_VERSION",
+    "rule": "ADD_MORE_NEVER_ERASE",
+    "paths": {
+      "json": "research/homocysteine/HOMOCYSTEINE_SYSTEM.json",
+      "readme": "research/homocysteine/README_HOMOCYSTEINE_SYSTEM.md"
+    },
+    "room_codes": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ],
+    "source_ids": [
+      "SRC_HCY_REMT_GUIDELINE_2026",
+      "SRC_HCY_CV_REVIEW_2025",
+      "SRC_MAYO_HCYSP_2026",
+      "SRC_B12_BIOMARKER_REVIEW_2024",
+      "SRC_HOMOCYSTINURIA_REVIEW_2022"
+    ],
+    "node_ids": [
+      "N001:NODE:TOTAL_HOMOCYSTEINE",
+      "N001:NODE:METHIONINE_CYCLE",
+      "N001:NODE:REMETHYLATION_PATHWAY",
+      "N001:NODE:TRANSSULFURATION_PATHWAY",
+      "N001:NODE:MTHFR",
+      "N001:NODE:MTR_METHIONINE_SYNTHASE",
+      "N001:NODE:MTRR",
+      "N001:NODE:CBS",
+      "N001:NODE:FOLATE_5MTHF",
+      "N001:NODE:VITAMIN_B12",
+      "N001:NODE:VITAMIN_B6",
+      "N001:NODE:VITAMIN_B2",
+      "N001:NODE:METHYLMALONIC_ACID",
+      "N001:NODE:HCY_SPECIMEN_HANDLING",
+      "N001:NODE:HYPERHOMOCYSTEINEMIA_SECONDARY_CAUSES",
+      "N001:NODE:HOMOCYSTINURIA_INHERITED_DISORDERS",
+      "N001:NODE:HCY_CARDIOVASCULAR_EVIDENCE",
+      "N001:NODE:HOMOCYSTEINE_MITOCHONDRIAL_IDENTITY_FIREWALL"
+    ],
+    "relationship_ids": [
+      "N001:REL:HCY001",
+      "N001:REL:HCY002",
+      "N001:REL:HCY003",
+      "N001:REL:HCY004",
+      "N001:REL:HCY005",
+      "N001:REL:HCY006",
+      "N001:REL:HCY007",
+      "N001:REL:HCY008",
+      "N001:REL:HCY009",
+      "N001:REL:HCY010",
+      "N001:REL:HCY011",
+      "N001:REL:HCY012",
+      "N001:REL:HCY013",
+      "N001:REL:HCY014",
+      "N001:REL:HCY015"
+    ],
+    "identity_firewall": "NOT_MDP; NOT_EV_CARGO; NO_MITOCHONDRIAL_ORIGIN_INFERENCE"
   }
 }
