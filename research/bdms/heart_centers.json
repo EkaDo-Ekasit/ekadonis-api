@@ -333,6 +333,27 @@
       "observed_at": "2026-12-07T18:57:58+07:00",
       "verification_status": "PUBLIC_OFFICIAL_PAGE_OBSERVED",
       "note": "Evidence supports public cardiac diagnostic services, not a separately named heart center."
+    },
+    {
+      "id": "BDMS-PYTP-HEART-001",
+      "name": "Phyathai Phaholyothin",
+      "brand": "Phyathai",
+      "region": "Bangkok",
+      "heart_status": "CONFIRMED_PUBLIC_HEART_SERVICE",
+      "services": [
+        "Heart center",
+        "Catheterization",
+        "Bypass surgery",
+        "Cardiology"
+      ],
+      "public_hours": null,
+      "public_contact": null,
+      "source_published_at": null,
+      "observed_at": "2026-12-09T08:39:54+07:00",
+      "sources": [
+        "https://www.phyathai.com/en/ppg/center?hospital=pyt2"
+      ],
+      "note": "Official Phyathai Phaholyothin center listing explicitly identifies Heart center services. Source publication date not stated."
     }
   ],
   "next_facility_selection": "Continue with the next official BDMS facility publishing a distinct heart center page; verify affiliation and scope before adding.",
