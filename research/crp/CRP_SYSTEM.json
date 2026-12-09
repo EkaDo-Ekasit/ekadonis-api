@@ -260,6 +260,33 @@
       ],
       "evidence_grade": "B",
       "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY"
+    },
+    {
+      "node_id": "N001:NODE:CARDIOVASCULAR_RISK_CONTEXT",
+      "canonical_label": "CARDIOVASCULAR_RISK_ASSESSMENT_CONTEXT",
+      "room_codes": [
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CRP_ACC_2025_HSCRP",
+        "SRC_CRP_AHA_HSCRP_TOOLKIT"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SELECTIVE_RISK_MODIFIER_CONTEXT; NOT_STANDALONE_DIAGNOSIS"
+    },
+    {
+      "node_id": "N001:NODE:CRP_ANALYTICAL_INTERFERENCE",
+      "canonical_label": "CRP_ASSAY_ANALYTICAL_INTERFERENCE_CONTEXT",
+      "room_codes": [
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CRP_ASSAY_INTERFERENCE_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "METHOD_DEPENDENT_ANALYTICAL_LIMITATIONS"
     }
   ],
   "relationships": [
@@ -400,7 +427,7 @@
     {
       "relationship_id": "N001:REL:CRP:013",
       "from": "HSCRP_ASSAY",
-      "to": "CARDIOVASCULAR_RISK",
+      "to": "CARDIOVASCULAR_RISK_CONTEXT",
       "relation_type": "SELECTIVE_RISK_MODIFIER_NOT_STANDALONE_DIAGNOSIS",
       "source_id": [
         "SRC_CRP_ACC_2025_HSCRP"
@@ -411,7 +438,7 @@
     {
       "relationship_id": "N001:REL:CRP:014",
       "from": "CRP_ASSAY",
-      "to": "ANALYTICAL_INTERFERENCE",
+      "to": "CRP_ANALYTICAL_INTERFERENCE",
       "relation_type": "MATRIX_HOOK_AND_NONSPECIFIC_REACTION_LIMITATIONS",
       "source_id": [
         "SRC_CRP_ASSAY_INTERFERENCE_2024"
