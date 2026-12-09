@@ -136,3 +136,11 @@ The heartbeat has `execution_authorized: false` and cannot authorize device acti
 - Map layers: genome/cis → chromatin → regulation → lineage/spatial niches → metabolism/ATP flux → cardiac structure/function.
 - Adds 2026 human fetal multiomic and spatial evidence; keeps postnatal mouse and hiPSC model evidence separately labelled.
 - Documentation/map source only; no raw-data graph computation or live sync.
+
+
+## Expanded Cardiogenesis Research Atlas — G01-TC-021 / RUN021
+
+- [Expanded 14-module research atlas](CARDIOGENESIS_EXPANDED_RESEARCH_ATLAS_RUN021_2026-12-09.md)
+- [System upgrade receipt](HEART_ROOM_SYSTEM_UPGRADE_G01_TC_021_2026-12-09.md)
+- Expands the initial four gene clusters into 14 research modules, including early human spatial multi-omics, fetal multiome niches, time-resolved CRISPR perturbation, valves, OFT, epicardium, coronary vasculature, conduction and bioenergetics.
+- Literature synthesis only; raw datasets not downloaded/reprocessed; causal graph not yet validated.
