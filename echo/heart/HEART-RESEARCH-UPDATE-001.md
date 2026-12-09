@@ -116,3 +116,12 @@ Scope: Isl1 pioneer-factor evidence, nucleosomal Ttn EMSA, Brg1/Smarca4–Baf60c
 - Scope: staged gene-regulatory trace from gastrulation through differentiated cardiac lineages; lineage ancestry separated from cell state/pseudotime.
 - New resources reconciled: MELA lineage atlas (mouse E7.5–E10.0) and Lázár et al. human spatial atlas (PCW5.5–14).
 - No gene-expression matrix was downloaded or analyzed in this run; no expression trend or causal edge is asserted.
+
+
+## Echo Symphony research append — G01-TC-019 / RUN019
+
+- Research record: [CARDIAC_CROSSLINKED_GENOME_REGULOME_ATP_NETWORK_RUN019_2026-12-09.md](CARDIAC_CROSSLINKED_GENOME_REGULOME_ATP_NETWORK_RUN019_2026-12-09.md)
+- System upgrade receipt: [HEART_ROOM_SYSTEM_UPGRADE_G01_TC_019_2026-12-09.md](HEART_ROOM_SYSTEM_UPGRADE_G01_TC_019_2026-12-09.md)
+- New cross-links: cardiac TF kernel ↔ cis-regulatory enhancers ↔ structural/electrical genes; PPARGC1A/ESRRA/NRF1-associated mitochondrial programs ↔ oxidative metabolism/ATP supply ↔ sarcomere and excitation–contraction function.
+- Stage/model boundaries retained; stem-cell metabolic maturation results are not assumed to be universal embryonic rules.
+- ATP simulation variables remain separate from measured ATP concentration/flux.
