@@ -1,0 +1,186 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/nebula/universal-room/room-manifest.schema.json",
+  "title": "NEBULA Universal Room Manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "room_id",
+    "project",
+    "repository",
+    "branch",
+    "state",
+    "purpose",
+    "authorization",
+    "sources",
+    "connectors",
+    "governance"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "room_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._-]{2,63}$"
+    },
+    "project": {
+      "const": "NEBULA N-001"
+    },
+    "repository": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$"
+    },
+    "branch": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 255
+    },
+    "state": {
+      "enum": [
+        "REGISTERED",
+        "READ_ONLY_AUDITED",
+        "WRITE_APPROVED",
+        "HOLD",
+        "DISCONNECTED"
+      ]
+    },
+    "purpose": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 500
+    },
+    "authorization": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "read",
+        "write",
+        "scope",
+        "evidence_ref"
+      ],
+      "properties": {
+        "read": {
+          "type": "boolean"
+        },
+        "write": {
+          "type": "boolean"
+        },
+        "scope": {
+          "enum": [
+            "NONE",
+            "ROOM_READ",
+            "ROOM_WRITE"
+          ]
+        },
+        "evidence_ref": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "maxItems": 20
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 50,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "source_id",
+          "kind",
+          "verification"
+        ],
+        "properties": {
+          "source_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 255
+          },
+          "kind": {
+            "enum": [
+              "GITHUB_FILE",
+              "PUBLIC_URL",
+              "USER_PROVIDED",
+              "DISCUSSION_THREAD",
+              "CONNECTOR_RECORD",
+              "UNKNOWN"
+            ]
+          },
+          "verification": {
+            "enum": [
+              "SOURCE_VERIFIED",
+              "GITHUB_OBSERVED",
+              "USER_REPORTED",
+              "PENDING",
+              "NOT_QUERIED",
+              "HOLD"
+            ]
+          },
+          "uri": {
+            "type": "string",
+            "maxLength": 2048
+          }
+        }
+      }
+    },
+    "connectors": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "GMAIL",
+          "OUTLOOK_EMAIL",
+          "SLACK",
+          "DATA",
+          "BINANCE",
+          "SKYSCANNER",
+          "FLIGHT_NETWORK",
+          "SUPABASE",
+          "GITHUB",
+          "VERCEL",
+          "GOOGLE_CALENDAR",
+          "APPLE_MUSIC",
+          "SPOTIFY",
+          "PUBLIC_EQUITY_INVESTING",
+          "BOOKING_COM",
+          "TRIP_COM",
+          "PRODUCT_DESIGN"
+        ]
+      }
+    },
+    "governance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mode",
+        "version",
+        "change_policy",
+        "unknown_source",
+        "pdpa_zero_store"
+      ],
+      "properties": {
+        "mode": {
+          "const": "SIMULATION_ONLY"
+        },
+        "version": {
+          "const": "NO_VERSION"
+        },
+        "change_policy": {
+          "const": "ADD_MORE_NEVER_ERASE"
+        },
+        "unknown_source": {
+          "const": "HOLD"
+        },
+        "pdpa_zero_store": {
+          "const": true
+        }
+      }
+    }
+  }
+}
