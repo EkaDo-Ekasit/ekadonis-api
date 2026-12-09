@@ -1,0 +1,181 @@
+{
+  "schema": "N001_BIOLOGY_SYSTEM_MODULE",
+  "record_id": "N001-PARASYMPATHETIC-SYSTEM-20261209",
+  "date": "2026-12-09",
+  "project": "NEBULA N-001",
+  "root": "1co-TGPSC-Hold",
+  "concept": "PARASYMPATHETIC SYSTEM",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "status": "LITERATURE_SYNTHESIS_STAGED_FOR_REVIEW",
+  "purpose": "Source-cited systems map of craniosacral parasympathetic anatomy, neurotransmission, organ effects, enteric integration, measurement limits and clinical safety boundaries.",
+  "anatomy": {
+    "outflow": [
+      "CN III: Edinger-Westphal → ciliary ganglion → pupil constriction/accommodation",
+      "CN VII: superior salivatory pathways → pterygopalatine and submandibular ganglia → lacrimal and salivary secretion",
+      "CN IX: inferior salivatory pathway → otic ganglion → parotid secretion",
+      "CN X (vagus): brainstem nuclei → intramural/periorgan ganglia → thoracic and much of abdominal viscera",
+      "S2–S4 pelvic splanchnic nerves: distal colon, rectum, bladder and pelvic organs"
+    ],
+    "organization": "Long preganglionic axons synapse in ganglia near or within target organs; short postganglionic axons innervate effector tissues.",
+    "caveat": "Parasympathetic distribution is craniosacral and organ-specific; it is not a uniform whole-body switch and is sparse in skin and skeletal muscle."
+  },
+  "neurotransmission": {
+    "preganglionic": "Acetylcholine (ACh) → neuronal nicotinic receptors in autonomic ganglia.",
+    "postganglionic": "ACh → muscarinic receptors at most parasympathetic effector junctions; receptor subtype and tissue context determine response.",
+    "integration": "Enteric circuits also use ACh, nitric oxide, serotonin and other transmitters; local enteric reflexes can operate semi-independently while receiving autonomic modulation."
+  },
+  "organMap": [
+    {
+      "organ": "Eye",
+      "effects": [
+        "miosis",
+        "ciliary muscle contraction/accommodation"
+      ]
+    },
+    {
+      "organ": "Lacrimal and salivary glands",
+      "effects": [
+        "secretion"
+      ]
+    },
+    {
+      "organ": "Heart",
+      "effects": [
+        "slows sinoatrial rate",
+        "slows AV nodal conduction; vagal effects are rapid and context-dependent"
+      ]
+    },
+    {
+      "organ": "Airways",
+      "effects": [
+        "bronchomotor and secretory modulation; effect depends on airway state and receptor context"
+      ]
+    },
+    {
+      "organ": "Upper GI and proximal colon",
+      "effects": [
+        "vagal modulation of motility, secretion and reflexes through enteric circuits"
+      ]
+    },
+    {
+      "organ": "Distal colon and rectum",
+      "effects": [
+        "pelvic parasympathetic contribution to motility and defecation reflexes"
+      ]
+    },
+    {
+      "organ": "Bladder",
+      "effects": [
+        "sacral parasympathetic pathways promote detrusor contraction during voiding"
+      ]
+    },
+    {
+      "organ": "Pelvic/reproductive organs",
+      "effects": [
+        "context-specific vascular, glandular and smooth-muscle effects"
+      ]
+    }
+  ],
+  "systemsPrinciples": [
+    "Parasympathetic and sympathetic outputs are continuously active and interact; they are not a binary on/off pair.",
+    "Dual innervation is common but not universal; organ responses are tissue- and receptor-specific.",
+    "The enteric nervous system contains local circuits that can function semi-independently and are modulated by vagal and sympathetic inputs.",
+    "Vagal afferent sensory traffic is not the same as parasympathetic efferent motor output; keep direction and pathway type explicit.",
+    "An organ-level response cannot be inferred from a single systemic proxy."
+  ],
+  "measurement": {
+    "HRV": "HRV indices can reflect respiratory modulation of cardiac vagal effects under controlled conditions, but are indirect and specific to cardiac pacemaker regulation.",
+    "limitations": [
+      "HRV is not a direct recording of vagal nerve traffic or absolute vagal tone.",
+      "HRV does not measure parasympathetic function of the gut, bladder or every organ.",
+      "Respiratory rate/depth, posture, time of day, recording length, ECG versus PPG, motion artifacts, age, fitness and medication affect interpretation.",
+      "LF/HF must not be treated as a direct sympathetic/parasympathetic balance meter."
+    ],
+    "recommendedMetadata": [
+      "signal modality (ECG/PPG)",
+      "recording duration and sampling",
+      "posture and time",
+      "respiratory rate/depth or acknowledged absence",
+      "artifact/ectopic-beat handling",
+      "medication and relevant context",
+      "metric definition and analysis window"
+    ]
+  },
+  "clinicalBoundary": {
+    "status": "EDUCATIONAL_RESEARCH_ONLY",
+    "rules": [
+      "No diagnosis or treatment recommendation from this module.",
+      "No claim that breathing, cold exposure, supplements, wearable scores or a single HRV value can safely 'activate' the whole parasympathetic system.",
+      "Vagus nerve stimulation (implanted or transcutaneous) is a clinical/research intervention; do not provide DIY electrical stimulation instructions.",
+      "Potential adverse effects and special-population/device considerations require clinician-led risk assessment; evidence differs by indication and stimulation method."
+    ]
+  },
+  "sourceRegister": [
+    {
+      "id": "SRC_ANS_ANATOMY_2025",
+      "type": "NCBI Bookshelf anatomy reference",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK539845/",
+      "scope": "Three ANS divisions, craniosacral parasympathetic outflow, ganglia and organ distribution."
+    },
+    {
+      "id": "SRC_ANS_PHYSIOLOGY_2023",
+      "type": "NCBI Bookshelf physiology reference",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK538516/",
+      "scope": "Cranial nerves III, VII, IX, X and sacral S2–S4 outflow."
+    },
+    {
+      "id": "SRC_GI_CONTROL_2026",
+      "type": "Physiological Reviews",
+      "url": "https://journals.physiology.org/doi/full/10.1152/physrev.00010.2025",
+      "scope": "Central, vagal, sympathetic and intrinsic enteric regulation of GI function."
+    },
+    {
+      "id": "SRC_GI_NEURAL_CONTROL",
+      "type": "NCBI Bookshelf physiology reference",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK545268/",
+      "scope": "Vagal and pelvic pathways and enteric motor-neuron integration."
+    },
+    {
+      "id": "SRC_HRV_GUIDELINE_2026",
+      "type": "AJP Heart and Circulatory Physiology guideline review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42495990/",
+      "scope": "HRV rigor, respiratory confounding, measurement limitations and warning against treating HRV as direct autonomic balance."
+    },
+    {
+      "id": "SRC_RSA_EXPERT_2025",
+      "type": "Nature Reviews Cardiology expert recommendation",
+      "url": "https://www.nature.com/articles/s41569-025-01160-z",
+      "scope": "Respiratory-linked heart-rate variation and cardiac vagal modulation."
+    },
+    {
+      "id": "SRC_VNS_REVIEW_2025",
+      "type": "Movement Disorders systematic review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41025609/",
+      "scope": "VNS mechanisms and evidence in movement disorders; clinical evidence is indication-specific."
+    },
+    {
+      "id": "SRC_TAVNS_REVIEW_2026",
+      "type": "Peer-reviewed review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13650984/",
+      "scope": "taVNS mechanisms, adverse effects and cautions in selected populations."
+    }
+  ],
+  "sourceLimitations": [
+    "Review and textbook synthesis; not a systematic review of every organ-specific intervention.",
+    "Evidence for VNS/taVNS varies by indication, device, protocol and population.",
+    "No patient-level data, wet-lab validation, clinical validation or device testing."
+  ],
+  "governance": [
+    "USER-PROVIDED != VERIFIED",
+    "UNKNOWN_SOURCE = HOLD",
+    "ASSOCIATION != CAUSATION",
+    "SIMULATION != BIOLOGICAL_EXECUTION",
+    "VERIFY_BEFORE_INTEGRATION",
+    "NO_PRIVATE_PAYLOADS_IN_GITHUB",
+    "NO_DEFAULT_BRANCH_WRITES",
+    "NO_MERGE_OR_DEPLOY_WITHOUT_SEPARATE_APPROVAL"
+  ],
+  "lineage": "New append-only module and room addenda on a feature branch; no existing room content replaced."
+}
