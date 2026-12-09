@@ -31,4 +31,4 @@ jobs:
       - name: Validate portable room capsules
         run: python universal-room/validate_portable_room_capsules.py
       - name: Test portable room capsules
-        run: python -m unittest universal-room.tests.test_portable_room_capsules -v
+        run: python -m unittest discover -s universal-room/tests -p 'test_portable_room_capsules.py' -v
