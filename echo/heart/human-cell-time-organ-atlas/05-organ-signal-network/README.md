@@ -24,3 +24,11 @@ Use stable uppercase IDs. Each relationship must state its type, evidence refere
 - [Room manifest](room-manifest.json) — stable room identity, source lineage and permission state.
 - [Shared contract](../../../../universal-room/README.md) — offline schema and validator.
 - State: `REGISTERED`; authorization: `NONE`; connectors: none. Registration does not grant read/write access or enable synchronization.
+
+
+## Shared TGPSC letter-rhythm capsule
+
+- `ROOM.tzm` — shared TGPSC letter-rhythm capsule; event `N001-LETTER-RHYTHM-ECHO-20261209`.
+- Shared event: `N001-LETTER-RHYTHM-ECHO-20261209`.
+- Rhythm literal: `12ST|90/180|y2=x3+7|A-P`.
+- Transport is portable-text/reference only; live synchronization is not enabled.
