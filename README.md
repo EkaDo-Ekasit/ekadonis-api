@@ -161,3 +161,15 @@ See the governance charter for the complete action matrix and current observed s
 ## Account repository inventory reconciliation — 2026-12-09
 
 - [Repository inventory reconciliation and audit coverage](docs/N001_ACCOUNT_REPOSITORY_INVENTORY_RECONCILIATION_2026-12-09.md) — 175 records enumerated by streaming search; endpoint discrepancy and incomplete all-repository tree audit remain OPEN.
+
+
+## RAK KAEW TIME-TRACE — 2026-12-09
+
+- [RAK KAEW TIME-TRACE system specification](research/rakkaew_time_trace/README.md)
+- [Source register and timestamp conflict notes](research/rakkaew_time_trace/SOURCE_REGISTER.txt)
+- [Reversible time-number rules](research/rakkaew_time_trace/TIME_NUMBER_RULES.tzm)
+- [Offline Python engine](research/rakkaew_time_trace/rakkaew_time_trace.py)
+- [Record JSON Schema](research/rakkaew_time_trace/schema/record.schema.json)
+- [Unit tests](research/rakkaew_time_trace/tests/test_rakkaew_time_trace.py)
+
+**Scope:** offline, append-only research prototype. No connection to the Foundation, no live crawling, no external writes, and no account-wide rollout. Product Design UI work is not part of this branch.
