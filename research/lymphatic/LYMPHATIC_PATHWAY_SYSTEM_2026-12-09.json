@@ -630,7 +630,7 @@
       "from": "INTERSTITIAL_FLUID",
       "to": "LYMPHATIC_CAPILLARY",
       "to_node_ids": [
-        "N001:NODE:LYMPHATIC_CAPILLARY"
+        null
       ],
       "relation_type": "INTERSTITIAL_FLUID_ENTERS_INITIAL_LYMPHATIC_CAPILLARIES",
       "normalized_relation_type": "INTERSTITIAL_FLUID_ENTERS_INITIAL_LYMPHATIC_CAPILLARIES",
@@ -644,8 +644,7 @@
         "Structural relationship based on cited anatomy/physiology sources.",
         "No patient-specific, sample-specific, experimental or clinical validation is implied."
       ],
-      "preserved_original": true,
-      "from_node_id": "N001:NODE:INTERSTITIAL_FLUID"
+      "preserved_original": true
     },
     {
       "relationship_id": "N001:REL:LYMPHATIC:002",
@@ -653,7 +652,7 @@
       "from": "LYMPHATIC_CAPILLARY",
       "to": "COLLECTING_LYMPHATIC_VESSEL_WITH_VALVES",
       "to_node_ids": [
-        null
+        "N001:NODE:COLLECTING_LYMPHATIC_VESSEL"
       ],
       "relation_type": "INITIAL_CAPILLARIES_DRAIN_TO_COLLECTING_VESSELS",
       "normalized_relation_type": "INITIAL_CAPILLARIES_DRAIN_TO_COLLECTING_VESSELS",
@@ -667,8 +666,7 @@
         "Structural relationship based on cited anatomy/physiology sources.",
         "No patient-specific, sample-specific, experimental or clinical validation is implied."
       ],
-      "preserved_original": true,
-      "from_node_id": "N001:NODE:LYMPHATIC_CAPILLARY"
+      "preserved_original": true
     },
     {
       "relationship_id": "N001:REL:LYMPHATIC:003",
@@ -676,7 +674,7 @@
       "from": "COLLECTING_LYMPHATIC_VESSEL_WITH_VALVES",
       "to": "AFFERENT_LYMPHATIC_VESSEL_TO_NODE",
       "to_node_ids": [
-        null
+        "N001:NODE:AFFERENT_LYMPHATIC_VESSEL"
       ],
       "relation_type": "COLLECTING_VESSELS_DELIVER_LYMPH_TO_NODES",
       "normalized_relation_type": "COLLECTING_VESSELS_DELIVER_LYMPH_TO_NODES",
@@ -690,7 +688,8 @@
         "Structural relationship based on cited anatomy/physiology sources.",
         "No patient-specific, sample-specific, experimental or clinical validation is implied."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:COLLECTING_LYMPHATIC_VESSEL"
     },
     {
       "relationship_id": "N001:REL:LYMPHATIC:004",
@@ -698,7 +697,7 @@
       "from": "AFFERENT_LYMPHATIC_VESSEL_TO_NODE",
       "to": "LYMPH_NODE_FILTER_AND_IMMUNE_SURVEILLANCE",
       "to_node_ids": [
-        null
+        "N001:NODE:LYMPH_NODE"
       ],
       "relation_type": "AFFERENT_VESSELS_ENTER_LYMPH_NODES",
       "normalized_relation_type": "AFFERENT_VESSELS_ENTER_LYMPH_NODES",
@@ -712,7 +711,8 @@
         "Structural relationship based on cited anatomy/physiology sources.",
         "No patient-specific, sample-specific, experimental or clinical validation is implied."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:AFFERENT_LYMPHATIC_VESSEL"
     },
     {
       "relationship_id": "N001:REL:LYMPHATIC:005",
@@ -720,7 +720,7 @@
       "from": "LYMPH_NODE_FILTER_AND_IMMUNE_SURVEILLANCE",
       "to": "EFFERENT_LYMPHATIC_VESSEL_FROM_NODE",
       "to_node_ids": [
-        null
+        "N001:NODE:EFFERENT_LYMPHATIC_VESSEL"
       ],
       "relation_type": "EFFERENT_VESSELS_EXIT_FILTERED_LYMPH_FROM_NODES",
       "normalized_relation_type": "EFFERENT_VESSELS_EXIT_FILTERED_LYMPH_FROM_NODES",
@@ -734,7 +734,8 @@
         "Structural relationship based on cited anatomy/physiology sources.",
         "No patient-specific, sample-specific, experimental or clinical validation is implied."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:LYMPH_NODE"
     },
     {
       "relationship_id": "N001:REL:LYMPHATIC:006",
@@ -742,7 +743,7 @@
       "from": "EFFERENT_LYMPHATIC_VESSEL_FROM_NODE",
       "to": "LYMPHATIC_TRUNK_CONVERGING_DRAINAGE",
       "to_node_ids": [
-        null
+        "N001:NODE:LYMPHATIC_TRUNK"
       ],
       "relation_type": "EFFERENT_VESSELS_CONVERGE_INTO_LARGER_TRUNKS",
       "normalized_relation_type": "EFFERENT_VESSELS_CONVERGE_INTO_LARGER_TRUNKS",
@@ -756,7 +757,8 @@
         "Structural relationship based on cited anatomy/physiology sources.",
         "No patient-specific, sample-specific, experimental or clinical validation is implied."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:EFFERENT_LYMPHATIC_VESSEL"
     },
     {
       "relationship_id": "N001:REL:LYMPHATIC:007",
@@ -764,7 +766,7 @@
       "from": "CISTERNA_CHYLI_ABDOMINAL_LYMPHATIC_RESERVOIR",
       "to": "THORACIC_DUCT_MAIN_SYSTEMIC_LYMPH_RETURN",
       "to_node_ids": [
-        null
+        "N001:NODE:THORACIC_DUCT"
       ],
       "relation_type": "CISTERNA_CHYLI_CONTINUES_AS_THORACIC_DUCT",
       "normalized_relation_type": "CISTERNA_CHYLI_CONTINUES_AS_THORACIC_DUCT",
@@ -777,7 +779,8 @@
         "Structural relationship based on cited anatomy/physiology sources.",
         "No patient-specific, sample-specific, experimental or clinical validation is implied."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:CISTERNA_CHYLI"
     },
     {
       "relationship_id": "N001:REL:LYMPHATIC:008",
@@ -785,7 +788,7 @@
       "from": "THORACIC_DUCT_MAIN_SYSTEMIC_LYMPH_RETURN",
       "to": "LYMPHOVENOUS_JUNCTION_VENOUS_RETURN",
       "to_node_ids": [
-        null
+        "N001:NODE:LYMPHOVENOUS_JUNCTION"
       ],
       "relation_type": "THORACIC_DUCT_RETURNS_LYMPH_TO_LEFT_VENOUS_ANGLE_TYPICALLY",
       "normalized_relation_type": "THORACIC_DUCT_RETURNS_LYMPH_TO_LEFT_VENOUS_ANGLE_TYPICALLY",
@@ -798,7 +801,8 @@
         "Structural relationship based on cited anatomy/physiology sources.",
         "No patient-specific, sample-specific, experimental or clinical validation is implied."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:THORACIC_DUCT"
     },
     {
       "relationship_id": "N001:REL:LYMPHATIC:009",
@@ -806,7 +810,7 @@
       "from": "RIGHT_UPPER_QUADRANT_LYMPHATIC_TERRITORY",
       "to": "RIGHT_LYMPHATIC_DUCT_RIGHT_UPPER_QUADRANT_DRAINAGE",
       "to_node_ids": [
-        null
+        "N001:NODE:RIGHT_LYMPHATIC_DUCT"
       ],
       "relation_type": "RIGHT_UPPER_QUADRANT_DRAINS_TO_RIGHT_LYMPHATIC_DUCT",
       "normalized_relation_type": "RIGHT_UPPER_QUADRANT_DRAINS_TO_RIGHT_LYMPHATIC_DUCT",
@@ -819,7 +823,8 @@
         "Structural relationship based on cited anatomy/physiology sources.",
         "No patient-specific, sample-specific, experimental or clinical validation is implied."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:RIGHT_UPPER_QUADRANT_DRAINAGE"
     },
     {
       "relationship_id": "N001:REL:LYMPHATIC:010",
@@ -827,7 +832,7 @@
       "from": "RIGHT_LYMPHATIC_DUCT_RIGHT_UPPER_QUADRANT_DRAINAGE",
       "to": "LYMPHOVENOUS_JUNCTION_VENOUS_RETURN",
       "to_node_ids": [
-        null
+        "N001:NODE:LYMPHOVENOUS_JUNCTION"
       ],
       "relation_type": "RIGHT_LYMPHATIC_DUCT_RETURNS_LYMPH_TO_RIGHT_VENOUS_ANGLE",
       "normalized_relation_type": "RIGHT_LYMPHATIC_DUCT_RETURNS_LYMPH_TO_RIGHT_VENOUS_ANGLE",
@@ -840,7 +845,8 @@
         "Structural relationship based on cited anatomy/physiology sources.",
         "No patient-specific, sample-specific, experimental or clinical validation is implied."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:RIGHT_LYMPHATIC_DUCT"
     },
     {
       "relationship_id": "N001:REL:LYMPHATIC:011",
@@ -848,7 +854,7 @@
       "from": "SMALL_INTESTINAL_LACTEAL",
       "to": "CHYLE_DIETARY_LIPID_RICH_LYMPH",
       "to_node_ids": [
-        null
+        "N001:NODE:CHYLE"
       ],
       "relation_type": "LACTEALS_ABSORB_DIETARY_LIPIDS_AND_FORM_CHYLE",
       "normalized_relation_type": "LACTEALS_ABSORB_DIETARY_LIPIDS_AND_FORM_CHYLE",
@@ -862,7 +868,8 @@
         "Structural relationship based on cited anatomy/physiology sources.",
         "No patient-specific, sample-specific, experimental or clinical validation is implied."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:LACTEAL"
     },
     {
       "relationship_id": "N001:REL:LYMPHATIC:012",
@@ -870,7 +877,7 @@
       "from": "CHYLE_DIETARY_LIPID_RICH_LYMPH",
       "to": "CISTERNA_CHYLI_ABDOMINAL_LYMPHATIC_RESERVOIR",
       "to_node_ids": [
-        null
+        "N001:NODE:CISTERNA_CHYLI"
       ],
       "relation_type": "INTESTINAL_CHYLE_DRAINS_TOWARD_CISTERNA_CHYLI_AND_THORACIC_DUCT",
       "normalized_relation_type": "INTESTINAL_CHYLE_DRAINS_TOWARD_CISTERNA_CHYLI_AND_THORACIC_DUCT",
@@ -884,7 +891,8 @@
         "Structural relationship based on cited anatomy/physiology sources.",
         "No patient-specific, sample-specific, experimental or clinical validation is implied."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:CHYLE"
     },
     {
       "relationship_id": "N001:REL:LYMPHATIC:013",
@@ -892,7 +900,7 @@
       "from": "LYMPH_NODE_FILTER_AND_IMMUNE_SURVEILLANCE",
       "to": "ANTIGEN_AND_IMMUNE_CELL_TRAFFIC_VIA_LYMPH",
       "to_node_ids": [
-        null
+        "N001:NODE:LYMPH_IMMUNE_TRAFFIC"
       ],
       "relation_type": "LYMPH_NODES_SUPPORT_ANTIGEN_PRESENTATION_AND_IMMUNE_CELL_TRAFFIC",
       "normalized_relation_type": "LYMPH_NODES_SUPPORT_ANTIGEN_PRESENTATION_AND_IMMUNE_CELL_TRAFFIC",
@@ -906,7 +914,8 @@
         "Structural relationship based on cited anatomy/physiology sources.",
         "No patient-specific, sample-specific, experimental or clinical validation is implied."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:LYMPH_NODE"
     },
     {
       "relationship_id": "N001:REL:LYMPHATIC:014",
@@ -914,7 +923,7 @@
       "from": "LYMPHATIC_ENDOTHELIAL_CELL_INTERFACE",
       "to": "INITIAL_LYMPHATIC_CAPILLARY",
       "to_node_ids": [
-        null
+        "N001:NODE:LYMPHATIC_CAPILLARY"
       ],
       "relation_type": "LYMPHATIC_ENDOTHELIUM_FORMS_INITIAL_CAPILLARY_INTERFACE",
       "normalized_relation_type": "LYMPHATIC_ENDOTHELIUM_FORMS_INITIAL_CAPILLARY_INTERFACE",
@@ -928,7 +937,8 @@
         "Structural relationship based on cited anatomy/physiology sources.",
         "No patient-specific, sample-specific, experimental or clinical validation is implied."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:LYMPHATIC_ENDOTHELIAL_CELL"
     },
     {
       "relationship_id": "N001:REL:LYMPHATIC:015",
@@ -936,7 +946,7 @@
       "from": "SKELETAL_MUSCLE_AND_RESPIRATORY_LYMPH_FLOW_ASSISTANCE",
       "to": "COLLECTING_LYMPHATIC_VESSEL_WITH_VALVES",
       "to_node_ids": [
-        null
+        "N001:NODE:COLLECTING_LYMPHATIC_VESSEL"
       ],
       "relation_type": "SKELETAL_MUSCLE_AND_RESPIRATORY_MOTION_ASSIST_LYMP_FLOW",
       "normalized_relation_type": "SKELETAL_MUSCLE_AND_RESPIRATORY_MOTION_ASSIST_LYMP_FLOW",
@@ -949,7 +959,8 @@
         "Structural relationship based on cited anatomy/physiology sources.",
         "No patient-specific, sample-specific, experimental or clinical validation is implied."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:LYMPH_FLOW_ASSISTANCE"
     },
     {
       "relationship_id": "N001:REL:LYMPHATIC:016",
@@ -957,7 +968,7 @@
       "from": "LYMPHATIC_CARGO_NOT_AUTOMATICALLY_EXTRACELLULAR_VESICLE_CARGO",
       "to": "LYMPH_NODE_FILTER_AND_IMMUNE_SURVEILLANCE",
       "to_node_ids": [
-        null
+        "N001:NODE:LYMPH_NODE"
       ],
       "relation_type": "LYMPH_TRANSPORT_AND_EXTRACELLULAR_VESICLE_CARGO_ARE_DISTINCT_EVIDENCE_CLASSES",
       "normalized_relation_type": "LYMPH_TRANSPORT_AND_EXTRACELLULAR_VESICLE_CARGO_ARE_DISTINCT_EVIDENCE_CLASSES",
@@ -971,7 +982,8 @@
         "Structural relationship based on cited anatomy/physiology sources.",
         "No patient-specific, sample-specific, experimental or clinical validation is implied."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:LYMPHATIC_EV_FIREWALL"
     }
   ],
   "sources": [
