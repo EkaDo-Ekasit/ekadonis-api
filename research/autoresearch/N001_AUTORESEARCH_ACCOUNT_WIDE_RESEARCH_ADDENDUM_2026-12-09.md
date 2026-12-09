@@ -236,3 +236,16 @@ music, calendar, purchase, message-send or database-write action was taken.
 - Ding et al. (2026), *Autonomous Research Agents: A Survey of AI Scientists
   and the Verification Gap*:
   https://arxiv.org/abs/2608.05179
+
+
+## 10. Structural validation run history
+- Run 48305849521 initially FAILED at the validator's baseline-state text
+  assertion. The artifact correctly states `Baseline run: NOT_EXECUTED`;
+  the validator expected a shorter wording and therefore produced a false
+  negative. The unit-test step was skipped because the validator step failed.
+- The validator assertion was corrected to check the exact documented state.
+  The original failure is preserved as test history; no research result or
+  source record was changed.
+- A subsequent exact-head run is required before recording structural
+  validation as PASS. This software check does not execute a baseline
+  experiment or promote scientific evidence.
