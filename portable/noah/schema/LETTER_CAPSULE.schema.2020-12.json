@@ -1,0 +1,213 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/n001/noah/letter-capsule.schema.json",
+  "title": "N001 NOAH Letter Capsule",
+  "description": "Structural contract only; schema validity does not establish source truth, permission, or scientific validity.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "capsule_id",
+    "original_title",
+    "source_reference",
+    "payload_type",
+    "created_at",
+    "verification_state",
+    "handling_state",
+    "provenance"
+  ],
+  "properties": {
+    "capsule_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$"
+    },
+    "original_title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 500
+    },
+    "source_reference": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2000
+    },
+    "payload_type": {
+      "enum": [
+        "TEXT_LETTER",
+        "RESEARCH_NOTE",
+        "SOURCE_RECORD",
+        "SIMULATION_MODULE",
+        "PORTABLE_INDEX",
+        "OTHER"
+      ]
+    },
+    "media_type": {
+      "type": "string",
+      "maxLength": 160
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "verification_state": {
+      "enum": [
+        "VERIFIED",
+        "USER_PROVIDED_UNVERIFIED",
+        "UNKNOWN_SOURCE_HOLD",
+        "DISPUTED"
+      ]
+    },
+    "handling_state": {
+      "enum": [
+        "READY",
+        "HOLD",
+        "SEALED",
+        "IN_TRANSIT_SIMULATION",
+        "RECEIVED",
+        "ARCHIVED"
+      ]
+    },
+    "privacy_classification": {
+      "enum": [
+        "PUBLIC",
+        "INTERNAL",
+        "CONFIDENTIAL",
+        "RESTRICTED",
+        "UNKNOWN"
+      ],
+      "default": "UNKNOWN"
+    },
+    "payload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "INLINE_TEXT",
+            "REPOSITORY_PATH",
+            "EXTERNAL_REFERENCE",
+            "OMITTED"
+          ]
+        },
+        "value": {
+          "type": "string",
+          "maxLength": 1000000
+        },
+        "byte_length": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "digest": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "algorithm",
+            "value",
+            "computed_at"
+          ],
+          "properties": {
+            "algorithm": {
+              "enum": [
+                "sha256",
+                "sha512"
+              ]
+            },
+            "value": {
+              "type": "string",
+              "pattern": "^[A-Fa-f0-9]+$"
+            },
+            "computed_at": {
+              "type": "string",
+              "format": "date-time"
+            }
+          }
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "asserted_by",
+        "assessment_state"
+      ],
+      "properties": {
+        "asserted_by": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "source_agent": {
+          "type": "string",
+          "maxLength": 256
+        },
+        "activity_id": {
+          "type": "string",
+          "maxLength": 256
+        },
+        "derived_from": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "assessment_state": {
+          "enum": [
+            "NOT_ASSESSED",
+            "USER_ASSERTED",
+            "SOURCE_LOCATED",
+            "INDEPENDENTLY_VERIFIED",
+            "DISPUTED"
+          ]
+        }
+      }
+    },
+    "authorization": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "requested_rooms": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "M01",
+              "M02",
+              "M03",
+              "M04",
+              "M05",
+              "M06"
+            ]
+          }
+        },
+        "decision": {
+          "enum": [
+            "NOT_REQUESTED",
+            "PENDING",
+            "ALLOW",
+            "DENY",
+            "HOLD"
+          ]
+        },
+        "decision_reference": {
+          "type": "string",
+          "maxLength": 1000
+        }
+      }
+    },
+    "tags": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "maxLength": 100
+      }
+    }
+  }
+}
