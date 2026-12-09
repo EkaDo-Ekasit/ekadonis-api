@@ -65,3 +65,7 @@ This commit creates a dedicated atlas room on `n001-bridge-live`. It does not re
 ## Additional organ-domain module
 
 - [09 — Human Large Intestine Knowledge Atlas](./09-large-intestine-atlas/README.md): cecum/colon/rectum/anal canal anatomy, crypt epithelial cells, two-layer mucus barrier, water/electrolyte and SCFA transport, microbiota and motility. Additive; earlier rooms and organ atlases remain preserved.
+
+## Additional organ-domain module
+
+- [10 — Human Kidney Tissue Knowledge Atlas](./10-kidney-atlas/README.md): renal cortex/medulla, nephron segments, glomerular filtration barrier, tubular cell populations, renal microvasculature, interstitium, immune niches and collecting system. Additive; six shared rooms and prior organ atlases remain preserved.
