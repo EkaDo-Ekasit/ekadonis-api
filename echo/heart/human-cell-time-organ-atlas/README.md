@@ -53,3 +53,10 @@ Original owner payload is retained in the initial event record. Additions must b
 ## Scope of this GitHub update
 
 This commit creates a dedicated atlas room on `n001-bridge-live`. It does not rewrite every unrelated repository room, deploy a service, start a biological process, modify Supabase, send external messages, or change `main`.
+
+
+## RUN023 — Whole-organism Symphony
+
+- [Audit and map](../ORGAN_SYSTEM_SYMPHONY_AUDIT_RUN023_2026-12-09.md)
+- This root coordinates six room responsibilities with heart–lung, heart–kidney, heart–brain, heart–liver, gut–liver–heart, bone–kidney–heart, immune/lymphatic and muscle/adipose–heart axes.
+- Preserve domain firewalls and edge provenance; reconciliation gaps are documented, not auto-repaired.
