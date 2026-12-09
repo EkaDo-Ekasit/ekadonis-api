@@ -173,7 +173,7 @@
       "from": "COLLECTING_LYMPHATIC_VESSEL_WITH_VALVES",
       "to": "AFFERENT_LYMPHATIC_VESSEL_TO_NODE",
       "to_node_ids": [
-        null
+        "N001:NODE:AFFERENT_LYMPHATIC_VESSEL"
       ],
       "relation_type": "COLLECTING_VESSELS_DELIVER_LYMPH_TO_NODES",
       "normalized_relation_type": "COLLECTING_VESSELS_DELIVER_LYMPH_TO_NODES",
@@ -187,7 +187,8 @@
         "Structural relationship based on cited anatomy/physiology sources.",
         "No patient-specific, sample-specific, experimental or clinical validation is implied."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:COLLECTING_LYMPHATIC_VESSEL"
     },
     {
       "relationship_id": "N001:REL:LYMPHATIC:005",
@@ -195,7 +196,7 @@
       "from": "LYMPH_NODE_FILTER_AND_IMMUNE_SURVEILLANCE",
       "to": "EFFERENT_LYMPHATIC_VESSEL_FROM_NODE",
       "to_node_ids": [
-        null
+        "N001:NODE:EFFERENT_LYMPHATIC_VESSEL"
       ],
       "relation_type": "EFFERENT_VESSELS_EXIT_FILTERED_LYMPH_FROM_NODES",
       "normalized_relation_type": "EFFERENT_VESSELS_EXIT_FILTERED_LYMPH_FROM_NODES",
@@ -209,7 +210,8 @@
         "Structural relationship based on cited anatomy/physiology sources.",
         "No patient-specific, sample-specific, experimental or clinical validation is implied."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:LYMPH_NODE"
     },
     {
       "relationship_id": "N001:REL:LYMPHATIC:013",
@@ -217,7 +219,7 @@
       "from": "LYMPH_NODE_FILTER_AND_IMMUNE_SURVEILLANCE",
       "to": "ANTIGEN_AND_IMMUNE_CELL_TRAFFIC_VIA_LYMPH",
       "to_node_ids": [
-        null
+        "N001:NODE:LYMPH_IMMUNE_TRAFFIC"
       ],
       "relation_type": "LYMPH_NODES_SUPPORT_ANTIGEN_PRESENTATION_AND_IMMUNE_CELL_TRAFFIC",
       "normalized_relation_type": "LYMPH_NODES_SUPPORT_ANTIGEN_PRESENTATION_AND_IMMUNE_CELL_TRAFFIC",
@@ -231,7 +233,8 @@
         "Structural relationship based on cited anatomy/physiology sources.",
         "No patient-specific, sample-specific, experimental or clinical validation is implied."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:LYMPH_NODE"
     },
     {
       "relationship_id": "N001:REL:LYMPHATIC:015",
@@ -239,7 +242,7 @@
       "from": "SKELETAL_MUSCLE_AND_RESPIRATORY_LYMPH_FLOW_ASSISTANCE",
       "to": "COLLECTING_LYMPHATIC_VESSEL_WITH_VALVES",
       "to_node_ids": [
-        null
+        "N001:NODE:COLLECTING_LYMPHATIC_VESSEL"
       ],
       "relation_type": "SKELETAL_MUSCLE_AND_RESPIRATORY_MOTION_ASSIST_LYMP_FLOW",
       "normalized_relation_type": "SKELETAL_MUSCLE_AND_RESPIRATORY_MOTION_ASSIST_LYMP_FLOW",
@@ -252,7 +255,8 @@
         "Structural relationship based on cited anatomy/physiology sources.",
         "No patient-specific, sample-specific, experimental or clinical validation is implied."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:LYMPH_FLOW_ASSISTANCE"
     }
   ],
   "source_ids": [
