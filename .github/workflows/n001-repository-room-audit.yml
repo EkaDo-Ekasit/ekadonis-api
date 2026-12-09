@@ -1,0 +1,29 @@
+name: N001 Repository Room Audit
+on:
+  pull_request:
+    paths:
+      - "**/*.py"
+      - "**/*.txt"
+      - "**/*.md"
+      - "**/*.tzm"
+      - "**/*.html"
+      - "scripts/n001_repository_room_audit.py"
+      - "tests/test_n001_repository_room_audit.py"
+      - ".github/workflows/n001-repository-room-audit.yml"
+  push:
+    branches:
+      - "n001-repo-room-audit-20261209"
+permissions:
+  contents: read
+jobs:
+  read-only-room-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run offline room audit
+        run: python scripts/n001_repository_room_audit.py --json
+      - name: Run auditor tests
+        run: python -m unittest tests.test_n001_repository_room_audit -v
