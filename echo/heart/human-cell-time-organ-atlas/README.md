@@ -53,3 +53,11 @@ Original owner payload is retained in the initial event record. Additions must b
 ## Scope of this GitHub update
 
 This commit creates a dedicated atlas room on `n001-bridge-live`. It does not rewrite every unrelated repository room, deploy a service, start a biological process, modify Supabase, send external messages, or change `main`.
+
+
+## Shared TGPSC letter-rhythm capsule
+
+- `ROOM.tzm` — atlas-root capsule, linked to the heart room and all six child rooms by one shared letter-rhythm event.
+- Shared event: `N001-LETTER-RHYTHM-ECHO-20261209`.
+- Rhythm literal: `12ST|90/180|y2=x3+7|A-P`.
+- Transport is portable-text/reference only; live synchronization is not enabled.
