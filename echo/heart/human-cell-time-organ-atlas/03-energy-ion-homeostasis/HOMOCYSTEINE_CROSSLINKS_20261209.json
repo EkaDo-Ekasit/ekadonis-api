@@ -532,8 +532,8 @@
       "relationship_id": "N001:REL:HCY007",
       "from": "MTRR",
       "to": "MTR_METHIONINE_SYNTHASE",
-      "relation_type": "SUPPORTS_METHIONINE_SYNTHASE_COFAC­TOR_REGENERATION",
-      "normalized_relation_type": "SUPPORTS_METHIONINE_SYNTHASE_COFAC­TOR_REGENERATION",
+      "relation_type": "SUPPORTS_METHIONINE_SYNTHASE_COFACTOR_REGENERATION",
+      "normalized_relation_type": "SUPPORTS_METHIONINE_SYNTHASE_COFACTOR_REGENERATION",
       "source_id": [
         "SRC_HCY_REMT_GUIDELINE_2026"
       ],
