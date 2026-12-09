@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "room_id": "atlas-organ-signal",
+  "project": "NEBULA N-001",
+  "repository": "EkaDo-Ekasit/ekadonis-api",
+  "branch": "n001-bridge-live",
+  "state": "REGISTERED",
+  "purpose": "Room contract registration for Organ–Signal Network. Metadata only; no live connector or runtime is enabled.",
+  "authorization": {
+    "read": false,
+    "write": false,
+    "scope": "NONE",
+    "evidence_ref": []
+  },
+  "sources": [
+    {
+      "source_id": "echo/heart/human-cell-time-organ-atlas/05-organ-signal-network/README.md",
+      "kind": "GITHUB_FILE",
+      "verification": "GITHUB_OBSERVED",
+      "uri": "https://github.com/EkaDo-Ekasit/ekadonis-api/blob/n001-bridge-live/echo/heart/human-cell-time-organ-atlas/05-organ-signal-network/README.md"
+    },
+    {
+      "source_id": "echo/heart/human-cell-time-organ-atlas/05-organ-signal-network/crosslinks.json",
+      "kind": "GITHUB_FILE",
+      "verification": "GITHUB_OBSERVED",
+      "uri": "https://github.com/EkaDo-Ekasit/ekadonis-api/blob/n001-bridge-live/echo/heart/human-cell-time-organ-atlas/05-organ-signal-network/crosslinks.json"
+    }
+  ],
+  "connectors": [],
+  "governance": {
+    "mode": "SIMULATION_ONLY",
+    "version": "NO_VERSION",
+    "change_policy": "ADD_MORE_NEVER_ERASE",
+    "unknown_source": "HOLD",
+    "pdpa_zero_store": true
+  }
+}

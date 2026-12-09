@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "room_id": "example-room-hold",
+  "project": "NEBULA N-001",
+  "repository": "OWNER/REPOSITORY",
+  "branch": "FEATURE-BRANCH",
+  "state": "HOLD",
+  "purpose": "Template only. Replace placeholders after repository, room purpose and permissions are verified.",
+  "authorization": {
+    "read": false,
+    "write": false,
+    "scope": "NONE",
+    "evidence_ref": []
+  },
+  "sources": [
+    {
+      "source_id": "UNKNOWN_SOURCE",
+      "kind": "UNKNOWN",
+      "verification": "HOLD"
+    }
+  ],
+  "connectors": [],
+  "governance": {
+    "mode": "SIMULATION_ONLY",
+    "version": "NO_VERSION",
+    "change_policy": "ADD_MORE_NEVER_ERASE",
+    "unknown_source": "HOLD",
+    "pdpa_zero_store": true
+  }
+}

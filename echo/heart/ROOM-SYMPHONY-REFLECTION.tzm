@@ -21,3 +21,30 @@ UNKNOWN_SOURCE=HOLD
 USER_PROVIDED=NOT_VERIFIED
 SECRETS=NEVER_COMMIT
 END=ROOM_MIRROR
+
+
+## TGPSC shared letter-rhythm echo — N001-LETTER-RHYTHM-ECHO-20261209
+ECHO_EVENT_ID=N001-LETTER-RHYTHM-ECHO-20261209
+ECHO_DATE=2026-12-09
+TIMEZONE=Asia/Bangkok
+ECHO_POL=12ST|90/180|y2=x3+7|A-P
+LETTER_SET=A-P
+LETTER_ORDER=ASCENDING
+BEAT_PATTERN=90/180
+PHASE_MARKER=12ST
+OFFSET_RULE=y2=x3+7
+SYNC_PEERS=heart-core,atlas-root,atlas-genome-epigenome,atlas-mitochondrial-peptide,atlas-energy-ion-homeostasis,atlas-organelle-vesicle,atlas-organ-signal,atlas-cell-time-aging
+SYNC_MODE=SHARED_EVENT_REFERENCE_ONLY
+TRANSPORT=PORTABLE_TEXT_ONLY
+ACK=RECEIPT_ONLY
+RECEIVER_STATE=HOLD_WAIT
+LIVE_SYNC=NOT_ENABLED
+VERSION=NO_VERSION
+MODE=SIMULATION_ONLY
+POLICY=ADD_MORE_NEVER_ERASE
+RHYTHM_SEMANTICS=USER_DEFINED_LITERAL; DO_NOT_INFER
+END=LETTER_RHYTHM_APPEND
+
+ROOM_ID=heart-core
+SEQUENCE=00/07
+SYNC_PEERS=heart-core,atlas-root,atlas-genome-epigenome,atlas-mitochondrial-peptide,atlas-energy-ion-homeostasis,atlas-organelle-vesicle,atlas-organ-signal,atlas-cell-time-aging
