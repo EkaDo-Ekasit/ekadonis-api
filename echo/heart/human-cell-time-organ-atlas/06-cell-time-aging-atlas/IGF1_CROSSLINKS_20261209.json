@@ -9,7 +9,7 @@
   "link_semantics": "LITERATURE_CONTEXT_OR_RESEARCH_HYPOTHESIS; NOT_AUTOMATIC_CAUSATION",
   "links": [
     {
-      "from": "IGF1_MEASUREMENT",
+      "from": "IGF1",
       "to": "AGE_ADJUSTED_REFERENCE_INTERVAL",
       "type": "AGE_ADJUSTED_LABORATORY_INTERPRETATION",
       "evidence_status": "CLINICAL_GUIDELINE_CONTEXT",
@@ -27,7 +27,7 @@
       ]
     },
     {
-      "from": "IGF1_MEASUREMENT",
+      "from": "IGF1",
       "to": "SAMPLE_COLLECTION_TIME",
       "type": "TEMPORAL_METADATA_REQUIREMENT",
       "evidence_status": "MEASUREMENT_CONTEXT_REQUIRED",
