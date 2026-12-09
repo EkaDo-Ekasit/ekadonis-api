@@ -10808,6 +10808,65 @@
       },
       "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
       "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:CARDIOVASCULAR_RISK_CONTEXT",
+      "canonical_label": "CARDIOVASCULAR_RISK_ASSESSMENT_CONTEXT",
+      "room_codes": [
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CRP_ACC_2025_HSCRP",
+        "SRC_CRP_AHA_HSCRP_TOOLKIT"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SELECTIVE_RISK_MODIFIER_CONTEXT; NOT_STANDALONE_DIAGNOSIS",
+      "legacy_local_id": "CARDIOVASCULAR_RISK_ASSESSMENT_CONTEXT",
+      "reference_genome": null,
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_PATIENT_OR_SAMPLE_DATA",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:CRP_ANALYTICAL_INTERFERENCE",
+      "canonical_label": "CRP_ASSAY_ANALYTICAL_INTERFERENCE_CONTEXT",
+      "room_codes": [
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CRP_ASSAY_INTERFERENCE_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "METHOD_DEPENDENT_ANALYTICAL_LIMITATIONS",
+      "legacy_local_id": "CRP_ASSAY_ANALYTICAL_INTERFERENCE_CONTEXT",
+      "reference_genome": null,
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_PATIENT_OR_SAMPLE_DATA",
+      "species": "Homo sapiens"
     }
   ],
   "relationships": [
@@ -15904,10 +15963,10 @@
       "relationship_id": "N001:REL:CRP:013",
       "source_room": "05",
       "from": "HIGH_SENSITIVITY_CRP_ASSAY",
-      "to": "CARDIOVASCULAR_RISK",
+      "to": "CARDIOVASCULAR_RISK_CONTEXT",
       "from_node_id": "N001:NODE:HSCRP_ASSAY",
       "to_node_ids": [
-        "N001:NODE:CARDIOVASCULAR_RISK"
+        "N001:NODE:CARDIOVASCULAR_RISK_CONTEXT"
       ],
       "relation_type": "SELECTIVE_RISK_MODIFIER_NOT_STANDALONE_DIAGNOSIS",
       "normalized_relation_type": "SELECTIVE_RISK_MODIFIER_NOT_STANDALONE_DIAGNOSIS",
@@ -15925,10 +15984,10 @@
       "relationship_id": "N001:REL:CRP:014",
       "source_room": "05",
       "from": "CONVENTIONAL_CRP_IMMUNOTURBIDIMETRIC_ASSAY",
-      "to": "ANALYTICAL_INTERFERENCE",
+      "to": "CRP_ANALYTICAL_INTERFERENCE",
       "from_node_id": "N001:NODE:CRP_ASSAY",
       "to_node_ids": [
-        "N001:NODE:ANALYTICAL_INTERFERENCE"
+        "N001:NODE:CRP_ANALYTICAL_INTERFERENCE"
       ],
       "relation_type": "MATRIX_HOOK_AND_NONSPECIFIC_REACTION_LIMITATIONS",
       "normalized_relation_type": "MATRIX_HOOK_AND_NONSPECIFIC_REACTION_LIMITATIONS",
@@ -16129,7 +16188,7 @@
     "rooms_updated": 6,
     "status": "CODE_AUTHORED; CI_NOT_YET_VERIFIED; NO_EXPERIMENTAL_DATA"
   },
-  "node_count": 297,
+  "node_count": 299,
   "relationship_count": 212,
   "source_count": 156,
   "argon_validation_module": {
