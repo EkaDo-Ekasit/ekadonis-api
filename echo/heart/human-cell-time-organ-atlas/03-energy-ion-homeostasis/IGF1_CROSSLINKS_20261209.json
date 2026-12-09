@@ -1,0 +1,79 @@
+{
+  "record_id": "N001-IGF1-ROOM-03-20261209",
+  "module_id": "N001-IGF1-SYSTEM-001",
+  "room_code": "03",
+  "room_name": "Energy & Ion Homeostasis",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "link_semantics": "LITERATURE_CONTEXT_OR_RESEARCH_HYPOTHESIS; NOT_AUTOMATIC_CAUSATION",
+  "links": [
+    {
+      "from": "IGF1R",
+      "to": "IRS_SHC_ADAPTORS",
+      "type": "RECEPTOR_TYROSINE_KINASE_SIGNALING",
+      "evidence_status": "SUPPORTED_BY_REVIEW",
+      "from_node_id": "N001:NODE:IGF1R",
+      "to_node_ids": [
+        "N001:NODE:IRS_SHC_ADAPTORS"
+      ],
+      "validation_status": "LITERATURE_LEVEL_ONLY",
+      "validation_notes": [
+        "IGF1R signaling recruits IRS and SHC adaptor proteins."
+      ],
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_IGF1_WERNER_2023",
+        "SRC_IGF1_NCBI_CHILDHOOD_GH_DISORDERS"
+      ]
+    },
+    {
+      "from": "IRS_SHC_ADAPTORS",
+      "to": "PI3K_AKT_MTOR",
+      "type": "PI3K_AKT_MTOR_SIGNALING_BRANCH",
+      "evidence_status": "SUPPORTED_BY_REVIEW",
+      "from_node_id": "N001:NODE:IRS_SHC_ADAPTORS",
+      "to_node_ids": [
+        "N001:NODE:PI3K_AKT_MTOR"
+      ],
+      "validation_status": "LITERATURE_LEVEL_ONLY",
+      "validation_notes": [
+        "Pathway context only; no cellular ATP flux or mTOR activity was measured in this project."
+      ],
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_IGF1_WERNER_2023"
+      ]
+    },
+    {
+      "from": "IGF1R",
+      "to": "RAS_RAF_MEK_ERK",
+      "type": "RAS_MAPK_SIGNALING_BRANCH",
+      "evidence_status": "SUPPORTED_BY_REVIEW",
+      "from_node_id": "N001:NODE:IGF1R",
+      "to_node_ids": [
+        "N001:NODE:RAS_RAF_MEK_ERK"
+      ],
+      "validation_status": "LITERATURE_LEVEL_ONLY",
+      "validation_notes": [
+        "Pathway context only; no sample-specific phosphorylation or pathway activation is asserted."
+      ],
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_IGF1_WERNER_2023"
+      ]
+    }
+  ],
+  "constraints": [
+    "No sample-specific activity or causal inference without direct data.",
+    "IGF1 is not an MDP and is not encoded by mitochondrial rRNA.",
+    "No clinical diagnosis, treatment or hormone manipulation advice."
+  ],
+  "sources": [
+    "SRC_IGF1_LE_ROITH_2021",
+    "SRC_IGF1_WERNER_2023",
+    "SRC_IGF1_NCBI_GH_PHYSIOLOGY",
+    "SRC_IGF1_ENDOCRINE_SOCIETY_ACROMEGALY_2014",
+    "SRC_IGF1_NCBI_CHILDHOOD_GH_DISORDERS"
+  ]
+}

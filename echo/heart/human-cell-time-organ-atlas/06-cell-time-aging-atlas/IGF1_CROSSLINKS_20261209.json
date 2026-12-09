@@ -1,0 +1,61 @@
+{
+  "record_id": "N001-IGF1-ROOM-06-20261209",
+  "module_id": "N001-IGF1-SYSTEM-001",
+  "room_code": "06",
+  "room_name": "Cell Time & Aging Atlas",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "link_semantics": "LITERATURE_CONTEXT_OR_RESEARCH_HYPOTHESIS; NOT_AUTOMATIC_CAUSATION",
+  "links": [
+    {
+      "from": "IGF1",
+      "to": "AGE_ADJUSTED_REFERENCE_INTERVAL",
+      "type": "AGE_ADJUSTED_LABORATORY_INTERPRETATION",
+      "evidence_status": "CLINICAL_GUIDELINE_CONTEXT",
+      "from_node_id": "N001:NODE:IGF1",
+      "to_node_ids": [
+        "N001:NODE:CHRONOLOGICAL_AGE"
+      ],
+      "validation_status": "REFERENCE_INTERVAL_REQUIRED; NOT_BIOLOGICAL_AGE_SCORE",
+      "validation_notes": [
+        "Interpret serum IGF-1 using assay- and age-appropriate reference intervals; one timepoint cannot establish a circadian rhythm or biological age."
+      ],
+      "evidence_grade": "A",
+      "source_id": [
+        "SRC_IGF1_ENDOCRINE_SOCIETY_ACROMEGALY_2014"
+      ]
+    },
+    {
+      "from": "IGF1",
+      "to": "SAMPLE_COLLECTION_TIME",
+      "type": "TEMPORAL_METADATA_REQUIREMENT",
+      "evidence_status": "MEASUREMENT_CONTEXT_REQUIRED",
+      "from_node_id": "N001:NODE:IGF1",
+      "to_node_ids": [
+        "N001:NODE:CIRCADIAN_TIME"
+      ],
+      "validation_status": "NO_RHYTHM_INFERENCE_FROM_SINGLE_TIMEPOINT",
+      "validation_notes": [
+        "Record collection timestamp, timezone, age, assay and reference interval; do not infer an IGF-1 circadian rhythm from one measurement."
+      ],
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_IGF1_LE_ROITH_2021",
+        "SRC_IGF1_ENDOCRINE_SOCIETY_ACROMEGALY_2014"
+      ]
+    }
+  ],
+  "constraints": [
+    "No sample-specific activity or causal inference without direct data.",
+    "IGF1 is not an MDP and is not encoded by mitochondrial rRNA.",
+    "No clinical diagnosis, treatment or hormone manipulation advice."
+  ],
+  "sources": [
+    "SRC_IGF1_LE_ROITH_2021",
+    "SRC_IGF1_WERNER_2023",
+    "SRC_IGF1_NCBI_GH_PHYSIOLOGY",
+    "SRC_IGF1_ENDOCRINE_SOCIETY_ACROMEGALY_2014",
+    "SRC_IGF1_NCBI_CHILDHOOD_GH_DISORDERS"
+  ]
+}

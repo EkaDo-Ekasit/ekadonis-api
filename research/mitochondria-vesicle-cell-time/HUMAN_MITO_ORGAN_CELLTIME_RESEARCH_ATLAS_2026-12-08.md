@@ -155,3 +155,8 @@ The dedicated module is [AMINO_ACID_BIOSYNTHESIS_ATLAS_2026-12-08.md](AMINO_ACID
 ## Append-only module: CO2 × Water Oxidation × O2 Evolution
 
 See [CO2_WATER_O2_PHOTOSYNTHESIS_ATLAS_2026-12-08.md](CO2_WATER_O2_PHOTOSYNTHESIS_ATLAS_2026-12-08.md) and its machine-readable JSON. Core correction: oxygenic photosynthesis releases O2 from water oxidation at PSII; CO2 is fixed by the Calvin–Benson cycle. These are distinct but energy-coupled reaction modules. This is a plant/algae/cyanobacteria branch, not a human-cell pathway.
+
+
+## Append-only module: IGF-1 Growth-Factor System (2026-12-09)
+
+See [N001 IGF-1 System](../igf1/README_IGF1_SYSTEM.md) and [machine-readable IGF-1 model](../igf1/IGF1_SYSTEM.json). The module distinguishes the nuclear IGF1 gene, IGF-1 peptide, GH-driven hepatic and local tissue production, IGFBP/ALS transport, IGF1R, and the PI3K-AKT-mTOR and RAS-MAPK branches. IGF-1 is not an MDP and is not assigned to MT-RNR1/MT-RNR2. Six room crosslinks are appended; room links are literature-context relationships, not proof of sample-specific activity or causality. Serum interpretation remains assay- and age-reference-dependent; no enhancement dosing, treatment, or clinical advice is included.

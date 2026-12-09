@@ -1,0 +1,62 @@
+{
+  "record_id": "N001-IGF1-ROOM-01-20261209",
+  "module_id": "N001-IGF1-SYSTEM-001",
+  "room_code": "01",
+  "room_name": "Genome & Epigenome Atlas",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "link_semantics": "LITERATURE_CONTEXT_OR_RESEARCH_HYPOTHESIS; NOT_AUTOMATIC_CAUSATION",
+  "links": [
+    {
+      "from": "GROWTH_HORMONE",
+      "to": "GHR_JAK2_STAT5_SIGNALING",
+      "type": "GH_RECEPTOR_AND_JAK2_STAT5_SIGNALING",
+      "evidence_status": "SUPPORTED_BY_NCBI_PHYSIOLOGY_AND_REVIEW",
+      "from_node_id": "N001:NODE:GROWTH_HORMONE",
+      "to_node_ids": [
+        "N001:NODE:GHR_JAK2_STAT5"
+      ],
+      "validation_status": "LITERATURE_LEVEL_ONLY",
+      "validation_notes": [
+        "GH/GHR/JAK2-STAT5 is an upstream regulatory context for IGF1 expression; no sample-specific expression is asserted."
+      ],
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_IGF1_NCBI_GH_PHYSIOLOGY",
+        "SRC_IGF1_NCBI_CHILDHOOD_GH_DISORDERS"
+      ]
+    },
+    {
+      "from": "GHR_JAK2_STAT5_SIGNALING",
+      "to": "IGF1_GENE",
+      "type": "TRANSCRIPTIONAL_REGULATION",
+      "evidence_status": "SUPPORTED_PATHWAY_CONTEXT",
+      "from_node_id": "N001:NODE:GHR_JAK2_STAT5",
+      "to_node_ids": [
+        "N001:NODE:IGF1_GENE"
+      ],
+      "validation_status": "LITERATURE_LEVEL_ONLY",
+      "validation_notes": [
+        "Keep nuclear IGF1 gene distinct from the circulating peptide and local tissue protein."
+      ],
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_IGF1_NCBI_GH_PHYSIOLOGY",
+        "SRC_IGF1_NCBI_CHILDHOOD_GH_DISORDERS"
+      ]
+    }
+  ],
+  "constraints": [
+    "No sample-specific activity or causal inference without direct data.",
+    "IGF1 is not an MDP and is not encoded by mitochondrial rRNA.",
+    "No clinical diagnosis, treatment or hormone manipulation advice."
+  ],
+  "sources": [
+    "SRC_IGF1_LE_ROITH_2021",
+    "SRC_IGF1_WERNER_2023",
+    "SRC_IGF1_NCBI_GH_PHYSIOLOGY",
+    "SRC_IGF1_ENDOCRINE_SOCIETY_ACROMEGALY_2014",
+    "SRC_IGF1_NCBI_CHILDHOOD_GH_DISORDERS"
+  ]
+}

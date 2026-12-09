@@ -1,0 +1,417 @@
+{
+  "schema": "N001_IGF1_SYSTEM",
+  "record_id": "N001-IGF1-SYSTEM-001",
+  "date": "2026-12-09",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "status": "SOURCE_ATTRIBUTED_RESEARCH_MODULE_SIX_ROOM_INTEGRATION_NOT_CLINICALLY_VALIDATED",
+  "original_terms_preserved": [
+    "iGF1",
+    "IGF1",
+    "Growth hormone"
+  ],
+  "normalized_terms": [
+    {
+      "original": "iGF1",
+      "normalized": "IGF1",
+      "meaning": "Insulin-like growth factor 1; spelling alias retained"
+    },
+    {
+      "original": "IGF1",
+      "normalized": "IGF1_GENE_AND_IGF1_PEPTIDE_DISTINCT",
+      "meaning": "Gene and translated peptide are separate entities"
+    },
+    {
+      "original": "Growth hormone",
+      "normalized": "GROWTH_HORMONE_GH",
+      "meaning": "Pituitary hormone upstream of hepatic and local IGF-1 production"
+    }
+  ],
+  "identity_firewall": {
+    "IGF1_is_mitochondrial_derived_peptide": false,
+    "IGF1_gene_genomic_origin": "NUCLEAR_GENOME_CHROMOSOME_12",
+    "IGF1_distinct_from": [
+      "IGF2",
+      "INSULIN",
+      "HUMANIN",
+      "SHLP1-6",
+      "MOTS-c"
+    ],
+    "no_shared_MDP_origin_or_receptor_assumption": true
+  },
+  "core_axis": [
+    "ANTERIOR_PITUITARY_GH",
+    "GHR_JAK2_STAT5",
+    "IGF1_GENE_TRANSCRIPTION",
+    "HEPATIC_AND_LOCAL_IGF1_PRODUCTION",
+    "IGFBP_TRANSPORT_AND_ALS_TERNARY_COMPLEX",
+    "IGF1R",
+    "IRS_SHC_ADAPTORS",
+    "PI3K_AKT_MTOR",
+    "RAS_RAF_MEK_ERK",
+    "NEGATIVE_FEEDBACK_TO_GH_AXIS"
+  ],
+  "nodes": [
+    {
+      "node_id": "N001:NODE:IGF1_GENE",
+      "canonical_label": "IGF1_GENE",
+      "room_codes": [
+        "01"
+      ],
+      "source_id": [
+        "SRC_IGF1_LE_ROITH_2021",
+        "SRC_IGF1_WERNER_2023",
+        "SRC_IGF1_NCBI_GH_PHYSIOLOGY"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_AUTHORITATIVE_REVIEW"
+    },
+    {
+      "node_id": "N001:NODE:GHR_JAK2_STAT5",
+      "canonical_label": "GHR_JAK2_STAT5_SIGNALING",
+      "room_codes": [
+        "01",
+        "05"
+      ],
+      "source_id": [
+        "SRC_IGF1_NCBI_GH_PHYSIOLOGY",
+        "SRC_IGF1_NCBI_CHILDHOOD_GH_DISORDERS"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_PATHWAY_CONTEXT"
+    },
+    {
+      "node_id": "N001:NODE:IGF1R",
+      "canonical_label": "IGF1_RECEPTOR",
+      "room_codes": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "source_id": [
+        "SRC_IGF1_LE_ROITH_2021",
+        "SRC_IGF1_WERNER_2023",
+        "SRC_IGF1_NCBI_CHILDHOOD_GH_DISORDERS"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_REVIEW"
+    },
+    {
+      "node_id": "N001:NODE:IGFBP_FAMILY",
+      "canonical_label": "IGF_BINDING_PROTEIN_FAMILY_1_TO_6",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [
+        "SRC_IGF1_LE_ROITH_2021",
+        "SRC_IGF1_NCBI_CHILDHOOD_GH_DISORDERS"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_REVIEW"
+    },
+    {
+      "node_id": "N001:NODE:IGFBP3",
+      "canonical_label": "IGFBP3",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [
+        "SRC_IGF1_LE_ROITH_2021",
+        "SRC_IGF1_WERNER_2023"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_REVIEW"
+    },
+    {
+      "node_id": "N001:NODE:ACID_LABILE_SUBUNIT",
+      "canonical_label": "ACID_LABILE_SUBUNIT_ALS",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [
+        "SRC_IGF1_LE_ROITH_2021",
+        "SRC_IGF1_NCBI_CHILDHOOD_GH_DISORDERS"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_REVIEW"
+    },
+    {
+      "node_id": "N001:NODE:IRS_SHC_ADAPTORS",
+      "canonical_label": "IRS_AND_SHC_ADAPTORS",
+      "room_codes": [
+        "03"
+      ],
+      "source_id": [
+        "SRC_IGF1_WERNER_2023",
+        "SRC_IGF1_NCBI_CHILDHOOD_GH_DISORDERS"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_REVIEW"
+    },
+    {
+      "node_id": "N001:NODE:PI3K_AKT_MTOR",
+      "canonical_label": "PI3K_AKT_MTOR_SIGNALING",
+      "room_codes": [
+        "03"
+      ],
+      "source_id": [
+        "SRC_IGF1_WERNER_2023"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_REVIEW"
+    },
+    {
+      "node_id": "N001:NODE:RAS_RAF_MEK_ERK",
+      "canonical_label": "RAS_RAF_MEK_ERK_SIGNALING",
+      "room_codes": [
+        "03"
+      ],
+      "source_id": [
+        "SRC_IGF1_WERNER_2023"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_REVIEW"
+    },
+    {
+      "node_id": "N001:NODE:LOCAL_TISSUE_IGF1",
+      "canonical_label": "LOCAL_TISSUE_IGF1_AUTOCRINE_PARACRINE",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [
+        "SRC_IGF1_LE_ROITH_2021",
+        "SRC_IGF1_NCBI_GH_PHYSIOLOGY"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_PHYSIOLOGY_REVIEW"
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_id": "N001:REL:IGF1:001",
+      "from": "GROWTH_HORMONE",
+      "to": "GHR_JAK2_STAT5_SIGNALING",
+      "type": "RECEPTOR_SIGNALING",
+      "source_id": [
+        "SRC_IGF1_NCBI_GH_PHYSIOLOGY",
+        "SRC_IGF1_NCBI_CHILDHOOD_GH_DISORDERS"
+      ],
+      "evidence_grade": "B"
+    },
+    {
+      "relationship_id": "N001:REL:IGF1:002",
+      "from": "GHR_JAK2_STAT5_SIGNALING",
+      "to": "IGF1_GENE",
+      "type": "TRANSCRIPTIONAL_REGULATION_AND_IGF1_PRODUCTION",
+      "source_id": [
+        "SRC_IGF1_NCBI_GH_PHYSIOLOGY",
+        "SRC_IGF1_NCBI_CHILDHOOD_GH_DISORDERS"
+      ],
+      "evidence_grade": "B"
+    },
+    {
+      "relationship_id": "N001:REL:IGF1:003",
+      "from": "IGF1_GENE",
+      "to": "IGF1",
+      "type": "GENE_EXPRESSION_AND_PEPTIDE_PRODUCTION",
+      "source_id": [
+        "SRC_IGF1_LE_ROITH_2021",
+        "SRC_IGF1_WERNER_2023"
+      ],
+      "evidence_grade": "B"
+    },
+    {
+      "relationship_id": "N001:REL:IGF1:004",
+      "from": "LIVER",
+      "to": "IGF1",
+      "type": "MAJOR_CIRCULATING_ENDOCRINE_SOURCE",
+      "source_id": [
+        "SRC_IGF1_LE_ROITH_2021",
+        "SRC_IGF1_NCBI_GH_PHYSIOLOGY"
+      ],
+      "evidence_grade": "B"
+    },
+    {
+      "relationship_id": "N001:REL:IGF1:005",
+      "from": "IGF1",
+      "to": "IGFBP3_AND_ALS",
+      "type": "TERNARY_TRANSPORT_COMPLEX_AND_BIOAVAILABILITY_MODULATION",
+      "source_id": [
+        "SRC_IGF1_LE_ROITH_2021",
+        "SRC_IGF1_NCBI_CHILDHOOD_GH_DISORDERS"
+      ],
+      "evidence_grade": "B"
+    },
+    {
+      "relationship_id": "N001:REL:IGF1:006",
+      "from": "IGF1",
+      "to": "IGF1_RECEPTOR",
+      "type": "LIGAND_RECEPTOR_BINDING",
+      "source_id": [
+        "SRC_IGF1_LE_ROITH_2021",
+        "SRC_IGF1_WERNER_2023"
+      ],
+      "evidence_grade": "B"
+    },
+    {
+      "relationship_id": "N001:REL:IGF1:007",
+      "from": "IGF1_RECEPTOR",
+      "to": "IRS_AND_SHC_ADAPTORS",
+      "type": "RECEPTOR_TYROSINE_KINASE_SIGNALING",
+      "source_id": [
+        "SRC_IGF1_WERNER_2023",
+        "SRC_IGF1_NCBI_CHILDHOOD_GH_DISORDERS"
+      ],
+      "evidence_grade": "B"
+    },
+    {
+      "relationship_id": "N001:REL:IGF1:008",
+      "from": "IRS_AND_SHC_ADAPTORS",
+      "to": "PI3K_AKT_MTOR_SIGNALING",
+      "type": "INTRACELLULAR_SIGNALING_BRANCH",
+      "source_id": [
+        "SRC_IGF1_WERNER_2023"
+      ],
+      "evidence_grade": "B"
+    },
+    {
+      "relationship_id": "N001:REL:IGF1:009",
+      "from": "IGF1_RECEPTOR",
+      "to": "RAS_RAF_MEK_ERK_SIGNALING",
+      "type": "INTRACELLULAR_SIGNALING_BRANCH",
+      "source_id": [
+        "SRC_IGF1_WERNER_2023"
+      ],
+      "evidence_grade": "B"
+    },
+    {
+      "relationship_id": "N001:REL:IGF1:010",
+      "from": "IGF1",
+      "to": "GROWTH_HORMONE",
+      "type": "NEGATIVE_FEEDBACK_TO_HYPOTHALAMIC_PITUITARY_AXIS",
+      "source_id": [
+        "SRC_IGF1_LE_ROITH_2021",
+        "SRC_IGF1_NCBI_GH_PHYSIOLOGY"
+      ],
+      "evidence_grade": "B"
+    },
+    {
+      "relationship_id": "N001:REL:IGF1:011",
+      "from": "LOCAL_TISSUE_IGF1_AUTOCRINE_PARACRINE",
+      "to": "IGF1_RECEPTOR",
+      "type": "LOCAL_AUTOCRINE_PARACRINE_SIGNALING_CONTEXT",
+      "source_id": [
+        "SRC_IGF1_LE_ROITH_2021",
+        "SRC_IGF1_NCBI_GH_PHYSIOLOGY"
+      ],
+      "evidence_grade": "B"
+    }
+  ],
+  "clinical_interpretation": {
+    "use_context": "Clinical evaluation of suspected GH excess/acromegaly under clinician direction; not a wellness score or universal population screen.",
+    "assay_requirements": [
+      "age_appropriate_reference_interval",
+      "assay_specific_interpretation",
+      "same_assay_for_longitudinal_comparison_when_possible",
+      "document_units_and_lab_reference_interval"
+    ],
+    "diagnostic_guardrails": [
+      "random_GH_alone_not_sufficient",
+      "elevated_or_equivocal_IGF1_requires_clinician_directed_confirmation",
+      "OGTT_GH_suppression_is_guideline_context_not_self_test"
+    ],
+    "possible_low_or_misleading_contexts": [
+      "hepatic_dysfunction",
+      "renal_dysfunction",
+      "hypothyroidism",
+      "malnutrition",
+      "severe_infection",
+      "poorly_controlled_diabetes",
+      "oral_estrogen_context"
+    ],
+    "no_patient_specific_diagnosis": true
+  },
+  "risk_guardrails": {
+    "IGF1R_signaling_can_support_cell_survival_and_proliferation": true,
+    "cancer_biology_association_is_not_individual_causation": true,
+    "higher_IGF1_not_assumed_better": true,
+    "no_hormone_dosing_or_self_administration_guidance": true,
+    "no_supplement_or_secretagogue_recommendation": true
+  },
+  "room_paths": [
+    {
+      "room_code": "01",
+      "room": "Genome & Epigenome Atlas",
+      "path": "echo/heart/human-cell-time-organ-atlas/01-genome-epigenome-atlas/IGF1_CROSSLINKS_20261209.json"
+    },
+    {
+      "room_code": "02",
+      "room": "Mitochondrial Peptide Atlas",
+      "path": "echo/heart/human-cell-time-organ-atlas/02-mitochondrial-peptide-atlas/IGF1_CROSSLINKS_20261209.json"
+    },
+    {
+      "room_code": "03",
+      "room": "Energy & Ion Homeostasis",
+      "path": "echo/heart/human-cell-time-organ-atlas/03-energy-ion-homeostasis/IGF1_CROSSLINKS_20261209.json"
+    },
+    {
+      "room_code": "04",
+      "room": "Organelle & Vesicle Network",
+      "path": "echo/heart/human-cell-time-organ-atlas/04-organelle-vesicle-network/IGF1_CROSSLINKS_20261209.json"
+    },
+    {
+      "room_code": "05",
+      "room": "Organ–Signal Network",
+      "path": "echo/heart/human-cell-time-organ-atlas/05-organ-signal-network/IGF1_CROSSLINKS_20261209.json"
+    },
+    {
+      "room_code": "06",
+      "room": "Cell Time & Aging Atlas",
+      "path": "echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas/IGF1_CROSSLINKS_20261209.json"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "SRC_IGF1_LE_ROITH_2021",
+      "title": "Insulin-like growth factors: Ligands, binding proteins, and receptors",
+      "year": 2021,
+      "source_type": "peer_reviewed_review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8513159/",
+      "scope": "Human IGF system, ligands, receptors, IGFBPs, endocrine/local actions, physiology and disease."
+    },
+    {
+      "source_id": "SRC_IGF1_WERNER_2023",
+      "title": "The IGF1 Signaling Pathway: From Basic Concepts to Therapeutic Opportunities",
+      "year": 2023,
+      "source_type": "peer_reviewed_review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10573540/",
+      "scope": "IGF1R signaling, PI3K-AKT and RAS-MAPK pathways, IGFBP modulation, cancer biology context."
+    },
+    {
+      "source_id": "SRC_IGF1_NCBI_GH_PHYSIOLOGY",
+      "title": "Normal Physiology of Growth Hormone in Normal Adults",
+      "year": null,
+      "source_type": "NCBI_Bookshelf_reference",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK279056/",
+      "scope": "GH physiology, liver and local IGF-I production, binding proteins, endocrine and autocrine/paracrine actions."
+    },
+    {
+      "source_id": "SRC_IGF1_ENDOCRINE_SOCIETY_ACROMEGALY_2014",
+      "title": "Acromegaly: An Endocrine Society Clinical Practice Guideline",
+      "year": 2014,
+      "source_type": "clinical_practice_guideline",
+      "url": "https://academic.oup.com/jcem/article/99/11/3933/2836347",
+      "scope": "Clinical context for serum IGF-1 measurement, age-normalized targets, GH suppression confirmation and assay consistency."
+    },
+    {
+      "source_id": "SRC_IGF1_NCBI_CHILDHOOD_GH_DISORDERS",
+      "title": "Disorders of Growth Hormone in Childhood",
+      "year": 2022,
+      "source_type": "NCBI_Bookshelf_reference",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK278971/",
+      "scope": "IGF ligands, IGFBPs, ALS ternary complex, IGF1R structure and signaling."
+    }
+  ]
+}
