@@ -172,9 +172,8 @@
       "source_room": "04",
       "from": "COLLECTING_LYMPHATIC_VESSEL_WITH_VALVES",
       "to": "AFFERENT_LYMPHATIC_VESSEL_TO_NODE",
-      "from_node_id": "N001:NODE:COLLECTING_LYMPHATIC_VESSEL",
       "to_node_ids": [
-        "N001:NODE:AFFERENT_LYMPHATIC_VESSEL"
+        null
       ],
       "relation_type": "COLLECTING_VESSELS_DELIVER_LYMPH_TO_NODES",
       "normalized_relation_type": "COLLECTING_VESSELS_DELIVER_LYMPH_TO_NODES",
@@ -195,9 +194,8 @@
       "source_room": "04",
       "from": "LYMPH_NODE_FILTER_AND_IMMUNE_SURVEILLANCE",
       "to": "EFFERENT_LYMPHATIC_VESSEL_FROM_NODE",
-      "from_node_id": "N001:NODE:LYMPH_NODE",
       "to_node_ids": [
-        "N001:NODE:EFFERENT_LYMPHATIC_VESSEL"
+        null
       ],
       "relation_type": "EFFERENT_VESSELS_EXIT_FILTERED_LYMPH_FROM_NODES",
       "normalized_relation_type": "EFFERENT_VESSELS_EXIT_FILTERED_LYMPH_FROM_NODES",
@@ -218,9 +216,8 @@
       "source_room": "05",
       "from": "LYMPH_NODE_FILTER_AND_IMMUNE_SURVEILLANCE",
       "to": "ANTIGEN_AND_IMMUNE_CELL_TRAFFIC_VIA_LYMPH",
-      "from_node_id": "N001:NODE:LYMPH_NODE",
       "to_node_ids": [
-        "N001:NODE:LYMPH_IMMUNE_TRAFFIC"
+        null
       ],
       "relation_type": "LYMPH_NODES_SUPPORT_ANTIGEN_PRESENTATION_AND_IMMUNE_CELL_TRAFFIC",
       "normalized_relation_type": "LYMPH_NODES_SUPPORT_ANTIGEN_PRESENTATION_AND_IMMUNE_CELL_TRAFFIC",
@@ -241,9 +238,8 @@
       "source_room": "06",
       "from": "SKELETAL_MUSCLE_AND_RESPIRATORY_LYMPH_FLOW_ASSISTANCE",
       "to": "COLLECTING_LYMPHATIC_VESSEL_WITH_VALVES",
-      "from_node_id": "N001:NODE:LYMPH_FLOW_ASSISTANCE",
       "to_node_ids": [
-        "N001:NODE:COLLECTING_LYMPHATIC_VESSEL"
+        null
       ],
       "relation_type": "SKELETAL_MUSCLE_AND_RESPIRATORY_MOTION_ASSIST_LYMP_FLOW",
       "normalized_relation_type": "SKELETAL_MUSCLE_AND_RESPIRATORY_MOTION_ASSIST_LYMP_FLOW",
