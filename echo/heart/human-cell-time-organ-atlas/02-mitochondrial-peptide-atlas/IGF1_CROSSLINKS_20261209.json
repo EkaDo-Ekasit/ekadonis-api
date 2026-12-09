@@ -1,0 +1,43 @@
+{
+  "record_id": "N001-IGF1-ROOM-02-20261209",
+  "module_id": "N001-IGF1-SYSTEM-001",
+  "room_code": "02",
+  "room_name": "Mitochondrial Peptide Atlas",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "link_semantics": "LITERATURE_CONTEXT_OR_RESEARCH_HYPOTHESIS; NOT_AUTOMATIC_CAUSATION",
+  "links": [
+    {
+      "from": "IGF1",
+      "to": "IGF1R",
+      "type": "LIGAND_RECEPTOR_SIGNALING_NOT_MDP_ORIGIN",
+      "evidence_status": "SUPPORTED_BY_REVIEW; IGF1_IS_NOT_MDP",
+      "from_node_id": "N001:NODE:IGF1",
+      "to_node_ids": [
+        "N001:NODE:IGF1R"
+      ],
+      "validation_status": "LITERATURE_LEVEL_ONLY",
+      "validation_notes": [
+        "IGF-1 is a nuclear-gene-encoded growth factor, not Humanin, SHLP1-6 or MOTS-c; no mitochondrial rRNA origin is claimed."
+      ],
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_IGF1_LE_ROITH_2021",
+        "SRC_IGF1_WERNER_2023"
+      ]
+    }
+  ],
+  "constraints": [
+    "No sample-specific activity or causal inference without direct data.",
+    "IGF1 is not an MDP and is not encoded by mitochondrial rRNA.",
+    "No clinical diagnosis, treatment or hormone manipulation advice."
+  ],
+  "sources": [
+    "SRC_IGF1_LE_ROITH_2021",
+    "SRC_IGF1_WERNER_2023",
+    "SRC_IGF1_NCBI_GH_PHYSIOLOGY",
+    "SRC_IGF1_ENDOCRINE_SOCIETY_ACROMEGALY_2014",
+    "SRC_IGF1_NCBI_CHILDHOOD_GH_DISORDERS"
+  ]
+}
