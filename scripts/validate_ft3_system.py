@@ -22,15 +22,22 @@ def validate():
     assert len(module["room_paths"]) == 6
     assert len(module["sources"]) >= 6
     assert len(module["relationships"]) >= 10
+
     node_ids = {node["node_id"] for node in registry["nodes"]}
     assert "N001:NODE:FT3" in node_ids
     for node in module["nodes"]:
         assert node["node_id"] in node_ids, node["node_id"]
+    for relationship in module["relationships"]:
+        assert relationship["from_node_id"] in node_ids, relationship["relationship_id"]
+        assert relationship["to_node_ids"]
+        assert set(relationship["to_node_ids"]).issubset(node_ids), relationship["relationship_id"]
+
     source_ids = {source["source_id"] for source in registry["sources"]}
     assert set(source["source_id"] for source in module["sources"]).issubset(source_ids)
     for room in module["room_paths"]:
-        assert (ROOT / room["path"]).is_file(), room["path"]
-        crosslink = load(ROOT / room["path"])
+        path = ROOT / room["path"]
+        assert path.is_file(), room["path"]
+        crosslink = load(path)
         assert crosslink["module_id"] == module["record_id"]
         assert crosslink["room_code"] == room["room_code"]
     assert registry["ft3_system_module"]["record_id"] == module["record_id"]
