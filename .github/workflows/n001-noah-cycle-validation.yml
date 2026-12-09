@@ -26,3 +26,5 @@ jobs:
         run: python portable/noah/validate_noah_cycle.py
       - name: Validate research artifacts
         run: python portable/noah/research/validate_noah_research.py
+      - name: Validate biblical synthesis and room routing
+        run: python portable/noah/research/validate_noah_biblical_synthesis.py
