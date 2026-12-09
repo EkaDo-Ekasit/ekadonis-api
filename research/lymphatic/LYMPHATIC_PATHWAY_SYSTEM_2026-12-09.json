@@ -630,7 +630,7 @@
       "from": "INTERSTITIAL_FLUID",
       "to": "LYMPHATIC_CAPILLARY",
       "to_node_ids": [
-        null
+        "N001:NODE:LYMPHATIC_CAPILLARY"
       ],
       "relation_type": "INTERSTITIAL_FLUID_ENTERS_INITIAL_LYMPHATIC_CAPILLARIES",
       "normalized_relation_type": "INTERSTITIAL_FLUID_ENTERS_INITIAL_LYMPHATIC_CAPILLARIES",
@@ -644,7 +644,8 @@
         "Structural relationship based on cited anatomy/physiology sources.",
         "No patient-specific, sample-specific, experimental or clinical validation is implied."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:INTERSTITIAL_FLUID"
     },
     {
       "relationship_id": "N001:REL:LYMPHATIC:002",
@@ -666,7 +667,8 @@
         "Structural relationship based on cited anatomy/physiology sources.",
         "No patient-specific, sample-specific, experimental or clinical validation is implied."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:LYMPHATIC_CAPILLARY"
     },
     {
       "relationship_id": "N001:REL:LYMPHATIC:003",
