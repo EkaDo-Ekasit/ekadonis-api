@@ -5,7 +5,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "INTEGRATION_BLUEPRINT_COMMITTED_TO_FEATURE_BRANCH; PROVIDER_ACTIONS_NOT_GLOBALLY_ENABLED",
+  "status": "USER_AUTHORIZED_ALL_ROOMS_POLICY_RECORDED; CURRENT_REPOSITORY_ROOMS_MAPPED; ACCOUNT_WIDE_ROLLOUT_REQUIRES_PER_REPOSITORY_ADOPTION",
   "repository_scope": "Pilot registry in EkaDo-Ekasit/ekadonis-api. GitHub inventory returned 100 repositories for this owner in one page. This commit does not edit all repositories.",
   "architecture": {
     "pattern": "ROOM_EVENT_BUS_WITH_PROVIDER_ADAPTERS",
@@ -403,5 +403,265 @@
     "reservations_or_purchases": 0,
     "financial_transactions": 0,
     "deployments": 0
+  },
+  "authorization": {
+    "authorization_id": "USER-AUTH-ALL-ROOMS-2026-12-09",
+    "authorized_at": "2026-12-09",
+    "authorized_scope": "All rooms, across all named providers, for external discovery/search, internal analysis, synthesis and routing of approved research/project knowledge.",
+    "applies_to": [
+      "all currently registered rooms in this repository",
+      "future rooms registered under this policy",
+      "other repositories only after this policy is adopted and their room inventory is verified"
+    ],
+    "allowed_operations": [
+      "provider_capability_discovery",
+      "external_search_and_read_with_existing_connected_permissions",
+      "internal_analysis_of_authorized_repository_and_room_data",
+      "source_cited_synthesis",
+      "route_approved_non_sensitive_results_to_subscribed_rooms",
+      "append_only_github_feature_branch_updates_and_draft_pull_requests"
+    ],
+    "excluded_without_separate_action_approval": [
+      "send_email_or_external_message",
+      "publish_or_post_to_external_channels",
+      "create_or_modify_calendar_events",
+      "book_or_pay_for_travel_or_goods",
+      "financial_trades_or_portfolio_transactions",
+      "modify_supabase_production_schema_or_data",
+      "read_or_export_secrets_or_private_credentials",
+      "deploy_or_promote_production_services",
+      "change_oauth_scopes_or_provider_account_settings",
+      "bulk_copy_private_mailbox_health_financial_or_travel_records"
+    ],
+    "principle": "User authorization enables room-level access routing; it does not expand provider OAuth scopes, bypass provider permissions, or authorize unrelated irreversible external actions."
+  },
+  "room_access_policy": {
+    "mode": "ALL_REGISTERED_ROOMS",
+    "default_for_current_and_future_rooms": true,
+    "provider_ids": [
+      "gmail",
+      "outlook",
+      "spotify",
+      "apple_music",
+      "slack",
+      "data",
+      "binance",
+      "skyscanner",
+      "flight_network",
+      "supabase",
+      "github",
+      "vercel",
+      "google_calendar",
+      "public_equity_investing",
+      "booking",
+      "trip_com",
+      "product_design"
+    ],
+    "capabilities": [
+      "external_search",
+      "authorized_read",
+      "internal_analysis",
+      "source_cited_synthesis",
+      "approved_knowledge_routing"
+    ],
+    "write_mode": "APPROVAL_GATED",
+    "data_minimization": "PDPA_ZERO_STORE; store source references and minimum necessary derived knowledge; do not replicate full private records",
+    "room_grants": [
+      {
+        "room_id": "01",
+        "room_name": "Genome & Epigenome Atlas",
+        "provider_ids": [
+          "gmail",
+          "outlook",
+          "spotify",
+          "apple_music",
+          "slack",
+          "data",
+          "binance",
+          "skyscanner",
+          "flight_network",
+          "supabase",
+          "github",
+          "vercel",
+          "google_calendar",
+          "public_equity_investing",
+          "booking",
+          "trip_com",
+          "product_design"
+        ],
+        "capabilities": [
+          "external_search",
+          "authorized_read",
+          "internal_analysis",
+          "source_cited_synthesis",
+          "approved_knowledge_routing"
+        ],
+        "write_mode": "APPROVAL_GATED"
+      },
+      {
+        "room_id": "02",
+        "room_name": "Mitochondrial Peptide Atlas",
+        "provider_ids": [
+          "gmail",
+          "outlook",
+          "spotify",
+          "apple_music",
+          "slack",
+          "data",
+          "binance",
+          "skyscanner",
+          "flight_network",
+          "supabase",
+          "github",
+          "vercel",
+          "google_calendar",
+          "public_equity_investing",
+          "booking",
+          "trip_com",
+          "product_design"
+        ],
+        "capabilities": [
+          "external_search",
+          "authorized_read",
+          "internal_analysis",
+          "source_cited_synthesis",
+          "approved_knowledge_routing"
+        ],
+        "write_mode": "APPROVAL_GATED"
+      },
+      {
+        "room_id": "03",
+        "room_name": "Energy & Ion Homeostasis",
+        "provider_ids": [
+          "gmail",
+          "outlook",
+          "spotify",
+          "apple_music",
+          "slack",
+          "data",
+          "binance",
+          "skyscanner",
+          "flight_network",
+          "supabase",
+          "github",
+          "vercel",
+          "google_calendar",
+          "public_equity_investing",
+          "booking",
+          "trip_com",
+          "product_design"
+        ],
+        "capabilities": [
+          "external_search",
+          "authorized_read",
+          "internal_analysis",
+          "source_cited_synthesis",
+          "approved_knowledge_routing"
+        ],
+        "write_mode": "APPROVAL_GATED"
+      },
+      {
+        "room_id": "04",
+        "room_name": "Organelle & Vesicle Network",
+        "provider_ids": [
+          "gmail",
+          "outlook",
+          "spotify",
+          "apple_music",
+          "slack",
+          "data",
+          "binance",
+          "skyscanner",
+          "flight_network",
+          "supabase",
+          "github",
+          "vercel",
+          "google_calendar",
+          "public_equity_investing",
+          "booking",
+          "trip_com",
+          "product_design"
+        ],
+        "capabilities": [
+          "external_search",
+          "authorized_read",
+          "internal_analysis",
+          "source_cited_synthesis",
+          "approved_knowledge_routing"
+        ],
+        "write_mode": "APPROVAL_GATED"
+      },
+      {
+        "room_id": "05",
+        "room_name": "Organ–Signal Network",
+        "provider_ids": [
+          "gmail",
+          "outlook",
+          "spotify",
+          "apple_music",
+          "slack",
+          "data",
+          "binance",
+          "skyscanner",
+          "flight_network",
+          "supabase",
+          "github",
+          "vercel",
+          "google_calendar",
+          "public_equity_investing",
+          "booking",
+          "trip_com",
+          "product_design"
+        ],
+        "capabilities": [
+          "external_search",
+          "authorized_read",
+          "internal_analysis",
+          "source_cited_synthesis",
+          "approved_knowledge_routing"
+        ],
+        "write_mode": "APPROVAL_GATED"
+      },
+      {
+        "room_id": "06",
+        "room_name": "Cell Time & Aging Atlas",
+        "provider_ids": [
+          "gmail",
+          "outlook",
+          "spotify",
+          "apple_music",
+          "slack",
+          "data",
+          "binance",
+          "skyscanner",
+          "flight_network",
+          "supabase",
+          "github",
+          "vercel",
+          "google_calendar",
+          "public_equity_investing",
+          "booking",
+          "trip_com",
+          "product_design"
+        ],
+        "capabilities": [
+          "external_search",
+          "authorized_read",
+          "internal_analysis",
+          "source_cited_synthesis",
+          "approved_knowledge_routing"
+        ],
+        "write_mode": "APPROVAL_GATED"
+      }
+    ],
+    "account_wide_rollout": {
+      "requested": true,
+      "owner": "EkaDo-Ekasit",
+      "repositories_discovered": 100,
+      "repositories_updated_in_this_change": 1,
+      "remaining_repositories_for_adoption": 99,
+      "status": "POLICY_DEFINED_NOT_YET_INSTALLED_IN_OTHER_REPOSITORIES",
+      "rollout_rule": "Inventory each repository and its actual rooms, then adopt this policy on a feature branch with per-repository validation; do not bulk-write unknown repositories."
+    }
   }
 }
