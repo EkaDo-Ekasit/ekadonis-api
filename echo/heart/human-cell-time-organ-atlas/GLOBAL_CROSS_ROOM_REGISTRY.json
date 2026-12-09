@@ -13269,6 +13269,33 @@
       },
       "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
       "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:HOMOCYSTEINE_MITOCHONDRIAL_IDENTITY_FIREWALL",
+      "canonical_label": "HOMOCYSTEINE_IS_NOT_MDP_OR_EV_CARGO; NO_MITOCHONDRIAL_ORIGIN_INFERENCE",
+      "legacy_local_id": "HOMOCYSTEINE_MITOCHONDRIAL_IDENTITY_FIREWALL",
+      "room_codes": [
+        "02",
+        "04"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PROJECT_SCOPE_FIREWALL_NOT_A_BIOLOGICAL_CLAIM",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "GOVERNANCE_NODE; NOT_A_BIOLOGICAL_OBSERVATION",
+      "species": "Homo sapiens"
     }
   ],
   "relationships": [
@@ -20021,7 +20048,7 @@
     "last_cycle": "N001-HYDROGEN-RESEARCH-SYSTEM-2026-12-08",
     "homocysteine_append": {
       "date": "2026-12-09",
-      "nodes_added": 17,
+      "nodes_added": 18,
       "relationships_added": 15,
       "sources_added": 5,
       "room_crosslinks": 6,
@@ -20049,7 +20076,7 @@
     "rooms_updated": 6,
     "status": "CODE_AUTHORED; CI_NOT_YET_VERIFIED; NO_EXPERIMENTAL_DATA"
   },
-  "node_count": 371,
+  "node_count": 372,
   "relationship_count": 281,
   "source_count": 184,
   "argon_validation_module": {
@@ -20761,7 +20788,8 @@
       "N001:NODE:HCY_SPECIMEN_HANDLING",
       "N001:NODE:HYPERHOMOCYSTEINEMIA_SECONDARY_CAUSES",
       "N001:NODE:HOMOCYSTINURIA_INHERITED_DISORDERS",
-      "N001:NODE:HCY_CARDIOVASCULAR_EVIDENCE"
+      "N001:NODE:HCY_CARDIOVASCULAR_EVIDENCE",
+      "N001:NODE:HOMOCYSTEINE_MITOCHONDRIAL_IDENTITY_FIREWALL"
     ],
     "relationship_ids": [
       "N001:REL:HCY001",
