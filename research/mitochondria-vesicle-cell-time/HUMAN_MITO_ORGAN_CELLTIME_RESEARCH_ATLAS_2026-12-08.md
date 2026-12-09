@@ -198,3 +198,15 @@ See [HOMA-IR Research System](../homair/README_HOMAIR_SYSTEM.md) and [machine-re
 - No universal tHcy cutoff; do not infer cardiovascular causality or event prevention from lowering tHcy in unselected populations.
 - Six-room cross-links and source provenance: `research/homocysteine/HOMOCYSTEINE_SYSTEM.json` and `echo/heart/human-cell-time-organ-atlas/**/HOMOCYSTEINE_CROSSLINKS_20261209.json`.
 - Sources: [2026 remethylation guideline](https://doi.org/10.1002/jimd.70177), [2025 cardiovascular review](https://pmc.ncbi.nlm.nih.gov/articles/PMC12564181/), [Mayo HCYSP catalog](https://www.mayocliniclabs.com/test-catalog/overview/80379), [2024 B12 biomarker review](https://journals.sagepub.com/doi/10.1177/00045632241292432), [2022 homocystinuria review](https://jcp.bmj.com/content/75/11/744.full.pdf).
+
+
+## Phosphate Homeostasis System — 2026-12-09
+
+- Module: `research/phosphate/PHOSPHATE_SYSTEM.json` and `research/phosphate/README_PHOSPHATE_SYSTEM.md`.
+- Six-room cross-links: `PHOSPHATE_CROSSLINKS_20261209.json` in rooms 01–06.
+- Append-only registry update: 21 new nodes, 27 new relationships and 9 new source records. Existing node, relationship and source IDs are preserved.
+- Reuses existing atlas nodes for `PHOSPHATE`, `PHOSPHATE_BALANCE`, `FGF23`, `KLOTHO`, `VITAMIN_D`, `KIDNEY`, `GUT`, `BONE_OSTEOCYTE`, `ATP` and `ADP`; no duplicate canonical nodes were created.
+- Core physiology: intestinal NaPi-IIb/SLC34A2 uptake; renal proximal-tubule NaPi-IIa/SLC34A1 and NaPi-IIc/SLC34A3 handling; PTH–FGF23–Klotho–calcitriol feedback; bone mineral exchange; intracellular PiT1/PiT2; mitochondrial SLC25A3 phosphate import for oxidative phosphorylation.
+- Laboratory boundary: serum phosphate is a time-sensitive compartmental concentration, not total-body phosphate stores, intracellular phosphate or mitochondrial ATP flux. Use age- and assay-specific reference intervals and record collection time.
+- CKD-MBD boundary: KDIGO context emphasizes serial phosphate, calcium, PTH and alkaline phosphatase trends; this module does not prescribe treatment.
+- Mode: `SIMULATION_ONLY`; version: `NO_VERSION`; no clinical, analytical or wet-lab validation claimed.
