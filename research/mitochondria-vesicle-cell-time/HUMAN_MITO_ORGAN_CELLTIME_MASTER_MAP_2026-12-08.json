@@ -1239,6 +1239,32 @@
       "RAS_RAF_MEK_ERK",
       "NEGATIVE_FEEDBACK_TO_GH_AXIS"
     ],
-    "safety": "No hormone dosing, self-administration, enhancement target, diagnosis, or treatment advice."
+    "safety": "No hormone dosing, self-administration, enhancement target, diagnosis, or treatment advice.",
+    "room_crosslinks": [
+      {
+        "room_code": "01",
+        "path": "echo/heart/human-cell-time-organ-atlas/01-genome-epigenome-atlas/IGF1_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "02",
+        "path": "echo/heart/human-cell-time-organ-atlas/02-mitochondrial-peptide-atlas/IGF1_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "03",
+        "path": "echo/heart/human-cell-time-organ-atlas/03-energy-ion-homeostasis/IGF1_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "04",
+        "path": "echo/heart/human-cell-time-organ-atlas/04-organelle-vesicle-network/IGF1_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "05",
+        "path": "echo/heart/human-cell-time-organ-atlas/05-organ-signal-network/IGF1_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "06",
+        "path": "echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas/IGF1_CROSSLINKS_20261209.json"
+      }
+    ]
   }
 }
