@@ -1,0 +1,313 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "N001 MAM Dynamic Equilibrium Research Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "mode",
+    "version",
+    "append_only",
+    "status",
+    "dimensions",
+    "mdei",
+    "atp_reserve_capacity",
+    "phase",
+    "context",
+    "provenance"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "mode": {
+      "const": "SIMULATION_ONLY"
+    },
+    "version": {
+      "const": "NO_VERSION"
+    },
+    "append_only": {
+      "const": true
+    },
+    "status": {
+      "enum": [
+        "PROPOSED_NOT_VALIDATED",
+        "PENDING_REVIEW",
+        "VALIDATED_FOR_DEFINED_MODEL"
+      ]
+    },
+    "dimensions": {
+      "type": "object",
+      "required": [
+        "D",
+        "A",
+        "C",
+        "P"
+      ],
+      "properties": {
+        "D": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "A": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "C": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "P": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "mdei": {
+      "type": "object",
+      "required": [
+        "status",
+        "component_scores"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "CALCULATED",
+            "NOT_CALCULABLE",
+            "PENDING_CALIBRATION"
+          ]
+        },
+        "component_scores": {
+          "type": "object",
+          "required": [
+            "S_D",
+            "S_A",
+            "S_C",
+            "S_P"
+          ],
+          "properties": {
+            "S_D": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 1
+            },
+            "S_A": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 1
+            },
+            "S_C": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 1
+            },
+            "S_P": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 1
+            }
+          },
+          "additionalProperties": false
+        },
+        "value": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "calibration_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "uncertainty": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "atp_reserve_capacity": {
+      "type": "object",
+      "required": [
+        "status",
+        "basal_atp_synthesis_rate",
+        "max_workload_atp_synthesis_rate",
+        "reserve_rate"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "MEASURED",
+            "NOT_MEASURED",
+            "NOT_COMPARABLE",
+            "PENDING_VALIDATION"
+          ]
+        },
+        "basal_atp_synthesis_rate": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "max_workload_atp_synthesis_rate": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "reserve_rate": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "unit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "assay_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "phase": {
+      "enum": [
+        "BASELINE",
+        "WORKLOAD_PERTURBATION",
+        "RESPONSE",
+        "WASHOUT_STOP",
+        "RECOVERY"
+      ]
+    },
+    "context": {
+      "type": "object",
+      "required": [
+        "species",
+        "model",
+        "tissue",
+        "cell_type",
+        "assay"
+      ],
+      "properties": {
+        "species": {
+          "type": "string"
+        },
+        "model": {
+          "type": "string"
+        },
+        "tissue": {
+          "type": "string"
+        },
+        "cell_type": {
+          "type": "string"
+        },
+        "assay": {
+          "type": "string"
+        },
+        "substrate": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "oxygenation": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "temperature_c": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "workload": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "normalization": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "event_time": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "timezone": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "source_ids",
+        "raw_data_status"
+      ],
+      "properties": {
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "raw_data_status": {
+          "enum": [
+            "AVAILABLE",
+            "NOT_SUPPLIED",
+            "SYNTHETIC_ONLY"
+          ]
+        },
+        "source_uri": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}
