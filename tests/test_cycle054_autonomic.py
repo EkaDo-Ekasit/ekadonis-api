@@ -2,7 +2,7 @@ import unittest
 from pathlib import Path
 import importlib.util
 
-SCRIPT = Path(__file__).resolve().parents[1] / "validate_cycle054_autonomic.py"
+SCRIPT = Path(__file__).resolve().parents[1] / "scripts" / "validate_cycle054_autonomic.py"
 SPEC = importlib.util.spec_from_file_location("validate_cycle054_autonomic", SCRIPT)
 MODULE = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(MODULE)
