@@ -44,7 +44,7 @@
       "from": "LYMPHATIC_CARGO_NOT_AUTOMATICALLY_EXTRACELLULAR_VESICLE_CARGO",
       "to": "LYMPH_NODE_FILTER_AND_IMMUNE_SURVEILLANCE",
       "to_node_ids": [
-        null
+        "N001:NODE:LYMPH_NODE"
       ],
       "relation_type": "LYMPH_TRANSPORT_AND_EXTRACELLULAR_VESICLE_CARGO_ARE_DISTINCT_EVIDENCE_CLASSES",
       "normalized_relation_type": "LYMPH_TRANSPORT_AND_EXTRACELLULAR_VESICLE_CARGO_ARE_DISTINCT_EVIDENCE_CLASSES",
@@ -58,7 +58,8 @@
         "Structural relationship based on cited anatomy/physiology sources.",
         "No patient-specific, sample-specific, experimental or clinical validation is implied."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:LYMPHATIC_EV_FIREWALL"
     }
   ],
   "source_ids": [
