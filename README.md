@@ -142,3 +142,12 @@ See the governance charter for the complete action matrix and current observed s
 - [Assembly record](echo/heart/assembly/NEBULA_HEART_TIME_SYMPHONY_ASSEMBLED_2026-12-08.md) — six-layer research architecture and connector permission boundaries.
 - [Machine-readable system manifest](echo/heart/assembly/NEBULA_HEART_TIME_SYMPHONY_SYSTEM_MANIFEST_2026-12-08.json) — rooms, species firewall, temporal order, evidence classes and capability snapshot.
 - [Proposed species-firewall SQL addendum](supabase/schema/nebula_heart_echo_firewall_addendum_proposed.sql) — design only; not applied to Supabase.
+
+
+## NEBULA Travel Luggage System — 2026-12-09
+- [Travel luggage module](research/travel-luggage/README.md) — rolling suitcase/trolley asset model, trip-fit rule registry, Thailand lithium-battery safety, mechanical test plan, synthetic fixtures and six-room routing metadata.
+- [System specification](research/travel-luggage/NEBULA_TRAVEL_LUGGAGE_001.md)
+- [Machine-readable manifest](research/travel-luggage/NEBULA_TRAVEL_LUGGAGE_001.json)
+- [Thailand air-travel rules](research/travel-luggage/AIR_TRAVEL_RULES_TH_2026.json)
+- [Existing TIME-CELL ECHO VESICLE integration](vesicle/time-cell-echo/README.md)
+- SIMULATION_ONLY / NO_VERSION. No passenger PII, bookings, baggage-tag IDs, private tracking, physical actuation or account-wide mass fanout.

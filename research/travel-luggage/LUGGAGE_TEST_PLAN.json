@@ -1,0 +1,69 @@
+{
+  "record_id": "LUGGAGE-TEST-PLAN-001",
+  "status": "PROPOSED_TEST_PLAN_NOT_CERTIFICATION",
+  "sample_status": "NO_PHYSICAL_SAMPLE_SUPPLIED",
+  "tests": [
+    {
+      "test_id": "WHEEL-ROLL-ENDURANCE",
+      "component": "wheels_bearings_axles_mounts",
+      "method_reference": "CTC-P-BA-014",
+      "method_summary": "Weighted luggage pulled via telescopic handle on obstacle treadmill, generally 5 km/h; record distance to irreversible deterioration.",
+      "acceptance": "Set only after product requirements and lab method review; no universal pass value assigned.",
+      "evidence_required": "LAB_TEST_REPORTED"
+    },
+    {
+      "test_id": "WHEEL-ROUGH-SURFACE",
+      "component": "casters_tread_bearings",
+      "method_reference": "SATRA luggage rolling-road guidance",
+      "method_summary": "Loaded case wheels experience repeated lift/drop over ridges on a moving belt; record function and wear.",
+      "acceptance": "Project target to be approved by design owner and test lab.",
+      "evidence_required": "LAB_TEST_REPORTED"
+    },
+    {
+      "test_id": "HANDLE-CYCLE-PULL",
+      "component": "telescopic_handle",
+      "method_reference": "Proposed component test",
+      "method_summary": "Extension/retraction cycles, pull load, snatch load, lock retention and wobble measured under declared load.",
+      "acceptance": "Threshold not yet specified; HOLD until engineering requirement agreed.",
+      "evidence_required": "LAB_TEST_REPORTED"
+    },
+    {
+      "test_id": "SHELL-IMPACT-COMPRESSION",
+      "component": "shell_body_corners",
+      "method_reference": "SATRA/Bureau Veritas luggage test references",
+      "method_summary": "Drop, corner impact, compression and tumble testing with declared loading and conditioning.",
+      "acceptance": "Threshold not yet specified; HOLD.",
+      "evidence_required": "LAB_TEST_REPORTED"
+    },
+    {
+      "test_id": "ZIPPER-CYCLE-BURST",
+      "component": "zipper_slider_seams",
+      "method_reference": "SATRA luggage zipper testing references",
+      "method_summary": "Repeated open/close cycling, lateral strength and burst/overpacking resistance.",
+      "acceptance": "Threshold not yet specified; HOLD.",
+      "evidence_required": "LAB_TEST_REPORTED"
+    },
+    {
+      "test_id": "TEXTILE-ABRASION-TEAR",
+      "component": "fabric_lining_straps",
+      "method_reference": "Proposed material test",
+      "method_summary": "Abrasion, seam/strap pull, lining tear and water repellency as applicable.",
+      "acceptance": "Threshold not yet specified; HOLD.",
+      "evidence_required": "LAB_TEST_REPORTED"
+    },
+    {
+      "test_id": "REPAIRABILITY",
+      "component": "replaceable_wheels_handles_hardware",
+      "method_reference": "Design review",
+      "method_summary": "Replaceability, tool access, parts availability, repair instructions and disassembly damage.",
+      "acceptance": "Publish bill of replaceable modules and repair procedure before release.",
+      "evidence_required": "DESIGN_REVIEW"
+    }
+  ],
+  "source_ids": [
+    "CTC-WHEEL-ENDURANCE",
+    "SATRA-TESTING-LUGGAGE",
+    "BV-LUGGAGE-TESTING"
+  ],
+  "no_certification_claim": true
+}

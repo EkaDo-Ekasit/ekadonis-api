@@ -1,0 +1,33 @@
+name: N001 Travel Luggage Validation
+
+on:
+  pull_request:
+    branches:
+      - n001-bridge-live
+    paths:
+      - "research/travel-luggage/**"
+      - "tests/test_travel_luggage.py"
+      - ".github/workflows/n001_travel_luggage_validation.yml"
+  push:
+    branches:
+      - n001-travel-luggage-20261209
+    paths:
+      - "research/travel-luggage/**"
+      - "tests/test_travel_luggage.py"
+      - ".github/workflows/n001_travel_luggage_validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run synthetic travel luggage tests
+        run: python -m unittest discover -s tests -p 'test_travel_luggage.py' -v
+      - name: Validate travel luggage metadata
+        run: python research/travel-luggage/validate_travel_luggage.py

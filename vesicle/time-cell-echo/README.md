@@ -74,3 +74,12 @@ or claim account-wide synchronization.
 
 ## Latest build receipt
 See [BUILD_RECEIPT.md](BUILD_RECEIPT.md) for the observed successful GitHub Actions test/package run and artifact digest. This is build evidence only, not evidence of external installation.
+
+
+## Travel Luggage event-domain extension — 2026-12-09
+- [NEBULA Travel Luggage module](../../research/travel-luggage/README.md)
+- [Luggage event and asset specification](../../research/travel-luggage/NEBULA_TRAVEL_LUGGAGE_001.md)
+- The existing Echo event envelope may carry BAG_REGISTERED, DIMENSIONS_MEASURED, WEIGHT_MEASURED, BATTERY_SCREENED, CHECKED_IN, ACCEPTED_BY_CARRIER, ARRIVED, DAMAGE_OBSERVED, CLAIM_OPENED and REPAIRED metadata events.
+- Event payloads must exclude passenger identity, itinerary/PNR, passport, home address, baggage-tag ID, precise live location, private tracking URL, contents photos, valuables inventory, lock combination and credentials.
+- Echo is data-only. This extension does not track a person, unlock a bag, control wheels/motors or connect to a live airline system. Default permission remains HOLD.
+- No schema version change; NO_VERSION and ADD_MORE_NEVER_ERASE are retained.
