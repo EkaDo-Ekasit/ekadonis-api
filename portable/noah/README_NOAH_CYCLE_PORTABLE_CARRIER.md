@@ -45,3 +45,5 @@ A manifest can carry `CAPSULE-001` and `CAPSULE-002` together while preserving b
 - [Machine-readable synthesis](research/NOAH_BIBLICAL_SYNTHESIS_NO_VERSION.json)
 - [Separated room-routing register](rooms/NOAH_CROSS_ROOM_ROUTING_NO_VERSION.json) — NOAH M01–M06 are distinct from the six Human Cell-Time-Organ Atlas rooms; all routes are proposals and M04 remains HOLD.
 - [Biblical synthesis validator](research/validate_noah_biblical_synthesis.py) — structural checks only; not a theological or historical truth validator.
+
+Validator note: the biblical synthesis check preserves Hebrew transliteration and Unicode punctuation as authored; CI validates structure only.
