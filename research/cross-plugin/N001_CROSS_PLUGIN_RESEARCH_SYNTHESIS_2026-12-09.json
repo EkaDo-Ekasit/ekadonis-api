@@ -191,10 +191,10 @@
     {
       "source_id": "SRC_MDP_LUNG_TABLE_2025",
       "title": "Mitochondrial-derived microproteins in lung disease: insights and implications",
-      "year": 2025,
+      "year": 2026,
       "source_type": "peer_reviewed_review_conflict_flag",
       "url": "https://doi.org/10.1152/ajplung.00369.2025",
-      "scope": "Search-visible table appears to assign Humanin/SHLP1-6 to MT-RNR1, conflicting with established MT-RNR2 assignments; retain as a source discrepancy and do not use to rewrite canonical loci without primary sequence verification."
+      "scope": "Published in 2026 (DOI suffix 2025); Table 1 appears to swap the locus labels: MOTS-c → MT-RNR2 and Humanin/SHLP1-6 → MT-RNR1, conflicting with the 2024 MDP review and 2022 mitochondrial ribosomal stress review."
     },
     {
       "source_id": "SRC_MDP_2024_REVIEW",
@@ -203,6 +203,14 @@
       "source_type": "peer_reviewed_review",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10838678/",
       "scope": "MDP locus context: MOTS-c in MT-RNR1; Humanin and SHLP1-6 in MT-RNR2; peptide-specific evidence and mitochondrial genetic code."
+    },
+    {
+      "source_id": "SRC_MITO_RIBOSOMAL_STRESS_2022",
+      "title": "Mitochondrial ribosomal stress in lung diseases",
+      "year": 2022,
+      "source_type": "peer_reviewed_review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8957322/",
+      "scope": "Review table identifies MT-RNR1/12S rRNA with MOTS-c and MT-RNR2/16S rRNA with Humanin/SHLP1-6."
     }
   ],
   "source_conflicts": [
@@ -210,11 +218,12 @@
       "conflict_id": "MDP-LOCUS-TABLE-CONFLICT-001",
       "source_ids": [
         "SRC_MDP_LUNG_TABLE_2025",
-        "SRC_MDP_2024_REVIEW"
+        "SRC_MDP_2024_REVIEW",
+        "SRC_MITO_RIBOSOMAL_STRESS_2022"
       ],
-      "observed_conflict": "A search-visible table in the 2025 lung-disease review appears to list Humanin and SHLP1-6 under MT-RNR1, while the 2024 MDP review and established atlas mapping place Humanin/SHLP1-6 in MT-RNR2 and MOTS-c in MT-RNR1.",
+      "observed_conflict": "The 2026 lung-disease review (DOI suffix 2025) Table 1 appears to swap both locus assignments: it lists MOTS-c at MT-RNR2 (12S rRNA) and Humanin/SHLP1–6 at MT-RNR1, while the 2024 MDP review and 2022 mitochondrial ribosomal-stress review place MOTS-c at MT-RNR1 (12S rRNA) and Humanin/SHLP1–6 at MT-RNR2 (16S rRNA).",
       "disposition": "HOLD_SECONDARY_TABLE_NOT_USED_TO_CHANGE_CANONICAL_LOCUS_MAP",
-      "next_gate": "Inspect the full paper/table and verify against primary studies plus NC_012920.1 strand-aware sequence extraction; retain NUMT/MTRNR2L screening as a separate gate."
+      "next_gate": "Inspect the full article/table and verify against primary studies plus strand-aware extraction from NC_012920.1; retain NUMT/MTRNR2L screening as a separate gate."
     }
   ],
   "provider_receipt": {
