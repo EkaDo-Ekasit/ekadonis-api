@@ -160,3 +160,7 @@ See [CO2_WATER_O2_PHOTOSYNTHESIS_ATLAS_2026-12-08.md](CO2_WATER_O2_PHOTOSYNTHESI
 ## Append-only module: IGF-1 Growth-Factor System (2026-12-09)
 
 See [N001 IGF-1 System](../igf1/README_IGF1_SYSTEM.md) and [machine-readable IGF-1 model](../igf1/IGF1_SYSTEM.json). The module distinguishes the nuclear IGF1 gene, IGF-1 peptide, GH-driven hepatic and local tissue production, IGFBP/ALS transport, IGF1R, and the PI3K-AKT-mTOR and RAS-MAPK branches. IGF-1 is not an MDP and is not assigned to MT-RNR1/MT-RNR2. Six room crosslinks are appended; room links are literature-context relationships, not proof of sample-specific activity or causality. Serum interpretation remains assay- and age-reference-dependent; no enhancement dosing, treatment, or clinical advice is included.
+
+## Append-only module: Free Triiodothyronine (fT3) System (2026-12-09)
+
+See [N001 fT3 System](../ft3/README_FT3_SYSTEM.md) and [machine-readable fT3 model](../ft3/FT3_SYSTEM.json). The module distinguishes unbound fT3 from total T3, T4, FT4 and inactive reverse T3; maps HPT-axis regulation, DIO1/DIO2 T4-to-T3 conversion, DIO3 inactivation, TBG/transthyretin/albumin binding, MCT8/MCT10/OATP1C1 transport and THRA/THRB receptor action. It explicitly records the limitations and method dependence of fT3 assays, the selective role of T3 testing, and the need for assay/platform-specific interpretation. Six room crosslinks are appended. fT3 is not an MDP; no mitochondrial encoding, exosome cargo, patient-specific hormone status or clinical diagnosis is inferred.
