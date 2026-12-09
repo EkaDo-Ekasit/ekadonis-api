@@ -1,0 +1,469 @@
+{
+  "schema": "N001_ATP_CROSS_SYSTEM_INTEGRATION",
+  "record_id": "N001-ATP-CROSS-SYSTEM-INTEGRATION-001",
+  "date": "2026-12-09",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "status": "SOURCE_ATTRIBUTED_CROSS_MODULE_SYNTHESIS; SIX_ROOM_ADDENDA; NOT_CLINICALLY_OR_BIOLOGICALLY_VALIDATED",
+  "scope": "Append-only integration of existing ATP, phosphate, CK-MB, CRP, HOMA-IR/HbA1c and mitochondrial/cell-time modules. Reuses canonical node identities; does not merge parallel PR branches or claim patient-specific causal activity.",
+  "synthesis": [
+    "SLC25A3 imports inorganic phosphate into the mitochondrial matrix, where Pi is a substrate for oxidative phosphorylation and ATP synthase.",
+    "Creatine kinase/phosphocreatine is a rapid reversible phosphate-transfer buffer. CK-MB is one isoenzyme and a circulating biomarker; its assay result is not ATP flux.",
+    "CRP is a nonspecific hepatic acute-phase protein; it is not a direct measure of mitochondrial function, ATP concentration or ATP flux.",
+    "HOMA-IR is a fasting glucose–insulin surrogate for basal insulin resistance; it is not a mitochondrial ATP output measure or diabetes diagnostic criterion.",
+    "Circadian clocks regulate aspects of mitochondrial function, while serum phosphate has time-of-day variation. Time, timezone, fasting state, feeding state, assay and repeated sampling are necessary metadata.",
+    "ATP concentration, ATP synthesis rate, turnover, energy charge, phosphocreatine buffering and circulating biomarkers remain distinct measurands."
+  ],
+  "nodes": [
+    {
+      "node_id": "N001:NODE:ENERGY_BIOMARKER_INTERPRETATION_FIREWALL",
+      "canonical_label": "ENERGY_BIOMARKER_INTERPRETATION_FIREWALL",
+      "legacy_local_id": "ENERGY_BIOMARKER_INTERPRETATION_FIREWALL",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_CRP_MAYO_LAB_9731",
+        "SRC_CKMB_UDMI_2026",
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_CONTEXT; NOT_SAMPLE_SPECIFIC",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:MITOCHONDRIAL_ENERGY_CIRCADIAN_CONTEXT",
+      "canonical_label": "MITOCHONDRIAL_ENERGY_CIRCADIAN_CONTEXT",
+      "legacy_local_id": "MITOCHONDRIAL_ENERGY_CIRCADIAN_CONTEXT",
+      "room_codes": [
+        "02",
+        "03",
+        "06"
+      ],
+      "source_id": [
+        "SRC_ATP_CROSS_CIRCADIAN_MITO_2024",
+        "SRC_NCBI_OXPHOS_NBK9885"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_CONTEXT; NOT_SAMPLE_SPECIFIC",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:METABOLIC_BIOMARKER_TIME_CONTEXT",
+      "canonical_label": "METABOLIC_BIOMARKER_TIME_CONTEXT",
+      "legacy_local_id": "METABOLIC_BIOMARKER_TIME_CONTEXT",
+      "room_codes": [
+        "03",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_MAYO_PHOS_8408",
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+        "SRC_ATP_CROSS_CIRCADIAN_MITO_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_CONTEXT; NOT_SAMPLE_SPECIFIC",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_id": "N001:REL:ATPX001",
+      "from": "MITOCHONDRIAL_PHOSPHATE_CARRIER_SLC25A3",
+      "to": "ATP_SYNTHASE_COMPLEX_V",
+      "from_node_id": "N001:NODE:MITOCHONDRIAL_PHOSPHATE_CARRIER_SLC25A3",
+      "to_node_ids": [
+        "N001:NODE:ATP_SYNTHASE_COMPLEX_V"
+      ],
+      "relation_type": "SLC25A3_IMPORTS_MATRIX_PHOSPHATE_FOR_ATP_SYNTHESIS",
+      "normalized_relation_type": "SLC25A3_IMPORTS_MATRIX_PHOSPHATE_FOR_ATP_SYNTHESIS",
+      "source_id": [
+        "SRC_MITO_PHOSPHATE_CARRIER_2015",
+        "SRC_NCBI_OXPHOS_NBK9885"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_CONTEXT; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Mitochondrial phosphate carrier supplies inorganic phosphate substrate for oxidative phosphorylation; not a serum phosphate-to-ATP flux inference."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:ATPX002",
+      "from": "CKMB_HETERODIMER",
+      "to": "ATP",
+      "from_node_id": "N001:NODE:CKMB_HETERODIMER",
+      "to_node_ids": [
+        "N001:NODE:ATP"
+      ],
+      "relation_type": "CKMB_ISOENZYME_PARTICIPATES_IN_REVERSIBLE_PHOSPHOCREATINE_ATP_BUFFERING",
+      "normalized_relation_type": "CKMB_ISOENZYME_PARTICIPATES_IN_REVERSIBLE_PHOSPHOCREATINE_ATP_BUFFERING",
+      "source_id": [
+        "SRC_CKMB_NCBI_CKM_1158",
+        "SRC_CKMB_NCBI_CKB_1152",
+        "SRC_CKMB_STATPEARLS_2025"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_CONTEXT; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Enzyme energy-transfer context; circulating CK-MB concentration is not intracellular ATP concentration or ATP production rate."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:ATPX003",
+      "from": "CKMB_HETERODIMER",
+      "to": "ENERGY_BIOMARKER_INTERPRETATION_FIREWALL",
+      "from_node_id": "N001:NODE:CKMB_HETERODIMER",
+      "to_node_ids": [
+        "N001:NODE:ENERGY_BIOMARKER_INTERPRETATION_FIREWALL"
+      ],
+      "relation_type": "CKMB_BIOMARKER_IS_NOT_DIRECT_ATP_FLUX_MEASURE",
+      "normalized_relation_type": "CKMB_BIOMARKER_IS_NOT_DIRECT_ATP_FLUX_MEASURE",
+      "source_id": [
+        "SRC_CKMB_CARDIAC_BIOMARKERS_2026",
+        "SRC_CKMB_UDMI_2026"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_CONTEXT; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "CK-MB is not a first-line myocardial-injury marker where cardiac troponin is available; no isolated CK-MB value diagnoses MI."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:ATPX004",
+      "from": "CRP_PROTEIN",
+      "to": "ENERGY_BIOMARKER_INTERPRETATION_FIREWALL",
+      "from_node_id": "N001:NODE:CRP_PROTEIN",
+      "to_node_ids": [
+        "N001:NODE:ENERGY_BIOMARKER_INTERPRETATION_FIREWALL"
+      ],
+      "relation_type": "CRP_IS_NONSPECIFIC_ACUTE_PHASE_MARKER_NOT_ATP_READOUT",
+      "normalized_relation_type": "CRP_IS_NONSPECIFIC_ACUTE_PHASE_MARKER_NOT_ATP_READOUT",
+      "source_id": [
+        "SRC_CRP_MAYO_LAB_9731",
+        "SRC_CRP_NCBI_CLINICAL_2025"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_CONTEXT; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "CRP elevation is nonspecific and cannot identify the inflammatory cause or quantify cellular ATP production."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:ATPX005",
+      "from": "HOMA1_IR",
+      "to": "ENERGY_BIOMARKER_INTERPRETATION_FIREWALL",
+      "from_node_id": "N001:NODE:HOMA1_IR",
+      "to_node_ids": [
+        "N001:NODE:ENERGY_BIOMARKER_INTERPRETATION_FIREWALL"
+      ],
+      "relation_type": "HOMA1_IR_IS_FASTING_SURROGATE_NOT_MITOCHONDRIAL_ATP_FLUX",
+      "normalized_relation_type": "HOMA1_IR_IS_FASTING_SURROGATE_NOT_MITOCHONDRIAL_ATP_FLUX",
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+        "SRC_HOMA_LEVY_2004_USE_ABUSE",
+        "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_CONTEXT; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "HOMA-IR is an indirect basal estimate; it is not a diabetes diagnostic criterion or direct measurement of mitochondrial energy output."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:ATPX006",
+      "from": "CKMB_HETERODIMER",
+      "to": "ENERGY_BIOMARKER_INTERPRETATION_FIREWALL",
+      "from_node_id": "N001:NODE:CKMB_HETERODIMER",
+      "to_node_ids": [
+        "N001:NODE:ENERGY_BIOMARKER_INTERPRETATION_FIREWALL"
+      ],
+      "relation_type": "CKMB_CIRCULATING_ASSAY_IS_DISTINCT_FROM_TISSUE_ENERGY_FLUX",
+      "normalized_relation_type": "CKMB_CIRCULATING_ASSAY_IS_DISTINCT_FROM_TISSUE_ENERGY_FLUX",
+      "source_id": [
+        "SRC_CKMB_STATPEARLS_2025",
+        "SRC_CKMB_UDMI_2026"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_CONTEXT; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Assay concentration/activity and intracellular energy flux are different measurands."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:ATPX007",
+      "from": "PHOSPHATE_CIRCADIAN_VARIATION",
+      "to": "METABOLIC_BIOMARKER_TIME_CONTEXT",
+      "from_node_id": "N001:NODE:PHOSPHATE_CIRCADIAN_VARIATION",
+      "to_node_ids": [
+        "N001:NODE:METABOLIC_BIOMARKER_TIME_CONTEXT"
+      ],
+      "relation_type": "SERUM_PHOSPHATE_INTERPRETATION_REQUIRES_COLLECTION_TIME_CONTEXT",
+      "normalized_relation_type": "SERUM_PHOSPHATE_INTERPRETATION_REQUIRES_COLLECTION_TIME_CONTEXT",
+      "source_id": [
+        "SRC_MAYO_PHOS_8408",
+        "SRC_PHOSPHORUS_CKD_REVIEW_2024"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_CONTEXT; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Serum phosphate varies over the day and is not a direct measure of intracellular or mitochondrial phosphate flux."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:ATPX008",
+      "from": "HOMA1_IR",
+      "to": "METABOLIC_BIOMARKER_TIME_CONTEXT",
+      "from_node_id": "N001:NODE:HOMA1_IR",
+      "to_node_ids": [
+        "N001:NODE:METABOLIC_BIOMARKER_TIME_CONTEXT"
+      ],
+      "relation_type": "HOMA_IR_REQUIRES_PAIRED_FASTING_INPUTS_AND_ASSAY_METADATA",
+      "normalized_relation_type": "HOMA_IR_REQUIRES_PAIRED_FASTING_INPUTS_AND_ASSAY_METADATA",
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+        "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_CONTEXT; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Record fasting state, paired sample time, glucose/insulin units and insulin assay platform; avoid comparing unmatched inputs."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:ATPX009",
+      "from": "CIRCADIAN_TIME",
+      "to": "MITOCHONDRIAL_ENERGY_CIRCADIAN_CONTEXT",
+      "from_node_id": "N001:NODE:CIRCADIAN_TIME",
+      "to_node_ids": [
+        "N001:NODE:MITOCHONDRIAL_ENERGY_CIRCADIAN_CONTEXT"
+      ],
+      "relation_type": "CIRCADIAN_CLOCK_REGULATES_MITOCHONDRIAL_FUNCTION",
+      "normalized_relation_type": "CIRCADIAN_CLOCK_REGULATES_MITOCHONDRIAL_FUNCTION",
+      "source_id": [
+        "SRC_ATP_CROSS_CIRCADIAN_MITO_2024"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_CONTEXT; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Review-level circadian regulation context; a single timepoint does not establish rhythm or causal ATP flux."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:ATPX010",
+      "from": "MITOCHONDRIAL_ENERGY_CIRCADIAN_CONTEXT",
+      "to": "OXIDATIVE_PHOSPHORYLATION",
+      "from_node_id": "N001:NODE:MITOCHONDRIAL_ENERGY_CIRCADIAN_CONTEXT",
+      "to_node_ids": [
+        "N001:NODE:OXIDATIVE_PHOSPHORYLATION"
+      ],
+      "relation_type": "TIME_DEPENDENT_REGULATION_CONTEXT_FOR_OXIDATIVE_PHOSPHORYLATION",
+      "normalized_relation_type": "TIME_DEPENDENT_REGULATION_CONTEXT_FOR_OXIDATIVE_PHOSPHORYLATION",
+      "source_id": [
+        "SRC_ATP_CROSS_CIRCADIAN_MITO_2024",
+        "SRC_NCBI_OXPHOS_NBK9885"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_CONTEXT; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Contextual regulatory relationship; do not infer direction or magnitude in an individual without longitudinal measurements."
+      ],
+      "preserved_original": false
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "SRC_ATP_CROSS_CIRCADIAN_MITO_2024",
+      "title": "Circadian coordination: understanding interplay between circadian clock and mitochondria",
+      "year": 2024,
+      "source_type": "peer_reviewed_review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38721230/",
+      "scope": "Review of circadian regulation of mitochondrial oxidative phosphorylation, biogenesis and morphology, including bidirectional clock–mitochondria communication."
+    }
+  ],
+  "source_refs": [
+    "SRC_NCBI_OXPHOS_NBK9885",
+    "SRC_NCBI_ETC_STATPEARLS_2023",
+    "SRC_NCBI_ATP_PHYSIOLOGY_2023",
+    "SRC_ATP_SYNTHASE_FOF1_REVIEW_2022",
+    "SRC_MITO_PHOSPHATE_CARRIER_2015",
+    "SRC_SLC25A3_NCBI_GENE_5250",
+    "SRC_CRP_NCBI_GENE_1401",
+    "SRC_CRP_MAYO_LAB_9731",
+    "SRC_CRP_NCBI_CLINICAL_2025",
+    "SRC_CKMB_NCBI_CKM_1158",
+    "SRC_CKMB_NCBI_CKB_1152",
+    "SRC_CKMB_STATPEARLS_2025",
+    "SRC_CKMB_CARDIAC_BIOMARKERS_2026",
+    "SRC_CKMB_UDMI_2026",
+    "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+    "SRC_HOMA_LEVY_2004_USE_ABUSE",
+    "SRC_HOMA_IR_BIOMARKER_REVIEW_2024",
+    "SRC_MAYO_PHOS_8408",
+    "SRC_PHOSPHORUS_CKD_REVIEW_2024",
+    "SRC_ATP_CROSS_CIRCADIAN_MITO_2024"
+  ],
+  "modules": [
+    {
+      "id": "N001-CELLULAR-ENERGY-AND-ATP-MODULE-001",
+      "path": "research/atp/ATP_SYNTHESIS_SYSTEM.json"
+    },
+    {
+      "id": "N001-PHOSPHATE-SYSTEM-001",
+      "path": "research/phosphate/PHOSPHATE_SYSTEM.json"
+    },
+    {
+      "id": "N001:MODULE:CKMB",
+      "path": "research/ckmb/CKMB_SYSTEM.json"
+    },
+    {
+      "id": "N001-CRP-SYSTEM-001",
+      "path": "research/crp/CRP_SYSTEM.json"
+    },
+    {
+      "id": "N001-HOMAIR-SYSTEM-002",
+      "path": "research/homair/HOMAIR_SYSTEM.json"
+    },
+    {
+      "id": "N001-HOMAIR-HBA1C-SYSTEM-001",
+      "path": "research/homair_hba1c/HOMAIR_HBA1C_SYSTEM.json"
+    },
+    {
+      "id": "N001-HUMAN-MITO-ORGAN-CELLTIME-MASTER-MAP-2026-12-08",
+      "path": "research/mitochondria-vesicle-cell-time/HUMAN_MITO_ORGAN_CELLTIME_MASTER_MAP_2026-12-08.json"
+    }
+  ],
+  "room_codes": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06"
+  ],
+  "room_paths": [
+    {
+      "room_code": "01",
+      "path": "echo/heart/human-cell-time-organ-atlas/01-genome-epigenome-atlas/ATP_CROSS_SYSTEM_CROSSLINKS_20261209.json"
+    },
+    {
+      "room_code": "02",
+      "path": "echo/heart/human-cell-time-organ-atlas/02-mitochondrial-peptide-atlas/ATP_CROSS_SYSTEM_CROSSLINKS_20261209.json"
+    },
+    {
+      "room_code": "03",
+      "path": "echo/heart/human-cell-time-organ-atlas/03-energy-ion-homeostasis/ATP_CROSS_SYSTEM_CROSSLINKS_20261209.json"
+    },
+    {
+      "room_code": "04",
+      "path": "echo/heart/human-cell-time-organ-atlas/04-organelle-vesicle-network/ATP_CROSS_SYSTEM_CROSSLINKS_20261209.json"
+    },
+    {
+      "room_code": "05",
+      "path": "echo/heart/human-cell-time-organ-atlas/05-organ-signal-network/ATP_CROSS_SYSTEM_CROSSLINKS_20261209.json"
+    },
+    {
+      "room_code": "06",
+      "path": "echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas/ATP_CROSS_SYSTEM_CROSSLINKS_20261209.json"
+    }
+  ],
+  "interpretation_firewalls": [
+    "CK-MB concentration/activity is not a direct ATP flux measurement; high-sensitivity cardiac troponin is preferred for myocardial injury assessment when available.",
+    "CRP is nonspecific and cannot identify the cause or site of inflammation or quantify cellular energy output.",
+    "HOMA-IR is a basal fasting surrogate; no universal cutoff and no direct mitochondrial ATP measurement.",
+    "Serum phosphate is a time-sensitive extracellular concentration, not total-body phosphate stores, matrix Pi or ATP synthesis rate.",
+    "Circadian association is not established by a single timepoint; longitudinal, phase-aware sampling is needed.",
+    "ATP is a nucleotide/metabolite, not a peptide or MDP; mitochondrial location does not establish EV/exosome cargo."
+  ],
+  "metadata_contract": [
+    "sample_id_or_cohort_id",
+    "species",
+    "tissue_and_cell_type",
+    "compartment",
+    "collection_timestamp",
+    "timezone",
+    "zeitgeber_time_or_circadian_phase_if_known",
+    "fasting_duration_and_feeding_state",
+    "activity_state",
+    "assay_platform_and_method",
+    "specimen_type",
+    "units",
+    "reference_interval_or_decision_limit",
+    "acute_illness_or_injury_context",
+    "source_provenance"
+  ],
+  "safety_guardrails": [
+    "SIMULATION_ONLY; literature synthesis, not a clinical decision system.",
+    "NO_VERSION; ADD_MORE_NEVER_ERASE; VERIFY_BEFORE_INTEGRATION.",
+    "No patient-specific diagnosis, triage, treatment, supplement dose or medication change.",
+    "No patient dataset, wet-lab, analytical performance or clinical validation was supplied or performed.",
+    "No merge to main, deployment, provider sync, outbound messages, finance/travel/music actions or external publication.",
+    "USER_PROVIDED != VERIFIED; UNKNOWN_SOURCE=HOLD."
+  ],
+  "evidence_state": {
+    "external_sources_reviewed": 8,
+    "source_records_added": 1,
+    "existing_source_records_reused": 19,
+    "new_nodes": 3,
+    "new_relationships": 10,
+    "room_addenda": 6,
+    "patient_data": "NOT_SUPPLIED",
+    "wet_lab_validation": "NOT_PERFORMED",
+    "clinical_validation": "NOT_PERFORMED",
+    "sample_specific_atp_flux": "NOT_MEASURED",
+    "status": "SOURCE_ATTRIBUTED_LITERATURE_CONTEXT"
+  }
+}
