@@ -1516,5 +1516,58 @@
       "SRC_LAB_DIABETES_ANALYSIS_2023"
     ],
     "safety": "HOMA-IR is a surrogate estimate with no universal diagnostic cutoff; HbA1c depends on red-cell biology and assay method."
+  },
+  "homair_module": {
+    "record_id": "N001-HOMAIR-SYSTEM-002",
+    "status": "STANDALONE_HOMAIR_RESEARCH_MODULE_SIX_ROOM_CROSSLINKED_NOT_CLINICALLY_VALIDATED",
+    "mode": "SIMULATION_ONLY",
+    "version": "NO_VERSION",
+    "paths": {
+      "json": "research/homair/HOMAIR_SYSTEM.json",
+      "readme": "research/homair/README_HOMAIR_SYSTEM.md"
+    },
+    "room_codes": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ],
+    "room_crosslinks": [
+      {
+        "room_code": "01",
+        "path": "echo/heart/human-cell-time-organ-atlas/01-genome-epigenome-atlas/HOMAIR_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "02",
+        "path": "echo/heart/human-cell-time-organ-atlas/02-mitochondrial-peptide-atlas/HOMAIR_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "03",
+        "path": "echo/heart/human-cell-time-organ-atlas/03-energy-ion-homeostasis/HOMAIR_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "04",
+        "path": "echo/heart/human-cell-time-organ-atlas/04-organelle-vesicle-network/HOMAIR_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "05",
+        "path": "echo/heart/human-cell-time-organ-atlas/05-organ-signal-network/HOMAIR_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "06",
+        "path": "echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas/HOMAIR_CROSSLINKS_20261209.json"
+      }
+    ],
+    "source_ids": [
+      "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+      "SRC_HOMA_LEVY_2004_USE_ABUSE",
+      "SRC_HOMA_IR_BIOMARKER_REVIEW_2024",
+      "SRC_OXFORD_HOMA_FAQ_2017",
+      "SRC_OXFORD_HOMA2_CALCULATOR_V224",
+      "SRC_INSULIN_ASSAY_STANDARDIZATION_2025_PMID40802520"
+    ],
+    "canonical_nodes_reused": true
   }
 }
