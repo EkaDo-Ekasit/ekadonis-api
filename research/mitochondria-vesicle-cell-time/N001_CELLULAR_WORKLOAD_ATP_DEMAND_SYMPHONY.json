@@ -1,0 +1,158 @@
+{
+  "record_id": "N001:CELLULAR_WORKLOAD_ATP_DEMAND_SYMPHONY:NO_VERSION",
+  "date": "2026-12-09",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "branch": "n001-bridge-live",
+  "append_only": true,
+  "parents": [
+    "research/mitochondria-vesicle-cell-time/N001_ATP_ELECTRON_SYMPHONY_NO_VERSION.md",
+    "research/mitochondria-vesicle-cell-time/N001_COMPLEX_I_IV_ATP_SYNTHASE_TISSUE_RHYTHM_MAP_NO_VERSION.md"
+  ],
+  "shared_loop": [
+    "CELLULAR_WORKLOAD",
+    "ATP_CONSUMING_MACHINERY",
+    "ATP_HYDROLYSIS_ADP_PI_OR_AMP",
+    "LOCAL_ENERGY_STATE_AND_SUBSTRATE_LEVEL_PHOSPHORYLATION",
+    "NADH_FAD_LINKED_ELECTRON_INPUT",
+    "CI_OR_CII_ETFQO_TO_COQ",
+    "CIII_CYTOCHROME_C_CIV_O2",
+    "PROTON_MOTIVE_FORCE",
+    "COMPLEX_V_ATP_SYNTHASE",
+    "ATP_AVAILABLE_FOR_CELLULAR_WORK"
+  ],
+  "tissue_modules": [
+    {
+      "tissue": "HEART",
+      "cell_type": "CARDIOMYOCYTE",
+      "workload": "Ca2+ cycling / excitation-contraction coupling",
+      "sequence": [
+        "L_TYPE_CA2_ENTRY",
+        "RYR2_SR_CA2_RELEASE",
+        "TROPONIN_C_ACTIVATION",
+        "MYOSIN_ATPASE_CROSSBRIDGE_CYCLING",
+        "SERCA2A_CA2_REUPTAKE",
+        "RELAXATION"
+      ],
+      "atp_demand_nodes": [
+        "MYOSIN_ATPASE",
+        "SERCA2A",
+        "NA_K_ATPASE"
+      ],
+      "indirect_energy_links": [
+        "NCX_USES_NA_GRADIENT",
+        "NA_K_ATPASE_RESTORES_NA_GRADIENT",
+        "MITOCHONDRIAL_CA2_CAN_MODULATE_TCA_DEHYDROGENASES"
+      ],
+      "cautions": [
+        "NCX_NOT_DIRECT_ATPASE",
+        "CYTOSOLIC_CA2_NOT_A_LINEAR_MITOCHONDRIAL_DEMAND_METER",
+        "NO_UNIVERSAL_ATP_BUDGET"
+      ]
+    },
+    {
+      "tissue": "BRAIN",
+      "cell_type": "NEURON_AND_ASTROCYTE_SEPARATELY",
+      "workload": "Synaptic activity",
+      "sequence": [
+        "ACTION_POTENTIAL",
+        "PRESYNAPTIC_CA2_ENTRY",
+        "VESICLE_EXOCYTOSIS",
+        "ENDOCYTOSIS_AND_RECYCLING",
+        "VESICLE_REACIDIFICATION_AND_TRANSMITTER_LOADING",
+        "ION_GRADIENT_RESTORATION"
+      ],
+      "atp_demand_nodes": [
+        "NA_K_ATPASE",
+        "PMCA_SERCA_WHERE_APPLICABLE",
+        "V_TYPE_H_ATPASE",
+        "VESICLE_RECYCLING_MACHINERY",
+        "AXONAL_TRANSPORT"
+      ],
+      "cautions": [
+        "SEPARATE_NEURONS_FROM_ASTROCYTES",
+        "NO_UNIVERSAL_SYNAPTIC_BUDGET",
+        "FIRING_RATE_NOT_ATP_FLUX"
+      ]
+    },
+    {
+      "tissue": "KIDNEY",
+      "cell_type": "RENAL_TUBULAR_EPITHELIUM_SEGMENT_SPECIFIC",
+      "workload": "Na+ reabsorption",
+      "sequence": [
+        "BASOLATERAL_NA_K_ATPASE_CREATES_NA_GRADIENT",
+        "APICAL_SECONDARY_ACTIVE_NA_TRANSPORT",
+        "SEGMENT_SPECIFIC_SOLUTE_REABSORPTION"
+      ],
+      "segment_transporters": {
+        "PROXIMAL_TUBULE": [
+          "NHE3",
+          "SGLT2_SGLT1",
+          "NaPi"
+        ],
+        "THICK_ASCENDING_LIMB": [
+          "NKCC2",
+          "ROMK"
+        ],
+        "DISTAL_CONVOLUTED_TUBULE": [
+          "NCC"
+        ],
+        "CONNECTING_TUBULE_COLLECTING_DUCT": [
+          "ENaC"
+        ]
+      },
+      "atp_demand_nodes": [
+        "BASOLATERAL_NA_K_ATPASE"
+      ],
+      "cautions": [
+        "APICAL_COTRANSPORTERS_USUALLY_USE_NA_GRADIENT_NOT_DIRECT_ATP_HYDROLYSIS",
+        "KIDNEY_SEGMENTS_NOT_METABOLICALLY_IDENTICAL",
+        "FILTERED_NA_LOAD_NOT_DIRECT_ATP_FLUX"
+      ]
+    },
+    {
+      "tissue": "LYMPHATIC",
+      "cell_type": "LYMPHATIC_ENDOTHELIAL_CELL",
+      "workload": "Cell migration",
+      "sequence": [
+        "CELL_POLARITY",
+        "ACTIN_POLYMERIZATION_AND_PROTRUSION",
+        "ADHESION_TURNOVER",
+        "ACTOMYOSIN_CONTRACTION",
+        "REAR_RETRACTION",
+        "MEMBRANE_TRAFFICKING"
+      ],
+      "atp_demand_nodes": [
+        "ACTIN_REMODELLING",
+        "MYOSIN_MOTOR_ACTIVITY",
+        "ADHESION_TURNOVER",
+        "MEMBRANE_TRAFFICKING",
+        "ION_HOMEOSTASIS"
+      ],
+      "supply_features": [
+        "GLYCOLYSIS_CAN_DOMINATE_MIGRATION_ENERGY",
+        "FAO_KETONE_OXIDATION_AND_MITOCHONDRIAL_RESPIRATION_ALSO_SUPPORT_LYMPHATIC_BIOLOGY"
+      ],
+      "cautions": [
+        "MIGRATION_DISTINCT_FROM_PROLIFERATION",
+        "NOT_MITOCHONDRIA_ONLY",
+        "LEC_NOT_LYMPHOCYTE"
+      ]
+    }
+  ],
+  "shared_rules": [
+    "ATP_CONCENTRATION_NOT_EQUAL_ATP_FLUX",
+    "OCR_NOT_COMPLEX_SPECIFIC_WITHOUT_SUBSTRATE_INHIBITOR_CONTROLS",
+    "GLYCOLYSIS_CAN_PRODUCE_ATP_WITHOUT_ETC",
+    "COMPLEX_II_DOES_NOT_PUMP_PROTONS",
+    "ATP_SYNTHASE_USES_PROTON_MOTIVE_FORCE_NOT_ELECTRONS",
+    "SINGLE_TIMEPOINT_DOES_NOT_PROVE_RHYTHM"
+  ],
+  "status": [
+    "SIMULATION_ONLY",
+    "NO_VERSION",
+    "APPEND_ONLY",
+    "LITERATURE_GROUNDED"
+  ],
+  "lineage_note": "Extends parent ATP and tissue ETC maps; does not replace them or modify six Atlas room files."
+}
