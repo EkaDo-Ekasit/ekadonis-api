@@ -1,0 +1,668 @@
+{
+  "record_id": "N001-FOUR-SYSTEM-12-RECIPROCAL-CROSSTALK-NO_VERSION",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "append_only": true,
+  "branch": "n001-bridge-live",
+  "parents": [
+    "N001_TIME_SERIES_DATA_SCHEMA.json",
+    "N001_PERTURBATION_RESPONSE_MATRIX.json",
+    "N001_ATP_DEMAND_SUPPLY_COUPLING_MATRIX.json",
+    "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json"
+  ],
+  "systems": [
+    "HEART",
+    "BRAIN",
+    "KIDNEY",
+    "LYMPHATIC"
+  ],
+  "edge_count": 12,
+  "edges": [
+    {
+      "id": "X12-01",
+      "from": "HEART",
+      "to": "BRAIN",
+      "pathways": [
+        "cardiac afferent signalling and baroreflex input",
+        "cardiac output and cerebral perfusion",
+        "circulating neurohumoral and inflammatory mediators"
+      ],
+      "readouts": [
+        "heart_rate",
+        "blood_pressure",
+        "cardiac_output",
+        "baroreflex_sensitivity",
+        "cerebral_blood_flow",
+        "autonomic_activity",
+        "circulating_mediators"
+      ],
+      "evidence": "ESTABLISHED_PHYSIOLOGY_WITH_CONTEXT_DEPENDENT_MECHANISMS",
+      "grade": "B/C",
+      "source_ids": [
+        "SRC_BRAIN_HEART_2025",
+        "SRC_BRAIN_HEART_2026"
+      ],
+      "caveat": "Do not infer brain ATP supply from cardiac output alone; perfusion and cellular ATP turnover are distinct."
+    },
+    {
+      "id": "X12-02",
+      "from": "BRAIN",
+      "to": "HEART",
+      "pathways": [
+        "sympathetic and parasympathetic efferent control",
+        "hypothalamic-pituitary-adrenal and neurohumoral signalling",
+        "central autonomic and neuroimmune regulation"
+      ],
+      "readouts": [
+        "sympathetic_tone",
+        "parasympathetic_tone",
+        "heart_rate_variability",
+        "catecholamines",
+        "vasopressin_context",
+        "cardiac_rhythm",
+        "contractility"
+      ],
+      "evidence": "ESTABLISHED_PHYSIOLOGY_WITH_CONTEXT_DEPENDENT_MECHANISMS",
+      "grade": "B/C",
+      "source_ids": [
+        "SRC_BRAIN_HEART_2025",
+        "SRC_BRAIN_HEART_2026"
+      ],
+      "caveat": "Separate acute neural effects from chronic remodelling; no one marker captures the full axis."
+    },
+    {
+      "id": "X12-03",
+      "from": "HEART",
+      "to": "KIDNEY",
+      "pathways": [
+        "renal perfusion and cardiac output coupling",
+        "venous congestion and renal interstitial pressure",
+        "ANP/BNP-linked natriuresis and volume regulation"
+      ],
+      "readouts": [
+        "cardiac_output",
+        "arterial_pressure",
+        "central_venous_pressure_context",
+        "renal_blood_flow",
+        "GFR",
+        "ANP",
+        "BNP",
+        "urine_sodium"
+      ],
+      "evidence": "ESTABLISHED_CARDIORENAL_AXIS",
+      "grade": "B/C",
+      "source_ids": [
+        "SRC_HEART_KIDNEY_2025",
+        "SRC_HEART_KIDNEY_2026"
+      ],
+      "caveat": "Hemodynamic associations depend on preload, afterload, renal autoregulation and disease state."
+    },
+    {
+      "id": "X12-04",
+      "from": "KIDNEY",
+      "to": "HEART",
+      "pathways": [
+        "RAAS and sympathetic activation",
+        "volume and electrolyte homeostasis",
+        "uremic toxins, FGF23/Klotho, inflammation and oxidative stress"
+      ],
+      "readouts": [
+        "renin",
+        "aldosterone",
+        "sodium",
+        "potassium",
+        "phosphate",
+        "FGF23",
+        "Klotho",
+        "uremic_solutes",
+        "volume_status",
+        "cardiac_remodelling_markers"
+      ],
+      "evidence": "ESTABLISHED_CARDIORENAL_AXIS_WITH_MEDIATOR_SPECIFIC_UNCERTAINTY",
+      "grade": "B/C",
+      "source_ids": [
+        "SRC_HEART_KIDNEY_2025",
+        "SRC_HEART_KIDNEY_2026"
+      ],
+      "caveat": "FGF23/Klotho and individual toxin pathways vary by renal state; avoid single-cause attribution."
+    },
+    {
+      "id": "X12-05",
+      "from": "HEART",
+      "to": "LYMPHATIC",
+      "pathways": [
+        "cardiac interstitial fluid and waste clearance via cardiac lymphatics",
+        "immune-cell drainage and local lymphatic remodelling",
+        "mechanical stretch and metabolic cues affecting lymphangiogenesis"
+      ],
+      "readouts": [
+        "myocardial_interstitial_fluid",
+        "cardiac_lymphatic_flow",
+        "drainage_tracer_clearance",
+        "lymphatic_vessel_density",
+        "LEC_state",
+        "immune_cell_egress"
+      ],
+      "evidence": "DIRECT_CARDIAC_LYMPHATIC_EVIDENCE",
+      "grade": "B/C",
+      "source_ids": [
+        "SRC_CARDIAC_LYMPHATICS_2026",
+        "SRC_LEC_METABOLISM_2024"
+      ],
+      "caveat": "Local cardiac lymphatic anatomy/function must not be generalized to every systemic lymphatic bed."
+    },
+    {
+      "id": "X12-06",
+      "from": "LYMPHATIC",
+      "to": "HEART",
+      "pathways": [
+        "lymphatic drainage modulates myocardial fluid balance",
+        "immune-cell and antigen traffic shapes cardiac immune microenvironment",
+        "lymphatic remodelling may influence collagen turnover and lipid handling"
+      ],
+      "readouts": [
+        "cardiac_lymphatic_drainage",
+        "myocardial_edema",
+        "immune_cell_composition",
+        "inflammatory_mediators",
+        "collagen_turnover",
+        "lipid_handling"
+      ],
+      "evidence": "SUPPORTED_LOCAL_AXIS; SYSTEMIC_CAUSALITY_NOT_ESTABLISHED",
+      "grade": "B/C",
+      "source_ids": [
+        "SRC_CARDIAC_LYMPHATICS_2026"
+      ],
+      "caveat": "Do not claim that lymph directly delivers ATP to myocardium; effects concern drainage, transport and signalling."
+    },
+    {
+      "id": "X12-07",
+      "from": "BRAIN",
+      "to": "KIDNEY",
+      "pathways": [
+        "central autonomic control of renal sympathetic efferents",
+        "hypothalamic vasopressin and thirst regulation",
+        "central integration of blood pressure and osmolality"
+      ],
+      "readouts": [
+        "renal_sympathetic_activity",
+        "vasopressin_context",
+        "plasma_osmolality",
+        "thirst_intake",
+        "renal_blood_flow",
+        "renin",
+        "tubular_sodium_transport"
+      ],
+      "evidence": "ESTABLISHED_NEUROHUMORAL_CONTROL; CIRCUIT_DETAILS_CONTEXT_DEPENDENT",
+      "grade": "B/C",
+      "source_ids": [
+        "SRC_RENAL_NERVES_2025",
+        "SRC_KIDNEY_BRAIN_2026"
+      ],
+      "caveat": "Separate direct neural control from systemic osmolality and endocrine effects."
+    },
+    {
+      "id": "X12-08",
+      "from": "KIDNEY",
+      "to": "BRAIN",
+      "pathways": [
+        "renal sensory afferent signalling to central autonomic circuits",
+        "uremic solute retention and osmotic/metabolic disturbance",
+        "systemic inflammation and vascular/endothelial effects"
+      ],
+      "readouts": [
+        "renal_afferent_activity",
+        "uremic_solutes",
+        "plasma_osmolality",
+        "electrolytes",
+        "inflammatory_mediators",
+        "cerebral_perfusion",
+        "neurovascular_markers"
+      ],
+      "evidence": "BIDIRECTIONAL_AXIS_SUPPORTED; HUMAN_CAUSALITY_FOR_MANY_MEDIATORS_LIMITED",
+      "grade": "B/C/D",
+      "source_ids": [
+        "SRC_RENAL_NERVES_2025",
+        "SRC_KIDNEY_BRAIN_2026"
+      ],
+      "caveat": "Renal afferent circuit details remain incompletely resolved; many CKD-brain links are associative."
+    },
+    {
+      "id": "X12-09",
+      "from": "BRAIN",
+      "to": "LYMPHATIC",
+      "pathways": [
+        "glymphatic/interstitial-to-CSF transport",
+        "meningeal lymphatic drainage of CSF solutes and brain antigens",
+        "transport toward deep cervical lymph nodes and peripheral immune surveillance"
+      ],
+      "readouts": [
+        "CSF_tracer_clearance",
+        "meningeal_lymphatic_flow",
+        "brain_solute_clearance",
+        "antigen_transport",
+        "deep_cervical_node_signal",
+        "sleep_state"
+      ],
+      "evidence": "SUPPORTED_CNS_DRAINAGE_AXIS; METHODS_AND_HUMAN_TRANSLATION_EVOLVING",
+      "grade": "B/C",
+      "source_ids": [
+        "SRC_CSF_LYMPHATICS_2025",
+        "SRC_MENINGEAL_LYMPHATICS_2025"
+      ],
+      "caveat": "Keep glymphatic parenchymal transport and meningeal lymphatic vessel drainage anatomically distinct."
+    },
+    {
+      "id": "X12-10",
+      "from": "LYMPHATIC",
+      "to": "BRAIN",
+      "pathways": [
+        "meningeal lymphatic transport participates in CNS immune surveillance",
+        "antigen and immune-cell trafficking influences neuroimmune homeostasis",
+        "drainage impairment may alter clearance and inflammatory context"
+      ],
+      "readouts": [
+        "meningeal_LEC_state",
+        "dCLN_immune_profile",
+        "antigen_presentation_context",
+        "neuroinflammation",
+        "CSF_clearance"
+      ],
+      "evidence": "EMERGING_NEUROIMMUNE_LINK; DIRECTIONAL_EFFECTS_CONTEXT_DEPENDENT",
+      "grade": "C/D",
+      "source_ids": [
+        "SRC_CSF_LYMPHATICS_2025",
+        "SRC_MENINGEAL_LYMPHATICS_2025"
+      ],
+      "caveat": "Avoid implying lymphatic vessels directly enter brain parenchyma or that all immune traffic is pathogenic."
+    },
+    {
+      "id": "X12-11",
+      "from": "KIDNEY",
+      "to": "LYMPHATIC",
+      "pathways": [
+        "renal interstitial fluid, proteins, cytokines and immune cells enter renal lymphatic drainage",
+        "injury/inflammation can induce renal lymphangiogenesis"
+      ],
+      "readouts": [
+        "renal_interstitial_fluid",
+        "renal_lymph_flow",
+        "lymphatic_density",
+        "protein_clearance",
+        "cytokines",
+        "immune_cell_egress"
+      ],
+      "evidence": "SUPPORTED_RENAL_LYMPHATIC_PHYSIOLOGY",
+      "grade": "B/C",
+      "source_ids": [
+        "SRC_RENAL_LYMPHATICS_2024"
+      ],
+      "caveat": "Distinguish local renal lymphatic drainage from systemic lymphatic circulation."
+    },
+    {
+      "id": "X12-12",
+      "from": "LYMPHATIC",
+      "to": "KIDNEY",
+      "pathways": [
+        "renal lymphatic drainage affects interstitial fluid/protein/immune-cell clearance",
+        "lymphatic remodelling can be protective or contribute to inflammation/fibrosis depending on context"
+      ],
+      "readouts": [
+        "renal_lymphatic_drainage",
+        "interstitial_pressure",
+        "edema",
+        "immune_cell_profile",
+        "fibrosis_markers",
+        "renal_function_context"
+      ],
+      "evidence": "SUPPORTED_LOCAL_ROLE; NET_EFFECT_CONTEXT_DEPENDENT",
+      "grade": "B/C",
+      "source_ids": [
+        "SRC_RENAL_LYMPHATICS_2024"
+      ],
+      "caveat": "Do not label lymphangiogenesis universally beneficial or harmful; disease stage and vessel function matter."
+    }
+  ],
+  "sources": [
+    {
+      "id": "SRC_BRAIN_HEART_2025",
+      "title": "The brain–heart axis: integrative cooperation of neural, mechanical and biochemical pathways",
+      "year": 2025,
+      "url": "https://www.nature.com/articles/s41569-025-01140-3",
+      "type": "peer_reviewed_review"
+    },
+    {
+      "id": "SRC_BRAIN_HEART_2026",
+      "title": "Bidirectional brain–heart interactions in health and disease",
+      "year": 2026,
+      "url": "https://www.nature.com/articles/s41582-025-01180-w",
+      "type": "peer_reviewed_review"
+    },
+    {
+      "id": "SRC_HEART_KIDNEY_2025",
+      "title": "Inter-organ crosstalk: The kidney's role in systemic health and disease",
+      "year": 2025,
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/joim.70015",
+      "type": "peer_reviewed_review"
+    },
+    {
+      "id": "SRC_HEART_KIDNEY_2026",
+      "title": "The Heart–Kidney Axis in Heart Failure and Chronic Kidney Disease",
+      "year": 2026,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13604364/",
+      "type": "peer_reviewed_review"
+    },
+    {
+      "id": "SRC_CARDIAC_LYMPHATICS_2026",
+      "title": "Cardiac lymphatic dysfunction and repair in cardiovascular disease",
+      "year": 2026,
+      "url": "https://www.nature.com/articles/s41569-026-01271-1",
+      "type": "peer_reviewed_review"
+    },
+    {
+      "id": "SRC_LEC_METABOLISM_2024",
+      "title": "The role of lymphatic endothelial cell metabolism in lymphangiogenesis and disease",
+      "year": 2024,
+      "url": "https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2024.1392816/full",
+      "type": "peer_reviewed_review"
+    },
+    {
+      "id": "SRC_RENAL_NERVES_2025",
+      "title": "Renal nerves in physiology, pathophysiology and interoception",
+      "year": 2025,
+      "url": "https://www.nature.com/articles/s41581-024-00893-3",
+      "type": "peer_reviewed_review"
+    },
+    {
+      "id": "SRC_KIDNEY_BRAIN_2026",
+      "title": "Afferent Renal Nerves Extend the Landscape of the Kidney-Brain Axis in Health and Disease",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42970315/",
+      "type": "peer_reviewed_review"
+    },
+    {
+      "id": "SRC_CSF_LYMPHATICS_2025",
+      "title": "Cerebrospinal fluid draining lymphatics in health and disease: advances and controversies",
+      "year": 2025,
+      "url": "https://www.nature.com/articles/s44161-025-00705-2",
+      "type": "peer_reviewed_review"
+    },
+    {
+      "id": "SRC_MENINGEAL_LYMPHATICS_2025",
+      "title": "Role of meningeal lymphatic vessels in brain homeostasis",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40612953/",
+      "type": "systematic_review"
+    },
+    {
+      "id": "SRC_RENAL_LYMPHATICS_2024",
+      "title": "Lymphatic System and the Kidney: From Lymphangiogenesis to Renal Inflammation and Fibrosis Development",
+      "year": 2024,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10932264/",
+      "type": "peer_reviewed_review"
+    }
+  ],
+  "review_governance": {
+    "review_count": 12,
+    "review_type": "DIRECTED_CROSS_SYSTEM_DATA_AND_TIMELINE_REVIEW",
+    "scope": "TIMELINE_DATA_PROVENANCE_CELL_IDENTITY_AND_COMPARABILITY_ONLY",
+    "statuses": [
+      "PENDING",
+      "APPROVE",
+      "REVISE",
+      "HOLD"
+    ],
+    "reviews": [
+      {
+        "review_id": "REV-HEART-TO-BRAIN",
+        "reviewer_system": "HEART",
+        "reviewed_system": "BRAIN",
+        "status": "PENDING",
+        "reviewed_record_ids": [],
+        "reviewed_at": null,
+        "reviewer_identity": null,
+        "rationale": null,
+        "limitations": [
+          "Review timeline, units, cell identity, provenance and evidence fit only.",
+          "Approval does not validate biological causality or clinical relevance."
+        ]
+      },
+      {
+        "review_id": "REV-HEART-TO-KIDNEY",
+        "reviewer_system": "HEART",
+        "reviewed_system": "KIDNEY",
+        "status": "PENDING",
+        "reviewed_record_ids": [],
+        "reviewed_at": null,
+        "reviewer_identity": null,
+        "rationale": null,
+        "limitations": [
+          "Review timeline, units, cell identity, provenance and evidence fit only.",
+          "Approval does not validate biological causality or clinical relevance."
+        ]
+      },
+      {
+        "review_id": "REV-HEART-TO-LYMPHATIC",
+        "reviewer_system": "HEART",
+        "reviewed_system": "LYMPHATIC",
+        "status": "PENDING",
+        "reviewed_record_ids": [],
+        "reviewed_at": null,
+        "reviewer_identity": null,
+        "rationale": null,
+        "limitations": [
+          "Review timeline, units, cell identity, provenance and evidence fit only.",
+          "Approval does not validate biological causality or clinical relevance."
+        ]
+      },
+      {
+        "review_id": "REV-BRAIN-TO-HEART",
+        "reviewer_system": "BRAIN",
+        "reviewed_system": "HEART",
+        "status": "PENDING",
+        "reviewed_record_ids": [],
+        "reviewed_at": null,
+        "reviewer_identity": null,
+        "rationale": null,
+        "limitations": [
+          "Review timeline, units, cell identity, provenance and evidence fit only.",
+          "Approval does not validate biological causality or clinical relevance."
+        ]
+      },
+      {
+        "review_id": "REV-BRAIN-TO-KIDNEY",
+        "reviewer_system": "BRAIN",
+        "reviewed_system": "KIDNEY",
+        "status": "PENDING",
+        "reviewed_record_ids": [],
+        "reviewed_at": null,
+        "reviewer_identity": null,
+        "rationale": null,
+        "limitations": [
+          "Review timeline, units, cell identity, provenance and evidence fit only.",
+          "Approval does not validate biological causality or clinical relevance."
+        ]
+      },
+      {
+        "review_id": "REV-BRAIN-TO-LYMPHATIC",
+        "reviewer_system": "BRAIN",
+        "reviewed_system": "LYMPHATIC",
+        "status": "PENDING",
+        "reviewed_record_ids": [],
+        "reviewed_at": null,
+        "reviewer_identity": null,
+        "rationale": null,
+        "limitations": [
+          "Review timeline, units, cell identity, provenance and evidence fit only.",
+          "Approval does not validate biological causality or clinical relevance."
+        ]
+      },
+      {
+        "review_id": "REV-KIDNEY-TO-HEART",
+        "reviewer_system": "KIDNEY",
+        "reviewed_system": "HEART",
+        "status": "PENDING",
+        "reviewed_record_ids": [],
+        "reviewed_at": null,
+        "reviewer_identity": null,
+        "rationale": null,
+        "limitations": [
+          "Review timeline, units, cell identity, provenance and evidence fit only.",
+          "Approval does not validate biological causality or clinical relevance."
+        ]
+      },
+      {
+        "review_id": "REV-KIDNEY-TO-BRAIN",
+        "reviewer_system": "KIDNEY",
+        "reviewed_system": "BRAIN",
+        "status": "PENDING",
+        "reviewed_record_ids": [],
+        "reviewed_at": null,
+        "reviewer_identity": null,
+        "rationale": null,
+        "limitations": [
+          "Review timeline, units, cell identity, provenance and evidence fit only.",
+          "Approval does not validate biological causality or clinical relevance."
+        ]
+      },
+      {
+        "review_id": "REV-KIDNEY-TO-LYMPHATIC",
+        "reviewer_system": "KIDNEY",
+        "reviewed_system": "LYMPHATIC",
+        "status": "PENDING",
+        "reviewed_record_ids": [],
+        "reviewed_at": null,
+        "reviewer_identity": null,
+        "rationale": null,
+        "limitations": [
+          "Review timeline, units, cell identity, provenance and evidence fit only.",
+          "Approval does not validate biological causality or clinical relevance."
+        ]
+      },
+      {
+        "review_id": "REV-LYMPHATIC-TO-HEART",
+        "reviewer_system": "LYMPHATIC",
+        "reviewed_system": "HEART",
+        "status": "PENDING",
+        "reviewed_record_ids": [],
+        "reviewed_at": null,
+        "reviewer_identity": null,
+        "rationale": null,
+        "limitations": [
+          "Review timeline, units, cell identity, provenance and evidence fit only.",
+          "Approval does not validate biological causality or clinical relevance."
+        ]
+      },
+      {
+        "review_id": "REV-LYMPHATIC-TO-BRAIN",
+        "reviewer_system": "LYMPHATIC",
+        "reviewed_system": "BRAIN",
+        "status": "PENDING",
+        "reviewed_record_ids": [],
+        "reviewed_at": null,
+        "reviewer_identity": null,
+        "rationale": null,
+        "limitations": [
+          "Review timeline, units, cell identity, provenance and evidence fit only.",
+          "Approval does not validate biological causality or clinical relevance."
+        ]
+      },
+      {
+        "review_id": "REV-LYMPHATIC-TO-KIDNEY",
+        "reviewer_system": "LYMPHATIC",
+        "reviewed_system": "KIDNEY",
+        "status": "PENDING",
+        "reviewed_record_ids": [],
+        "reviewed_at": null,
+        "reviewer_identity": null,
+        "rationale": null,
+        "limitations": [
+          "Review timeline, units, cell identity, provenance and evidence fit only.",
+          "Approval does not validate biological causality or clinical relevance."
+        ]
+      }
+    ],
+    "gate_rule": "Each system must review the other three systems and receive three APPROVE results; all four systems must complete outgoing and incoming reviews before integrated synthesis.",
+    "hold_rule": "Any HOLD blocks integrated cross-system synthesis; REVISE requires an append-only correction linked to the original record.",
+    "approval_limit": "APPROVE does not establish causality, mechanism, assay validity, clinical validity, or experimental replication."
+  },
+  "time_alignment": {
+    "phases": [
+      "BASELINE",
+      "PERTURBATION",
+      "RESPONSE",
+      "WASHOUT_STOP",
+      "RECOVERY"
+    ],
+    "time_fields": [
+      "event_time",
+      "recorded_at",
+      "timezone",
+      "relative_time_seconds",
+      "time_origin",
+      "zeitgeber_time",
+      "circadian_phase",
+      "sampling_interval_seconds"
+    ],
+    "rules": [
+      "Align by study_id, condition_id, sample_id and declared time origin; never by row order alone.",
+      "Preserve wall-clock time, relative perturbation time and circadian phase as separate axes.",
+      "Do not interpolate missing timepoints without an explicitly labelled method.",
+      "Do not compare unlike units, compartments, cell types or assay methods without a documented transformation."
+    ]
+  },
+  "energy_firewall": [
+    "ATP concentration is not ATP turnover or flux.",
+    "OCR is not ATP synthesis rate by itself; ECAR is not glycolysis-specific.",
+    "ATP is not proposed to move from one organ to another through lymph as an energy supply.",
+    "Cross-organ links represent neural, hemodynamic, endocrine, immune, fluid, metabolite or clearance signalling; each tissue's ATP production and use remain locally measured."
+  ],
+  "six_room_routes": [
+    {
+      "room": "01-genome-epigenome-atlas",
+      "pathways": [
+        "cell identity",
+        "species and tissue provenance",
+        "gene expression/context for axis mediators"
+      ]
+    },
+    {
+      "room": "02-mitochondrial-peptide-atlas",
+      "pathways": [
+        "MDP evidence only where specifically sourced",
+        "no inferred EV or peptide cargo from organ-axis links"
+      ]
+    },
+    {
+      "room": "03-energy-ion-homeostasis",
+      "pathways": [
+        "ATP/ADP/OCR/glycoPER",
+        "Ca2+ and Na+/K+ transport",
+        "local cellular workload"
+      ]
+    },
+    {
+      "room": "04-organelle-vesicle-network",
+      "pathways": [
+        "EV/vesicle cargo only after characterization",
+        "mitochondria-ER and membrane trafficking context"
+      ]
+    },
+    {
+      "room": "05-organ-signal-network",
+      "pathways": [
+        "all 12 directed inter-organ links",
+        "neural/endocrine/hemodynamic/immune/fluid routes"
+      ]
+    },
+    {
+      "room": "06-cell-time-aging-atlas",
+      "pathways": [
+        "shared time axis",
+        "circadian and recovery context",
+        "age/state metadata"
+      ]
+    }
+  ],
+  "status": "DESIGN_AND_LITERATURE_MAP_ONLY; ALL_12_CROSS_REVIEWS_PENDING; NO_EXPERIMENTAL_DATA"
+}
