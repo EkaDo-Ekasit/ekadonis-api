@@ -116,7 +116,7 @@ class GitHubDiscussionsClient:
                 id number title body url createdAt updatedAt isAnswered
                 category { id name slug }
                 author { login }
-                comments { totalCount }
+                comments(first:1) { totalCount }
               }
               pageInfo { hasNextPage endCursor }
               totalCount
