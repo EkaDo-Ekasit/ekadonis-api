@@ -1378,5 +1378,88 @@
       "SRC_CRP_ASSAY_INTERFERENCE_2024"
     ],
     "safety": "CRP is nonspecific; conventional CRP and hsCRP are distinct assay-use contexts; no diagnosis or treatment inferred."
+  },
+  "ckmb_module": {
+    "record_id": "N001-CKMB-SYSTEM-001",
+    "status": "SOURCE_ATTRIBUTED_CKMB_RESEARCH_MODULE_SIX_ROOM_INTEGRATION_NOT_CLINICALLY_VALIDATED",
+    "mode": "SIMULATION_ONLY",
+    "version": "NO_VERSION",
+    "paths": {
+      "readme": "research/ckmb/README_CKMB_SYSTEM.md",
+      "json": "research/ckmb/CKMB_SYSTEM.json",
+      "global_registry": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json"
+    },
+    "room_codes": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ],
+    "source_ids": [
+      "SRC_CKMB_NCBI_CKM_1158",
+      "SRC_CKMB_NCBI_CKB_1152",
+      "SRC_CKMB_STATPEARLS_2025",
+      "SRC_CKMB_CARDIAC_BIOMARKERS_2026",
+      "SRC_CKMB_ACS_GUIDELINE_2025",
+      "SRC_CKMB_UDMI_2026"
+    ],
+    "safety": "CK-MB is distinct from troponin; hs-cTn is preferred for MI assessment; CK-MB alone is not diagnostic."
+  },
+  "troponini_module": {
+    "record_id": "N001-TROPONINI-SYSTEM-001",
+    "status": "SOURCE_ATTRIBUTED_TROPONINI_RESEARCH_MODULE_SIX_ROOM_INTEGRATION_NOT_CLINICALLY_VALIDATED",
+    "mode": "SIMULATION_ONLY",
+    "version": "NO_VERSION",
+    "paths": {
+      "readme": "research/troponini/README_TROPONINI_SYSTEM.md",
+      "json": "research/troponini/TROPONINI_SYSTEM.json",
+      "global_registry": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json"
+    },
+    "room_codes": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ],
+    "room_crosslinks": [
+      {
+        "room_code": "01",
+        "path": "echo/heart/human-cell-time-organ-atlas/01-genome-epigenome-atlas/TROPONINI_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "02",
+        "path": "echo/heart/human-cell-time-organ-atlas/02-mitochondrial-peptide-atlas/TROPONINI_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "03",
+        "path": "echo/heart/human-cell-time-organ-atlas/03-energy-ion-homeostasis/TROPONINI_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "04",
+        "path": "echo/heart/human-cell-time-organ-atlas/04-organelle-vesicle-network/TROPONINI_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "05",
+        "path": "echo/heart/human-cell-time-organ-atlas/05-organ-signal-network/TROPONINI_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "06",
+        "path": "echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas/TROPONINI_CROSSLINKS_20261209.json"
+      }
+    ],
+    "source_ids": [
+      "SRC_TNNI3_NCBI_GENE_7137",
+      "SRC_CTNI_UDMI_2026",
+      "SRC_CTNI_ACC_AHA_ACS_2025",
+      "SRC_CTNI_IFCC_INTERFERENCE_2023",
+      "SRC_CTNI_CLINICAL_BIOCHEMISTRY_2024",
+      "SRC_CTNI_MACROTROPONIN_2024",
+      "SRC_CTNI_HSCTNI_INTERPRETATION_2026"
+    ],
+    "safety": "Troponin elevation alone does not establish MI; use assay-specific thresholds, serial kinetics and clinical evidence of ischemia."
   }
 }
