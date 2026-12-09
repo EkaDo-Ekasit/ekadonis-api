@@ -1,0 +1,60 @@
+{
+  "record_id": "N001-FT3-ROOM-04-20261209",
+  "module_id": "N001-FT3-SYSTEM-001",
+  "room_code": "04",
+  "room_name": "Organelle & Vesicle Network",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "link_semantics": "LITERATURE_CONTEXT_OR_RESEARCH_HYPOTHESIS; NOT_AUTOMATIC_CAUSATION",
+  "links": [
+    {
+      "from": "MCT8_MCT10_OATP1C1",
+      "to": "T3_T4",
+      "type": "PLASMA_MEMBRANE_TRANSPORT",
+      "evidence_status": "LITERATURE_LEVEL_ONLY",
+      "validation_status": "NOT_SAMPLE_SPECIFIC",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FT3_NCBI_PHYSIOLOGY_2022",
+        "SRC_FT3_ENDOTEXT_CELLULAR_UPTAKE",
+        "SRC_FT3_ENDOTEXT_METABOLISM",
+        "SRC_FT3_ATA_TESTS",
+        "SRC_FT3_ATA_LAB_REVIEW_2023",
+        "SRC_FT3_ARUP_TESTING_2025",
+        "SRC_FT3_ASSAY_RELIABILITY_2016"
+      ]
+    },
+    {
+      "from": "FT3",
+      "to": "EXOSOME_EV_CARGO",
+      "type": "NOT_ESTABLISHED",
+      "evidence_status": "LITERATURE_LEVEL_ONLY",
+      "validation_status": "NOT_SAMPLE_SPECIFIC",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FT3_NCBI_PHYSIOLOGY_2022",
+        "SRC_FT3_ENDOTEXT_CELLULAR_UPTAKE",
+        "SRC_FT3_ENDOTEXT_METABOLISM",
+        "SRC_FT3_ATA_TESTS",
+        "SRC_FT3_ATA_LAB_REVIEW_2023",
+        "SRC_FT3_ARUP_TESTING_2025",
+        "SRC_FT3_ASSAY_RELIABILITY_2016"
+      ]
+    }
+  ],
+  "constraints": [
+    "Membrane transport is not evidence of extracellular-vesicle or exosome cargo.",
+    "No patient-specific inference or treatment advice.",
+    "No mitochondrial-derived peptide, exosome cargo or causal cross-talk assumption."
+  ],
+  "sources": [
+    "SRC_FT3_NCBI_PHYSIOLOGY_2022",
+    "SRC_FT3_ENDOTEXT_CELLULAR_UPTAKE",
+    "SRC_FT3_ENDOTEXT_METABOLISM",
+    "SRC_FT3_ATA_TESTS",
+    "SRC_FT3_ATA_LAB_REVIEW_2023",
+    "SRC_FT3_ARUP_TESTING_2025",
+    "SRC_FT3_ASSAY_RELIABILITY_2016"
+  ]
+}
