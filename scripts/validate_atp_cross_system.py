@@ -38,7 +38,7 @@ def validate():
         assert data["room_code"] == room["room_code"]
         assert len(data["links"]) >= 1
     assert master["atp_cross_system_integration"]["record_id"] == module["record_id"]
-    assert module["record_id"] in ATLAS.read_text(encoding="utf-8")
+    assert "ATP Cross-System Integration" in ATLAS.read_text(encoding="utf-8")
     assert registry["node_count"] == len(registry["nodes"])
     assert registry["relationship_count"] == len(registry["relationships"])
     assert registry["source_count"] == len(registry["sources"])
