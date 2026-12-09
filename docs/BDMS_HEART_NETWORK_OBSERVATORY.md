@@ -75,3 +75,16 @@ Additional source: BDMS 3Q26 Healthcare Business appendix (https://investor.bdms
 Coverage denominator remains 60. Existing worklist status is 13 CONFIRMED_PUBLIC_HEART_SERVICE, 1 partial cardiac-diagnostic evidence (BNH; not a dedicated Heart Center claim), and 46 NOT_ASSESSED. NOT_ASSESSED is not NO_PUBLIC_PAGE_FOUND and never implies no service. The registry has 14 detailed facility records plus 27 named candidates; this is not a complete 60-site facility-page audit. This pass found no verified material change in services/hours/contact; snapshots below record source re-observation only.
 
 No individual doctor names, schedules, patient information, member-only appointment slots or movement data were collected. No BDMS API/EPMS access is connected. This is a dated public-source review, not continuous or real-time monitoring.
+
+
+## Network-wide review — 2026-12-09 08:39 +07
+
+The official BDMS Investor Relations network page was rechecked and still reports 60 hospitals as of August 2026: Bangkok Hospital 32, Samitivej 7, Phyathai 8, Paolo 7, BNH 1, Royal International 2 and Local 3. Source: https://investor.bdms.co.th/en/general/bdms-network. The August 2026 BDMS at a Glance PDF independently repeats the same brand totals: https://investor.bdms.co.th/storage/general-info/bdms-at-a-glance/20260814-bdms-at-glance.pdf.
+
+A newly inspected official Phyathai Phaholyothin page explicitly lists a Heart center with catheterization, bypass surgery and cardiology: https://www.phyathai.com/en/ppg/center?hospital=pyt2. Its facility worklist status was promoted from NOT_ASSESSED to CONFIRMED_PUBLIC_HEART_SERVICE and a dated first-evidence snapshot was appended. The source did not state a publication date, hours or direct public center contact; these fields remain null.
+
+Other fresh official pages re-confirm Phyathai 1 (https://www.phyathai.com/en/pyt1/center/pyt1-center-1), Phyathai 2 (https://www.phyathai.com/en/pyt2/center/pyt2-center-1), Phyathai 3 (https://www.phyathai.com/en/pyt3/center/pyt3-center-1), Phyathai Nawamin (https://www.phyathai.com/en/pytn/center/pytn-center-1), Phyathai Sriracha (https://www.phyathai.com/en/pyts/center/pyts-center-1), and Samitivej Sukhumvit/Srinakarin via https://www.samitivejhospitals.com/center/detail/Heart-Center. No verified service-hour/contact change was established in this review.
+
+Current coverage worklist counts: 14 CONFIRMED_PUBLIC_HEART_SERVICE, 1 PARTIAL_CARDIAC_DIAGNOSTIC_EVIDENCE (BNH; not a dedicated Heart Center claim), 45 NOT_ASSESSED, denominator 60. The facility roster remains under HOLD reconciliation: the corporate group totals are clear, but the named inventory has duplicate campus/building entries and the BDMS public hospital finder rendered no usable facility listing in this capture. No NO_PUBLIC_PAGE_FOUND status was assigned merely from missing search results. This is not a completed 60-facility page audit.
+
+No individual names, staff movements, private shifts, patient data, personal contacts or member-only booking slots were collected. No material service change was verified; only the new official evidence capture above was appended. This remains periodic public-source research, not continuous or real-time monitoring.
