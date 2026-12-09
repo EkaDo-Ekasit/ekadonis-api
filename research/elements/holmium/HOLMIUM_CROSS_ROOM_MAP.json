@@ -1,0 +1,69 @@
+{
+  "record_id": "N001-HO67-CROSSROOM-MAP-001",
+  "mode": "SIMULATION_ONLY",
+  "source_record": "N001-HO67-REF-001",
+  "routing_semantics": "CONCEPTUAL_REFERENCE_LINK_ONLY",
+  "rooms": [
+    {
+      "room": "M01",
+      "name": "SPACE_STATION_SURVIVAL",
+      "link": "materials_reference",
+      "payload": "Holmium physical/material properties; no handling procedures"
+    },
+    {
+      "room": "M02",
+      "name": "STARLIGHT_ONE",
+      "link": "laser_materials",
+      "payload": "Ho-doped solid-state laser context; no device build instructions"
+    },
+    {
+      "room": "M03",
+      "name": "NEBULA_BRAIN",
+      "link": "knowledge_index",
+      "payload": "Element identity, isotope firewall, source provenance"
+    },
+    {
+      "room": "M04",
+      "name": "ERA_LOST_ARCHIVE",
+      "link": "source_archive",
+      "payload": "Preserve source records, dates and original descriptions"
+    },
+    {
+      "room": "M05",
+      "name": "SCIENCE_LAB",
+      "link": "chemistry_isotopes_safety",
+      "payload": "Ho3+, 165Ho, 166Ho and safety distinctions; reference only"
+    },
+    {
+      "room": "M06",
+      "name": "COSMIC_EXPLORATION",
+      "link": "nuclear_materials_context",
+      "payload": "Neutron absorption and isotope context; no irradiation procedure"
+    }
+  ],
+  "adjacent_research": [
+    {
+      "target": "Erbium (68)",
+      "relation": "adjacent_lanthanide"
+    },
+    {
+      "target": "Dysprosium (66)",
+      "relation": "adjacent_lanthanide"
+    },
+    {
+      "target": "Ion & Trace Element Matrix",
+      "relation": "non_nutrient_firewall"
+    },
+    {
+      "target": "Mitochondrial redox",
+      "relation": "no_cofactor_claim"
+    }
+  ],
+  "constraints": [
+    "No room-wide writes implied",
+    "No automatic fanout",
+    "Destination must be independently reviewed",
+    "Unknown destination/source => HOLD",
+    "Append-only"
+  ]
+}
