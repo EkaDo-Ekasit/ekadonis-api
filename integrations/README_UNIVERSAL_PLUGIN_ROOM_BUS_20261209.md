@@ -44,3 +44,12 @@ The authenticated repository listing returned 100 repositories for the owner in 
 `SIMULATION_ONLY / NO_VERSION / ADD_MORE_NEVER_ERASE / VERIFY_BEFORE_INTEGRATION`.
 
 No provider OAuth settings were changed, no messages were sent, no reservations/purchases or financial transactions were made, no Supabase schema or secrets were changed, no deployment occurred, and no PR was merged.
+
+
+## User authorization: all rooms
+
+On 2026-12-09 the user authorized all rooms to use all 17 registered provider adapters for external discovery/search, authorized reads, internal analysis, source-cited synthesis and approved knowledge routing. The JSON registry now grants this policy to every one of the six currently registered rooms and defines inheritance for future rooms.
+
+This authorization does **not** expand provider OAuth scopes or override provider permissions. The connected account can only perform operations its existing connection allows. Writes remain approval-gated: sending messages, posting externally, calendar changes, travel bookings/payments, trades, production database mutations, secret access/export, deployments/promotions and OAuth/account setting changes require separate action-specific authorization.
+
+Account-wide rollout is defined but not yet installed in every repository. The GitHub inventory returned 100 repositories; this change updates only `EkaDo-Ekasit/ekadonis-api`. The remaining 99 require room inventory and per-repository adoption/validation. Unknown rooms are not assumed to exist or silently modified.
