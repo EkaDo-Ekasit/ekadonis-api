@@ -79,3 +79,8 @@ The original six shared rooms remain unchanged in identity and scope. A separate
 ## Additional organ-domain module — Human Esophagus Atlas (2026-12-09)
 
 The original six shared rooms and the seventh Liver Atlas remain unchanged. A separate eighth module is added at [08-esophagus-atlas](./08-esophagus-atlas/README.md). It documents human esophageal wall layers, epithelial cell populations, regional striated-to-smooth muscle gradient, primary/secondary peristalsis, upper/lower sphincter physiology and mucosal immune barrier. Cross-links to the six rooms and Liver Atlas are typed research-context references, not causal claims. Human-versus-rodent epithelial differences are explicit. Structural CI is read-only and does not validate biological or clinical claims.
+
+
+## Additional organ-domain module — Human Large Intestine Atlas (2026-12-09)
+
+The six shared rooms and separate Liver and Esophagus Atlases remain intact. A ninth organ-domain module is added at [09-large-intestine-atlas](./09-large-intestine-atlas/README.md). It distinguishes cecum, colon, rectum, anal canal and appendix; models crypt epithelium, regional wall anatomy, inner/outer mucus layers, electrolyte and SCFA transport, microbial fermentation and colonic motility. Cross-links to six shared rooms and the Liver/Esophagus Atlases are typed context references, not automatic causal claims. Stool and mucosal microbiome evidence remain distinct. Structural CI is read-only and does not validate biological or clinical claims.
