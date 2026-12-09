@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; NOBLE_GAS_SYNTHETIC_REFERENCE_DATASET_ADDED; FOUR_LAYERS_AND_FULL_UPSTREAM_CI_SUCCESS; NO_REAL_NOBLE_GAS_DATA; HOMOCYSTEINE_RESEARCH_MODULE_ADDED; SIX_ROOM_CROSSLINKS; NO_CLINICAL_VALIDATION; PHOSPHATE_HOMEOSTASIS_MODULE_APPENDED_2026-12-09",
+  "status": "APPEND_ONLY; NOBLE_GAS_SYNTHETIC_REFERENCE_DATASET_ADDED; FOUR_LAYERS_AND_FULL_UPSTREAM_CI_SUCCESS; NO_REAL_NOBLE_GAS_DATA; HOMOCYSTEINE_RESEARCH_MODULE_ADDED; SIX_ROOM_CROSSLINKS; NO_CLINICAL_VALIDATION; PHOSPHATE_HOMEOSTASIS_MODULE_APPENDED_2026-12-09; ATP_SYNTHESIS_MODULE_APPENDED; SIX_ROOM_CROSSLINKS; NO_CLINICAL_VALIDATION",
   "original_terms_preserved": [
     "Humanin",
     "SHLP1–6",
@@ -1674,5 +1674,51 @@
       "SRC_NCBI_CALCIUM_PHOSPHATE"
     ],
     "safety": "Serum phosphate is not total body stores or mitochondrial ATP flux; no patient-specific diagnosis or treatment."
+  },
+  "atp_synthesis_module": {
+    "record_id": "N001-CELLULAR-ENERGY-AND-ATP-MODULE-001",
+    "status": "SOURCE_ATTRIBUTED_LITERATURE_SYNTHESIS; SIX_ROOM_CROSSLINKS; NOT_CLINICALLY_OR_BIOLOGICALLY_VALIDATED",
+    "mode": "SIMULATION_ONLY",
+    "version": "NO_VERSION",
+    "paths": {
+      "json": "../atp/ATP_SYNTHESIS_SYSTEM.json",
+      "readme": "../atp/README_ATP_SYNTHESIS_SYSTEM.md"
+    },
+    "room_codes": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ],
+    "room_crosslinks": [
+      {
+        "room_code": "01",
+        "path": "echo/heart/human-cell-time-organ-atlas/01-genome-epigenome-atlas/ATP_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "02",
+        "path": "echo/heart/human-cell-time-organ-atlas/02-mitochondrial-peptide-atlas/ATP_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "03",
+        "path": "echo/heart/human-cell-time-organ-atlas/03-energy-ion-homeostasis/ATP_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "04",
+        "path": "echo/heart/human-cell-time-organ-atlas/04-organelle-vesicle-network/ATP_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "05",
+        "path": "echo/heart/human-cell-time-organ-atlas/05-organ-signal-network/ATP_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "06",
+        "path": "echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas/ATP_CROSSLINKS_20261209.json"
+      }
+    ],
+    "summary": "Source-attributed ATP synthesis architecture covering substrate-level phosphorylation, oxidative phosphorylation, electron transport, proton-motive force, FOF1 ATP synthase, ATP/ADP/AMP interconversion, hydrolysis, mitochondrial nucleotide exchange and phosphocreatine buffering. Literature-level only; no sample-specific flux or clinical validation.",
+    "preserved_simulation_parameter": "ATP_SIM_INDEX=1.696; unspecified units; not used in biochemical equations."
   }
 }
