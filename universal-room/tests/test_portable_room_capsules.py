@@ -2,7 +2,7 @@ import importlib.util
 from pathlib import Path
 import unittest
 
-SCRIPT = Path(__file__).resolve().parents[1] / "universal-room" / "validate_portable_room_capsules.py"
+SCRIPT = Path(__file__).resolve().parents[1] / "validate_portable_room_capsules.py"
 SPEC = importlib.util.spec_from_file_location("validate_portable_room_capsules", SCRIPT)
 MODULE = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(MODULE)
