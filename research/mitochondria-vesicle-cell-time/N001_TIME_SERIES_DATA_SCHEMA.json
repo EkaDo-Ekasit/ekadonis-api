@@ -1,0 +1,598 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "N001 Time-Series Observation and Cross-System Review Event",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "mode",
+    "version",
+    "append_only",
+    "study_id",
+    "sample_id",
+    "system",
+    "phase",
+    "time",
+    "measurement",
+    "provenance",
+    "quality",
+    "cross_review"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "mode": {
+      "const": "SIMULATION_ONLY"
+    },
+    "version": {
+      "const": "NO_VERSION"
+    },
+    "append_only": {
+      "const": true
+    },
+    "study_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sample_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "replicate_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "system": {
+      "enum": [
+        "HEART",
+        "BRAIN",
+        "KIDNEY",
+        "LYMPHATIC"
+      ]
+    },
+    "cell_context": {
+      "type": "object",
+      "required": [
+        "cell_type"
+      ],
+      "properties": {
+        "species": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "model": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "tissue": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "region": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "cell_type": {
+          "type": "string"
+        },
+        "segment": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "cell_identity_evidence": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "condition_id": {
+      "type": "string"
+    },
+    "phase": {
+      "enum": [
+        "BASELINE",
+        "PERTURBATION",
+        "RESPONSE",
+        "WASHOUT_STOP",
+        "RECOVERY"
+      ]
+    },
+    "time": {
+      "type": "object",
+      "required": [
+        "event_time",
+        "timepoint_label",
+        "relative_time_seconds"
+      ],
+      "properties": {
+        "event_time": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "recorded_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "timezone": {
+          "type": "string",
+          "default": "UTC"
+        },
+        "timepoint_label": {
+          "type": "string"
+        },
+        "relative_time_seconds": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "time_origin": {
+          "enum": [
+            "STIMULUS_START",
+            "PERTURBATION_START",
+            "WASHOUT_START",
+            "SAMPLE_START",
+            "OTHER"
+          ]
+        },
+        "sampling_interval_seconds": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "perturbation": {
+      "type": "object",
+      "required": [
+        "class",
+        "identity",
+        "status"
+      ],
+      "properties": {
+        "class": {
+          "enum": [
+            "WORKLOAD",
+            "SUPPLY_PATHWAY",
+            "SUBSTRATE",
+            "ENVIRONMENT",
+            "SHAM",
+            "NONE",
+            "OTHER"
+          ]
+        },
+        "identity": {
+          "type": "string"
+        },
+        "level": {
+          "type": [
+            "number",
+            "string",
+            "null"
+          ]
+        },
+        "unit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "exposure_duration_seconds": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "status": {
+          "enum": [
+            "NOT_APPLIED",
+            "ACTIVE",
+            "STOPPED",
+            "WASHED_OUT",
+            "UNKNOWN"
+          ]
+        },
+        "target_engagement_evidence": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "workload": {
+      "type": "object",
+      "properties": {
+        "proxy_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "value": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "unit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "method": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "measurement": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "analyte_or_metric",
+          "value_status",
+          "method"
+        ],
+        "properties": {
+          "analyte_or_metric": {
+            "type": "string"
+          },
+          "value_status": {
+            "enum": [
+              "MEASURED",
+              "NOT_MEASURED",
+              "MISSING",
+              "CENSORED",
+              "SIMULATED"
+            ]
+          },
+          "value": {
+            "type": [
+              "number",
+              "string",
+              "null"
+            ]
+          },
+          "unit": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "method": {
+            "type": "string"
+          },
+          "compartment": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "normalization": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "uncertainty": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "lower_bound": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "upper_bound": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "source_ref": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "environment": {
+      "type": "object",
+      "properties": {
+        "temperature_c": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "oxygen_percent": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "ph": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "substrate_context": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "media_or_buffer": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "quality": {
+      "type": "object",
+      "required": [
+        "viability_status",
+        "cell_identity_status",
+        "data_status"
+      ],
+      "properties": {
+        "viability_status": {
+          "enum": [
+            "PASS",
+            "FAIL",
+            "NOT_ASSESSED",
+            "UNKNOWN"
+          ]
+        },
+        "cell_identity_status": {
+          "enum": [
+            "PASS",
+            "FAIL",
+            "NOT_ASSESSED",
+            "UNKNOWN"
+          ]
+        },
+        "data_status": {
+          "enum": [
+            "RAW",
+            "QC_PASSED",
+            "QC_FAILED",
+            "SIMULATED",
+            "MISSING"
+          ]
+        },
+        "qc_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "exclusion_reason": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "source_type",
+        "source_id"
+      ],
+      "properties": {
+        "source_type": {
+          "enum": [
+            "INSTRUMENT",
+            "MANUAL",
+            "PUBLICATION",
+            "COMPUTED",
+            "SIMULATION",
+            "OTHER"
+          ]
+        },
+        "source_id": {
+          "type": "string"
+        },
+        "operator_or_author": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "protocol_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "raw_data_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "parent_record_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "content_digest": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "cross_review": {
+      "type": "object",
+      "required": [
+        "review_scope",
+        "reviews"
+      ],
+      "properties": {
+        "review_scope": {
+          "const": "TIMELINE_AND_DATA_COMPATIBILITY_ONLY"
+        },
+        "reviews": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "reviewer_system",
+              "reviewed_system",
+              "status"
+            ],
+            "properties": {
+              "reviewer_system": {
+                "enum": [
+                  "HEART",
+                  "BRAIN",
+                  "KIDNEY",
+                  "LYMPHATIC"
+                ]
+              },
+              "reviewed_system": {
+                "enum": [
+                  "HEART",
+                  "BRAIN",
+                  "KIDNEY",
+                  "LYMPHATIC"
+                ]
+              },
+              "status": {
+                "enum": [
+                  "PENDING",
+                  "APPROVE",
+                  "REVISE",
+                  "HOLD"
+                ]
+              },
+              "reviewed_record_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "reviewed_at": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date-time"
+              },
+              "reviewer_identity": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "limitations": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "interpretation": {
+      "type": "object",
+      "properties": {
+        "response_signature": {
+          "enum": [
+            "UNCLASSIFIED",
+            "DEMAND_MATCHED",
+            "SUPPLY_LIMITED",
+            "GLYCOLYTIC_COMPENSATION",
+            "MITOCHONDRIAL_CAPACITY_LIMITATION",
+            "ADAPTATION",
+            "INJURY_OR_TOXICITY",
+            "OTHER"
+          ]
+        },
+        "interpretation_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "causal_claim_status": {
+          "enum": [
+            "NOT_MADE",
+            "HYPOTHESIS",
+            "SUPPORTED_WITH_EVIDENCE",
+            "NOT_ESTABLISHED"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "notes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}
