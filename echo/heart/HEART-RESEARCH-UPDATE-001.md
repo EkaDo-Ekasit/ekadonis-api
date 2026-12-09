@@ -107,3 +107,12 @@ Scope: Isl1 pioneer-factor evidence, nucleosomal Ttn EMSA, Brg1/Smarca4–Baf60c
 - ISL1/NKX2.5/GATA4 co-occupancy is context-dependent; locus-specific motif competition at Fgf10 is retained as a separate finding.
 - BAF60C is not labeled the obligatory physical bridge for ISL1–BRG1 association.
 - No raw sequencing reanalysis, experiments, clinical validation, workflow activation or live synchronization claimed.
+
+
+## Echo Symphony research append — G01-TC-018 / RUN018
+
+- Research record: [CARDIOGENESIS_GENOME_TRACE_RUN018_2026-12-09.md](CARDIOGENESIS_GENOME_TRACE_RUN018_2026-12-09.md)
+- System upgrade receipt: [HEART_ROOM_SYSTEM_UPGRADE_G01_TC_018_2026-12-09.md](HEART_ROOM_SYSTEM_UPGRADE_G01_TC_018_2026-12-09.md)
+- Scope: staged gene-regulatory trace from gastrulation through differentiated cardiac lineages; lineage ancestry separated from cell state/pseudotime.
+- New resources reconciled: MELA lineage atlas (mouse E7.5–E10.0) and Lázár et al. human spatial atlas (PCW5.5–14).
+- No gene-expression matrix was downloaded or analyzed in this run; no expression trend or causal edge is asserted.
