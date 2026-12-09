@@ -344,32 +344,32 @@
     {
       "room_code": "01",
       "room": "Genome & Epigenome Atlas",
-      "path": "echo/heart/human-cell-time-organ-atlas/01-genome-epigenome-atlas/crosslinks.json"
+      "path": "echo/heart/human-cell-time-organ-atlas/01-genome-epigenome-atlas/IGF1_CROSSLINKS_20261209.json"
     },
     {
       "room_code": "02",
       "room": "Mitochondrial Peptide Atlas",
-      "path": "echo/heart/human-cell-time-organ-atlas/02-mitochondrial-peptide-atlas/crosslinks.json"
+      "path": "echo/heart/human-cell-time-organ-atlas/02-mitochondrial-peptide-atlas/IGF1_CROSSLINKS_20261209.json"
     },
     {
       "room_code": "03",
       "room": "Energy & Ion Homeostasis",
-      "path": "echo/heart/human-cell-time-organ-atlas/03-energy-ion-homeostasis/crosslinks.json"
+      "path": "echo/heart/human-cell-time-organ-atlas/03-energy-ion-homeostasis/IGF1_CROSSLINKS_20261209.json"
     },
     {
       "room_code": "04",
       "room": "Organelle & Vesicle Network",
-      "path": "echo/heart/human-cell-time-organ-atlas/04-organelle-vesicle-network/crosslinks.json"
+      "path": "echo/heart/human-cell-time-organ-atlas/04-organelle-vesicle-network/IGF1_CROSSLINKS_20261209.json"
     },
     {
       "room_code": "05",
       "room": "Organ–Signal Network",
-      "path": "echo/heart/human-cell-time-organ-atlas/05-organ-signal-network/crosslinks.json"
+      "path": "echo/heart/human-cell-time-organ-atlas/05-organ-signal-network/IGF1_CROSSLINKS_20261209.json"
     },
     {
       "room_code": "06",
       "room": "Cell Time & Aging Atlas",
-      "path": "echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas/crosslinks.json"
+      "path": "echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas/IGF1_CROSSLINKS_20261209.json"
     }
   ],
   "sources": [
