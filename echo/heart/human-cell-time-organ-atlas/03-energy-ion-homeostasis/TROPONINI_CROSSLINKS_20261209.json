@@ -1,0 +1,217 @@
+{
+  "module_id": "N001:MODULE:TROPONINI",
+  "record_id": "N001-TROPONINI-SYSTEM-001",
+  "room_code": "03",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "crosslinks": [
+    {
+      "node_id": "N001:NODE:TROPONIN_COMPLEX",
+      "canonical_label": "CARDIAC_TROPONIN_I_T_C_COMPLEX",
+      "legacy_local_id": "CARDIAC_TROPONIN_I_T_C_COMPLEX",
+      "room_codes": [
+        "02",
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_CTNI_UDMI_2026",
+        "SRC_CTNI_HSCTNI_INTERPRETATION_2026"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_SECONDARY_OR_GUIDELINE_CONTEXT; LITERATURE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:THIN_FILAMENT",
+      "canonical_label": "CARDIAC_SARCOMERE_THIN_FILAMENT",
+      "legacy_local_id": "CARDIAC_SARCOMERE_THIN_FILAMENT",
+      "room_codes": [
+        "02",
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_CTNI_UDMI_2026",
+        "SRC_CTNI_HSCTNI_INTERPRETATION_2026"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_SECONDARY_OR_GUIDELINE_CONTEXT; LITERATURE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:CALCIUM_REGULATION",
+      "canonical_label": "CALCIUM_DEPENDENT_TROPONIN_CONFORMATION",
+      "legacy_local_id": "CALCIUM_DEPENDENT_TROPONIN_CONFORMATION",
+      "room_codes": [
+        "02",
+        "03"
+      ],
+      "source_id": [
+        "SRC_CTNI_UDMI_2026",
+        "SRC_CTNI_HSCTNI_INTERPRETATION_2026"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_SECONDARY_OR_GUIDELINE_CONTEXT; LITERATURE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:ACTIN_MYOSIN_INHIBITION",
+      "canonical_label": "TNI_INHIBITION_OF_ACTOMYOSIN_INTERACTION",
+      "legacy_local_id": "TNI_INHIBITION_OF_ACTOMYOSIN_INTERACTION",
+      "room_codes": [
+        "02",
+        "03"
+      ],
+      "source_id": [
+        "SRC_CTNI_UDMI_2026",
+        "SRC_CTNI_HSCTNI_INTERPRETATION_2026"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_SECONDARY_OR_GUIDELINE_CONTEXT; LITERATURE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:NON_ACS_INJURY",
+      "canonical_label": "NON_ACS_CAUSES_OF_MYOCARDIAL_INJURY",
+      "legacy_local_id": "NON_ACS_CAUSES_OF_MYOCARDIAL_INJURY",
+      "room_codes": [
+        "03",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CTNI_UDMI_2026",
+        "SRC_CTNI_HSCTNI_INTERPRETATION_2026"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_SECONDARY_OR_GUIDELINE_CONTEXT; LITERATURE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_id": "N001:REL:CTNI:006",
+      "source_room": "03",
+      "from": "CALCIUM_REGULATION",
+      "to": "TROPONIN_COMPLEX",
+      "from_node_id": "N001:NODE:CALCIUM_REGULATION",
+      "to_node_ids": [
+        "N001:NODE:TROPONIN_COMPLEX"
+      ],
+      "relation_type": "CALCIUM_BINDING_TO_TNNC_ALTERS_COMPLEX_CONFORMATION",
+      "normalized_relation_type": "CALCIUM_BINDING_TO_TNNC_ALTERS_COMPLEX_CONFORMATION",
+      "source_id": [
+        "SRC_TNNI3_NCBI_GENE_7137"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Source-attributed general human biology or guideline context; not sample-specific proof of causality."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:CTNI:007",
+      "source_room": "03",
+      "from": "CTNI_PROTEIN",
+      "to": "ACTIN_MYOSIN_INHIBITION",
+      "from_node_id": "N001:NODE:CTNI_PROTEIN",
+      "to_node_ids": [
+        "N001:NODE:ACTIN_MYOSIN_INHIBITION"
+      ],
+      "relation_type": "INHIBITS_ACTOMYOSIN_INTERACTION_DURING_RELAXATION",
+      "normalized_relation_type": "INHIBITS_ACTOMYOSIN_INTERACTION_DURING_RELAXATION",
+      "source_id": [
+        "SRC_TNNI3_NCBI_GENE_7137"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Source-attributed general human biology or guideline context; not sample-specific proof of causality."
+      ],
+      "preserved_original": true
+    }
+  ],
+  "source_ids": [
+    "SRC_TNNI3_NCBI_GENE_7137",
+    "SRC_CTNI_UDMI_2026",
+    "SRC_CTNI_ACC_AHA_ACS_2025",
+    "SRC_CTNI_IFCC_INTERFERENCE_2023",
+    "SRC_CTNI_CLINICAL_BIOCHEMISTRY_2024",
+    "SRC_CTNI_MACROTROPONIN_2024",
+    "SRC_CTNI_HSCTNI_INTERPRETATION_2026"
+  ],
+  "guardrail": "Literature/guideline context only; no patient-specific causality, diagnosis, mitochondrial origin or EV/exosome cargo."
+}
