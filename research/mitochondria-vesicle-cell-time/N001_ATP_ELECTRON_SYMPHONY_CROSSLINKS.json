@@ -1,0 +1,308 @@
+{
+  "record_id": "N001:ATP_ELECTRON_SYMPHONY:NO_VERSION",
+  "date": "2026-12-09",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "branch": "n001-bridge-live",
+  "preservation": "ADD_MORE_NEVER_ERASE",
+  "semantics": "DOCUMENTED_BIOCHEMICAL_MECHANISM_OR_RESEARCH_HYPOTHESIS; NOT_AUTOMATIC_CAUSATION",
+  "source_anchor": "research/mitochondria-vesicle-cell-time/HUMAN_MITO_ORGAN_CELLTIME_RESEARCH_ATLAS_2026-12-08.md",
+  "rooms": [
+    "01-genome-epigenome-atlas",
+    "02-mitochondrial-peptide-atlas",
+    "03-energy-ion-homeostasis",
+    "04-organelle-vesicle-network",
+    "05-organ-signal-network",
+    "06-cell-time-aging-atlas"
+  ],
+  "nodes": [
+    "GLUCOSE",
+    "GLYCOLYSIS",
+    "PYRUVATE",
+    "PYRUVATE_DEHYDROGENASE",
+    "ACETYL_COA",
+    "TCA_CYCLE",
+    "SUCCINYL_COA_SYNTHETASE",
+    "GTP_OR_ATP",
+    "FATTY_ACID_BETA_OXIDATION",
+    "AMINO_ACID_CATABOLISM",
+    "KETONE_BODY_OXIDATION",
+    "NADH",
+    "FAD_LINKED_ELECTRON_DONORS",
+    "ETF_ETFQO",
+    "COMPLEX_I",
+    "COMPLEX_II",
+    "COENZYME_Q",
+    "COMPLEX_III",
+    "CYTOCHROME_C",
+    "COMPLEX_IV",
+    "OXYGEN",
+    "WATER",
+    "PROTON_MOTIVE_FORCE",
+    "ATP_SYNTHASE_F0F1",
+    "INORGANIC_PHOSPHATE",
+    "ADP",
+    "ATP",
+    "ATP_HYDROLYSIS",
+    "AMP_ADENOSINE_MONOPHOSPHATE",
+    "ADENYLATE_KINASE",
+    "AMPK",
+    "PHOSPHOCREATINE",
+    "CREATINE_KINASE",
+    "NUCLEOSIDE_DIPHOSPHATE_KINASE",
+    "MALATE_ASPARTATE_SHUTTLE",
+    "GLYCEROL_3_PHOSPHATE_SHUTTLE",
+    "ANT_SLC25A4_FAMILY",
+    "PHOSPHATE_CARRIER_SLC25A3",
+    "AMP_ANTIMICROBIAL_PEPTIDES",
+    "HEART",
+    "BRAIN",
+    "SKELETAL_MUSCLE",
+    "KIDNEY",
+    "LIVER",
+    "GUT",
+    "LYMPHATIC_ENDOTHELIUM",
+    "IMMUNE_CELLS"
+  ],
+  "routes": [
+    {
+      "id": "R01",
+      "name": "Glycolysis substrate-level phosphorylation",
+      "from": [
+        "GLUCOSE"
+      ],
+      "through": [
+        "GLYCOLYSIS"
+      ],
+      "to": [
+        "ATP",
+        "PYRUVATE"
+      ],
+      "mechanism": "DIRECT_SUBSTRATE_LEVEL_PHOSPHORYLATION",
+      "compartment": "CYTOSOL"
+    },
+    {
+      "id": "R02",
+      "name": "Pyruvate oxidation and TCA",
+      "from": [
+        "PYRUVATE"
+      ],
+      "through": [
+        "PYRUVATE_DEHYDROGENASE",
+        "ACETYL_COA",
+        "TCA_CYCLE"
+      ],
+      "to": [
+        "NADH",
+        "FAD_LINKED_ELECTRON_DONORS",
+        "SUCCINYL_COA_SYNTHETASE",
+        "GTP_OR_ATP"
+      ],
+      "mechanism": "REDUCING_EQUIVALENT_PRODUCTION_AND_TCA_SUBSTRATE_LEVEL_PHOSPHORYLATION",
+      "compartment": "MITOCHONDRIAL_MATRIX"
+    },
+    {
+      "id": "R03",
+      "name": "Canonical mitochondrial electron transport",
+      "from": [
+        "NADH"
+      ],
+      "through": [
+        "COMPLEX_I",
+        "COENZYME_Q",
+        "COMPLEX_III",
+        "CYTOCHROME_C",
+        "COMPLEX_IV"
+      ],
+      "to": [
+        "OXYGEN",
+        "WATER",
+        "PROTON_MOTIVE_FORCE"
+      ],
+      "mechanism": "ELECTRON_TRANSFER_AND_PROTON_TRANSLOCATION",
+      "notes": [
+        "Complexes I, III and IV pump/translocate protons; Complex II does not pump protons."
+      ]
+    },
+    {
+      "id": "R04",
+      "name": "Succinate/Complex II electron entry",
+      "from": [
+        "FAD_LINKED_ELECTRON_DONORS"
+      ],
+      "through": [
+        "COMPLEX_II",
+        "COENZYME_Q"
+      ],
+      "to": [
+        "COMPLEX_III"
+      ],
+      "mechanism": "ELECTRON_TRANSFER_NO_COMPLEX_II_PROTON_PUMP"
+    },
+    {
+      "id": "R05",
+      "name": "ETF-linked electron entry",
+      "from": [
+        "FATTY_ACID_BETA_OXIDATION",
+        "AMINO_ACID_CATABOLISM"
+      ],
+      "through": [
+        "ETF_ETFQO",
+        "COENZYME_Q"
+      ],
+      "to": [
+        "COMPLEX_III"
+      ],
+      "mechanism": "ELECTRON_TRANSFER"
+    },
+    {
+      "id": "R06",
+      "name": "Oxidative phosphorylation",
+      "from": [
+        "PROTON_MOTIVE_FORCE",
+        "ADP",
+        "INORGANIC_PHOSPHATE"
+      ],
+      "through": [
+        "ATP_SYNTHASE_F0F1"
+      ],
+      "to": [
+        "ATP"
+      ],
+      "mechanism": "CHEMIOSMOTIC_PHOSPHORYLATION"
+    },
+    {
+      "id": "R07",
+      "name": "Phosphocreatine buffer",
+      "from": [
+        "PHOSPHOCREATINE",
+        "ADP"
+      ],
+      "through": [
+        "CREATINE_KINASE"
+      ],
+      "to": [
+        "ATP"
+      ],
+      "mechanism": "PHOSPHORYL_TRANSFER_BUFFER"
+    },
+    {
+      "id": "R08",
+      "name": "Adenylate kinase buffer",
+      "from": [
+        "ADP"
+      ],
+      "through": [
+        "ADENYLATE_KINASE"
+      ],
+      "to": [
+        "ATP",
+        "AMP_ADENOSINE_MONOPHOSPHATE"
+      ],
+      "mechanism": "2_ADP_REVERSIBLE_TO_ATP_PLUS_AMP"
+    },
+    {
+      "id": "R09",
+      "name": "NDP kinase exchange",
+      "from": [
+        "NTP",
+        "NDP"
+      ],
+      "through": [
+        "NUCLEOSIDE_DIPHOSPHATE_KINASE"
+      ],
+      "to": [
+        "NDP",
+        "NTP"
+      ],
+      "mechanism": "NUCLEOTIDE_PHOSPHORYL_TRANSFER"
+    },
+    {
+      "id": "R10",
+      "name": "ATP use and energy sensing",
+      "from": [
+        "ATP"
+      ],
+      "through": [
+        "ATP_HYDROLYSIS"
+      ],
+      "to": [
+        "ADP",
+        "AMP_ADENOSINE_MONOPHOSPHATE",
+        "AMPK"
+      ],
+      "mechanism": "CELLULAR_WORK_AND_ENERGY_STATE_SIGNALING"
+    },
+    {
+      "id": "R11",
+      "name": "Cytosolic reducing-equivalent shuttles",
+      "from": [
+        "MALATE_ASPARTATE_SHUTTLE",
+        "GLYCEROL_3_PHOSPHATE_SHUTTLE"
+      ],
+      "through": [
+        "NADH",
+        "COENZYME_Q"
+      ],
+      "to": [
+        "ELECTRON_TRANSPORT_CHAIN"
+      ],
+      "mechanism": "TRANSFER_OF_REDUCING_EQUIVALENTS_NOT_FREE_NADH_TRANSPORT"
+    }
+  ],
+  "edge_schema": [
+    "record_id",
+    "from_node",
+    "to_node",
+    "relation_type",
+    "species",
+    "tissue",
+    "cell_type",
+    "subcellular_compartment",
+    "enzyme_or_complex",
+    "substrate",
+    "product",
+    "electron_donor",
+    "electron_acceptor",
+    "measured_variable",
+    "value",
+    "unit",
+    "method",
+    "flux_or_concentration",
+    "timestamp",
+    "timezone",
+    "circadian_phase",
+    "feeding_state",
+    "exercise_or_stress_context",
+    "evidence_grade",
+    "source_id",
+    "validation_status",
+    "limitations"
+  ],
+  "tissue_context": [
+    "HEART",
+    "BRAIN",
+    "SKELETAL_MUSCLE",
+    "KIDNEY",
+    "LIVER",
+    "GUT",
+    "LYMPHATIC_ENDOTHELIUM",
+    "IMMUNE_CELLS"
+  ],
+  "evidence_status": {
+    "mechanism": "SUPPORTED_MECHANISM_REQUIRES_SOURCE_LEVEL_REVIEW_PER_EDGE",
+    "repository_links": "STRUCTURAL_INDEX_ONLY",
+    "assay_data": "NOT_SUPPLIED",
+    "clinical_claims": "NOT_ESTABLISHED"
+  },
+  "holds": [
+    "AMP ambiguity preserved as AMP_ADENOSINE_MONOPHOSPHATE vs AMP_ANTIMICROBIAL_PEPTIDES",
+    "Do not infer universal ATP yield per glucose",
+    "Do not infer flux from static concentration",
+    "Do not claim Complex II proton pumping",
+    "Do not infer ATP transfer through lymph or vesicles",
+    "Do not infer MDPs directly create ATP"
+  ],
+  "validation_status": "PENDING_PRIMARY_SOURCE_AND_DATASET_REVIEW",
+  "append_only": true
+}
