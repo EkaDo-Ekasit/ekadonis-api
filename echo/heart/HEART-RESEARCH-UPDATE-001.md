@@ -134,3 +134,11 @@ Scope: Isl1 pioneer-factor evidence, nucleosomal Ttn EMSA, Brg1/Smarca4–Baf60c
 - System upgrade: [HEART_ROOM_SYSTEM_UPGRADE_G01_TC_020_2026-12-09.md](HEART_ROOM_SYSTEM_UPGRADE_G01_TC_020_2026-12-09.md)
 - Adds 2026 fetal multiomic, ventricular spatial, noncoding-variant and postnatal functional-genomics evidence with model/stage boundaries.
 - Map is a research navigation model, not a validated causal graph; raw datasets were not downloaded or analyzed.
+
+
+## Echo Symphony research append — G01-TC-021 / RUN021
+
+- Expanded research atlas: [CARDIOGENESIS_EXPANDED_RESEARCH_ATLAS_RUN021_2026-12-09.md](CARDIOGENESIS_EXPANDED_RESEARCH_ATLAS_RUN021_2026-12-09.md)
+- System upgrade: [HEART_ROOM_SYSTEM_UPGRADE_G01_TC_021_2026-12-09.md](HEART_ROOM_SYSTEM_UPGRADE_G01_TC_021_2026-12-09.md)
+- Expanded from four starter gene clusters to 14 research modules; added 2026 CS12 spatial transcriptome/metabolome, human fetal multiomic niche atlas and time-resolved 400-gene CRISPR cardioid screen.
+- Stage, species, spatial niche, lineage ancestry and perturbation evidence remain distinct.
