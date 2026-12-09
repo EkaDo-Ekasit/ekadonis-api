@@ -1,0 +1,43 @@
+{
+  "record_id": "N001-IGF1-ROOM-04-20261209",
+  "module_id": "N001-IGF1-SYSTEM-001",
+  "room_code": "04",
+  "room_name": "Organelle & Vesicle Network",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "link_semantics": "LITERATURE_CONTEXT_OR_RESEARCH_HYPOTHESIS; NOT_AUTOMATIC_CAUSATION",
+  "links": [
+    {
+      "from": "IGF1R",
+      "to": "ENDOSOME",
+      "type": "RECEPTOR_TRAFFICKING_RESEARCH_CONTEXT",
+      "evidence_status": "GENERAL_RECEPTOR_TRAFFICKING_CONTEXT; EXOSOME_CARGO_NOT_ESTABLISHED",
+      "from_node_id": "N001:NODE:IGF1R",
+      "to_node_ids": [
+        "N001:NODE:ENDOSOME"
+      ],
+      "validation_status": "HOLD_FOR_CARGO_OR_BIOGENESIS_CLAIM",
+      "validation_notes": [
+        "Receptor trafficking is a research context; this edge does not establish IGF-1 or IGF1R as extracellular-vesicle or exosome cargo."
+      ],
+      "evidence_grade": "U",
+      "source_id": [
+        "SRC_IGF1_LE_ROITH_2021",
+        "SRC_IGF1_WERNER_2023"
+      ]
+    }
+  ],
+  "constraints": [
+    "No sample-specific activity or causal inference without direct data.",
+    "IGF1 is not an MDP and is not encoded by mitochondrial rRNA.",
+    "No clinical diagnosis, treatment or hormone manipulation advice."
+  ],
+  "sources": [
+    "SRC_IGF1_LE_ROITH_2021",
+    "SRC_IGF1_WERNER_2023",
+    "SRC_IGF1_NCBI_GH_PHYSIOLOGY",
+    "SRC_IGF1_ENDOCRINE_SOCIETY_ACROMEGALY_2014",
+    "SRC_IGF1_NCBI_CHILDHOOD_GH_DISORDERS"
+  ]
+}
