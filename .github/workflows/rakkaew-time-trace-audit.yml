@@ -1,0 +1,23 @@
+name: Rakkaew Time Trace Audit
+on:
+  pull_request:
+    paths:
+      - "research/rakkaew_time_trace/**"
+      - ".github/workflows/rakkaew-time-trace-audit.yml"
+  push:
+    branches:
+      - "n001-rakkaew-time-trace-20261209"
+permissions:
+  contents: read
+jobs:
+  offline-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Unit tests
+        run: python -m unittest research.rakkaew_time_trace.tests.test_rakkaew_time_trace -v
+      - name: Time-number simulation smoke test
+        run: python research/rakkaew_time_trace/rakkaew_time_trace.py simulate --time-number 15:11
