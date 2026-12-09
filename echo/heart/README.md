@@ -98,3 +98,11 @@ The heartbeat has `execution_authorized: false` and cannot authorize device acti
 - [G01 source register](data/manifests/G01_PUBLIC_DATASET_REGISTER_2026-12-08.json) — appended MELA and maternal/fetal circadian literature resources.
 - Evidence boundary: HESTA SAN functional CRISPR evidence is from zebrafish orthologues; MELA subtype IDs remain USER_REPORTED; fetal-heart transcript abundance is not proof of 24-hour oscillation.
 - No raw data download, analysis execution or external synchronization claimed.
+
+
+## Shared TGPSC letter-rhythm capsule
+
+- `HEART-ROOM-LAYER.tzm` and `ROOM-SYMPHONY-REFLECTION.tzm` append the shared TGPSC letter-rhythm event `N001-LETTER-RHYTHM-ECHO-20261209`.
+- Shared event: `N001-LETTER-RHYTHM-ECHO-20261209`.
+- Rhythm literal: `12ST|90/180|y2=x3+7|A-P`.
+- Transport is portable-text/reference only; live synchronization is not enabled.
