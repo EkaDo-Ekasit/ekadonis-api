@@ -25,3 +25,10 @@ Use stable uppercase IDs. Each relationship must state its type, evidence refere
 - [Audit and map](../../ORGAN_SYSTEM_SYMPHONY_AUDIT_RUN023_2026-12-09.md)
 - Organelle and vesicle: model mitochondria–ER MAM, lysosome/autophagy/mitophagy, Golgi and EV trafficking; MAM is a contact site, and MVB→exosome remains HOLD without biogenesis evidence.
 - Do not infer causality from association; unresolved or source-less edges remain PENDING/HOLD.
+
+
+## RUN023 — Whole-organism Symphony
+
+- [Audit and map](../../ORGAN_SYSTEM_SYMPHONY_AUDIT_RUN023_2026-12-09.md)
+- Organelle role: model mitochondria–ER MAM, lysosome/autophagy/mitophagy, Golgi and EV trafficking; MAM is a contact site, and MVB→exosome remains HOLD without biogenesis evidence.
+- Unresolved or source-less edges remain PENDING/HOLD.
