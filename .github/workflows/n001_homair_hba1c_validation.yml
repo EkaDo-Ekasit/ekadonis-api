@@ -1,0 +1,25 @@
+name: N001 HOMA-IR and HbA1c Validation
+on:
+  pull_request:
+    paths:
+      - "research/homair_hba1c/**"
+      - "echo/heart/human-cell-time-organ-atlas/**/HOMAIR_HBA1C_CROSSLINKS_20261209.json"
+      - "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json"
+      - "scripts/validate_homair_hba1c_system.py"
+      - "tests/test_homair_hba1c_system.py"
+      - ".github/workflows/n001_homair_hba1c_validation.yml"
+  push:
+    branches:
+      - "n001-homair-hba1c-system-20261209"
+jobs:
+  homair-hba1c-structure:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Validate module structure
+        run: python scripts/validate_homair_hba1c_system.py
+      - name: Run unit tests
+        run: python -m unittest tests.test_homair_hba1c_system
