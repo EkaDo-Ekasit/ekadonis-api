@@ -1,0 +1,37 @@
+name: N001 Runtime Contract Validation
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "index.js"
+      - "package.json"
+      - "tests/**"
+      - ".github/workflows/n001-runtime-contract-validation.yml"
+  push:
+    branches: [n001-runtime-contract-repair-20261209]
+    paths:
+      - "index.js"
+      - "package.json"
+      - "tests/**"
+      - ".github/workflows/n001-runtime-contract-validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  node-runtime:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Verify supported Node runtime
+        run: |
+          node --version
+          node -e "const major = Number(process.versions.node.split('.')[0]); if (major < 18) process.exit(1)"
+      - name: Install dependencies without lifecycle scripts
+        run: npm install --ignore-scripts --no-audit --no-fund
+      - name: Run local runtime contract tests
+        run: npm test
