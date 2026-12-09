@@ -1,0 +1,24 @@
+name: NEBULA System Heart Room Bus Audit
+on:
+  pull_request:
+    paths:
+      - "simulator/n001_system_heart.py"
+      - "tests/test_n001_system_heart.py"
+      - "tests/test_n001_system_heart_room_bus_contract.py"
+      - "integrations/N001_SYSTEM_HEART_ROOM_BUS_CONTRACT_20261209.json"
+      - "integrations/UNIVERSAL_PLUGIN_ROOM_BUS_20261209.json"
+      - ".github/workflows/n001-system-heart-audit.yml"
+  push:
+    branches:
+      - "n001-system-heart-room-bus-20261209"
+permissions:
+  contents: read
+jobs:
+  offline-governor-tests:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Run System Heart and Room Bus contract tests
+        run: python3 -m unittest tests.test_n001_system_heart tests.test_n001_system_heart_room_bus_contract -v

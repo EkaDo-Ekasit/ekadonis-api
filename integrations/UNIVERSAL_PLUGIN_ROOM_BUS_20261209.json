@@ -663,5 +663,32 @@
       "status": "POLICY_DEFINED_NOT_YET_INSTALLED_IN_OTHER_REPOSITORIES",
       "rollout_rule": "Inventory each repository and its actual rooms, then adopt this policy on a feature branch with per-repository validation; do not bulk-write unknown repositories."
     }
+  },
+  "system_heart": {
+    "module_id": "N001-SYSTEM-HEART",
+    "version": "NO_VERSION",
+    "implementation": "simulator/n001_system_heart.py",
+    "decision_point": "PRE_ADAPTER_GOVERNANCE_GATE",
+    "gates": [
+      "SOURCE",
+      "PERMISSION",
+      "KNOWLEDGE",
+      "EXCHANGE",
+      "INTEGRITY",
+      "HOLD"
+    ],
+    "accepted_local_action": "RECORD_ONLY",
+    "external_adapter_invocation": "NOT_IMPLEMENTED_HOLD",
+    "provider_writes": "DENY_BY_DEFAULT_APPROVAL_GATED",
+    "room_fanout": "NOT_IMPLEMENTED_HOLD",
+    "source_branch": "n001-system-heart-core-20261209",
+    "source_commit": "70f7564e4b80cdc177842c033eeb06242ce717e4",
+    "source_ci_run": 48269939532,
+    "integration_branch": "n001-system-heart-room-bus-20261209",
+    "integration_status": "CORE_COPIED_AND_CONTRACT_STAGED_ADAPTER_CALL_SITES_PENDING"
+  },
+  "integration_contract": {
+    "file": "integrations/N001_SYSTEM_HEART_ROOM_BUS_CONTRACT_20261209.json",
+    "status": "CONTRACT_ONLY_NO_LIVE_PROVIDER_ADAPTERS"
   }
 }
