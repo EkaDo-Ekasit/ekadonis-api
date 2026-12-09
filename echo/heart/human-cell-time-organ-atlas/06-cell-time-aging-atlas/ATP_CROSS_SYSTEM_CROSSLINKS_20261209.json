@@ -1,0 +1,72 @@
+{
+  "record_id": "N001-ATP-CROSS-SYSTEM-ROOM-06-20261209",
+  "module_id": "N001-ATP-CROSS-SYSTEM-INTEGRATION-001",
+  "room_code": "06",
+  "room_name": "Cell Time & Aging Atlas",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "link_semantics": "LITERATURE_CONTEXT_ONLY; NOT_AUTOMATIC_CAUSATION",
+  "links": [
+    {
+      "from": "N001-ATP-CROSS-SYSTEM-INTEGRATION-001",
+      "to": "Circadian clocks regulate aspects of mitochondrial oxidative phosphorylation, biogenesis and morphology; use longitudinal, phase-aware evidence.",
+      "type": "CIRCADIAN_MITOCHONDRIAL_CONTEXT",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_CONTEXT; NOT_SAMPLE_SPECIFIC",
+      "validation_status": "NO_PATIENT_SPECIFIC_CAUSALITY",
+      "source_id": [
+        "SRC_ATP_CROSS_CIRCADIAN_MITO_2024"
+      ]
+    },
+    {
+      "from": "N001-ATP-CROSS-SYSTEM-INTEGRATION-001",
+      "to": "Serum phosphate varies by time of day; collection timestamp, timezone, feeding state and reference interval are required context.",
+      "type": "PHOSPHATE_TIME_CONTEXT",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_CONTEXT; NOT_SAMPLE_SPECIFIC",
+      "validation_status": "NO_PATIENT_SPECIFIC_CAUSALITY",
+      "source_id": [
+        "SRC_MAYO_PHOS_8408",
+        "SRC_PHOSPHORUS_CKD_REVIEW_2024"
+      ]
+    },
+    {
+      "from": "N001-ATP-CROSS-SYSTEM-INTEGRATION-001",
+      "to": "HOMA-IR requires paired fasting glucose and insulin; preserve fasting conditions, collection time and assay platform.",
+      "type": "FASTING_SAMPLE_CONTEXT",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_CONTEXT; NOT_SAMPLE_SPECIFIC",
+      "validation_status": "NO_PATIENT_SPECIFIC_CAUSALITY",
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+        "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+      ]
+    },
+    {
+      "from": "N001-ATP-CROSS-SYSTEM-INTEGRATION-001",
+      "to": "A single sample/timepoint does not establish a circadian rhythm or a time-dependent ATP flux.",
+      "type": "LONGITUDINAL_EVIDENCE_BOUNDARY",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_CONTEXT; NOT_SAMPLE_SPECIFIC",
+      "validation_status": "NO_PATIENT_SPECIFIC_CAUSALITY",
+      "source_id": [
+        "SRC_ATP_CROSS_CIRCADIAN_MITO_2024",
+        "SRC_NCBI_OXPHOS_NBK9885"
+      ]
+    }
+  ],
+  "constraints": [
+    "Append-only room addendum; do not overwrite original ATP, CRP, CK-MB, HOMA-IR or phosphate room files.",
+    "Cross-links are context routing, not evidence of patient-specific causality.",
+    "Do not treat CK-MB, CRP, HOMA-IR or serum phosphate as direct ATP flux measures.",
+    "Preserve MDP/EV identity firewall and sample-time metadata boundaries.",
+    "No clinical, wet-lab or biological validation is implied."
+  ],
+  "sources": [
+    "SRC_ATP_CROSS_CIRCADIAN_MITO_2024",
+    "SRC_MAYO_PHOS_8408",
+    "SRC_PHOSPHORUS_CKD_REVIEW_2024",
+    "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+    "SRC_HOMA_IR_BIOMARKER_REVIEW_2024",
+    "SRC_NCBI_OXPHOS_NBK9885"
+  ],
+  "status": "CANONICAL_CROSS_SYSTEM_ROOM_ADDENDUM",
+  "canonical_path": "echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas/ATP_CROSS_SYSTEM_CROSSLINKS_20261209.json"
+}
