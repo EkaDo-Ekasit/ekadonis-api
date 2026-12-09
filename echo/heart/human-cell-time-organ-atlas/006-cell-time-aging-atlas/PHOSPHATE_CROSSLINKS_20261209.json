@@ -1,0 +1,107 @@
+{
+  "record_id": "N001-PHOSPHATE-ROOM-06-20261209",
+  "module_id": "N001-PHOSPHATE-SYSTEM-001",
+  "room_code": "06",
+  "room_name": "Cell Time & Aging Atlas",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "link_semantics": "LITERATURE_CONTEXT_ONLY; NOT_AUTOMATIC_CAUSATION",
+  "links": [
+    {
+      "from": "PHOSPHATE_CIRCADIAN_VARIATION",
+      "to": "SERUM_INORGANIC_PHOSPHATE_ASSAY",
+      "type": "COLLECTION_TIME_AFFECTS_INTERPRETATION",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NOT_SAMPLE_SPECIFIC",
+      "validation_status": "NO_PATIENT_SPECIFIC_CAUSALITY",
+      "source_id": [
+        "SRC_PHOSPHATE_HOMEOSTASIS_MARKS_UNWIN_2022",
+        "SRC_PHOSPHATE_SENSING_2024",
+        "SRC_KDIGO_CKDMBD_2017",
+        "SRC_MAYO_PHOS_8408",
+        "SRC_PHOSPHORUS_CKD_REVIEW_2024",
+        "SRC_PHOSPHATE_HOMEOSTASIS_2026",
+        "SRC_SLC25A3_NCBI_GENE_5250",
+        "SRC_MITO_PHOSPHATE_CARRIER_2015",
+        "SRC_CONCISE_GUIDE_TRANSPORTERS_2025_26",
+        "SRC_FGF23_2023_REVIEW",
+        "SRC_KLOTHO_FGFR1_FGF23_2006",
+        "SRC_FGF23_RENAL_TUBULE_2012",
+        "SRC_FGF23_OSTEOCYTE_2011",
+        "SRC_FGF23_VITD_2003",
+        "SRC_NCBI_CALCIUM_PHOSPHATE"
+      ]
+    },
+    {
+      "from": "SERUM_INORGANIC_PHOSPHATE_ASSAY",
+      "to": "PHOSPHATE_SPECIMEN_INTERPRETATION",
+      "type": "AGE_METHOD_UNITS_AND_REFERENCE_INTERVAL_REQUIRED",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NOT_SAMPLE_SPECIFIC",
+      "validation_status": "NO_PATIENT_SPECIFIC_CAUSALITY",
+      "source_id": [
+        "SRC_PHOSPHATE_HOMEOSTASIS_MARKS_UNWIN_2022",
+        "SRC_PHOSPHATE_SENSING_2024",
+        "SRC_KDIGO_CKDMBD_2017",
+        "SRC_MAYO_PHOS_8408",
+        "SRC_PHOSPHORUS_CKD_REVIEW_2024",
+        "SRC_PHOSPHATE_HOMEOSTASIS_2026",
+        "SRC_SLC25A3_NCBI_GENE_5250",
+        "SRC_MITO_PHOSPHATE_CARRIER_2015",
+        "SRC_CONCISE_GUIDE_TRANSPORTERS_2025_26",
+        "SRC_FGF23_2023_REVIEW",
+        "SRC_KLOTHO_FGFR1_FGF23_2006",
+        "SRC_FGF23_RENAL_TUBULE_2012",
+        "SRC_FGF23_OSTEOCYTE_2011",
+        "SRC_FGF23_VITD_2003",
+        "SRC_NCBI_CALCIUM_PHOSPHATE"
+      ]
+    },
+    {
+      "from": "CKD_MINERAL_BONE_DISORDER",
+      "to": "PHOSPHATE_BALANCE",
+      "type": "SERIAL_TRENDS_AND_MULTIMARKER_CONTEXT",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NOT_SAMPLE_SPECIFIC",
+      "validation_status": "NO_PATIENT_SPECIFIC_CAUSALITY",
+      "source_id": [
+        "SRC_PHOSPHATE_HOMEOSTASIS_MARKS_UNWIN_2022",
+        "SRC_PHOSPHATE_SENSING_2024",
+        "SRC_KDIGO_CKDMBD_2017",
+        "SRC_MAYO_PHOS_8408",
+        "SRC_PHOSPHORUS_CKD_REVIEW_2024",
+        "SRC_PHOSPHATE_HOMEOSTASIS_2026",
+        "SRC_SLC25A3_NCBI_GENE_5250",
+        "SRC_MITO_PHOSPHATE_CARRIER_2015",
+        "SRC_CONCISE_GUIDE_TRANSPORTERS_2025_26",
+        "SRC_FGF23_2023_REVIEW",
+        "SRC_KLOTHO_FGFR1_FGF23_2006",
+        "SRC_FGF23_RENAL_TUBULE_2012",
+        "SRC_FGF23_OSTEOCYTE_2011",
+        "SRC_FGF23_VITD_2003",
+        "SRC_NCBI_CALCIUM_PHOSPHATE"
+      ]
+    }
+  ],
+  "constraints": [
+    "Preserve existing node IDs and original room records.",
+    "No patient-specific diagnosis or treatment inference.",
+    "No sample-specific causality or unmeasured transport-flux inference.",
+    "Phosphate is an inorganic metabolite; SLC25A3 is a nuclear-encoded mitochondrial carrier."
+  ],
+  "sources": [
+    "SRC_PHOSPHATE_HOMEOSTASIS_MARKS_UNWIN_2022",
+    "SRC_PHOSPHATE_SENSING_2024",
+    "SRC_KDIGO_CKDMBD_2017",
+    "SRC_MAYO_PHOS_8408",
+    "SRC_PHOSPHORUS_CKD_REVIEW_2024",
+    "SRC_PHOSPHATE_HOMEOSTASIS_2026",
+    "SRC_SLC25A3_NCBI_GENE_5250",
+    "SRC_MITO_PHOSPHATE_CARRIER_2015",
+    "SRC_CONCISE_GUIDE_TRANSPORTERS_2025_26",
+    "SRC_FGF23_2023_REVIEW",
+    "SRC_KLOTHO_FGFR1_FGF23_2006",
+    "SRC_FGF23_RENAL_TUBULE_2012",
+    "SRC_FGF23_OSTEOCYTE_2011",
+    "SRC_FGF23_VITD_2003",
+    "SRC_NCBI_CALCIUM_PHOSPHATE"
+  ]
+}
