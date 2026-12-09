@@ -92,3 +92,42 @@ ADD_MORE_NEVER_ERASE · VERIFY_BEFORE_INTEGRATION · USER_PROVIDED != VERIFIED �
 ## Implementation status
 
 This commit adds the synthesis specification and logical room registry. It does not establish a live BDMS feed, continuous monitoring, a complete 60-facility page audit, or a production application. Any connector, database, deployment or discussion-board publication must be separately verified before being described as active.
+## Addendum — account-wide discovery and source reconciliation (2026-12-09)
+
+### Refreshed official corporate evidence
+
+- The current BDMS Investor Relations network page identifies 60 hospitals and 9,360 structured beds as of August 2026, with the requested brand counts: Bangkok Hospital 32; Samitivej 7; Phyathai 8; Paolo 7; BNH 1; Royal International Hospital 2; Local Hospital 3. This is the controlling corporate denominator for this review.
+- BDMS corporate quality and patient-safety disclosure describes value-based care, multidisciplinary expertise, standardized clinical practices, continuous improvement, risk management and hospital-context-specific accreditation plans. The page reports 12 hospitals participating in JCI evaluation, 14 EMS centers certified by CAMTS Global, and 100% of hospitals certified or in re-accreditation under JCI, HA or Advanced HA standards. Treat these as BDMS-published corporate claims, not independently audited facility-level ratings.
+- BDMS sustainability disclosure identifies four pillars: Beyond Excellence; Digital Intelligence Innovation; Meaningful toward a Low-Carbon Future; Societal Value.
+- BDMS 2025 MD&A describes the 2026 strategic focus on business efficiency, resource utilization, hospital collaboration/referrals, cost management, supply-chain and inventory management.
+
+### Source discrepancy register
+
+| Source | Public statement observed | Treatment |
+|---|---|---|
+| BDMS Investor Relations network roster | 60 hospitals; 9,360 structured beds; brand-level counts sum to 60 | PRIMARY_ROSTER_SOURCE |
+| BDMS corporate BDMS Story | 56 hospitals in Thailand and 2 in Cambodia | HOLD — page may be stale or use a different scope; do not overwrite the current IR roster |
+| BDMS Find Hospital page, current public crawl | Directory interface loaded but reported “No hospitals found” in the captured result | HOLD — directory listing is not reliably enumerable from this observation; this is not evidence that facilities do not exist |
+| BDMS IR Overview | “50+ hospitals” in Thailand and Cambodia | GENERAL_OVERVIEW — less precise than the dated 60-hospital roster |
+
+### Account-wide GitHub discovery
+
+- Repository discovery for owner EkaDo-Ekasit returned 100 repositories at page offset 0 and zero at page offset 100. This is the accessible account inventory returned by the connector in this run; it is not a guarantee about repositories hidden from the connected authorization.
+- The authorized `EkaDo-Ekasit/ekadonis-api` repository exposes the `n001-bridge-live` branch. This is the only branch modified for this BDMS task.
+- Code/file search for BDMS and cardiology within the connected account did not return indexed matches. A BDMS issue search explicitly scoped to `EkaDo-Ekasit/ekadonis-api` returned no issues.
+- A focused README spot-check was performed on 10 candidate repositories: `aellergy-mf-communications-system`, `Peanya.ekadonis`, `Emergency-log`, `Ekadonis-v7`, `Master-nexus`, `Omnistudio`, `TGPSC_HD_CC`, `Ekadonis-clinical-LIS`, `WHO`, and `Cancer`. The inspected README files were generic starter boilerplate except the AELLERGY communications repository, whose stated scope is unrelated to BDMS. This is a triage sample, not a full content audit of all 100 repositories or all branches.
+- No unrelated repository was edited. Repositories whose names suggest clinical, cancer, WHO or other health-related topics remain candidates for separate scope review; names alone are not proof of BDMS integration relevance.
+
+### Discussion-board and connector status
+
+- Slack public-channel search for BDMS and heart/cardiology terms returned no accessible matching messages or channels in this run. Private channels, group DMs and DMs were not searched because that connector action requires explicit user consent. No Slack message or channel was created.
+- Gmail, Outlook, Google Calendar and Spotify were not accessed because they are not required for this public-source BDMS synthesis. Binance and flight-search connectors are unrelated to this research scope.
+- Supabase was not provisioned or changed; Vercel was not deployed or changed. No BDMS API, EPMS authenticated integration, scheduled polling or live feed was configured.
+
+### Account-wide mutation policy
+
+- “Account-wide review” means discovery and relevance triage across accessible repositories, not mass-writing BDMS files into unrelated projects.
+- Any additional repository integration requires a confirmed relationship to BDMS and an authorized non-main branch. Never write to `main` by default.
+- Preserve originals and lineage; append verified material only; unknown or conflicting facts remain HOLD.
+
+Sources: https://investor.bdms.co.th/en/general/bdms-network ; https://investor.bdms.co.th/en/sustainability/governance-and-economic/service-quality-and-patient-safety ; https://www.bdms.co.th/sustainability/ ; https://bdms.listedcompany.com/misc/mdna/26022026-bdms-mdna-fy2025-en.pdf ; https://www.bdms.co.th/discover-bdms/bdms-story/ ; https://www.bdms.co.th/find-hospital/ ; https://investor.bdms.co.th/en/home/overview
