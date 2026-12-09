@@ -1,0 +1,919 @@
+{
+  "module_id": "N001:MODULE:HOMAIR_HBA1C",
+  "record_id": "N001-HOMAIR-HBA1C-SYSTEM-001",
+  "room_code": "05",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "crosslinks": [
+    {
+      "node_id": "N001:NODE:HOMA_MODEL",
+      "canonical_label": "HOMEOSTASIS_MODEL_ASSESSMENT",
+      "legacy_local_id": "HOMEOSTASIS_MODEL_ASSESSMENT",
+      "room_codes": [
+        "03",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+        "SRC_HOMA_LEVY_2004_USE_ABUSE",
+        "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:HOMA1_IR",
+      "canonical_label": "HOMA1_IR_APPROXIMATE_FASTING_INDEX",
+      "legacy_local_id": "HOMA1_IR_APPROXIMATE_FASTING_INDEX",
+      "room_codes": [
+        "03",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+        "SRC_HOMA_LEVY_2004_USE_ABUSE",
+        "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:HOMA2_MODEL",
+      "canonical_label": "HOMA2_COMPUTER_SOLVED_MODEL",
+      "legacy_local_id": "HOMA2_COMPUTER_SOLVED_MODEL",
+      "room_codes": [
+        "03",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+        "SRC_HOMA_LEVY_2004_USE_ABUSE",
+        "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:FASTING_GLUCOSE",
+      "canonical_label": "FASTING_PLASMA_GLUCOSE_INPUT",
+      "legacy_local_id": "FASTING_PLASMA_GLUCOSE_INPUT",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+        "SRC_HOMA_LEVY_2004_USE_ABUSE",
+        "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:FASTING_INSULIN",
+      "canonical_label": "FASTING_PLASMA_INSULIN_INPUT",
+      "legacy_local_id": "FASTING_PLASMA_INSULIN_INPUT",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+        "SRC_HOMA_LEVY_2004_USE_ABUSE",
+        "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:INSULIN_ASSAY",
+      "canonical_label": "INSULIN_ASSAY_METHOD_AND_CALIBRATION",
+      "legacy_local_id": "INSULIN_ASSAY_METHOD_AND_CALIBRATION",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+        "SRC_HOMA_LEVY_2004_USE_ABUSE",
+        "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:INSULIN_RESISTANCE",
+      "canonical_label": "INSULIN_RESISTANCE_PHYSIOLOGICAL_CONSTRUCT",
+      "legacy_local_id": "INSULIN_RESISTANCE_PHYSIOLOGICAL_CONSTRUCT",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+        "SRC_HOMA_LEVY_2004_USE_ABUSE",
+        "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:BETA_CELL_FUNCTION",
+      "canonical_label": "PANCREATIC_BETA_CELL_FUNCTION",
+      "legacy_local_id": "PANCREATIC_BETA_CELL_FUNCTION",
+      "room_codes": [
+        "01",
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+        "SRC_HOMA_LEVY_2004_USE_ABUSE",
+        "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:PANCREATIC_ISLET",
+      "canonical_label": "PANCREATIC_ISLET_ENDOCRINE_CONTEXT",
+      "legacy_local_id": "PANCREATIC_ISLET_ENDOCRINE_CONTEXT",
+      "room_codes": [
+        "01",
+        "05"
+      ],
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+        "SRC_HOMA_LEVY_2004_USE_ABUSE",
+        "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:LIVER_INSULIN_ACTION",
+      "canonical_label": "HEPATIC_INSULIN_ACTION_AND_GLUCOSE_OUTPUT",
+      "legacy_local_id": "HEPATIC_INSULIN_ACTION_AND_GLUCOSE_OUTPUT",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+        "SRC_HOMA_LEVY_2004_USE_ABUSE",
+        "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:SKELETAL_MUSCLE_INSULIN_ACTION",
+      "canonical_label": "SKELETAL_MUSCLE_GLUCOSE_UPTAKE",
+      "legacy_local_id": "SKELETAL_MUSCLE_GLUCOSE_UPTAKE",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+        "SRC_HOMA_LEVY_2004_USE_ABUSE",
+        "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:ADIPOSE_INSULIN_ACTION",
+      "canonical_label": "ADIPOSE_TISSUE_INSULIN_ACTION",
+      "legacy_local_id": "ADIPOSE_TISSUE_INSULIN_ACTION",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+        "SRC_HOMA_LEVY_2004_USE_ABUSE",
+        "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:HBA1C",
+      "canonical_label": "HEMOGLOBIN_A1C_GLYCATED_HEMOGLOBIN",
+      "legacy_local_id": "HEMOGLOBIN_A1C_GLYCATED_HEMOGLOBIN",
+      "room_codes": [
+        "01",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_ADA_SOC_2026_DIAGNOSIS",
+        "SRC_IFCC_NGSP_MASTER_EQUATION",
+        "SRC_NGSP_VARIANT_INTERFERENCE_2026",
+        "SRC_LAB_DIABETES_ANALYSIS_2023"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:GLYCEMIC_EXPOSURE",
+      "canonical_label": "WEIGHTED_CHRONIC_GLYCEMIC_EXPOSURE",
+      "legacy_local_id": "WEIGHTED_CHRONIC_GLYCEMIC_EXPOSURE",
+      "room_codes": [
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_ADA_SOC_2026_DIAGNOSIS",
+        "SRC_IFCC_NGSP_MASTER_EQUATION",
+        "SRC_NGSP_VARIANT_INTERFERENCE_2026",
+        "SRC_LAB_DIABETES_ANALYSIS_2023"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:NGSP_STANDARDIZATION",
+      "canonical_label": "NGSP_DCCT_TRACEABILITY",
+      "legacy_local_id": "NGSP_DCCT_TRACEABILITY",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [
+        "SRC_ADA_SOC_2026_DIAGNOSIS",
+        "SRC_IFCC_NGSP_MASTER_EQUATION",
+        "SRC_NGSP_VARIANT_INTERFERENCE_2026",
+        "SRC_LAB_DIABETES_ANALYSIS_2023"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:IFCC_STANDARDIZATION",
+      "canonical_label": "IFCC_MMOL_MOL_STANDARDIZATION",
+      "legacy_local_id": "IFCC_MMOL_MOL_STANDARDIZATION",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [
+        "SRC_ADA_SOC_2026_DIAGNOSIS",
+        "SRC_IFCC_NGSP_MASTER_EQUATION",
+        "SRC_NGSP_VARIANT_INTERFERENCE_2026",
+        "SRC_LAB_DIABETES_ANALYSIS_2023"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:HBA1C_URL",
+      "canonical_label": "HBA1C_ASSAY_SPECIFIC_UPPER_REFERENCE_AND_DIAGNOSTIC_THRESHOLD",
+      "legacy_local_id": "HBA1C_ASSAY_SPECIFIC_UPPER_REFERENCE_AND_DIAGNOSTIC_THRESHOLD",
+      "room_codes": [
+        "05"
+      ],
+      "source_id": [
+        "SRC_ADA_SOC_2026_DIAGNOSIS",
+        "SRC_IFCC_NGSP_MASTER_EQUATION",
+        "SRC_NGSP_VARIANT_INTERFERENCE_2026",
+        "SRC_LAB_DIABETES_ANALYSIS_2023"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:HEMOGLOBIN_VARIANT",
+      "canonical_label": "HEMOGLOBIN_VARIANT_ASSAY_INTERFERENCE",
+      "legacy_local_id": "HEMOGLOBIN_VARIANT_ASSAY_INTERFERENCE",
+      "room_codes": [
+        "01",
+        "05"
+      ],
+      "source_id": [
+        "SRC_ADA_SOC_2026_DIAGNOSIS",
+        "SRC_IFCC_NGSP_MASTER_EQUATION",
+        "SRC_NGSP_VARIANT_INTERFERENCE_2026",
+        "SRC_LAB_DIABETES_ANALYSIS_2023"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:ALTERED_RBC_TURNOVER",
+      "canonical_label": "ALTERED_RBC_TURNOVER_HBA1C_BIAS",
+      "legacy_local_id": "ALTERED_RBC_TURNOVER_HBA1C_BIAS",
+      "room_codes": [
+        "01",
+        "04",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_ADA_SOC_2026_DIAGNOSIS",
+        "SRC_IFCC_NGSP_MASTER_EQUATION",
+        "SRC_NGSP_VARIANT_INTERFERENCE_2026",
+        "SRC_LAB_DIABETES_ANALYSIS_2023"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:GLUCOSE_HBA1C_DISCORDANCE",
+      "canonical_label": "GLUCOSE_HBA1C_DISCORDANCE_INVESTIGATION",
+      "legacy_local_id": "GLUCOSE_HBA1C_DISCORDANCE_INVESTIGATION",
+      "room_codes": [
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_ADA_SOC_2026_DIAGNOSIS",
+        "SRC_IFCC_NGSP_MASTER_EQUATION",
+        "SRC_NGSP_VARIANT_INTERFERENCE_2026",
+        "SRC_LAB_DIABETES_ANALYSIS_2023"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:GLYCATED_ALBUMIN",
+      "canonical_label": "GLYCATED_ALBUMIN_ALTERNATIVE_GLYCEMIC_MARKER",
+      "legacy_local_id": "GLYCATED_ALBUMIN_ALTERNATIVE_GLYCEMIC_MARKER",
+      "room_codes": [
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_ADA_SOC_2026_DIAGNOSIS",
+        "SRC_IFCC_NGSP_MASTER_EQUATION",
+        "SRC_NGSP_VARIANT_INTERFERENCE_2026",
+        "SRC_LAB_DIABETES_ANALYSIS_2023"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:FRUCTOSAMINE",
+      "canonical_label": "FRUCTOSAMINE_ALTERNATIVE_GLYCEMIC_MARKER",
+      "legacy_local_id": "FRUCTOSAMINE_ALTERNATIVE_GLYCEMIC_MARKER",
+      "room_codes": [
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_ADA_SOC_2026_DIAGNOSIS",
+        "SRC_IFCC_NGSP_MASTER_EQUATION",
+        "SRC_NGSP_VARIANT_INTERFERENCE_2026",
+        "SRC_LAB_DIABETES_ANALYSIS_2023"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:METABOLIC_PHENOTYPE",
+      "canonical_label": "JOINT_HOMA_IR_HBA1C_METABOLIC_PHENOTYPE",
+      "legacy_local_id": "JOINT_HOMA_IR_HBA1C_METABOLIC_PHENOTYPE",
+      "room_codes": [
+        "03",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_ADA_SOC_2026_DIAGNOSIS",
+        "SRC_IFCC_NGSP_MASTER_EQUATION",
+        "SRC_NGSP_VARIANT_INTERFERENCE_2026",
+        "SRC_LAB_DIABETES_ANALYSIS_2023"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_id": "N001:REL:HOMAIR:007",
+      "source_room": "05",
+      "from": "INSULIN_ASSAY",
+      "to": "FASTING_INSULIN",
+      "from_node_id": "N001:NODE:INSULIN_ASSAY",
+      "to_node_ids": [
+        "N001:NODE:FASTING_INSULIN"
+      ],
+      "relation_type": "DETERMINES_ANALYTICAL_INPUT_VALUE",
+      "normalized_relation_type": "DETERMINES_ANALYTICAL_INPUT_VALUE",
+      "source_id": [
+        "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "validation_notes": [
+        "General model or guideline relationship only; not patient-specific evidence or direct causality."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:HOMAIR:008",
+      "source_room": "05",
+      "from": "INSULIN_ASSAY",
+      "to": "HOMA1_IR",
+      "from_node_id": "N001:NODE:INSULIN_ASSAY",
+      "to_node_ids": [
+        "N001:NODE:HOMA1_IR"
+      ],
+      "relation_type": "ASSAY_VARIABILITY_AFFECTS_CROSS_STUDY_COMPARABILITY",
+      "normalized_relation_type": "ASSAY_VARIABILITY_AFFECTS_CROSS_STUDY_COMPARABILITY",
+      "source_id": [
+        "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "validation_notes": [
+        "General model or guideline relationship only; not patient-specific evidence or direct causality."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:HOMAIR:015",
+      "source_room": "05",
+      "from": "GLYCEMIC_EXPOSURE",
+      "to": "HBA1C",
+      "from_node_id": "N001:NODE:GLYCEMIC_EXPOSURE",
+      "to_node_ids": [
+        "N001:NODE:HBA1C"
+      ],
+      "relation_type": "REFLECTED_AS_WEIGHTED_GLYCATION_OVER_APPROX_2_TO_3_MONTHS",
+      "normalized_relation_type": "REFLECTED_AS_WEIGHTED_GLYCATION_OVER_APPROX_2_TO_3_MONTHS",
+      "source_id": [
+        "SRC_ADA_SOC_2026_DIAGNOSIS"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "validation_notes": [
+        "General model or guideline relationship only; not patient-specific evidence or direct causality."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:HOMAIR:016",
+      "source_room": "05",
+      "from": "NGSP_STANDARDIZATION",
+      "to": "HBA1C",
+      "from_node_id": "N001:NODE:NGSP_STANDARDIZATION",
+      "to_node_ids": [
+        "N001:NODE:HBA1C"
+      ],
+      "relation_type": "TRACEABLE_TO_DCCT_REFERENCE_ASSAY",
+      "normalized_relation_type": "TRACEABLE_TO_DCCT_REFERENCE_ASSAY",
+      "source_id": [
+        "SRC_ADA_SOC_2026_DIAGNOSIS"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "validation_notes": [
+        "General model or guideline relationship only; not patient-specific evidence or direct causality."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:HOMAIR:017",
+      "source_room": "05",
+      "from": "IFCC_STANDARDIZATION",
+      "to": "HBA1C",
+      "from_node_id": "N001:NODE:IFCC_STANDARDIZATION",
+      "to_node_ids": [
+        "N001:NODE:HBA1C"
+      ],
+      "relation_type": "REPORTING_UNIT_STANDARDIZATION",
+      "normalized_relation_type": "REPORTING_UNIT_STANDARDIZATION",
+      "source_id": [
+        "SRC_IFCC_NGSP_MASTER_EQUATION"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "validation_notes": [
+        "General model or guideline relationship only; not patient-specific evidence or direct causality."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:HOMAIR:018",
+      "source_room": "05",
+      "from": "HBA1C",
+      "to": "HBA1C_URL",
+      "from_node_id": "N001:NODE:HBA1C",
+      "to_node_ids": [
+        "N001:NODE:HBA1C_URL"
+      ],
+      "relation_type": "INTERPRETED_AGAINST_METHOD_SPECIFIC_REFERENCE_AND_DIAGNOSTIC_CUTOFFS",
+      "normalized_relation_type": "INTERPRETED_AGAINST_METHOD_SPECIFIC_REFERENCE_AND_DIAGNOSTIC_CUTOFFS",
+      "source_id": [
+        "SRC_ADA_SOC_2026_DIAGNOSIS"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "validation_notes": [
+        "General model or guideline relationship only; not patient-specific evidence or direct causality."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:HOMAIR:019",
+      "source_room": "05",
+      "from": "HEMOGLOBIN_VARIANT",
+      "to": "HBA1C",
+      "from_node_id": "N001:NODE:HEMOGLOBIN_VARIANT",
+      "to_node_ids": [
+        "N001:NODE:HBA1C"
+      ],
+      "relation_type": "MAY_CAUSE_METHOD_SPECIFIC_ANALYTICAL_INTERFERENCE",
+      "normalized_relation_type": "MAY_CAUSE_METHOD_SPECIFIC_ANALYTICAL_INTERFERENCE",
+      "source_id": [
+        "SRC_NGSP_VARIANT_INTERFERENCE_2026"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "validation_notes": [
+        "General model or guideline relationship only; not patient-specific evidence or direct causality."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:HOMAIR:020",
+      "source_room": "05",
+      "from": "ALTERED_RBC_TURNOVER",
+      "to": "HBA1C",
+      "from_node_id": "N001:NODE:ALTERED_RBC_TURNOVER",
+      "to_node_ids": [
+        "N001:NODE:HBA1C"
+      ],
+      "relation_type": "CAN_BIAS_RESULT_INDEPENDENT_OF_ASSAY_METHOD",
+      "normalized_relation_type": "CAN_BIAS_RESULT_INDEPENDENT_OF_ASSAY_METHOD",
+      "source_id": [
+        "SRC_LAB_DIABETES_ANALYSIS_2023"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "validation_notes": [
+        "General model or guideline relationship only; not patient-specific evidence or direct causality."
+      ],
+      "preserved_original": true
+    }
+  ],
+  "source_ids": [
+    "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+    "SRC_HOMA_LEVY_2004_USE_ABUSE",
+    "SRC_HOMA_IR_BIOMARKER_REVIEW_2024",
+    "SRC_ADA_SOC_2026_DIAGNOSIS",
+    "SRC_IFCC_NGSP_MASTER_EQUATION",
+    "SRC_NGSP_VARIANT_INTERFERENCE_2026",
+    "SRC_LAB_DIABETES_ANALYSIS_2023"
+  ],
+  "guardrail": "Literature/guideline-level context only; HOMA-IR is not a diagnostic test, HbA1c is red-cell dependent, no patient-specific diagnosis or MDP/EV-cargo inference."
+}
