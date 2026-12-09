@@ -1,0 +1,29 @@
+{
+  "schema": "N001_ROOM_CROSS_PLUGIN_RESEARCH_ADDENDUM",
+  "record_id": "N001-ROOM-01-CROSS-PLUGIN-ADDENDUM-20261209",
+  "date": "2026-12-09",
+  "room": "Genome & Epigenome Atlas",
+  "room_path": "echo/heart/human-cell-time-organ-atlas/01-genome-epigenome-atlas",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "source_ids": [
+    "SRC_PANGEA_ATLAS_2026",
+    "SRC_MDP_2024_REVIEW",
+    "SRC_MDP_LUNG_TABLE_2025"
+  ],
+  "findings": [
+    "PANGEA as a cell-type/cross-organ discovery index",
+    "preserve MT-RNR1/MTRNR2 candidate locus map",
+    "hold contradictory secondary locus table pending primary sequence verification"
+  ],
+  "status": "SOURCE_DISCOVERY_APPENDED; GENOMIC_ORIGIN_AND_NUMT_SCREEN_STILL_HOLD",
+  "validation_limits": [
+    "Literature-level synthesis only",
+    "No patient-specific inference",
+    "No wet-lab or clinical validation",
+    "No biological execution",
+    "Do not promote U/HOLD claims without source-level verification"
+  ],
+  "lineage": "Append-only addendum; existing nodes, edges, room files and evidence grades are not replaced."
+}
