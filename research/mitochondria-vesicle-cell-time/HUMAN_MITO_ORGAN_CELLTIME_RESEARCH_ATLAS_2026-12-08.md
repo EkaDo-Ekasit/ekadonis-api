@@ -155,3 +155,12 @@ The dedicated module is [AMINO_ACID_BIOSYNTHESIS_ATLAS_2026-12-08.md](AMINO_ACID
 ## Append-only module: CO2 × Water Oxidation × O2 Evolution
 
 See [CO2_WATER_O2_PHOTOSYNTHESIS_ATLAS_2026-12-08.md](CO2_WATER_O2_PHOTOSYNTHESIS_ATLAS_2026-12-08.md) and its machine-readable JSON. Core correction: oxygenic photosynthesis releases O2 from water oxidation at PSII; CO2 is fixed by the Calvin–Benson cycle. These are distinct but energy-coupled reaction modules. This is a plant/algae/cyanobacteria branch, not a human-cell pathway.
+
+ 
+## Append-only module: MAM Dynamic Equilibrium + ATP Reserve Capacity — 2026-12-09
+
+Canonical research core: [N001 MAM Dynamic Equilibrium](N001_MAM_DYNAMIC_EQUILIBRIUM_NO_VERSION.md); machine-readable record: [JSON](N001_MAM_DYNAMIC_EQUILIBRIUM.json); schema: [JSON Schema](N001_MAM_DYNAMIC_EQUILIBRIUM_SCHEMA.json); discussion: https://github.com/EkaDo-Ekasit/ekadonis-api/issues/122.
+
+MDEI is a proposed context-calibrated composite of ER–mitochondria contact-distance distribution (D), contact area (A), mitochondrial calcium transfer flux (C), and ATP supply-demand adequacy (P): MDEI=(S_D*S_A*S_C*S_P)^(1/4). Any missing or uncalibrated component makes the full index NOT_CALCULABLE. The component scores must remain visible; no universal distance or contact-area optimum is assumed.
+
+ATP Reserve Capacity is a separate workload-reserve metric: maximal validated physiological-workload ATP synthesis rate minus basal ATP synthesis rate. It is not spare respiratory capacity, maximal OCR, ATP pool or ATP consumption. No local measurements or biological validation are claimed.
