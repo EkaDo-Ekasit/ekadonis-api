@@ -1,0 +1,137 @@
+{
+  "system": "EKADONIS_UNIVERSAL_WORKSPACE",
+  "version": "0.1.0",
+  "core": {
+    "engine": "OMNI-LOOP",
+    "time_cell": "NS-TC-000001",
+    "history": "append_only",
+    "execution_mode": "fail_closed"
+  },
+  "pipeline": [
+    "external_discovery",
+    "internal_analysis",
+    "evidence_validation",
+    "synthesis",
+    "artifact_generation",
+    "tests",
+    "pull_request_review"
+  ],
+  "integrations": [
+    {
+      "id": "gmail",
+      "status": "not_connected",
+      "enabled": false,
+      "requires_live_healthcheck": true
+    },
+    {
+      "id": "outlook_email",
+      "status": "not_connected",
+      "enabled": false,
+      "requires_live_healthcheck": true
+    },
+    {
+      "id": "slack",
+      "status": "not_connected",
+      "enabled": false,
+      "requires_live_healthcheck": true
+    },
+    {
+      "id": "spotify",
+      "status": "not_connected",
+      "enabled": false,
+      "requires_live_healthcheck": true
+    },
+    {
+      "id": "apple_music",
+      "status": "not_connected",
+      "enabled": false,
+      "requires_live_healthcheck": true
+    },
+    {
+      "id": "data",
+      "status": "not_connected",
+      "enabled": false,
+      "requires_live_healthcheck": true
+    },
+    {
+      "id": "binance",
+      "status": "not_connected",
+      "enabled": false,
+      "requires_live_healthcheck": true
+    },
+    {
+      "id": "public_equity_investing",
+      "status": "not_connected",
+      "enabled": false,
+      "requires_live_healthcheck": true
+    },
+    {
+      "id": "skyscanner",
+      "status": "not_connected",
+      "enabled": false,
+      "requires_live_healthcheck": true
+    },
+    {
+      "id": "booking_com",
+      "status": "not_connected",
+      "enabled": false,
+      "requires_live_healthcheck": true
+    },
+    {
+      "id": "trip_com",
+      "status": "not_connected",
+      "enabled": false,
+      "requires_live_healthcheck": true
+    },
+    {
+      "id": "supabase",
+      "status": "not_connected",
+      "enabled": false,
+      "requires_live_healthcheck": true
+    },
+    {
+      "id": "github",
+      "status": "not_connected",
+      "enabled": false,
+      "requires_live_healthcheck": true
+    },
+    {
+      "id": "vercel",
+      "status": "not_connected",
+      "enabled": false,
+      "requires_live_healthcheck": true
+    },
+    {
+      "id": "google_calendar",
+      "status": "not_connected",
+      "enabled": false,
+      "requires_live_healthcheck": true
+    },
+    {
+      "id": "product_design",
+      "status": "not_connected",
+      "enabled": false,
+      "requires_live_healthcheck": true
+    }
+  ],
+  "safety": {
+    "secrets_in_repo": false,
+    "write_requires_explicit_scope": true,
+    "financial_actions_require_human_approval": true,
+    "booking_requires_confirmation": true,
+    "external_release_requires_review": true
+  },
+  "artifact_types": [
+    "py",
+    "js",
+    "json",
+    "md",
+    "txt",
+    "tzm",
+    "html",
+    "pdf",
+    "docx",
+    "xlsx",
+    "sqlite"
+  ]
+}

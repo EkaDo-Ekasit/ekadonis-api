@@ -1,0 +1,27 @@
+name: EKADONIS Plugin Bridge Tests
+
+on:
+  push:
+    branches:
+      - feature/ekadonis-universal-plugin-bridge-20261210
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  python-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
