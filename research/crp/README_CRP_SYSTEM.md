@@ -40,6 +40,10 @@ CRP rises within hours after an acute-phase stimulus and often peaks around 24�
 | 05 Organ–Signal Network | Cytokine-to-liver signaling, hepatic CRP synthesis, ligand recognition and complement |
 | 06 Cell Time & Aging | Time-dependent acute-phase rise/clearance, collection time and illness confounding |
 
+## 2026 hsCRP guideline addendum
+
+See [CRP / hsCRP Guideline Addendum](CRP_HSCRP_GUIDELINE_ADDENDUM_20261209.md). The 2026 ACC/AHA multisociety dyslipidemia guideline records hsCRP ≥2 mg/L on more than one occasion as a risk enhancer. In adults without established ASCVD with a borderline 10-year PREVENT-ASCVD estimate (3% to <5%), hsCRP ≥2 mg/L on two successive occasions without an identifiable underlying cause can support consideration of high-intensity statin therapy (Class 2a). This is a narrowly scoped clinician-led risk-assessment recommendation, not a universal diagnostic threshold or treatment rule for an isolated CRP result. Do not conflate it with the 2025 ACC relative-risk bands (<1, 1–3, >3 mg/L) or with the >10 mg/L acute-phase confounding caution. See the addendum for primary sources and boundaries.
+
 ## Evidence and safety boundaries
 
 - CRP is a nonspecific biomarker; it does not independently diagnose infection, identify a pathogen, localize inflammation or determine antibiotic need.
@@ -60,6 +64,7 @@ CRP rises within hours after an acute-phase stimulus and often peaks around 24�
 7. ACC 2025 Scientific Statement: https://www.jacc.org/doi/10.1016/j.jacc.2025.08.047
 8. AHA hsCRP Toolkit: https://professional.heart.org/en/-/media/PHD-Files/Education/hsCRP-Toolkit-for-Professionals.pdf
 9. CRP analytical interference case report (2024): https://www.sciencedirect.com/science/article/pii/S0009912024000754
+10. 2026 ACC/AHA multisociety Dyslipidemia Guideline: https://doi.org/10.1016/j.jacc.2025.11.016
 
 ## Preservation
 
