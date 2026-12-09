@@ -1,0 +1,113 @@
+{
+  "schema": "N001_LARGE_INTESTINE_REGIONAL_ANATOMY/1",
+  "species": "Homo sapiens",
+  "mode": "SIMULATION_ONLY",
+  "regions": [
+    {
+      "id": "LI-REG-CECUM",
+      "name": "Cecum",
+      "sequence": 1,
+      "notes": "Receives contents from terminal ileum through ileocecal junction; vermiform appendix is attached but separate"
+    },
+    {
+      "id": "LI-REG-ASCENDING",
+      "name": "Ascending colon",
+      "sequence": 2,
+      "notes": "Right-sided colon; retroperitoneal fixation is common"
+    },
+    {
+      "id": "LI-REG-TRANSVERSE",
+      "name": "Transverse colon",
+      "sequence": 3,
+      "notes": "Intraperitoneal and mobile to variable degree"
+    },
+    {
+      "id": "LI-REG-DESCENDING",
+      "name": "Descending colon",
+      "sequence": 4,
+      "notes": "Left-sided colon; retroperitoneal fixation is common"
+    },
+    {
+      "id": "LI-REG-SIGMOID",
+      "name": "Sigmoid colon",
+      "sequence": 5,
+      "notes": "Mobile pelvic colon leading to rectum"
+    },
+    {
+      "id": "LI-REG-RECTUM",
+      "name": "Rectum",
+      "sequence": 6,
+      "notes": "Fecal storage and evacuation coordination; distinct regional anatomy"
+    },
+    {
+      "id": "LI-REG-ANAL-CANAL",
+      "name": "Anal canal",
+      "sequence": 7,
+      "notes": "Transition zone with internal smooth-muscle and external striated-muscle sphincter components"
+    }
+  ],
+  "associated_structures": [
+    {
+      "id": "LI-STRUCT-APPENDIX",
+      "name": "Vermiform appendix",
+      "relationship": "attached_to_cecum_not_a_colon_segment"
+    },
+    {
+      "id": "LI-STRUCT-ILEOCECAL",
+      "name": "Ileocecal junction/valve",
+      "relationship": "terminal_ileum_to_cecum_transition"
+    }
+  ],
+  "wall_layers": [
+    {
+      "id": "LI-LAYER-MUCOSA",
+      "order": 1,
+      "components": [
+        "simple_columnar_epithelium",
+        "straight_crypts_of_Lieberkuhn",
+        "lamina_propria",
+        "muscularis_mucosae"
+      ],
+      "feature": "no_villi_in_normal_colon"
+    },
+    {
+      "id": "LI-LAYER-SUBMUCOSA",
+      "order": 2,
+      "components": [
+        "connective_tissue",
+        "blood_vessels",
+        "lymphatics",
+        "submucosal_plexus"
+      ]
+    },
+    {
+      "id": "LI-LAYER-MUSCULARIS",
+      "order": 3,
+      "components": [
+        "inner_circular_smooth_muscle",
+        "myenteric_plexus",
+        "outer_longitudinal_smooth_muscle",
+        "taeniae_coli_in_most_colon"
+      ]
+    },
+    {
+      "id": "LI-LAYER-OUTER",
+      "order": 4,
+      "components": [
+        "serosa_where_peritonealized",
+        "adventitia_or_retroperitoneal_attachment_elsewhere"
+      ]
+    }
+  ],
+  "specialized_regions": [
+    "rectal_transition",
+    "anal_transition",
+    "appendiceal_lymphoid_tissue"
+  ],
+  "modeling_rules": [
+    "do_not_add_villi_to_normal_colon",
+    "do_not_classify_appendix_as_colon_segment",
+    "do_not_assign_uniform_serosa_to_all_regions",
+    "rectum_and_anal_canal_are_distinct_from_colon"
+  ]
+}

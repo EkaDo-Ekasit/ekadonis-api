@@ -1,0 +1,111 @@
+{
+  "schema": "N001_COLONIC_BARRIER_TRANSPORT_MOTILITY/1",
+  "species": "Homo sapiens",
+  "mode": "SIMULATION_ONLY",
+  "barrier": {
+    "id": "LI-BARRIER-MUCUS",
+    "architecture": [
+      "inner_dense_firmly_adherent_mucus_layer",
+      "outer_looser_microbe_colonized_mucus_layer"
+    ],
+    "major_mucin": "MUC2",
+    "roles": [
+      "physical_and_chemical_barrier",
+      "lubrication",
+      "spatial_separation_of_microbes_from_epithelium"
+    ],
+    "caveat": "Layer thickness and penetrability vary by region, host, inflammation and assay; stool samples do not represent mucosal communities."
+  },
+  "transport": [
+    {
+      "id": "LI-TRANSPORT-NA",
+      "substrate": "Na+",
+      "direction": "net_absorption_in_homeostasis",
+      "evidence": "PHYSIOLOGY_REVIEW_SUPPORTED",
+      "caveat": "Transport depends on segment, hormones, diet and disease state"
+    },
+    {
+      "id": "LI-TRANSPORT-CL",
+      "substrate": "Cl-",
+      "direction": "net_absorption_in_homeostasis",
+      "evidence": "PHYSIOLOGY_REVIEW_SUPPORTED"
+    },
+    {
+      "id": "LI-TRANSPORT-WATER",
+      "substrate": "water",
+      "direction": "net_absorption_following_solute_transport",
+      "evidence": "PHYSIOLOGY_REVIEW_SUPPORTED"
+    },
+    {
+      "id": "LI-TRANSPORT-SCFA",
+      "substrate": "acetate_propionate_butyrate",
+      "direction": "absorption_after_microbial_fermentation",
+      "evidence": "PHYSIOLOGY_REVIEW_SUPPORTED",
+      "caveat": "Substrate supply and relative proportions vary"
+    },
+    {
+      "id": "LI-TRANSPORT-SECRETION",
+      "substrate": "K+_HCO3-_mucin",
+      "direction": "epithelial_secretion",
+      "evidence": "PHYSIOLOGY_REVIEW_SUPPORTED"
+    }
+  ],
+  "microbial_fermentation": {
+    "id": "LI-MICROBIOME-FERMENT",
+    "substrates": "carbohydrates_and_fiber_escaping_small_intestinal_digestion",
+    "products": [
+      "acetate",
+      "propionate",
+      "butyrate",
+      "gases"
+    ],
+    "roles": [
+      "metabolite_supply",
+      "colonocyte_fuel_context",
+      "luminal_pH_and_ecology_modulation"
+    ],
+    "caveats": [
+      "microbiome_is_individual_and_diet_dependent",
+      "association_is_not_causation",
+      "do_not_infer_health_from_single_taxon_or_stool_test"
+    ]
+  },
+  "motility": [
+    {
+      "id": "LI-MOT-HAUSTRAL",
+      "name": "Haustral mixing/segmental contractions",
+      "role": "mixing_and_contact_with_mucosa"
+    },
+    {
+      "id": "LI-MOT-PROPAGATED",
+      "name": "Propagated colonic contractions",
+      "role": "longitudinal_content_transport"
+    },
+    {
+      "id": "LI-MOT-HAPC",
+      "name": "High-amplitude propagated contractions",
+      "role": "long_distance_mass_movement_context"
+    },
+    {
+      "id": "LI-MOT-RECTAL",
+      "name": "Rectal filling and distension",
+      "role": "evacuation_signal_context"
+    },
+    {
+      "id": "LI-MOT-RAIR",
+      "name": "Rectoanal inhibitory reflex",
+      "role": "internal_anal_sphincter_relaxation"
+    },
+    {
+      "id": "LI-MOT-DEFECATION",
+      "name": "Defecation coordination",
+      "role": "internal_and_external_sphincter_plus_pelvic_floor_coordination"
+    }
+  ],
+  "quantification_rules": [
+    "no_universal_water_absorption_volume_without_defined_context",
+    "no_single_transit_time_or_stool_frequency_assumption",
+    "no_patient_manometry_or_microbiome_inference",
+    "no_claim_that_all_SCFA_is_absorbed_or_all_butyrate_is_oxidized"
+  ]
+}
