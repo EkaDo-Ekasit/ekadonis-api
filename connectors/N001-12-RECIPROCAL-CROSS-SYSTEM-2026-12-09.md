@@ -10,9 +10,9 @@
 - Routing state: CONNECTOR_GOVERNANCE_REFERENCE
 
 ## Canonical research reference
-- [Four-System 12 Reciprocal Crosstalk Matrix](../research/mitochondria-vesicle-cell-time/N001_FOUR_SYSTEM_12_RECIPROCAL_CROSSTALK_MATRIX_NO_VERSION.md)
-- [Machine-readable edge and review register](../research/mitochondria-vesicle-cell-time/N001_FOUR_SYSTEM_12_RECIPROCAL_CROSSTALK_MATRIX.json)
-- [Time-Series Data Schema](../research/mitochondria-vesicle-cell-time/N001_TIME_SERIES_DATA_SCHEMA.json)
+- [Four-System 12 Reciprocal Crosstalk Matrix](https://github.com/EkaDo-Ekasit/ekadonis-api/blob/n001-bridge-live/research/mitochondria-vesicle-cell-time/N001_FOUR_SYSTEM_12_RECIPROCAL_CROSSTALK_MATRIX_NO_VERSION.md)
+- [Machine-readable edge and review register](https://github.com/EkaDo-Ekasit/ekadonis-api/blob/n001-bridge-live/research/mitochondria-vesicle-cell-time/N001_FOUR_SYSTEM_12_RECIPROCAL_CROSSTALK_MATRIX.json)
+- [Time-Series Data Schema](https://github.com/EkaDo-Ekasit/ekadonis-api/blob/n001-bridge-live/research/mitochondria-vesicle-cell-time/N001_TIME_SERIES_DATA_SCHEMA.json)
 
 The canonical matrix defines 12 directed biological communication edges across HEART, BRAIN, KIDNEY and LYMPHATIC, plus 12 separate directed governance reviews. All reviews begin PENDING. This receipt is an index/cross-reference only; it is not a local scientific finding, data import, approval, or runtime activation.
 
