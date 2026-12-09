@@ -1,0 +1,125 @@
+{
+  "schema": "N001_HUMAN_ESOPHAGUS_CELL_ATLAS/1",
+  "species": "Homo sapiens",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "cell_populations": [
+    {
+      "id": "ESO-CELL-BASAL",
+      "name": "Basal epithelial cells",
+      "compartment": "stratified_squamous_epithelium",
+      "roles": [
+        "epithelial_progenitor_pool",
+        "epithelial_renewal",
+        "barrier_maintenance"
+      ],
+      "evidence": "HUMAN_ATLAS_SUPPORTED; subpopulation dynamics context-dependent"
+    },
+    {
+      "id": "ESO-CELL-EPIBASAL",
+      "name": "Epibasal epithelial cells",
+      "compartment": "suprabasal_epithelium",
+      "roles": [
+        "transitional_epithelial_state",
+        "differentiation_continuum"
+      ],
+      "evidence": "HUMAN_SINGLE_CELL_ATLAS; annotation is atlas-defined"
+    },
+    {
+      "id": "ESO-CELL-EARLY-DIFF",
+      "name": "Early differentiating epithelial cells",
+      "compartment": "suprabasal_epithelium",
+      "roles": [
+        "epithelial_differentiation",
+        "barrier_maturation"
+      ],
+      "evidence": "HUMAN_SINGLE_CELL_ATLAS; functional inference requires validation"
+    },
+    {
+      "id": "ESO-CELL-LUMINAL",
+      "name": "Terminally differentiated luminal cells",
+      "compartment": "superficial_epithelium",
+      "roles": [
+        "luminal_barrier",
+        "mechanical_protection"
+      ],
+      "evidence": "HUMAN_SINGLE_CELL_ATLAS; marker sets are source-specific"
+    },
+    {
+      "id": "ESO-CELL-FIBROBLAST",
+      "name": "Lamina propria and stromal fibroblasts",
+      "compartment": "lamina_propria_and_submucosa",
+      "roles": [
+        "connective_tissue_support",
+        "extracellular_matrix_homeostasis"
+      ],
+      "evidence": "HISTOLOGY_SUPPORTED; subtype resolution varies"
+    },
+    {
+      "id": "ESO-CELL-IMMUNE",
+      "name": "Resident and recruited immune cells",
+      "compartment": "epithelium_and_lamina_propria",
+      "roles": [
+        "local_immune_surveillance",
+        "inflammatory_response",
+        "tissue_homeostasis"
+      ],
+      "evidence": "REVIEW_SUPPORTED; immune composition varies by site and state"
+    },
+    {
+      "id": "ESO-CELL-GLAND",
+      "name": "Esophageal gland secretory cells",
+      "compartment": "submucosal_glands",
+      "roles": [
+        "mucus_and_lubricating_secretions"
+      ],
+      "evidence": "HISTOLOGY_SUPPORTED; gland distribution varies by region"
+    },
+    {
+      "id": "ESO-CELL-SMOOTH-MUSCLE",
+      "name": "Smooth muscle cells",
+      "compartment": "distal_muscularis_propria_and_muscularis_mucosae",
+      "roles": [
+        "involuntary_peristaltic_contraction",
+        "wall_tone"
+      ],
+      "evidence": "ANATOMY_AND_PHYSIOLOGY_SUPPORTED"
+    },
+    {
+      "id": "ESO-CELL-STRIATED-MUSCLE",
+      "name": "Striated skeletal muscle fibres",
+      "compartment": "proximal_muscularis_propria",
+      "roles": [
+        "voluntary_and_reflex_swallowing_control"
+      ],
+      "evidence": "ANATOMY_AND_PHYSIOLOGY_SUPPORTED"
+    },
+    {
+      "id": "ESO-CELL-ENTERIC-NEURON",
+      "name": "Enteric neurons and glia",
+      "compartment": "myenteric_and_submucosal_plexuses",
+      "roles": [
+        "motility_coordination",
+        "local_secretomotor_and_reflex_control"
+      ],
+      "evidence": "ANATOMY_AND_PHYSIOLOGY_SUPPORTED"
+    },
+    {
+      "id": "ESO-CELL-ENDOTHELIAL",
+      "name": "Vascular and lymphatic endothelial cells",
+      "compartment": "lamina_propria_submucosa_and_outer_tissue",
+      "roles": [
+        "microvascular_exchange",
+        "lymphatic_drainage"
+      ],
+      "evidence": "HISTOLOGY_SUPPORTED"
+    }
+  ],
+  "safeguards": [
+    "human_vs_rodent_epithelium_species_firewall",
+    "single_cell_cluster_is_not_a_stable_cell_lineage_without_validation",
+    "marker_expression_is_not_functional_proof",
+    "inflammation_state_is_context_dependent",
+    "no_patient_specific_inference"
+  ]
+}
