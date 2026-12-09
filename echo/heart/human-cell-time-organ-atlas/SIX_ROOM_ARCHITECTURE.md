@@ -59,3 +59,22 @@ Every claim must record source URL/DOI, publication year, primary/secondary stat
 - [Time-series event schema](../../research/mitochondria-vesicle-cell-time/N001_TIME_SERIES_DATA_SCHEMA.json)
 
 The six rooms route cell identity, mitochondrial peptide evidence, energy/ion homeostasis, organelle/vesicle characterization, organ signalling and cell-time metadata. The four systems (HEART, BRAIN, KIDNEY, LYMPHATIC) have 12 directed biological crosstalk edges. A separate 12-entry review register tracks reciprocal data/timeline review; all review statuses begin PENDING. This is metadata routing and research synthesis, not automatic room activation, causal proof, experimental data, or clinical validation.
+
+## MAM Dynamic Equilibrium / ATP Reserve Capacity — 2026-12-09
+
+- [Research core](../../research/mitochondria-vesicle-cell-time/N001_MAM_DYNAMIC_EQUILIBRIUM_NO_VERSION.md)
+- [Machine-readable model](../../research/mitochondria-vesicle-cell-time/N001_MAM_DYNAMIC_EQUILIBRIUM.json)
+- [Record schema](../../research/mitochondria-vesicle-cell-time/N001_MAM_DYNAMIC_EQUILIBRIUM_SCHEMA.json)
+- Discussion: https://github.com/EkaDo-Ekasit/ekadonis-api/issues/121
+
+MDEI combines context-calibrated suitability scores for ER–mitochondria distance
+distribution (D), contact area (A), mitochondrial calcium flux (C), and ATP
+supply-demand adequacy (P): MDEI=(S_D*S_A*S_C*S_P)^(1/4). It is NOT_CALCULABLE
+when any component is missing or uncalibrated. ATP Reserve Capacity is a
+separate companion measure: maximal validated physiological-workload ATP
+synthesis rate minus basal ATP synthesis rate. Do not substitute maximal OCR,
+ATP pool, or spare respiratory capacity.
+
+Six room-specific cross-link receipts route the module without implying room
+activation, biological causality, or clinical validation. Cell-type and
+condition-specific calibration is required; no universal MAM optimum is set.
