@@ -100,56 +100,32 @@
       "source_type": "peer_reviewed_review",
       "url": "https://journals.sagepub.com/doi/full/10.1177/03000605241285550",
       "scope": "Insulin assay standardization limitations, biological variability and lack of universal HOMA-IR comparability."
-    },
-    {
-      "source_id": "SRC_OXFORD_HOMA_FAQ_2017",
-      "title": "Oxford Diabetes Trials Unit: HOMA Calculator Frequently Asked Questions",
-      "year": 2017,
-      "source_type": "model_developer_documentation",
-      "url": "https://www.rdm.ox.ac.uk/about/our-facilities-and-units/DTU/software/homa/faq",
-      "scope": "HOMA1 simplified formulae, nonlinear HOMA2, no absolute universal HOMA index value."
-    },
-    {
-      "source_id": "SRC_OXFORD_HOMA2_CALCULATOR_V224",
-      "title": "Oxford University Innovation: HOMA2 Calculator v2.2.4",
-      "year": null,
-      "source_type": "model_developer_calculator_documentation",
-      "url": "https://process.innovation.ox.ac.uk/software/p/2112/homa2-calculator/1",
-      "scope": "HOMA2 model purpose, outputs and intended professional use; not a replacement for medical assessment."
-    },
-    {
-      "source_id": "SRC_INSULIN_ASSAY_STANDARDIZATION_2025_PMID40802520",
-      "title": "The current status of serum insulin measurements and the need for standardization",
-      "year": 2025,
-      "source_type": "peer_reviewed_assay_comparability_study",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40802520/",
-      "scope": "Inter-assay variability across commercial insulin immunoassays and need for standardization."
     }
   ],
   "room_paths": [
     {
       "room_code": "01",
-      "path": "echo/heart/human-cell-time-organ-atlas/01-genome-epigenome-atlas/HOMAIR_CROSSLINKS_20261209.json"
+      "path": "echo/heart/human-cell-time-organ-atlas/01-genome-epigenome-atlas/HOMAIR_20261209.json"
     },
     {
       "room_code": "02",
-      "path": "echo/heart/human-cell-time-organ-atlas/02-mitochondrial-peptide-atlas/HOMAIR_CROSSLINKS_20261209.json"
+      "path": "echo/heart/human-cell-time-organ-atlas/02-mitochondrial-peptide-atlas/HOMAIR_20261209.json"
     },
     {
       "room_code": "03",
-      "path": "echo/heart/human-cell-time-organ-atlas/03-energy-ion-homeostasis/HOMAIR_CROSSLINKS_20261209.json"
+      "path": "echo/heart/human-cell-time-organ-atlas/03-energy-ion-homeostasis/HOMAIR_20261209.json"
     },
     {
       "room_code": "04",
-      "path": "echo/heart/human-cell-time-organ-atlas/04-organelle-vesicle-network/HOMAIR_CROSSLINKS_20261209.json"
+      "path": "echo/heart/human-cell-time-organ-atlas/04-organelle-vesicle-network/HOMAIR_20261209.json"
     },
     {
       "room_code": "05",
-      "path": "echo/heart/human-cell-time-organ-atlas/05-organ-signal-network/HOMAIR_CROSSLINKS_20261209.json"
+      "path": "echo/heart/human-cell-time-organ-atlas/05-organ-signal-network/HOMAIR_20261209.json"
     },
     {
       "room_code": "06",
-      "path": "echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas/HOMAIR_CROSSLINKS_20261209.json"
+      "path": "echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas/HOMAIR_20261209.json"
     }
   ],
   "nodes": [
@@ -528,9 +504,310 @@
       },
       "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
       "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:HOMAIR_HBA1C_MITOCHONDRIAL_FIREWALL",
+      "canonical_label": "HOMAIR_HBA1C_MITOCHONDRIAL_IDENTITY_FIREWALL_NO_DIRECT_MDP_OR_MITOCHONDRIAL_CAUSALITY_INFERRED",
+      "legacy_local_id": "HOMAIR_HBA1C_MITOCHONDRIAL_IDENTITY_FIREWALL",
+      "room_codes": [
+        "02",
+        "04"
+      ],
+      "source_id": [],
+      "reference_genome": null,
+      "evidence_grade": "U",
+      "evidence_status": "PROJECT_SCOPE_FIREWALL_NOT_A_BIOLOGICAL_CLAIM",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "GOVERNANCE_NODE; NOT_A_BIOLOGICAL_OBSERVATION",
+      "species": "Homo sapiens"
     }
   ],
-  "relationships": [],
+  "relationships": [
+    {
+      "relationship_id": "N001:REL:HOMAIR:001",
+      "source_room": "03",
+      "from": "FASTING_GLUCOSE",
+      "to": "HOMA1_IR",
+      "from_node_id": "N001:NODE:FASTING_GLUCOSE",
+      "to_node_ids": [
+        "N001:NODE:HOMA1_IR"
+      ],
+      "relation_type": "INPUT_TO_APPROXIMATE_FASTING_INDEX",
+      "normalized_relation_type": "INPUT_TO_APPROXIMATE_FASTING_INDEX",
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "validation_notes": [
+        "General model or guideline relationship only; not patient-specific evidence or direct causality."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:HOMAIR:002",
+      "source_room": "03",
+      "from": "FASTING_INSULIN",
+      "to": "HOMA1_IR",
+      "from_node_id": "N001:NODE:FASTING_INSULIN",
+      "to_node_ids": [
+        "N001:NODE:HOMA1_IR"
+      ],
+      "relation_type": "INPUT_TO_APPROXIMATE_FASTING_INDEX",
+      "normalized_relation_type": "INPUT_TO_APPROXIMATE_FASTING_INDEX",
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "validation_notes": [
+        "General model or guideline relationship only; not patient-specific evidence or direct causality."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:HOMAIR:003",
+      "source_room": "03",
+      "from": "HOMA_MODEL",
+      "to": "HOMA1_IR",
+      "from_node_id": "N001:NODE:HOMA_MODEL",
+      "to_node_ids": [
+        "N001:NODE:HOMA1_IR"
+      ],
+      "relation_type": "HAS_ORIGINAL_APPROXIMATE_FORMULA",
+      "normalized_relation_type": "HAS_ORIGINAL_APPROXIMATE_FORMULA",
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "validation_notes": [
+        "General model or guideline relationship only; not patient-specific evidence or direct causality."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:HOMAIR:004",
+      "source_room": "03",
+      "from": "HOMA_MODEL",
+      "to": "HOMA2_MODEL",
+      "from_node_id": "N001:NODE:HOMA_MODEL",
+      "to_node_ids": [
+        "N001:NODE:HOMA2_MODEL"
+      ],
+      "relation_type": "UPDATED_NONLINEAR_COMPUTER_SOLVED_MODEL",
+      "normalized_relation_type": "UPDATED_NONLINEAR_COMPUTER_SOLVED_MODEL",
+      "source_id": [
+        "SRC_HOMA_LEVY_2004_USE_ABUSE"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "validation_notes": [
+        "General model or guideline relationship only; not patient-specific evidence or direct causality."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:HOMAIR:005",
+      "source_room": "03",
+      "from": "HOMA1_IR",
+      "to": "INSULIN_RESISTANCE",
+      "from_node_id": "N001:NODE:HOMA1_IR",
+      "to_node_ids": [
+        "N001:NODE:INSULIN_RESISTANCE"
+      ],
+      "relation_type": "ESTIMATES_BASAL_HOMEOSTATIC_INSULIN_RESISTANCE",
+      "normalized_relation_type": "ESTIMATES_BASAL_HOMEOSTATIC_INSULIN_RESISTANCE",
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "validation_notes": [
+        "General model or guideline relationship only; not patient-specific evidence or direct causality."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:HOMAIR:006",
+      "source_room": "03",
+      "from": "HOMA2_MODEL",
+      "to": "INSULIN_RESISTANCE",
+      "from_node_id": "N001:NODE:HOMA2_MODEL",
+      "to_node_ids": [
+        "N001:NODE:INSULIN_RESISTANCE"
+      ],
+      "relation_type": "MODEL_BASED_ESTIMATE_OF_INSULIN_RESISTANCE",
+      "normalized_relation_type": "MODEL_BASED_ESTIMATE_OF_INSULIN_RESISTANCE",
+      "source_id": [
+        "SRC_HOMA_LEVY_2004_USE_ABUSE"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "validation_notes": [
+        "General model or guideline relationship only; not patient-specific evidence or direct causality."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:HOMAIR:007",
+      "source_room": "05",
+      "from": "INSULIN_ASSAY",
+      "to": "FASTING_INSULIN",
+      "from_node_id": "N001:NODE:INSULIN_ASSAY",
+      "to_node_ids": [
+        "N001:NODE:FASTING_INSULIN"
+      ],
+      "relation_type": "DETERMINES_ANALYTICAL_INPUT_VALUE",
+      "normalized_relation_type": "DETERMINES_ANALYTICAL_INPUT_VALUE",
+      "source_id": [
+        "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "validation_notes": [
+        "General model or guideline relationship only; not patient-specific evidence or direct causality."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:HOMAIR:008",
+      "source_room": "05",
+      "from": "INSULIN_ASSAY",
+      "to": "HOMA1_IR",
+      "from_node_id": "N001:NODE:INSULIN_ASSAY",
+      "to_node_ids": [
+        "N001:NODE:HOMA1_IR"
+      ],
+      "relation_type": "ASSAY_VARIABILITY_AFFECTS_CROSS_STUDY_COMPARABILITY",
+      "normalized_relation_type": "ASSAY_VARIABILITY_AFFECTS_CROSS_STUDY_COMPARABILITY",
+      "source_id": [
+        "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "validation_notes": [
+        "General model or guideline relationship only; not patient-specific evidence or direct causality."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:HOMAIR:009",
+      "source_room": "01",
+      "from": "PANCREATIC_ISLET",
+      "to": "BETA_CELL_FUNCTION",
+      "from_node_id": "N001:NODE:PANCREATIC_ISLET",
+      "to_node_ids": [
+        "N001:NODE:BETA_CELL_FUNCTION"
+      ],
+      "relation_type": "CONTAINS_ENDOCRINE_BETA_CELLS",
+      "normalized_relation_type": "CONTAINS_ENDOCRINE_BETA_CELLS",
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "validation_notes": [
+        "General model or guideline relationship only; not patient-specific evidence or direct causality."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:HOMAIR:010",
+      "source_room": "03",
+      "from": "BETA_CELL_FUNCTION",
+      "to": "FASTING_INSULIN",
+      "from_node_id": "N001:NODE:BETA_CELL_FUNCTION",
+      "to_node_ids": [
+        "N001:NODE:FASTING_INSULIN"
+      ],
+      "relation_type": "CONTRIBUTES_TO_BASAL_INSULIN_SECRETION",
+      "normalized_relation_type": "CONTRIBUTES_TO_BASAL_INSULIN_SECRETION",
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "validation_notes": [
+        "General model or guideline relationship only; not patient-specific evidence or direct causality."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:HOMAIR:011",
+      "source_room": "03",
+      "from": "INSULIN_RESISTANCE",
+      "to": "LIVER_INSULIN_ACTION",
+      "from_node_id": "N001:NODE:INSULIN_RESISTANCE",
+      "to_node_ids": [
+        "N001:NODE:LIVER_INSULIN_ACTION"
+      ],
+      "relation_type": "RELATES_TO_HEPATIC_INSULIN_ACTION",
+      "normalized_relation_type": "RELATES_TO_HEPATIC_INSULIN_ACTION",
+      "source_id": [
+        "SRC_HOMA_LEVY_2004_USE_ABUSE"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "validation_notes": [
+        "General model or guideline relationship only; not patient-specific evidence or direct causality."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:HOMAIR:012",
+      "source_room": "03",
+      "from": "INSULIN_RESISTANCE",
+      "to": "SKELETAL_MUSCLE_INSULIN_ACTION",
+      "from_node_id": "N001:NODE:INSULIN_RESISTANCE",
+      "to_node_ids": [
+        "N001:NODE:SKELETAL_MUSCLE_INSULIN_ACTION"
+      ],
+      "relation_type": "RELATES_TO_PERIPHERAL_GLUCOSE_UPTAKE",
+      "normalized_relation_type": "RELATES_TO_PERIPHERAL_GLUCOSE_UPTAKE",
+      "source_id": [
+        "SRC_HOMA_LEVY_2004_USE_ABUSE"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "validation_notes": [
+        "General model or guideline relationship only; not patient-specific evidence or direct causality."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:HOMAIR:013",
+      "source_room": "03",
+      "from": "INSULIN_RESISTANCE",
+      "to": "ADIPOSE_INSULIN_ACTION",
+      "from_node_id": "N001:NODE:INSULIN_RESISTANCE",
+      "to_node_ids": [
+        "N001:NODE:ADIPOSE_INSULIN_ACTION"
+      ],
+      "relation_type": "RELATES_TO_ADIPOSE_INSULIN_ACTION",
+      "normalized_relation_type": "RELATES_TO_ADIPOSE_INSULIN_ACTION",
+      "source_id": [
+        "SRC_HOMA_LEVY_2004_USE_ABUSE"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_OR_GUIDELINE_LEVEL_ONLY",
+      "validation_notes": [
+        "General model or guideline relationship only; not patient-specific evidence or direct causality."
+      ],
+      "preserved_original": true
+    }
+  ],
   "cross_module_links": {
     "hba1c_module": "N001:MODULE:HOMAIR_HBA1C",
     "record_id": "N001-HOMAIR-HBA1C-SYSTEM-001",
