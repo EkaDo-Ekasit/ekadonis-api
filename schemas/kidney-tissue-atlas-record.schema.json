@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "N001 Kidney Tissue Atlas Record",
+  "type": "object",
+  "required": [
+    "schema",
+    "species",
+    "mode",
+    "populations",
+    "rules"
+  ],
+  "properties": {
+    "schema": {
+      "const": "N001_HUMAN_KIDNEY_CELL_ATLAS"
+    },
+    "species": {
+      "const": "Homo sapiens"
+    },
+    "mode": {
+      "const": "SIMULATION_ONLY"
+    },
+    "evidence_scope": {
+      "type": "string"
+    },
+    "populations": {
+      "type": "array",
+      "minItems": 10,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "compartment",
+          "roles"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 3
+          },
+          "name": {
+            "type": "string"
+          },
+          "compartment": {
+            "type": "string"
+          },
+          "roles": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            }
+          },
+          "markers_contextual": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "subtypes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "caveat": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "rules": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}
