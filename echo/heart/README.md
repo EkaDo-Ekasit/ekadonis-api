@@ -144,3 +144,12 @@ The heartbeat has `execution_authorized: false` and cannot authorize device acti
 - [System upgrade receipt](HEART_ROOM_SYSTEM_UPGRADE_G01_TC_021_2026-12-09.md)
 - Expands the initial four gene clusters into 14 research modules, including early human spatial multi-omics, fetal multiome niches, time-resolved CRISPR perturbation, valves, OFT, epicardium, coronary vasculature, conduction and bioenergetics.
 - Literature synthesis only; raw datasets not downloaded/reprocessed; causal graph not yet validated.
+
+
+## Living Heart Organism Integration — G01-TC-022 / RUN022
+
+- [Living heart organism-first synthesis](LIVING_HEART_ORGANISM_INTEGRATION_RUN022_2026-12-09.md)
+- [System upgrade receipt](HEART_ROOM_SYSTEM_UPGRADE_G01_TC_022_2026-12-09.md)
+- Anchors the axiom that the heart is a living organ composed of living cells, embedded in whole-body neural, endocrine, vascular, immune, pulmonary and renal context.
+- Adds bidirectional organism↔organ↔tissue↔cell↔organelle navigation and cross-links the six Human Cell-Time-Organ Atlas rooms.
+- Research synthesis only; no raw data reanalysis, clinical validation, causal graph validation or live sync.
