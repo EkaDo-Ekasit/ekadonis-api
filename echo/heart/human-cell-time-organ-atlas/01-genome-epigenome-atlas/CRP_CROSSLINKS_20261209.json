@@ -1,0 +1,82 @@
+{
+  "record_id": "N001-CRP-ROOM-01-20261209",
+  "module_id": "N001-CRP-SYSTEM-001",
+  "room_code": "01",
+  "room_name": "Genome & Epigenome Atlas",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "link_semantics": "LITERATURE_CONTEXT_ONLY; NOT_AUTOMATIC_CAUSATION",
+  "links": [
+    {
+      "from": "CRP_GENE",
+      "to": "CHROMOSOME_1Q23_2",
+      "type": "NUCLEAR_GENE_LOCATION",
+      "evidence_status": "LITERATURE_LEVEL_ONLY",
+      "validation_status": "NOT_SAMPLE_SPECIFIC",
+      "source_id": [
+        "SRC_CRP_NCBI_GENE_1401",
+        "SRC_CRP_MAYO_LAB_9731",
+        "SRC_CRP_IL6_HEPATOCYTE_2023",
+        "SRC_CRP_NCBI_CLINICAL_2025",
+        "SRC_CRP_STRUCTURE_REVIEW_2024",
+        "SRC_CRP_MAYO_ASSAY_METHOD",
+        "SRC_CRP_ACC_2025_HSCRP",
+        "SRC_CRP_AHA_HSCRP_TOOLKIT",
+        "SRC_CRP_ASSAY_INTERFERENCE_2024"
+      ]
+    },
+    {
+      "from": "IL6_SIGNAL",
+      "to": "HEPATOCYTE",
+      "type": "ACUTE_PHASE_TRANSCRIPTIONAL_SIGNAL",
+      "evidence_status": "LITERATURE_LEVEL_ONLY",
+      "validation_status": "NOT_SAMPLE_SPECIFIC",
+      "source_id": [
+        "SRC_CRP_NCBI_GENE_1401",
+        "SRC_CRP_MAYO_LAB_9731",
+        "SRC_CRP_IL6_HEPATOCYTE_2023",
+        "SRC_CRP_NCBI_CLINICAL_2025",
+        "SRC_CRP_STRUCTURE_REVIEW_2024",
+        "SRC_CRP_MAYO_ASSAY_METHOD",
+        "SRC_CRP_ACC_2025_HSCRP",
+        "SRC_CRP_AHA_HSCRP_TOOLKIT",
+        "SRC_CRP_ASSAY_INTERFERENCE_2024"
+      ]
+    },
+    {
+      "from": "HEPATOCYTE",
+      "to": "CRP_GENE",
+      "type": "HEPATIC_GENE_EXPRESSION",
+      "evidence_status": "LITERATURE_LEVEL_ONLY",
+      "validation_status": "NOT_SAMPLE_SPECIFIC",
+      "source_id": [
+        "SRC_CRP_NCBI_GENE_1401",
+        "SRC_CRP_MAYO_LAB_9731",
+        "SRC_CRP_IL6_HEPATOCYTE_2023",
+        "SRC_CRP_NCBI_CLINICAL_2025",
+        "SRC_CRP_STRUCTURE_REVIEW_2024",
+        "SRC_CRP_MAYO_ASSAY_METHOD",
+        "SRC_CRP_ACC_2025_HSCRP",
+        "SRC_CRP_AHA_HSCRP_TOOLKIT",
+        "SRC_CRP_ASSAY_INTERFERENCE_2024"
+      ]
+    }
+  ],
+  "constraints": [
+    "CRP is a nuclear-genome encoded protein; gene location is not evidence of sample expression.",
+    "No patient-specific diagnosis or treatment inference.",
+    "No MDP origin or exosome-cargo assumption."
+  ],
+  "sources": [
+    "SRC_CRP_NCBI_GENE_1401",
+    "SRC_CRP_MAYO_LAB_9731",
+    "SRC_CRP_IL6_HEPATOCYTE_2023",
+    "SRC_CRP_NCBI_CLINICAL_2025",
+    "SRC_CRP_STRUCTURE_REVIEW_2024",
+    "SRC_CRP_MAYO_ASSAY_METHOD",
+    "SRC_CRP_ACC_2025_HSCRP",
+    "SRC_CRP_AHA_HSCRP_TOOLKIT",
+    "SRC_CRP_ASSAY_INTERFERENCE_2024"
+  ]
+}
