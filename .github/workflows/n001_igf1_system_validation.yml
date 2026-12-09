@@ -3,7 +3,7 @@ on:
   pull_request:
     paths:
       - "research/igf1/**"
-      - "echo/heart/human-cell-time-organ-atlas/**/crosslinks.json"
+      - "echo/heart/human-cell-time-organ-atlas/**/IGF1_CROSSLINKS_20261209.json"
       - "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json"
       - "research/mitochondria-vesicle-cell-time/HUMAN_MITO_ORGAN_CELLTIME_MASTER_MAP_2026-12-08.json"
       - "research/mitochondria-vesicle-cell-time/HUMAN_MITO_ORGAN_CELLTIME_RESEARCH_ATLAS_2026-12-08.md"
@@ -18,11 +18,8 @@ jobs:
   igf1-structure:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
       - name: Validate IGF1 system structure
-        run: python scripts/validate_igf1_system.py
+        run: python3 scripts/validate_igf1_system.py
       - name: Run IGF1 system tests
-        run: python -m unittest discover -s tests -p "test_igf1_system.py" -v
+        run: python3 -m unittest discover -s tests -p "test_igf1_system.py" -v
