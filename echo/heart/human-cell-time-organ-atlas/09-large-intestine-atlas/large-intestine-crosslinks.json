@@ -1,0 +1,78 @@
+{
+  "schema": "N001_LARGE_INTESTINE_CROSSLINKS/1",
+  "mode": "SIMULATION_ONLY",
+  "relationship_semantics": "TYPED_CONTEXT_NOT_AUTOMATIC_CAUSALITY",
+  "links": [
+    {
+      "id": "LI-X-GENOME",
+      "from": "09-large-intestine-atlas",
+      "to": "01-genome-epigenome-atlas",
+      "type": "EPITHELIAL_IDENTITY_AND_DIFFERENTIATION",
+      "status": "GENERAL_RESEARCH_CONTEXT",
+      "hypothesis": "Crypt renewal and epithelial differentiation involve regulated gene-expression programmes."
+    },
+    {
+      "id": "LI-X-MITO",
+      "from": "09-large-intestine-atlas",
+      "to": "02-mitochondrial-peptide-atlas",
+      "type": "COLONOCYTE_ENERGY_METABOLISM",
+      "status": "GENERAL_METABOLIC_CONTEXT",
+      "hypothesis": "Colonocytes metabolize SCFAs including butyrate; no MDP-specific colon function is asserted."
+    },
+    {
+      "id": "LI-X-ENERGY",
+      "from": "09-large-intestine-atlas",
+      "to": "03-energy-ion-homeostasis",
+      "type": "EPITHELIAL_ELECTROLYTE_TRANSPORT",
+      "status": "PHYSIOLOGY_SUPPORTED_GENERAL",
+      "hypothesis": "Na+, Cl-, K+ and HCO3- transport depend on electrochemical gradients and cellular energy."
+    },
+    {
+      "id": "LI-X-ORGANELLE",
+      "from": "09-large-intestine-atlas",
+      "to": "04-organelle-vesicle-network",
+      "type": "MUCIN_SECRETORY_TRAFFIC",
+      "status": "GENERAL_CELL_BIOLOGY_CONTEXT",
+      "hypothesis": "Goblet-cell mucin production and secretion require intracellular synthesis and secretory trafficking."
+    },
+    {
+      "id": "LI-X-SIGNAL",
+      "from": "09-large-intestine-atlas",
+      "to": "05-organ-signal-network",
+      "type": "NEUROIMMUNE_MICROBIAL_SIGNALING",
+      "status": "REVIEW_SUPPORTED_GENERAL",
+      "hypothesis": "Enteric neural, epithelial, immune and microbial signals interact; individual causal pathways require claim-specific evidence."
+    },
+    {
+      "id": "LI-X-TIME",
+      "from": "09-large-intestine-atlas",
+      "to": "06-cell-time-aging-atlas",
+      "type": "CRYPT_RENEWAL_AND_MOTILITY",
+      "status": "RESEARCH_CONTEXT_ONLY",
+      "hypothesis": "Epithelial renewal, immune state and motility vary over time and physiological context."
+    },
+    {
+      "id": "LI-X-LIVER",
+      "from": "09-large-intestine-atlas",
+      "to": "07-liver-atlas",
+      "type": "PORTAL_METABOLITE_AND_BILE_ACID_CONTEXT",
+      "status": "ANATOMICAL_AND_METABOLIC_CONTEXT",
+      "hypothesis": "Absorbed colonic metabolites can enter portal circulation; gut microbes can modify bile acids, which participate in enterohepatic circulation."
+    },
+    {
+      "id": "LI-X-ESOPHAGUS",
+      "from": "09-large-intestine-atlas",
+      "to": "08-esophagus-atlas",
+      "type": "UPSTREAM_DIGESTIVE_TRANSPORT_CONTINUITY",
+      "status": "ANATOMICAL_CONTEXT_ONLY",
+      "hypothesis": "Esophagus transports swallowed contents to stomach; downstream intestinal contents reach colon after small-intestinal processing. This is continuity of GI transit, not direct esophagus-colon contact."
+    }
+  ],
+  "governance": [
+    "ASSOCIATION != CAUSATION",
+    "HUMAN != RODENT",
+    "STOOL != MUCOSA",
+    "PRECLINICAL != CLINICAL",
+    "UNKNOWN_SOURCE = HOLD"
+  ]
+}
