@@ -173,7 +173,7 @@
       "from": "LYMPH_NODE_FILTER_AND_IMMUNE_SURVEILLANCE",
       "to": "EFFERENT_LYMPHATIC_VESSEL_FROM_NODE",
       "to_node_ids": [
-        null
+        "N001:NODE:EFFERENT_LYMPHATIC_VESSEL"
       ],
       "relation_type": "EFFERENT_VESSELS_EXIT_FILTERED_LYMPH_FROM_NODES",
       "normalized_relation_type": "EFFERENT_VESSELS_EXIT_FILTERED_LYMPH_FROM_NODES",
@@ -187,7 +187,8 @@
         "Structural relationship based on cited anatomy/physiology sources.",
         "No patient-specific, sample-specific, experimental or clinical validation is implied."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:LYMPH_NODE"
     },
     {
       "relationship_id": "N001:REL:LYMPHATIC:013",
@@ -195,7 +196,7 @@
       "from": "LYMPH_NODE_FILTER_AND_IMMUNE_SURVEILLANCE",
       "to": "ANTIGEN_AND_IMMUNE_CELL_TRAFFIC_VIA_LYMPH",
       "to_node_ids": [
-        null
+        "N001:NODE:LYMPH_IMMUNE_TRAFFIC"
       ],
       "relation_type": "LYMPH_NODES_SUPPORT_ANTIGEN_PRESENTATION_AND_IMMUNE_CELL_TRAFFIC",
       "normalized_relation_type": "LYMPH_NODES_SUPPORT_ANTIGEN_PRESENTATION_AND_IMMUNE_CELL_TRAFFIC",
@@ -209,7 +210,8 @@
         "Structural relationship based on cited anatomy/physiology sources.",
         "No patient-specific, sample-specific, experimental or clinical validation is implied."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:LYMPH_NODE"
     },
     {
       "relationship_id": "N001:REL:LYMPHATIC:014",
@@ -217,7 +219,7 @@
       "from": "LYMPHATIC_ENDOTHELIAL_CELL_INTERFACE",
       "to": "INITIAL_LYMPHATIC_CAPILLARY",
       "to_node_ids": [
-        null
+        "N001:NODE:LYMPHATIC_CAPILLARY"
       ],
       "relation_type": "LYMPHATIC_ENDOTHELIUM_FORMS_INITIAL_CAPILLARY_INTERFACE",
       "normalized_relation_type": "LYMPHATIC_ENDOTHELIUM_FORMS_INITIAL_CAPILLARY_INTERFACE",
@@ -231,7 +233,8 @@
         "Structural relationship based on cited anatomy/physiology sources.",
         "No patient-specific, sample-specific, experimental or clinical validation is implied."
       ],
-      "preserved_original": true
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:LYMPHATIC_ENDOTHELIAL_CELL"
     }
   ],
   "source_ids": [
