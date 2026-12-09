@@ -1,0 +1,99 @@
+{
+  "schema": "N001_SYSTEM_HEART_ROOM_BUS_CONTRACT",
+  "record_id": "N001-SYSTEM-HEART-ROOM-BUS-20261209",
+  "project": "NEBULA N-001",
+  "root": "1co-TGPSC-Hold",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "source": {
+    "repository": "EkaDo-Ekasit/ekadonis-api",
+    "branch": "n001-system-heart-core-20261209",
+    "commit": "70f7564e4b80cdc177842c033eeb06242ce717e4",
+    "ci_run": 48269939532
+  },
+  "integration": {
+    "repository": "EkaDo-Ekasit/ekadonis-api",
+    "branch": "n001-system-heart-room-bus-20261209",
+    "base_branch": "n001-universal-plugin-room-bus-20261209",
+    "status": "CORE_COPIED_AND_CONTRACT_STAGED_ADAPTER_CALL_SITES_PENDING"
+  },
+  "system_heart": {
+    "module_id": "N001-SYSTEM-HEART",
+    "role": "pre-adapter policy decision point",
+    "flow": [
+      "SOURCE",
+      "PERMISSION",
+      "KNOWLEDGE",
+      "EXCHANGE",
+      "INTEGRITY",
+      "HOLD"
+    ],
+    "accepted_local_action": "RECORD_ONLY",
+    "local_acceptance_does_not_authorize_external_action": true,
+    "fail_closed": true
+  },
+  "provider_ids": [
+    "gmail",
+    "outlook",
+    "spotify",
+    "apple_music",
+    "slack",
+    "data",
+    "binance",
+    "skyscanner",
+    "flight_network",
+    "supabase",
+    "github",
+    "vercel",
+    "google_calendar",
+    "public_equity_investing",
+    "booking",
+    "trip_com",
+    "product_design"
+  ],
+  "room_ids": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06"
+  ],
+  "event_envelope_required": [
+    "event_id",
+    "project_root",
+    "project_id",
+    "module_id",
+    "room_id",
+    "producer_id",
+    "source_ref",
+    "created_at",
+    "discovered_at",
+    "received_at",
+    "evidence_status",
+    "permission_status",
+    "action_mode",
+    "payload"
+  ],
+  "timestamp_policy": "Explicit ISO-8601 offset required; source, discovered and received timestamps remain distinct.",
+  "evidence_policy": "USER_REPORTED, UNKNOWN, PENDING, CONFLICT and HOLD remain held until independent evidence review.",
+  "permission_policy": "Only ALLOWED_WITHIN_SCOPE can pass the local gate; no scope expansion is inferred from connector presence.",
+  "action_policy": "Only RECORD_ONLY is supported. Email send, Slack post, calendar mutation, trade, booking, purchase, Supabase mutation, deployment and secret access remain separate approval-gated actions.",
+  "routing_policy": "A validated local record may be appended to the local audit ledger; it is not automatically broadcast to other rooms.",
+  "privacy_policy": "PDPA_ZERO_STORE; no private mailbox, patient, financial, travel, credential or secret payloads in GitHub.",
+  "status": {
+    "core_present": true,
+    "contract_staged": true,
+    "provider_adapter_callsites_implemented": false,
+    "room_subscriptions_verified": false,
+    "live_external_sync": false,
+    "account_wide_rollout": false
+  },
+  "validation": {
+    "unit_tests": "RUN_IN_CI",
+    "contract_test": "RUN_IN_CI",
+    "workflow_permissions": "contents:read",
+    "external_network_calls": false
+  }
+}
