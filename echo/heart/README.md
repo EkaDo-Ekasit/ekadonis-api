@@ -153,3 +153,12 @@ The heartbeat has `execution_authorized: false` and cannot authorize device acti
 - [System upgrade receipt](HEART_ROOM_SYSTEM_UPGRADE_G01_TC_023_2026-12-09.md)
 - Extends the living-heart model to heart↔lung, kidney, brain, liver, gut, bone, muscle/adipose and immune/lymphatic axes, plus cardiac mitochondrial energy and ion homeostasis.
 - Audit snapshot: global registry 263 nodes / 175 relationships / 135 sources; local six-room files 113 node entries / 263 edge records. Reconciliation gaps and stale audit scope are documented; no edge was deleted or auto-promoted.
+
+
+## Whole-organism Symphony Audit — G01-TC-023 / RUN023
+
+- [Organ-system symphony audit](ORGAN_SYSTEM_SYMPHONY_AUDIT_RUN023_2026-12-09.md)
+- [Bidirectional organ-system map](ORGAN_SYSTEM_SYMPHONY_MAP_RUN023_2026-12-09.mmd)
+- [System upgrade receipt](HEART_ROOM_SYSTEM_UPGRADE_G01_TC_023_2026-12-09.md)
+- Extends the living-heart model to heart↔lung, kidney, brain, liver, gut, bone, muscle/adipose and immune/lymphatic axes, plus cardiac mitochondrial energy and ion homeostasis.
+- Audit snapshot: global registry 263 nodes / 175 relationships / 135 sources; local six-room files 113 node entries / 263 edge records. Reconciliation gaps and stale audit scope are documented; no edge was deleted or auto-promoted.
