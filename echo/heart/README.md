@@ -98,3 +98,12 @@ The heartbeat has `execution_authorized: false` and cannot authorize device acti
 - [G01 source register](data/manifests/G01_PUBLIC_DATASET_REGISTER_2026-12-08.json) — appended MELA and maternal/fetal circadian literature resources.
 - Evidence boundary: HESTA SAN functional CRISPR evidence is from zebrafish orthologues; MELA subtype IDs remain USER_REPORTED; fetal-heart transcript abundance is not proof of 24-hour oscillation.
 - No raw data download, analysis execution or external synchronization claimed.
+
+
+## Cardiac regulatory network append — G01-TC-017 / RUN017
+
+- [Cardiac regulatory network evidence update](CARDIAC_REGULATORY_NETWORK_ISL1_NKX2_5_GATA4_BAF_RUN017_2026-12-09.md)
+- [Heart Room System Upgrade receipt](HEART_ROOM_SYSTEM_UPGRADE_G01_TC_017_2026-12-09.md)
+- New evidence ontology separates protein interaction, DNA occupancy, co-occupancy, chromatin accessibility, enhancer marks/function, RNA expression, perturbation response and lineage/fate.
+- Reconciles ISL1/NKX2.5/GATA4 context-dependent co-occupancy with locus-specific ISL1/NKX2-5 competition; keeps BAF60C from being mislabeled as the obligatory ISL1–BRG1 bridge.
+- RESEARCH_ONLY / SIMULATION_ONLY; no raw data download or reanalysis, experiment, clinical validation, live sync or deployment.
