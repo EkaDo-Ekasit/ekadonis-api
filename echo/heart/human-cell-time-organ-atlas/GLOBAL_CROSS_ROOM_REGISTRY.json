@@ -1286,6 +1286,78 @@
       "source_type": "PEER_REVIEWED_ASSAY_REVIEW",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5113291/",
       "scope": "Inter-assay disagreement and free hormone immunoassay limitations."
+    },
+    {
+      "source_id": "SRC_CRP_NCBI_GENE_1401",
+      "title": "NCBI Gene: CRP C-reactive protein (Gene ID 1401)",
+      "year": null,
+      "source_type": "AUTHORITATIVE_GENE_REFERENCE",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/1401",
+      "scope": "Human CRP protein-coding gene, chromosome 1q23.2, pentraxin family, circulating pentamer and tissue monomer context."
+    },
+    {
+      "source_id": "SRC_CRP_MAYO_LAB_9731",
+      "title": "Mayo Clinic Laboratories: C-Reactive Protein (CRP), Serum",
+      "year": null,
+      "source_type": "CLINICAL_LABORATORY_REFERENCE",
+      "url": "https://www.mayocliniclabs.com/test-catalog/Overview/9731",
+      "scope": "Hepatic synthesis, acute-phase kinetics, nonspecific elevation and clinical laboratory use."
+    },
+    {
+      "source_id": "SRC_CRP_IL6_HEPATOCYTE_2023",
+      "title": "Why C-reactive protein is one of the most requested tests in clinical laboratories?",
+      "year": 2023,
+      "source_type": "PEER_REVIEWED_LABORATORY_REVIEW",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/cclm-2023-0086/pdf",
+      "scope": "Predominantly hepatocyte-derived circulating CRP, IL-6-dominant transcriptional regulation, kinetics and plasma half-life."
+    },
+    {
+      "source_id": "SRC_CRP_NCBI_CLINICAL_2025",
+      "title": "C-Reactive Protein: Clinical Relevance and Interpretation",
+      "year": 2025,
+      "source_type": "NCBI_BOOKSHELF_CLINICAL_REVIEW",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK441843/",
+      "scope": "CRP biology, acute phase response, nonspecificity and clinical interpretation limitations."
+    },
+    {
+      "source_id": "SRC_CRP_STRUCTURE_REVIEW_2024",
+      "title": "C-reactive protein: structure, function, regulation, and role in clinical diseases",
+      "year": 2024,
+      "source_type": "PEER_REVIEWED_REVIEW",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11211361/",
+      "scope": "CRP gene regulation, pentraxin structure, isoforms, liver-dominant synthesis and local tissue context."
+    },
+    {
+      "source_id": "SRC_CRP_MAYO_ASSAY_METHOD",
+      "title": "Mayo Clinic Laboratories: C-Reactive Protein (CRP), Serum — Method",
+      "year": null,
+      "source_type": "CLINICAL_LABORATORY_ASSAY_REFERENCE",
+      "url": "https://www.mayocliniclabs.com/test-catalog/Overview/800164",
+      "scope": "Immunoturbidimetric method, serum specimen, particle-enhanced anti-CRP assay and distinction from hsCRP."
+    },
+    {
+      "source_id": "SRC_CRP_ACC_2025_HSCRP",
+      "title": "Inflammation and Cardiovascular Disease: 2025 ACC Scientific Statement",
+      "year": 2025,
+      "source_type": "PROFESSIONAL_SOCIETY_SCIENTIFIC_STATEMENT",
+      "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.08.047",
+      "scope": "hsCRP as a nonspecific cardiovascular risk modifier in context; transient elevations and repeat testing considerations."
+    },
+    {
+      "source_id": "SRC_CRP_AHA_HSCRP_TOOLKIT",
+      "title": "American Heart Association: hsCRP Toolkit for Professionals",
+      "year": 2026,
+      "source_type": "PROFESSIONAL_SOCIETY_CLINICAL_TOOLKIT",
+      "url": "https://professional.heart.org/en/-/media/PHD-Files/Education/hsCRP-Toolkit-for-Professionals.pdf",
+      "scope": "Selective hsCRP testing in clinically stable adults and repeat measurement when acute inflammation is present."
+    },
+    {
+      "source_id": "SRC_CRP_ASSAY_INTERFERENCE_2024",
+      "title": "Unexpected discovery of CRP analytical interference: A case report",
+      "year": 2024,
+      "source_type": "PEER_REVIEWED_CASE_REPORT",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0009912024000754",
+      "scope": "Immunoturbidimetric assay susceptibility to matrix effects, hook effects and nonspecific reactions."
     }
   ],
   "nodes": [
@@ -3967,15 +4039,20 @@
     },
     {
       "node_id": "N001:NODE:HS_CRP",
-      "canonical_label": "HS_CRP",
+      "canonical_label": "HIGH_SENSITIVITY_CRP_ASSAY_MEASUREMENT_CONTEXT",
       "legacy_local_id": "HS_CRP",
       "room_codes": [
-        "05"
+        "05",
+        "06"
       ],
-      "source_id": [],
+      "source_id": [
+        "SRC_CRP_ACC_2025_HSCRP",
+        "SRC_CRP_AHA_HSCRP_TOOLKIT",
+        "SRC_CRP_MAYO_ASSAY_METHOD"
+      ],
       "reference_genome": null,
-      "evidence_grade": "U",
-      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "evidence_grade": "B",
+      "evidence_status": "SELECTIVE_HSCRP_RISK_MODIFIER_CONTEXT; SOURCE_ATTRIBUTED",
       "tissue": [],
       "cell_type": [],
       "cell_time": {
@@ -3988,7 +4065,7 @@
         "chronological_age": null,
         "biological_age": null
       },
-      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_PATIENT_OR_SAMPLE_DATA",
       "species": "Homo sapiens"
     },
     {
@@ -10316,6 +10393,421 @@
       },
       "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
       "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:CRP_GENE",
+      "canonical_label": "CRP_GENE_CHROMOSOME_1Q23_2",
+      "legacy_local_id": "CRP_GENE_CHROMOSOME_1Q23_2",
+      "room_codes": [
+        "01",
+        "05"
+      ],
+      "source_id": [
+        "SRC_CRP_NCBI_GENE_1401",
+        "SRC_CRP_STRUCTURE_REVIEW_2024"
+      ],
+      "reference_genome": {
+        "species": "Homo sapiens",
+        "assembly": "GRCh38.p14",
+        "chromosome": "1",
+        "cytogenetic_location": "1q23.2",
+        "gene_id": "1401",
+        "status": "NCBI_GENE_REFERENCE_NOT_VARIANT_OR_EXPRESSION_VALIDATION"
+      },
+      "evidence_grade": "B",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:CRP_PROTEIN",
+      "canonical_label": "C_REACTIVE_PROTEIN_PENTRAXIN",
+      "legacy_local_id": "C_REACTIVE_PROTEIN_PENTRAXIN",
+      "room_codes": [
+        "02",
+        "03",
+        "04",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CRP_NCBI_GENE_1401",
+        "SRC_CRP_NCBI_CLINICAL_2025"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "B",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:HEPATOCYTE",
+      "canonical_label": "HEPATOCYTE_PRIMARY_CIRCULATING_CRP_SOURCE",
+      "legacy_local_id": "HEPATOCYTE_PRIMARY_CIRCULATING_CRP_SOURCE",
+      "room_codes": [
+        "01",
+        "05"
+      ],
+      "source_id": [
+        "SRC_CRP_IL6_HEPATOCYTE_2023",
+        "SRC_CRP_MAYO_LAB_9731"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "B",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY",
+      "tissue": [
+        "liver"
+      ],
+      "cell_type": [
+        "hepatocyte"
+      ],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:IL6_SIGNAL",
+      "canonical_label": "INTERLEUKIN_6_ACUTE_PHASE_SIGNAL",
+      "legacy_local_id": "INTERLEUKIN_6_ACUTE_PHASE_SIGNAL",
+      "room_codes": [
+        "01",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CRP_IL6_HEPATOCYTE_2023",
+        "SRC_CRP_STRUCTURE_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "B",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:IL1B_TNF_SIGNAL",
+      "canonical_label": "IL1B_TNF_INFLAMMATORY_CO_SIGNALS",
+      "legacy_local_id": "IL1B_TNF_INFLAMMATORY_CO_SIGNALS",
+      "room_codes": [
+        "01",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CRP_STRUCTURE_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "B",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:CRP_PENTAMER",
+      "canonical_label": "PENTAMERIC_CRP_CIRCULATING_FORM",
+      "legacy_local_id": "PENTAMERIC_CRP_CIRCULATING_FORM",
+      "room_codes": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "source_id": [
+        "SRC_CRP_NCBI_GENE_1401",
+        "SRC_CRP_NCBI_CLINICAL_2025"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "B",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:CRP_MONOMER",
+      "canonical_label": "MONOMERIC_CRP_TISSUE_ASSOCIATED_FORM",
+      "legacy_local_id": "MONOMERIC_CRP_TISSUE_ASSOCIATED_FORM",
+      "room_codes": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "source_id": [
+        "SRC_CRP_NCBI_GENE_1401",
+        "SRC_CRP_STRUCTURE_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "B",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:PHOSPHOCHOLINE",
+      "canonical_label": "PHOSPHOCHOLINE_LIGAND_RECOGNITION",
+      "legacy_local_id": "PHOSPHOCHOLINE_LIGAND_RECOGNITION",
+      "room_codes": [
+        "02",
+        "04",
+        "05"
+      ],
+      "source_id": [
+        "SRC_CRP_NCBI_GENE_1401",
+        "SRC_CRP_STRUCTURE_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "B",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:COMPLEMENT_C1Q",
+      "canonical_label": "COMPLEMENT_C1Q_INTERACTION",
+      "legacy_local_id": "COMPLEMENT_C1Q_INTERACTION",
+      "room_codes": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "source_id": [
+        "SRC_CRP_NCBI_GENE_1401",
+        "SRC_CRP_STRUCTURE_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "B",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:ACUTE_PHASE_RESPONSE",
+      "canonical_label": "SYSTEMIC_ACUTE_PHASE_RESPONSE",
+      "legacy_local_id": "SYSTEMIC_ACUTE_PHASE_RESPONSE",
+      "room_codes": [
+        "01",
+        "03",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CRP_MAYO_LAB_9731",
+        "SRC_CRP_NCBI_CLINICAL_2025"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "B",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:CRP_ASSAY",
+      "canonical_label": "CONVENTIONAL_CRP_IMMUNOTURBIDIMETRIC_ASSAY",
+      "legacy_local_id": "CONVENTIONAL_CRP_IMMUNOTURBIDIMETRIC_ASSAY",
+      "room_codes": [
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CRP_MAYO_ASSAY_METHOD",
+        "SRC_CRP_ASSAY_INTERFERENCE_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "B",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:HSCRP_ASSAY",
+      "canonical_label": "HIGH_SENSITIVITY_CRP_ASSAY",
+      "legacy_local_id": "HIGH_SENSITIVITY_CRP_ASSAY",
+      "room_codes": [
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CRP_ACC_2025_HSCRP",
+        "SRC_CRP_AHA_HSCRP_TOOLKIT"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "B",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:INFLAMMATORY_STIMULUS",
+      "canonical_label": "INFECTION_TISSUE_INJURY_OR_INFLAMMATION",
+      "legacy_local_id": "INFECTION_TISSUE_INJURY_OR_INFLAMMATION",
+      "room_codes": [
+        "03",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CRP_MAYO_LAB_9731",
+        "SRC_CRP_NCBI_CLINICAL_2025"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "B",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
     }
   ],
   "relationships": [
@@ -15153,6 +15645,302 @@
       "to_node_ids": [
         "N001:NODE:T3_HORMONE"
       ]
+    },
+    {
+      "relationship_id": "N001:REL:CRP:001",
+      "source_room": "05",
+      "from": "INTERLEUKIN_6_ACUTE_PHASE_SIGNAL",
+      "to": "HEPATOCYTE_PRIMARY_CIRCULATING_CRP_SOURCE",
+      "from_node_id": "N001:NODE:IL6_SIGNAL",
+      "to_node_ids": [
+        "N001:NODE:HEPATOCYTE"
+      ],
+      "relation_type": "IL6_DOMINANT_HEPATIC_ACUTE_PHASE_SIGNALING",
+      "normalized_relation_type": "IL6_DOMINANT_HEPATIC_ACUTE_PHASE_SIGNALING",
+      "source_id": [
+        "SRC_CRP_IL6_HEPATOCYTE_2023"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "General literature-level biological relationship; not sample-specific proof of causality."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:CRP:002",
+      "source_room": "05",
+      "from": "IL1B_TNF_INFLAMMATORY_CO_SIGNALS",
+      "to": "HEPATOCYTE_PRIMARY_CIRCULATING_CRP_SOURCE",
+      "from_node_id": "N001:NODE:IL1B_TNF_SIGNAL",
+      "to_node_ids": [
+        "N001:NODE:HEPATOCYTE"
+      ],
+      "relation_type": "INFLAMMATORY_CYTOKINE_CO_REGULATION",
+      "normalized_relation_type": "INFLAMMATORY_CYTOKINE_CO_REGULATION",
+      "source_id": [
+        "SRC_CRP_STRUCTURE_REVIEW_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "General literature-level biological relationship; not sample-specific proof of causality."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:CRP:003",
+      "source_room": "05",
+      "from": "HEPATOCYTE_PRIMARY_CIRCULATING_CRP_SOURCE",
+      "to": "CRP_GENE_CHROMOSOME_1Q23_2",
+      "from_node_id": "N001:NODE:HEPATOCYTE",
+      "to_node_ids": [
+        "N001:NODE:CRP_GENE"
+      ],
+      "relation_type": "HEPATIC_TRANSCRIPTION_AND_SYNTHESIS",
+      "normalized_relation_type": "HEPATIC_TRANSCRIPTION_AND_SYNTHESIS",
+      "source_id": [
+        "SRC_CRP_IL6_HEPATOCYTE_2023",
+        "SRC_CRP_NCBI_GENE_1401"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "General literature-level biological relationship; not sample-specific proof of causality."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:CRP:004",
+      "source_room": "05",
+      "from": "CRP_GENE_CHROMOSOME_1Q23_2",
+      "to": "C_REACTIVE_PROTEIN_PENTRAXIN",
+      "from_node_id": "N001:NODE:CRP_GENE",
+      "to_node_ids": [
+        "N001:NODE:CRP_PROTEIN"
+      ],
+      "relation_type": "GENE_ENCODED_PROTEIN_PRODUCT",
+      "normalized_relation_type": "GENE_ENCODED_PROTEIN_PRODUCT",
+      "source_id": [
+        "SRC_CRP_NCBI_GENE_1401"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "General literature-level biological relationship; not sample-specific proof of causality."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:CRP:005",
+      "source_room": "05",
+      "from": "C_REACTIVE_PROTEIN_PENTRAXIN",
+      "to": "PENTAMERIC_CRP_CIRCULATING_FORM",
+      "from_node_id": "N001:NODE:CRP_PROTEIN",
+      "to_node_ids": [
+        "N001:NODE:CRP_PENTAMER"
+      ],
+      "relation_type": "CIRCULATING_PENTAMERIC_ASSEMBLY",
+      "normalized_relation_type": "CIRCULATING_PENTAMERIC_ASSEMBLY",
+      "source_id": [
+        "SRC_CRP_NCBI_GENE_1401"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "General literature-level biological relationship; not sample-specific proof of causality."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:CRP:006",
+      "source_room": "05",
+      "from": "PENTAMERIC_CRP_CIRCULATING_FORM",
+      "to": "PHOSPHOCHOLINE_LIGAND_RECOGNITION",
+      "from_node_id": "N001:NODE:CRP_PENTAMER",
+      "to_node_ids": [
+        "N001:NODE:PHOSPHOCHOLINE"
+      ],
+      "relation_type": "CALCIUM_DEPENDENT_LIGAND_RECOGNITION",
+      "normalized_relation_type": "CALCIUM_DEPENDENT_LIGAND_RECOGNITION",
+      "source_id": [
+        "SRC_CRP_NCBI_GENE_1401"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "General literature-level biological relationship; not sample-specific proof of causality."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:CRP:007",
+      "source_room": "05",
+      "from": "PENTAMERIC_CRP_CIRCULATING_FORM",
+      "to": "COMPLEMENT_C1Q_INTERACTION",
+      "from_node_id": "N001:NODE:CRP_PENTAMER",
+      "to_node_ids": [
+        "N001:NODE:COMPLEMENT_C1Q"
+      ],
+      "relation_type": "COMPLEMENT_CLASSICAL_PATHWAY_INTERACTION_CONTEXT",
+      "normalized_relation_type": "COMPLEMENT_CLASSICAL_PATHWAY_INTERACTION_CONTEXT",
+      "source_id": [
+        "SRC_CRP_NCBI_GENE_1401"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "General literature-level biological relationship; not sample-specific proof of causality."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:CRP:008",
+      "source_room": "05",
+      "from": "PENTAMERIC_CRP_CIRCULATING_FORM",
+      "to": "MONOMERIC_CRP_TISSUE_ASSOCIATED_FORM",
+      "from_node_id": "N001:NODE:CRP_PENTAMER",
+      "to_node_ids": [
+        "N001:NODE:CRP_MONOMER"
+      ],
+      "relation_type": "CONFORMATIONAL_TRANSITION_IN_TISSUE_CONTEXT",
+      "normalized_relation_type": "CONFORMATIONAL_TRANSITION_IN_TISSUE_CONTEXT",
+      "source_id": [
+        "SRC_CRP_STRUCTURE_REVIEW_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "General literature-level biological relationship; not sample-specific proof of causality."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:CRP:009",
+      "source_room": "05",
+      "from": "INFECTION_TISSUE_INJURY_OR_INFLAMMATION",
+      "to": "INTERLEUKIN_6_ACUTE_PHASE_SIGNAL",
+      "from_node_id": "N001:NODE:INFLAMMATORY_STIMULUS",
+      "to_node_ids": [
+        "N001:NODE:IL6_SIGNAL"
+      ],
+      "relation_type": "CYTOKINE_SIGNAL_INDUCTION",
+      "normalized_relation_type": "CYTOKINE_SIGNAL_INDUCTION",
+      "source_id": [
+        "SRC_CRP_NCBI_CLINICAL_2025"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "General literature-level biological relationship; not sample-specific proof of causality."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:CRP:010",
+      "source_room": "05",
+      "from": "SYSTEMIC_ACUTE_PHASE_RESPONSE",
+      "to": "C_REACTIVE_PROTEIN_PENTRAXIN",
+      "from_node_id": "N001:NODE:ACUTE_PHASE_RESPONSE",
+      "to_node_ids": [
+        "N001:NODE:CRP_PROTEIN"
+      ],
+      "relation_type": "INCREASED_CIRCULATING_CONCENTRATION",
+      "normalized_relation_type": "INCREASED_CIRCULATING_CONCENTRATION",
+      "source_id": [
+        "SRC_CRP_MAYO_LAB_9731"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "General literature-level biological relationship; not sample-specific proof of causality."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:CRP:011",
+      "source_room": "05",
+      "from": "CONVENTIONAL_CRP_IMMUNOTURBIDIMETRIC_ASSAY",
+      "to": "C_REACTIVE_PROTEIN_PENTRAXIN",
+      "from_node_id": "N001:NODE:CRP_ASSAY",
+      "to_node_ids": [
+        "N001:NODE:CRP_PROTEIN"
+      ],
+      "relation_type": "IMMUNOTURBIDIMETRIC_QUANTIFICATION",
+      "normalized_relation_type": "IMMUNOTURBIDIMETRIC_QUANTIFICATION",
+      "source_id": [
+        "SRC_CRP_MAYO_ASSAY_METHOD"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "General literature-level biological relationship; not sample-specific proof of causality."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:CRP:012",
+      "source_room": "05",
+      "from": "HIGH_SENSITIVITY_CRP_ASSAY",
+      "to": "C_REACTIVE_PROTEIN_PENTRAXIN",
+      "from_node_id": "N001:NODE:HSCRP_ASSAY",
+      "to_node_ids": [
+        "N001:NODE:CRP_PROTEIN"
+      ],
+      "relation_type": "HIGH_SENSITIVITY_QUANTIFICATION_OF_LOW_CONCENTRATIONS",
+      "normalized_relation_type": "HIGH_SENSITIVITY_QUANTIFICATION_OF_LOW_CONCENTRATIONS",
+      "source_id": [
+        "SRC_CRP_ACC_2025_HSCRP",
+        "SRC_CRP_AHA_HSCRP_TOOLKIT"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "General literature-level biological relationship; not sample-specific proof of causality."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:CRP:013",
+      "source_room": "05",
+      "from": "HIGH_SENSITIVITY_CRP_ASSAY",
+      "to": "CARDIOVASCULAR_RISK",
+      "from_node_id": "N001:NODE:HSCRP_ASSAY",
+      "to_node_ids": [
+        "N001:NODE:CARDIOVASCULAR_RISK"
+      ],
+      "relation_type": "SELECTIVE_RISK_MODIFIER_NOT_STANDALONE_DIAGNOSIS",
+      "normalized_relation_type": "SELECTIVE_RISK_MODIFIER_NOT_STANDALONE_DIAGNOSIS",
+      "source_id": [
+        "SRC_CRP_ACC_2025_HSCRP"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "General literature-level biological relationship; not sample-specific proof of causality."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:CRP:014",
+      "source_room": "05",
+      "from": "CONVENTIONAL_CRP_IMMUNOTURBIDIMETRIC_ASSAY",
+      "to": "ANALYTICAL_INTERFERENCE",
+      "from_node_id": "N001:NODE:CRP_ASSAY",
+      "to_node_ids": [
+        "N001:NODE:ANALYTICAL_INTERFERENCE"
+      ],
+      "relation_type": "MATRIX_HOOK_AND_NONSPECIFIC_REACTION_LIMITATIONS",
+      "normalized_relation_type": "MATRIX_HOOK_AND_NONSPECIFIC_REACTION_LIMITATIONS",
+      "source_id": [
+        "SRC_CRP_ASSAY_INTERFERENCE_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "General literature-level biological relationship; not sample-specific proof of causality."
+      ],
+      "preserved_original": true
     }
   ],
   "audit_summary": {
@@ -15341,9 +16129,9 @@
     "rooms_updated": 6,
     "status": "CODE_AUTHORED; CI_NOT_YET_VERIFIED; NO_EXPERIMENTAL_DATA"
   },
-  "node_count": 284,
-  "relationship_count": 198,
-  "source_count": 147,
+  "node_count": 297,
+  "relationship_count": 212,
+  "source_count": 156,
   "argon_validation_module": {
     "cycle_id": "N001-ARGON-RESEARCH-2026-12-08",
     "engine": "research/mitochondria-vesicle-cell-time/n001_argon_data_validation.py",
@@ -15838,6 +16626,54 @@
         "REVERSE_T3",
         "IGF1",
         "INSULIN",
+        "HUMANIN",
+        "SHLP1-6",
+        "MOTS-c"
+      ],
+      "no_MDP_origin_or_exosome_cargo_assumption": true
+    },
+    "evidence_status": "LITERATURE_LEVEL_ONLY; NO_PATIENT_DATA; NO_CLINICAL_VALIDATION"
+  },
+  "crp_system_module": {
+    "record_id": "N001-CRP-SYSTEM-001",
+    "status": "SOURCE_ATTRIBUTED_CRP_RESEARCH_MODULE_SIX_ROOM_INTEGRATION_NOT_CLINICALLY_VALIDATED",
+    "mode": "SIMULATION_ONLY",
+    "version": "NO_VERSION",
+    "rule": "ADD_MORE_NEVER_ERASE",
+    "paths": {
+      "readme": "research/crp/README_CRP_SYSTEM.md",
+      "json": "research/crp/CRP_SYSTEM.json",
+      "global_registry": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json"
+    },
+    "room_codes": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ],
+    "source_ids": [
+      "SRC_CRP_NCBI_GENE_1401",
+      "SRC_CRP_MAYO_LAB_9731",
+      "SRC_CRP_IL6_HEPATOCYTE_2023",
+      "SRC_CRP_NCBI_CLINICAL_2025",
+      "SRC_CRP_STRUCTURE_REVIEW_2024",
+      "SRC_CRP_MAYO_ASSAY_METHOD",
+      "SRC_CRP_ACC_2025_HSCRP",
+      "SRC_CRP_AHA_HSCRP_TOOLKIT",
+      "SRC_CRP_ASSAY_INTERFERENCE_2024"
+    ],
+    "identity_firewall": {
+      "crp_is_mitochondrial_derived_peptide": false,
+      "genomic_origin": "NUCLEAR_GENOME_CRP_GENE_CHROMOSOME_1Q23_2; PROTEIN_PRODUCT IS A PENTRAXIN FAMILY ACUTE_PHASE PROTEIN",
+      "distinct_from": [
+        "HS_CRP_ASSAY",
+        "IL6",
+        "PROCALCITONIN",
+        "ESR",
+        "IGF1",
+        "FT3",
         "HUMANIN",
         "SHLP1-6",
         "MOTS-c"
