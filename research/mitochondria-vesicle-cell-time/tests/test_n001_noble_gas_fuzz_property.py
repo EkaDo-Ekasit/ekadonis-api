@@ -63,44 +63,49 @@ class NobleGasMutationGateTests(unittest.TestCase):
             "MUT_HOLD_PROMOTION_FLAG"])
         self.assertEqual(result["mutation_score"], 1.0)
 
-@unittest.skipUnless(HYPOTHESIS, "Hypothesis is installed in CI")
-class NobleGasPropertyBasedTests(unittest.TestCase):
-    @settings(max_examples=250, deadline=None, derandomize=True)
-    @given(
-        outflow=st.integers(min_value=0, max_value=10**9),
-        accumulation=st.integers(min_value=0, max_value=10**9),
-    )
-    def test_balanced_inventory_is_never_flagged(self, outflow, accumulation):
-        record = {"boundary_defined": True, "all_streams_accounted": True,
-                  "measured_inflow_mol": outflow + accumulation,
-                  "measured_outflow_mol": outflow,
-                  "measured_accumulation_mol": accumulation, "tolerance_mol": 0}
-        self.assertEqual(check_inventory_balance(record), [])
+if HYPOTHESIS:
+    class NobleGasPropertyBasedTests(unittest.TestCase):
+        @settings(max_examples=250, deadline=None, derandomize=True)
+        @given(
+            outflow=st.integers(min_value=0, max_value=10**9),
+            accumulation=st.integers(min_value=0, max_value=10**9),
+        )
+        def test_balanced_inventory_is_never_flagged(self, outflow, accumulation):
+            record = {"boundary_defined": True, "all_streams_accounted": True,
+                      "measured_inflow_mol": outflow + accumulation,
+                      "measured_outflow_mol": outflow,
+                      "measured_accumulation_mol": accumulation, "tolerance_mol": 0}
+            self.assertEqual(check_inventory_balance(record), [])
 
-    @settings(max_examples=150, deadline=None, derandomize=True)
-    @given(room_codes=st.lists(st.text(min_size=1, max_size=8), min_size=1, max_size=12,
-                               unique=True))
-    def test_hold_router_never_promotes_any_generated_room(self, room_codes):
-        result = propagate_hold({"event_id": "PROP", "origin_room": "03",
-            "reason_code": "SYNTHETIC", "source_id": "SYNTH-SOURCE",
-            "status": "HOLD", "promotion_allowed": False}, room_codes)
-        self.assertEqual(result["room_count"], len(room_codes))
-        self.assertTrue(all(x["state"] == "HOLD" and x["quarantined"] and
-                            not x["promotion_allowed"] for x in result["hold_receipts"]))
+        @settings(max_examples=150, deadline=None, derandomize=True)
+        @given(room_codes=st.lists(st.text(min_size=1, max_size=8), min_size=1, max_size=12,
+                                   unique=True))
+        def test_hold_router_never_promotes_any_generated_room(self, room_codes):
+            result = propagate_hold({"event_id": "PROP", "origin_room": "03",
+                "reason_code": "SYNTHETIC", "source_id": "SYNTH-SOURCE",
+                "status": "HOLD", "promotion_allowed": False}, room_codes)
+            self.assertEqual(result["room_count"], len(room_codes))
+            self.assertTrue(all(x["state"] == "HOLD" and x["quarantined"] and
+                                not x["promotion_allowed"] for x in result["hold_receipts"]))
 
-    @settings(max_examples=100, deadline=None, derandomize=True)
-    @given(flags=st.lists(st.booleans(), min_size=5, max_size=5))
-    def test_release_gate_never_returns_accepted(self, flags):
-        keys = ["source_verified", "permission_granted", "evidence_reviewed",
-                "integrity_passed", "reviewer_id"]
-        approvals = dict(zip(keys, flags))
-        if approvals["reviewer_id"]:
-            approvals["reviewer_id"] = "SYNTH-REVIEWER"
-        else:
-            approvals["reviewer_id"] = ""
-        result = release_to_review({"event_id": "PROP"}, approvals)
-        self.assertIn(result["status"], ("HOLD", "REVIEW_READY"))
-        self.assertFalse(result["promotion_allowed"])
+        @settings(max_examples=100, deadline=None, derandomize=True)
+        @given(flags=st.lists(st.booleans(), min_size=5, max_size=5))
+        def test_release_gate_never_returns_accepted(self, flags):
+            keys = ["source_verified", "permission_granted", "evidence_reviewed",
+                    "integrity_passed", "reviewer_id"]
+            approvals = dict(zip(keys, flags))
+            if approvals["reviewer_id"]:
+                approvals["reviewer_id"] = "SYNTH-REVIEWER"
+            else:
+                approvals["reviewer_id"] = ""
+            result = release_to_review({"event_id": "PROP"}, approvals)
+            self.assertIn(result["status"], ("HOLD", "REVIEW_READY"))
+            self.assertFalse(result["promotion_allowed"])
+else:
+    class NobleGasPropertyBasedTests(unittest.TestCase):
+        @unittest.skip("Hypothesis is an optional dependency and is not installed in this test environment.")
+        def test_hypothesis_property_suite(self):
+            pass
 
 if __name__ == "__main__":
     unittest.main()
