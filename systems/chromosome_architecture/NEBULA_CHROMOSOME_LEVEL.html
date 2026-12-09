@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NEBULA N-001 | Chromosome-Level Event Architecture</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,sans-serif;background:#101522;color:#edf2ff}
+body{margin:0;padding:24px;max-width:1100px;margin-inline:auto}
+h1{font-size:1.65rem} .tag{display:inline-block;padding:5px 9px;border:1px solid #71809c;border-radius:20px;margin:3px;font-size:.8rem}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0}
+.node{padding:12px 14px;border:1px solid #8294b8;border-radius:10px;background:#1a263b}
+.arrow{color:#a9c7ff;font-weight:700}
+section{margin:26px 0;padding:18px;border:1px solid #35425c;border-radius:14px}
+small{color:#b7c2d8}.warn{color:#ffd78b}
+</style>
+</head>
+<body>
+<h1>NEBULA N-001 — Chromosome-Level Event Architecture</h1>
+<p><span class="tag">SIMULATION ONLY</span><span class="tag">NO_VERSION</span><span class="tag">LIVE SYNC OFF</span><span class="tag">APPEND ONLY</span></p>
+<section>
+<h2>Event lifecycle</h2>
+<div class="flow">
+<div class="node">SOURCE</div><span class="arrow">→</span><div class="node">CAPTURE</div><span class="arrow">→</span><div class="node">VALIDATE</div><span class="arrow">→</span><div class="node">ROUTE</div><span class="arrow">→</span><div class="node">TRANSMIT</div><span class="arrow">→</span><div class="node">RECEIVE</div><span class="arrow">→</span><div class="node">REFLECT / ACK</div><span class="arrow">→</span><div class="node">EXCHANGE</div><span class="arrow">→</span><div class="node">RECONCILE</div><span class="arrow">→</span><div class="node">ARCHIVE</div>
+</div>
+</section>
+<section>
+<h2>Directional exchange</h2>
+<div class="flow"><div class="node">RING WATCH<br><small>receiver endpoint</small></div><span class="arrow">→</span><div class="node">BLACK BOX<br><small>logical router</small></div><span class="arrow">→</span><div class="node">STEREO HEADSET<br><small>audio endpoint</small></div></div>
+<div class="flow"><div class="node">HEADSET COMPASS</div><span class="arrow">→</span><div class="node">BLACK BOX</div><span class="arrow">→</span><div class="node">STEREO DIRECTION</div></div>
+<p class="warn">Directional audio is illustrative only; do not use this simulation for real-world navigation.</p>
+</section>
+<section>
+<h2>Immutable event lineage</h2>
+<p>Each event carries its own ID, sequence, logical time, source, destination, parent event, correlation ID, payload reference, permission, validation, result, and provenance.</p>
+<p>Transmission is not receipt. Receipt is not acknowledgement. Reflection creates a new event. Exchange records both directions. Retries create new IDs. Duplicates are flagged, never silently deleted.</p>
+</section>
+<section>
+<h2>Research interfaces</h2>
+<p><b>MDEI</b>: research core for integrated dynamic equilibrium. No score until normalization scales, units, directionality, and calibration are defined.</p>
+<p><b>ATP Reserve Capacity</b>: load-bearing validation concept. ATP pool, production flux, and reserve remain distinct; no ARC calculation without a defined protocol.</p>
+</section>
+<section>
+<h2>Safety and governance</h2>
+<p>Unknown source or permission → HOLD. Preserve originals. No hardware connection, external sync, clinical validation, Bluetooth assumption, or deployment is represented here.</p>
+</section>
+<footer><small>NEBULA N-001 | ADD_MORE_NEVER_ERASE | VERIFY_BEFORE_INTEGRATION</small></footer>
+</body>
+</html>
