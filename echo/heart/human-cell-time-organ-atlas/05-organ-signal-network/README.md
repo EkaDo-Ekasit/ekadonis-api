@@ -18,3 +18,10 @@ Use stable uppercase IDs. Each relationship must state its type, evidence refere
 
 ## Parent index
 [Six-room architecture](../SIX_ROOM_ARCHITECTURE.md)
+
+
+## RUN023 — Whole-organism Symphony
+
+- [Audit and map](../../ORGAN_SYSTEM_SYMPHONY_AUDIT_RUN023_2026-12-09.md)
+- Organ–signal role: coordinate heart↔lung/kidney/brain/liver/gut/bone/muscle/adipose and immune/lymphatic axes; record mediator, direction, tissue, species, assay and physiological state.
+- Unresolved or source-less edges remain PENDING/HOLD.
