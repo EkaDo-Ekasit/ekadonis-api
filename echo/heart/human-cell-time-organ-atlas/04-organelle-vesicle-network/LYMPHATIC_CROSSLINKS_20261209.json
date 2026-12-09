@@ -357,9 +357,8 @@
       "source_room": "04",
       "from": "COLLECTING_LYMPHATIC_VESSEL_WITH_VALVES",
       "to": "AFFERENT_LYMPHATIC_VESSEL_TO_NODE",
-      "from_node_id": "N001:NODE:COLLECTING_LYMPHATIC_VESSEL",
       "to_node_ids": [
-        "N001:NODE:AFFERENT_LYMPHATIC_VESSEL"
+        null
       ],
       "relation_type": "COLLECTING_VESSELS_DELIVER_LYMPH_TO_NODES",
       "normalized_relation_type": "COLLECTING_VESSELS_DELIVER_LYMPH_TO_NODES",
@@ -380,9 +379,8 @@
       "source_room": "04",
       "from": "AFFERENT_LYMPHATIC_VESSEL_TO_NODE",
       "to": "LYMPH_NODE_FILTER_AND_IMMUNE_SURVEILLANCE",
-      "from_node_id": "N001:NODE:AFFERENT_LYMPHATIC_VESSEL",
       "to_node_ids": [
-        "N001:NODE:LYMPH_NODE"
+        null
       ],
       "relation_type": "AFFERENT_VESSELS_ENTER_LYMPH_NODES",
       "normalized_relation_type": "AFFERENT_VESSELS_ENTER_LYMPH_NODES",
@@ -403,9 +401,8 @@
       "source_room": "04",
       "from": "LYMPH_NODE_FILTER_AND_IMMUNE_SURVEILLANCE",
       "to": "EFFERENT_LYMPHATIC_VESSEL_FROM_NODE",
-      "from_node_id": "N001:NODE:LYMPH_NODE",
       "to_node_ids": [
-        "N001:NODE:EFFERENT_LYMPHATIC_VESSEL"
+        null
       ],
       "relation_type": "EFFERENT_VESSELS_EXIT_FILTERED_LYMPH_FROM_NODES",
       "normalized_relation_type": "EFFERENT_VESSELS_EXIT_FILTERED_LYMPH_FROM_NODES",
@@ -426,9 +423,8 @@
       "source_room": "05",
       "from": "EFFERENT_LYMPHATIC_VESSEL_FROM_NODE",
       "to": "LYMPHATIC_TRUNK_CONVERGING_DRAINAGE",
-      "from_node_id": "N001:NODE:EFFERENT_LYMPHATIC_VESSEL",
       "to_node_ids": [
-        "N001:NODE:LYMPHATIC_TRUNK"
+        null
       ],
       "relation_type": "EFFERENT_VESSELS_CONVERGE_INTO_LARGER_TRUNKS",
       "normalized_relation_type": "EFFERENT_VESSELS_CONVERGE_INTO_LARGER_TRUNKS",
@@ -449,9 +445,8 @@
       "source_room": "05",
       "from": "SMALL_INTESTINAL_LACTEAL",
       "to": "CHYLE_DIETARY_LIPID_RICH_LYMPH",
-      "from_node_id": "N001:NODE:LACTEAL",
       "to_node_ids": [
-        "N001:NODE:CHYLE"
+        null
       ],
       "relation_type": "LACTEALS_ABSORB_DIETARY_LIPIDS_AND_FORM_CHYLE",
       "normalized_relation_type": "LACTEALS_ABSORB_DIETARY_LIPIDS_AND_FORM_CHYLE",
@@ -472,9 +467,8 @@
       "source_room": "05",
       "from": "CHYLE_DIETARY_LIPID_RICH_LYMPH",
       "to": "CISTERNA_CHYLI_ABDOMINAL_LYMPHATIC_RESERVOIR",
-      "from_node_id": "N001:NODE:CHYLE",
       "to_node_ids": [
-        "N001:NODE:CISTERNA_CHYLI"
+        null
       ],
       "relation_type": "INTESTINAL_CHYLE_DRAINS_TOWARD_CISTERNA_CHYLI_AND_THORACIC_DUCT",
       "normalized_relation_type": "INTESTINAL_CHYLE_DRAINS_TOWARD_CISTERNA_CHYLI_AND_THORACIC_DUCT",
@@ -495,9 +489,8 @@
       "source_room": "05",
       "from": "LYMPH_NODE_FILTER_AND_IMMUNE_SURVEILLANCE",
       "to": "ANTIGEN_AND_IMMUNE_CELL_TRAFFIC_VIA_LYMPH",
-      "from_node_id": "N001:NODE:LYMPH_NODE",
       "to_node_ids": [
-        "N001:NODE:LYMPH_IMMUNE_TRAFFIC"
+        null
       ],
       "relation_type": "LYMPH_NODES_SUPPORT_ANTIGEN_PRESENTATION_AND_IMMUNE_CELL_TRAFFIC",
       "normalized_relation_type": "LYMPH_NODES_SUPPORT_ANTIGEN_PRESENTATION_AND_IMMUNE_CELL_TRAFFIC",
@@ -518,9 +511,8 @@
       "source_room": "01",
       "from": "LYMPHATIC_ENDOTHELIAL_CELL_INTERFACE",
       "to": "INITIAL_LYMPHATIC_CAPILLARY",
-      "from_node_id": "N001:NODE:LYMPHATIC_ENDOTHELIAL_CELL",
       "to_node_ids": [
-        "N001:NODE:LYMPHATIC_CAPILLARY"
+        null
       ],
       "relation_type": "LYMPHATIC_ENDOTHELIUM_FORMS_INITIAL_CAPILLARY_INTERFACE",
       "normalized_relation_type": "LYMPHATIC_ENDOTHELIUM_FORMS_INITIAL_CAPILLARY_INTERFACE",
@@ -541,9 +533,8 @@
       "source_room": "04",
       "from": "LYMPHATIC_CARGO_NOT_AUTOMATICALLY_EXTRACELLULAR_VESICLE_CARGO",
       "to": "LYMPH_NODE_FILTER_AND_IMMUNE_SURVEILLANCE",
-      "from_node_id": "N001:NODE:LYMPHATIC_EV_FIREWALL",
       "to_node_ids": [
-        "N001:NODE:LYMPH_NODE"
+        null
       ],
       "relation_type": "LYMPH_TRANSPORT_AND_EXTRACELLULAR_VESICLE_CARGO_ARE_DISTINCT_EVIDENCE_CLASSES",
       "normalized_relation_type": "LYMPH_TRANSPORT_AND_EXTRACELLULAR_VESICLE_CARGO_ARE_DISTINCT_EVIDENCE_CLASSES",
