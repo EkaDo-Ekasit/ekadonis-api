@@ -84,3 +84,8 @@ The original six shared rooms and the seventh Liver Atlas remain unchanged. A se
 ## Additional organ-domain module — Human Large Intestine Atlas (2026-12-09)
 
 The six shared rooms and separate Liver and Esophagus Atlases remain intact. A ninth organ-domain module is added at [09-large-intestine-atlas](./09-large-intestine-atlas/README.md). It distinguishes cecum, colon, rectum, anal canal and appendix; models crypt epithelium, regional wall anatomy, inner/outer mucus layers, electrolyte and SCFA transport, microbial fermentation and colonic motility. Cross-links to six shared rooms and the Liver/Esophagus Atlases are typed context references, not automatic causal claims. Stool and mucosal microbiome evidence remain distinct. Structural CI is read-only and does not validate biological or clinical claims.
+
+
+## Additional organ-domain module — Human Kidney Tissue Atlas (2026-12-09)
+
+The six shared rooms and Liver, Esophagus and Large Intestine Atlases remain intact. A separate tenth organ-domain module is added at [10-kidney-atlas](./10-kidney-atlas/README.md). It maps renal regions, nephron and vascular paths, the three-layer glomerular filtration interface, segment-specific tubular physiology, collecting ducts, interstitium and injury-associated cell states. Cross-links to the six shared rooms and three earlier organ atlases are typed contextual references, not causal claims. Human and animal evidence, healthy and injured states remain distinct. Structural CI is read-only and does not validate biological or clinical claims.

@@ -1,0 +1,215 @@
+{
+  "schema": "N001_HUMAN_KIDNEY_CELL_ATLAS",
+  "species": "Homo sapiens",
+  "mode": "SIMULATION_ONLY",
+  "evidence_scope": "human_reference_and_disease_atlas_mixed; state labels required",
+  "populations": [
+    {
+      "id": "KID-CELL-PODO",
+      "name": "Podocyte",
+      "compartment": "glomerular_visceral_epithelium",
+      "roles": [
+        "GBM_and_slit_diaphragm_support",
+        "filtration_barrier_selectivity"
+      ],
+      "markers_contextual": [
+        "NPHS1",
+        "NPHS2",
+        "WT1"
+      ],
+      "caveat": "Marker expression and injury-associated states vary; not a stand-alone diagnostic signature."
+    },
+    {
+      "id": "KID-CELL-GEC",
+      "name": "Glomerular endothelial cell",
+      "compartment": "glomerular_capillary",
+      "roles": [
+        "fenestrated_endothelial_interface",
+        "vascular_tone_and_barrier_signaling"
+      ],
+      "markers_contextual": [
+        "PECAM1",
+        "EMCN"
+      ],
+      "caveat": "Fenestration and glycocalyx vary by region and state."
+    },
+    {
+      "id": "KID-CELL-MES",
+      "name": "Mesangial cell",
+      "compartment": "glomerular_mesangium",
+      "roles": [
+        "capillary_support",
+        "matrix_homeostasis",
+        "contractile_and_signaling_roles"
+      ],
+      "markers_contextual": [
+        "PDGFRB",
+        "RGS5_context_dependent"
+      ],
+      "caveat": "Marker overlap with mural/stromal populations; use spatial context."
+    },
+    {
+      "id": "KID-CELL-PAR",
+      "name": "Parietal epithelial cell",
+      "compartment": "Bowman_capsule",
+      "roles": [
+        "capsular_epithelium",
+        "injury_response_context"
+      ],
+      "markers_contextual": [
+        "CLDN1_contextual"
+      ],
+      "caveat": "Activated states may overlap with other epithelial states."
+    },
+    {
+      "id": "KID-CELL-PT",
+      "name": "Proximal tubule epithelial cells S1/S2/S3",
+      "compartment": "cortex_and_outer_stripe",
+      "roles": [
+        "bulk_reabsorption",
+        "organic_anion_cation_transport",
+        "metabolic_processing"
+      ],
+      "markers_contextual": [
+        "LRP2",
+        "CUBN",
+        "SLC34A1_segment_dependent"
+      ],
+      "caveat": "Segment, sex, age, oxygenation and injury affect profiles."
+    },
+    {
+      "id": "KID-CELL-TAL",
+      "name": "Thick ascending limb epithelial cell",
+      "compartment": "medulla_and_cortex",
+      "roles": [
+        "Na_K_2Cl_transport",
+        "diluting_segment",
+        "countercurrent_gradient"
+      ],
+      "markers_contextual": [
+        "SLC12A1",
+        "UMOD"
+      ],
+      "caveat": "Cortical and medullary subsegments differ."
+    },
+    {
+      "id": "KID-CELL-MD",
+      "name": "Macula densa cell",
+      "compartment": "juxtaglomerular_apparatus",
+      "roles": [
+        "distal_NaCl_sensing",
+        "tubuloglomerular_feedback_signaling"
+      ],
+      "markers_contextual": [
+        "SLC12A1_contextual",
+        "NOS1"
+      ],
+      "caveat": "Specialized TAL/DCT transition; do not conflate with all TAL cells."
+    },
+    {
+      "id": "KID-CELL-DCT",
+      "name": "Distal convoluted tubule epithelial cell",
+      "compartment": "cortex",
+      "roles": [
+        "NaCl_handling",
+        "calcium_and_magnesium_regulation_context"
+      ],
+      "markers_contextual": [
+        "SLC12A3"
+      ],
+      "caveat": "Early and late DCT phenotypes differ."
+    },
+    {
+      "id": "KID-CELL-PRINCIPAL",
+      "name": "Collecting duct principal cell",
+      "compartment": "cortical_and_medullary_collecting_duct",
+      "roles": [
+        "regulated_water_transport",
+        "sodium_reabsorption",
+        "potassium_secretion"
+      ],
+      "markers_contextual": [
+        "AQP2",
+        "AVPR2",
+        "SCNN1G"
+      ],
+      "caveat": "Hormonal state and segment alter transport."
+    },
+    {
+      "id": "KID-CELL-INTERCALATED",
+      "name": "Collecting duct intercalated cell",
+      "compartment": "collecting_duct",
+      "roles": [
+        "acid_base_transport",
+        "proton_and_bicarbonate_handling"
+      ],
+      "subtypes": [
+        "A",
+        "B",
+        "non_A_non_B"
+      ],
+      "markers_contextual": [
+        "ATP6V1B1",
+        "SLC4A1",
+        "SLC26A4"
+      ],
+      "caveat": "Subtype markers and proportions vary by segment and state."
+    },
+    {
+      "id": "KID-CELL-FIBRO",
+      "name": "Interstitial fibroblast/stromal cell",
+      "compartment": "cortical_and_medullary_interstitium",
+      "roles": [
+        "matrix_homeostasis",
+        "paracrine_signaling",
+        "EPO_production_by_specialized_interstitial_cells"
+      ],
+      "caveat": "Not all fibroblasts produce EPO; identity and state must be resolved."
+    },
+    {
+      "id": "KID-CELL-PERICYTE",
+      "name": "Pericyte/mural cell",
+      "compartment": "peritubular_and_vasa_recta_microvasculature",
+      "roles": [
+        "microvascular_support",
+        "capillary_stability",
+        "stromal_signaling"
+      ],
+      "caveat": "Marker overlap with fibroblast and smooth muscle populations."
+    },
+    {
+      "id": "KID-CELL-IMMUNE",
+      "name": "Resident and recruited immune cells",
+      "compartment": "glomerular_interstitium_and_vascular_niches",
+      "roles": [
+        "immune_surveillance",
+        "inflammation_resolution_or_persistence"
+      ],
+      "subtypes": [
+        "macrophage",
+        "dendritic_cell",
+        "T_cell",
+        "B_cell",
+        "neutrophil_contextual"
+      ],
+      "caveat": "Disease, sampling and dissociation alter observed abundance."
+    },
+    {
+      "id": "KID-CELL-URETERIC",
+      "name": "Urothelial lining cells",
+      "compartment": "calyces_renal_pelvis_ureter",
+      "roles": [
+        "urine_barrier",
+        "collecting_system_lining"
+      ],
+      "caveat": "Collecting-system urothelium is not nephron tubular epithelium."
+    }
+  ],
+  "rules": [
+    "single_cell_cluster_not_equal_lineage_proof",
+    "marker_not_equal_unique_identity",
+    "healthy_and_injured_states_separate",
+    "human_mouse_species_firewall",
+    "regional_and_segment_context_required"
+  ]
+}

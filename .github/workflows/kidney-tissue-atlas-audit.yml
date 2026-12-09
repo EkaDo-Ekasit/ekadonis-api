@@ -1,0 +1,26 @@
+name: N001 Kidney Tissue Atlas Structural Audit
+
+on:
+  pull_request:
+    paths:
+      - "echo/heart/human-cell-time-organ-atlas/10-kidney-atlas/**"
+      - "schemas/kidney-tissue-atlas-record.schema.json"
+      - "tools/audit_kidney_tissue_atlas.py"
+      - "tests/test_kidney_tissue_atlas.py"
+      - ".github/workflows/kidney-tissue-atlas-audit.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  structural-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run structural audit
+        run: python tools/audit_kidney_tissue_atlas.py
+      - name: Run synthetic tests
+        run: python -m unittest discover -s tests -p 'test_kidney_tissue_atlas.py' -v
