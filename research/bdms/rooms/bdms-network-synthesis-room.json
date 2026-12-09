@@ -1,0 +1,140 @@
+{
+  "project": "NEBULA_N-001",
+  "module": "BDMS_NETWORK_SYNTHESIS",
+  "mode": "RESEARCH_ONLY",
+  "version_policy": "NO_VERSION",
+  "change_rule": "ADD_MORE_NEVER_ERASE",
+  "branch": "n001-bridge-live",
+  "status": "LOGICAL_ROOM_REGISTRY_DEFINED",
+  "rooms": [
+    {
+      "id": "BDMS-CORPORATE",
+      "purpose": "Corporate identity, strategy, governance, roster totals",
+      "sources": [
+        "BDMS IR",
+        "BDMS corporate"
+      ]
+    },
+    {
+      "id": "BDMS-ROSTER",
+      "purpose": "Canonical facility identity, aliases, brand and official location",
+      "sources": [
+        "Official corporate network roster",
+        "Official hospital directories"
+      ]
+    },
+    {
+      "id": "BDMS-SERVICE-MAP",
+      "purpose": "Public facility-level specialty/service evidence",
+      "sources": [
+        "Official hospital service pages"
+      ]
+    },
+    {
+      "id": "BDMS-HEART-OBSERVATORY",
+      "purpose": "Heart/cardiology service records, snapshots and verified changes",
+      "sources": [
+        "research/bdms/heart_centers.json",
+        "research/bdms/heart_snapshots.jsonl",
+        "research/bdms/heart_changes.jsonl"
+      ]
+    },
+    {
+      "id": "BDMS-QUALITY-SAFETY",
+      "purpose": "Network quality and patient-safety policies, published accreditation evidence",
+      "sources": [
+        "Official BDMS quality and safety disclosures"
+      ]
+    },
+    {
+      "id": "BDMS-DIGITAL-INTELLIGENCE",
+      "purpose": "Public digital and AI strategy evidence; no inferred deployed capability",
+      "sources": [
+        "Official BDMS sustainability and corporate disclosures"
+      ]
+    },
+    {
+      "id": "BDMS-SUSTAINABILITY",
+      "purpose": "Environmental, workforce and societal sustainability evidence",
+      "sources": [
+        "Official BDMS sustainability disclosures"
+      ]
+    },
+    {
+      "id": "BDMS-ECONOMICS",
+      "purpose": "Group-level operational and financial indicators; never allocate to facilities without evidence",
+      "sources": [
+        "BDMS IR",
+        "SET filings"
+      ]
+    },
+    {
+      "id": "BDMS-SUPPLY-CHAIN",
+      "purpose": "Laboratory, pharmaceutical, device, pharmacy and support-business evidence",
+      "sources": [
+        "Official BDMS corporate disclosures"
+      ]
+    },
+    {
+      "id": "BDMS-EVIDENCE-HOLD",
+      "purpose": "Unresolved conflicts, inaccessible sources, missing records and identity ambiguity",
+      "sources": [
+        "All official sources; preserved separately"
+      ]
+    }
+  ],
+  "facility_record_required_fields": [
+    "facility_id",
+    "facility_name",
+    "aliases",
+    "brand",
+    "region_official",
+    "location_official",
+    "source_urls",
+    "heart_service_status",
+    "heart_service_evidence",
+    "public_hours",
+    "public_contact",
+    "directory_available",
+    "directory_count",
+    "observed_at",
+    "source_published_at",
+    "verification_status",
+    "hold_reason"
+  ],
+  "heart_service_status_enum": [
+    "CONFIRMED_PUBLIC_HEART_SERVICE",
+    "NO_PUBLIC_PAGE_FOUND",
+    "NOT_QUERIED",
+    "HOLD"
+  ],
+  "snapshot_policy": "APPEND_ONLY",
+  "change_policy": "APPEND_ONLY_VERIFIED_MATERIAL_FACILITY_LEVEL_CHANGES",
+  "privacy": {
+    "patient_data": "PROHIBITED",
+    "individual_doctor_names": "PROHIBITED",
+    "private_shifts": "PROHIBITED",
+    "cross_facility_personnel_movement": "PROHIBITED",
+    "personal_contact_details": "PROHIBITED",
+    "member_only_appointment_availability": "PROHIBITED"
+  },
+  "connections": {
+    "github": "AUTHORIZED_BRANCH_ONLY",
+    "slack_discussion_search": "NO_ACCESSIBLE_BDMS_CHANNEL_FOUND_THIS_RUN",
+    "supabase": "NOT_PROVISIONED",
+    "vercel": "NOT_DEPLOYED",
+    "bdms_api": "NOT_CONNECTED",
+    "authenticated_epms": "NOT_CONNECTED"
+  },
+  "monitoring": {
+    "mode": "PERIODIC_PUBLIC_SOURCE_REVIEW",
+    "realtime": false,
+    "guaranteed_detection": false
+  },
+  "source_urls": [
+    "https://investor.bdms.co.th/en/general/bdms-network",
+    "https://www.bdms.co.th/",
+    "https://www.bdms.co.th/sustainability/",
+    "https://investor.bdms.co.th/en/sustainability/governance-and-economic/service-quality-and-patient-safety"
+  ]
+}
