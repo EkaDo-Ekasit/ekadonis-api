@@ -1,0 +1,105 @@
+{
+  "module_id": "N001:MODULE:TROPONINI",
+  "record_id": "N001-TROPONINI-SYSTEM-001",
+  "room_code": "04",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "crosslinks": [
+    {
+      "node_id": "N001:NODE:MACROTROPONIN",
+      "canonical_label": "IMMUNOGLOBULIN_BOUND_MACROTROPONIN_COMPLEX",
+      "legacy_local_id": "IMMUNOGLOBULIN_BOUND_MACROTROPONIN_COMPLEX",
+      "room_codes": [
+        "04",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CTNI_UDMI_2026",
+        "SRC_CTNI_HSCTNI_INTERPRETATION_2026"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_SECONDARY_OR_GUIDELINE_CONTEXT; LITERATURE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:HETEROPHILE_INTERFERENCE",
+      "canonical_label": "HETEROPHILE_ANTIBODY_ASSAY_INTERFERENCE",
+      "legacy_local_id": "HETEROPHILE_ANTIBODY_ASSAY_INTERFERENCE",
+      "room_codes": [
+        "04",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CTNI_UDMI_2026",
+        "SRC_CTNI_HSCTNI_INTERPRETATION_2026"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_SECONDARY_OR_GUIDELINE_CONTEXT; LITERATURE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_id": "N001:REL:CTNI:013",
+      "source_room": "04",
+      "from": "CTNI_PROTEIN",
+      "to": "MACROTROPONIN",
+      "from_node_id": "N001:NODE:CTNI_PROTEIN",
+      "to_node_ids": [
+        "N001:NODE:MACROTROPONIN"
+      ],
+      "relation_type": "CAN_FORM_IMMUNOGLOBULIN_BOUND_COMPLEX",
+      "normalized_relation_type": "CAN_FORM_IMMUNOGLOBULIN_BOUND_COMPLEX",
+      "source_id": [
+        "SRC_CTNI_IFCC_INTERFERENCE_2023"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Source-attributed general human biology or guideline context; not sample-specific proof of causality."
+      ],
+      "preserved_original": true
+    }
+  ],
+  "source_ids": [
+    "SRC_TNNI3_NCBI_GENE_7137",
+    "SRC_CTNI_UDMI_2026",
+    "SRC_CTNI_ACC_AHA_ACS_2025",
+    "SRC_CTNI_IFCC_INTERFERENCE_2023",
+    "SRC_CTNI_CLINICAL_BIOCHEMISTRY_2024",
+    "SRC_CTNI_MACROTROPONIN_2024",
+    "SRC_CTNI_HSCTNI_INTERPRETATION_2026"
+  ],
+  "guardrail": "Literature/guideline context only; no patient-specific causality, diagnosis, mitochondrial origin or EV/exosome cargo."
+}
