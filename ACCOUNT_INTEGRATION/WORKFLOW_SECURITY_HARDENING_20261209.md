@@ -1,0 +1,45 @@
+# N001 GitHub Actions Security Hardening
+
+Date: 2026-12-09
+Repository: `EkaDo-Ekasit/ekadonis-api`
+Branch: `n001-workflow-security-hardening-20261209`
+Base: `n001-bridge-live`
+Status: DRAFT / NOT MERGED
+
+## Scope
+The audited branch contains 33 workflow YAML files. The prior L3 audit found workflows with no explicit permission block and third-party actions referenced by mutable major-version tags.
+
+This branch:
+- Adds explicit `contents: read` to the nine read-only workflows that lacked a top-level permissions block.
+- Pins third-party actions used by the 33 workflows to verified full commit SHAs:
+  - actions/checkout v4.2.2
+  - actions/setup-python v5.6.0
+  - actions/upload-artifact v4.6.2
+  - actions/download-artifact v4.3.0
+  - actions/setup-node v4.4.0
+  - mamba-org/setup-micromamba v2.0.5
+  - r-lib/actions/setup-r v2
+- Adds a dependency-free static validator and a unit test.
+- Adds a read-only GitHub Actions workflow to enforce the contract on future workflow edits.
+
+## Write-permission exception register
+Three workflows retain `contents: write` because they intentionally commit generated records to the feature branch:
+1. `n001-cardiac-geo-refresh.yml` — commits derived public GEO coordinate/linkage reports to `n001-bridge-live`.
+2. `n001_echo_heartbeat.yml` — appends heartbeat events to the Echo archive branch.
+3. `n001_embed_echo_timestamps.yml` — appends embedded timestamp metadata to tracked files on `n001-bridge-live`.
+
+These are explicit allowlist entries. Their write scope is not promoted to other workflows. The five-minute heartbeat cadence remains a separate operational review item; this PR does not disable or reschedule it.
+
+## Security references
+- GitHub Actions Secure Use: https://docs.github.com/en/actions/reference/security/secure-use
+- OWASP DevSecOps repository hardening: https://owasp.github.io/DevSecOpsGuideline/current-version/2-Process/2-2-Develop/2-2-1-Pre-commit/2-2-1-4-Repository-Hardening/
+- NIST SP 800-204D: https://doi.org/10.6028/NIST.SP.800-204D
+
+## Boundaries
+- No `pull_request_target` or `workflow_run` workflow was found in the 33-file snapshot.
+- No secrets, external provider credentials or private payloads were copied.
+- No production deployment, database change, branch protection change or default-branch write.
+- The static contract checks permissions and action references; it is not a full SAST, dependency CVE, secret-scanning or runtime security audit.
+- All changes are staged on a feature branch and require exact-head CI and review before merge.
+
+ADD_MORE_NEVER_ERASE · VERIFY_BEFORE_INTEGRATION · UNKNOWN_SOURCE=HOLD
