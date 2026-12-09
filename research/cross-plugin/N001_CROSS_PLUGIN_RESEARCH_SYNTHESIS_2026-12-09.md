@@ -38,7 +38,7 @@ Provider registration is not proof of persistent server-side integration, OAuth 
 
 ## Account coverage
 
-Paginated GitHub search reconciles **176 repositories** (170 private, 6 public, 0 archived; pages 100 / 76 / 0). The room-bus policy is present only in `ekadonis-api`; 175 remain pending per-repository room inventory and adoption. L1 metadata is complete, but L2/L3 audit snapshots need exact-ID reconciliation and L4 is not ready for account-wide promotion. No mass fanout.
+Paginated GitHub search reconciles **176 repositories** (170 private, 6 public, 0 archived; pages 100 / 76 / 0). The corrected crosswalk contains 172 unique IDs in numbered batches plus 4 separately tracked core repositories = 176. Prior L2 root-tree snapshot covers 176 with zero listing failures: 173 README-only and 3 with multiple root entries. Current targeted refresh records 30 repositories, including 26 generic AI Studio README cases. L3 content review remains targeted to 8 repositories (15 prior findings: 11 high, 4 medium, plus 2 new high workflow/room-directory findings). L4 is not ready for account-wide promotion. The Room Bus policy is present only in `ekadonis-api`; 175 remain pending policy adoption. No mass fanout.
 
 ## Governance
 
