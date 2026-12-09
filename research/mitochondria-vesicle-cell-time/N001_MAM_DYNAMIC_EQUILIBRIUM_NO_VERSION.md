@@ -128,3 +128,13 @@ No experimental MAM geometry, Ca2+ flux, ATP synthesis-rate or ARC dataset was
 supplied or analyzed. MDEI and ARC remain PROPOSED / NOT_VALIDATED.
 Structural software validation, if added, validates file/schema consistency
 only; it does not validate biological truth.
+
+
+## Additional cardiac evidence anchors — 2026-12-09 refresh
+
+- Tang et al. (2026), *Dynamic imbalance of mitochondria-associated ER membranes in cardiovascular disease*: https://doi.org/10.3389/fcell.2026.1931748. Context-dependent MAM changes link Ca2+ transfer, ROS, mitochondrial potential, ATP production and cell fate; review-level synthesis, not a universal target range.
+- *Role of cardiac ion pumps, channels, and exchangers on regulation of mitochondrial bioenergetics* (2026): https://doi.org/10.1152/ajpcell.00305.2026. Describes how mitochondrial Ca2+ overload can impair ΔΨm/ΔpH, redox state and ATP synthesis, and contribute to mPTP opening and cell death.
+- *Cardiac SR-Mitochondria Contacts—Impact on Cardiac Physiology and Mitochondrial Fitness* (2025): https://pmc.ncbi.nlm.nih.gov/articles/PMC12651723/. Cardiac SR–mitochondria contact composition and function are tissue-specific; avoid transferring liver/brain calibration to cardiomyocytes.
+- Balderas et al. (2024), *Mitochondrial Calcium Regulation of Cardiac Metabolism in Health and Disease*: https://doi.org/10.1152/physiol.00014.2024. Physiological Ca2+ supports NADH/ATP generation; insufficient uptake and overload have distinct consequences.
+
+These sources strengthen the rationale for context-specific MDEI component calibration. They do not validate the proposed MDEI equation or provide a measured ARC for the user's system.
