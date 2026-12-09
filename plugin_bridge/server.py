@@ -14,10 +14,15 @@ from urllib.parse import urlparse, parse_qs
 from .engine import OmniLoop
 from .registry import PluginRegistry
 from .store import EventStore
+from .github_discussions import GitHubDiscussionsAdapter
 
 store = EventStore(os.getenv("EKADONIS_BRIDGE_DB", "ekadonis_plugin_bridge.sqlite3"))
 registry = PluginRegistry(store)
 engine = OmniLoop(registry, store)
+
+# Read-only GitHub Discussions adapter. It remains unusable until the
+# environment token is configured and the plugin is explicitly registered.
+registry.bind_adapter("github.discussions", GitHubDiscussionsAdapter())
 
 
 class Handler(BaseHTTPRequestHandler):
