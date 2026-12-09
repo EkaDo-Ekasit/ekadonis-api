@@ -24,7 +24,7 @@ def validate() -> list[str]:
     for label, content, required in [
         ("program", program, ["NO_VERSION", "SIMULATION_ONLY", "BASELINE", "KEEP", "DISCARD", "HOLD"]),
         ("protocol", protocol, ["G0", "G1", "G2", "G3", "G4", "independent scientific review"]),
-        ("addendum", addendum, ["Baseline NOT_EXECUTED", "12 reciprocal reviews", "RUN023", "175 repositories"]),
+        ("addendum", addendum, ["Baseline run: NOT_EXECUTED", "12 reciprocal reviews", "RUN023", "175 repositories"]),
         ("echo", echo, ["NO_VERSION", "BASELINE_RUN: NOT_EXECUTED", "REVIEW_STATE: ALL_PENDING", "MAIN: UNTOUCHED", "APPEND_ONLY: TRUE"]),
     ]:
         for token in required:
