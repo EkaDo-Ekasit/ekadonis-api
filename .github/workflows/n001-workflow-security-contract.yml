@@ -7,6 +7,7 @@ on:
       - ".github/workflows/**"
       - "scripts/validate_workflow_security.py"
       - "tests/test_workflow_security_contract.py"
+      - "ACCOUNT_INTEGRATION/WORKFLOW_SECURITY_HARDENING_20261209.md"
   push:
     branches: [n001-workflow-security-hardening-20261209]
     paths:
