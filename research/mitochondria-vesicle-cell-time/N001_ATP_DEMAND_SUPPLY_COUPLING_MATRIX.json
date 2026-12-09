@@ -1,0 +1,263 @@
+{
+  "record_id": "N001:ATP_DEMAND_SUPPLY_COUPLING_MATRIX:NO_VERSION",
+  "date": "2026-12-09",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "branch": "n001-bridge-live",
+  "append_only": true,
+  "parents": [
+    "research/mitochondria-vesicle-cell-time/N001_ATP_ELECTRON_SYMPHONY_NO_VERSION.md",
+    "research/mitochondria-vesicle-cell-time/N001_COMPLEX_I_IV_ATP_SYNTHASE_TISSUE_RHYTHM_MAP_NO_VERSION.md",
+    "research/mitochondria-vesicle-cell-time/N001_CELLULAR_WORKLOAD_ATP_DEMAND_SYMPHONY_NO_VERSION.md"
+  ],
+  "dimensions": [
+    "WORKLOAD_PROXY",
+    "ATP_CONSUMPTION",
+    "ADP_RESPONSE",
+    "OCR",
+    "ECAR_PER",
+    "SUBSTRATE_DEPENDENCY"
+  ],
+  "legend": {
+    "HIGH": "qualitative relevance only",
+    "MODERATE": "qualitative relevance only",
+    "VARIABLE": "condition/cell/segment dependent",
+    "UNKNOWN": "not established or not harmonized"
+  },
+  "rows": [
+    {
+      "id": "HEART_CM",
+      "tissue": "HEART",
+      "cell_type": "CARDIOMYOCYTE",
+      "workload_proxy": [
+        "Ca2+ transient amplitude and decay",
+        "beat rate",
+        "force/pressure-work",
+        "relaxation"
+      ],
+      "atp_consumers": [
+        "MYOSIN_ATPASE",
+        "SERCA2A",
+        "NA_K_ATPASE"
+      ],
+      "atp_consumption_readouts": [
+        "ATP turnover/ATPase flux",
+        "PCr-to-ATP transfer",
+        "ATP/ADP sensors as pool/state only"
+      ],
+      "adp_response": "Demand-derived ADP can stimulate OXPHOS; PCr/CK buffers local energy state.",
+      "ocr": "Often rises with workload when O2 delivery and coupling permit.",
+      "ecar_per": "Glycolysis may rise; not a one-to-one proxy for total ATP.",
+      "substrates": [
+        "FATTY_ACIDS",
+        "GLUCOSE",
+        "LACTATE",
+        "KETONES",
+        "AMINO_ACIDS"
+      ],
+      "dependency": "Flexible; FAO important in healthy adult heart; state and supply modify mix.",
+      "evidence": "STRONG_MECHANISTIC"
+    },
+    {
+      "id": "BRAIN_NEURON",
+      "tissue": "BRAIN",
+      "cell_type": "NEURON",
+      "workload_proxy": [
+        "Action-potential/firing rate",
+        "synaptic event rate",
+        "vesicle release/recycling"
+      ],
+      "atp_consumers": [
+        "NA_K_ATPASE",
+        "PMCA_SERCA",
+        "VESICLE_V_ATPASE",
+        "ENDOCYTOSIS_RECYCLING",
+        "AXONAL_TRANSPORT"
+      ],
+      "atp_consumption_readouts": [
+        "Flux assay or calibrated dynamic ATP sensor; firing rate proxy only"
+      ],
+      "adp_response": "Activity-derived ADP load can increase glycolytic and oxidative ATP regeneration; compartmentation matters.",
+      "ocr": "May rise during sustained activity; region and substrate dependent.",
+      "ecar_per": "Local glycolytic flux may rise; raw ECAR in mixed culture is not neuron-specific.",
+      "substrates": [
+        "GLUCOSE",
+        "LACTATE_CONTEXT_DEPENDENT",
+        "KETONES_CONTEXT_DEPENDENT"
+      ],
+      "dependency": "Glucose major; alternative substrate support depends on region/state.",
+      "evidence": "STRONG_FOR_SYNAPTIC_ENERGY"
+    },
+    {
+      "id": "BRAIN_ASTROCYTE",
+      "tissue": "BRAIN",
+      "cell_type": "ASTROCYTE",
+      "workload_proxy": [
+        "K+ clearance",
+        "glutamate uptake",
+        "Ca2+ signalling"
+      ],
+      "atp_consumers": [
+        "NA_K_ATPASE",
+        "GLUTAMATE_UPTAKE_ION_WORK",
+        "CA2_HANDLING",
+        "BIOSYNTHESIS"
+      ],
+      "atp_consumption_readouts": [
+        "ATP/ADP sensor paired with ion/uptake flux"
+      ],
+      "adp_response": "ADP-linked OXPHOS alongside substantial glycolytic capacity.",
+      "ocr": "Variable; mitochondrial contribution important.",
+      "ecar_per": "Often substantial glycolytic contribution; quantify glycoPER/lactate.",
+      "substrates": [
+        "GLUCOSE",
+        "GLYCOGEN_DERIVED_GLUCOSE",
+        "LACTATE_AND_OTHER_SUBSTRATES"
+      ],
+      "dependency": "Context and region dependent.",
+      "evidence": "STRONG_BUT_CONTEXT_DEPENDENT"
+    },
+    {
+      "id": "KIDNEY_PT",
+      "tissue": "KIDNEY",
+      "cell_type": "PROXIMAL_TUBULE_S1_S2_S3",
+      "workload_proxy": [
+        "Segmental Na+ reabsorption",
+        "NHE3/SGLT/NaPi transport"
+      ],
+      "atp_consumers": [
+        "BASOLATERAL_NA_K_ATPASE"
+      ],
+      "atp_consumption_readouts": [
+        "Ouabain-sensitive ATPase/transport",
+        "ATP turnover per Na+ flux"
+      ],
+      "adp_response": "Transport-derived ADP can stimulate mitochondrial respiration; O2 and substrates modify response.",
+      "ocr": "Substantial OXPHOS in oxygenated cortical PT; segment-specific.",
+      "ecar_per": "Variable and may increase in hypoxia/injury.",
+      "substrates": [
+        "FATTY_ACIDS",
+        "GLUTAMINE",
+        "GLUCOSE",
+        "OTHER_OXIDATIVE_SUBSTRATES"
+      ],
+      "dependency": "Oxidative substrate use prominent; exact pattern varies by PT segment and state.",
+      "evidence": "STRONG_FOR_NA_TRANSPORT"
+    },
+    {
+      "id": "KIDNEY_TAL",
+      "tissue": "KIDNEY",
+      "cell_type": "THICK_ASCENDING_LIMB",
+      "workload_proxy": [
+        "NKCC2 NaCl transport",
+        "medullary oxygen context"
+      ],
+      "atp_consumers": [
+        "NA_K_ATPASE",
+        "ION_GRADIENT_SUPPORT"
+      ],
+      "atp_consumption_readouts": [
+        "Segment-specific Na+ flux and ATP/oxygen cost"
+      ],
+      "adp_response": "Depends on mitochondrial capacity and local oxygen availability.",
+      "ocr": "OXPHOS important; medullary O2 can constrain respiration.",
+      "ecar_per": "May contribute more at lower O2; measure directly.",
+      "substrates": [
+        "OXIDATIVE_SUBSTRATES",
+        "GLUCOSE"
+      ],
+      "dependency": "Segment/species/O2 dependent.",
+      "evidence": "STRONG_FOR_SEGMENTAL_DIFFERENCE"
+    },
+    {
+      "id": "KIDNEY_DCT_CD",
+      "tissue": "KIDNEY",
+      "cell_type": "DCT_CONNECTING_TUBULE_COLLECTING_DUCT",
+      "workload_proxy": [
+        "NCC or ENaC-mediated Na+ transport"
+      ],
+      "atp_consumers": [
+        "NA_K_ATPASE"
+      ],
+      "atp_consumption_readouts": [
+        "Segment-specific transport and ATPase assay"
+      ],
+      "adp_response": "Expected if mitochondrial supply engaged; quantify in cell-specific preparation.",
+      "ocr": "Variable by segment/cell/hormonal state.",
+      "ecar_per": "Variable; do not infer from whole kidney.",
+      "substrates": [
+        "MULTIPLE_CONTEXT_DEPENDENT"
+      ],
+      "dependency": "Less harmonized; requires cell/segment-specific measurement.",
+      "evidence": "VARIABLE"
+    },
+    {
+      "id": "LYMPHATIC_LEC",
+      "tissue": "LYMPHATIC",
+      "cell_type": "LYMPHATIC_ENDOTHELIAL_CELL",
+      "workload_proxy": [
+        "Migration speed/persistence",
+        "polarity/protrusion",
+        "adhesion turnover"
+      ],
+      "atp_consumers": [
+        "ACTIN_REMODELLING",
+        "MYOSIN_MOTORS",
+        "FOCAL_ADHESION_TURNOVER",
+        "MEMBRANE_TRAFFICKING",
+        "ION_HOMEOSTASIS"
+      ],
+      "atp_consumption_readouts": [
+        "ATP turnover during live migration",
+        "ATP sensor paired with motility and cell count"
+      ],
+      "adp_response": "Measure mitochondrial ADP-stimulated capacity separately; migration ATP supply can be glycolysis-dominant.",
+      "ocr": "May not scale linearly with migration; mitochondrial functions still relevant.",
+      "ecar_per": "Glycolytic proton efflux/lactate can be prominent; correct respiratory acidification.",
+      "substrates": [
+        "GLUCOSE",
+        "FATTY_ACIDS",
+        "KETONES",
+        "OTHER_SUBSTRATES"
+      ],
+      "dependency": "Glycolysis prominent for migration; FAO may support proliferation/biomass more than migration ATP.",
+      "evidence": "STRONG_FOR_GLYCOLYTIC_MIGRATION"
+    }
+  ],
+  "adp_assay_distinction": {
+    "intact_cell": "Apply physiological workload and measure dynamic ATP turnover plus OCR/ECAR; do not dose extracellular ADP as if it freely enters intact cells.",
+    "permeabilized_or_isolated_mitochondria": "Provide defined substrates and controlled ADP; quantify ADP-stimulated OXPHOS capacity, leak and electron-transfer capacity under protocol-specific conditions.",
+    "interpretation": "Capacity assay is not the same as physiological workload demand."
+  },
+  "assay_guardrails": [
+    "OCR_INCLUDES_NONMITOCHONDRIAL_COMPONENT",
+    "OCR_NOT_EQUAL_ATP_SYNTHESIS_WITHOUT_COUPLING_CORRECTION",
+    "ECAR_NOT_GLYCOLYSIS_SPECIFIC",
+    "PREFER_PER_GLYCOPER_WITH_BUFFER_AND_CO2_CORRECTION",
+    "ATP_POOL_NOT_ATP_FLUX",
+    "WORKLOAD_PROXY_NOT_ATP_CONSUMPTION"
+  ],
+  "source_urls": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4552539/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11290709/",
+    "https://www.jacc.org/doi/full/10.1016/j.jacc.2021.02.057",
+    "https://www.nature.com/articles/s41583-021-00535-8",
+    "https://journals.physiology.org/doi/full/10.1152/physrev.00062.2017",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12612006/",
+    "https://www.nature.com/articles/s41467-021-21301-5",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4386267/",
+    "https://journals.physiology.org/doi/full/10.1152/physrev.00029.2022",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11119333/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10725466/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10561364/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5409486/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8479256/"
+  ],
+  "status": [
+    "SIMULATION_ONLY",
+    "NO_VERSION",
+    "APPEND_ONLY",
+    "LITERATURE_GROUNDED"
+  ],
+  "lineage_note": "Extends three parent ATP/workload maps. No experimental dataset; no changes to six Atlas rooms."
+}
