@@ -1,0 +1,20 @@
+{
+  "module_id": "N001:MODULE:HOMOCYSTEINE",
+  "record_id": "N001-HOMOCYSTEINE-SYSTEM-001",
+  "room_code": "04",
+  "room_name": "Organelle & Vesicle Network",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "nodes": [],
+  "relationships": [],
+  "source_ids": [],
+  "cross_module_links": [
+    "N001:MODULE:HOMAIR",
+    "N001:MODULE:HOMAIR_HBA1C",
+    "N001:MODULE:CRP",
+    "N001:MODULE:CKMB",
+    "N001:MODULE:TROPONINI"
+  ],
+  "guardrail": "Literature-level links only. No patient-specific causality; no clinical validation; tHcy is not a mitochondrial-derived peptide or EV cargo."
+}
