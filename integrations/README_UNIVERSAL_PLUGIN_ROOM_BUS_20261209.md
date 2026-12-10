@@ -84,3 +84,8 @@ External design references:
 - Supabase security guidance: https://supabase.com/docs/guides/security/product-security
 
 This is an architecture artifact only. No webhook, new provider connection, Supabase project, or Vercel deployment was activated. The existing account-wide authorization and PR #102 review boundary remain in force.
+
+
+## Account-wide connector reconciliation (2026-12-10)
+
+See [ACCOUNT_WIDE_CONNECTOR_RECONCILIATION_20261210.md](./ACCOUNT_WIDE_CONNECTOR_RECONCILIATION_20261210.md) for the latest session-observed connector surface, historical repository-count reconciliation, known room coverage, Issues-versus-Discussions boundary, and staged account-wide rollout gates. This is an append-only observation, not proof of live synchronization or full account-wide adoption.
