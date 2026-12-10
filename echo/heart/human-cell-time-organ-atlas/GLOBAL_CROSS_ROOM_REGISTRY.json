@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; PHOTO_PBM_SOURCE_SET_ADDED; SIX_ROOM_RESEARCH_ROUTING_IN_PROGRESS",
+  "status": "APPEND_ONLY; PHOTO_PBM_SOURCE_SET_ADDED; SIX_ROOM_CROSSLINKS_APPENDED; NODE_AND_SOURCE_REFERENCES_VALIDATED",
   "generated_on": "2026-12-08",
   "repository": {
     "name": "EkaDo-Ekasit/ekadonis-api",
