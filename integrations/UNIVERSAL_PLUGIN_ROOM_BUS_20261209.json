@@ -5,7 +5,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "USER_AUTHORIZED_ALL_ROOMS_POLICY_RECORDED; CURRENT_REPOSITORY_ROOMS_MAPPED; ACCOUNT_WIDE_ROLLOUT_REQUIRES_PER_REPOSITORY_ADOPTION",
+  "status": "USER_AUTHORIZED_ALL_ROOMS_POLICY_RECORDED; CURRENT_REPOSITORY_ROOMS_MAPPED; ACCOUNT_WIDE_ROLLOUT_REQUIRES_PER_REPOSITORY_ADOPTION; CANVA_AND_HEALTH_APPENDED_2026-12-10_RESTRICTED_HEALTH_LANE",
   "repository_scope": "Pilot registry in EkaDo-Ekasit/ekadonis-api. GitHub inventory returned 100 repositories for this owner in one page. This commit does not edit all repositories.",
   "architecture": {
     "pattern": "ROOM_EVENT_BUS_WITH_PROVIDER_ADAPTERS",
@@ -291,6 +291,28 @@
       "write": "design artifacts/prototypes through supported design tools",
       "risk": "medium",
       "gate": "brief gate before product UI work; do not publish externally without confirmation"
+    },
+    {
+      "id": "canva",
+      "name": "Canva",
+      "domain": "design",
+      "status": "chatgpt_connector_callable_workspace_observed_backend_adapter_not_verified",
+      "scopes": [],
+      "read": "design search, inspect and asset retrieval where connector permissions allow",
+      "write": "create or edit design artifacts through explicit connector actions",
+      "risk": "medium",
+      "gate": "workspace identity and sharing scope must be verified; no public publish or external share without explicit approval"
+    },
+    {
+      "id": "health",
+      "name": "Health",
+      "domain": "restricted_health",
+      "status": "health_connector_available_no_personal_records_queried_for_this_integration_task",
+      "scopes": [],
+      "read": "user-directed personal health records and wellness data only through restricted Health workflows",
+      "write": "none in this Room Bus registry",
+      "risk": "critical",
+      "gate": "isolated restricted lane; never route identifiable health data to general rooms, external research feeds, or GitHub; use only purpose-limited minimal derived outputs with separate explicit approval"
     }
   ],
   "rooms": [
@@ -391,10 +413,11 @@
       "approved_announcements"
     ],
     "room_subscription": "Room subscription is opt-in by domain and provider capability. No all-to-all replication of private messages, personal mail, health records, financial account details or travel documents.",
-    "connector_limit": "A ChatGPT plugin connection is not equivalent to a GitHub OAuth app/webhook installation. This registry describes adapter contracts; provider credentials and server-side webhooks must be configured separately by the account owner."
+    "connector_limit": "A ChatGPT plugin connection is not equivalent to a GitHub OAuth app/webhook installation. This registry describes adapter contracts; provider credentials and server-side webhooks must be configured separately by the account owner.",
+    "health_lane": "RESTRICTED_USER_DIRECTED_ONLY"
   },
   "coverage": {
-    "provider_count": 17,
+    "provider_count": 19,
     "room_count": 6,
     "github_owner_repositories_returned": 100,
     "github_repository_mutations": "NONE_OUTSIDE_THIS_REPOSITORY",
@@ -455,7 +478,8 @@
       "public_equity_investing",
       "booking",
       "trip_com",
-      "product_design"
+      "product_design",
+      "canva"
     ],
     "capabilities": [
       "external_search",
@@ -487,7 +511,8 @@
           "public_equity_investing",
           "booking",
           "trip_com",
-          "product_design"
+          "product_design",
+          "canva"
         ],
         "capabilities": [
           "external_search",
@@ -518,7 +543,8 @@
           "public_equity_investing",
           "booking",
           "trip_com",
-          "product_design"
+          "product_design",
+          "canva"
         ],
         "capabilities": [
           "external_search",
@@ -549,7 +575,8 @@
           "public_equity_investing",
           "booking",
           "trip_com",
-          "product_design"
+          "product_design",
+          "canva"
         ],
         "capabilities": [
           "external_search",
@@ -580,7 +607,8 @@
           "public_equity_investing",
           "booking",
           "trip_com",
-          "product_design"
+          "product_design",
+          "canva"
         ],
         "capabilities": [
           "external_search",
@@ -611,7 +639,8 @@
           "public_equity_investing",
           "booking",
           "trip_com",
-          "product_design"
+          "product_design",
+          "canva"
         ],
         "capabilities": [
           "external_search",
@@ -642,7 +671,8 @@
           "public_equity_investing",
           "booking",
           "trip_com",
-          "product_design"
+          "product_design",
+          "canva"
         ],
         "capabilities": [
           "external_search",
@@ -662,6 +692,15 @@
       "remaining_repositories_for_adoption": 99,
       "status": "POLICY_DEFINED_NOT_YET_INSTALLED_IN_OTHER_REPOSITORIES",
       "rollout_rule": "Inventory each repository and its actual rooms, then adopt this policy on a feature branch with per-repository validation; do not bulk-write unknown repositories."
-    }
+    },
+    "restricted_provider_ids": [
+      "health"
+    ],
+    "restricted_lane_rules": [
+      "Health is registered as a connector but is not granted to general Atlas room subscriptions.",
+      "Personal health records remain isolated in a user-directed restricted Health workflow.",
+      "Only non-identifying, purpose-limited derived findings may be proposed for a room, and only after separate explicit approval.",
+      "No identifiable health records, clinical notes, lab results, medications, wearable records, or raw exports are written to GitHub."
+    ]
   }
 }
