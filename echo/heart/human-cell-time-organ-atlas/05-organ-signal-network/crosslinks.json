@@ -1009,6 +1009,27 @@
         "No primary organ assays or measured multi-organ time series were supplied by this update."
       ],
       "appended": true
+    },
+    {
+      "from": "PHOTOBIOMODULATION",
+      "to": "ORGAN_SIGNAL_NETWORK",
+      "type": "TISSUE_SPECIFIC_SIGNALING_HYPOTHESIS",
+      "evidence_status": "UNKNOWN_HOLD",
+      "from_node_id": "N001:NODE:PHOTOBIOMODULATION",
+      "to_node_ids": [
+        "N001:NODE:ORGAN_SIGNAL_NETWORK"
+      ],
+      "validation_status": "HOLD_REQUIRES_TISSUE_SPECIFIC_PRIMARY_EVIDENCE",
+      "validation_notes": [
+        "Do not infer a systemic organ-level PBM-to-MDP pathway from cell or animal observations.",
+        "Any proposed edge must name source tissue, target tissue/cell, peptide identity, receptor/binding evidence, intervention, assay, directionality and contradictory/null results."
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "U",
+      "source_id": [
+        "SRC_PBM_UMBRELLA_2025",
+        "SRC_PBM_TRANSLATION_2025"
+      ]
     }
   ],
   "global_constraints": [
