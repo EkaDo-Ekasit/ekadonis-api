@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; ER68_REFERENCE_DATASET_AND_SIX_ROOM_CROSSLINKS_COMMITTED; CI_NOT_YET_VERIFIED",
+  "status": "APPEND_ONLY; PHOTO_PBM_SOURCE_SET_ADDED; SIX_ROOM_RESEARCH_ROUTING_IN_PROGRESS",
   "generated_on": "2026-12-08",
   "repository": {
     "name": "EkaDo-Ekasit/ekadonis-api",
@@ -1190,6 +1190,46 @@
       "source_type": "government_chemical_reference",
       "url": "https://webbook.nist.gov/cgi/cbook.cgi?Name=Erbium",
       "scope": "Formula, molecular weight, CAS and chemical identifiers."
+    },
+    {
+      "source_id": "SRC_PHOTOSYNTHESIS_OPENSTAX",
+      "title": "OpenStax Biology 2e — The Light-Dependent Reactions of Photosynthesis",
+      "year": 2020,
+      "source_type": "authoritative_educational_reference",
+      "url": "https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis",
+      "scope": "Photon absorption by chlorophyll/photosystems, thylakoid electron transport, proton gradient, ATP and NADPH in chloroplasts; distinguishes photosynthesis from animal mitochondrial PBM."
+    },
+    {
+      "source_id": "SRC_PBM_UMBRELLA_2025",
+      "title": "Umbrella review of photobiomodulation clinical evidence (15 meta-analyses, 204 RCTs)",
+      "year": 2025,
+      "source_type": "systematic_evidence_synthesis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12326686/",
+      "scope": "Clinical PBM evidence varies by outcome; no assessed outcome reached high certainty. Not direct evidence for PBM-induced MDP/SHLP modulation."
+    },
+    {
+      "source_id": "SRC_PBM_HUMAN_2026",
+      "title": "Human photobiomodulation review — interpretation of optical oxCCO measurements",
+      "year": 2026,
+      "source_type": "secondary_review",
+      "url": "https://link.springer.com/article/10.1007/s10103-026-05107-9",
+      "scope": "Optical oxCCO reflects cytochrome-c-oxidase redox state and is not a direct measure of ATP production, oxygen consumption or respiratory flux."
+    },
+    {
+      "source_id": "SRC_PBM_TRANSLATION_2025",
+      "title": "Photobiomodulation mechanisms and translational limitations review",
+      "year": 2025,
+      "source_type": "secondary_review",
+      "url": "https://link.springer.com/article/10.1186/s12967-025-07466-3",
+      "scope": "Proposed PBM mechanisms, dosimetry heterogeneity and translational limitations."
+    },
+    {
+      "source_id": "SRC_MISEV2023_PBM_LINK",
+      "title": "MISEV2023 — Minimal information for studies of extracellular vesicles",
+      "year": 2024,
+      "source_type": "international_consensus_guideline",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10850029/",
+      "scope": "EV separation, characterization, purity/contamination controls and functional study requirements; plasma peptide detection alone is not EV cargo evidence."
     }
   ],
   "nodes": [
