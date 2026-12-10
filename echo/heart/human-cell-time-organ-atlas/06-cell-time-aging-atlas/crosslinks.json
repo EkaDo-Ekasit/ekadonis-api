@@ -710,6 +710,28 @@
         "No primary organ assays or measured multi-organ time series were supplied by this update."
       ],
       "appended": true
+    },
+    {
+      "from": "LIGHT_DARK_CYCLE",
+      "to": "CIRCADIAN_TIME",
+      "type": "EXPOSURE_AND_COLLECTION_TEMPORAL_CONTEXT",
+      "evidence_status": "SUPPORTED_AS_TEMPORAL_CONTEXT; NO_ENERGY_CAUSATION",
+      "from_node_id": "N001:NODE:LIGHT_DARK_CYCLE",
+      "to_node_ids": [
+        "N001:NODE:CIRCADIAN_TIME",
+        "N001:NODE:METABOLIC_TIME"
+      ],
+      "validation_status": "RECORD_TEMPORAL_COVARIATES",
+      "validation_notes": [
+        "For PBM or light-exposure studies, record exposure start/end, local timezone, zeitgeber time, circadian phase, sample collection time, feeding/fasting state and chronological age.",
+        "Keep environmental light-dark entrainment separate from experimental PBM dose and from digital photo ingestion timestamps."
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "C",
+      "source_id": [
+        "SRC_PBM_UMBRELLA_2025",
+        "SRC_PBM_TRANSLATION_2025"
+      ]
     }
   ],
   "constraints": [
