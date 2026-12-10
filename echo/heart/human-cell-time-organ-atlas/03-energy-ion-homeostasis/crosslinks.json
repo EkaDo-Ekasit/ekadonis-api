@@ -1235,6 +1235,34 @@
         "No primary organ assays or measured multi-organ time series were supplied by this update."
       ],
       "appended": true
+    },
+    {
+      "from": "LIGHT_EXPOSURE",
+      "to": "MITOCHONDRIAL_FUNCTION_ENDPOINTS",
+      "type": "DOSIMETRY_AND_BIOENERGETIC_ENDPOINTS_RECORDED_SEPARATELY",
+      "evidence_status": "SUPPORTED_BUT_LIMITED; ENDPOINT_SPECIFIC",
+      "from_node_id": "N001:NODE:LIGHT_EXPOSURE",
+      "to_node_ids": [
+        "N001:NODE:MITOCHONDRIAL_REDox_STATE",
+        "N001:NODE:ATP_POOL",
+        "N001:NODE:ATP_FLUX",
+        "N001:NODE:OXYGEN_CONSUMPTION_RATE",
+        "N001:NODE:MEMBRANE_POTENTIAL",
+        "N001:NODE:ROS"
+      ],
+      "validation_status": "METRIC_SEPARATION_REQUIRED",
+      "validation_notes": [
+        "Record wavelength, irradiance, fluence, pulse structure, exposure duration, sample temperature and tissue/cell model.",
+        "Do not use oxCCO as a direct proxy for ATP synthesis, OCR or metabolic benefit.",
+        "ATP concentration/pool, ATP production flux, OCR, respiratory capacity, membrane potential and ROS are distinct endpoints."
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "C",
+      "source_id": [
+        "SRC_PBM_UMBRELLA_2025",
+        "SRC_PBM_HUMAN_2026",
+        "SRC_PBM_TRANSLATION_2025"
+      ]
     }
   ],
   "global_constraints": [
