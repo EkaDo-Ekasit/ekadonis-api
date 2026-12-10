@@ -866,13 +866,13 @@
       "appended": true
     },
     {
-      "from": "LIGHT_EXPOSURE",
-      "to": "MTDNA_ORF_AND_NUMT_VALIDATION",
+      "from": "PHOTON_LIGHT_INPUT",
+      "to": "MDP_NUMT_ALIGNMENT_WORK_PACKAGE",
       "type": "EXPOSURE_CONTEXT_DOES_NOT_CHANGE_GENOMIC_ORF_VALIDATION",
       "evidence_status": "DESIGN_CONTEXT_ONLY; NO_GENOMIC_CAUSAL_CLAIM",
-      "from_node_id": "N001:NODE:LIGHT_EXPOSURE",
+      "from_node_id": "N001:NODE:PHOTON_LIGHT_INPUT",
       "to_node_ids": [
-        "N001:NODE:MTDNA_ORF_VALIDATION"
+        "N001:NODE:MDP_NUMT_ALIGNMENT_WORK_PACKAGE"
       ],
       "validation_status": "HOLD_NO_DIRECT_GENOMIC_EFFECT_CLAIM",
       "validation_notes": [
