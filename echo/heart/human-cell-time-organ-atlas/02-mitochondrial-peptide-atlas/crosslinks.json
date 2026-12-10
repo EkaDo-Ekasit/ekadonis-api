@@ -620,11 +620,11 @@
       "appended": true
     },
     {
-      "from": "PHOTOBIOMODULATION",
+      "from": "PHOTON_LIGHT_INPUT",
       "to": "HUMANIN_MOTS_C_SHLP1_SHLP6",
       "type": "PBM_TO_MDP_MODULATION_RESEARCH_QUESTION",
       "evidence_status": "UNKNOWN_HOLD",
-      "from_node_id": "N001:NODE:PHOTOBIOMODULATION",
+      "from_node_id": "N001:NODE:PHOTON_LIGHT_INPUT",
       "to_node_ids": [
         "N001:NODE:HUMANIN",
         "N001:NODE:MOTS_C",
