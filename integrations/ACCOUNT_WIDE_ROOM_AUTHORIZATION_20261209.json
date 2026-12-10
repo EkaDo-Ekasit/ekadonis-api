@@ -6,7 +6,7 @@
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
   "owner": "EkaDo-Ekasit",
-  "authorization": "All rooms may use all 17 registered providers for external discovery/search, authorized reads, internal analysis, source-cited synthesis and approved knowledge routing.",
+  "authorization": "All rooms may use the registered eligible providers for external discovery/search, authorized reads, internal analysis, source-cited synthesis and approved knowledge routing. Health is registered separately as a restricted user-directed lane and is not granted to general room subscriptions.",
   "providers": [
     "gmail",
     "outlook",
@@ -24,7 +24,9 @@
     "public_equity_investing",
     "booking",
     "trip_com",
-    "product_design"
+    "product_design",
+    "canva",
+    "health"
   ],
   "room_scope": "All existing and future rooms after policy adoption and verified room inventory.",
   "default_access": "READ_AND_ANALYZE",
@@ -39,7 +41,8 @@
     "No production database/schema mutation",
     "No secrets export or credential storage in Git",
     "No deployment or production promotion",
-    "No bulk copying private mail, health, finance or travel data"
+    "No bulk copying private mail, health, finance or travel data",
+    "Health records remain isolated; no identifiable Health data is copied into general rooms, external research feeds or GitHub."
   ],
   "account_inventory": {
     "repositories_found": 176,
@@ -97,7 +100,7 @@
       "note": "Four core repositories are tracked outside the numbered readme-only batches and have separate content review records; this does not mean all 176 received L3/L4 review."
     }
   },
-  "lineage": "Append-only authorization addendum; does not replace earlier provider or room records.",
+  "lineage": "Append-only addendum 2026-12-10: Canva added to eligible room provider list; Health registered as restricted user-directed lane, excluded from general room grants.",
   "account_inventory_discrepancy": {
     "earlier_listing_endpoint": "page_size=100 returned 100; page_offset=100 returned 0",
     "reconciled_search": "page 1=100; page 2=76; page 3=0",
