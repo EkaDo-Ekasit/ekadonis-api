@@ -1029,11 +1029,11 @@
       "appended": true
     },
     {
-      "from": "MDP_SIGNALING",
+      "from": "MITOCHONDRIAL_DERIVED_PEPTIDES",
       "to": "EXTRACELLULAR_VESICLE_CARGO",
       "type": "EV_CARGO_REQUIRES_DIRECT_CHARACTERIZATION",
       "evidence_status": "UNKNOWN_HOLD",
-      "from_node_id": "N001:NODE:MDP_SIGNALING",
+      "from_node_id": "N001:NODE:MITOCHONDRIAL_DERIVED_PEPTIDES",
       "to_node_ids": [
         "N001:NODE:EXTRACELLULAR_VESICLE",
         "N001:NODE:EXOSOME"
