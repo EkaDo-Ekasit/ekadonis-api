@@ -618,6 +618,37 @@
         "No primary organ assays or measured multi-organ time series were supplied by this update."
       ],
       "appended": true
+    },
+    {
+      "from": "PHOTOBIOMODULATION",
+      "to": "HUMANIN_MOTS_C_SHLP1_SHLP6",
+      "type": "PBM_TO_MDP_MODULATION_RESEARCH_QUESTION",
+      "evidence_status": "UNKNOWN_HOLD",
+      "from_node_id": "N001:NODE:PHOTOBIOMODULATION",
+      "to_node_ids": [
+        "N001:NODE:HUMANIN",
+        "N001:NODE:MOTS_C",
+        "N001:NODE:SHLP1",
+        "N001:NODE:SHLP2",
+        "N001:NODE:SHLP3",
+        "N001:NODE:SHLP4",
+        "N001:NODE:SHLP5",
+        "N001:NODE:SHLP6"
+      ],
+      "validation_status": "UNKNOWN_HOLD_DIRECT_PEPTIDE_SPECIFIC_EVIDENCE_REQUIRED",
+      "validation_notes": [
+        "No direct evidence has been established here that PBM changes endogenous Humanin, MOTS-c or any individual SHLP abundance, secretion or signaling.",
+        "Keep each peptide separate; require validated orthogonal peptide identification, defined model/species/tissue, matched sham/control exposure, dosimetry and time course.",
+        "SHLP5 assay-specificity hold remains unchanged."
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "U",
+      "source_id": [
+        "SRC_PBM_UMBRELLA_2025",
+        "SRC_PBM_HUMAN_2026",
+        "SRC_SHLP_2016",
+        "SRC_MOTS_C_2015"
+      ]
     }
   ],
   "global_constraints": [
