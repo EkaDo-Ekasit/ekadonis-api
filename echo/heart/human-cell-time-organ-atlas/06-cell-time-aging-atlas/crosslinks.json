@@ -712,14 +712,14 @@
       "appended": true
     },
     {
-      "from": "LIGHT_DARK_CYCLE",
+      "from": "PHOTON_LIGHT_INPUT",
       "to": "CIRCADIAN_TIME",
       "type": "EXPOSURE_AND_COLLECTION_TEMPORAL_CONTEXT",
       "evidence_status": "SUPPORTED_AS_TEMPORAL_CONTEXT; NO_ENERGY_CAUSATION",
-      "from_node_id": "N001:NODE:LIGHT_DARK_CYCLE",
+      "from_node_id": "N001:NODE:PHOTON_LIGHT_INPUT",
       "to_node_ids": [
         "N001:NODE:CIRCADIAN_TIME",
-        "N001:NODE:METABOLIC_TIME"
+        "N001:NODE:LIGHT_DARK_CYCLE"
       ],
       "validation_status": "RECORD_TEMPORAL_COVARIATES",
       "validation_notes": [
