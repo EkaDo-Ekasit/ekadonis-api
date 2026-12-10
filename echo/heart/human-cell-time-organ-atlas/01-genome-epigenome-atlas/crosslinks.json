@@ -864,6 +864,27 @@
         "No primary organ assays or measured multi-organ time series were supplied by this update."
       ],
       "appended": true
+    },
+    {
+      "from": "LIGHT_EXPOSURE",
+      "to": "MTDNA_ORF_AND_NUMT_VALIDATION",
+      "type": "EXPOSURE_CONTEXT_DOES_NOT_CHANGE_GENOMIC_ORF_VALIDATION",
+      "evidence_status": "DESIGN_CONTEXT_ONLY; NO_GENOMIC_CAUSAL_CLAIM",
+      "from_node_id": "N001:NODE:LIGHT_EXPOSURE",
+      "to_node_ids": [
+        "N001:NODE:MTDNA_ORF_VALIDATION"
+      ],
+      "validation_status": "HOLD_NO_DIRECT_GENOMIC_EFFECT_CLAIM",
+      "validation_notes": [
+        "PBM exposure is an experimental context variable. It does not alter the reference sequence, prove translation, or replace mtDNA/NUMT/MTRNR2L alignment validation.",
+        "Keep wavelength, irradiance, fluence, tissue and exposure timing in the experimental metadata, not as a genomic annotation."
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "U",
+      "source_id": [
+        "SRC_PBM_UMBRELLA_2025",
+        "SRC_PBM_TRANSLATION_2025"
+      ]
     }
   ],
   "global_constraints": [
