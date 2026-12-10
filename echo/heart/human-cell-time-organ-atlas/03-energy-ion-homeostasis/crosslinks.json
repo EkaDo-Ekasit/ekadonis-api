@@ -1237,18 +1237,16 @@
       "appended": true
     },
     {
-      "from": "LIGHT_EXPOSURE",
+      "from": "PHOTON_LIGHT_INPUT",
       "to": "MITOCHONDRIAL_FUNCTION_ENDPOINTS",
       "type": "DOSIMETRY_AND_BIOENERGETIC_ENDPOINTS_RECORDED_SEPARATELY",
       "evidence_status": "SUPPORTED_BUT_LIMITED; ENDPOINT_SPECIFIC",
-      "from_node_id": "N001:NODE:LIGHT_EXPOSURE",
+      "from_node_id": "N001:NODE:PHOTON_LIGHT_INPUT",
       "to_node_ids": [
-        "N001:NODE:MITOCHONDRIAL_REDox_STATE",
-        "N001:NODE:ATP_POOL",
-        "N001:NODE:ATP_FLUX",
-        "N001:NODE:OXYGEN_CONSUMPTION_RATE",
-        "N001:NODE:MEMBRANE_POTENTIAL",
-        "N001:NODE:ROS"
+        "N001:NODE:MITOCHONDRIAL_FUNCTION",
+        "N001:NODE:ATP",
+        "N001:NODE:OXYGEN",
+        "N001:NODE:MEMBRANE_POTENTIAL"
       ],
       "validation_status": "METRIC_SEPARATION_REQUIRED",
       "validation_notes": [
