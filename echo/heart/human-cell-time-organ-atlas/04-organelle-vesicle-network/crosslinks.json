@@ -1027,6 +1027,28 @@
         "No primary organ assays or measured multi-organ time series were supplied by this update."
       ],
       "appended": true
+    },
+    {
+      "from": "MDP_SIGNALING",
+      "to": "EXTRACELLULAR_VESICLE_CARGO",
+      "type": "EV_CARGO_REQUIRES_DIRECT_CHARACTERIZATION",
+      "evidence_status": "UNKNOWN_HOLD",
+      "from_node_id": "N001:NODE:MDP_SIGNALING",
+      "to_node_ids": [
+        "N001:NODE:EXTRACELLULAR_VESICLE",
+        "N001:NODE:EXOSOME"
+      ],
+      "validation_status": "HOLD_UNTIL_MISEV_ALIGNED_EVIDENCE",
+      "validation_notes": [
+        "Circulating peptide detection does not establish EV association or exosome cargo.",
+        "Require EV separation, particle characterization, purity/contamination controls, orthogonal cargo evidence and biogenesis evidence when exosome identity is claimed."
+      ],
+      "global_registry_path": "../GLOBAL_CROSS_ROOM_REGISTRY.json",
+      "evidence_grade": "U",
+      "source_id": [
+        "SRC_MISEV2023_PBM_LINK",
+        "SRC_SHLP_2016"
+      ]
     }
   ],
   "global_constraints": [
