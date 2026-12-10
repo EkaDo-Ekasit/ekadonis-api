@@ -1011,13 +1011,13 @@
       "appended": true
     },
     {
-      "from": "PHOTOBIOMODULATION",
-      "to": "ORGAN_SIGNAL_NETWORK",
+      "from": "PHOTON_LIGHT_INPUT",
+      "to": "MITOCHONDRIAL_DERIVED_PEPTIDES",
       "type": "TISSUE_SPECIFIC_SIGNALING_HYPOTHESIS",
       "evidence_status": "UNKNOWN_HOLD",
-      "from_node_id": "N001:NODE:PHOTOBIOMODULATION",
+      "from_node_id": "N001:NODE:PHOTON_LIGHT_INPUT",
       "to_node_ids": [
-        "N001:NODE:ORGAN_SIGNAL_NETWORK"
+        "N001:NODE:MITOCHONDRIAL_DERIVED_PEPTIDES"
       ],
       "validation_status": "HOLD_REQUIRES_TISSUE_SPECIFIC_PRIMARY_EVIDENCE",
       "validation_notes": [
