@@ -8,7 +8,7 @@
 
 ## Purpose
 
-Create a common, auditable adapter contract for the 17 named providers and the six currently defined Human Mito/Organ/Cell-Time Atlas rooms. This is a routing and governance blueprint, not a claim that every third-party account has been connected to GitHub or that every repository has been changed.
+Create a common, auditable adapter contract for the 19 registered provider IDs and the six currently defined Human Mito/Organ/Cell-Time Atlas rooms. This is a routing and governance blueprint, not a claim that every third-party account has been connected to GitHub or that every repository has been changed.
 
 ## Architecture
 
@@ -89,3 +89,10 @@ This is an architecture artifact only. No webhook, new provider connection, Supa
 ## Account-wide connector reconciliation (2026-12-10)
 
 See [ACCOUNT_WIDE_CONNECTOR_RECONCILIATION_20261210.md](./ACCOUNT_WIDE_CONNECTOR_RECONCILIATION_20261210.md) for the latest session-observed connector surface, historical repository-count reconciliation, known room coverage, Issues-versus-Discussions boundary, and staged account-wide rollout gates. This is an append-only observation, not proof of live synchronization or full account-wide adoption.
+
+
+## Provider registry addendum — Canva and Health (2026-12-10)
+
+The machine-readable registry now includes Canva and Health as appended provider IDs. Canva is included in the eligible general room provider list, subject to actual connector capability and workspace authorization. Health is registered separately as a restricted user-directed lane and is intentionally excluded from general room grants. No Health records were queried for this integration task, and no identifiable Health data may be copied into GitHub or general rooms.
+
+See [PROVIDER_REGISTRY_ADDENDUM_CANVA_HEALTH_20261210.md](./PROVIDER_REGISTRY_ADDENDUM_CANVA_HEALTH_20261210.md). This is a feature-branch registry update only; no new provider OAuth scopes, server-side adapters, webhooks, or live synchronization were activated.
