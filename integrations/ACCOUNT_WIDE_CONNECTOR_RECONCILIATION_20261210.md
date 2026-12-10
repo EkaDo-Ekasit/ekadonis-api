@@ -23,9 +23,10 @@ Historical snapshots must remain distinct:
 | PR #102 baseline | 176 | Earlier ID-based account inventory |
 | Update-Hub PR #26 RUN022 | 177 | Later inventory snapshot |
 | Update-Hub PR #26 RUN023 | 178 | Latest inventory snapshot described in the Update-Hub PR body on 2026-12-09; 171 private, 7 public, 0 archived |
-| This 2026-12-10 connector-session probe | 100 returned; offset 100 returned 0 | Endpoint-specific listing result; not a fresh complete account inventory |
+| This 2026-12-10 first listing endpoint | 100 returned; offset 100 returned 0 | Endpoint-specific listing result; incomplete by itself |
+| This 2026-12-10 paginated repository search | 100, 78, 0; 178 unique IDs | Freshly reconciled account inventory for this search scope |
 
-RUN023 identifies the added repository `EkaDo-Ekasit/NEBULA-N-001-Global-Registry-Closure` (ID `1490103700`) as L0/L1 checked with deeper review pending. The 178 count is the latest reconciled historical snapshot available to this review, not a newly revalidated count for 2026-12-10.
+RUN023 identifies the added repository `EkaDo-Ekasit/NEBULA-N-001-Global-Registry-Closure` (ID `1490103700`) as L0/L1 checked with deeper review pending. A fresh paginated GitHub repository search in this session returned pages of 100, 78, and 0 results; de-duplication by repository ID confirmed 178 unique repositories. Visibility observed: 171 private, 7 public, 0 other/unknown; archived: 0. This validates the 178 total for this search scope on 2026-12-10; the prior RUN023 snapshot remains preserved as a historical record.
 
 **Adoption status:** PR #102 records one repository with the Room Bus policy and the remainder requiring individual review/adoption. No mass repository edits were performed in this run. Do not infer that every repository contains a room or discussion board.
 
