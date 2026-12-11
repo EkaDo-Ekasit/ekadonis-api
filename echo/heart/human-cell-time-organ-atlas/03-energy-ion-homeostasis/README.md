@@ -18,3 +18,17 @@ Use stable uppercase IDs. Each relationship must state its type, evidence refere
 
 ## Parent index
 [Six-room architecture](../SIX_ROOM_ARCHITECTURE.md)
+
+
+## RUN023 — Whole-organism Symphony
+
+- [Audit and map](../../ORGAN_SYSTEM_SYMPHONY_AUDIT_RUN023_2026-12-09.md)
+- Energy and ion homeostasis: connect glycolysis/TCA/OXPHOS, ATP/ADP/AMP, phosphate, redox, O2, ROS, H+, Na+, K+ and Ca2+ to contraction, SERCA and Na+/K+-ATPase with compartment and assay context.
+- Do not infer causality from association; unresolved or source-less edges remain PENDING/HOLD.
+
+
+## RUN023 — Whole-organism Symphony
+
+- [Audit and map](../../ORGAN_SYSTEM_SYMPHONY_AUDIT_RUN023_2026-12-09.md)
+- Energy/ion role: connect glycolysis/TCA/OXPHOS, ATP/ADP/AMP, phosphate, redox, O2, ROS, H+, Na+, K+ and Ca2+ to contraction, SERCA and Na+/K+-ATPase with compartment and assay context.
+- Unresolved or source-less edges remain PENDING/HOLD.

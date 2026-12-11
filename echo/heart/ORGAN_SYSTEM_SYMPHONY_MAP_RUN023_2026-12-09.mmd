@@ -1,0 +1,90 @@
+flowchart TB
+  subgraph BODY["WHOLE ORGANISM — bidirectional homeostasis"]
+    BRAIN["Brain / autonomic / baroreflex"]
+    LUNG["Lungs / gas exchange"]
+    KIDNEY["Kidneys / fluid-electrolyte / RAAS"]
+    LIVER["Liver / substrate & acute-phase proteins"]
+    GUT["Gut / nutrients / microbiome"]
+    BONE["Bone / osteocyte FGF23"]
+    MUSCLE["Skeletal muscle / myokines"]
+    ADIPOSE["Adipose / adipokines"]
+    IMMUNE["Immune + lymphatic / inflammation & clearance"]
+    HEART["HEART — living organ"]
+  end
+
+  subgraph HEARTCELL["HEART TISSUES & CELLS"]
+    MYO["Cardiomyocytes / sarcomere"]
+    ENDOC["Endocardial & endothelial cells"]
+    FIB["Fibroblast / stromal cells"]
+    COND["Pacemaker & conduction cells"]
+    VASC["Coronary microvasculature"]
+    HEART --> MYO
+    HEART --> ENDOC
+    HEART --> FIB
+    HEART --> COND
+    HEART --> VASC
+  end
+
+  subgraph CELLENERGY["CELLULAR ENERGY & ORGANELLES"]
+    MITO["Mitochondria / OXPHOS / redox"]
+    GLY["Glycolysis / substrate flexibility"]
+    ATP["ATP ↔ ADP / phosphate"]
+    CK["Phosphocreatine ↔ creatine kinase buffer"]
+    CA["Ca2+ handling / SERCA"]
+    NAK["Na+/K+-ATPase"]
+    MAM["ER–mitochondria contact (MAM)"]
+    LYS["Lysosome / autophagy / mitophagy"]
+    ROS["ROS / stress response"]
+    MYO --> MITO
+    MYO --> GLY
+    MITO --> ATP
+    GLY --> ATP
+    ATP --> CK
+    ATP --> CA
+    ATP --> NAK
+    MAM <--> MITO
+    LYS <--> MITO
+    MITO --> ROS
+    ROS --> HEART
+  end
+
+  BRAIN <--> HEART
+  LUNG <--> HEART
+  KIDNEY <--> HEART
+  LIVER <--> HEART
+  GUT <--> LIVER
+  GUT <--> HEART
+  BONE -->|"FGF23 endocrine signal"| KIDNEY
+  KIDNEY -->|"phosphate / vitamin D / volume feedback"| HEART
+  MUSCLE <--> HEART
+  ADIPOSE <--> HEART
+  IMMUNE <--> HEART
+  IMMUNE <--> ENDOC
+  LUNG -->|"O2 supply"| MITO
+  MITO -->|"CO2 / metabolic by-products via blood"| LUNG
+  LIVER -->|"glucose / fatty acids / ketones / lactate"| HEART
+  KIDNEY -->|"electrolyte & acid-base balance"| ATP
+  BRAIN -->|"sympathetic / parasympathetic"| COND
+  HEART -->|"ANP / BNP and cardiac factors"| KIDNEY
+  HEART -->|"perfusion / circulating factors"| BRAIN
+
+  subgraph GATES["SIX ATLAS ROOMS — evidence & provenance gates"]
+    R1["01 Genome / Epigenome"]
+    R2["02 Mitochondrial Peptides"]
+    R3["03 Energy / Ion Homeostasis"]
+    R4["04 Organelle / Vesicle"]
+    R5["05 Organ–Signal"]
+    R6["06 Cell Time / Aging"]
+    R1 --> R2
+    R2 --> R3
+    R3 --> R4
+    R4 --> R5
+    R5 --> R6
+    R6 --> R1
+  end
+  R1 -. "reference & regulatory evidence" .-> HEART
+  R2 -. "candidate peptide claims; origin gates" .-> MITO
+  R3 -. "ATP / ions / redox" .-> ATP
+  R4 -. "MAM / mitophagy / EV" .-> MAM
+  R5 -. "organ axes" .-> BODY
+  R6 -. "stage / phase / aging metadata" .-> BODY
