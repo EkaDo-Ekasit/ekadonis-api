@@ -18,3 +18,10 @@ Use stable uppercase IDs. Each relationship must state its type, evidence refere
 
 ## Parent index
 [Six-room architecture](../SIX_ROOM_ARCHITECTURE.md)
+
+
+## RUN022 — Living Heart Organism Cross-Link
+
+- [Organism-first living heart synthesis](../../LIVING_HEART_ORGANISM_INTEGRATION_RUN022_2026-12-09.md)
+- Room role in the living-heart model: mitochondrial genome and peptide-origin evidence; unresolved ORFs remain HOLD.
+- References do not establish causality by themselves; attach source, species, tissue, stage, assay and evidence grade.
