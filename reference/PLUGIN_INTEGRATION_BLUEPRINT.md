@@ -77,3 +77,24 @@ Use the issue linked from the integration registry as the shared discussion boar
 
 ## Current execution boundary
 This commit records the integration architecture and provider availability. It does not read private mailboxes, Slack messages, calendars, financial accounts or flight itineraries. It does not connect Spotify, create Supabase infrastructure, or deploy Vercel.
+
+
+## Current session update — 2026-12-11
+
+The original 2026-12-08 provider states above are preserved as the earlier baseline. Current session observations are appended in `reference/PLUGIN_INTEGRATION_REGISTRY.json` and supersede the baseline only for the stated observation date.
+
+- Supabase is now connected in ChatGPT; the `umbilical-nexus-control-plane` project is ACTIVE_HEALTHY in ap-southeast-1. Three migrations exist; no development branch exists. The Life-Time migration has not been applied. A development-branch quote of USD 0.01344/hour is pending explicit user approval.
+- Slack and Vercel connection actions have been presented, but user connection remains pending.
+- Binance public Spot data has a local read-only adapter in the Module 42 repository; this is not a connected exchange account and has no trading or wallet methods.
+- Skyscanner partner API access requires commercial approval. Trip.com connectivity requires partner onboarding and PCI/PII review.
+- Spotify requires OAuth for user data. Apple Music requires a developer token and user authorization for private library access.
+- Booking.com tools are available for research; account authorization is unverified. Data tools are available. Product Design full workflow requires Work Mode.
+- GitHub Issues remain the operational discussion board because native Discussions operations are not exposed by the current GitHub tool surface.
+
+## Module 42 Life-Time cross-room bridge
+
+A metadata-only reference to Module 42's Life Code × Time Code engine was appended to all six room crosslink files. Each entry is explicitly structural and not a biological or causal claim. The new bridge document is `reference/MODULE42_LIFE_TIME_CROSSROOM_BRIDGE.md`.
+
+The six rooms retain independent payloads. Only opaque references and temporal provenance policy are shared; no patient identifiers, raw laboratory results, maternal/fetal payloads or private health records are copied into this research atlas.
+
+See the account-wide board [NS-TC-000001 issue #1](https://github.com/EkaDo-Ekasit/NS-TC-000001-Unified-Digital-Time-Cell/issues/1), provider board [N001 issue #8](https://github.com/EkaDo-Ekasit/ekadonis-api/issues/8), and Module 42 [PR #9](https://github.com/EkaDo-Ekasit/Umbilical-Nexus-Control-Plane/pull/9).
