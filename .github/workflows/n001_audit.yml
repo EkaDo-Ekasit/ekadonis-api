@@ -12,9 +12,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out branch
-        uses: actions/checkout@v4
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
         with:
           python-version: "3.12"
       - name: Run unit tests
@@ -36,7 +36,7 @@ jobs:
             --output reports/npc/versionless-engine-${GITHUB_RUN_NUMBER}.json
           python -c "import json; d=json.load(open('reports/npc/versionless-engine-${GITHUB_RUN_NUMBER}.json')); assert d['policy'] == 'NO_VERSION'; assert all(x['status'] == 'ACCEPTED_LOCAL' for x in d['results']); assert d['execution_authorized'] is False and d['network_transmission'] is False and d['credentials_accessed'] is False and d['source_records_mutated'] is False"
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: "22"
       - name: Check device bridge syntax
@@ -94,7 +94,7 @@ jobs:
           python tools/audit_n001.py 2>&1 | tee reports/governance/audit-${GITHUB_RUN_NUMBER}.txt
       - name: Upload ESP32 build and governance report
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: n001-build-and-governance-${{ github.run_number }}
           path: |

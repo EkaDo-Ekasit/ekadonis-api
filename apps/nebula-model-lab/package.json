@@ -12,7 +12,7 @@
     "test": "node --test"
   },
   "dependencies": {
-    "@google/genai": "^2.34.0",
+    "@google/genai": "3.8.0",
     "express": "^4.21.2",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
@@ -22,5 +22,8 @@
     "@vitejs/plugin-react": "^4.3.4",
     "concurrently": "^9.1.2",
     "vite": "^6.1.0"
+  },
+  "engines": {
+    "node": ">=22"
   }
 }
