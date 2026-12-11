@@ -1,0 +1,18 @@
+{
+  "room": "05 05-organ-signal-network",
+  "relation": "RESEARCH_POINTER_NOT_CAUSAL_ASSERTION",
+  "canonical_module": "../../../../../research/mitochondria-vesicle-cell-time/N001_MAM_DYNAMIC_EQUILIBRIUM_NO_VERSION.md",
+  "structured_record": "../../../../../research/mitochondria-vesicle-cell-time/N001_MAM_DYNAMIC_EQUILIBRIUM.json",
+  "schema": "../../../../../research/mitochondria-vesicle-cell-time/N001_MAM_DYNAMIC_EQUILIBRIUM_SCHEMA.json",
+  "discussion_board": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/122",
+  "mdei_role": "cell/tissue-specific physiology and cardiac workload",
+  "evidence_status": "LITERATURE_CONTEXT; ROOM_SPECIFIC_VALIDATION_PENDING",
+  "guardrails": [
+    "SIMULATION_ONLY",
+    "NO_VERSION",
+    "ADD_MORE_NEVER_ERASE",
+    "NO_UNIVERSAL_OPTIMUM",
+    "NO_CAUSALITY_FROM_STRUCTURAL_LINK",
+    "NO_CLINICAL_VALIDATION_CLAIM"
+  ]
+}

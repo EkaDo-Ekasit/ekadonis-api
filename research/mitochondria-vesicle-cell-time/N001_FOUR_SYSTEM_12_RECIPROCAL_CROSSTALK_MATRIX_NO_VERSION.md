@@ -117,3 +117,8 @@ append-only correction.
 All 12 directed review entries are PENDING. This is a literature-grounded
 architecture and schema extension only. No experiment was run and no measured
 time-series data were supplied. No automatic cross-system approval is asserted.
+
+ 
+## Append-only local cellular energy mechanism pointer — 2026-12-09
+
+The HEART cardiomyocyte readout family may link to the proposed [MAM Dynamic Equilibrium module](N001_MAM_DYNAMIC_EQUILIBRIUM_NO_VERSION.md) for cell-local ER/SR–mitochondria geometry, Ca2+ transfer, ATP synthesis-rate and ATP Reserve Capacity. This is a cell/organelle mechanism pointer, not an additional inter-organ ATP transport edge. ATP is produced and consumed locally; lymph is not an ATP delivery route. Brain, kidney and lymphatic cell contexts require their own calibration and evidence; cardiac score functions must not be transferred across tissues. Discussion: https://github.com/EkaDo-Ekasit/ekadonis-api/issues/122.
