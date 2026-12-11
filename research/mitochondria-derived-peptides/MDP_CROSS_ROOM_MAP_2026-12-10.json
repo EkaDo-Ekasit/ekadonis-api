@@ -1,0 +1,321 @@
+{
+  "record_id": "N001-MDP-CROSS-ROOM-MAP-2026-12-10",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "status": "INITIAL_SYNTHESIS; NUMT_AND_SEQUENCE_AUDIT_PENDING",
+  "reference": {
+    "accession": "NC_012920.1",
+    "organism": "Homo sapiens",
+    "mt_rnr1_gene_id": 4549,
+    "mt_rnr2_gene_id": 4550
+  },
+  "canonical_candidate_set": {
+    "scope": "CONVENTIONAL_EIGHT_MDP_SET_NOT_EXHAUSTIVE",
+    "members": [
+      {
+        "id": "HUMANIN",
+        "aliases": [
+          "HN"
+        ],
+        "locus": "MT-RNR2",
+        "region": "16S rRNA",
+        "reported_lengths_aa": [
+          21,
+          24
+        ],
+        "evidence": "PRIMARY_DISCOVERY_AND_FOLLOWUP; TRANSLATION_CONTEXT_REQUIRES_REVIEW",
+        "grade": "B"
+      },
+      {
+        "id": "MOTS_C",
+        "aliases": [
+          "MOTS-c"
+        ],
+        "locus": "MT-RNR1",
+        "region": "12S rRNA",
+        "reported_lengths_aa": [
+          16
+        ],
+        "evidence": "PRIMARY_DISCOVERY; CYTOSOLIC_TRANSLATION_USING_STANDARD_CODE_PROPOSED",
+        "grade": "B"
+      },
+      {
+        "id": "SHLP1",
+        "aliases": [],
+        "locus": "MT-RNR2",
+        "region": "16S rRNA",
+        "reported_lengths_aa": [
+          24
+        ],
+        "evidence": "CANDIDATE_REPORTED; PEPTIDE_SPECIFIC VALIDATION REQUIRED",
+        "grade": "B"
+      },
+      {
+        "id": "SHLP2",
+        "aliases": [],
+        "locus": "MT-RNR2",
+        "region": "16S rRNA",
+        "reported_lengths_aa": [
+          26
+        ],
+        "evidence": "CANDIDATE_REPORTED; PEPTIDE_SPECIFIC VALIDATION REQUIRED",
+        "grade": "B"
+      },
+      {
+        "id": "SHLP3",
+        "aliases": [],
+        "locus": "MT-RNR2",
+        "region": "16S rRNA",
+        "reported_lengths_aa": [
+          38
+        ],
+        "evidence": "CANDIDATE_REPORTED; PEPTIDE_SPECIFIC VALIDATION REQUIRED",
+        "grade": "B"
+      },
+      {
+        "id": "SHLP4",
+        "aliases": [],
+        "locus": "MT-RNR2",
+        "region": "16S rRNA",
+        "reported_lengths_aa": [
+          26
+        ],
+        "evidence": "CANDIDATE_REPORTED; PEPTIDE_SPECIFIC VALIDATION REQUIRED",
+        "grade": "B"
+      },
+      {
+        "id": "SHLP5",
+        "aliases": [],
+        "locus": "MT-RNR2",
+        "region": "16S rRNA",
+        "reported_lengths_aa": [
+          24
+        ],
+        "evidence": "CANDIDATE_REPORTED; FOUNDATIONAL ANTIBODY SPECIFICITY LIMITATION",
+        "grade": "B"
+      },
+      {
+        "id": "SHLP6",
+        "aliases": [],
+        "locus": "MT-RNR2",
+        "region": "16S rRNA",
+        "reported_lengths_aa": [
+          20
+        ],
+        "evidence": "CANDIDATE_REPORTED; PEPTIDE_SPECIFIC VALIDATION REQUIRED",
+        "grade": "B"
+      }
+    ]
+  },
+  "expanded_candidate_policy": {
+    "status": "SEPARATE_REGISTRY_REQUIRED",
+    "examples": [
+      "GAU",
+      "OTHER_MTDNA_SORF_MICROPROTEINS"
+    ],
+    "rule": "Do not merge into canonical eight without primary source and sequence validation."
+  },
+  "evidence_states": [
+    "VERIFIED_PRIMARY",
+    "SUPPORTED_PRIMARY_MODEL_LIMITED",
+    "REVIEW_ONLY",
+    "HUMAN_OBSERVATIONAL",
+    "PRECLINICAL",
+    "HYPOTHESIS",
+    "DISPUTED",
+    "NOT_RUN",
+    "UNKNOWN_HOLD"
+  ],
+  "project_local_grade": {
+    "A": "Replicated direct human primary evidence for exact claim",
+    "B": "Direct primary experimental evidence with model/replication limits",
+    "C": "Review or indirect synthesis",
+    "D": "Hypothesis or weak indirect",
+    "U": "Unassessed"
+  },
+  "validation_gates": {
+    "orf_alignment": "NOT_RUN",
+    "numt_exclusion": "NOT_RUN",
+    "humanin_variant_reconciliation": "PENDING",
+    "mots_c_translation_compartment": "PRIMARY_MODEL_REPORTED; INDEPENDENT_REVIEW_PENDING",
+    "shlp5_assay_specificity": "HOLD_REVIEW",
+    "ev_exosome_cargo": "NOT_ESTABLISHED"
+  },
+  "room_links": [
+    {
+      "room": "01",
+      "name": "Genome & Epigenome Atlas",
+      "focus": [
+        "NC_012920.1",
+        "MT-RNR1",
+        "MT-RNR2",
+        "sORF",
+        "strand",
+        "genetic_code",
+        "NUMT",
+        "MTRNR2L"
+      ]
+    },
+    {
+      "room": "02",
+      "name": "Mitochondrial Peptide Atlas",
+      "focus": [
+        "HUMANIN",
+        "MOTS_C",
+        "SHLP1",
+        "SHLP2",
+        "SHLP3",
+        "SHLP4",
+        "SHLP5",
+        "SHLP6",
+        "sequence",
+        "translation",
+        "assay"
+      ]
+    },
+    {
+      "room": "03",
+      "name": "Energy & Ion Homeostasis",
+      "focus": [
+        "AMPK",
+        "folate_cycle",
+        "purine_synthesis",
+        "glucose",
+        "insulin_sensitivity",
+        "ROS",
+        "ATP_ADP_AMP",
+        "Ca2+"
+      ]
+    },
+    {
+      "room": "04",
+      "name": "Organelle & Vesicle Network",
+      "focus": [
+        "mitochondrial_retrograde_signaling",
+        "cytosol",
+        "nucleus",
+        "secretion",
+        "extracellular_vesicle",
+        "exosome_biogenesis",
+        "MISEV"
+      ]
+    },
+    {
+      "room": "05",
+      "name": "Organ–Signal Network",
+      "focus": [
+        "skeletal_muscle",
+        "brain",
+        "heart",
+        "liver",
+        "kidney",
+        "adipose",
+        "retina",
+        "species_cell_type"
+      ]
+    },
+    {
+      "room": "06",
+      "name": "Cell Time & Aging Atlas",
+      "focus": [
+        "chronological_age",
+        "circadian_phase",
+        "collection_time",
+        "feeding",
+        "exercise",
+        "stress",
+        "longitudinal_vs_cross_sectional"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "SRC_HUMANIN_PNAS_2001",
+      "doi": "10.1073/pnas.101133498",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC33469/",
+      "type": "PRIMARY_STUDY",
+      "supports": [
+        "Humanin functional screen and neuroprotective cell model"
+      ]
+    },
+    {
+      "id": "SRC_MOTS_C_CELL_METAB_2015",
+      "doi": "10.1016/j.cmet.2015.02.009",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4350682/",
+      "type": "PRIMARY_STUDY",
+      "supports": [
+        "MOTS-c sORF in MT-RNR1; 16-aa peptide; metabolic model; cytosolic translation model"
+      ]
+    },
+    {
+      "id": "SRC_SHLP_AGING_2016",
+      "doi": "10.18632/aging.100943",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4925829/",
+      "type": "PRIMARY_STUDY",
+      "supports": [
+        "SHLP1-6 candidate set and peptide-specific in vitro/animal findings"
+      ]
+    },
+    {
+      "id": "SRC_MDP_JCI_2022",
+      "doi": "10.1172/JCI158449",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9057581/",
+      "type": "REVIEW",
+      "supports": [
+        "MDP overview and aging/healthspan context"
+      ]
+    },
+    {
+      "id": "SRC_MDP_REVIEW_2024",
+      "doi": "10.1016/j.peptides.2023.171147",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10838678/",
+      "type": "REVIEW",
+      "supports": [
+        "Core eight MDP candidates and mtDNA locus mapping"
+      ]
+    },
+    {
+      "id": "SRC_MDP_MICROPROTEINS_2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11794013/",
+      "type": "REVIEW",
+      "supports": [
+        "Expanded mtDNA microprotein candidate landscape; Gau as distinct candidate"
+      ]
+    },
+    {
+      "id": "SRC_NCBI_MT_RNR1",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/4549",
+      "type": "REFERENCE_DATABASE",
+      "supports": [
+        "MT-RNR1 gene record"
+      ]
+    },
+    {
+      "id": "SRC_NCBI_MT_RNR2",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/4550",
+      "type": "REFERENCE_DATABASE",
+      "supports": [
+        "MT-RNR2 gene record"
+      ]
+    },
+    {
+      "id": "SRC_NCBI_MT_REFERENCE",
+      "url": "https://www.ncbi.nlm.nih.gov/nuccore/NC_012920",
+      "type": "REFERENCE_SEQUENCE",
+      "supports": [
+        "Human mitochondrial reference accession"
+      ]
+    }
+  ],
+  "guardrails": [
+    "ASSOCIATION_NOT_CAUSATION",
+    "PRECLINICAL_NOT_CLINICAL",
+    "MTDNA_ENCODED_NOT_EQUAL_MITOCHONDRIAL_TRANSLATION",
+    "MDP_SIGNALING_NOT_DIRECT_ATP_SYNTHESIS",
+    "PLASMA_DETECTION_NOT_EXOSOME_CARGO",
+    "SPECIES_FIREWALL",
+    "NO_PATIENT_DATA",
+    "NO_CLINICAL_OR_SELF_ADMINISTRATION_GUIDANCE"
+  ]
+}
