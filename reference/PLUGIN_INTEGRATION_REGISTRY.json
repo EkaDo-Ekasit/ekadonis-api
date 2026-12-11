@@ -6,7 +6,7 @@
   "repository": "EkaDo-Ekasit/ekadonis-api",
   "branch": "n001-bridge-live",
   "purpose": "Provider capability inventory and safe integration blueprint for every registered room and the GitHub discussion board.",
-  "status": "SCAFFOLD_COMMITTED; PROVIDER_ACTIONS_NOT_RUN_UNLESS_EXPLICITLY_NOTED",
+  "status": "BASELINE_PRESERVED; CURRENT_SESSION_OBSERVATIONS_APPENDED; MODULE42_CROSSROOM_BRIDGE_ADDED; PROVIDER_ACTIONS_PENDING",
   "architecture": {
     "stages": [
       "INTERNAL_ARCHIVE_DISCOVERY",
@@ -230,12 +230,148 @@
     "echo/heart/human-cell-time-organ-atlas/03-energy-ion-homeostasis/crosslinks.json",
     "echo/heart/human-cell-time-organ-atlas/04-organelle-vesicle-network/crosslinks.json",
     "echo/heart/human-cell-time-organ-atlas/05-organ-signal-network/crosslinks.json",
-    "echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas/crosslinks.json"
+    "echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas/crosslinks.json",
+    "reference/MODULE42_LIFE_TIME_CROSSROOM_BRIDGE.md",
+    "https://github.com/EkaDo-Ekasit/Umbilical-Nexus-Control-Plane/pull/9",
+    "https://github.com/EkaDo-Ekasit/Umbilical-Nexus-Control-Plane/issues/10"
   ],
   "status_notes": [
     "This commit creates repository-side integration metadata and workflow design, not external account connections.",
     "Supabase and Vercel remain unprovisioned because no matching project was found.",
     "Spotify adapter remains unavailable in the current tool catalog.",
     "No email, Slack message, calendar event, trade, flight booking, Supabase mutation, or Vercel deployment was executed."
+  ],
+  "current_session_observations": {
+    "observed_on": "2026-12-11",
+    "source": "Current ChatGPT tool surface, connected GitHub/Supabase tools, provider plugin discovery and official provider documentation",
+    "policy": "READ_ONLY_BY_DEFAULT; NO_PATIENT_PAYLOADS_TO_GENERAL_SERVICES",
+    "observations": [
+      {
+        "id": "GITHUB",
+        "state": "CONNECTED_TOOL_AVAILABLE",
+        "scope": "One repository branch and linked issues were updated; 100 accessible repositories were enumerated; no broad repository fan-out. Native GitHub Discussions operations are not exposed by current connector; use Issues as board."
+      },
+      {
+        "id": "GMAIL",
+        "state": "TOOL_AVAILABLE_ACCOUNT_SCOPE_NOT_INDEPENDENTLY_VERIFIED",
+        "scope": "Requested messages only; no mailbox-wide import or send."
+      },
+      {
+        "id": "OUTLOOK_EMAIL",
+        "state": "TOOL_AVAILABLE_ACCOUNT_SCOPE_NOT_INDEPENDENTLY_VERIFIED",
+        "scope": "Requested messages only; no mailbox-wide import or send."
+      },
+      {
+        "id": "GOOGLE_CALENDAR",
+        "state": "TOOL_AVAILABLE_ACCOUNT_SCOPE_NOT_INDEPENDENTLY_VERIFIED",
+        "scope": "Requested events only; no event writes."
+      },
+      {
+        "id": "OUTLOOK_CALENDAR",
+        "state": "PLUGIN_AVAILABLE_NOT_CONNECTED",
+        "scope": "No access until connected."
+      },
+      {
+        "id": "SLACK",
+        "state": "CONNECTION_SUGGESTED_PENDING_USER_ACTION",
+        "scope": "No workspace reads or writes performed."
+      },
+      {
+        "id": "VERCEL",
+        "state": "CONNECTION_SUGGESTED_PENDING_USER_ACTION",
+        "scope": "No project link, token access or deployment performed."
+      },
+      {
+        "id": "SUPABASE",
+        "state": "CONNECTED_PROJECT_ACTIVE_HEALTHY",
+        "scope": "Project umbilical-nexus-control-plane in ap-southeast-1; 3 migrations; no development branches; no schema migration applied. Dev branch quote USD 0.01344/hour pending explicit approval."
+      },
+      {
+        "id": "BINANCE",
+        "state": "LOCAL_PUBLIC_MARKET_DATA_ADAPTER_AVAILABLE_NOT_LIVE_VERIFIED",
+        "scope": "Public Spot server time and ticker only; no account, user-data, wallet, order or trading actions."
+      },
+      {
+        "id": "SKYSCANNER",
+        "state": "NO_CURRENT_CHAT_CONNECTOR; PARTNER_API_REQUIRES_COMMERCIAL_APPROVAL",
+        "scope": "Public research only; no partner key or booking."
+      },
+      {
+        "id": "FLIGHT_NETWORK",
+        "state": "NO_CURRENT_CHAT_CONNECTOR_FOUND",
+        "scope": "No account or booking access."
+      },
+      {
+        "id": "APPLE_MUSIC",
+        "state": "NO_CURRENT_CHAT_CONNECTOR_FOUND; DEVELOPER_TOKEN_AND_USER_AUTH_REQUIRED_FOR_PRIVATE_LIBRARY",
+        "scope": "No catalog/user library operation performed."
+      },
+      {
+        "id": "SPOTIFY",
+        "state": "NO_CURRENT_CHAT_CONNECTOR_FOUND; OAUTH_REQUIRED_FOR_USER_DATA",
+        "scope": "No playlist or playback access."
+      },
+      {
+        "id": "TRIP_COM",
+        "state": "NO_CURRENT_CHAT_CONNECTOR_FOUND; PARTNER_ONBOARDING_AND_PCI_PII_REVIEW_REQUIRED",
+        "scope": "No reservation/account access."
+      },
+      {
+        "id": "BOOKING_COM",
+        "state": "BOOKING_TOOLS_AVAILABLE_ACCOUNT_AUTH_UNVERIFIED",
+        "scope": "Research only; no booking."
+      },
+      {
+        "id": "DATA",
+        "state": "DATA_TOOLS_AVAILABLE",
+        "scope": "No private dataset imported."
+      },
+      {
+        "id": "PRODUCT_DESIGN",
+        "state": "SKILL_AVAILABLE_WORK_MODE_REQUIRED_FOR_FULL_WORKFLOW",
+        "scope": "No prototype build or publish in standard chat."
+      },
+      {
+        "id": "PUBLIC_EQUITY_INVESTING",
+        "state": "NO_DEDICATED_BROKERAGE_CONNECTOR",
+        "scope": "Public-market research only; no account import or trading."
+      },
+      {
+        "id": "CANVA",
+        "state": "DESIGN_TOOLS_AVAILABLE_ACCOUNT_AUTH_UNVERIFIED",
+        "scope": "No design published."
+      },
+      {
+        "id": "MODULE_42_LIFE_TIME",
+        "state": "STRUCTURAL_REFERENCE_ADDED_TO_SIX_ROOMS",
+        "scope": "Opaque references and timestamp provenance only; no patient payloads or causal claims."
+      }
+    ]
+  },
+  "related_boards": [
+    {
+      "repository": "EkaDo-Ekasit/NS-TC-000001-Unified-Digital-Time-Cell",
+      "issue": 1,
+      "url": "https://github.com/EkaDo-Ekasit/NS-TC-000001-Unified-Digital-Time-Cell/issues/1",
+      "role": "Account-wide migration and integration master board"
+    },
+    {
+      "repository": "EkaDo-Ekasit/ekadonis-api",
+      "issue": 8,
+      "url": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/8",
+      "role": "N001 provider registry and six-room intake board"
+    },
+    {
+      "repository": "EkaDo-Ekasit/ekadonis-api",
+      "issue": 140,
+      "url": "https://github.com/EkaDo-Ekasit/ekadonis-api/issues/140",
+      "role": "MDP/SHLP six-room evidence exchange"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Umbilical-Nexus-Control-Plane",
+      "issue": 10,
+      "url": "https://github.com/EkaDo-Ekasit/Umbilical-Nexus-Control-Plane/issues/10",
+      "role": "Module 42 and integration rollout issue"
+    }
   ]
 }
