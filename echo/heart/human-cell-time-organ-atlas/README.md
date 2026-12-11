@@ -53,3 +53,7 @@ Original owner payload is retained in the initial event record. Additions must b
 ## Scope of this GitHub update
 
 This commit creates a dedicated atlas room on `n001-bridge-live`. It does not rewrite every unrelated repository room, deploy a service, start a biological process, modify Supabase, send external messages, or change `main`.
+
+## NOAH CYCLE preservation cross-reference
+
+NOAH CYCLE provides a simulation-only portable preservation envelope for independently identified research capsules. Each of the six Atlas room READMEs has an additive pointer to the NOAH synthesis and routing register. The room references do not create biological causal links, patient-data flows, active subscriptions, inherited permissions or automatic writes. See [NOAH Biblical and Historical Synthesis](../../../portable/noah/research/NOAH_BIBLICAL_SYNTHESIS_NO_VERSION.md) and [NOAH Cross-Room Routing Register](../../../portable/noah/rooms/NOAH_CROSS_ROOM_ROUTING_NO_VERSION.json).

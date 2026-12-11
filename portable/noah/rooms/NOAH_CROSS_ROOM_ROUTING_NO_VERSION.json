@@ -1,0 +1,93 @@
+{
+  "id": "N001-NOAH-CROSS-ROOM-ROUTING",
+  "version": "NO_VERSION",
+  "status": "ROUTING_PROPOSAL_ONLY",
+  "automatic_fanout": false,
+  "noah_rooms": [
+    {
+      "id": "M01",
+      "name": "Space Station Survival",
+      "purpose": "resilience_continuity_recovery",
+      "status": "PROPOSAL_ONLY"
+    },
+    {
+      "id": "M02",
+      "name": "STARLIGHT ONE",
+      "purpose": "observation_signal_monitoring",
+      "status": "PROPOSAL_ONLY"
+    },
+    {
+      "id": "M03",
+      "name": "NEBULA BRAIN",
+      "purpose": "knowledge_synthesis_memory",
+      "status": "PROPOSAL_ONLY"
+    },
+    {
+      "id": "M04",
+      "name": "ERA LOST ARCHIVE",
+      "purpose": "preservation_quarantine_legacy_archive",
+      "status": "HOLD"
+    },
+    {
+      "id": "M05",
+      "name": "Science Lab",
+      "purpose": "evidence_assessment_validation",
+      "status": "PROPOSAL_ONLY"
+    },
+    {
+      "id": "M06",
+      "name": "Cosmic Exploration",
+      "purpose": "external_discovery_exploration",
+      "status": "PROPOSAL_ONLY"
+    }
+  ],
+  "human_cell_time_organ_atlas_rooms": [
+    {
+      "id": "ATLAS-01",
+      "name": "Genome & Epigenome",
+      "relation": "reference_only"
+    },
+    {
+      "id": "ATLAS-02",
+      "name": "Mitochondrial Peptide",
+      "relation": "reference_only"
+    },
+    {
+      "id": "ATLAS-03",
+      "name": "Energy & Ion Homeostasis",
+      "relation": "reference_only"
+    },
+    {
+      "id": "ATLAS-04",
+      "name": "Organelle & Vesicle Network",
+      "relation": "reference_only"
+    },
+    {
+      "id": "ATLAS-05",
+      "name": "Organ–Signal Network",
+      "relation": "reference_only"
+    },
+    {
+      "id": "ATLAS-06",
+      "name": "Cell Time & Aging",
+      "relation": "reference_only"
+    }
+  ],
+  "routing_policy": {
+    "route_is_intent_not_permission": true,
+    "per_capsule_authorization_required": true,
+    "per_room_validation_required": true,
+    "bundle_permissions_inherited": false,
+    "unknown_source": "HOLD",
+    "m04_override": "NOT_ALLOWED_WITHOUT_SEPARATE_REVIEW",
+    "no_external_write": true,
+    "no_cross_repository_fanout": true
+  },
+  "governance": [
+    "NO_VERSION",
+    "SIMULATION_ONLY",
+    "ADD_MORE_NEVER_ERASE",
+    "VERIFY_BEFORE_INTEGRATION",
+    "PDPA_ZERO_STORE"
+  ]
+}
