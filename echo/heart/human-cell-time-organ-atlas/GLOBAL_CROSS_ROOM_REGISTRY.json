@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; HOMAIR_HBA1C_MODULE_APPENDED; HOMOCYSTEINE_MODULE_APPENDED; SIX_ROOM_CROSSLINKS_ADDED; NO_CLINICAL_VALIDATION; PHOSPHATE_HOMEOSTASIS_MODULE_APPENDED; 21_NEW_NODES; 27_NEW_RELATIONSHIPS; 9_NEW_SOURCES; SIX_ROOM_CROSSLINKS",
+  "status": "APPEND_ONLY; HOMAIR_HBA1C_MODULE_APPENDED; HOMOCYSTEINE_MODULE_APPENDED; SIX_ROOM_CROSSLINKS_ADDED; NO_CLINICAL_VALIDATION; PHOSPHATE_HOMEOSTASIS_MODULE_APPENDED; 21_NEW_NODES; 27_NEW_RELATIONSHIPS; 9_NEW_SOURCES; SIX_ROOM_CROSSLINKS; ATP_SYNTHESIS_MODULE_APPENDED; 5_NEW_NODES; 14_NEW_RELATIONSHIPS; 6_NEW_SOURCES; SIX_ROOM_CROSSLINKS",
   "generated_on": "2026-12-09",
   "repository": {
     "name": "EkaDo-Ekasit/ekadonis-api",
@@ -1654,6 +1654,54 @@
       "source_type": "peer_reviewed_reference_review",
       "url": "https://doi.org/10.1111/bph.70235",
       "scope": "Mitochondrial phosphate carrier nomenclature and import of inorganic phosphate for ATP production."
+    },
+    {
+      "source_id": "SRC_NCBI_OXPHOS_NBK9885",
+      "title": "The Mechanism of Oxidative Phosphorylation",
+      "year": 2002,
+      "source_type": "authoritative_textbook_chapter",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK9885/",
+      "scope": "Electron transport, proton-gradient chemiosmotic coupling, F0F1 ATP synthase and ADP plus inorganic phosphate conversion to ATP."
+    },
+    {
+      "source_id": "SRC_NCBI_ETC_STATPEARLS_2023",
+      "title": "Biochemistry, Electron Transport Chain",
+      "year": 2023,
+      "source_type": "NCBI_Bookshelf_reference",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK526105/",
+      "scope": "Respiratory complexes, electron carriers, proton gradient, oxygen as terminal electron acceptor and ATP synthase coupling."
+    },
+    {
+      "source_id": "SRC_NCBI_ATP_PHYSIOLOGY_2023",
+      "title": "Physiology, Adenosine Triphosphate",
+      "year": 2023,
+      "source_type": "NCBI_Bookshelf_reference",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK553175/",
+      "scope": "ATP production routes including glycolysis, cellular respiration, beta-oxidation and anaerobic metabolism."
+    },
+    {
+      "source_id": "SRC_ATP_SYNTHASE_FOF1_REVIEW_2022",
+      "title": "ATP synthase FOF1 structure, function, and structure-based drug design",
+      "year": 2022,
+      "source_type": "peer_reviewed_review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11072866/",
+      "scope": "FOF1 ATP synthase structure, rotary mechanism, membrane location and catalytic function."
+    },
+    {
+      "source_id": "SRC_ATP_SYNTHASE_HUMAN_ASSEMBLY_2026",
+      "title": "Assembly of the catalytic module and the rotor of human ATP synthase",
+      "year": 2026,
+      "source_type": "primary_research",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13434801/",
+      "scope": "Human ATP synthase assembly, rotor/stator architecture and catalytic-module organization."
+    },
+    {
+      "source_id": "SRC_NCBI_CELLULAR_ENERGY_FOOD_NBK26882",
+      "title": "How Cells Obtain Energy from Food",
+      "year": 2002,
+      "source_type": "authoritative_textbook_chapter",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK26882/",
+      "scope": "Glycolysis, citric-acid cycle, electron transport, ATP turnover and energy capture in cellular respiration."
     }
   ],
   "nodes": [
@@ -14073,6 +14121,157 @@
       },
       "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
       "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:ATP_SYNTHASE_COMPLEX_V",
+      "canonical_label": "FOF1_ATP_SYNTHASE_COMPLEX_V",
+      "legacy_local_id": "ATP_SYNTHASE_COMPLEX_V",
+      "room_codes": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_NCBI_OXPHOS_NBK9885",
+        "SRC_ATP_SYNTHASE_FOF1_REVIEW_2022",
+        "SRC_ATP_SYNTHASE_HUMAN_ASSEMBLY_2026"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:SUBSTRATE_LEVEL_PHOSPHORYLATION",
+      "canonical_label": "SUBSTRATE_LEVEL_PHOSPHORYLATION",
+      "legacy_local_id": "SUBSTRATE_LEVEL_PHOSPHORYLATION",
+      "room_codes": [
+        "03"
+      ],
+      "source_id": [
+        "SRC_NCBI_ATP_PHYSIOLOGY_2023",
+        "SRC_NCBI_CELLULAR_ENERGY_FOOD_NBK26882"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:ADENYLATE_KINASE",
+      "canonical_label": "ADENYLATE_KINASE_REVERSIBLE_ADENYLATE_INTERCONVERSION",
+      "legacy_local_id": "ADENYLATE_KINASE",
+      "room_codes": [
+        "03"
+      ],
+      "source_id": [
+        "SRC_NCBI_ATP_PHYSIOLOGY_2023"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:MITOCHONDRIAL_ATP_ADP_EXCHANGE",
+      "canonical_label": "MITOCHONDRIAL_ATP_ADP_EXCHANGE_ACROSS_INNER_MEMBRANE",
+      "legacy_local_id": "MITOCHONDRIAL_ATP_ADP_EXCHANGE",
+      "room_codes": [
+        "03",
+        "04"
+      ],
+      "source_id": [
+        "SRC_NCBI_OXPHOS_NBK9885",
+        "SRC_NCBI_ETC_STATPEARLS_2023"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:ATP_DEMAND_AND_HYDROLYSIS",
+      "canonical_label": "ATP_HYDROLYSIS_COUPLED_CELLULAR_WORK",
+      "legacy_local_id": "ATP_DEMAND_AND_HYDROLYSIS",
+      "room_codes": [
+        "03",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_NCBI_ATP_PHYSIOLOGY_2023",
+        "SRC_NCBI_CELLULAR_ENERGY_FOOD_NBK26882"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
     }
   ],
   "relationships": [
@@ -21212,6 +21411,298 @@
         "Literature-level relationship; do not infer patient-specific causality, clinical efficacy or an unmeasured transport flux."
       ],
       "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:ATPSYN001",
+      "from": "GLYCOLYSIS",
+      "to": "SUBSTRATE_LEVEL_PHOSPHORYLATION",
+      "from_node_id": "N001:NODE:GLYCOLYSIS",
+      "to_node_ids": [
+        "N001:NODE:SUBSTRATE_LEVEL_PHOSPHORYLATION"
+      ],
+      "relation_type": "GENERATES_ATP_BY_SUBSTRATE_LEVEL_PHOSPHORYLATION",
+      "normalized_relation_type": "GENERATES_ATP_BY_SUBSTRATE_LEVEL_PHOSPHORYLATION",
+      "source_id": [
+        "SRC_NCBI_ATP_PHYSIOLOGY_2023",
+        "SRC_NCBI_CELLULAR_ENERGY_FOOD_NBK26882"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-supported pathway context; not a measurement of intracellular ATP concentration, ATP flux, proton flux or patient-specific causal activity."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:ATPSYN002",
+      "from": "TCA_CYCLE",
+      "to": "SUBSTRATE_LEVEL_PHOSPHORYLATION",
+      "from_node_id": "N001:NODE:TCA_CYCLE",
+      "to_node_ids": [
+        "N001:NODE:SUBSTRATE_LEVEL_PHOSPHORYLATION"
+      ],
+      "relation_type": "GENERATES_GTP_BY_SUBSTRATE_LEVEL_PHOSPHORYLATION",
+      "normalized_relation_type": "GENERATES_GTP_BY_SUBSTRATE_LEVEL_PHOSPHORYLATION",
+      "source_id": [
+        "SRC_NCBI_ETC_STATPEARLS_2023",
+        "SRC_NCBI_CELLULAR_ENERGY_FOOD_NBK26882"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-supported pathway context; not a measurement of intracellular ATP concentration, ATP flux, proton flux or patient-specific causal activity."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:ATPSYN003",
+      "from": "GLYCOLYSIS",
+      "to": "ELECTRON_TRANSPORT_CHAIN",
+      "from_node_id": "N001:NODE:GLYCOLYSIS",
+      "to_node_ids": [
+        "N001:NODE:ELECTRON_TRANSPORT_CHAIN"
+      ],
+      "relation_type": "SUPPLIES_REDUCED_ELECTRON_CARRIERS_TO_RESPIRATORY_CHAIN",
+      "normalized_relation_type": "SUPPLIES_REDUCED_ELECTRON_CARRIERS_TO_RESPIRATORY_CHAIN",
+      "source_id": [
+        "SRC_NCBI_ETC_STATPEARLS_2023",
+        "SRC_NCBI_CELLULAR_ENERGY_FOOD_NBK26882"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-supported pathway context; not a measurement of intracellular ATP concentration, ATP flux, proton flux or patient-specific causal activity."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:ATPSYN004",
+      "from": "TCA_CYCLE",
+      "to": "ELECTRON_TRANSPORT_CHAIN",
+      "from_node_id": "N001:NODE:TCA_CYCLE",
+      "to_node_ids": [
+        "N001:NODE:ELECTRON_TRANSPORT_CHAIN"
+      ],
+      "relation_type": "SUPPLIES_NADH_AND_FADH2_TO_RESPIRATORY_CHAIN",
+      "normalized_relation_type": "SUPPLIES_NADH_AND_FADH2_TO_RESPIRATORY_CHAIN",
+      "source_id": [
+        "SRC_NCBI_OXPHOS_NBK9885",
+        "SRC_NCBI_ETC_STATPEARLS_2023"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-supported pathway context; not a measurement of intracellular ATP concentration, ATP flux, proton flux or patient-specific causal activity."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:ATPSYN005",
+      "from": "ELECTRON_TRANSPORT_CHAIN",
+      "to": "PROTON_GRADIENT",
+      "from_node_id": "N001:NODE:ELECTRON_TRANSPORT_CHAIN",
+      "to_node_ids": [
+        "N001:NODE:PROTON_GRADIENT"
+      ],
+      "relation_type": "REDOX_ENERGY_DRIVES_PROTON_TRANSLOCATION",
+      "normalized_relation_type": "REDOX_ENERGY_DRIVES_PROTON_TRANSLOCATION",
+      "source_id": [
+        "SRC_NCBI_OXPHOS_NBK9885",
+        "SRC_NCBI_ETC_STATPEARLS_2023"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-supported pathway context; not a measurement of intracellular ATP concentration, ATP flux, proton flux or patient-specific causal activity."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:ATPSYN006",
+      "from": "PROTON_GRADIENT",
+      "to": "ATP_SYNTHASE_COMPLEX_V",
+      "from_node_id": "N001:NODE:PROTON_GRADIENT",
+      "to_node_ids": [
+        "N001:NODE:ATP_SYNTHASE_COMPLEX_V"
+      ],
+      "relation_type": "PROTON_MOTIVE_FORCE_DRIVES_ROTARY_CATALYSIS",
+      "normalized_relation_type": "PROTON_MOTIVE_FORCE_DRIVES_ROTARY_CATALYSIS",
+      "source_id": [
+        "SRC_NCBI_OXPHOS_NBK9885",
+        "SRC_ATP_SYNTHASE_FOF1_REVIEW_2022"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-supported pathway context; not a measurement of intracellular ATP concentration, ATP flux, proton flux or patient-specific causal activity."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:ATPSYN007",
+      "from": "ADP",
+      "to": "ATP",
+      "from_node_id": "N001:NODE:ADP",
+      "to_node_ids": [
+        "N001:NODE:ATP"
+      ],
+      "relation_type": "PHOSPHORYLATED_BY_ATP_SYNTHASE_USING_INORGANIC_PHOSPHATE_AND_PROTON_MOTIVE_FORCE",
+      "normalized_relation_type": "PHOSPHORYLATED_BY_ATP_SYNTHASE_USING_INORGANIC_PHOSPHATE_AND_PROTON_MOTIVE_FORCE",
+      "source_id": [
+        "SRC_NCBI_OXPHOS_NBK9885",
+        "SRC_ATP_SYNTHASE_FOF1_REVIEW_2022"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-supported pathway context; not a measurement of intracellular ATP concentration, ATP flux, proton flux or patient-specific causal activity."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:ATPSYN008",
+      "from": "ATP",
+      "to": "ADP",
+      "from_node_id": "N001:NODE:ATP",
+      "to_node_ids": [
+        "N001:NODE:ADP"
+      ],
+      "relation_type": "HYDROLYSIS_COUPLES_FREE_ENERGY_CHANGE_TO_CELLULAR_WORK",
+      "normalized_relation_type": "HYDROLYSIS_COUPLES_FREE_ENERGY_CHANGE_TO_CELLULAR_WORK",
+      "source_id": [
+        "SRC_NCBI_ATP_PHYSIOLOGY_2023",
+        "SRC_NCBI_CELLULAR_ENERGY_FOOD_NBK26882"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-supported pathway context; not a measurement of intracellular ATP concentration, ATP flux, proton flux or patient-specific causal activity."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:ATPSYN009",
+      "from": "ADP",
+      "to": "ATP",
+      "from_node_id": "N001:NODE:ADP",
+      "to_node_ids": [
+        "N001:NODE:ATP"
+      ],
+      "relation_type": "ADENYLATE_KINASE_REVERSIBLY_CATALYZES_2ADP_TO_ATP_PLUS_AMP",
+      "normalized_relation_type": "ADENYLATE_KINASE_REVERSIBLY_CATALYZES_2ADP_TO_ATP_PLUS_AMP",
+      "source_id": [
+        "SRC_NCBI_ATP_PHYSIOLOGY_2023"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-supported pathway context; not a measurement of intracellular ATP concentration, ATP flux, proton flux or patient-specific causal activity."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:ATPSYN010",
+      "from": "OXIDATIVE_PHOSPHORYLATION",
+      "to": "ATP_SYNTHASE_COMPLEX_V",
+      "from_node_id": "N001:NODE:OXIDATIVE_PHOSPHORYLATION",
+      "to_node_ids": [
+        "N001:NODE:ATP_SYNTHASE_COMPLEX_V"
+      ],
+      "relation_type": "ATP_SYNTHASE_IS_COMPLEX_V_CATALYTIC_COMPONENT_OF_OXPHOS",
+      "normalized_relation_type": "ATP_SYNTHASE_IS_COMPLEX_V_CATALYTIC_COMPONENT_OF_OXPHOS",
+      "source_id": [
+        "SRC_NCBI_OXPHOS_NBK9885",
+        "SRC_NCBI_ETC_STATPEARLS_2023"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-supported pathway context; not a measurement of intracellular ATP concentration, ATP flux, proton flux or patient-specific causal activity."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:ATPSYN011",
+      "from": "MITOCHONDRIAL_MATRIX_PHOSPHATE_POOL",
+      "to": "ATP",
+      "from_node_id": "N001:NODE:MITOCHONDRIAL_MATRIX_PHOSPHATE_POOL",
+      "to_node_ids": [
+        "N001:NODE:ATP"
+      ],
+      "relation_type": "SUPPLIES_INORGANIC_PHOSPHATE_SUBSTRATE_FOR_MATRIX_ATP_SYNTHESIS",
+      "normalized_relation_type": "SUPPLIES_INORGANIC_PHOSPHATE_SUBSTRATE_FOR_MATRIX_ATP_SYNTHESIS",
+      "source_id": [
+        "SRC_NCBI_OXPHOS_NBK9885",
+        "SRC_ATP_SYNTHASE_FOF1_REVIEW_2022"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-supported pathway context; not a measurement of intracellular ATP concentration, ATP flux, proton flux or patient-specific causal activity."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:ATPSYN012",
+      "from": "MITOCHONDRIAL_ATP_ADP_EXCHANGE",
+      "to": "ATP",
+      "from_node_id": "N001:NODE:MITOCHONDRIAL_ATP_ADP_EXCHANGE",
+      "to_node_ids": [
+        "N001:NODE:ATP"
+      ],
+      "relation_type": "SUPPORTS_MATRIX_ATP_EXPORT_AND_CYTOSOLIC_ADP_IMPORT",
+      "normalized_relation_type": "SUPPORTS_MATRIX_ATP_EXPORT_AND_CYTOSOLIC_ADP_IMPORT",
+      "source_id": [
+        "SRC_NCBI_OXPHOS_NBK9885",
+        "SRC_NCBI_ETC_STATPEARLS_2023"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-supported pathway context; not a measurement of intracellular ATP concentration, ATP flux, proton flux or patient-specific causal activity."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:ATPSYN013",
+      "from": "ATP",
+      "to": "ATP_DEMAND_AND_HYDROLYSIS",
+      "from_node_id": "N001:NODE:ATP",
+      "to_node_ids": [
+        "N001:NODE:ATP_DEMAND_AND_HYDROLYSIS"
+      ],
+      "relation_type": "HYDROLYSIS_COUPLES_TO_BIOSYNTHESIS_TRANSPORT_MOTION_AND_MAINTENANCE",
+      "normalized_relation_type": "HYDROLYSIS_COUPLES_TO_BIOSYNTHESIS_TRANSPORT_MOTION_AND_MAINTENANCE",
+      "source_id": [
+        "SRC_NCBI_ATP_PHYSIOLOGY_2023",
+        "SRC_NCBI_CELLULAR_ENERGY_FOOD_NBK26882"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-supported pathway context; not a measurement of intracellular ATP concentration, ATP flux, proton flux or patient-specific causal activity."
+      ],
+      "preserved_original": false
+    },
+    {
+      "relationship_id": "N001:REL:ATPSYN014",
+      "from": "PHOSPHOCREATINE_SHUTTLE",
+      "to": "ADP",
+      "from_node_id": "N001:NODE:PHOSPHOCREATINE_SHUTTLE",
+      "to_node_ids": [
+        "N001:NODE:ADP"
+      ],
+      "relation_type": "PHOSPHOCREATINE_SYSTEM_BUFFERS_RAPID_ATP_DEMAND_BY_PHOSPHATE_TRANSFER",
+      "normalized_relation_type": "PHOSPHOCREATINE_SYSTEM_BUFFERS_RAPID_ATP_DEMAND_BY_PHOSPHATE_TRANSFER",
+      "source_id": [
+        "SRC_NCBI_ATP_PHYSIOLOGY_2023"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-supported pathway context; not a measurement of intracellular ATP concentration, ATP flux, proton flux or patient-specific causal activity."
+      ],
+      "preserved_original": false
     }
   ],
   "audit_summary": {
@@ -21408,9 +21899,9 @@
     "rooms_updated": 6,
     "status": "CODE_AUTHORED; CI_NOT_YET_VERIFIED; NO_EXPERIMENTAL_DATA"
   },
-  "node_count": 372,
-  "relationship_count": 281,
-  "source_count": 184,
+  "node_count": 398,
+  "relationship_count": 322,
+  "source_count": 199,
   "argon_validation_module": {
     "cycle_id": "N001-ARGON-RESEARCH-2026-12-08",
     "engine": "research/mitochondria-vesicle-cell-time/n001_argon_data_validation.py",
@@ -21699,6 +22190,38 @@
       "event": "N001-ER68-CI-STATUS-QUALIFICATION-2026-12-08",
       "status": "WORKFLOW_FILE_PRESENT; NO_ACTIONS_RUN_OBSERVED; TESTS_NOT_CLAIMED_AS_PASSED",
       "branch": "n001-bridge-live"
+    },
+    {
+      "date": "2026-12-09",
+      "module_id": "N001-CELLULAR-ENERGY-AND-ATP-MODULE-001",
+      "change": "APPEND_ONLY_ATP_SYNTHESIS_SYSTEM",
+      "nodes_added": 5,
+      "relationships_added": 14,
+      "sources_added": 6,
+      "rooms": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06"
+      ],
+      "reused_existing_node_refs": [
+        "N001:NODE:GLYCOLYSIS",
+        "N001:NODE:TCA_CYCLE",
+        "N001:NODE:ELECTRON_TRANSPORT_CHAIN",
+        "N001:NODE:PROTON_GRADIENT",
+        "N001:NODE:OXIDATIVE_PHOSPHORYLATION",
+        "N001:NODE:ATP",
+        "N001:NODE:ADP",
+        "N001:NODE:AMP",
+        "N001:NODE:PHOSPHATE",
+        "N001:NODE:MITOCHONDRIAL_MATRIX_PHOSPHATE_POOL",
+        "N001:NODE:PHOSPHOCREATINE_SHUTTLE"
+      ],
+      "mode": "SIMULATION_ONLY",
+      "version": "NO_VERSION",
+      "clinical_validation": false
     }
   ],
   "noble_gas_fuzz_mutation_property_suite": {
@@ -22141,5 +22664,64 @@
       "N001:REL:HCY015"
     ],
     "identity_firewall": "NOT_MDP; NOT_EV_CARGO; NO_MITOCHONDRIAL_ORIGIN_INFERENCE"
+  },
+  "atp_synthesis_module": {
+    "record_id": "N001-CELLULAR-ENERGY-AND-ATP-MODULE-001",
+    "status": "SOURCE_ATTRIBUTED_LITERATURE_SYNTHESIS; SIX_ROOM_CROSSLINKS; NOT_CLINICALLY_OR_BIOLOGICALLY_VALIDATED",
+    "paths": {
+      "json": "research/atp/ATP_SYNTHESIS_SYSTEM.json",
+      "readme": "research/atp/README_ATP_SYNTHESIS_SYSTEM.md"
+    },
+    "room_codes": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ],
+    "room_crosslinks": [
+      {
+        "room_code": "01",
+        "path": "echo/heart/human-cell-time-organ-atlas/01-genome-epigenome-atlas/ATP_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "02",
+        "path": "echo/heart/human-cell-time-organ-atlas/02-mitochondrial-peptide-atlas/ATP_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "03",
+        "path": "echo/heart/human-cell-time-organ-atlas/03-energy-ion-homeostasis/ATP_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "04",
+        "path": "echo/heart/human-cell-time-organ-atlas/04-organelle-vesicle-network/ATP_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "05",
+        "path": "echo/heart/human-cell-time-organ-atlas/05-organ-signal-network/ATP_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "06",
+        "path": "echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas/ATP_CROSSLINKS_20261209.json"
+      }
+    ],
+    "node_count": 5,
+    "relationship_count": 14,
+    "source_count": 6,
+    "existing_node_refs": [
+      "N001:NODE:GLYCOLYSIS",
+      "N001:NODE:TCA_CYCLE",
+      "N001:NODE:ELECTRON_TRANSPORT_CHAIN",
+      "N001:NODE:PROTON_GRADIENT",
+      "N001:NODE:OXIDATIVE_PHOSPHORYLATION",
+      "N001:NODE:ATP",
+      "N001:NODE:ADP",
+      "N001:NODE:AMP",
+      "N001:NODE:PHOSPHATE",
+      "N001:NODE:MITOCHONDRIAL_MATRIX_PHOSPHATE_POOL",
+      "N001:NODE:PHOSPHOCREATINE_SHUTTLE"
+    ],
+    "user_simulation_parameter": "ATP_SIM_INDEX=1.696; units unspecified; not biochemical data"
   }
 }

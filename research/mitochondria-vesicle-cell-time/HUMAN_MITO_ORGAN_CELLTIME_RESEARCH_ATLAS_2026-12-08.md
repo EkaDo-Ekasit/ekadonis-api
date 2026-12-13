@@ -210,3 +210,8 @@ See [HOMA-IR Research System](../homair/README_HOMAIR_SYSTEM.md) and [machine-re
 - Laboratory boundary: serum phosphate is a time-sensitive compartmental concentration, not total-body phosphate stores, intracellular phosphate or mitochondrial ATP flux. Use age- and assay-specific reference intervals and record collection time.
 - CKD-MBD boundary: KDIGO context emphasizes serial phosphate, calcium, PTH and alkaline phosphatase trends; this module does not prescribe treatment.
 - Mode: `SIMULATION_ONLY`; version: `NO_VERSION`; no clinical, analytical or wet-lab validation claimed.
+
+
+## Append-only module: Cellular Energy and ATP Synthesis System (2026-12-09)
+
+See [N001 Cellular Energy and ATP Synthesis System](../atp/README_ATP_SYNTHESIS_SYSTEM.md) and [machine-readable model](../atp/ATP_SYNTHESIS_SYSTEM.json). The module distinguishes substrate-level phosphorylation from oxidative phosphorylation; maps glycolysis, TCA cycle, respiratory electron transfer, proton-motive force and FOF1 ATP synthase; and records ATP hydrolysis, adenylate kinase interconversion, mitochondrial ATP/ADP exchange and phosphocreatine buffering. Six room cross-links are appended. Existing canonical glycolysis, TCA, electron transport, proton gradient, oxidative phosphorylation, ATP, ADP, AMP, phosphate, mitochondrial matrix phosphate and phosphocreatine-shuttle nodes are reused; no duplicate canonical nodes are created. ATP concentration, production rate, turnover, energy charge and availability remain separate quantities. The user-provided `ATP=1.696 (SIM)` is preserved with unspecified units and excluded from biochemical equations. Literature synthesis only; no sample-specific ATP flux, wet-lab or clinical validation is claimed.
