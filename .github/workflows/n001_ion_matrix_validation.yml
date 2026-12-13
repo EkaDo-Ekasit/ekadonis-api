@@ -1,0 +1,36 @@
+name: N001 Ion Matrix Validation
+
+on:
+  pull_request:
+    paths:
+      - "research/ion-matrix/**"
+      - "scripts/validate_ion_matrix.py"
+      - "tests/test_ion_matrix_validation.py"
+      - ".github/workflows/n001_ion_matrix_validation.yml"
+  push:
+    branches:
+      - "n001-ion-matrix-validation-20261209"
+      - "n001-lanthanide-ion-matrix-59-66-20261209"
+    paths:
+      - "research/ion-matrix/**"
+      - "scripts/validate_ion_matrix.py"
+      - "tests/test_ion_matrix_validation.py"
+      - ".github/workflows/n001_ion_matrix_validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate-ion-matrix:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -p "test_ion_matrix_validation.py" -v
+      - name: Validate matrix record
+        run: python scripts/validate_ion_matrix.py

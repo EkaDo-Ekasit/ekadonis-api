@@ -1,0 +1,40 @@
+{
+  "schema": "N001_ELEMENT_REFERENCE",
+  "record_id": "N001-DY66-REF-001",
+  "canonical_version": "NO_VERSION",
+  "mode": "SIMULATION_ONLY",
+  "status": "REFERENCE_ONLY",
+  "element": {
+    "id": "DY66",
+    "record_id": "N001-DY66-REF-001",
+    "symbol": "Dy",
+    "name": "Dysprosium",
+    "atomic_number": 66,
+    "standard_atomic_weight": "162.500(1)",
+    "atomic_weight_note": "CIAAW 2024 standard atomic weight",
+    "ground_state_electron_configuration": "[Xe] 4f10 6s2",
+    "common_oxidation_states": [
+      "+3"
+    ],
+    "notable_alternative_states": [
+      "+2/+4 in selected specialized compounds; +3 is the common assignment"
+    ],
+    "common_ion_context": "Ln3+ is the common trivalent lanthanide ion; oxidation state and complex speciation are ligand-, phase-, and redox-context dependent.",
+    "isotope_summary": "Multiple naturally occurring isotopes; isotope-specific abundance and decay classifications require a dedicated source.",
+    "biological_role": "NO_KNOWN_ESSENTIAL_BIOLOGICAL_ROLE",
+    "human_trace_nutrient_status": "NOT_ESTABLISHED_AS_ESSENTIAL_HUMAN_NUTRIENT",
+    "materials_and_technology_roles": [
+      "Nd-Fe-B magnet coercivity and high-temperature performance context",
+      "Tb-Dy-Fe magnetostrictive alloys",
+      "neutron-absorbing and optical materials"
+    ],
+    "repository_path": "research/elements/lanthanides/DY_66_REFERENCE.json",
+    "source_ids": [
+      "CIAAW2024",
+      "NIST2019",
+      "RSC_DY66",
+      "RSC_OX2025"
+    ],
+    "safety_boundary": "Do not infer physiological cofactor, nutrient, supplement, peptide binding, vesicle cargo or mitochondrial delivery from materials applications."
+  }
+}

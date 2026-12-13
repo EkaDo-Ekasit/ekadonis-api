@@ -1,0 +1,40 @@
+{
+  "schema": "N001_ELEMENT_REFERENCE",
+  "record_id": "N001-PR59-REF-001",
+  "canonical_version": "NO_VERSION",
+  "mode": "SIMULATION_ONLY",
+  "status": "REFERENCE_ONLY",
+  "element": {
+    "id": "PR59",
+    "record_id": "N001-PR59-REF-001",
+    "symbol": "Pr",
+    "name": "Praseodymium",
+    "atomic_number": 59,
+    "standard_atomic_weight": "140.90766(1)",
+    "atomic_weight_note": "CIAAW 2024 standard atomic weight",
+    "ground_state_electron_configuration": "[Xe] 4f3 6s2",
+    "common_oxidation_states": [
+      "+3"
+    ],
+    "notable_alternative_states": [
+      "+4 (specialized compounds)"
+    ],
+    "common_ion_context": "Ln3+ is the common trivalent lanthanide ion; oxidation state and complex speciation are ligand-, phase-, and redox-context dependent.",
+    "isotope_summary": "Naturally occurring praseodymium is represented by stable 141Pr; isotope-specific claims require a dedicated isotope source.",
+    "biological_role": "NO_KNOWN_ESSENTIAL_BIOLOGICAL_ROLE",
+    "human_trace_nutrient_status": "NOT_ESTABLISHED_AS_ESSENTIAL_HUMAN_NUTRIENT",
+    "materials_and_technology_roles": [
+      "alloying and permanent-magnet materials",
+      "glass and ceramic coloration",
+      "Pr-containing optical glass"
+    ],
+    "repository_path": "research/elements/lanthanides/PR_59_REFERENCE.json",
+    "source_ids": [
+      "CIAAW2024",
+      "NIST2019",
+      "RSC_PR59",
+      "RSC_OX2025"
+    ],
+    "safety_boundary": "Do not infer physiological cofactor, nutrient, supplement, peptide binding, vesicle cargo or mitochondrial delivery from materials applications."
+  }
+}

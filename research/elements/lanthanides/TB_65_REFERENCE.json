@@ -1,0 +1,40 @@
+{
+  "schema": "N001_ELEMENT_REFERENCE",
+  "record_id": "N001-TB65-REF-001",
+  "canonical_version": "NO_VERSION",
+  "mode": "SIMULATION_ONLY",
+  "status": "REFERENCE_ONLY",
+  "element": {
+    "id": "TB65",
+    "record_id": "N001-TB65-REF-001",
+    "symbol": "Tb",
+    "name": "Terbium",
+    "atomic_number": 65,
+    "standard_atomic_weight": "158.925354(7)",
+    "atomic_weight_note": "CIAAW 2024 standard atomic weight",
+    "ground_state_electron_configuration": "[Xe] 4f9 6s2",
+    "common_oxidation_states": [
+      "+3"
+    ],
+    "notable_alternative_states": [
+      "+4 in selected compounds"
+    ],
+    "common_ion_context": "Ln3+ is the common trivalent lanthanide ion; oxidation state and complex speciation are ligand-, phase-, and redox-context dependent.",
+    "isotope_summary": "Naturally occurring terbium is represented by stable 159Tb; isotope-specific claims require a dedicated nuclear-data source.",
+    "biological_role": "NO_KNOWN_ESSENTIAL_BIOLOGICAL_ROLE",
+    "human_trace_nutrient_status": "NOT_ESTABLISHED_AS_ESSENTIAL_HUMAN_NUTRIENT",
+    "materials_and_technology_roles": [
+      "green phosphors and luminescent probes",
+      "magnetostrictive Tb-Dy-Fe materials (Terfenol-D family)",
+      "specialized magnet and optical materials"
+    ],
+    "repository_path": "research/elements/lanthanides/TB_65_REFERENCE.json",
+    "source_ids": [
+      "CIAAW2024",
+      "NIST2019",
+      "RSC_TB65",
+      "RSC_OX2025"
+    ],
+    "safety_boundary": "Do not infer physiological cofactor, nutrient, supplement, peptide binding, vesicle cargo or mitochondrial delivery from materials applications."
+  }
+}

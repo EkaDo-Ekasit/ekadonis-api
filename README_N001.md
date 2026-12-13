@@ -88,3 +88,17 @@ BIOLOGICAL_ACTION=FALSE
 RUNTIME_ACTIVATION=FALSE
 CROSS_ROOM_BROADCAST=NOT_PERFORMED
 POLICY=ADD_MORE_NEVER_ERASE; VERIFY_BEFORE_INTEGRATION
+
+
+## Ion & Trace Element Matrix — Lanthanide Extension
+
+- Parent matrix: `research/ion-matrix/ION_TRACE_MATRIX.json`
+- Lanthanide set: `research/ion-matrix/LANTHANIDE_59_66_REFERENCE.json` (Pr–Dy, Z=59–66)
+- Synthetic software fixtures: `research/ion-matrix/LANTHANIDE_SYNTHETIC_TEST_FIXTURES.json`
+- Extension notes: `research/ion-matrix/LANTHANIDE_59_66_EXTENSION.md`
+- Seven separate element-node JSON records: `research/elements/lanthanides/`
+- Promethium reuses its existing source lineage: `research/elements/promethium/PROMETHIUM_REFERENCE.json`, Draft PR #41.
+
+The lanthanide subgraph is chemical/materials reference only. It does not add Pr, Nd, Pm, Sm, Eu, Gd, Tb or Dy to the human Mn/Fe/Zn/Ca nutrient axes, enzyme-cofactor matrix, or physiological homeostasis pathways. Pm has no stable isotope and no standard atomic weight. Gd3+ is not Ca2+. Synthetic fixtures are not measurements.
+
+Implementation PR: https://github.com/EkaDo-Ekasit/ekadonis-api/pull/42 (Draft; unmerged; not deployed; CI not yet observed).

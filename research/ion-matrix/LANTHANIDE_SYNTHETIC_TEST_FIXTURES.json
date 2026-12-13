@@ -1,0 +1,100 @@
+{
+  "schema": "N001_SYNTHETIC_TEST_FIXTURES",
+  "record_id": "N001-LANTHANIDE-SYNTHETIC-FIXTURES-001",
+  "data_class": "SYNTHETIC",
+  "real_world_observation": false,
+  "source": "GENERATED_TEST_FIXTURE",
+  "not_for_scientific_inference": true,
+  "not_a_biological_specimen": true,
+  "unit_semantics": "mock_detector_counts are arbitrary software test integers, not concentrations, exposure values, isotope counts or measured detector results.",
+  "fixtures": [
+    {
+      "test_id": "SYN-LN-59",
+      "element_id": "PR59",
+      "symbol": "Pr",
+      "atomic_number": 59,
+      "mock_detector_counts": 113,
+      "mock_parse_order": 1,
+      "data_class": "SYNTHETIC",
+      "real_world_observation": false,
+      "not_for_scientific_inference": true
+    },
+    {
+      "test_id": "SYN-LN-60",
+      "element_id": "ND60",
+      "symbol": "Nd",
+      "atomic_number": 60,
+      "mock_detector_counts": 127,
+      "mock_parse_order": 2,
+      "data_class": "SYNTHETIC",
+      "real_world_observation": false,
+      "not_for_scientific_inference": true
+    },
+    {
+      "test_id": "SYN-LN-61",
+      "element_id": "PM61",
+      "symbol": "Pm",
+      "atomic_number": 61,
+      "mock_detector_counts": 139,
+      "mock_parse_order": 3,
+      "data_class": "SYNTHETIC",
+      "real_world_observation": false,
+      "not_for_scientific_inference": true
+    },
+    {
+      "test_id": "SYN-LN-62",
+      "element_id": "SM62",
+      "symbol": "Sm",
+      "atomic_number": 62,
+      "mock_detector_counts": 151,
+      "mock_parse_order": 4,
+      "data_class": "SYNTHETIC",
+      "real_world_observation": false,
+      "not_for_scientific_inference": true
+    },
+    {
+      "test_id": "SYN-LN-63",
+      "element_id": "EU63",
+      "symbol": "Eu",
+      "atomic_number": 63,
+      "mock_detector_counts": 163,
+      "mock_parse_order": 5,
+      "data_class": "SYNTHETIC",
+      "real_world_observation": false,
+      "not_for_scientific_inference": true
+    },
+    {
+      "test_id": "SYN-LN-64",
+      "element_id": "GD64",
+      "symbol": "Gd",
+      "atomic_number": 64,
+      "mock_detector_counts": 179,
+      "mock_parse_order": 6,
+      "data_class": "SYNTHETIC",
+      "real_world_observation": false,
+      "not_for_scientific_inference": true
+    },
+    {
+      "test_id": "SYN-LN-65",
+      "element_id": "TB65",
+      "symbol": "Tb",
+      "atomic_number": 65,
+      "mock_detector_counts": 191,
+      "mock_parse_order": 7,
+      "data_class": "SYNTHETIC",
+      "real_world_observation": false,
+      "not_for_scientific_inference": true
+    },
+    {
+      "test_id": "SYN-LN-66",
+      "element_id": "DY66",
+      "symbol": "Dy",
+      "atomic_number": 66,
+      "mock_detector_counts": 211,
+      "mock_parse_order": 8,
+      "data_class": "SYNTHETIC",
+      "real_world_observation": false,
+      "not_for_scientific_inference": true
+    }
+  ]
+}
