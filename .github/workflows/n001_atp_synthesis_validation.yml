@@ -1,0 +1,24 @@
+name: N001 ATP Synthesis System Validation
+on:
+  pull_request:
+    paths:
+      - "research/atp/**"
+      - "echo/heart/human-cell-time-organ-atlas/**/ATP_CROSSLINKS_20261209.json"
+      - "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json"
+      - "research/mitochondria-vesicle-cell-time/HUMAN_MITO_ORGAN_CELLTIME_MASTER_MAP_2026-12-08.json"
+      - "research/mitochondria-vesicle-cell-time/HUMAN_MITO_ORGAN_CELLTIME_RESEARCH_ATLAS_2026-12-08.md"
+      - "README_N001.md"
+      - "scripts/validate_atp_synthesis_system.py"
+      - "tests/test_atp_synthesis_system.py"
+      - ".github/workflows/n001_atp_synthesis_validation.yml"
+  push:
+    branches: ["n001-atp-synthesis-20261209"]
+permissions:
+  contents: read
+jobs:
+  atp-synthesis:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: python3 scripts/validate_atp_synthesis_system.py
+      - run: python3 -m unittest tests.test_atp_synthesis_system

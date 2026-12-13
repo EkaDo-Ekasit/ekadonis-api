@@ -1,0 +1,44 @@
+{
+  "record_id": "N001-ATP-ROOM-01-20261209",
+  "module_id": "N001-CELLULAR-ENERGY-AND-ATP-MODULE-001",
+  "room_code": "01",
+  "room_name": "Genome & Epigenome Atlas",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "link_semantics": "LITERATURE_CONTEXT_ONLY; NOT_AUTOMATIC_CAUSATION",
+  "links": [
+    {
+      "from": "N001-CELLULAR-ENERGY-AND-ATP-MODULE-001",
+      "to": "ATP synthase subunit genetic origin: nuclear-encoded and mitochondrial-encoded components remain distinct.",
+      "type": "ROOM_CONTEXT_LINK",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_LEVEL; NOT_SAMPLE_SPECIFIC",
+      "validation_status": "NO_PATIENT_SPECIFIC_CAUSALITY",
+      "source_id": [
+        "SRC_NCBI_OXPHOS_NBK9885",
+        "SRC_NCBI_ETC_STATPEARLS_2023",
+        "SRC_NCBI_ATP_PHYSIOLOGY_2023",
+        "SRC_ATP_SYNTHASE_FOF1_REVIEW_2022",
+        "SRC_ATP_SYNTHASE_HUMAN_ASSEMBLY_2026",
+        "SRC_NCBI_CELLULAR_ENERGY_FOOD_NBK26882"
+      ]
+    }
+  ],
+  "constraints": [
+    "Preserve all original room records and source lineage.",
+    "No patient-specific ATP concentration, ATP flux, diagnosis or treatment inference.",
+    "ATP is a nucleotide/metabolite, not a peptide or MDP.",
+    "Room links are literature-context routing, not proof of causality or sample-specific activity.",
+    "ATP_SIM_INDEX=1.696 is a user-provided simulation annotation with unspecified units and is excluded from biochemical equations."
+  ],
+  "sources": [
+    "SRC_NCBI_OXPHOS_NBK9885",
+    "SRC_NCBI_ETC_STATPEARLS_2023",
+    "SRC_NCBI_ATP_PHYSIOLOGY_2023",
+    "SRC_ATP_SYNTHASE_FOF1_REVIEW_2022",
+    "SRC_ATP_SYNTHASE_HUMAN_ASSEMBLY_2026",
+    "SRC_NCBI_CELLULAR_ENERGY_FOOD_NBK26882"
+  ],
+  "status": "CANONICAL_ROOM_CROSSLINKS",
+  "canonical_path": "echo/heart/human-cell-time-organ-atlas/01-genome-epigenome-atlas/ATP_CROSSLINKS_20261209.json"
+}
