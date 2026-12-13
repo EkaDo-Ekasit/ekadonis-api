@@ -1,0 +1,33 @@
+name: N001 Door Roof Validation
+
+on:
+  pull_request:
+    paths:
+      - "scripts/door_roof.py"
+      - "tests/test_door_roof.py"
+      - "research/access/N001_DOOR_ROOF*"
+      - ".github/workflows/n001_door_roof_validation.yml"
+  push:
+    branches:
+      - "n001-door-roof-20261209"
+    paths:
+      - "scripts/door_roof.py"
+      - "tests/test_door_roof.py"
+      - "research/access/N001_DOOR_ROOF*"
+      - ".github/workflows/n001_door_roof_validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  simulation-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run synthetic door roof tests
+        run: python -m unittest discover -s tests -p "test_door_roof.py" -v
+      - name: Compile validator
+        run: python -m py_compile scripts/door_roof.py

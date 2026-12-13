@@ -70,3 +70,26 @@ Record surface substrate, texture, finish, tactile profile and evidence separate
 - [Research and screening note](../../../../research/access/N001_DOOR_RING.md)
 
 This is a documentation-only reference. Ring fittings do not authorize peptide, mtDNA or ORF records and do not change sequence evidence status or room permissions. Unknown hardware provenance remains HOLD.
+
+
+## N001 Door Roof — additive building-envelope reference
+
+- [Machine-readable specification](../../../../research/access/N001_DOOR_ROOF_SYSTEM.json)
+- [Research and screening note](../../../../research/access/N001_DOOR_ROOF.md)
+
+Documentation pointer only. This entrance-canopy record does not authorize peptide, mtDNA or ORF access and does not change sequence evidence or room permissions. No building work is authorized; unknown structural or site evidence remains HOLD.
+
+
+## N001 Door Test Values — additive cross-room reference
+
+- [Three-province test matrix](../../../../research/access/N001_DOOR_TEST_VALUES.json)
+- [Test-field guide](../../../../research/access/N001_DOOR_TEST_VALUES.md)
+
+Documentation pointer only. This register does not alter peptide, mtDNA or ORF evidence or room permissions. Door-test values are external engineering records, not biological assay measurements.
+
+
+## N001 Force Auto Door — external safety reference
+- [Safety research and workflow](../../../../research/automatic-door/N001_FORCE_AUTO_DOOR.md)
+- [Machine-readable specification](../../../../research/automatic-door/N001_FORCE_AUTO_DOOR_SYSTEM.json)
+
+Documentation pointer only. This room receives no door-control capability, no biological evidence and no biological data changes. Hardware actuation is explicitly disabled.

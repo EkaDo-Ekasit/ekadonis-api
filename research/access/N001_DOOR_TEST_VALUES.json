@@ -1,0 +1,125 @@
+{
+  "record_id": "N001-DOOR-TEST-VALUES-001",
+  "parent": "1co-TGPSC-Hold / NEBULA N-001",
+  "canon": "NO_VERSION",
+  "mode": "SIMULATION_ONLY",
+  "status": "TEST_MATRIX_AND_EMPTY_SITE_REGISTER",
+  "scope": "A structured register for door and doorset test campaigns in Nonthaburi, Bangkok and Nakhon Pathom. Province labels are geographic grouping only; they do not assign wind, rain, seismic, exposure, acceptance or compliance classes.",
+  "governance": ["ADD_MORE_NEVER_ERASE", "VERIFY_BEFORE_INTEGRATION", "UNKNOWN_SOURCE=HOLD", "SIMULATION_ONLY", "NO_VERSION"],
+  "sites": [
+    {"site_id": "N001-DOOR-TEST-NBI", "province": "Nonthaburi", "country": "Thailand", "district": null, "subdistrict": null, "site_address": null, "exposure_class": null, "actual_measurements": false},
+    {"site_id": "N001-DOOR-TEST-BKK", "province": "Bangkok", "country": "Thailand", "district": null, "subdistrict": null, "site_address": null, "exposure_class": null, "actual_measurements": false},
+    {"site_id": "N001-DOOR-TEST-NPT", "province": "Nakhon Pathom", "country": "Thailand", "district": null, "subdistrict": null, "site_address": null, "exposure_class": null, "actual_measurements": false}
+  ],
+  "test_catalog": [
+    {
+      "test_code": "OPERATING_FORCE_MANUAL",
+      "name": "แรงเปิด-ปิดประตูแบบใช้มือ",
+      "method_reference": "TIS 4483-2568 / ISO 9379:2005",
+      "effective_date_thailand": "2025-11-06",
+      "scope_note": "Manual pedestrian doors, hinged/pivoted or sliding with latches; not automatic doors and not emergency-exit devices.",
+      "measurement_fields": ["opening_force_N", "closing_force_N", "latching_or_unlatching_force_N", "test_configuration", "door_state"],
+      "acceptance_rule": "Must be taken from the applicable product specification, building/use requirements and exact standard clauses; no universal pass threshold is encoded."
+    },
+    {
+      "test_code": "WIND_RESISTANCE",
+      "name": "ความต้านทานแรงลมของชุดประตู",
+      "method_reference": "TIS 4475-2568 / ISO 6612:2023",
+      "effective_date_thailand": "2025-11-06",
+      "scope_note": "Positive/negative pressure testing of window and pedestrian-door assemblies; excludes frame-to-building connection and does not assess glass strength.",
+      "measurement_fields": ["positive_test_pressure_Pa", "negative_test_pressure_Pa", "deflection_mm", "residual_deformation_mm", "observed_damage", "operability_after_test"],
+      "acceptance_rule": "Project/product design pressure and acceptance class must be specified separately; no pressure value inferred from province."
+    },
+    {
+      "test_code": "AIR_PERMEABILITY",
+      "name": "การรั่วของอากาศ",
+      "method_reference": "TIS 4476-2568 / ISO 6613:2023",
+      "effective_date_thailand": "2025-11-06",
+      "scope_note": "Air-permeability test method for assembled windows and pedestrian-door sets; does not cover frame-to-building joint.",
+      "measurement_fields": ["test_pressure_Pa", "air_leakage_rate", "air_leakage_unit", "specimen_area_m2", "test_configuration"],
+      "acceptance_rule": "Declare the applicable classification and reporting basis before comparison."
+    },
+    {
+      "test_code": "SOFT_HEAVY_BODY_IMPACT",
+      "name": "การทนแรงกระแทกจากวัสดุนุ่มและหนัก",
+      "method_reference": "TIS 4479-2568 / ISO 8270:2023",
+      "effective_date_thailand": "2025-11-06",
+      "scope_note": "Impact resistance test method for doors; impact body, energy/height, impact location and acceptance must follow the complete standard and product scope.",
+      "measurement_fields": ["impact_body_type", "impact_energy_J", "impact_height_m", "impact_location", "damage_observed", "post_impact_operation"],
+      "acceptance_rule": "No generic impact energy or pass threshold is assigned by this dataset."
+    },
+    {
+      "test_code": "FIRE_RESISTANCE",
+      "name": "ความทนไฟของชุดประกอบประตู",
+      "method_reference": "TIS 1335 Part 1-2567 / ISO 3008-1:2019; use with applicable classification standard",
+      "effective_date_thailand": "2025-02-22",
+      "scope_note": "Fire-resistance test requirements for door and shutter assemblies; mechanical pre-cycling may be part of preparation. A test method alone is not a fire-resistance rating.",
+      "measurement_fields": ["target_classification_minutes", "test_duration_minutes", "integrity_result", "insulation_result", "specimen_configuration", "hardware_configuration"],
+      "acceptance_rule": "Rating and criteria must be defined by the applicable classification/regulatory requirement and tested assembly; do not extrapolate to modified assemblies."
+    },
+    {
+      "test_code": "SMOKE_LEAKAGE",
+      "name": "การรั่วของควันผ่านชุดประตู",
+      "method_reference": "TIS 1341 Part 1-2567 / ISO 5925-1:2007+Amd.1:2015",
+      "effective_date_thailand": "2025-02-22",
+      "scope_note": "Ambient- and medium-temperature leakage test method for smoke-control door/shutter assemblies.",
+      "measurement_fields": ["test_temperature_C", "differential_pressure_Pa", "leakage_rate", "leakage_unit", "specimen_configuration"],
+      "acceptance_rule": "Use applicable smoke-control classification and exact test conditions; no universal leakage limit is encoded."
+    },
+    {
+      "test_code": "SEISMIC_DIAGONAL_DEFORMATION",
+      "name": "การเปิดใช้งานประตูภายใต้การบิดเบี้ยวตามแนวทแยง",
+      "method_reference": "TIS 4487-2568 / ISO 15822:2007",
+      "effective_date_thailand": "2025-11-12",
+      "scope_note": "In-plane static diagonal deformation test method for single-leaf doorset opening performance; this does not assign a site seismic demand.",
+      "measurement_fields": ["imposed_diagonal_deformation_mm", "deformation_ratio", "door_opening_possible", "latch_operation_after_test", "damage_observed"],
+      "acceptance_rule": "Demand and acceptance criteria must be defined for the building/project and exact standard."
+    }
+  ],
+  "site_test_records": [
+    {"site_id": "N001-DOOR-TEST-NBI", "test_code": "OPERATING_FORCE_MANUAL", "measured_values": null, "acceptance_criteria": null, "result": "HOLD_NO_TEST_DATA", "source_file": null},
+    {"site_id": "N001-DOOR-TEST-NBI", "test_code": "WIND_RESISTANCE", "measured_values": null, "acceptance_criteria": null, "result": "HOLD_NO_TEST_DATA", "source_file": null},
+    {"site_id": "N001-DOOR-TEST-NBI", "test_code": "AIR_PERMEABILITY", "measured_values": null, "acceptance_criteria": null, "result": "HOLD_NO_TEST_DATA", "source_file": null},
+    {"site_id": "N001-DOOR-TEST-NBI", "test_code": "SOFT_HEAVY_BODY_IMPACT", "measured_values": null, "acceptance_criteria": null, "result": "HOLD_NO_TEST_DATA", "source_file": null},
+    {"site_id": "N001-DOOR-TEST-NBI", "test_code": "FIRE_RESISTANCE", "measured_values": null, "acceptance_criteria": null, "result": "HOLD_NO_TEST_DATA", "source_file": null},
+    {"site_id": "N001-DOOR-TEST-NBI", "test_code": "SMOKE_LEAKAGE", "measured_values": null, "acceptance_criteria": null, "result": "HOLD_NO_TEST_DATA", "source_file": null},
+    {"site_id": "N001-DOOR-TEST-NBI", "test_code": "SEISMIC_DIAGONAL_DEFORMATION", "measured_values": null, "acceptance_criteria": null, "result": "HOLD_NO_TEST_DATA", "source_file": null},
+    {"site_id": "N001-DOOR-TEST-BKK", "test_code": "OPERATING_FORCE_MANUAL", "measured_values": null, "acceptance_criteria": null, "result": "HOLD_NO_TEST_DATA", "source_file": null},
+    {"site_id": "N001-DOOR-TEST-BKK", "test_code": "WIND_RESISTANCE", "measured_values": null, "acceptance_criteria": null, "result": "HOLD_NO_TEST_DATA", "source_file": null},
+    {"site_id": "N001-DOOR-TEST-BKK", "test_code": "AIR_PERMEABILITY", "measured_values": null, "acceptance_criteria": null, "result": "HOLD_NO_TEST_DATA", "source_file": null},
+    {"site_id": "N001-DOOR-TEST-BKK", "test_code": "SOFT_HEAVY_BODY_IMPACT", "measured_values": null, "acceptance_criteria": null, "result": "HOLD_NO_TEST_DATA", "source_file": null},
+    {"site_id": "N001-DOOR-TEST-BKK", "test_code": "FIRE_RESISTANCE", "measured_values": null, "acceptance_criteria": null, "result": "HOLD_NO_TEST_DATA", "source_file": null},
+    {"site_id": "N001-DOOR-TEST-BKK", "test_code": "SMOKE_LEAKAGE", "measured_values": null, "acceptance_criteria": null, "result": "HOLD_NO_TEST_DATA", "source_file": null},
+    {"site_id": "N001-DOOR-TEST-BKK", "test_code": "SEISMIC_DIAGONAL_DEFORMATION", "measured_values": null, "acceptance_criteria": null, "result": "HOLD_NO_TEST_DATA", "source_file": null},
+    {"site_id": "N001-DOOR-TEST-NPT", "test_code": "OPERATING_FORCE_MANUAL", "measured_values": null, "acceptance_criteria": null, "result": "HOLD_NO_TEST_DATA", "source_file": null},
+    {"site_id": "N001-DOOR-TEST-NPT", "test_code": "WIND_RESISTANCE", "measured_values": null, "acceptance_criteria": null, "result": "HOLD_NO_TEST_DATA", "source_file": null},
+    {"site_id": "N001-DOOR-TEST-NPT", "test_code": "AIR_PERMEABILITY", "measured_values": null, "acceptance_criteria": null, "result": "HOLD_NO_TEST_DATA", "source_file": null},
+    {"site_id": "N001-DOOR-TEST-NPT", "test_code": "SOFT_HEAVY_BODY_IMPACT", "measured_values": null, "acceptance_criteria": null, "result": "HOLD_NO_TEST_DATA", "source_file": null},
+    {"site_id": "N001-DOOR-TEST-NPT", "test_code": "FIRE_RESISTANCE", "measured_values": null, "acceptance_criteria": null, "result": "HOLD_NO_TEST_DATA", "source_file": null},
+    {"site_id": "N001-DOOR-TEST-NPT", "test_code": "SMOKE_LEAKAGE", "measured_values": null, "acceptance_criteria": null, "result": "HOLD_NO_TEST_DATA", "source_file": null},
+    {"site_id": "N001-DOOR-TEST-NPT", "test_code": "SEISMIC_DIAGONAL_DEFORMATION", "measured_values": null, "acceptance_criteria": null, "result": "HOLD_NO_TEST_DATA", "source_file": null}
+  ],
+  "data_quality_rules": [
+    "Every measured value must include unit, method edition, date, specimen identity, laboratory identity and calibration traceability.",
+    "Never compare results from different test methods, specimen sizes, configurations or conditioning without a documented comparability assessment.",
+    "Never treat province as a substitute for site-specific wind exposure, rainfall, building height, terrain, shielding or design pressure.",
+    "Never infer pass/fail from an absent acceptance criterion.",
+    "Synthetic software fixtures must remain separate from actual laboratory measurements.",
+    "A test-method reference does not itself establish product compliance or certification."
+  ],
+  "rollup": {
+    "Nonthaburi": {"actual_result_records": 0, "hold_records": 7},
+    "Bangkok": {"actual_result_records": 0, "hold_records": 7},
+    "Nakhon Pathom": {"actual_result_records": 0, "hold_records": 7}
+  },
+  "external_references": [
+    "https://a.tisi.go.th/t/?n=9295",
+    "https://a.tisi.go.th/t/?n=9287",
+    "https://a.tisi.go.th/t/?n=9288",
+    "https://a.tisi.go.th/t/?n=9291",
+    "https://a.tisi.go.th/t/?n=7997",
+    "https://a.tisi.go.th/t/?n=7998",
+    "https://a.tisi.go.th/t/?n=4487-2568"
+  ],
+  "limitation": "No real door test measurements or acceptance values were provided. This file intentionally contains empty result slots, not fabricated province-specific test results."
+}

@@ -78,3 +78,31 @@ Record substrate, texture, tactile profile, finish, location and tested performa
 - Tests: `tests/test_door_ring.py`
 
 Record ring function, construction, mounting, material, geometry, fastener evidence and product-specific tests separately. Screen pinch/entrapment, snagging, projection, egress and accessibility. A ring fitting is not a lock or access credential. Unknown evidence remains HOLD; no physical installation or certification is claimed.
+
+
+## N001 Door Roof — additive entrance-canopy reference
+
+- [Machine-readable specification](N001_DOOR_ROOF_SYSTEM.json)
+- [Research and screening note](N001_DOOR_ROOF.md)
+- Validator: `scripts/door_roof.py`
+- Tests: `tests/test_door_roof.py`
+
+Record canopy form, support, cover/frame material, dimensions, wind/load basis, anchors, drainage and overflow, headroom, egress, glazing retention and approval evidence. Unknowns remain HOLD. No structural approval, permit determination or installation is claimed.
+
+
+## N001 Door Test Values — three-province test register
+
+- [Machine-readable test matrix and site register](N001_DOOR_TEST_VALUES.json)
+- [Research and test-field guide](N001_DOOR_TEST_VALUES.md)
+- Validator: `scripts/door_test_values.py`
+- Tests: `tests/test_door_test_values.py`
+
+Seven test families are registered for Nonthaburi, Bangkok and Nakhon Pathom. Province labels do not assign test classes or thresholds. All 21 site rows remain HOLD until real laboratory measurements, acceptance criteria and provenance are supplied.
+
+
+## N001 Force Auto Door
+- [Safety research and workflow](../automatic-door/N001_FORCE_AUTO_DOOR.md)
+- [Machine-readable specification](../automatic-door/N001_FORCE_AUTO_DOOR_SYSTEM.json)
+- [Empty asset register](../automatic-door/N001_AUTO_DOOR_ASSET_REGISTER.json)
+
+Powered pedestrian door safety is separate from vehicle gates/garage doors. No hardware control or certification is enabled.
