@@ -1,0 +1,85 @@
+{
+  "record_id": "N001-ONWR-WATER-001",
+  "canonical_version": "NO_VERSION",
+  "mode": "SIMULATION_ONLY",
+  "state": "DESIGN_REFERENCE_ONLY",
+  "user_term": "สนทช.",
+  "provisional_interpretation": "สทนช. / สำนักงานทรัพยากรน้ำแห่งชาติ / Office of the National Water Resources (ONWR)",
+  "confirmation_required": true,
+  "rooms": [
+    "NATIONAL_WATER_SITUATION",
+    "BASIN_AND_SUBBASIN_ATLAS",
+    "FLOOD_AND_FLASH_FLOOD",
+    "DROUGHT_AND_WATER_SECURITY",
+    "RESERVOIR_AND_ALLOCATION",
+    "WATER_QUALITY_AND_ECOSYSTEM",
+    "THAI_WATER_PLAN_AND_PROJECTS",
+    "WATER_USER_ORGANIZATIONS",
+    "CLIMATE_WEATHER_AND_COASTAL",
+    "GOVERNANCE_LEGAL_AND_PARTICIPATION"
+  ],
+  "evidence_states": [
+    "SOURCE_VERIFIED",
+    "CORROBORATED",
+    "USER_REPORTED",
+    "MODEL_OUTPUT",
+    "DISPUTED",
+    "UNKNOWN_SOURCE",
+    "HOLD",
+    "SUPERSEDED"
+  ],
+  "pipeline": [
+    "DISCOVER",
+    "SOURCE_CAPTURE",
+    "AUTHENTICITY_AND_LICENSE_CHECK",
+    "SCHEMA_NORMALIZATION",
+    "UNIT_AND_TIME_VALIDATION",
+    "SPATIAL_BASIN_ALIGNMENT",
+    "QUALITY_CONTROL",
+    "CROSS_SOURCE_COMPARISON",
+    "UNCERTAINTY_AND_HORIZON_LABEL",
+    "HUMAN_REVIEW",
+    "PUBLISH_REFERENCE",
+    "CHANGE_MONITOR",
+    "ARCHIVE_LINEAGE"
+  ],
+  "safety": {
+    "physical_control": false,
+    "autonomous_warning": false,
+    "emergency_dispatch": false,
+    "evacuation_instruction": false,
+    "authenticated_portal_scraping": false,
+    "private_personal_data": false,
+    "credentials": false,
+    "synthetic_data_mixed_with_live": false
+  },
+  "release_gates": {
+    "acronym_confirmation": "HOLD",
+    "agency_authorization": "HOLD",
+    "dataset_api_permission": "HOLD",
+    "license_review": "HOLD",
+    "data_quality": "HOLD",
+    "privacy_security": "HOLD",
+    "warning_governance": "HOLD",
+    "legal_review": "HOLD",
+    "human_review": "HOLD",
+    "retention_audit": "HOLD",
+    "deployment": "HOLD"
+  },
+  "sources": [
+    "https://www.onwr.go.th/",
+    "https://nationalthaiwater.onwr.go.th/main",
+    "https://waterrisk.onwr.go.th/sos/overview",
+    "https://nationalthaiwater.onwr.go.th/infographic-basin-situation",
+    "https://twuo.onwr.go.th/",
+    "https://twuo.onwr.go.th/officer",
+    "https://onwr1.onwr.go.th/wp-content/uploads/2025/03/WORKSHOP-TWP.pdf"
+  ],
+  "governance": [
+    "ADD_MORE_NEVER_ERASE",
+    "VERIFY_BEFORE_INTEGRATION",
+    "UNKNOWN_SOURCE=HOLD",
+    "SIMULATION_ONLY",
+    "NO_VERSION"
+  ]
+}
