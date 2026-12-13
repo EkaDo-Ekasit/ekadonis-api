@@ -1,0 +1,11 @@
+"""Read-only TGPSC room capsule metadata; no network or writes."""
+ROOM_ID="atlas-mitochondrial-peptide"
+NODE="echo/heart/human-cell-time-organ-atlas/02-mitochondrial-peptide-atlas"
+PROJECT="NEBULA N-001"
+VERSION="NO_VERSION"
+MODE="SIMULATION_ONLY"
+ECHO_EVENT_ID="N001-LETTER-RHYTHM-ECHO-20261209"
+RHYTHM="12ST | 90/180 | y2=x3+7 | A-P"
+PERMISSION_DEFAULT="HOLD"
+AUTHORIZATION_SCOPE="NONE"
+LIVE_SYNC_ENABLED=False
