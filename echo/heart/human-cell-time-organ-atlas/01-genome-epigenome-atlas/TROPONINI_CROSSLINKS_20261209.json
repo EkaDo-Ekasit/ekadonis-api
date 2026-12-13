@@ -1,0 +1,174 @@
+{
+  "module_id": "N001:MODULE:TROPONINI",
+  "record_id": "N001-TROPONINI-SYSTEM-001",
+  "room_code": "01",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "crosslinks": [
+    {
+      "node_id": "N001:NODE:TNNI3_GENE",
+      "canonical_label": "TNNI3_CARDIAC_TROPONIN_I_GENE_19Q13_42",
+      "legacy_local_id": "TNNI3_CARDIAC_TROPONIN_I_GENE_19Q13_42",
+      "room_codes": [
+        "01",
+        "05"
+      ],
+      "source_id": [
+        "SRC_TNNI3_NCBI_GENE_7137"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_SECONDARY_OR_GUIDELINE_CONTEXT; LITERATURE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:TNNT2_GENE",
+      "canonical_label": "CARDIAC_TROPONIN_T_GENE_TNNT2",
+      "legacy_local_id": "CARDIAC_TROPONIN_T_GENE_TNNT2",
+      "room_codes": [
+        "01",
+        "05"
+      ],
+      "source_id": [
+        "SRC_CTNI_UDMI_2026",
+        "SRC_CTNI_HSCTNI_INTERPRETATION_2026"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_SECONDARY_OR_GUIDELINE_CONTEXT; LITERATURE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:TNNC1_GENE",
+      "canonical_label": "CARDIAC_TROPONIN_C_GENE_TNNC1",
+      "legacy_local_id": "CARDIAC_TROPONIN_C_GENE_TNNC1",
+      "room_codes": [
+        "01",
+        "05"
+      ],
+      "source_id": [
+        "SRC_CTNI_UDMI_2026",
+        "SRC_CTNI_HSCTNI_INTERPRETATION_2026"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_SECONDARY_OR_GUIDELINE_CONTEXT; LITERATURE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_id": "N001:REL:CTNI:001",
+      "source_room": "01",
+      "from": "TNNI3_GENE",
+      "to": "CTNI_PROTEIN",
+      "from_node_id": "N001:NODE:TNNI3_GENE",
+      "to_node_ids": [
+        "N001:NODE:CTNI_PROTEIN"
+      ],
+      "relation_type": "ENCODES_CARDIAC_TROPONIN_I",
+      "normalized_relation_type": "ENCODES_CARDIAC_TROPONIN_I",
+      "source_id": [
+        "SRC_TNNI3_NCBI_GENE_7137"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Source-attributed general human biology or guideline context; not sample-specific proof of causality."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:CTNI:002",
+      "source_room": "01",
+      "from": "TNNT2_GENE",
+      "to": "TROPONIN_COMPLEX",
+      "from_node_id": "N001:NODE:TNNT2_GENE",
+      "to_node_ids": [
+        "N001:NODE:TROPONIN_COMPLEX"
+      ],
+      "relation_type": "CONTRIBUTES_TROPONIN_T_SUBUNIT",
+      "normalized_relation_type": "CONTRIBUTES_TROPONIN_T_SUBUNIT",
+      "source_id": [
+        "SRC_TNNI3_NCBI_GENE_7137"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Source-attributed general human biology or guideline context; not sample-specific proof of causality."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:CTNI:003",
+      "source_room": "01",
+      "from": "TNNC1_GENE",
+      "to": "TROPONIN_COMPLEX",
+      "from_node_id": "N001:NODE:TNNC1_GENE",
+      "to_node_ids": [
+        "N001:NODE:TROPONIN_COMPLEX"
+      ],
+      "relation_type": "CONTRIBUTES_TROPONIN_C_SUBUNIT",
+      "normalized_relation_type": "CONTRIBUTES_TROPONIN_C_SUBUNIT",
+      "source_id": [
+        "SRC_TNNI3_NCBI_GENE_7137"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Source-attributed general human biology or guideline context; not sample-specific proof of causality."
+      ],
+      "preserved_original": true
+    }
+  ],
+  "source_ids": [
+    "SRC_TNNI3_NCBI_GENE_7137",
+    "SRC_CTNI_UDMI_2026",
+    "SRC_CTNI_ACC_AHA_ACS_2025",
+    "SRC_CTNI_IFCC_INTERFERENCE_2023",
+    "SRC_CTNI_CLINICAL_BIOCHEMISTRY_2024",
+    "SRC_CTNI_MACROTROPONIN_2024",
+    "SRC_CTNI_HSCTNI_INTERPRETATION_2026"
+  ],
+  "guardrail": "Literature/guideline context only; no patient-specific causality, diagnosis, mitochondrial origin or EV/exosome cargo."
+}

@@ -1,0 +1,377 @@
+{
+  "module_id": "N001:MODULE:TROPONINI",
+  "record_id": "N001-TROPONINI-SYSTEM-001",
+  "room_code": "06",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "crosslinks": [
+    {
+      "node_id": "N001:NODE:CTNI_PROTEIN",
+      "canonical_label": "CARDIAC_TROPONIN_I_PROTEIN",
+      "legacy_local_id": "CARDIAC_TROPONIN_I_PROTEIN",
+      "room_codes": [
+        "02",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CTNI_UDMI_2026",
+        "SRC_CTNI_HSCTNI_INTERPRETATION_2026"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_SECONDARY_OR_GUIDELINE_CONTEXT; LITERATURE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:MYOCARDIAL_INJURY",
+      "canonical_label": "MYOCARDIAL_INJURY_RELEASE_CONTEXT",
+      "legacy_local_id": "MYOCARDIAL_INJURY_RELEASE_CONTEXT",
+      "room_codes": [
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CTNI_UDMI_2026",
+        "SRC_CTNI_HSCTNI_INTERPRETATION_2026"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_SECONDARY_OR_GUIDELINE_CONTEXT; LITERATURE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:CTNI_CONVENTIONAL_ASSAY",
+      "canonical_label": "CONVENTIONAL_CARDIAC_TROPONIN_I_ASSAY",
+      "legacy_local_id": "CONVENTIONAL_CARDIAC_TROPONIN_I_ASSAY",
+      "room_codes": [
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CTNI_UDMI_2026",
+        "SRC_CTNI_HSCTNI_INTERPRETATION_2026"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_SECONDARY_OR_GUIDELINE_CONTEXT; LITERATURE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:HS_CTNI_ASSAY",
+      "canonical_label": "HIGH_SENSITIVITY_CARDIAC_TROPONIN_I_ASSAY",
+      "legacy_local_id": "HIGH_SENSITIVITY_CARDIAC_TROPONIN_I_ASSAY",
+      "room_codes": [
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CTNI_UDMI_2026",
+        "SRC_CTNI_HSCTNI_INTERPRETATION_2026"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_SECONDARY_OR_GUIDELINE_CONTEXT; LITERATURE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:URL_99TH_PERCENTILE",
+      "canonical_label": "ASSAY_SPECIFIC_99TH_PERCENTILE_UPPER_REFERENCE_LIMIT",
+      "legacy_local_id": "ASSAY_SPECIFIC_99TH_PERCENTILE_UPPER_REFERENCE_LIMIT",
+      "room_codes": [
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CTNI_ACC_AHA_ACS_2025",
+        "SRC_CTNI_UDMI_2026"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_SECONDARY_OR_GUIDELINE_CONTEXT; LITERATURE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:SERIAL_DELTA",
+      "canonical_label": "SERIAL_TROPONIN_CHANGE_AND_DELTA",
+      "legacy_local_id": "SERIAL_TROPONIN_CHANGE_AND_DELTA",
+      "room_codes": [
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CTNI_ACC_AHA_ACS_2025",
+        "SRC_CTNI_UDMI_2026"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_SECONDARY_OR_GUIDELINE_CONTEXT; LITERATURE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:MACROTROPONIN",
+      "canonical_label": "IMMUNOGLOBULIN_BOUND_MACROTROPONIN_COMPLEX",
+      "legacy_local_id": "IMMUNOGLOBULIN_BOUND_MACROTROPONIN_COMPLEX",
+      "room_codes": [
+        "04",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CTNI_UDMI_2026",
+        "SRC_CTNI_HSCTNI_INTERPRETATION_2026"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_SECONDARY_OR_GUIDELINE_CONTEXT; LITERATURE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:HETEROPHILE_INTERFERENCE",
+      "canonical_label": "HETEROPHILE_ANTIBODY_ASSAY_INTERFERENCE",
+      "legacy_local_id": "HETEROPHILE_ANTIBODY_ASSAY_INTERFERENCE",
+      "room_codes": [
+        "04",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CTNI_UDMI_2026",
+        "SRC_CTNI_HSCTNI_INTERPRETATION_2026"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_SECONDARY_OR_GUIDELINE_CONTEXT; LITERATURE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:ANALYTICAL_INTERFERENCE",
+      "canonical_label": "BIOTIN_HEMOLYSIS_LIPEMIA_ICTERUS_AND_FIBRIN_INTERFERENCE",
+      "legacy_local_id": "BIOTIN_HEMOLYSIS_LIPEMIA_ICTERUS_AND_FIBRIN_INTERFERENCE",
+      "room_codes": [
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CTNI_UDMI_2026",
+        "SRC_CTNI_HSCTNI_INTERPRETATION_2026"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_SECONDARY_OR_GUIDELINE_CONTEXT; LITERATURE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:NON_ACS_INJURY",
+      "canonical_label": "NON_ACS_CAUSES_OF_MYOCARDIAL_INJURY",
+      "legacy_local_id": "NON_ACS_CAUSES_OF_MYOCARDIAL_INJURY",
+      "room_codes": [
+        "03",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CTNI_UDMI_2026",
+        "SRC_CTNI_HSCTNI_INTERPRETATION_2026"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_SECONDARY_OR_GUIDELINE_CONTEXT; LITERATURE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:MI_DEFINITION_CONTEXT",
+      "canonical_label": "MYOCARDIAL_INFARCTION_CLINICAL_ISCHEMIA_CONTEXT",
+      "legacy_local_id": "MYOCARDIAL_INFARCTION_CLINICAL_ISCHEMIA_CONTEXT",
+      "room_codes": [
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CTNI_UDMI_2026",
+        "SRC_CTNI_HSCTNI_INTERPRETATION_2026"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "SOURCE_ATTRIBUTED_SECONDARY_OR_GUIDELINE_CONTEXT; LITERATURE_LEVEL_ONLY",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_id": "N001:REL:CTNI:017",
+      "source_room": "06",
+      "from": "SERIAL_DELTA",
+      "to": "MI_DEFINITION_CONTEXT",
+      "from_node_id": "N001:NODE:SERIAL_DELTA",
+      "to_node_ids": [
+        "N001:NODE:MI_DEFINITION_CONTEXT"
+      ],
+      "relation_type": "RISE_OR_FALL_PLUS_ISCHEMIC_EVIDENCE_REQUIRED_FOR_MI",
+      "normalized_relation_type": "RISE_OR_FALL_PLUS_ISCHEMIC_EVIDENCE_REQUIRED_FOR_MI",
+      "source_id": [
+        "SRC_CTNI_UDMI_2026"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Source-attributed general human biology or guideline context; not sample-specific proof of causality."
+      ],
+      "preserved_original": true
+    }
+  ],
+  "source_ids": [
+    "SRC_TNNI3_NCBI_GENE_7137",
+    "SRC_CTNI_UDMI_2026",
+    "SRC_CTNI_ACC_AHA_ACS_2025",
+    "SRC_CTNI_IFCC_INTERFERENCE_2023",
+    "SRC_CTNI_CLINICAL_BIOCHEMISTRY_2024",
+    "SRC_CTNI_MACROTROPONIN_2024",
+    "SRC_CTNI_HSCTNI_INTERPRETATION_2026"
+  ],
+  "guardrail": "Literature/guideline context only; no patient-specific causality, diagnosis, mitochondrial origin or EV/exosome cargo."
+}
