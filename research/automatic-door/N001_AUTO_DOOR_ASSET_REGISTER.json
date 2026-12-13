@@ -1,0 +1,27 @@
+{
+  "record_id": "N001-AUTO-DOOR-ASSET-REGISTER-001",
+  "canonical_version": "NO_VERSION",
+  "mode": "SIMULATION_ONLY",
+  "state": "EMPTY_TEMPLATE_AWAITING_VERIFIED_INPUT",
+  "assets": [],
+  "risk_assessments": [],
+  "installations": [],
+  "sensor_maps": [],
+  "protective_device_tests": [],
+  "power_failure_tests": [],
+  "fire_egress_tests": [],
+  "accessibility_reviews": [],
+  "maintenance_records": [],
+  "incidents": [],
+  "defects": [],
+  "repairs": [],
+  "competent_person_approvals": [],
+  "rules": [
+    "No real door is connected to this system.",
+    "No motor or relay commands, PLC control, remote opening or closing.",
+    "No safety device bypass or force override.",
+    "Do not store access codes, sensitive floorplans or occupant data in public repositories.",
+    "Use synthetic test fixtures only, clearly labelled.",
+    "Unknown door class, fire role, egress behavior or safety test result remains HOLD."
+  ]
+}

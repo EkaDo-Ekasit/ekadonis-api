@@ -38,3 +38,58 @@ This is an additive documentation pointer only. It creates no biological cross-l
 - [Machine-readable key policy](../../../../research/keys/N001_MASTER_KEY_SYSTEM.json)
 
 Genomic/epigenomic data access must be authorized by resource scope; key metadata does not authorize access to sequence data or establish provenance. This is a documentation pointer only; no credential is enrolled and no room access is activated.
+
+
+## N001 Door Latch — additive PEP reference
+
+- [N001 Door Latch specification](../../../../research/access/README.md)
+- [Machine-readable policy](../../../../research/access/N001_DOOR_LATCH_SYSTEM.json)
+
+Genomic/epigenomic resources remain closed unless the key, cryptographic verifier and lock policy all authorize the exact resource scope. This is a reference contract, not live access control. The current module is simulation-only and never actuates a real resource.
+
+
+## N001 Door Direction — additive reference
+
+- [Machine-readable specification](../../../../research/access/N001_DOOR_DIRECTION_SYSTEM.json)
+- [Research and simulation note](../../../../research/access/N001_DOOR_DIRECTION.md)
+
+Record physical orientation and logical ingress/egress separately. Unknown viewing side, swing or flow direction remains HOLD. This documentation does not change room permissions, biological evidence status or runtime behavior; physical orientation never grants data access.
+
+
+## N001 Door Surface — additive reference
+
+- [Machine-readable specification](../../../../research/access/N001_DOOR_SURFACE_SYSTEM.json)
+- [Research and screening note](../../../../research/access/N001_DOOR_SURFACE.md)
+
+Record surface substrate, texture, finish, tactile profile and evidence separately. This is an architecture/documentation reference only and does not change room permissions, biological evidence or runtime behavior. Unknown source or performance remains HOLD.
+
+
+## N001 Door Ring — additive access-hardware reference
+
+- [Machine-readable specification](../../../../research/access/N001_DOOR_RING_SYSTEM.json)
+- [Research and screening note](../../../../research/access/N001_DOOR_RING.md)
+
+This is a documentation-only reference. Ring fittings do not grant access to genomic/epigenomic resources; no room permission or biological evidence state changes. Unknown hardware provenance remains HOLD.
+
+
+## N001 Door Roof — additive building-envelope reference
+
+- [Machine-readable specification](../../../../research/access/N001_DOOR_ROOF_SYSTEM.json)
+- [Research and screening note](../../../../research/access/N001_DOOR_ROOF.md)
+
+Documentation pointer only. This entrance-canopy record does not change genomic/epigenomic access, room permissions or biological evidence. No building work is authorized; unknown structural or site evidence remains HOLD.
+
+
+## N001 Door Test Values — additive cross-room reference
+
+- [Three-province test matrix](../../../../research/access/N001_DOOR_TEST_VALUES.json)
+- [Test-field guide](../../../../research/access/N001_DOOR_TEST_VALUES.md)
+
+Documentation pointer only. This register does not alter genomic/epigenomic evidence, biological measurements or room permissions. The provincial door-test values are external engineering records, not genomic data.
+
+
+## N001 Force Auto Door — external safety reference
+- [Safety research and workflow](../../../../research/automatic-door/N001_FORCE_AUTO_DOOR.md)
+- [Machine-readable specification](../../../../research/automatic-door/N001_FORCE_AUTO_DOOR_SYSTEM.json)
+
+Documentation pointer only. This room receives no door-control capability, no biological evidence and no biological data changes. Hardware actuation is explicitly disabled.
