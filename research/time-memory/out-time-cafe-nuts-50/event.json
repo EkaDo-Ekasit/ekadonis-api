@@ -1,0 +1,48 @@
+{
+  "schema": "N001.TIME_MEMORY.OUT_TIME_EVENT",
+  "schema_version": "NO_VERSION",
+  "record_key": "OUT-TIME-CAFE-NUTS-50",
+  "source_text": "Memory Out time cafe อาบัง ขายถั่ว 50 บาท",
+  "provenance": {
+    "source": "current_user_message",
+    "status": "USER_PROVIDED",
+    "verification": "UNVERIFIED"
+  },
+  "event": {
+    "event_date": null,
+    "event_time": null,
+    "timezone": null,
+    "location": null,
+    "context_label": "cafe",
+    "actor_descriptor_verbatim": "อาบัง",
+    "actor_identity": null,
+    "item_verbatim": "ถั่ว",
+    "item_type": null,
+    "amount": 50,
+    "currency": "THB",
+    "transaction_status": "UNKNOWN",
+    "event_interpretation": "AMBIGUOUS"
+  },
+  "controls": {
+    "append_only": true,
+    "unknown_source": "HOLD",
+    "identity_inference": false,
+    "location_inference": false,
+    "business_verification": false,
+    "external_actions": false,
+    "personal_data_minimization": true
+  },
+  "routing": [
+    "TIME",
+    "MEMORY",
+    "E-LIVING",
+    "E-FOOD",
+    "E-ECONOMY",
+    "EVIDENCE-HOLD"
+  ],
+  "notes": [
+    "Capture timestamp is not event timestamp.",
+    "Do not infer that a purchase or completed sale occurred.",
+    "Preserve the source wording exactly."
+  ]
+}
