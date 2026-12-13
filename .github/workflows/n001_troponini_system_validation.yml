@@ -1,0 +1,25 @@
+name: N001 Troponin I System Validation
+on:
+  pull_request:
+    paths:
+      - "research/troponini/**"
+      - "echo/heart/human-cell-time-organ-atlas/**/TROPONINI_CROSSLINKS_20261209.json"
+      - "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json"
+      - "scripts/validate_troponini_system.py"
+      - "tests/test_troponini_system.py"
+      - ".github/workflows/n001_troponini_system_validation.yml"
+  push:
+    branches:
+      - "n001-troponini-system-20261209"
+jobs:
+  troponini-structure:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Validate Troponin I structure
+        run: python scripts/validate_troponini_system.py
+      - name: Run Troponin I tests
+        run: python -m unittest tests.test_troponini_system

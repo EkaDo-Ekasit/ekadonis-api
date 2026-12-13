@@ -1,0 +1,568 @@
+{
+  "schema": "N001_CRP_SYSTEM",
+  "record_id": "N001-CRP-SYSTEM-001",
+  "date": "2026-12-09",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "status": "SOURCE_ATTRIBUTED_CRP_RESEARCH_MODULE_SIX_ROOM_INTEGRATION_NOT_CLINICALLY_VALIDATED",
+  "identity_firewall": {
+    "crp_is_mitochondrial_derived_peptide": false,
+    "genomic_origin": "NUCLEAR_GENOME_CRP_GENE_CHROMOSOME_1Q23_2; PROTEIN_PRODUCT IS A PENTRAXIN FAMILY ACUTE_PHASE PROTEIN",
+    "distinct_from": [
+      "HS_CRP_ASSAY",
+      "IL6",
+      "PROCALCITONIN",
+      "ESR",
+      "IGF1",
+      "FT3",
+      "HUMANIN",
+      "SHLP1-6",
+      "MOTS-c"
+    ],
+    "no_MDP_origin_or_exosome_cargo_assumption": true
+  },
+  "core_axis": [
+    "INFECTION_TISSUE_INJURY_OR_INFLAMMATORY_STIMULUS",
+    "INNATE_IMMUNE_CYTOKINE_SIGNALING_IL6_IL1B_TNF",
+    "HEPATOCYTE_ACUTE_PHASE_TRANSCRIPTION",
+    "CRP_GENE_EXPRESSION_AND_PROTEIN_SYNTHESIS",
+    "CIRCULATING_PENTAMERIC_CRP",
+    "LIGAND_RECOGNITION_AND_COMPLEMENT_INTERACTION",
+    "CLINICAL_CRP_OR_HSCRP_ASSAY"
+  ],
+  "physiology": {
+    "origin": "The human CRP gene is a protein-coding nuclear gene located at chromosome 1q23.2. Circulating CRP is produced predominantly by hepatocytes.",
+    "regulation": "IL-6 is the dominant transcriptional driver of hepatic CRP synthesis in the acute-phase response; IL-1β and TNF can act as co-signals depending on context.",
+    "structure": "Circulating CRP is classically a pentamer of five identical subunits. Conformation-dependent monomeric forms may occur in tissue-associated settings; do not assume routine serum assays separately quantify these forms.",
+    "function": "CRP is a soluble pattern-recognition pentraxin that binds selected ligands including phosphocholine and interacts with complement pathways including C1q; effects depend on ligand, conformation and biological context.",
+    "kinetics": "CRP concentration rises within hours after an acute-phase stimulus and often peaks around 24–48 hours; circulating half-life is approximately 19 hours. Kinetics are approximate and context dependent; circulating concentration reflects synthesis and clearance.",
+    "specificity": "CRP is a nonspecific marker of systemic inflammation. It cannot independently identify the pathogen, anatomical source or cause of inflammation."
+  },
+  "assay_framework": {
+    "conventional_crp": "Used in selected contexts to detect/monitor systemic inflammatory processes; common automated methods include immunoturbidimetry or nephelometry. Method, specimen and reference interval are laboratory-specific.",
+    "hs_crp": "A more sensitive measurement of low CRP concentrations, used selectively as a cardiovascular risk modifier in clinically stable adults; not a different protein and not a standalone cardiovascular diagnosis.",
+    "units": "Usually mg/L; verify the actual report units. 1 mg/dL = 10 mg/L.",
+    "metadata_required": [
+      "assay_name_and_platform",
+      "method",
+      "specimen_type",
+      "collection_timestamp_timezone",
+      "units",
+      "reference_interval_or_decision_limit",
+      "analytical_measurement_range",
+      "dilution_and_repeat_flags",
+      "clinical_context_and_recent_infection_or_injury"
+    ],
+    "limitations": [
+      "acute infection or tissue injury can transiently elevate hsCRP and invalidate baseline cardiovascular risk interpretation",
+      "biological within-person variation",
+      "assay method/platform differences and laboratory-specific reference limits",
+      "immunoturbidimetric matrix effects, hook/prozone effects and nonspecific reactions may occur",
+      "liver dysfunction may blunt CRP response",
+      "normal CRP does not exclude all active disease or localized inflammation"
+    ],
+    "interpretation": "Do not interpret an isolated CRP/hsCRP value as a diagnosis, pathogen identification, antibiotic indication, or direct measure of tissue-specific inflammation."
+  },
+  "nodes": [
+    {
+      "node_id": "N001:NODE:CRP_GENE",
+      "canonical_label": "CRP_GENE_CHROMOSOME_1Q23_2",
+      "room_codes": [
+        "01",
+        "05"
+      ],
+      "source_id": [
+        "SRC_CRP_NCBI_GENE_1401",
+        "SRC_CRP_STRUCTURE_REVIEW_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY"
+    },
+    {
+      "node_id": "N001:NODE:CRP_PROTEIN",
+      "canonical_label": "C_REACTIVE_PROTEIN_PENTRAXIN",
+      "room_codes": [
+        "02",
+        "03",
+        "04",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CRP_NCBI_GENE_1401",
+        "SRC_CRP_NCBI_CLINICAL_2025"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY"
+    },
+    {
+      "node_id": "N001:NODE:HEPATOCYTE",
+      "canonical_label": "HEPATOCYTE_PRIMARY_CIRCULATING_CRP_SOURCE",
+      "room_codes": [
+        "01",
+        "05"
+      ],
+      "source_id": [
+        "SRC_CRP_IL6_HEPATOCYTE_2023",
+        "SRC_CRP_MAYO_LAB_9731"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY"
+    },
+    {
+      "node_id": "N001:NODE:IL6_SIGNAL",
+      "canonical_label": "INTERLEUKIN_6_ACUTE_PHASE_SIGNAL",
+      "room_codes": [
+        "01",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CRP_IL6_HEPATOCYTE_2023",
+        "SRC_CRP_STRUCTURE_REVIEW_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY"
+    },
+    {
+      "node_id": "N001:NODE:IL1B_TNF_SIGNAL",
+      "canonical_label": "IL1B_TNF_INFLAMMATORY_CO_SIGNALS",
+      "room_codes": [
+        "01",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CRP_STRUCTURE_REVIEW_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY"
+    },
+    {
+      "node_id": "N001:NODE:CRP_PENTAMER",
+      "canonical_label": "PENTAMERIC_CRP_CIRCULATING_FORM",
+      "room_codes": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "source_id": [
+        "SRC_CRP_NCBI_GENE_1401",
+        "SRC_CRP_NCBI_CLINICAL_2025"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY"
+    },
+    {
+      "node_id": "N001:NODE:CRP_MONOMER",
+      "canonical_label": "MONOMERIC_CRP_TISSUE_ASSOCIATED_FORM",
+      "room_codes": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "source_id": [
+        "SRC_CRP_NCBI_GENE_1401",
+        "SRC_CRP_STRUCTURE_REVIEW_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY"
+    },
+    {
+      "node_id": "N001:NODE:PHOSPHOCHOLINE",
+      "canonical_label": "PHOSPHOCHOLINE_LIGAND_RECOGNITION",
+      "room_codes": [
+        "02",
+        "04",
+        "05"
+      ],
+      "source_id": [
+        "SRC_CRP_NCBI_GENE_1401",
+        "SRC_CRP_STRUCTURE_REVIEW_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY"
+    },
+    {
+      "node_id": "N001:NODE:COMPLEMENT_C1Q",
+      "canonical_label": "COMPLEMENT_C1Q_INTERACTION",
+      "room_codes": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "source_id": [
+        "SRC_CRP_NCBI_GENE_1401",
+        "SRC_CRP_STRUCTURE_REVIEW_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY"
+    },
+    {
+      "node_id": "N001:NODE:ACUTE_PHASE_RESPONSE",
+      "canonical_label": "SYSTEMIC_ACUTE_PHASE_RESPONSE",
+      "room_codes": [
+        "01",
+        "03",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CRP_MAYO_LAB_9731",
+        "SRC_CRP_NCBI_CLINICAL_2025"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY"
+    },
+    {
+      "node_id": "N001:NODE:CRP_ASSAY",
+      "canonical_label": "CONVENTIONAL_CRP_IMMUNOTURBIDIMETRIC_ASSAY",
+      "room_codes": [
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CRP_MAYO_ASSAY_METHOD",
+        "SRC_CRP_ASSAY_INTERFERENCE_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY"
+    },
+    {
+      "node_id": "N001:NODE:HSCRP_ASSAY",
+      "canonical_label": "HIGH_SENSITIVITY_CRP_ASSAY",
+      "room_codes": [
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CRP_ACC_2025_HSCRP",
+        "SRC_CRP_AHA_HSCRP_TOOLKIT"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY"
+    },
+    {
+      "node_id": "N001:NODE:INFLAMMATORY_STIMULUS",
+      "canonical_label": "INFECTION_TISSUE_INJURY_OR_INFLAMMATION",
+      "room_codes": [
+        "03",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CRP_MAYO_LAB_9731",
+        "SRC_CRP_NCBI_CLINICAL_2025"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY"
+    },
+    {
+      "node_id": "N001:NODE:CARDIOVASCULAR_RISK_CONTEXT",
+      "canonical_label": "CARDIOVASCULAR_RISK_ASSESSMENT_CONTEXT",
+      "room_codes": [
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CRP_ACC_2025_HSCRP",
+        "SRC_CRP_AHA_HSCRP_TOOLKIT"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SELECTIVE_RISK_MODIFIER_CONTEXT; NOT_STANDALONE_DIAGNOSIS"
+    },
+    {
+      "node_id": "N001:NODE:CRP_ANALYTICAL_INTERFERENCE",
+      "canonical_label": "CRP_ASSAY_ANALYTICAL_INTERFERENCE_CONTEXT",
+      "room_codes": [
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_CRP_ASSAY_INTERFERENCE_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "METHOD_DEPENDENT_ANALYTICAL_LIMITATIONS"
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_id": "N001:REL:CRP:001",
+      "from": "IL6_SIGNAL",
+      "to": "HEPATOCYTE",
+      "relation_type": "IL6_DOMINANT_HEPATIC_ACUTE_PHASE_SIGNALING",
+      "source_id": [
+        "SRC_CRP_IL6_HEPATOCYTE_2023"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+    },
+    {
+      "relationship_id": "N001:REL:CRP:002",
+      "from": "IL1B_TNF_SIGNAL",
+      "to": "HEPATOCYTE",
+      "relation_type": "INFLAMMATORY_CYTOKINE_CO_REGULATION",
+      "source_id": [
+        "SRC_CRP_STRUCTURE_REVIEW_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+    },
+    {
+      "relationship_id": "N001:REL:CRP:003",
+      "from": "HEPATOCYTE",
+      "to": "CRP_GENE",
+      "relation_type": "HEPATIC_TRANSCRIPTION_AND_SYNTHESIS",
+      "source_id": [
+        "SRC_CRP_IL6_HEPATOCYTE_2023",
+        "SRC_CRP_NCBI_GENE_1401"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+    },
+    {
+      "relationship_id": "N001:REL:CRP:004",
+      "from": "CRP_GENE",
+      "to": "CRP_PROTEIN",
+      "relation_type": "GENE_ENCODED_PROTEIN_PRODUCT",
+      "source_id": [
+        "SRC_CRP_NCBI_GENE_1401"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+    },
+    {
+      "relationship_id": "N001:REL:CRP:005",
+      "from": "CRP_PROTEIN",
+      "to": "CRP_PENTAMER",
+      "relation_type": "CIRCULATING_PENTAMERIC_ASSEMBLY",
+      "source_id": [
+        "SRC_CRP_NCBI_GENE_1401"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+    },
+    {
+      "relationship_id": "N001:REL:CRP:006",
+      "from": "CRP_PENTAMER",
+      "to": "PHOSPHOCHOLINE",
+      "relation_type": "CALCIUM_DEPENDENT_LIGAND_RECOGNITION",
+      "source_id": [
+        "SRC_CRP_NCBI_GENE_1401"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+    },
+    {
+      "relationship_id": "N001:REL:CRP:007",
+      "from": "CRP_PENTAMER",
+      "to": "COMPLEMENT_C1Q",
+      "relation_type": "COMPLEMENT_CLASSICAL_PATHWAY_INTERACTION_CONTEXT",
+      "source_id": [
+        "SRC_CRP_NCBI_GENE_1401"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+    },
+    {
+      "relationship_id": "N001:REL:CRP:008",
+      "from": "CRP_PENTAMER",
+      "to": "CRP_MONOMER",
+      "relation_type": "CONFORMATIONAL_TRANSITION_IN_TISSUE_CONTEXT",
+      "source_id": [
+        "SRC_CRP_STRUCTURE_REVIEW_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+    },
+    {
+      "relationship_id": "N001:REL:CRP:009",
+      "from": "INFLAMMATORY_STIMULUS",
+      "to": "IL6_SIGNAL",
+      "relation_type": "CYTOKINE_SIGNAL_INDUCTION",
+      "source_id": [
+        "SRC_CRP_NCBI_CLINICAL_2025"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+    },
+    {
+      "relationship_id": "N001:REL:CRP:010",
+      "from": "ACUTE_PHASE_RESPONSE",
+      "to": "CRP_PROTEIN",
+      "relation_type": "INCREASED_CIRCULATING_CONCENTRATION",
+      "source_id": [
+        "SRC_CRP_MAYO_LAB_9731"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+    },
+    {
+      "relationship_id": "N001:REL:CRP:011",
+      "from": "CRP_ASSAY",
+      "to": "CRP_PROTEIN",
+      "relation_type": "IMMUNOTURBIDIMETRIC_QUANTIFICATION",
+      "source_id": [
+        "SRC_CRP_MAYO_ASSAY_METHOD"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+    },
+    {
+      "relationship_id": "N001:REL:CRP:012",
+      "from": "HSCRP_ASSAY",
+      "to": "CRP_PROTEIN",
+      "relation_type": "HIGH_SENSITIVITY_QUANTIFICATION_OF_LOW_CONCENTRATIONS",
+      "source_id": [
+        "SRC_CRP_ACC_2025_HSCRP",
+        "SRC_CRP_AHA_HSCRP_TOOLKIT"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+    },
+    {
+      "relationship_id": "N001:REL:CRP:013",
+      "from": "HSCRP_ASSAY",
+      "to": "CARDIOVASCULAR_RISK_CONTEXT",
+      "relation_type": "SELECTIVE_RISK_MODIFIER_NOT_STANDALONE_DIAGNOSIS",
+      "source_id": [
+        "SRC_CRP_ACC_2025_HSCRP"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+    },
+    {
+      "relationship_id": "N001:REL:CRP:014",
+      "from": "CRP_ASSAY",
+      "to": "CRP_ANALYTICAL_INTERFERENCE",
+      "relation_type": "MATRIX_HOOK_AND_NONSPECIFIC_REACTION_LIMITATIONS",
+      "source_id": [
+        "SRC_CRP_ASSAY_INTERFERENCE_2024"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+    }
+  ],
+  "room_paths": [
+    {
+      "room_code": "01",
+      "path": "echo/heart/human-cell-time-organ-atlas/01-genome-epigenome-atlas/CRP_CROSSLINKS_20261209.json"
+    },
+    {
+      "room_code": "02",
+      "path": "echo/heart/human-cell-time-organ-atlas/02-mitochondrial-peptide-atlas/CRP_CROSSLINKS_20261209.json"
+    },
+    {
+      "room_code": "03",
+      "path": "echo/heart/human-cell-time-organ-atlas/03-energy-ion-homeostasis/CRP_CROSSLINKS_20261209.json"
+    },
+    {
+      "room_code": "04",
+      "path": "echo/heart/human-cell-time-organ-atlas/04-organelle-vesicle-network/CRP_CROSSLINKS_20261209.json"
+    },
+    {
+      "room_code": "05",
+      "path": "echo/heart/human-cell-time-organ-atlas/05-organ-signal-network/CRP_CROSSLINKS_20261209.json"
+    },
+    {
+      "room_code": "06",
+      "path": "echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas/CRP_CROSSLINKS_20261209.json"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "SRC_CRP_NCBI_GENE_1401",
+      "title": "NCBI Gene: CRP C-reactive protein (Gene ID 1401)",
+      "year": null,
+      "source_type": "AUTHORITATIVE_GENE_REFERENCE",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/1401",
+      "scope": "Human CRP protein-coding gene, chromosome 1q23.2, pentraxin family, circulating pentamer and tissue monomer context."
+    },
+    {
+      "source_id": "SRC_CRP_MAYO_LAB_9731",
+      "title": "Mayo Clinic Laboratories: C-Reactive Protein (CRP), Serum",
+      "year": null,
+      "source_type": "CLINICAL_LABORATORY_REFERENCE",
+      "url": "https://www.mayocliniclabs.com/test-catalog/Overview/9731",
+      "scope": "Hepatic synthesis, acute-phase kinetics, nonspecific elevation and clinical laboratory use."
+    },
+    {
+      "source_id": "SRC_CRP_IL6_HEPATOCYTE_2023",
+      "title": "Why C-reactive protein is one of the most requested tests in clinical laboratories?",
+      "year": 2023,
+      "source_type": "PEER_REVIEWED_LABORATORY_REVIEW",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/cclm-2023-0086/pdf",
+      "scope": "Predominantly hepatocyte-derived circulating CRP, IL-6-dominant transcriptional regulation, kinetics and plasma half-life."
+    },
+    {
+      "source_id": "SRC_CRP_NCBI_CLINICAL_2025",
+      "title": "C-Reactive Protein: Clinical Relevance and Interpretation",
+      "year": 2025,
+      "source_type": "NCBI_BOOKSHELF_CLINICAL_REVIEW",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK441843/",
+      "scope": "CRP biology, acute phase response, nonspecificity and clinical interpretation limitations."
+    },
+    {
+      "source_id": "SRC_CRP_STRUCTURE_REVIEW_2024",
+      "title": "C-reactive protein: structure, function, regulation, and role in clinical diseases",
+      "year": 2024,
+      "source_type": "PEER_REVIEWED_REVIEW",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11211361/",
+      "scope": "CRP gene regulation, pentraxin structure, isoforms, liver-dominant synthesis and local tissue context."
+    },
+    {
+      "source_id": "SRC_CRP_MAYO_ASSAY_METHOD",
+      "title": "Mayo Clinic Laboratories: C-Reactive Protein (CRP), Serum — Method",
+      "year": null,
+      "source_type": "CLINICAL_LABORATORY_ASSAY_REFERENCE",
+      "url": "https://www.mayocliniclabs.com/test-catalog/Overview/800164",
+      "scope": "Immunoturbidimetric method, serum specimen, particle-enhanced anti-CRP assay and distinction from hsCRP."
+    },
+    {
+      "source_id": "SRC_CRP_ACC_2025_HSCRP",
+      "title": "Inflammation and Cardiovascular Disease: 2025 ACC Scientific Statement",
+      "year": 2025,
+      "source_type": "PROFESSIONAL_SOCIETY_SCIENTIFIC_STATEMENT",
+      "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.08.047",
+      "scope": "hsCRP as a nonspecific cardiovascular risk modifier in context; transient elevations and repeat testing considerations."
+    },
+    {
+      "source_id": "SRC_CRP_AHA_HSCRP_TOOLKIT",
+      "title": "American Heart Association: hsCRP Toolkit for Professionals",
+      "year": 2026,
+      "source_type": "PROFESSIONAL_SOCIETY_CLINICAL_TOOLKIT",
+      "url": "https://professional.heart.org/en/-/media/PHD-Files/Education/hsCRP-Toolkit-for-Professionals.pdf",
+      "scope": "Selective hsCRP testing in clinically stable adults and repeat measurement when acute inflammation is present."
+    },
+    {
+      "source_id": "SRC_CRP_ASSAY_INTERFERENCE_2024",
+      "title": "Unexpected discovery of CRP analytical interference: A case report",
+      "year": 2024,
+      "source_type": "PEER_REVIEWED_CASE_REPORT",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0009912024000754",
+      "scope": "Immunoturbidimetric assay susceptibility to matrix effects, hook effects and nonspecific reactions."
+    }
+  ],
+  "safety_guardrails": [
+    "No patient-specific diagnosis or treatment advice.",
+    "No antibiotic, steroid, anti-inflammatory or other medication recommendation from CRP alone.",
+    "No claim that CRP identifies a pathogen or infection source.",
+    "No hsCRP cardiovascular risk interpretation during acute illness or as a standalone diagnosis.",
+    "No assumption that higher CRP is always proportional to disease severity across all conditions.",
+    "No MDP origin, mitochondrial encoding or exosome cargo claim.",
+    "Software validation is not biological, analytical or clinical validation."
+  ],
+  "evidence_state": {
+    "gene_location": "SUPPORTED_BY_NCBI_GENE",
+    "hepatic_origin_and_IL6_regulation": "SUPPORTED_BY_CLINICAL_LABORATORY_AND_REVIEW_SOURCES",
+    "pentraxin_structure": "SUPPORTED_BY_NCBI_AND_REVIEW_SOURCES",
+    "assay_methods": "SUPPORTED_BY_LABORATORY_REFERENCE",
+    "sample_specific_activity": "NOT_PROVIDED",
+    "wet_lab_validation": "NOT_PERFORMED",
+    "clinical_validation": "NOT_PERFORMED"
+  }
+}

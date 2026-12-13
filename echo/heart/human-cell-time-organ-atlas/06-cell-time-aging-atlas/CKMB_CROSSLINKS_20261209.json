@@ -1,0 +1,102 @@
+{
+  "module_id": "N001:MODULE:CKMB",
+  "room_code": "06",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "crosslinks": [
+    {
+      "node_id": "N001:NODE:PHOSPHOCREATINE_SHUTTLE",
+      "label": "ATP_PHOSPHOCREATINE_ENERGY_BUFFERING_SYSTEM",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY"
+    },
+    {
+      "node_id": "N001:NODE:MYOCARDIAL_INJURY",
+      "label": "MYOCARDIAL_CELL_INJURY_RELEASE_CONTEXT",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY"
+    },
+    {
+      "node_id": "N001:NODE:CKMB_MASS_ASSAY",
+      "label": "CKMB_MASS_IMMUNOASSAY",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY"
+    },
+    {
+      "node_id": "N001:NODE:CKMB_ACTIVITY_ASSAY",
+      "label": "CKMB_ACTIVITY_IMMUNOINHIBITION_ASSAY",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY"
+    },
+    {
+      "node_id": "N001:NODE:MACRO_CK_INTERFERENCE",
+      "label": "MACRO_CK_CKBB_AND_ANALYTICAL_INTERFERENCE",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY"
+    },
+    {
+      "node_id": "N001:NODE:SKELETAL_MUSCLE_CONFUNDER",
+      "label": "SKELETAL_MUSCLE_AND_SYSTEMIC_CONFUNDER",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY"
+    },
+    {
+      "node_id": "N001:NODE:CARDIAC_TROPONIN_COMPARATOR",
+      "label": "CARDIAC_TROPONIN_PREFERRED_BIOMARKER_COMPARATOR",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY"
+    },
+    {
+      "node_id": "N001:NODE:CKMB_KINETICS",
+      "label": "CKMB_POST_INJURY_KINETIC_WINDOW",
+      "evidence_status": "SOURCE_ATTRIBUTED_GENERAL_PHYSIOLOGY; LITERATURE_LEVEL_ONLY"
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_id": "N001:REL:CKMB:005",
+      "from": "PHOSPHOCREATINE_SHUTTLE",
+      "to": "CKMB_HETERODIMER",
+      "relation_type": "REVERSIBLE_PHOSPHATE_TRANSFER_ENZYME_CONTEXT",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+    },
+    {
+      "relationship_id": "N001:REL:CKMB:006",
+      "from": "MYOCARDIAL_INJURY",
+      "to": "CKMB_HETERODIMER",
+      "relation_type": "CAN_RELEASE_CKMB_TO_CIRCULATION",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+    },
+    {
+      "relationship_id": "N001:REL:CKMB:009",
+      "from": "CKMB_ACTIVITY_ASSAY",
+      "to": "MACRO_CK_INTERFERENCE",
+      "relation_type": "SUSCEPTIBLE_TO_METHOD_DEPENDENT_FALSE_ELEVATION",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+    },
+    {
+      "relationship_id": "N001:REL:CKMB:010",
+      "from": "SKELETAL_MUSCLE_CONFUNDER",
+      "to": "CKMB_HETERODIMER",
+      "relation_type": "NON_CARDIAC_SOURCE_OR_CONFUNDER",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+    },
+    {
+      "relationship_id": "N001:REL:CKMB:011",
+      "from": "CARDIAC_TROPONIN_COMPARATOR",
+      "to": "CKMB_HETERODIMER",
+      "relation_type": "TROPONIN_PREFERRED_FOR_MI_DIAGNOSIS",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+    },
+    {
+      "relationship_id": "N001:REL:CKMB:012",
+      "from": "CKMB_KINETICS",
+      "to": "CKMB_HETERODIMER",
+      "relation_type": "EARLIER_NORMALIZATION_THAN_TROPONIN_GENERAL_PATTERN",
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY"
+    }
+  ],
+  "source_ids": [
+    "SRC_CKMB_NCBI_CKM_1158",
+    "SRC_CKMB_NCBI_CKB_1152",
+    "SRC_CKMB_STATPEARLS_2025",
+    "SRC_CKMB_CARDIAC_BIOMARKERS_2026",
+    "SRC_CKMB_ACS_GUIDELINE_2025",
+    "SRC_CKMB_UDMI_2026"
+  ],
+  "guardrail": "Typed literature-level cross-links only; no sample-specific causality, mitochondrial origin, EV cargo or clinical inference."
+}

@@ -164,3 +164,17 @@ See [N001 IGF-1 System](../igf1/README_IGF1_SYSTEM.md) and [machine-readable IGF
 ## Append-only module: Free Triiodothyronine (fT3) System (2026-12-09)
 
 See [N001 fT3 System](../ft3/README_FT3_SYSTEM.md) and [machine-readable fT3 model](../ft3/FT3_SYSTEM.json). The module distinguishes unbound fT3 from total T3, T4, FT4 and inactive reverse T3; maps HPT-axis regulation, DIO1/DIO2 T4-to-T3 conversion, DIO3 inactivation, TBG/transthyretin/albumin binding, MCT8/MCT10/OATP1C1 transport and THRA/THRB receptor action. It explicitly records the limitations and method dependence of fT3 assays, the selective role of T3 testing, and the need for assay/platform-specific interpretation. Six room crosslinks are appended. fT3 is not an MDP; no mitochondrial encoding, exosome cargo, patient-specific hormone status or clinical diagnosis is inferred.
+
+
+## Append-only module: C-reactive Protein (CRP) System (2026-12-09)
+
+See [N001 CRP System](../crp/README_CRP_SYSTEM.md) and [machine-readable CRP model](../crp/CRP_SYSTEM.json). The module distinguishes the nuclear CRP gene, circulating pentameric CRP, tissue-associated conformational forms, conventional CRP and hsCRP assay contexts. It maps IL-6-dominant hepatocyte acute-phase synthesis, IL-1β/TNF co-signaling, ligand recognition, complement interaction, time-dependent kinetics and laboratory assay limitations. Six room crosslinks are appended. CRP is not an MDP; no mitochondrial encoding, exosome cargo, patient-specific diagnosis or treatment is inferred.
+
+
+## Append-only module: CK-MB System (2026-12-09)
+
+See [N001 CK-MB System](../ckmb/README_CKMB_SYSTEM.md) and [machine-readable model](../ckmb/CKMB_SYSTEM.json). The module distinguishes CK-MB M+B heterodimer from CKM/CKB genes, maps phosphocreatine–ATP energy buffering, CK-MB mass versus activity assays, assay interference and noncardiac confounders, and adds six room cross-links. Cardiac troponin is preferred for myocardial injury/MI assessment; CK-MB alone is not diagnostic. SIMULATION_ONLY; no patient-specific diagnosis or clinical validation.
+
+## Append-only module: Cardiac Troponin I (cTnI / hs-cTnI) System (2026-12-09)
+
+See [N001 Troponin I System](../troponini/README_TROPONINI_SYSTEM.md) and [machine-readable model](../troponini/TROPONINI_SYSTEM.json). The module maps nuclear TNNI3 (NCBI Gene 7137; 19q13.42), cardiac troponin complex and calcium-regulated thin-filament function, conventional versus high-sensitivity cTnI assays, assay-specific 99th percentile URLs and serial deltas, myocardial injury versus MI, non-ACS causes and macrotroponin/heterophile/analytical interference. Six room cross-links are appended. cTnI is not an MDP; no mitochondrial origin, EV/exosome cargo or sample-specific causality is inferred. SIMULATION_ONLY; no patient-specific diagnosis, treatment or clinical validation.

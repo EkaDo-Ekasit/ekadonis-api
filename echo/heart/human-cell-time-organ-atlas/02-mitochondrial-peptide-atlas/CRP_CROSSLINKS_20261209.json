@@ -1,0 +1,64 @@
+{
+  "record_id": "N001-CRP-ROOM-02-20261209",
+  "module_id": "N001-CRP-SYSTEM-001",
+  "room_code": "02",
+  "room_name": "Mitochondrial Peptide Atlas",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "link_semantics": "LITERATURE_CONTEXT_ONLY; NOT_AUTOMATIC_CAUSATION",
+  "links": [
+    {
+      "from": "CRP_PROTEIN",
+      "to": "MDP_IDENTITY_FIREWALL",
+      "type": "NOT_A_MITOCHONDRIAL_DERIVED_PEPTIDE",
+      "evidence_status": "LITERATURE_LEVEL_ONLY",
+      "validation_status": "NOT_SAMPLE_SPECIFIC",
+      "source_id": [
+        "SRC_CRP_NCBI_GENE_1401",
+        "SRC_CRP_MAYO_LAB_9731",
+        "SRC_CRP_IL6_HEPATOCYTE_2023",
+        "SRC_CRP_NCBI_CLINICAL_2025",
+        "SRC_CRP_STRUCTURE_REVIEW_2024",
+        "SRC_CRP_MAYO_ASSAY_METHOD",
+        "SRC_CRP_ACC_2025_HSCRP",
+        "SRC_CRP_AHA_HSCRP_TOOLKIT",
+        "SRC_CRP_ASSAY_INTERFERENCE_2024"
+      ]
+    },
+    {
+      "from": "CRP_GENE",
+      "to": "MT_RNR1_MT_RNR2",
+      "type": "NO_MITOCHONDRIAL_RRNA_ENCODING_ORIGIN",
+      "evidence_status": "LITERATURE_LEVEL_ONLY",
+      "validation_status": "NOT_SAMPLE_SPECIFIC",
+      "source_id": [
+        "SRC_CRP_NCBI_GENE_1401",
+        "SRC_CRP_MAYO_LAB_9731",
+        "SRC_CRP_IL6_HEPATOCYTE_2023",
+        "SRC_CRP_NCBI_CLINICAL_2025",
+        "SRC_CRP_STRUCTURE_REVIEW_2024",
+        "SRC_CRP_MAYO_ASSAY_METHOD",
+        "SRC_CRP_ACC_2025_HSCRP",
+        "SRC_CRP_AHA_HSCRP_TOOLKIT",
+        "SRC_CRP_ASSAY_INTERFERENCE_2024"
+      ]
+    }
+  ],
+  "constraints": [
+    "CRP is not Humanin, SHLPs or MOTS-c; no mitochondrial peptide lineage is assigned.",
+    "No patient-specific diagnosis or treatment inference.",
+    "No MDP origin or exosome-cargo assumption."
+  ],
+  "sources": [
+    "SRC_CRP_NCBI_GENE_1401",
+    "SRC_CRP_MAYO_LAB_9731",
+    "SRC_CRP_IL6_HEPATOCYTE_2023",
+    "SRC_CRP_NCBI_CLINICAL_2025",
+    "SRC_CRP_STRUCTURE_REVIEW_2024",
+    "SRC_CRP_MAYO_ASSAY_METHOD",
+    "SRC_CRP_ACC_2025_HSCRP",
+    "SRC_CRP_AHA_HSCRP_TOOLKIT",
+    "SRC_CRP_ASSAY_INTERFERENCE_2024"
+  ]
+}

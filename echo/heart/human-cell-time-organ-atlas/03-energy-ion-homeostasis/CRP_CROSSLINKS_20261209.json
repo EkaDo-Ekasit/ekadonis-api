@@ -1,0 +1,82 @@
+{
+  "record_id": "N001-CRP-ROOM-03-20261209",
+  "module_id": "N001-CRP-SYSTEM-001",
+  "room_code": "03",
+  "room_name": "Energy & Ion Homeostasis Atlas",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "link_semantics": "LITERATURE_CONTEXT_ONLY; NOT_AUTOMATIC_CAUSATION",
+  "links": [
+    {
+      "from": "INFLAMMATORY_STIMULUS",
+      "to": "IL6_SIGNAL",
+      "type": "SYSTEMIC_CYTOKINE_SIGNAL",
+      "evidence_status": "LITERATURE_LEVEL_ONLY",
+      "validation_status": "NOT_SAMPLE_SPECIFIC",
+      "source_id": [
+        "SRC_CRP_NCBI_GENE_1401",
+        "SRC_CRP_MAYO_LAB_9731",
+        "SRC_CRP_IL6_HEPATOCYTE_2023",
+        "SRC_CRP_NCBI_CLINICAL_2025",
+        "SRC_CRP_STRUCTURE_REVIEW_2024",
+        "SRC_CRP_MAYO_ASSAY_METHOD",
+        "SRC_CRP_ACC_2025_HSCRP",
+        "SRC_CRP_AHA_HSCRP_TOOLKIT",
+        "SRC_CRP_ASSAY_INTERFERENCE_2024"
+      ]
+    },
+    {
+      "from": "CRP_PROTEIN",
+      "to": "COMPLEMENT_C1Q",
+      "type": "COMPLEMENT_INTERACTION_CONTEXT",
+      "evidence_status": "LITERATURE_LEVEL_ONLY",
+      "validation_status": "NOT_SAMPLE_SPECIFIC",
+      "source_id": [
+        "SRC_CRP_NCBI_GENE_1401",
+        "SRC_CRP_MAYO_LAB_9731",
+        "SRC_CRP_IL6_HEPATOCYTE_2023",
+        "SRC_CRP_NCBI_CLINICAL_2025",
+        "SRC_CRP_STRUCTURE_REVIEW_2024",
+        "SRC_CRP_MAYO_ASSAY_METHOD",
+        "SRC_CRP_ACC_2025_HSCRP",
+        "SRC_CRP_AHA_HSCRP_TOOLKIT",
+        "SRC_CRP_ASSAY_INTERFERENCE_2024"
+      ]
+    },
+    {
+      "from": "CRP_PROTEIN",
+      "to": "ATP_FLUX",
+      "type": "NO_DIRECT_ATP_FLUX_INFERENCE",
+      "evidence_status": "LITERATURE_LEVEL_ONLY",
+      "validation_status": "NOT_SAMPLE_SPECIFIC",
+      "source_id": [
+        "SRC_CRP_NCBI_GENE_1401",
+        "SRC_CRP_MAYO_LAB_9731",
+        "SRC_CRP_IL6_HEPATOCYTE_2023",
+        "SRC_CRP_NCBI_CLINICAL_2025",
+        "SRC_CRP_STRUCTURE_REVIEW_2024",
+        "SRC_CRP_MAYO_ASSAY_METHOD",
+        "SRC_CRP_ACC_2025_HSCRP",
+        "SRC_CRP_AHA_HSCRP_TOOLKIT",
+        "SRC_CRP_ASSAY_INTERFERENCE_2024"
+      ]
+    }
+  ],
+  "constraints": [
+    "Inflammation and complement context do not prove a direct ATP or mitochondrial flux effect.",
+    "No patient-specific diagnosis or treatment inference.",
+    "No MDP origin or exosome-cargo assumption."
+  ],
+  "sources": [
+    "SRC_CRP_NCBI_GENE_1401",
+    "SRC_CRP_MAYO_LAB_9731",
+    "SRC_CRP_IL6_HEPATOCYTE_2023",
+    "SRC_CRP_NCBI_CLINICAL_2025",
+    "SRC_CRP_STRUCTURE_REVIEW_2024",
+    "SRC_CRP_MAYO_ASSAY_METHOD",
+    "SRC_CRP_ACC_2025_HSCRP",
+    "SRC_CRP_AHA_HSCRP_TOOLKIT",
+    "SRC_CRP_ASSAY_INTERFERENCE_2024"
+  ]
+}
