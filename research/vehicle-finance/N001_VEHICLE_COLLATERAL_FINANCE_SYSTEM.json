@@ -1,0 +1,104 @@
+{
+  "record_id": "N001-VEHICLE-COLLATERAL-FINANCE-001",
+  "canonical_version": "NO_VERSION",
+  "mode": "SIMULATION_ONLY",
+  "state": "DESIGN_AND_RECORD_VALIDATION_ONLY",
+  "vehicle_classes": [
+    "PASSENGER_CAR",
+    "PICKUP",
+    "VAN",
+    "SUV",
+    "MOTORCYCLE",
+    "TRUCK",
+    "BUS",
+    "TRAILER_SPECIAL",
+    "EV_HYBRID",
+    "FLEET"
+  ],
+  "product_pathways": [
+    "BOT_TITLE_LOAN",
+    "LICENSED_PAWNSHOP_PLEDGE",
+    "HIRE_PURCHASE_OR_LEASING",
+    "OTHER_COLLATERAL_OR_PRIVATE_CONTRACT"
+  ],
+  "service_24h_allowed": [
+    "ENQUIRY_INTAKE",
+    "CASE_REFERENCE",
+    "PRIVACY_NOTICE",
+    "CALLBACK_SCHEDULING",
+    "INSPECTION_APPOINTMENT",
+    "STATUS_VIEW",
+    "SECURITY_INCIDENT_ROUTING"
+  ],
+  "service_24h_not_automatically_allowed": [
+    "PAWNSHOP_PLEDGE_ACCEPTANCE",
+    "PAWN_TICKET_ISSUANCE",
+    "PAWNSHOP_REDEMPTION",
+    "CONTRACT_EXECUTION",
+    "VEHICLE_SEIZURE_OR_CUSTODY",
+    "CASH_DISBURSEMENT",
+    "COLLATERAL_RELEASE"
+  ],
+  "pawnbroker_restricted_hours": {
+    "from": "18:00",
+    "to": "08:00",
+    "legal_reference": "Pawnshop Act B.E. 2505 Section 18(1)",
+    "state": "LEGAL_GATE_REQUIRES_COUNSEL_CONFIRMATION"
+  },
+  "workflow": [
+    "INQUIRY",
+    "CLASSIFICATION_HOLD",
+    "IDENTITY_AND_AUTHORITY_CHECK",
+    "VEHICLE_VERIFICATION",
+    "ENCUMBRANCE_CHECK",
+    "VALUATION",
+    "AFFORDABILITY_REVIEW",
+    "COMPLIANCE_APPROVAL",
+    "OFFER_DISCLOSURE",
+    "CUSTOMER_ACCEPTANCE",
+    "CONTRACT_EXECUTION",
+    "FUNDING",
+    "PERIODIC_SERVICING",
+    "SETTLEMENT",
+    "COLLATERAL_RELEASE",
+    "ARCHIVE"
+  ],
+  "risk_gates": [
+    "HOLD_UNLICENSED_OR_UNVERIFIED_PRODUCT",
+    "HOLD_RESTRICTED_PAWNSHOP_HOURS",
+    "HOLD_UNVERIFIED_OWNER_OR_AUTHORITY",
+    "HOLD_STOLEN_OR_ENCUMBERED_VEHICLE",
+    "HOLD_MISSING_CONSENT",
+    "HOLD_UNSUPPORTED_VALUATION",
+    "HOLD_UNDISCLOSED_COST_OR_RATE",
+    "HOLD_AFFORDABILITY_REVIEW",
+    "HOLD_UNSAFE_CUSTODY_OR_INSURANCE",
+    "HOLD_PRIVACY_OR_SECURITY_INCIDENT"
+  ],
+  "record_security": [
+    "MINIMIZE_PERSONAL_DATA",
+    "NO_ID_DOCUMENTS_OR_VIN_OR_PLATE_IN_PUBLIC_LOGS",
+    "ENCRYPT_DOCUMENT_VAULT",
+    "ROLE_BASED_ACCESS",
+    "ACCESS_AUDIT",
+    "RETENTION_AND_DELETION_POLICY"
+  ],
+  "governance": [
+    "ADD_MORE_NEVER_ERASE",
+    "VERIFY_BEFORE_INTEGRATION",
+    "UNKNOWN_SOURCE=HOLD",
+    "SIMULATION_ONLY",
+    "NO_VERSION"
+  ],
+  "operational_boundary": {
+    "live_lending": false,
+    "loan_decision": false,
+    "contract_execution": false,
+    "vehicle_custody": false,
+    "registration_transfer": false,
+    "funding": false,
+    "collections": false,
+    "collateral_release": false,
+    "legal_compliance_certification": false
+  }
+}

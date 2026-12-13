@@ -1,0 +1,33 @@
+name: N001 Vehicle Collateral Finance Validation
+
+on:
+  push:
+    branches:
+      - n001-vehicle-collateral-finance-20261209
+    paths:
+      - "research/vehicle-finance/**"
+      - "scripts/vehicle_finance_case.py"
+      - "tests/test_vehicle_finance_case.py"
+      - ".github/workflows/n001_vehicle_finance_validation.yml"
+  pull_request:
+    paths:
+      - "research/vehicle-finance/**"
+      - "scripts/vehicle_finance_case.py"
+      - "tests/test_vehicle_finance_case.py"
+      - ".github/workflows/n001_vehicle_finance_validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run synthetic vehicle-finance tests
+        run: python -m unittest discover -s tests -p "test_vehicle_finance_case.py" -v
+      - name: Compile validator
+        run: python -m py_compile scripts/vehicle_finance_case.py

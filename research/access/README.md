@@ -131,3 +131,11 @@ Documentation and record validation only. No lift authorization, training certif
 - [Empty event register](../catering/N001_CATERING_EVENT_REGISTER.json)
 
 Documentation and record validation only; no live booking, food production, payment or food-safety release is enabled.
+
+
+## N001 Vehicle Collateral Finance
+- [Legal research and workflow](../vehicle-finance/N001_VEHICLE_COLLATERAL_FINANCE.md)
+- [Machine-readable specification](../vehicle-finance/N001_VEHICLE_COLLATERAL_FINANCE_SYSTEM.json)
+- [Empty case register](../vehicle-finance/N001_VEHICLE_FINANCE_CASE_REGISTER.json)
+
+Financial service classification and authorization must be verified before operation; no live lending or custody is enabled.
