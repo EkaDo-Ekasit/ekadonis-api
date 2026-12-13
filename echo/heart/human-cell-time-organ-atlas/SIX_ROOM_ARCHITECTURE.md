@@ -114,3 +114,10 @@ All six rooms share this entrance-canopy documentation pointer only. It does not
 - [Test-field guide](../../../research/access/N001_DOOR_TEST_VALUES.md)
 
 All six rooms share a pointer to the Nonthaburi/Bangkok/Nakhon Pathom door-test register. This does not create biological cross-links or alter room permissions. Province is not a substitute for site-specific exposure or acceptance criteria; all unmeasured results remain HOLD.
+
+
+## N001 Force Auto Door — six-room architecture reference
+- [Safety research and workflow](../../../research/automatic-door/N001_FORCE_AUTO_DOOR.md)
+- [Machine-readable specification](../../../research/automatic-door/N001_FORCE_AUTO_DOOR_SYSTEM.json)
+
+Documentation-only pointer. This is a powered pedestrian door safety record system, not a biological subsystem or actuator integration.
