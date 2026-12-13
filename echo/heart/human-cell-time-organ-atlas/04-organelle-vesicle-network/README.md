@@ -96,3 +96,22 @@ Documentation pointer only. This register does not alter organelle or vesicle re
 Documentation pointer only. Container and house-module movement is physical logistics metadata, not intracellular vesicle transport or organelle trafficking evidence.
 
 - [Transport asset intake register](../../../../research/transport/N001_TRANSPORT_ASSET_REGISTER.json) — empty template for logistics evidence; biological data and permissions remain separate.
+
+
+## N001 Roof Leak Repair — external service reference
+- [Service workflow](../../../../research/roof-repair/N001_ROOF_LEAK_REPAIR.md)
+- Documentation pointer only; this building-maintenance workflow is not biological evidence and does not change room permissions.
+
+
+## N001 Forklift & Load Handling — external logistics reference
+- [System specification](../../../../research/forklift/N001_FORKLIFT_LOAD_HANDLING.md)
+- [Machine-readable system](../../../../research/forklift/N001_FORKLIFT_LOAD_HANDLING_SYSTEM.json)
+
+Room 4 receives a documentation pointer only. Forklift and cargo records are not biological evidence; no room permissions, biological data or runtime behavior are changed.
+
+
+## N001 Wedding & Event Catering — external service reference
+- [Service workflow and food-safety research](../../../../research/catering/N001_WEDDING_EVENT_CATERING.md)
+- [Machine-readable system](../../../../research/catering/N001_WEDDING_EVENT_CATERING_SYSTEM.json)
+
+Room 4 receives a documentation pointer only. Catering records are not biological evidence; no biological data, room permissions or runtime behavior are changed.

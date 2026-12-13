@@ -98,3 +98,8 @@ The heartbeat has `execution_authorized: false` and cannot authorize device acti
 - [G01 source register](data/manifests/G01_PUBLIC_DATASET_REGISTER_2026-12-08.json) — appended MELA and maternal/fetal circadian literature resources.
 - Evidence boundary: HESTA SAN functional CRISPR evidence is from zebrafish orthologues; MELA subtype IDs remain USER_REPORTED; fetal-heart transcript abundance is not proof of 24-hour oscillation.
 - No raw data download, analysis execution or external synchronization claimed.
+
+
+## N001 Roof Leak Repair — cross-domain reference
+- [Service workflow](../research/roof-repair/N001_ROOF_LEAK_REPAIR.md)
+- Logistics and service records remain separate from biological measurements and permissions.
