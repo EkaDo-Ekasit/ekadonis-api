@@ -4,12 +4,15 @@ on:
   pull_request:
     paths:
       - "portable/noah/**"
+      - "echo/heart/human-cell-time-organ-atlas/**"
       - ".github/workflows/n001-noah-cycle-validation.yml"
   push:
     branches:
       - "n001-noah-cycle-portable-carrier-20261209"
+      - "n001-noah-cycle-deep-research-20261209"
     paths:
       - "portable/noah/**"
+      - "echo/heart/human-cell-time-organ-atlas/**"
       - ".github/workflows/n001-noah-cycle-validation.yml"
 
 permissions:
@@ -21,5 +24,9 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
-      - name: Validate contract
+      - name: Validate base contract
         run: python portable/noah/validate_noah_cycle.py
+      - name: Validate research artifacts
+        run: python portable/noah/research/validate_noah_research.py
+      - name: Validate biblical synthesis and room routing
+        run: python portable/noah/research/validate_noah_biblical_synthesis.py

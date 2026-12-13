@@ -1,0 +1,53 @@
+{
+  "id": "N001-NOAH-CYCLE-RESEARCH-DECISIONS",
+  "version": "NO_VERSION",
+  "status": "RESEARCH_PROPOSAL_NOT_RUNTIME",
+  "findings": [
+    "W3C PROV-O for provenance relations",
+    "RFC 8493 BagIt for package manifests and fixity",
+    "Event sourcing for append-only state history",
+    "OCFL as optional long-term object storage",
+    "NIST SP 800-207 for resource-scoped authorization",
+    "JSON Schema 2020-12 for structural validation"
+  ],
+  "priorities": [
+    {
+      "priority": 0,
+      "area": "Preserve capsule identity, provenance and HOLD boundaries",
+      "status": "PARTLY_PRESENT"
+    },
+    {
+      "priority": 1,
+      "area": "Formal capsule schema and referential integrity",
+      "status": "SCHEMA_ADDED_IN_THIS_PR"
+    },
+    {
+      "priority": 2,
+      "area": "Computed digests and byte-level receipt verification",
+      "status": "NOT_IMPLEMENTED"
+    },
+    {
+      "priority": 3,
+      "area": "Append-only event history and idempotent receiver",
+      "status": "DESIGN_ONLY"
+    },
+    {
+      "priority": 4,
+      "area": "Room-scoped destination authorization",
+      "status": "DESIGN_ONLY"
+    },
+    {
+      "priority": 5,
+      "area": "BagIt/OCFL archival interoperability",
+      "status": "EVALUATE_LATER"
+    }
+  ],
+  "nonclaims": [
+    "No live transport",
+    "No provider sync",
+    "No account-wide room subscriptions",
+    "No computed payload hashes",
+    "No production authorization adapter",
+    "No clinical or sensitive payload support"
+  ]
+}

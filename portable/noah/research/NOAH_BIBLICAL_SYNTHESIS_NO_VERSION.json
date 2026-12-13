@@ -1,0 +1,186 @@
+{
+  "id": "N001-NOAH-BIBLICAL-SYNTHESIS",
+  "version": "NO_VERSION",
+  "status": "RESEARCH_ONLY",
+  "operational_mode": "SIMULATION_ONLY",
+  "sources": {
+    "primary": [
+      "Genesis 6-9",
+      "Exodus 2:3-5"
+    ],
+    "cross_references": [
+      "Hebrews 11:7",
+      "1 Peter 3:20-21",
+      "2 Peter 2:5",
+      "Matthew 24:37-39",
+      "Luke 17:26-27"
+    ],
+    "lexical": [
+      {
+        "term": "tebah",
+        "hebrew": "תֵּבָה",
+        "strongs": "H8392",
+        "bounded_meaning": [
+          "box",
+          "chest",
+          "ark",
+          "basket"
+        ],
+        "references": [
+          "Genesis 6:14-16",
+          "Exodus 2:3-5"
+        ],
+        "design_inference": "protective carrier; not a propulsion specification"
+      },
+      {
+        "term": "zakar",
+        "hebrew": "זָכַר",
+        "strongs": "H2142",
+        "bounded_meaning": [
+          "remember",
+          "recall",
+          "call to mind",
+          "mention",
+          "memorialize"
+        ],
+        "references": [
+          "Genesis 8:1"
+        ],
+        "design_inference": "provenance and append-only lifecycle memory"
+      },
+      {
+        "term": "berit",
+        "hebrew": "בְּרִית",
+        "strongs": "H1285",
+        "bounded_meaning": [
+          "covenant",
+          "treaty",
+          "pledge",
+          "alliance"
+        ],
+        "references": [
+          "Genesis 9:8-17"
+        ],
+        "design_inference": "stewardship obligations; not a software SLA"
+      }
+    ]
+  },
+  "synthesis": [
+    "PREPARE",
+    "COLLECT",
+    "SEPARATE",
+    "PRESERVE",
+    "OBSERVE",
+    "VERIFY",
+    "TRANSFER",
+    "REMEMBER",
+    "CONTINUE"
+  ],
+  "invariant": "COMPOSITE_PRESERVATION_WITHOUT_SOURCE_CONTENT_FUSION",
+  "modules": [
+    "CAPSULE",
+    "VESSEL",
+    "MANIFEST",
+    "GATE",
+    "SENTINEL",
+    "RECEIPT",
+    "MEMORY",
+    "COVENANT"
+  ],
+  "lifecycle": [
+    "DRAFT",
+    "INTAKED",
+    "SOURCE_ASSESSED",
+    "SEALED",
+    "MANIFESTED",
+    "LOADED",
+    "DISPATCHED",
+    "RECEIVED",
+    "INTEGRITY_CHECKED",
+    "AUTHORIZED",
+    "ACCEPTED",
+    "ARCHIVED"
+  ],
+  "room_maps": {
+    "noah_M01_M06": [
+      {
+        "id": "M01",
+        "label": "Space Station Survival",
+        "function": "resilience_continuity_recovery",
+        "status": "PROPOSAL_ONLY"
+      },
+      {
+        "id": "M02",
+        "label": "STARLIGHT ONE",
+        "function": "observation_signal_monitoring",
+        "status": "PROPOSAL_ONLY"
+      },
+      {
+        "id": "M03",
+        "label": "NEBULA BRAIN",
+        "function": "knowledge_synthesis_memory",
+        "status": "PROPOSAL_ONLY"
+      },
+      {
+        "id": "M04",
+        "label": "ERA LOST ARCHIVE",
+        "function": "preservation_quarantine_legacy_archive",
+        "status": "HOLD"
+      },
+      {
+        "id": "M05",
+        "label": "Science Lab",
+        "function": "evidence_assessment_validation",
+        "status": "PROPOSAL_ONLY"
+      },
+      {
+        "id": "M06",
+        "label": "Cosmic Exploration",
+        "function": "external_discovery_exploration",
+        "status": "PROPOSAL_ONLY"
+      }
+    ],
+    "human_cell_time_organ_atlas": [
+      "Genome & Epigenome",
+      "Mitochondrial Peptide",
+      "Energy & Ion Homeostasis",
+      "Organelle & Vesicle Network",
+      "Organ–Signal Network",
+      "Cell Time & Aging"
+    ]
+  },
+  "research_references": [
+    "https://www.blueletterbible.org/lexicon/h8392/nasb20/wlc/0-1",
+    "https://www.blueletterbible.org/lexicon/h2142/lut/wlc/0-1/",
+    "https://biblicaltools.org/lexicon/h1285-berit",
+    "https://doi.org/10.1093/oso/9780190062545.003.0007",
+    "https://doi.org/10.1093/acprof:oso/9780199645534.003.0007",
+    "https://doi.org/10.1177/03090892251367447"
+  ],
+  "invariants": [
+    "PRESERVE_IDENTITY",
+    "PRESERVE_LINEAGE",
+    "COMPOSE_NEVER_FUSE",
+    "ROUTE_IS_NOT_PERMISSION",
+    "RECEIVED_NOT_EQUAL_VERIFIED",
+    "VERIFIED_NOT_EQUAL_AUTHORIZED",
+    "AUTHORIZED_NOT_EQUAL_ACCEPTED",
+    "HOLD_WITHOUT_DESTROYING"
+  ],
+  "nonclaims": [
+    "no_live_transfer",
+    "no_provider_sync",
+    "no_active_room_subscriptions",
+    "no_account_wide_fanout",
+    "no_clinical_validation",
+    "no_patient_data"
+  ],
+  "governance": [
+    "ADD_MORE_NEVER_ERASE",
+    "VERIFY_BEFORE_INTEGRATION",
+    "USER_PROVIDED_NOT_VERIFIED",
+    "UNKNOWN_SOURCE_HOLD",
+    "PDPA_ZERO_STORE",
+    "NO_VERSION"
+  ]
+}
