@@ -1,0 +1,266 @@
+{
+  "record_id": "N001-PM61-REF-001",
+  "canonical_version": "NO_VERSION",
+  "title": "Promethium (Pm-61) — Elemental, Isotopic and Radiological Reference",
+  "mode": "SIMULATION_ONLY",
+  "status": "DRAFT_EVIDENCE_REGISTER",
+  "identity": {
+    "name": "Promethium",
+    "symbol": "Pm",
+    "atomic_number": 61,
+    "group": "lanthanides",
+    "period": 6,
+    "block": "f",
+    "representative_atomic_mass": "[145]",
+    "standard_atomic_weight": null,
+    "cas": "7440-12-2",
+    "electron_configuration": "[Xe] 4f5 6s2",
+    "common_oxidation_state": "+3",
+    "state_at_20C": "solid radioactive metal"
+  },
+  "isotopes": {
+    "stable_isotopes": [],
+    "natural_abundance": "No stable isotope; no stable terrestrial isotopic mixture or standard atomic weight can be assigned.",
+    "key_radionuclides": [
+      {
+        "isotope": "147Pm",
+        "half_life": "2.623 years (commonly rounded to 2.62 y)",
+        "decay": "beta-minus to 147Sm",
+        "status": "important industrial/research radionuclide",
+        "use_context": "Beta-emitting reference source historically used in specialized thickness gauging and radioisotope power-source research; application and authorization are context-specific."
+      },
+      {
+        "isotope": "145Pm",
+        "half_life": "17.7 years",
+        "decay": "primarily electron capture; evaluated decay datasets should be consulted for detailed branches",
+        "status": "long-lived Pm radionuclide",
+        "use_context": "Nuclear data and research reference; not a stable isotope."
+      },
+      {
+        "isotope": "146Pm",
+        "half_life": "5.53 years",
+        "decay": "electron capture and beta-minus branches",
+        "status": "radioactive isotope",
+        "use_context": "Nuclear data reference only."
+      },
+      {
+        "isotope": "143Pm",
+        "half_life": "approximately 265 days",
+        "decay": "electron capture",
+        "status": "radioactive isotope",
+        "use_context": "Nuclear data reference only."
+      }
+    ],
+    "firewall": "All promethium isotopes are radioactive. Never create a stable-Pm row, natural isotope abundance, or standard atomic weight. Keep isotope identity, half-life, decay mode, activity and regulatory status distinct; use evaluated nuclear data for precision."
+  },
+  "chemistry": {
+    "family": "rare-earth lanthanide",
+    "common_oxidation_state": "+3",
+    "ion": "Pm3+",
+    "electron_configuration": "[Xe] 4f5 6s2",
+    "compounds": "Promethium can occur in oxides, hydroxides and inorganic salts; compound-specific properties and hazards require their own authoritative records.",
+    "no_known_biological_role": true,
+    "nutrition_status": "No known biological role; not an essential nutrient, physiological ion or established mitochondrial/enzyme cofactor."
+  },
+  "properties_and_applications": [
+    {
+      "domain": "nuclear_data",
+      "summary": "Promethium is a lanthanide with exclusively radioactive isotopes; isotope-resolved nuclear data is central to any valid reference.",
+      "evidence_level": "established"
+    },
+    {
+      "domain": "industrial_measurement",
+      "summary": "147Pm beta emission has been used in specialized industrial thickness-measurement applications; do not infer current deployment or suitability without application-specific evidence.",
+      "evidence_level": "documented_specialized_use"
+    },
+    {
+      "domain": "radioisotope_power",
+      "summary": "147Pm has been investigated and used in specialized radioisotope power-source concepts; do not infer consumer availability or present-day deployment.",
+      "evidence_level": "documented_specialized_use"
+    },
+    {
+      "domain": "luminescence_history",
+      "summary": "Promethium compounds were historically used with phosphors in luminous devices; this is historical context, not a recommendation for consumer use.",
+      "evidence_level": "historical"
+    }
+  ],
+  "safety_and_exposure": {
+    "general": "Promethium is radioactive in every isotopic form. Risk depends on isotope, activity, chemical/physical form, containment and exposure route.",
+    "radiological_boundary": "Treat all Pm materials as radioactive sources requiring licensed facilities, radiation-protection oversight and jurisdiction-specific authorization. This module is not a handling, shielding, transport, storage, contamination-control or waste procedure.",
+    "internal_contamination_boundary": "Do not provide inhalation, ingestion, wound-contamination or bioassay procedures; refer to qualified radiation-safety professionals and current institutional/regulatory requirements.",
+    "medical_boundary": "No diagnostic, therapeutic, patient-dose, administration or clinical-use protocol is provided."
+  },
+  "synthetic_test_fixture": {
+    "classification": "SYNTHETIC_ONLY_NOT_MEASURED_DATA",
+    "purpose": "Unit-test isotope schema, decay metadata separation and provenance labels without using real radioactive material or presenting simulated observations as measurements.",
+    "example": {
+      "fixture_id": "SYN-PM147-DECAY-001",
+      "isotope": "147Pm",
+      "time_unit": "year",
+      "initial_normalized_activity": 1,
+      "elapsed_time": 1,
+      "synthetic_half_life_years": 2.623,
+      "expected_normalized_activity_approx": 0.768
+    },
+    "warning": "Illustrative mathematical fixture only. Not a measurement, source certificate, dose estimate, shielding model or handling instruction."
+  },
+  "cross_links": [
+    {
+      "target": "N001-ND60-REF",
+      "relation": "ADJACENT_LANTHANIDE",
+      "note": "Compare neodymium (Z=60) while preserving isotope and source identities."
+    },
+    {
+      "target": "N001-SM62-REF",
+      "relation": "ADJACENT_LANTHANIDE",
+      "note": "Compare samarium (Z=62); do not conflate Pm radionuclides with stable Sm isotopes."
+    },
+    {
+      "target": "N001-ION-TRACE-MATRIX",
+      "relation": "NON_NUTRIENT_FIREWALL",
+      "note": "Pm3+ is not an established physiological ion or essential trace nutrient."
+    },
+    {
+      "target": "N001-MITOCHONDRIAL-REDOX",
+      "relation": "NO_COFACTOR_CLAIM",
+      "note": "No established physiological mitochondrial cofactor role."
+    },
+    {
+      "target": "M01-SPACE-STATION-SURVIVAL",
+      "relation": "RADIOISOTOPE_POWER_HISTORY_REFERENCE_ONLY"
+    },
+    {
+      "target": "M02-STARLIGHT-ONE",
+      "relation": "PHOSPHOR_AND_MATERIALS_HISTORY_REFERENCE_ONLY"
+    },
+    {
+      "target": "M03-NEBULA-BRAIN",
+      "relation": "KNOWLEDGE_AND_PROVENANCE_INDEX"
+    },
+    {
+      "target": "M04-ERA-LOST-ARCHIVE",
+      "relation": "SOURCE_LINEAGE_ARCHIVE"
+    },
+    {
+      "target": "M05-SCIENCE-LAB",
+      "relation": "CHEMISTRY_ISOTOPE_AND_RADIATION_SAFETY_REFERENCE"
+    },
+    {
+      "target": "M06-COSMIC-EXPLORATION",
+      "relation": "NUCLEAR_DATA_AND_POWER_SYSTEMS_CONTEXT"
+    }
+  ],
+  "governance": [
+    "ADD_MORE_NEVER_ERASE",
+    "VERIFY_BEFORE_INTEGRATION",
+    "USER_PROVIDED_NOT_EQUAL_VERIFIED",
+    "UNKNOWN_SOURCE_HOLD",
+    "SIMULATION_ONLY",
+    "NO_VERSION",
+    "PRESERVE_ORIGINAL_NAMES_AND_LINEAGE",
+    "SYNTHETIC_FIXTURES_SEPARATE_FROM_MEASURED_DATA"
+  ],
+  "safety_exclusions": [
+    "no promethium production, isotope separation or chemical synthesis procedures",
+    "no irradiation, reactor or accelerator operating instructions",
+    "no source preparation, encapsulation, activity loading or power-device fabrication instructions",
+    "no radioactive material handling, shielding design, transport, storage or waste procedures",
+    "no exposure, contamination, decontamination or bioassay instructions",
+    "no medical dosing, diagnosis, treatment or patient-use recommendations",
+    "no fabricated stable isotope, natural abundance or standard atomic weight",
+    "no site-specific environmental clearance without validated measurements"
+  ],
+  "sources": [
+    {
+      "id": "SRC-RSC-PM",
+      "organization": "Royal Society of Chemistry",
+      "title": "Promethium element information",
+      "url": "https://periodic-table.rsc.org/element/61/Promethium",
+      "supports": [
+        "atomic number",
+        "lanthanide classification",
+        "electron configuration",
+        "oxidation state +3",
+        "key isotopes",
+        "biological role and uses"
+      ]
+    },
+    {
+      "id": "SRC-PUBCHEM-PM",
+      "organization": "PubChem",
+      "title": "Promethium element record",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/element/61",
+      "supports": [
+        "element identity",
+        "atomic number",
+        "electron configuration",
+        "oxidation state +3",
+        "representative atomic mass"
+      ]
+    },
+    {
+      "id": "SRC-IUPAC-IPTEI-PM",
+      "organization": "IUPAC",
+      "title": "Periodic Table of the Elements and Isotopes — Promethium",
+      "url": "https://iupac.org/wp-content/uploads/2015/02/IPTEI_postprint_20190301.pdf",
+      "supports": [
+        "absence of stable isotopes",
+        "isotopic reference",
+        "industrial 147Pm context"
+      ]
+    },
+    {
+      "id": "SRC-NIST-PM",
+      "organization": "National Institute of Standards and Technology",
+      "title": "NIST Atomic Spectra Database / Promethium spectral reference",
+      "url": "https://srd.nist.gov/NSRDS/NSRDS-NBS-60.pdf",
+      "supports": [
+        "atomic number 61",
+        "electronic ground state",
+        "atomic spectral data"
+      ]
+    },
+    {
+      "id": "SRC-DOE-PM-2025",
+      "organization": "U.S. Department of Energy",
+      "title": "Promethium research and coordination chemistry",
+      "url": "https://www.energy.gov/science/ip/articles/advance-promethium-production-researchers-get-new-view-elements-properties",
+      "supports": [
+        "no stable isotopes",
+        "research context"
+      ]
+    },
+    {
+      "id": "SRC-ICRP-PM",
+      "organization": "International Commission on Radiological Protection",
+      "title": "Occupational Intakes of Radionuclides — Promethium section",
+      "url": "https://journals.sagepub.com/doi/pdf/10.1177/ANIB_48_2-3",
+      "supports": [
+        "chemical forms",
+        "radioactive isotopes",
+        "occupational radiological context"
+      ]
+    },
+    {
+      "id": "SRC-NIDC-PM147",
+      "organization": "National Isotope Development Center, U.S. Department of Energy",
+      "title": "Promethium-147 Product Information",
+      "url": "https://isotopes.gov/sites/default/files/2025-10/Promethium-147%20Product%20Information.pdf",
+      "supports": [
+        "147Pm half-life",
+        "decay daughter",
+        "official isotope product context"
+      ]
+    }
+  ],
+  "validation": {
+    "schema": "n001-radioactive-lanthanide-reference-v1",
+    "require_no_stable_isotope_claim": true,
+    "require_isotope_firewall": true,
+    "require_biological_boundary": true,
+    "require_radiological_safety_boundary": true,
+    "require_synthetic_fixture_label": true,
+    "require_authoritative_sources": true,
+    "require_no_operational_radiological_procedures": true
+  }
+}

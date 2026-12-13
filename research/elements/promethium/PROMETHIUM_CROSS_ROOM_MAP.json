@@ -1,0 +1,69 @@
+{
+  "record_id": "N001-PM61-REF-001",
+  "canonical_version": "NO_VERSION",
+  "mode": "SIMULATION_ONLY",
+  "source_record": "N001-PM61-REF-001",
+  "rooms": [
+    {
+      "room": "M01",
+      "name": "SPACE_STATION_SURVIVAL",
+      "route": "RADIOISOTOPE_POWER_HISTORY_REFERENCE_ONLY",
+      "allowed": "Non-operational historical and conceptual reference."
+    },
+    {
+      "room": "M02",
+      "name": "STARLIGHT_ONE",
+      "route": "PHOSPHOR_AND_MATERIALS_HISTORY_REFERENCE_ONLY",
+      "allowed": "Historical materials context only."
+    },
+    {
+      "room": "M03",
+      "name": "NEBULA_BRAIN",
+      "route": "KNOWLEDGE_AND_PROVENANCE_INDEX",
+      "allowed": "Index citations, isotope identifiers and evidence classes."
+    },
+    {
+      "room": "M04",
+      "name": "ERA_LOST_ARCHIVE",
+      "route": "SOURCE_LINEAGE_ARCHIVE",
+      "allowed": "Preserve source snapshots and change lineage."
+    },
+    {
+      "room": "M05",
+      "name": "SCIENCE_LAB",
+      "route": "CHEMISTRY_ISOTOPE_AND_RADIATION_SAFETY_REFERENCE",
+      "allowed": "Non-operational educational reference and safety boundaries."
+    },
+    {
+      "room": "M06",
+      "name": "COSMIC_EXPLORATION",
+      "route": "NUCLEAR_DATA_AND_POWER_SYSTEMS_CONTEXT",
+      "allowed": "Conceptual nuclear-data and power-system history only."
+    }
+  ],
+  "adjacent_links": [
+    {
+      "target": "N001-ND60-REF",
+      "relation": "ADJACENT_LANTHANIDE"
+    },
+    {
+      "target": "N001-SM62-REF",
+      "relation": "ADJACENT_LANTHANIDE"
+    },
+    {
+      "target": "N001-ION-TRACE-MATRIX",
+      "relation": "NON_NUTRIENT_FIREWALL"
+    },
+    {
+      "target": "N001-MITOCHONDRIAL-REDOX",
+      "relation": "NO_COFACTOR_CLAIM"
+    }
+  ],
+  "constraints": [
+    "Conceptual routing only; no automatic fanout.",
+    "No writes to destination rooms are implied by this map.",
+    "All radioactive-isotope content remains subject to licensed radiological governance.",
+    "Synthetic fixtures must never be merged into measured/reference datasets.",
+    "UNKNOWN_SOURCE=HOLD; ADD_MORE_NEVER_ERASE; VERIFY_BEFORE_INTEGRATION."
+  ]
+}
