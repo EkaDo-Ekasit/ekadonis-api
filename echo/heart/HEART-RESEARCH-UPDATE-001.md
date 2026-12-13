@@ -142,3 +142,12 @@ Scope: Isl1 pioneer-factor evidence, nucleosomal Ttn EMSA, Brg1/Smarca4–Baf60c
 - System upgrade: [HEART_ROOM_SYSTEM_UPGRADE_G01_TC_021_2026-12-09.md](HEART_ROOM_SYSTEM_UPGRADE_G01_TC_021_2026-12-09.md)
 - Expanded from four starter gene clusters to 14 research modules; added 2026 CS12 spatial transcriptome/metabolome, human fetal multiomic niche atlas and time-resolved 400-gene CRISPR cardioid screen.
 - Stage, species, spatial niche, lineage ancestry and perturbation evidence remain distinct.
+
+
+## Living Heart Organism Integration — G01-TC-022 / RUN022
+
+- Research record: [LIVING_HEART_ORGANISM_INTEGRATION_RUN022_2026-12-09.md](LIVING_HEART_ORGANISM_INTEGRATION_RUN022_2026-12-09.md)
+- System upgrade: [HEART_ROOM_SYSTEM_UPGRADE_G01_TC_022_2026-12-09.md](HEART_ROOM_SYSTEM_UPGRADE_G01_TC_022_2026-12-09.md)
+- Moves navigation from gene-first to organism-first while retaining molecular evidence and typed cross-room links.
+- Adds 2025–2026 human spatial and multiomic atlas references; stage, cell, spatial spot, species and assay limitations preserved.
+- Literature synthesis only; no raw dataset download/reanalysis, clinical validation or causal graph validation.

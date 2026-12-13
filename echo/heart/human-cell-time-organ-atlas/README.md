@@ -53,3 +53,10 @@ Original owner payload is retained in the initial event record. Additions must b
 ## Scope of this GitHub update
 
 This commit creates a dedicated atlas room on `n001-bridge-live`. It does not rewrite every unrelated repository room, deploy a service, start a biological process, modify Supabase, send external messages, or change `main`.
+
+
+## RUN022 — Living Heart Organism Cross-Link
+
+- [Organism-first living heart synthesis](../LIVING_HEART_ORGANISM_INTEGRATION_RUN022_2026-12-09.md)
+- Heart is treated as a living organ composed of living cells and integrated with whole-body physiology.
+- Cross-room relationships are references only; preserve evidence grade, source, species, tissue, stage and assay. No causal inference from association.
