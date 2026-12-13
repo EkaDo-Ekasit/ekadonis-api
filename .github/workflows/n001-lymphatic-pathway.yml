@@ -1,0 +1,28 @@
+name: N001 Lymphatic Pathway Structural Validation
+on:
+  pull_request:
+    paths:
+      - "research/lymphatic/**"
+      - "echo/heart/human-cell-time-organ-atlas/**/LYMPHATIC_CROSSLINKS_20261209.json"
+      - "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json"
+      - "research/mitochondria-vesicle-cell-time/HUMAN_MITO_ORGAN_CELLTIME_MASTER_MAP_2026-12-08.json"
+      - "scripts/validate_n001_lymphatic_pathway.py"
+      - "tests/test_n001_lymphatic_pathway.py"
+      - ".github/workflows/n001-lymphatic-pathway.yml"
+  push:
+    branches:
+      - "n001-lymphatic-pathway-20261209"
+permissions:
+  contents: read
+jobs:
+  structural-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate module, registry endpoints and six room cross-links
+        run: python scripts/validate_n001_lymphatic_pathway.py
+      - name: Run module tests
+        run: python -m unittest discover -s tests -p "test_n001_lymphatic_pathway.py" -v
