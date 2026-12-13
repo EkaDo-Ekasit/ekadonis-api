@@ -1,0 +1,76 @@
+{
+  "schema": "N001.ROAD_RADIO_TAXI_SIGNAL.EVENT",
+  "schema_version": "NO_VERSION",
+  "record_key": "ROAD-RADIO-TAXI-FOURWAY-GREEN-RED",
+  "source_text": "วิทยุ สี่แยก เรียกแท็กซี่ สีเขียว ไฟแดง",
+  "provenance": {
+    "source": "current_user_message",
+    "status": "USER_PROVIDED",
+    "verification": "UNVERIFIED"
+  },
+  "event": {
+    "date": null,
+    "time": null,
+    "timezone": null,
+    "location": null,
+    "intersection_geometry": null,
+    "radio": {
+      "mentioned": true,
+      "device": null,
+      "channel": null,
+      "speaker": null,
+      "message": null
+    },
+    "taxi": {
+      "hail_mentioned": true,
+      "caller": null,
+      "service": null,
+      "driver_identity": null,
+      "vehicle_registration": null,
+      "request_state": "UNKNOWN",
+      "arrival_state": "UNKNOWN",
+      "destination": null
+    },
+    "signals": [
+      {
+        "color": "GREEN",
+        "signal_head": null,
+        "approach": null,
+        "movement": null,
+        "observation_time": null
+      },
+      {
+        "color": "RED",
+        "signal_head": null,
+        "approach": null,
+        "movement": null,
+        "observation_time": null
+      }
+    ],
+    "event_interpretation": "AMBIGUOUS",
+    "simultaneous_signal_conflict": false
+  },
+  "controls": {
+    "append_only": true,
+    "unknown_source": "HOLD",
+    "simulation_only": true,
+    "identity_inference": false,
+    "location_inference": false,
+    "live_traffic_claim": false,
+    "taxi_dispatch": false,
+    "radio_transmission": false,
+    "vehicle_control": false
+  },
+  "routing": [
+    "TIME",
+    "MEMORY",
+    "E-LIVING",
+    "MOBILITY",
+    "ROAD-SAFETY",
+    "RADIO-COMMUNICATION",
+    "EVIDENCE-HOLD"
+  ],
+  "evidence": [
+    "current_user_message_only"
+  ]
+}
