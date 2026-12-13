@@ -1,0 +1,30 @@
+name: Hippocampus Memory Record Audit
+
+on:
+  workflow_dispatch:
+  pull_request:
+    branches: [n001-desi-synthesis-20261209]
+    paths:
+      - 'tools/hippocampus_memory_audit.py'
+      - 'tests/test_hippocampus_memory_audit.py'
+      - 'schemas/hippocampus-memory-record.schema.json'
+      - 'research/hippocampus/**'
+      - '.github/workflows/hippocampus-memory-audit.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run memory metadata validator tests
+        run: python -m unittest discover -s tests -p 'test_hippocampus_memory_audit.py' -v
+      - name: Validate source register JSON
+        run: python -m json.tool research/hippocampus/HIPPOCAMPUS_SOURCE_REGISTER_2026-12-09.json > /dev/null

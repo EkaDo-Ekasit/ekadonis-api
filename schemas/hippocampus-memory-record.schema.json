@@ -1,0 +1,126 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nebula.invalid/schemas/hippocampus-memory-record.schema.json",
+  "title": "NEBULA Hippocampus Memory Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "memory_id",
+    "memory_type",
+    "source_id",
+    "evidence_status",
+    "privacy_class",
+    "recorded_time"
+  ],
+  "properties": {
+    "memory_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "memory_type": {
+      "type": "string",
+      "enum": [
+        "EPISODIC",
+        "SEMANTIC",
+        "SPATIAL",
+        "PROCEDURAL",
+        "SOURCE"
+      ]
+    },
+    "event_time": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "recorded_time": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_url": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri"
+    },
+    "original_reference": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "context": {
+      "type": "object"
+    },
+    "entities": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "type",
+          "target_memory_id"
+        ],
+        "properties": {
+          "type": {
+            "type": "string"
+          },
+          "target_memory_id": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "evidence_status": {
+      "type": "string",
+      "enum": [
+        "USER_PROVIDED",
+        "SOURCE_VERIFIED",
+        "DATA_OBSERVED",
+        "DERIVED",
+        "INFERRED",
+        "DISPUTED",
+        "UNKNOWN",
+        "HOLD"
+      ]
+    },
+    "confidence_basis": {
+      "type": "string"
+    },
+    "privacy_class": {
+      "type": "string",
+      "enum": [
+        "PUBLIC",
+        "INTERNAL",
+        "PRIVATE",
+        "SENSITIVE"
+      ]
+    },
+    "permission_scope": {
+      "type": "string"
+    },
+    "retention_rule": {
+      "type": "string"
+    },
+    "supersedes_memory_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}
