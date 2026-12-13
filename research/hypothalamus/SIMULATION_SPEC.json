@@ -312,6 +312,16 @@
     "M05",
     "M06"
   ],
+  "linkedModules": [
+    {
+      "id": "PITUITARY_PINEAL_MELATONIN",
+      "path": "research/hypothalamus/pituitary-pineal-melatonin/PATHWAY_SPEC.json",
+      "relationship": "SCN_PVN_SYMPATHETIC_PINEAL_SYNTHESIS_AND_PITUITARY_RECEPTOR_INTERFACE",
+      "mode": "SIMULATION_ONLY",
+      "version_policy": "NO_VERSION",
+      "clinical_validation": "not established"
+    }
+  ],
   "validation": {
     "clinical_validation": "not established",
     "model_validation": "not established",
