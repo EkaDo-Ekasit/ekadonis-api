@@ -1,0 +1,112 @@
+{
+  "schema": "N001_ELEMENTAL_REFERENCE",
+  "record_id": "N001-BR-SAFETY-001",
+  "subject": {
+    "element": "Bromine",
+    "symbol": "Br",
+    "atomic_number": 35,
+    "elemental_molecule": "Br2",
+    "anion": "Br-",
+    "cas_for_elemental_bromine": "7726-95-6"
+  },
+  "status": "REFERENCE_ONLY",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "terminology": [
+    {
+      "symbol": "Br",
+      "meaning": "Chemical symbol for the element bromine."
+    },
+    {
+      "symbol": "Br2",
+      "meaning": "Diatomic elemental bromine; a volatile, reddish-brown, corrosive liquid at room temperature."
+    },
+    {
+      "symbol": "Br-",
+      "meaning": "Bromide ion; chemically distinct from elemental bromine and not interchangeable in hazard interpretation."
+    }
+  ],
+  "hazards": [
+    {
+      "claim": "Bromine is a reddish-brown liquid at room temperature and forms vapour.",
+      "source": "CDC",
+      "url": "https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/bromine.html",
+      "status": "SOURCE_SUPPORTED"
+    },
+    {
+      "claim": "Exposure can injure eyes, skin, and respiratory tissues; symptoms vary by route and exposure.",
+      "source": "CDC",
+      "url": "https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/bromine.html",
+      "status": "SOURCE_SUPPORTED"
+    },
+    {
+      "claim": "NIOSH Pocket Guide identifies bromine as a fuming liquid with irritating fumes and lists occupational exposure guidance.",
+      "source": "NIOSH",
+      "url": "https://www.cdc.gov/NIOSH/NPG/npgd0064.html",
+      "status": "SOURCE_SUPPORTED"
+    },
+    {
+      "claim": "PubChem aggregates hazard classifications including acute toxicity and skin/eye corrosive hazards.",
+      "source": "PubChem/ECHA",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/bromine",
+      "status": "SOURCE_SUPPORTED"
+    }
+  ],
+  "health_effects": {
+    "inhalation": "May cause cough, breathing difficulty, headache, mucous membrane irritation, dizziness, and watery eyes.",
+    "skin": "May cause irritation and chemical burns.",
+    "ingestion": "May cause nausea and vomiting; effects depend on the bromine-containing substance.",
+    "note": "Symptoms are not diagnostic; suspected exposure requires professional assessment."
+  },
+  "emergency_guidance": {
+    "suspected_release": "Leave the affected area for fresh air; do not enter a contaminated area or attempt cleanup. Contact local emergency services and follow official instructions.",
+    "suspected_contact": "Remove contaminated clothing if this can be done safely, rinse exposed skin with water, and obtain urgent medical advice. For eye exposure, seek immediate medical attention.",
+    "ingestion": "Do not induce vomiting. Seek urgent medical attention.",
+    "source": "https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/bromine.html",
+    "limitation": "Public safety summary only; not a clinical treatment protocol or hazardous-materials response procedure."
+  },
+  "occupational_reference": {
+    "niosh_pocket_guide": "https://www.cdc.gov/NIOSH/NPG/npgd0064.html",
+    "note": "Consult the current official jurisdiction-specific standard and qualified occupational hygienist. Exposure limits are context-specific and must not be treated as proof that any uncontrolled exposure is safe."
+  },
+  "evidence_rules": {
+    "real_measurement": "Use qualified/accredited laboratories or authorized occupational-hygiene teams. Preserve sample matrix, method reference, calibration and QA/QC status, detection limits, uncertainty, chain of custody, location context, and date.",
+    "synthetic_data": "Any generated fixtures must be explicitly labeled SYNTHETIC and isolated from measured observations.",
+    "unknown_source": "HOLD"
+  },
+  "safety_exclusions": [
+    "NO_BROMINE_GENERATION_OR_SYNTHESIS",
+    "NO_EXTRACTION_OR_CONCENTRATION",
+    "NO_PURIFICATION_OR_PREPARATION",
+    "NO_REACTION_PATHWAYS_OR_REAGENT_LISTS",
+    "NO_OPERATIONAL_LAB_OR_FIELD_PROCEDURES",
+    "NO_SPILL_CLEANUP_INSTRUCTIONS",
+    "NO_PURCHASE_OR_SUPPLIER_ROUTING",
+    "NO_PHYSICAL_LAB_EXECUTION"
+  ],
+  "crosslink_policy": "Cross-links to other N001 rooms are informational hazard metadata only. Do not infer biological, peptide, mitochondrial, or clinical mechanisms.",
+  "lineage": "ADD_MORE_NEVER_ERASE",
+  "provenance": [
+    {
+      "organization": "CDC",
+      "title": "Bromine Chemical Fact Sheet",
+      "url": "https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/bromine.html"
+    },
+    {
+      "organization": "CDC/NIOSH",
+      "title": "NIOSH Pocket Guide to Chemical Hazards: Bromine",
+      "url": "https://www.cdc.gov/NIOSH/NPG/npgd0064.html"
+    },
+    {
+      "organization": "PubChem",
+      "title": "Bromine (Br2), CID 24408",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/bromine"
+    },
+    {
+      "organization": "CDC/NIOSH",
+      "title": "Bromine IDLH",
+      "url": "https://www.cdc.gov/niosh/idlh/7726956.html"
+    }
+  ],
+  "validation": "Source-attributed reference; not a substitute for current SDS, local regulation, emergency responders, accredited analysis, or clinician judgment."
+}
