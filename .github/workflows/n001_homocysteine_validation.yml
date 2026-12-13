@@ -1,0 +1,22 @@
+name: N001 Homocysteine Validation
+on:
+  pull_request:
+    paths:
+      - "research/homocysteine/**"
+      - "echo/heart/human-cell-time-organ-atlas/**/HOMOCYSTEINE_CROSSLINKS_20261209.json"
+      - "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json"
+      - "scripts/validate_homocysteine_system.py"
+      - "tests/test_homocysteine_system.py"
+      - ".github/workflows/n001_homocysteine_validation.yml"
+  push:
+    branches: ["n001-homocysteine-system-20261209"]
+jobs:
+  homocysteine:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - run: python scripts/validate_homocysteine_system.py
+      - run: python -m unittest tests.test_homocysteine_system

@@ -1,0 +1,198 @@
+{
+  "module_id": "N001:MODULE:HOMOCYSTEINE",
+  "record_id": "N001-HOMOCYSTEINE-SYSTEM-001",
+  "room_code": "06",
+  "room_name": "Cell Time & Aging Atlas",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "nodes": [
+    {
+      "node_id": "N001:NODE:TOTAL_HOMOCYSTEINE",
+      "canonical_label": "TOTAL_HOMOCYSTEINE (tHcy)",
+      "legacy_local_id": "TOTAL_HOMOCYSTEINE",
+      "room_codes": [
+        "03",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_HCY_REMT_GUIDELINE_2026",
+        "SRC_MAYO_HCYSP_2026",
+        "SRC_B12_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "B",
+      "evidence_status": "CLINICAL_BIOMARKER; INTERPRET_WITH_SPECIMEN_AND_CLINICAL_CONTEXT",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:HCY_SPECIMEN_HANDLING",
+      "canonical_label": "TOTAL HOMOCYSTEINE SPECIMEN HANDLING",
+      "legacy_local_id": "HCY_SPECIMEN_HANDLING",
+      "room_codes": [
+        "03",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_HCY_REMT_GUIDELINE_2026",
+        "SRC_B12_BIOMARKER_REVIEW_2024"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "B",
+      "evidence_status": "PREANALYTICAL_REQUIREMENT; LABORATORY_METHOD_SPECIFIC",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:HYPERHOMOCYSTEINEMIA_SECONDARY_CAUSES",
+      "canonical_label": "SECONDARY HYPERHOMOCYSTEINEMIA CONTEXT",
+      "legacy_local_id": "HYPERHOMOCYSTEINEMIA_SECONDARY_CAUSES",
+      "room_codes": [
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_MAYO_HCYSP_2026",
+        "SRC_HOMOCYSTINURIA_REVIEW_2022"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "LITERATURE_LEVEL_ONLY_NOT_SAMPLE_SPECIFIC",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:HCY_CARDIOVASCULAR_EVIDENCE",
+      "canonical_label": "HOMOCYSTEINE CARDIOVASCULAR EVIDENCE CONTEXT",
+      "legacy_local_id": "HCY_CARDIOVASCULAR_EVIDENCE",
+      "room_codes": [
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_HCY_CV_REVIEW_2025"
+      ],
+      "reference_genome": null,
+      "evidence_grade": "C",
+      "evidence_status": "ASSOCIATION_AND_MECHANISTIC_EVIDENCE; INTERVENTION_BENEFIT_NOT_ESTABLISHED_IN_UNSELECTED_POPULATIONS",
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_id": "N001:REL:HCY012",
+      "from": "TOTAL_HOMOCYSTEINE",
+      "to": "HCY_SPECIMEN_HANDLING",
+      "relation_type": "PREANALYTICAL_SEPARATION_AND_COLD_STORAGE_AFFECT_RESULT",
+      "normalized_relation_type": "PREANALYTICAL_SEPARATION_AND_COLD_STORAGE_AFFECT_RESULT",
+      "source_id": [
+        "SRC_HCY_REMT_GUIDELINE_2026"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "GENERAL_LITERATURE_LEVEL; NOT_PATIENT_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Do not infer sample-specific causality or treatment effect from this relationship."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:HCY013",
+      "from": "TOTAL_HOMOCYSTEINE",
+      "to": "HYPERHOMOCYSTEINEMIA_SECONDARY_CAUSES",
+      "relation_type": "INTERPRET_WITH_RENAL_THYROID_NUTRITIONAL_AGE_SMOKING_AND_MEDICATION_CONTEXT",
+      "normalized_relation_type": "INTERPRET_WITH_RENAL_THYROID_NUTRITIONAL_AGE_SMOKING_AND_MEDICATION_CONTEXT",
+      "source_id": [
+        "SRC_MAYO_HCYSP_2026"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "GENERAL_LITERATURE_LEVEL; NOT_PATIENT_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Do not infer sample-specific causality or treatment effect from this relationship."
+      ],
+      "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:HCY015",
+      "from": "TOTAL_HOMOCYSTEINE",
+      "to": "HCY_CARDIOVASCULAR_EVIDENCE",
+      "relation_type": "ASSOCIATED_WITH_CV_RISK_BUT_NOT_A_STANDALONE_CAUSAL_OR_TREATMENT_TARGET",
+      "normalized_relation_type": "ASSOCIATED_WITH_CV_RISK_BUT_NOT_A_STANDALONE_CAUSAL_OR_TREATMENT_TARGET",
+      "source_id": [
+        "SRC_HCY_CV_REVIEW_2025"
+      ],
+      "evidence_grade": "C",
+      "evidence_status": "GENERAL_LITERATURE_LEVEL; NOT_PATIENT_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Do not infer sample-specific causality or treatment effect from this relationship."
+      ],
+      "preserved_original": true
+    }
+  ],
+  "source_ids": [
+    "SRC_HCY_REMT_GUIDELINE_2026",
+    "SRC_MAYO_HCYSP_2026",
+    "SRC_B12_BIOMARKER_REVIEW_2024",
+    "SRC_HOMOCYSTINURIA_REVIEW_2022",
+    "SRC_HCY_CV_REVIEW_2025"
+  ],
+  "cross_module_links": [
+    "N001:MODULE:HOMAIR",
+    "N001:MODULE:HOMAIR_HBA1C",
+    "N001:MODULE:CRP",
+    "N001:MODULE:CKMB",
+    "N001:MODULE:TROPONINI"
+  ],
+  "guardrail": "Literature-level links only. No patient-specific causality; no clinical validation; tHcy is not a mitochondrial-derived peptide or EV cargo."
+}

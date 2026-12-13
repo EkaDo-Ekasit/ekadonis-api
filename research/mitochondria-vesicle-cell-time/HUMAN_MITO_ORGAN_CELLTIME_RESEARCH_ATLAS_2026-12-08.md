@@ -188,3 +188,30 @@ See [HOMA-IR + HbA1c System](../homair_hba1c/README_HOMAIR_HBA1C_SYSTEM.md) and 
 ## Append-only module: standalone HOMA-IR (2026-12-09)
 
 See [HOMA-IR Research System](../homair/README_HOMAIR_SYSTEM.md) and [machine-readable model](../homair/HOMAIR_SYSTEM.json). HOMA-IR is a basal fasting glucose–insulin surrogate index, not a hormone/receptor or diabetes diagnostic criterion. HOMA1 formulas use FPI × FPG / 22.5 (mmol/L) or /405 (mg/dL); HOMA2 is a separate nonlinear computer model. Oxford documentation states there is no absolute universal HOMA index value. Insulin assay inter-method variability and input provenance are explicit. Six-room links appended; canonical nodes reused from the combined HOMA-IR + HbA1c module. SIMULATION_ONLY; not clinically validated.
+
+
+## Homocysteine / methionine-cycle module (2026-12-09)
+- Total homocysteine (tHcy) is a circulating biomarker of methionine-cycle status, not a hormone or mitochondrial-derived peptide.
+- Remethylation uses 5-MTHF and B12-dependent MTR; MTHFR generates 5-MTHF and MTRR supports MTR cofactor regeneration. Transsulfuration begins with CBS and is B6-dependent; B2 is relevant to MTHFR cofactor biology.
+- Interpret tHcy with folate, B12, B6, renal function, age, smoking, thyroid, medications and clinical context; MMA can help evaluate B12-related functional deficiency.
+- The 2026 remethylation guideline recommends plasma centrifugation within one hour and storage at +4°C or frozen until analysis; follow the performing laboratory's validated specimen instructions.
+- No universal tHcy cutoff; do not infer cardiovascular causality or event prevention from lowering tHcy in unselected populations.
+- Six-room cross-links and source provenance: `research/homocysteine/HOMOCYSTEINE_SYSTEM.json` and `echo/heart/human-cell-time-organ-atlas/**/HOMOCYSTEINE_CROSSLINKS_20261209.json`.
+- Sources: [2026 remethylation guideline](https://doi.org/10.1002/jimd.70177), [2025 cardiovascular review](https://pmc.ncbi.nlm.nih.gov/articles/PMC12564181/), [Mayo HCYSP catalog](https://www.mayocliniclabs.com/test-catalog/overview/80379), [2024 B12 biomarker review](https://journals.sagepub.com/doi/10.1177/00045632241292432), [2022 homocystinuria review](https://jcp.bmj.com/content/75/11/744.full.pdf).
+
+
+## Phosphate Homeostasis System — 2026-12-09
+
+- Module: `research/phosphate/PHOSPHATE_SYSTEM.json` and `research/phosphate/README_PHOSPHATE_SYSTEM.md`.
+- Six-room cross-links: `PHOSPHATE_CROSSLINKS_20261209.json` in rooms 01–06.
+- Append-only registry update: 21 new nodes, 27 new relationships and 9 new source records. Existing node, relationship and source IDs are preserved.
+- Reuses existing atlas nodes for `PHOSPHATE`, `PHOSPHATE_BALANCE`, `FGF23`, `KLOTHO`, `VITAMIN_D`, `KIDNEY`, `GUT`, `BONE_OSTEOCYTE`, `ATP` and `ADP`; no duplicate canonical nodes were created.
+- Core physiology: intestinal NaPi-IIb/SLC34A2 uptake; renal proximal-tubule NaPi-IIa/SLC34A1 and NaPi-IIc/SLC34A3 handling; PTH–FGF23–Klotho–calcitriol feedback; bone mineral exchange; intracellular PiT1/PiT2; mitochondrial SLC25A3 phosphate import for oxidative phosphorylation.
+- Laboratory boundary: serum phosphate is a time-sensitive compartmental concentration, not total-body phosphate stores, intracellular phosphate or mitochondrial ATP flux. Use age- and assay-specific reference intervals and record collection time.
+- CKD-MBD boundary: KDIGO context emphasizes serial phosphate, calcium, PTH and alkaline phosphatase trends; this module does not prescribe treatment.
+- Mode: `SIMULATION_ONLY`; version: `NO_VERSION`; no clinical, analytical or wet-lab validation claimed.
+
+
+## Append-only module: Cellular Energy and ATP Synthesis System (2026-12-09)
+
+See [N001 Cellular Energy and ATP Synthesis System](../atp/README_ATP_SYNTHESIS_SYSTEM.md) and [machine-readable model](../atp/ATP_SYNTHESIS_SYSTEM.json). The module distinguishes substrate-level phosphorylation from oxidative phosphorylation; maps glycolysis, TCA cycle, respiratory electron transfer, proton-motive force and FOF1 ATP synthase; and records ATP hydrolysis, adenylate kinase interconversion, mitochondrial ATP/ADP exchange and phosphocreatine buffering. Six room cross-links are appended. Existing canonical glycolysis, TCA, electron transport, proton gradient, oxidative phosphorylation, ATP, ADP, AMP, phosphate, mitochondrial matrix phosphate and phosphocreatine-shuttle nodes are reused; no duplicate canonical nodes are created. ATP concentration, production rate, turnover, energy charge and availability remain separate quantities. The user-provided `ATP=1.696 (SIM)` is preserved with unspecified units and excluded from biochemical equations. Literature synthesis only; no sample-specific ATP flux, wet-lab or clinical validation is claimed.

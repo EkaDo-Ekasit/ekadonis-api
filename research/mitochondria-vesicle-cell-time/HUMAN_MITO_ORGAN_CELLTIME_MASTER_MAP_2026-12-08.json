@@ -3,7 +3,7 @@
   "mode": "SIMULATION_ONLY",
   "version": "NO_VERSION",
   "rule": "ADD_MORE_NEVER_ERASE",
-  "status": "APPEND_ONLY; NOBLE_GAS_SYNTHETIC_REFERENCE_DATASET_ADDED; FOUR_LAYERS_AND_FULL_UPSTREAM_CI_SUCCESS; NO_REAL_NOBLE_GAS_DATA",
+  "status": "APPEND_ONLY; NOBLE_GAS_SYNTHETIC_REFERENCE_DATASET_ADDED; FOUR_LAYERS_AND_FULL_UPSTREAM_CI_SUCCESS; NO_REAL_NOBLE_GAS_DATA; HOMOCYSTEINE_RESEARCH_MODULE_ADDED; SIX_ROOM_CROSSLINKS; NO_CLINICAL_VALIDATION; PHOSPHATE_HOMEOSTASIS_MODULE_APPENDED_2026-12-09; ATP_SYNTHESIS_MODULE_APPENDED; SIX_ROOM_CROSSLINKS; NO_CLINICAL_VALIDATION",
   "original_terms_preserved": [
     "Humanin",
     "SHLP1–6",
@@ -53,7 +53,8 @@
     "รก",
     "สังเคราะห์กรดอะมิโน",
     "Amino Acid Biosynthesis",
-    "สังเคราะห์O2จากCO2"
+    "สังเคราะห์O2จากCO2",
+    "Homocysteine"
   ],
   "normalized_terms": [
     {
@@ -202,6 +203,11 @@
       "original": "สังเคราะห์O2จากCO2",
       "normalized": "OXYGENIC_PHOTOSYNTHESIS_WITH_DISTINCT_WATER_OXIDATION_AND_CO2_FIXATION",
       "status": "SCIENTIFICALLY_DISAMBIGUATED; ORIGINAL_TERM_PRESERVED"
+    },
+    {
+      "original": "Homocysteine",
+      "normalized": "TOTAL_HOMOCYSTEINE (tHcy)",
+      "status": "METHIONINE_CYCLE_BIOMARKER; REMETHYLATION_AND_TRANSSULFURATION; ASSAY_AND_SPECIMEN_CONTEXT_REQUIRED; NOT_MDP"
     }
   ],
   "rooms": {
@@ -1569,5 +1575,150 @@
       "SRC_INSULIN_ASSAY_STANDARDIZATION_2025_PMID40802520"
     ],
     "canonical_nodes_reused": true
+  },
+  "homocysteine_module": {
+    "record_id": "N001-HOMOCYSTEINE-SYSTEM-001",
+    "module_id": "N001:MODULE:HOMOCYSTEINE",
+    "mode": "SIMULATION_ONLY",
+    "version": "NO_VERSION",
+    "rule": "ADD_MORE_NEVER_ERASE",
+    "paths": [
+      "echo/heart/human-cell-time-organ-atlas/01-genome-epigenome-atlas/HOMOCYSTEINE_CROSSLINKS_20261209.json",
+      "echo/heart/human-cell-time-organ-atlas/02-mitochondrial-peptide-atlas/HOMOCYSTEINE_CROSSLINKS_20261209.json",
+      "echo/heart/human-cell-time-organ-atlas/03-energy-ion-homeostasis/HOMOCYSTEINE_CROSSLINKS_20261209.json",
+      "echo/heart/human-cell-time-organ-atlas/04-organelle-vesicle-network/HOMOCYSTEINE_CROSSLINKS_20261209.json",
+      "echo/heart/human-cell-time-organ-atlas/05-organ-signal-network/HOMOCYSTEINE_CROSSLINKS_20261209.json",
+      "echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas/HOMOCYSTEINE_CROSSLINKS_20261209.json"
+    ],
+    "identity_firewall": "Homocysteine is a methionine-cycle metabolite; not a mitochondrial-derived peptide or EV cargo."
+  },
+  "phosphate_module": {
+    "record_id": "N001-PHOSPHATE-SYSTEM-001",
+    "status": "SOURCE_ATTRIBUTED_PHOSPHATE_HOMEOSTASIS_MODULE_SIX_ROOM_CROSSLINKS_NOT_CLINICALLY_VALIDATED",
+    "mode": "SIMULATION_ONLY",
+    "version": "NO_VERSION",
+    "paths": {
+      "json": "research/phosphate/PHOSPHATE_SYSTEM.json",
+      "readme": "research/phosphate/README_PHOSPHATE_SYSTEM.md",
+      "global_registry": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json"
+    },
+    "room_codes": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ],
+    "room_crosslinks": [
+      {
+        "room_code": "01",
+        "path": "echo/heart/human-cell-time-organ-atlas/01-genome-epigenome-atlas/PHOSPHATE_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "02",
+        "path": "echo/heart/human-cell-time-organ-atlas/02-mitochondrial-peptide-atlas/PHOSPHATE_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "03",
+        "path": "echo/heart/human-cell-time-organ-atlas/03-energy-ion-homeostasis/PHOSPHATE_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "04",
+        "path": "echo/heart/human-cell-time-organ-atlas/04-organelle-vesicle-network/PHOSPHATE_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "05",
+        "path": "echo/heart/human-cell-time-organ-atlas/05-organ-signal-network/PHOSPHATE_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "06",
+        "path": "echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas/PHOSPHATE_CROSSLINKS_20261209.json"
+      }
+    ],
+    "node_count": 21,
+    "relationship_count": 27,
+    "source_count": 15,
+    "new_global_registry_counts": {
+      "nodes": 393,
+      "relationships": 308,
+      "sources": 193
+    },
+    "existing_node_refs": [
+      "N001:NODE:PHOSPHATE",
+      "N001:NODE:PHOSPHATE_BALANCE",
+      "N001:NODE:FGF23",
+      "N001:NODE:KLOTHO",
+      "N001:NODE:VITAMIN_D",
+      "N001:NODE:KIDNEY",
+      "N001:NODE:GUT",
+      "N001:NODE:BONE_OSTEOCYTE",
+      "N001:NODE:ATP",
+      "N001:NODE:ADP"
+    ],
+    "source_ids": [
+      "SRC_PHOSPHATE_HOMEOSTASIS_MARKS_UNWIN_2022",
+      "SRC_PHOSPHATE_SENSING_2024",
+      "SRC_KDIGO_CKDMBD_2017",
+      "SRC_MAYO_PHOS_8408",
+      "SRC_PHOSPHORUS_CKD_REVIEW_2024",
+      "SRC_PHOSPHATE_HOMEOSTASIS_2026",
+      "SRC_SLC25A3_NCBI_GENE_5250",
+      "SRC_MITO_PHOSPHATE_CARRIER_2015",
+      "SRC_CONCISE_GUIDE_TRANSPORTERS_2025_26",
+      "SRC_FGF23_2023_REVIEW",
+      "SRC_KLOTHO_FGFR1_FGF23_2006",
+      "SRC_FGF23_RENAL_TUBULE_2012",
+      "SRC_FGF23_OSTEOCYTE_2011",
+      "SRC_FGF23_VITD_2003",
+      "SRC_NCBI_CALCIUM_PHOSPHATE"
+    ],
+    "safety": "Serum phosphate is not total body stores or mitochondrial ATP flux; no patient-specific diagnosis or treatment."
+  },
+  "atp_synthesis_module": {
+    "record_id": "N001-CELLULAR-ENERGY-AND-ATP-MODULE-001",
+    "status": "SOURCE_ATTRIBUTED_LITERATURE_SYNTHESIS; SIX_ROOM_CROSSLINKS; NOT_CLINICALLY_OR_BIOLOGICALLY_VALIDATED",
+    "mode": "SIMULATION_ONLY",
+    "version": "NO_VERSION",
+    "paths": {
+      "json": "../atp/ATP_SYNTHESIS_SYSTEM.json",
+      "readme": "../atp/README_ATP_SYNTHESIS_SYSTEM.md"
+    },
+    "room_codes": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ],
+    "room_crosslinks": [
+      {
+        "room_code": "01",
+        "path": "echo/heart/human-cell-time-organ-atlas/01-genome-epigenome-atlas/ATP_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "02",
+        "path": "echo/heart/human-cell-time-organ-atlas/02-mitochondrial-peptide-atlas/ATP_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "03",
+        "path": "echo/heart/human-cell-time-organ-atlas/03-energy-ion-homeostasis/ATP_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "04",
+        "path": "echo/heart/human-cell-time-organ-atlas/04-organelle-vesicle-network/ATP_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "05",
+        "path": "echo/heart/human-cell-time-organ-atlas/05-organ-signal-network/ATP_CROSSLINKS_20261209.json"
+      },
+      {
+        "room_code": "06",
+        "path": "echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas/ATP_CROSSLINKS_20261209.json"
+      }
+    ],
+    "summary": "Source-attributed ATP synthesis architecture covering substrate-level phosphorylation, oxidative phosphorylation, electron transport, proton-motive force, FOF1 ATP synthase, ATP/ADP/AMP interconversion, hydrolysis, mitochondrial nucleotide exchange and phosphocreatine buffering. Literature-level only; no sample-specific flux or clinical validation.",
+    "preserved_simulation_parameter": "ATP_SIM_INDEX=1.696; unspecified units; not used in biochemical equations."
   }
 }
