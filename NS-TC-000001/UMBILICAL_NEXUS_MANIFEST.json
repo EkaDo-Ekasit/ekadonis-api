@@ -1,0 +1,145 @@
+{
+  "cell_id": "NS-TC-000001",
+  "master_board": "NS-TC-000001",
+  "cell_count": 1,
+  "mode": "ONE_DIGITAL_TIME_CELL",
+  "system_name": "UMBILICAL_NEXUS_CONTROL_PLANE",
+  "engine": "PULSAR",
+  "storage": "APPEND-ONLY",
+  "history": "KEEP-ORIGINAL",
+  "update": "ADD-WITHOUT-ERASE",
+  "version_control_policy": "DISABLED_FOR_CELL_IDENTITY",
+  "version_number": null,
+  "timezone_mapping": {
+    "source_timezone": "Asia/Bangkok",
+    "target_timezone": "UTC",
+    "timezone_database": "IANA",
+    "unknown_timezone_policy": "REJECT_CONVERSION"
+  },
+  "integrity": {
+    "no_duplicate_cell": true,
+    "no_fake_hash": true,
+    "sha256_policy": "COMPUTE_ONLY_FROM_RETRIEVED_REAL_BYTES",
+    "preserve_source_bytes": true
+  },
+  "runtime_mode": {
+    "simulation": true,
+    "physical_claim": false
+  },
+  "modules": [
+    "TIME_CONTROL_PLANE", "APPEND_ONLY_LEDGER", "GITHUB_CONTROL_PLANE",
+    "GITHUB_ACTIONS", "DEVELOOP", "RUNZUMI", "AI_STATISTICS", "SHOP",
+    "EMAIL_FILE_MANIFEST", "MOBILE_APP_CONTROL", "RESEARCH_SYNTHESIS",
+    "CONNECTED_SERVICES", "GOOGLE_CALENDAR_ADAPTER", "DATA_ANALYTICS",
+    "CANVA", "PRODUCT_DESIGN"
+  ],
+  "global_policies": {
+    "clock_tower_source": "VERIFIED_FEED_OR_IMAGE_ONLY",
+    "system_time_reference": "FALLBACK_WITH_PROVENANCE",
+    "timestamp_fields": ["SOURCE_TIMESTAMP", "OBSERVATION_TIMESTAMP"],
+    "external_research": "ENABLED_WITH_SOURCE_ATTRIBUTION",
+    "internal_analysis": "AUTHORIZED_DATA_ONLY",
+    "no_secret_disclosure": true,
+    "auto_merge": false,
+    "auto_deploy": false,
+    "human_review_required": true,
+    "auto_write": false,
+    "auto_purchase": false,
+    "auto_send_email": false,
+    "health_data_export": false
+  },
+  "github_control_plane": {
+    "mode": "DRAFT_PULL_REQUEST_ONLY",
+    "repository_scope": "CONNECTED_ACCOUNT_ACCESSIBLE_REPOSITORIES",
+    "direct_action_sha_pin_audit": true,
+    "transitive_dependency_audit": "REQUIRED",
+    "actions_lock_review": "RECOMMENDED",
+    "workflow_permission_review": "REQUIRED"
+  },
+  "temporal_record_schema": {
+    "event_id": "SOURCE_IDENTIFIER",
+    "source": "CANONICAL_SOURCE_URL",
+    "source_timestamp": "RFC3339_OR_NULL_IF_UNAVAILABLE",
+    "observation_timestamp": "RFC3339_REQUIRED",
+    "timezone": "IANA_TIMEZONE",
+    "raw_record_reference": "IMMUTABLE_SOURCE_REFERENCE",
+    "content_sha256": "SHA256_OF_REAL_RETRIEVED_BYTES_ONLY",
+    "hash_status": "UNCOMPUTED_UNTIL_BYTES_ARE_AVAILABLE"
+  },
+  "github_time_sources": [
+    "repository.created_at",
+    "repository.updated_at",
+    "repository.pushed_at",
+    "commit.author.date",
+    "commit.committer.date",
+    "workflow_run.created_at",
+    "workflow_run.run_started_at",
+    "workflow_run.updated_at",
+    "pull_request.created_at",
+    "pull_request.updated_at",
+    "release.created_at",
+    "release.published_at",
+    "HTTP Date header"
+  ],
+  "ai_statistics": {
+    "mode": "PUBLIC_BENCHMARK_AND_AUTHORIZED_ACCOUNT_METRICS_SEPARATED",
+    "metrics": [
+      "DEVELOPER_COUNT", "AI_AGENT_USAGE", "AGENT_STARTED_PULL_REQUESTS",
+      "PULL_REQUEST_VOLUME", "MERGE_VOLUME", "ACTIONS_JOB_COUNT",
+      "ACTIONS_MINUTES", "QUEUE_TIME", "RUN_DURATION", "SUCCESS_RATE",
+      "FAILURE_RATE", "RUNNER_TYPE", "COMPUTE_USAGE"
+    ],
+    "account_metrics_status": "NOT_COLLECTED_BY_THIS_MANIFEST",
+    "no_fabricated_statistics": true
+  },
+  "google_calendar_adapter": {
+    "api": "GOOGLE_CALENDAR_API_V3",
+    "auth": "OAUTH2",
+    "access_mode": "READ_ONLY",
+    "sync": ["FULL_SYNC", "INCREMENTAL_SYNC"],
+    "recovery": "FULL_SYNC_ON_HTTP_410",
+    "time_format": "RFC3339",
+    "timezone": "IANA",
+    "webhook_payload": "CHANGE_NOTIFICATION_ONLY",
+    "write_scope": "PROHIBITED_IN_INITIAL_PHASE",
+    "event_export": false
+  },
+  "email_file_manifest": {
+    "scope": "AUTHORIZED_METADATA_AND_ATTACHMENT_MANIFEST",
+    "email_body_export": false,
+    "email_send": false,
+    "email_delete": false,
+    "attachment_download": false,
+    "attachment_content_hash": false,
+    "attachment_metadata": "ALLOWLISTED_ONLY"
+  },
+  "connected_services": {
+    "github": "CONNECTED_ACCOUNT_PERMISSIONS_ONLY",
+    "google_calendar": "OAUTH_CONSENT_REQUIRED_READ_ONLY",
+    "shop": "NO_AUTOMATIC_PURCHASE",
+    "canva": "USER_AUTHORIZATION_REQUIRED",
+    "gmail": "USER_AUTHORIZATION_REQUIRED",
+    "outlook_email": "USER_AUTHORIZATION_REQUIRED",
+    "runzumi": "WORKSPACE_CONSENT_REQUIRED",
+    "develoop": "EXPLICIT_SCOPE_REQUIRED",
+    "mobile_app_builder": "SEPARATE_USER_APPROVAL_REQUIRED"
+  },
+  "security": {
+    "secrets_in_repository": false,
+    "tokens_in_manifest": false,
+    "personal_data_export": false,
+    "least_privilege": true
+  },
+  "deployment": {
+    "auto_write": false,
+    "auto_merge": false,
+    "auto_deploy": false,
+    "review": "HUMAN_REVIEW_REQUIRED"
+  },
+  "manifest_status": "PROPOSED_FOR_REVIEW",
+  "notes": [
+    "This manifest is a repository-level adapter declaration, not proof that integrations are connected or running.",
+    "Do not overwrite existing files. Add this file only when the exact path is absent on the target base branch.",
+    "All repository changes must be proposed through a draft pull request."
+  ]
+}
