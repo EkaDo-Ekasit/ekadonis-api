@@ -1,0 +1,128 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nebula.invalid/schemas/hippocampus-ingest-envelope.schema.json",
+  "title": "NEBULA Hippocampus Ingest Envelope",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "source_system",
+    "source_record_id",
+    "source_status",
+    "memory_type",
+    "observed_at",
+    "privacy_class",
+    "permission_scope",
+    "retention_rule",
+    "retrieval_method"
+  ],
+  "properties": {
+    "source_system": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_record_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_uri": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri"
+    },
+    "observed_at": {
+      "type": "string",
+      "minLength": 1
+    },
+    "event_time": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "retrieved_by": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "retrieval_method": {
+      "enum": [
+        "MANUAL",
+        "CONNECTOR_SEARCH",
+        "CONNECTOR_READ",
+        "PUBLIC_API",
+        "WEBHOOK",
+        "BATCH_IMPORT"
+      ]
+    },
+    "source_status": {
+      "enum": [
+        "USER_PROVIDED",
+        "CONNECTOR_OBSERVED",
+        "SOURCE_VERIFIED",
+        "UNKNOWN",
+        "HOLD"
+      ]
+    },
+    "memory_type": {
+      "enum": [
+        "EPISODIC",
+        "SEMANTIC",
+        "SPATIAL",
+        "PROCEDURAL",
+        "SOURCE"
+      ]
+    },
+    "project_scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "privacy_class": {
+      "enum": [
+        "PUBLIC",
+        "INTERNAL",
+        "PRIVATE",
+        "SENSITIVE"
+      ]
+    },
+    "permission_scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "retention_rule": {
+      "type": "string",
+      "minLength": 1
+    },
+    "content_digest": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-fA-F0-9]{64}$"
+    },
+    "original_reference": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "transformation_log": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "related_memory_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "human_review": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}

@@ -155,3 +155,44 @@ See the governance charter for the complete action matrix and current observed s
 - [GitHub Actions workflow](.github/workflows/nebula-discovery.yml) — manual / pull-request run; uploads a read-only room inventory report.
 
 Account-wide repository scanning and external-provider synchronization are NOT_CONNECTED until separately scoped read-only credentials and provider adapters are approved. No secrets, private message contents, personal records, or external writes are part of this workflow.
+
+
+## DESI — Dark Energy Spectroscopic Instrument research system
+
+- [DESI system specification](docs/DESI_SYSTEM_V1.md) — evidence pipeline, logical research rooms, privacy and reproducibility gates.
+- [DESI research synthesis (2026-12-09)](research/desi/DESI_RESEARCH_SYNTHESIS_2026-12-09.md) — DR1/DR2 release distinctions, BAO, Lyman-alpha and Milky Way research tracks.
+- [Official DESI source register](research/desi/DESI_SOURCE_REGISTER_2026-12-09.json).
+- [DESI observation record schema](schemas/desi-observation-record.schema.json).
+- [Read-only record audit tool](tools/desi_record_audit.py) and [tests](tests/test_desi_record_audit.py).
+- [Manual / pull-request validation workflow](.github/workflows/desi-record-audit.yml).
+
+The current contribution is documentation and metadata-validation scaffolding. No DESI spectra or catalog rows were downloaded; no paper was reproduced; no new scientific result is claimed. Account-wide repository content scans, GitHub Discussions enumeration and external board synchronization remain outside the verified scope.
+
+
+## HIPPOCAMPUS — Memory & Learning Architecture
+
+- [Hippocampus-inspired memory architecture](docs/HIPPOCAMPUS_MEMORY_ARCHITECTURE_V1.md) — append-only, provenance-first memory lifecycle, retrieval safeguards, privacy gates and logical research rooms.
+- [Neuroscience research synthesis (2026-12-09)](research/hippocampus/HIPPOCAMPUS_RESEARCH_SYNTHESIS_2026-12-09.md) — episodic memory, DG pattern separation, CA3 pattern completion, CA1 comparison, context and consolidation.
+- [Peer-reviewed source register](research/hippocampus/HIPPOCAMPUS_SOURCE_REGISTER_2026-12-09.json).
+- [Memory record schema](schemas/hippocampus-memory-record.schema.json).
+- [Read-only memory metadata validator](tools/hippocampus_memory_audit.py) and [unit tests](tests/test_hippocampus_memory_audit.py).
+- [Manual / pull-request validation workflow](.github/workflows/hippocampus-memory-audit.yml).
+
+This is a software knowledge-management analogy inspired by neuroscience, not a biological simulation or clinical system. Similarity-based retrieval is not proof; reconstructed details remain inferred until verified. No personal memory payloads or private account content were copied into this public repository.
+
+
+## HIPPOCAMPUS — Cross-Provider Connectors
+
+- [Cross-provider connector contract](connectors/hippocampus/CROSS_PROVIDER_CONNECTOR_CONTRACT.md) — privacy-first, provenance-first discovery and ingestion gates.
+- [Connector capability snapshot](research/hippocampus/HIPPOCAMPUS_CONNECTOR_CAPABILITY_REGISTER_2026-12-09.json) — observed ChatGPT connector scope and limitations; not a live sync claim.
+- [Ingest envelope schema](schemas/hippocampus-ingest-envelope.schema.json) — normalized, evidence-labelled source record contract.
+
+Default mode is DISCOVERY_ONLY. No persistent cross-provider synchronization, scheduled ingestion, private payload export, or account-wide update is enabled by these files.
+
+- [Connector protocol research](research/hippocampus/HIPPOCAMPUS_CONNECTOR_PROTOCOL_RESEARCH_2026-12-09.md) — official webhook and notification lifecycle/security references.
+
+- [HIPPOCAMPUS room routing](docs/HIPPOCAMPUS_ROOM_ROUTING_2026-12-09.json) — conceptual M01–M06 mapping.
+- [HIPPOCAMPUS account-wide integration scope](docs/HIPPOCAMPUS_ACCOUNT_WIDE_INTEGRATION_SCOPE_2026-12-09.md) — discovery status, limits and staged rollout.
+- [HIPPOCAMPUS connector capability refresh](research/hippocampus/HIPPOCAMPUS_CONNECTOR_CAPABILITY_REFRESH_2026-12-09.json) — corrected provider observations.
+
+- [HIPPOCAMPUS external research synthesis](research/hippocampus/HIPPOCAMPUS_EXTERNAL_RESEARCH_SYNTHESIS_2026-12-09.md) — neuroscience-informed memory design with W3C provenance requirements and explicit analogy boundaries.

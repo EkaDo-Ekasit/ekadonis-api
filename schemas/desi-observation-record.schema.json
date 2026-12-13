@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nebula.invalid/schemas/desi-observation-record.schema.json",
+  "title": "NEBULA DESI Observation Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "source_id",
+    "release",
+    "product",
+    "evidence_status",
+    "source_url"
+  ],
+  "properties": {
+    "source_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "release": {
+      "type": "string",
+      "enum": [
+        "EDR",
+        "DR1",
+        "DR2",
+        "UNKNOWN"
+      ]
+    },
+    "product": {
+      "type": "string",
+      "minLength": 1
+    },
+    "target_id": {
+      "type": [
+        "string",
+        "integer"
+      ]
+    },
+    "redshift": {
+      "type": "number",
+      "minimum": 0
+    },
+    "redshift_warning": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "spectral_type": {
+      "type": "string",
+      "enum": [
+        "GALAXY",
+        "QSO",
+        "STAR",
+        "UNKNOWN"
+      ]
+    },
+    "survey": {
+      "type": "string"
+    },
+    "program": {
+      "type": "string"
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "license": {
+      "type": "string"
+    },
+    "evidence_status": {
+      "type": "string",
+      "enum": [
+        "SOURCE_VERIFIED",
+        "DATA_OBSERVED",
+        "DERIVED",
+        "INFERRED",
+        "DISPUTED",
+        "UNKNOWN",
+        "HOLD"
+      ]
+    },
+    "retrieved_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}
