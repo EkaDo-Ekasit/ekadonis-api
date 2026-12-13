@@ -1,0 +1,35 @@
+{
+  "receipt_id": "N001-MDP-ROOM-06-2026-12-10",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "room_code": "06",
+  "room_name": "Cell Time & Aging Atlas",
+  "source_module": "research/mitochondria-derived-peptides/MDP_CROSS_ROOM_RESEARCH_MODULE_2026-12-10.md",
+  "map": "research/mitochondria-derived-peptides/MDP_CROSS_ROOM_MAP_2026-12-10.json",
+  "relationship_semantics": "DOCUMENTED_RESEARCH_CONTEXT_OR_HYPOTHESIS; NOT_AUTOMATIC_CAUSATION",
+  "focus": [
+    "Track age, circadian phase, specimen collection time, feeding/fasting, exercise/stress, disease state and assay metadata. Separate cross-sectional associations from longitudinal or interventional outcomes."
+  ],
+  "related_node_ids": [
+    "N001:NODE:CHRONOLOGICAL_AGE",
+    "N001:NODE:CIRCADIAN_PHASE",
+    "N001:NODE:SAMPLE_COLLECTION_TIME",
+    "N001:NODE:FEEDING_FASTING_STATE",
+    "N001:NODE:EXERCISE_EXPOSURE",
+    "N001:NODE:AGING_TIME"
+  ],
+  "evidence_status": "INITIAL_RESEARCH_POINTER; EDGE_LEVEL_VALIDATION_PENDING",
+  "validation_gates": [
+    "source_and_model_review",
+    "species_and_cell_type_context",
+    "assay_and_time_metadata",
+    "NUMT_AND_SEQUENCE_AUDIT_WHERE_APPLICABLE"
+  ],
+  "constraints": [
+    "ADD_MORE_NEVER_ERASE",
+    "SIMULATION_ONLY",
+    "NO_CLINICAL_CLAIM",
+    "NO_CAUSAL_PROMOTION_WITHOUT_PRIMARY_EVIDENCE"
+  ]
+}

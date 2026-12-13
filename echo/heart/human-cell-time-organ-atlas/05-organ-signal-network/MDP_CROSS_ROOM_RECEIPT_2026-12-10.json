@@ -1,0 +1,36 @@
+{
+  "receipt_id": "N001-MDP-ROOM-05-2026-12-10",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "room_code": "05",
+  "room_name": "Organ–Signal Network",
+  "source_module": "research/mitochondria-derived-peptides/MDP_CROSS_ROOM_RESEARCH_MODULE_2026-12-10.md",
+  "map": "research/mitochondria-derived-peptides/MDP_CROSS_ROOM_MAP_2026-12-10.json",
+  "relationship_semantics": "DOCUMENTED_RESEARCH_CONTEXT_OR_HYPOTHESIS; NOT_AUTOMATIC_CAUSATION",
+  "focus": [
+    "Tissue and organ claims remain source-, species-, cell-type- and model-specific; skeletal muscle, brain, heart, liver, kidney, adipose and retina are candidate research contexts, not a universal target map."
+  ],
+  "related_node_ids": [
+    "N001:NODE:SKELETAL_MUSCLE",
+    "N001:NODE:BRAIN",
+    "N001:NODE:HEART",
+    "N001:NODE:LIVER",
+    "N001:NODE:KIDNEY",
+    "N001:NODE:ADIPOSE_TISSUE",
+    "N001:NODE:RETINA"
+  ],
+  "evidence_status": "INITIAL_RESEARCH_POINTER; EDGE_LEVEL_VALIDATION_PENDING",
+  "validation_gates": [
+    "source_and_model_review",
+    "species_and_cell_type_context",
+    "assay_and_time_metadata",
+    "NUMT_AND_SEQUENCE_AUDIT_WHERE_APPLICABLE"
+  ],
+  "constraints": [
+    "ADD_MORE_NEVER_ERASE",
+    "SIMULATION_ONLY",
+    "NO_CLINICAL_CLAIM",
+    "NO_CAUSAL_PROMOTION_WITHOUT_PRIMARY_EVIDENCE"
+  ]
+}

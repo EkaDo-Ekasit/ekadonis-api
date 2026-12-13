@@ -1,0 +1,34 @@
+{
+  "receipt_id": "N001-MDP-ROOM-03-2026-12-10",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "room_code": "03",
+  "room_name": "Energy & Ion Homeostasis",
+  "source_module": "research/mitochondria-derived-peptides/MDP_CROSS_ROOM_RESEARCH_MODULE_2026-12-10.md",
+  "map": "research/mitochondria-derived-peptides/MDP_CROSS_ROOM_MAP_2026-12-10.json",
+  "relationship_semantics": "DOCUMENTED_RESEARCH_CONTEXT_OR_HYPOTHESIS; NOT_AUTOMATIC_CAUSATION",
+  "focus": [
+    "Research-only edges to AMPK, folate/one-carbon and purine metabolism, glucose handling, insulin sensitivity, redox/ROS and ATP/ADP/AMP; no inference of ATP flux from peptide abundance."
+  ],
+  "related_node_ids": [
+    "N001:NODE:AMPK",
+    "N001:NODE:FOLATE_CYCLE",
+    "N001:NODE:PURINE_BIOSYNTHESIS",
+    "N001:NODE:ATP_ADP_AMP",
+    "N001:NODE:ROS"
+  ],
+  "evidence_status": "INITIAL_RESEARCH_POINTER; EDGE_LEVEL_VALIDATION_PENDING",
+  "validation_gates": [
+    "source_and_model_review",
+    "species_and_cell_type_context",
+    "assay_and_time_metadata",
+    "NUMT_AND_SEQUENCE_AUDIT_WHERE_APPLICABLE"
+  ],
+  "constraints": [
+    "ADD_MORE_NEVER_ERASE",
+    "SIMULATION_ONLY",
+    "NO_CLINICAL_CLAIM",
+    "NO_CAUSAL_PROMOTION_WITHOUT_PRIMARY_EVIDENCE"
+  ]
+}
