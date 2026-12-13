@@ -1,0 +1,90 @@
+{
+  "record_id": "N001-DOOR-RING-SYSTEM-001",
+  "parent": "1co-TGPSC-Hold / NEBULA N-001",
+  "canon": "NO_VERSION",
+  "mode": "SIMULATION_ONLY",
+  "status": "HARDWARE_METADATA_AND_SAFETY_SCREENING_ONLY",
+  "component_identity": "A ring-shaped door fitting used as a pull, knocker, combined fitting or decoration. It is not a smart doorbell, lock, latch or access credential.",
+  "paired_components": [
+    "N001 MASTER KEY",
+    "N001 MASTER LOCK",
+    "N001 DOOR LATCH",
+    "N001 DOOR DIRECTION",
+    "N001 DOOR SURFACE"
+  ],
+  "purpose": "Record geometry, grip interface, mounting, material, finish, door compatibility and evidence for a ring-shaped door fitting without claiming product certification or installation.",
+  "ring_model": {
+    "function": ["PULL_ONLY", "KNOCKER_ONLY", "PULL_AND_KNOCKER", "DECORATIVE_ONLY", "UNKNOWN"],
+    "construction": ["FIXED_RING", "PIVOTING_RING", "HINGED_RING", "RECESSED_RING", "UNKNOWN"],
+    "mounting": ["SURFACE_MOUNT", "THROUGH_BOLT", "BACK_TO_BACK", "RECESSED_MOUNT", "UNKNOWN"],
+    "material": ["STAINLESS_STEEL", "BRASS", "BRONZE", "CARBON_STEEL", "ALUMINUM", "POLYMER", "WOOD", "OTHER", "UNKNOWN"],
+    "finish": ["UNCOATED", "POLISHED", "BRUSHED", "PAINTED", "POWDER_COATED", "PLATED", "PATINATED", "UNKNOWN"],
+    "door_substrate": ["SOLID_WOOD", "ENGINEERED_WOOD", "STEEL", "ALUMINUM", "GLASS", "COMPOSITE", "UNKNOWN"]
+  },
+  "geometry_and_interface": {
+    "ring_outer_diameter_mm": "Measured value or UNKNOWN",
+    "ring_section_diameter_mm": "Measured value or UNKNOWN",
+    "clear_grip_aperture_mm": "Measured clear opening or UNKNOWN",
+    "hand_clearance_mm": "Measured clearance behind ring or UNKNOWN",
+    "projection_from_door_mm": "Measured projection or UNKNOWN",
+    "edge_radius_mm": "Measured or manufacturer-declared value or UNKNOWN",
+    "pinch_gap_mm": "Measured minimum gap at moving interfaces or UNKNOWN",
+    "door_thickness_mm": "Measured door thickness or UNKNOWN",
+    "fastener_type_and_length": "Exact fastener specification or UNKNOWN"
+  },
+  "evidence_screen": {
+    "mounting_pullout": ["TESTED_PASS", "TESTED_FAIL", "NOT_TESTED", "UNKNOWN"],
+    "static_load": ["TESTED_PASS", "TESTED_FAIL", "NOT_TESTED", "UNKNOWN"],
+    "impact": ["TESTED_PASS", "TESTED_FAIL", "NOT_TESTED", "UNKNOWN"],
+    "cycle_durability": ["TESTED_PASS", "TESTED_FAIL", "NOT_TESTED", "UNKNOWN"],
+    "corrosion": ["TESTED_PASS", "TESTED_FAIL", "NOT_TESTED", "UNKNOWN"],
+    "finish_wear": ["TESTED_PASS", "TESTED_FAIL", "NOT_TESTED", "UNKNOWN"],
+    "fastener_retention": ["TESTED_PASS", "TESTED_FAIL", "NOT_TESTED", "UNKNOWN"]
+  },
+  "safety_and_accessibility": {
+    "screen_for": ["SHARP_EDGES", "BURRS", "FINGER_ENTRAPMENT", "PINCH_POINTS", "SNAG_POINTS", "LOOSE_FASTENERS", "PROTRUSION_HAZARD", "DOOR_DAMAGE", "EGRESS_INTERFERENCE"],
+    "accessible_operation": "Do not assume a ring pull is accessible. Where accessibility rules apply, verify one-hand operation, grasp/pinch/twist requirements, operating force and mounting height against the governing local standard. Provide a compliant independent handle where required.",
+    "egress": "A decorative ring or knocker must never obstruct, replace or impair required latch, panic, fire-exit or emergency-egress hardware.",
+    "clearance": "Check projection and hand clearance against the door swing, adjacent wall, frame, circulation route and user's approach path."
+  },
+  "standards_notes": {
+    "ada_reference": "U.S. Access Board ADA guidance describes operable door hardware requirements; a ring-shaped fitting is not automatically compliant and is not a substitute for required accessible hardware.",
+    "thai_reference": "Check the applicable Thai accessibility building regulation and current official text for the building classification. Secondary summaries are leads, not legal verification.",
+    "en_1906": "EN 1906 covers lever handles and knob furniture; do not claim a ring pull or knocker is covered without confirming product scope and applicable conformity route.",
+    "en_1670": "EN 1670 is a corrosion-resistance reference for building hardware; use actual product test evidence and applicable edition."
+  },
+  "fire_and_security_rules": {
+    "fire_door": "Do not drill, cut, weld, glue, through-bolt or otherwise modify a fire-rated door/assembly unless the exact fitting and installation are permitted by the assembly listing, manufacturer and authority.",
+    "security": "A ring fitting is not a lock, credential, security rating or proof of authorized access.",
+    "unknown": "HOLD"
+  },
+  "decision_rules": {
+    "default": "HOLD",
+    "unknown_function_or_mounting": "HOLD",
+    "unknown_door_substrate_or_thickness": "HOLD",
+    "sharp_edge_or_burr": "HOLD",
+    "pinch_or_entrapment_hazard": "HOLD",
+    "loose_or_unverified_fastener": "HOLD",
+    "egress_or_accessibility_conflict": "HOLD",
+    "fire_assembly_modified_or_unknown": "HOLD",
+    "unverified_performance_claim": "HOLD",
+    "simulation_validity_is_not_certification": true
+  },
+  "simulation_contract": {
+    "valid_result": "RING_PROFILE_RECORDED",
+    "hold_result": "HOLD_RING_UNVERIFIED",
+    "physical_installation": false,
+    "door_actuation": false,
+    "security_or_access_grant": false,
+    "accessibility_certification": false,
+    "fire_certification": false,
+    "product_performance_claim": false
+  },
+  "governance": ["ADD_MORE_NEVER_ERASE", "VERIFY_BEFORE_INTEGRATION", "UNKNOWN_SOURCE=HOLD", "SIMULATION_ONLY", "NO_VERSION"],
+  "external_references": [
+    "https://www.access-board.gov/guidelines-and-standards/buildings-and-sites/about-the-ada-standards/guide-to-the-ada-standards/chapter-3-operable-parts/",
+    "https://www.access-board.gov/files/ada/guides/ADA-Standards-Guide_Chapters1-5.pdf",
+    "https://www.corenet.gov.sg/media/2268627/accessibility-code-2019.pdf",
+    "https://shop-checkout.bsigroup.com/products/building-hardware-lever-handles-and-knob-furniture-requirements-and-test-methods"
+  ]
+}
