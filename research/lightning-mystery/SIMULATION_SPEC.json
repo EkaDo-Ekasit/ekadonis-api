@@ -1,0 +1,90 @@
+{
+  "module": "NEBULA_LIGHTNING",
+  "concept": "THE LIGHTNING MYSTERY",
+  "mode": "SIMULATION_ONLY",
+  "version_policy": "NO_VERSION",
+  "governance": [
+    "ADD_MORE_NEVER_ERASE",
+    "VERIFY_BEFORE_INTEGRATION",
+    "USER_PROVIDED_NOT_VERIFIED",
+    "UNKNOWN_SOURCE_HOLD"
+  ],
+  "simulation_type": "visual_conceptual_not_physical_discharge_solver",
+  "components": [
+    {
+      "id": "CLOUD_CHARGE",
+      "label": "Illustrative charge regions",
+      "input": "synthetic storm parameters",
+      "output": "cloud charge visualization",
+      "status": "SIMULATED"
+    },
+    {
+      "id": "STEPPED_LEADER",
+      "label": "Branching leader animation",
+      "input": "seeded stochastic branching parameters",
+      "output": "synthetic branched channel",
+      "status": "SIMULATED"
+    },
+    {
+      "id": "STREAMER_ATTACHMENT",
+      "label": "Leader-streamer connection",
+      "input": "synthetic proximity threshold",
+      "output": "connection event",
+      "status": "SIMULATED"
+    },
+    {
+      "id": "RETURN_STROKE",
+      "label": "Bright return-stroke animation",
+      "input": "connection event",
+      "output": "luminous channel pulse",
+      "status": "SIMULATED"
+    },
+    {
+      "id": "THUNDER_DELAY",
+      "label": "Illustrative flash-to-thunder delay",
+      "input": "user-entered seconds",
+      "output": "rough distance estimate",
+      "status": "EDUCATIONAL_APPROXIMATION"
+    }
+  ],
+  "inputs": {
+    "seed": "integer",
+    "branching": "0..1 illustrative control",
+    "flash_count": "integer >= 1",
+    "thunder_delay_seconds": "number >= 0"
+  },
+  "outputs": {
+    "rendered_channels": "synthetic geometry",
+    "event_timeline": "simulated timestamps",
+    "labels": [
+      "SIMULATED",
+      "NOT A MEASUREMENT",
+      "NOT A WARNING"
+    ]
+  },
+  "prohibitedClaims": [
+    "predicts exact lightning strike location or time",
+    "measures real atmospheric electric field",
+    "detects lightning without an integrated validated sensor/network",
+    "reproduces the complete physical discharge process"
+  ],
+  "validation": {
+    "unit_tests": "required for deterministic fixtures",
+    "observational_validation": "not yet performed",
+    "physical_validation": "not established"
+  },
+  "roomRouting": [
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06"
+  ],
+  "sources": [
+    "https://www.tmd.go.th/info/พายุฝนฟ้าคะนอง",
+    "https://www.noaa.gov/jetstream/lightning/how-lightning-is-created/jetstream-max-lightning-process-keeping-in-step",
+    "https://www.nssl.noaa.gov/education/svrwx101/lightning/types/",
+    "https://www.nssl.noaa.gov/education/svrwx101/lightning/faq/"
+  ]
+}

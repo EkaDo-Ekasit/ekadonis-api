@@ -1,0 +1,171 @@
+{
+  "module": "GOLDEN_SOUND_JUNCTION",
+  "concept": "CHUMTHANG_SIANG_THONG",
+  "parent": "NEBULA_N-001",
+  "mode": "SIMULATION_ONLY",
+  "version_policy": "NO_VERSION",
+  "governance": [
+    "ADD_MORE_NEVER_ERASE",
+    "VERIFY_BEFORE_INTEGRATION",
+    "USER_PROVIDED_NOT_VERIFIED",
+    "UNKNOWN_SOURCE_HOLD",
+    "PDPA_ZERO_STORE"
+  ],
+  "purpose": "provenance-preserving intake, analysis, cross-modal linking and clearly labelled sound synthesis",
+  "sourceClasses": [
+    "RECORDED_AUDIO",
+    "MEASURED_SENSOR_DATA",
+    "PUBLISHED_REFERENCE",
+    "SYNTHETIC_AUDIO",
+    "ILLUSTRATIVE_FIXTURE"
+  ],
+  "analysisModules": [
+    {
+      "id": "WAVEFORM",
+      "metrics": [
+        "duration_s",
+        "peak_amplitude",
+        "rms_amplitude",
+        "clipping_fraction"
+      ],
+      "limits": [
+        "amplitude is not calibrated sound pressure without a calibration chain"
+      ]
+    },
+    {
+      "id": "SPECTRUM",
+      "methods": [
+        "windowed_FFT",
+        "power_spectral_density"
+      ],
+      "metrics": [
+        "dominant_frequency_hz",
+        "spectral_centroid_hz",
+        "spectral_bandwidth_hz",
+        "spectral_rolloff_hz"
+      ],
+      "limits": [
+        "window, sample rate, weighting and averaging must be recorded"
+      ]
+    },
+    {
+      "id": "TIME_FREQUENCY",
+      "methods": [
+        "STFT_spectrogram"
+      ],
+      "metrics": [
+        "time_frequency_energy"
+      ],
+      "limits": [
+        "display parameters must be stored for reproducibility"
+      ]
+    },
+    {
+      "id": "ECHO_RESONANCE",
+      "methods": [
+        "impulse_response_when_valid",
+        "reverberation_analysis_when_valid"
+      ],
+      "metrics": [
+        "delay_s",
+        "decay_profile"
+      ],
+      "limits": [
+        "room geometry, source and microphone positions, and environment affect results"
+      ]
+    },
+    {
+      "id": "CROSS_MODAL",
+      "links": [
+        "lightning_flash_time",
+        "thunder_arrival_time",
+        "weather_context"
+      ],
+      "limits": [
+        "time correlation does not alone prove source identity or strike location"
+      ]
+    }
+  ],
+  "audioContract": {
+    "required": [
+      "source_id",
+      "source_class",
+      "capture_time_utc_or_unknown",
+      "duration_s",
+      "sample_rate_hz",
+      "channels",
+      "encoding_or_codec",
+      "provenance",
+      "rights_status",
+      "evidence_state",
+      "processing_history"
+    ],
+    "optional": [
+      "bit_depth",
+      "microphone_model",
+      "calibration_reference",
+      "microphone_position",
+      "location_precision",
+      "weather_context",
+      "temperature_c",
+      "humidity_percent"
+    ],
+    "units": {
+      "time": "s",
+      "frequency": "Hz",
+      "amplitude": "normalized digital full scale unless calibrated",
+      "sound_pressure_level": "dB SPL only with documented calibrated microphone and chain"
+    },
+    "states": [
+      "VERIFIED",
+      "DISPUTED",
+      "UNKNOWN",
+      "HOLD"
+    ],
+    "privacy": [
+      "store minimum necessary metadata",
+      "no hidden recording",
+      "no biometric or voice identity inference",
+      "no external upload without explicit permission"
+    ]
+  },
+  "outputLabels": [
+    "RECORDED",
+    "MEASURED",
+    "DERIVED",
+    "SIMULATED",
+    "ILLUSTRATIVE",
+    "NOT_CALIBRATED",
+    "RIGHTS_UNVERIFIED"
+  ],
+  "prohibitedClaims": [
+    "digital sample amplitude is calibrated sound pressure level without calibration",
+    "synthetic audio is an authentic field recording",
+    "audio similarity proves source identity",
+    "echo delay alone identifies a room or location",
+    "sound analysis diagnoses a medical or psychological condition",
+    "captured audio is uploaded or stored externally without permission"
+  ],
+  "validation": {
+    "schema_validation": "required",
+    "reproducibility": "record preprocessing, window, FFT size, hop size, weighting and software version",
+    "audio_quality_validation": "not yet performed",
+    "field_calibration": "not established",
+    "source_rights_review": "required before redistribution"
+  },
+  "roomRouting": [
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06"
+  ],
+  "sources": [
+    "https://www.noaa.gov/jetstream/lightning/sound-of-thunder",
+    "https://www.weather.gov/safety/lightning-science-thunder",
+    "https://cloudatlas.wmo.int/en/thunder.html",
+    "https://www.w3.org/TR/2026/WD-webaudio-1.1-20260922/",
+    "https://developer.mozilla.org/en-US/docs/Web/API/AnalyserNode"
+  ]
+}

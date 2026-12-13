@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>NEBULA · Hypothalamus Interactive Network</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1020;--panel:#121a2e;--panel2:#17223a;--line:#283653;--ink:#edf3ff;--muted:#9aabc6;--cyan:#69d7e8;--violet:#b6a1ff;--green:#70d6a6;--amber:#f1c477;--red:#ff8e9b}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#172846 0,transparent 42%),var(--bg);color:var(--ink);font:14px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+header{padding:22px clamp(16px,3vw,36px) 14px;border-bottom:1px solid var(--line)}
+.eyebrow{color:var(--cyan);font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+h1{margin:5px 0;font-size:clamp(22px,3vw,34px);letter-spacing:-.035em}
+.sub{color:var(--muted);max-width:900px}
+main{padding:18px clamp(12px,2vw,26px) 32px;max-width:1800px;margin:auto}
+.toolbar{display:grid;grid-template-columns:minmax(190px,1fr) minmax(190px,1fr) auto auto;gap:10px;margin-bottom:12px}
+input,select,button{font:inherit;color:var(--ink);background:var(--panel2);border:1px solid #344565;border-radius:10px;padding:10px 12px;min-height:42px}
+button{cursor:pointer;font-weight:700}button.primary{background:#164b60;border-color:#287c91}button:hover{border-color:var(--cyan)}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.metrics{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 14px}.pill{border:1px solid var(--line);background:#101a2c;border-radius:999px;padding:5px 10px;color:var(--muted);font-size:12px}.pill b{color:var(--ink)}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:14px;align-items:start}
+.panel{background:linear-gradient(180deg,#121b2f,#0f1729);border:1px solid var(--line);border-radius:15px;overflow:hidden}
+.panel-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line)}.panel-head strong{font-size:13px}.hint{color:var(--muted);font-size:11px}
+.graph-scroll{overflow:auto;max-height:78vh;min-height:540px;background-image:linear-gradient(#ffffff06 1px,transparent 1px),linear-gradient(90deg,#ffffff06 1px,transparent 1px);background-size:34px 34px}
+svg{display:block;width:1480px;height:980px;max-width:none}
+.lane-label{fill:#8fa4c3;font-size:12px;font-weight:800;letter-spacing:1.5px}
+.edge{fill:none;stroke:#647a9c;stroke-width:1.6;opacity:.42;marker-end:url(#arrow)}
+.edge.positive{stroke:#69b9d5}.edge.negative{stroke:#e6a56e;stroke-dasharray:5 4}
+.edge.active{opacity:1;stroke-width:3.4}.edge.dim{opacity:.06}
+.node rect{fill:#17243b;stroke:#496181;stroke-width:1.3;rx:10}.node text{pointer-events:none}.node .id{fill:#f0f5ff;font-size:11px;font-weight:800}.node .kind{fill:#9aabc6;font-size:9px}.node{cursor:pointer}.node.selected rect{stroke:var(--cyan);stroke-width:3;fill:#164054}.node.related rect{stroke:var(--violet);stroke-width:2}.node.dim{opacity:.15}.node.match rect{stroke:var(--amber);stroke-width:3}.node .state{fill:var(--green);font-size:10px;font-weight:800}
+.detail{padding:14px;position:sticky;top:10px}.detail h2{font-size:18px;margin:4px 0}.detail p{color:var(--muted);margin:7px 0 12px}.detail h3{font-size:12px;color:var(--cyan);letter-spacing:.08em;text-transform:uppercase;margin:16px 0 6px}.tag{display:inline-block;border:1px solid #3c526f;border-radius:999px;padding:3px 7px;font-size:10px;color:#c5d3e8;margin:2px 3px 2px 0}
+.link-list{list-style:none;padding:0;margin:0}.link-list li{padding:7px 0;border-bottom:1px solid #25334b;font-size:12px}.link-list small{display:block;color:var(--muted);margin-top:2px}
+.sim{margin-top:14px;padding:12px;border:1px solid var(--line);border-radius:12px;background:#0d1627}.sim label{display:block;color:var(--muted);font-size:12px;margin:8px 0 4px}.sim input[type=range]{width:100%;padding:0;min-height:22px;background:transparent;border:0}.sim-actions{display:flex;gap:7px;flex-wrap:wrap}.sim-actions button{font-size:12px;min-height:36px;padding:7px 10px}.notice{margin-top:14px;padding:12px;border-radius:12px;border:1px solid #725b35;background:#302719;color:#f2d8a7;font-size:12px}
+footer{padding:16px clamp(16px,3vw,36px);border-top:1px solid var(--line);color:var(--muted);font-size:11px}
+a{color:var(--cyan)}.error{padding:20px;color:var(--red)}
+@media(max-width:950px){.layout{grid-template-columns:1fr}.detail{position:static}.toolbar{grid-template-columns:1fr 1fr}.graph-scroll{max-height:65vh}}
+@media(max-width:560px){.toolbar{grid-template-columns:1fr}.metrics{gap:5px}.graph-scroll{min-height:420px}svg{height:920px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="eyebrow">NEBULA N-001 · SIMULATION ONLY · NO VERSION</div>
+ <h1>Hypothalamus Interactive Network</h1>
+ <div class="sub">Explore functional influence pathways across hypothalamic nuclei, neuroendocrine axes, peripheral effectors and homeostatic outputs. Select a node to inspect its links; run a qualitative perturbation to observe an illustrative network response.</div>
+</header>
+<main>
+ <div class="toolbar">
+  <input id="search" type="search" placeholder="Search node ID or label…" aria-label="Search network nodes">
+  <select id="pathway" aria-label="Filter pathway"><option value="ALL">All pathways · full graph</option></select>
+  <button id="run" class="primary">Run perturbation</button>
+  <button id="reset">Reset</button>
+ </div>
+ <div class="metrics">
+  <span class="pill"><b id="nodeCount">—</b> nodes</span>
+  <span class="pill"><b id="edgeCount">—</b> directed links</span>
+  <span class="pill">Blue line · positive influence</span>
+  <span class="pill">Amber dashed · negative influence</span>
+  <span class="pill" id="modeStatus">Qualitative graph</span>
+ </div>
+ <div class="layout">
+  <section class="panel">
+   <div class="panel-head"><strong>NETWORK MAP</strong><span class="hint">Tap a node · scroll horizontally on small screens</span></div>
+   <div class="graph-scroll"><svg id="graph" viewBox="0 0 1480 980" role="img" aria-label="Interactive directed network of hypothalamic pathways">
+    <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#8ba2c4"/></marker></defs>
+    <g id="lanes"></g><g id="edges"></g><g id="nodes"></g>
+   </svg></div>
+  </section>
+  <aside class="panel detail" aria-live="polite">
+   <div class="eyebrow">SELECTED NODE</div><h2 id="detailTitle">Loading network…</h2>
+   <p id="detailDescription">The node details will appear here.</p>
+   <div id="detailTags"></div>
+   <h3>Incoming influence</h3><ul class="link-list" id="incoming"></ul>
+   <h3>Outgoing influence</h3><ul class="link-list" id="outgoing"></ul>
+   <div class="sim">
+    <strong>Qualitative perturbation</strong>
+    <label for="steps">Propagation steps: <b id="stepValue">8</b></label>
+    <input id="steps" type="range" min="1" max="24" value="8">
+    <div class="sim-actions"><button id="runSide" class="primary">Simulate selected node</button><button id="clear">Clear states</button></div>
+    <p id="simSummary" class="hint">Choose a node, then run a positive illustrative input.</p>
+   </div>
+   <div class="notice"><b>Model boundary</b><br>Node states and coefficients are illustrative normalized values (−1 to +1), not firing rates, hormone concentrations, measurements, clinical predictions or calibrated physiology. Edges may be indirect or multisynaptic.</div>
+  </aside>
+ </div>
+</main>
+<footer>
+ Source graph: <code>../NETWORK_MODEL.json</code> · Static client-side viewer; no account data is collected or transmitted. Serve from repository root with <code>python -m http.server</code> and open <code>/research/hypothalamus/interactive/</code>.
+</footer>
+<script>
+(()=> {
+"use strict";
+const $=id=>document.getElementById(id);
+const laneX=[130,410,690,970,1250], laneNames=["INPUTS","HYPOTHALAMUS","NEUROENDOCRINE","PITUITARY","EFFECTORS & OUTPUTS"];
+let model=null, selected="SCN", activeNodes=new Set(), activeEdges=new Set(), states={};
+const laneOf=n=>{
+ const t=n.type.toLowerCase();
+ if(t.includes("input")||t.includes("circumventricular"))return 0;
+ if(t.includes("hypothalamic")||t.includes("cell population"))return 1;
+ if(t.includes("neuroendocrine")||t.includes("neurohypophyseal"))return 2;
+ if(t.includes("pituitary"))return 3;
+ return 4;
+};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const nodeMap=()=>new Map(model.nodes.map(n=>[n.id,n]));
+function graphSubset(){
+ const p=$("pathway").value;
+ let ids=new Set(model.nodes.map(n=>n.id)), edges=model.edges;
+ if(p!=="ALL"){
+  const path=model.pathways.find(x=>x.id===p); ids=new Set(path?.nodes||[]);
+  edges=edges.filter(e=>ids.has(e.from)&&ids.has(e.to));
+ }
+ return {ids,edges:edges.filter(e=>ids.has(e.from)&&ids.has(e.to))};
+}
+function positions(ids){
+ const by=[[],[],[],[],[]]; for(const n of model.nodes)if(ids.has(n.id))by[laneOf(n)].push(n);
+ const pos={}; by.forEach((arr,lane)=>{arr.forEach((n,i)=>{const gap=Math.min(78,850/Math.max(1,arr.length));pos[n.id]={x:laneX[lane]-96,y:76+i*gap};});});return pos;
+}
+function render(){
+ const {ids,edges}=graphSubset(), pos=positions(ids), map=nodeMap();
+ $("nodeCount").textContent=ids.size; $("edgeCount").textContent=edges.length;
+ $("lanes").innerHTML=laneNames.map((n,i)=>'<text class="lane-label" x="'+laneX[i]+'" y="32" text-anchor="middle">'+n+'</text>').join("");
+ const related=new Set([selected]);
+ for(const e of model.edges){if(e.from===selected)related.add(e.to);if(e.to===selected)related.add(e.from);}
+ $("edges").innerHTML=edges.map((e,i)=>{
+  const a=pos[e.from],b=pos[e.to];if(!a||!b)return "";
+  const x1=a.x+96,y1=a.y+24,x2=b.x-96,y2=b.y+24,dx=(x2-x1)*.48;
+  const incident=e.from===selected||e.to===selected;
+  const cls="edge "+(e.sign>0?"positive":"negative")+(activeEdges.has(e.from+"->"+e.to)||incident?" active":"");
+  const q=$("search").value.trim().toLowerCase();
+  const endpointMatches=(id)=>{const n=nodeMap().get(id);return n&&(n.id+" "+n.label+" "+n.type).toLowerCase().includes(q);};
+  const dim=activeNodes.size?(!activeNodes.has(e.from)&&!activeNodes.has(e.to)?" dim":""):(!incident?" dim":"");
+  const searchDim=q&&!endpointMatches(e.from)&&!endpointMatches(e.to)?" dim":"";
+  return '<path class="'+cls+dim+searchDim+'" d="M '+x1+' '+y1+' C '+(x1+dx)+' '+y1+', '+(x2-dx)+' '+y2+', '+x2+' '+y2+'"><title>'+esc(e.from+" → "+e.to+" · "+e.mechanism)+'</title></path>';
+ }).join("");
+ $("nodes").innerHTML=model.nodes.filter(n=>ids.has(n.id)).map(n=>{
+  const p=pos[n.id], isSel=n.id===selected, isRel=related.has(n.id);
+  const q=$("search").value.trim().toLowerCase(), match=q&&(n.id+" "+n.label+" "+n.type).toLowerCase().includes(q);
+  const dim=(selected&&!isRel)||(q&&!match)?" dim":"";
+  const val=states[n.id], stat=val===undefined?"":(val>0?"+":"")+val.toFixed(2);
+  return '<g class="node'+(isSel?" selected":"")+(isRel&&!isSel?" related":"")+dim+(match?" match":"")+'" data-id="'+esc(n.id)+'" transform="translate('+p.x+','+p.y+')" tabindex="0" role="button" aria-label="Select '+esc(n.id)+'"><rect width="192" height="48"/><text class="id" x="10" y="19">'+esc(n.id.length>25?n.id.slice(0,23)+"…":n.id)+'</text><text class="kind" x="10" y="35">'+esc(n.type)+'</text><text class="state" x="182" y="18" text-anchor="end">'+stat+'</text></g>';
+ }).join("");
+ document.querySelectorAll(".node").forEach(el=>{
+  const choose=()=>selectNode(el.dataset.id);
+  el.addEventListener("click",choose);
+  el.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();choose();}});
+ });
+ updateDetail();
+}
+function listLinks(id,dir){
+ const arr=model.edges.filter(e=>dir==="in"?e.to===id:e.from===id);
+ return arr.map(e=>{
+  const other=dir==="in"?e.from:e.to;
+  return '<li><b>'+esc(other)+'</b> <span class="tag">'+(e.sign>0?"positive":"negative")+'</span><small>'+esc(e.mechanism)+' · '+esc(e.evidence)+'</small></li>';
+ }).join("")||'<li class="hint">No edges recorded in this direction.</li>';
+}
+function selectNode(id){selected=id;render();}
+function updateDetail(){
+ const n=nodeMap().get(selected);if(!n)return;
+ $("detailTitle").textContent=n.id;$("detailDescription").textContent=n.label;
+ $("detailTags").innerHTML='<span class="tag">'+esc(n.type)+'</span><span class="tag">'+esc(n.evidence)+'</span>';
+ $("incoming").innerHTML=listLinks(selected,"in");$("outgoing").innerHTML=listLinks(selected,"out");
+}
+function simulate(){
+ const steps=Number($("steps").value), s=Object.fromEntries(model.nodes.map(n=>[n.id,0]));
+ const selectedPath=model.pathways.find(p=>p.id===$("pathway").value);
+ const simulationEdges=selectedPath?model.edges.filter(e=>selectedPath.nodes.includes(e.from)&&selectedPath.nodes.includes(e.to)):model.edges;
+ const activeIds=selectedPath?new Set(selectedPath.nodes):new Set(model.nodes.map(n=>n.id));
+ for(let t=0;t<steps;t++){
+  const next={};
+  for(const n of model.nodes){
+   let total=n.id===selected&&activeIds.has(n.id)?1:0;
+   for(const e of simulationEdges)if(e.to===n.id)total+=e.sign*.25*s[e.from];
+   next[n.id]=Math.max(-1,Math.min(1,.75*s[n.id]+.25*Math.tanh(total)));
+  }
+  Object.assign(s,next);
+ }
+ states=s;activeNodes=new Set(Object.keys(s).filter(k=>Math.abs(s[k])>.015));
+ activeEdges=new Set(model.edges.filter(e=>Math.abs(s[e.from])>.01||Math.abs(s[e.to])>.01).map(e=>e.from+"->"+e.to));
+ const top=Object.entries(s).filter(([k,v])=>k!==selected&&Math.abs(v)>.01).sort((a,b)=>Math.abs(b[1])-Math.abs(a[1])).slice(0,4);
+ $("simSummary").textContent="Input +1 at "+selected+(selectedPath?" within "+selectedPath.id:" across the full graph")+"; after "+steps+" steps. Most responsive nodes: "+(top.map(([k,v])=>k+" ("+(v>0?"+":"")+v.toFixed(2)+")").join(", ")||"no propagated states")+".";
+ $("modeStatus").textContent="Illustrative perturbation · "+steps+" steps";render();
+}
+function clearStates(){states={};activeNodes.clear();activeEdges.clear();$("modeStatus").textContent="Qualitative graph";$("simSummary").textContent="Simulation cleared.";render();}
+async function init(){
+ try{
+  const res=await fetch("../NETWORK_MODEL.json",{cache:"no-store"});if(!res.ok)throw new Error("HTTP "+res.status);
+  model=await res.json();
+  if(model.mode!=="SIMULATION_ONLY"||!Array.isArray(model.nodes)||!Array.isArray(model.edges))throw new Error("Unexpected graph schema");
+  const ids=new Set(model.nodes.map(n=>n.id));
+  if(model.edges.some(e=>!ids.has(e.from)||!ids.has(e.to)))throw new Error("Graph contains unresolved edge endpoints");
+  $("pathway").innerHTML='<option value="ALL">All pathways · full graph</option>'+model.pathways.map(p=>'<option value="'+esc(p.id)+'">'+esc(p.id.replaceAll("_"," "))+'</option>').join("");
+  $("nodeCount").textContent=model.nodes.length;$("edgeCount").textContent=model.edges.length;
+  $("search").addEventListener("input",render);
+  $("pathway").addEventListener("change",()=>{const p=model.pathways.find(x=>x.id===$("pathway").value);if(p&&!p.nodes.includes(selected))selected=p.nodes[0];render();});
+  $("run").addEventListener("click",simulate);$("runSide").addEventListener("click",simulate);
+  $("reset").addEventListener("click",()=>{ $("pathway").value="ALL";$("search").value="";selected="SCN";clearStates();});
+  $("clear").addEventListener("click",clearStates);
+  $("steps").addEventListener("input",()=>{$("stepValue").textContent=$("steps").value;});
+  render();
+ }catch(err){$("detailTitle").textContent="Network could not load";$("detailDescription").textContent=err.message+". Run a local web server from the repository root; do not open this file directly using file://.";document.querySelector(".graph-scroll").innerHTML='<div class="error">Unable to load ../NETWORK_MODEL.json. Start with: python -m http.server</div>';}
+}
+init();
+})();
+</script>
+</body>
+</html>

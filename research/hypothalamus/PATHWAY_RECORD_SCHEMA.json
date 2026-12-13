@@ -1,0 +1,107 @@
+{
+  "title": "Hypothalamus Research Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "record_type",
+    "species_scope",
+    "evidence_state",
+    "source",
+    "context",
+    "mechanism_summary",
+    "limitations",
+    "processing_history"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "record_type": {
+      "enum": [
+        "ANATOMY",
+        "NUCLEUS",
+        "CELL_POPULATION",
+        "HORMONE",
+        "AXIS",
+        "HOMEOSTASIS",
+        "FEEDBACK_EDGE",
+        "SIMULATION_RESULT"
+      ]
+    },
+    "species_scope": {
+      "enum": [
+        "HUMAN",
+        "MAMMAL_NONHUMAN",
+        "OTHER_VERTEBRATE",
+        "CROSS_SPECIES",
+        "UNKNOWN"
+      ]
+    },
+    "sex_or_reproductive_context": {
+      "type": "string"
+    },
+    "developmental_stage": {
+      "type": "string"
+    },
+    "evidence_state": {
+      "enum": [
+        "VERIFIED",
+        "DISPUTED",
+        "UNKNOWN",
+        "HOLD"
+      ]
+    },
+    "evidence_class": {
+      "enum": [
+        "HUMAN_CLINICAL",
+        "HUMAN_PHYSIOLOGY",
+        "ANIMAL_EXPERIMENT",
+        "IN_VITRO",
+        "REVIEW",
+        "MECHANISTIC_HYPOTHESIS",
+        "SIMULATION"
+      ]
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1
+    },
+    "context": {
+      "type": "string",
+      "minLength": 1
+    },
+    "mechanism_summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "processing_history": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "hormones": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "nucleus_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "axis_id": {
+      "type": "string"
+    }
+  }
+}
