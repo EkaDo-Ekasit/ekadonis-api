@@ -1,0 +1,82 @@
+{
+  "module": "N001_G6PD_QUANTITATIVE",
+  "parent": "NEBULA_N001_HEMATOLOGY_RBC_ENZYMOLOGY",
+  "mode": "SIMULATION_ONLY",
+  "version_policy": "NO_VERSION",
+  "governance": [
+    "ADD_MORE_NEVER_ERASE",
+    "VERIFY_BEFORE_INTEGRATION",
+    "USER_PROVIDED_NOT_VERIFIED",
+    "UNKNOWN_SOURCE_HOLD",
+    "PDPA_ZERO_STORE"
+  ],
+  "measurement": {
+    "analyte": "ERYTHROCYTE_G6PD_ENZYME_ACTIVITY",
+    "common_units": ["U/g Hb", "IU/g Hb"],
+    "principle": "SPECTROPHOTOMETRIC_NADPH_GENERATION_AT_340_NM",
+    "absolute_cutoff_policy": "LABORATORY_AND_METHOD_SPECIFIC_NO_UNIVERSAL_U_PER_G_HB_CUTOFF",
+    "normalization": "HAEMOGLOBIN"
+  },
+  "who_2018_operational_percentage_framework": {
+    "denominator": "LOCALLY_ESTABLISHED_ADJUSTED_MALE_MEDIAN_AMM",
+    "male": {
+      "deficient": "<30%",
+      "normal": ">=30%"
+    },
+    "female": {
+      "deficient": "<30%",
+      "intermediate": ">=30% and <80%",
+      "normal": ">=80%"
+    },
+    "qualification": "PERCENTAGE_THRESHOLDS_ARE_NOT_UNIVERSAL_ABSOLUTE_U_PER_G_HB_REFERENCE_INTERVALS; FOLLOW_VALIDATED_ASSAY_AND_LOCAL_GUIDANCE"
+  },
+  "who_2022_variant_classes": {
+    "scope": "GENETIC_VARIANT_CLASSIFICATION_NOT_INDIVIDUAL_PATIENT_TEST_CLASSIFICATION",
+    "classes": {
+      "A": {"median_activity": "<20%", "clinical_association": "CHRONIC_NON_SPHEROCYTIC_HAEMOLYTIC_ANAEMIA"},
+      "B": {"median_activity": "<45%", "clinical_association": "ACUTE_TRIGGERED_HAEMOLYSIS"},
+      "C": {"median_activity": ">60%", "clinical_association": "NO_HAEMOLYSIS_ASSOCIATED"},
+      "U": {"median_activity": "ANY", "clinical_association": "UNCERTAIN_CLINICAL_SIGNIFICANCE"}
+    },
+    "prohibited_inference": "DO_NOT_ASSIGN_VARIANT_CLASS_FROM_INDIVIDUAL_ACTIVITY_PERCENTAGE"
+  },
+  "biological_context": {
+    "pathway": "PENTOSE_PHOSPHATE_PATHWAY",
+    "g6pd_role": "GENERATES_NADPH",
+    "erythrocyte_effect": "NADPH_SUPPORTS_GLUTATHIONE_REDUCTION_AND_OXIDANT_DEFENCE",
+    "inheritance": "X_LINKED",
+    "female_heterozygote": "VARIABLE_MOSAIC_RED_CELL_ACTIVITY_DUE_TO_X_INACTIVATION"
+  },
+  "confounders": [
+    {"factor": "ACUTE_OR_RECENT_HAEMOLYSIS", "effect": "RETICULOCYTOSIS_AND_SURVIVING_YOUNG_CELLS_MAY_MASK_DEFICIENCY"},
+    {"factor": "RETICULOCYTOSIS", "effect": "MAY_RAISE_MEASURED_ACTIVITY"},
+    {"factor": "RECENT_RBC_TRANSFUSION", "effect": "DONOR_CELLS_MAY_MASK_INTRINSIC_ACTIVITY"},
+    {"factor": "MARKED_LEUKOCYTOSIS_OR_PLATELET_CONTAMINATION", "effect": "MAY_SPURIOUSLY_RAISE_ACTIVITY_IN_SOME_METHODS"},
+    {"factor": "NEONATAL_OR_INFANT_AGE", "effect": "REQUIRES_AGE_SPECIFIC_REFERENCE_INTERVAL"},
+    {"factor": "ASSAY_AND_SPECIMEN_VARIATION", "effect": "REQUIRES_METHOD_SPECIFIC_REFERENCE_INTERVAL_AND_QC"}
+  ],
+  "room_routing": {
+    "M01": "RBC_OXIDATIVE_STRESS_AND_RESILIENCE",
+    "M02": "EVIDENCE_TIMELINE_AND_ASSAY_HISTORY",
+    "M03": "NEONATAL_JAUNDICE_AND_SYSTEMIC_CONTEXT",
+    "M04": "SOURCE_PROVENANCE_AND_UNCERTAINTY",
+    "M05": "PPP_G6PD_NADPH_GSH_AND_ASSAY_PRINCIPLES",
+    "M06": "X_LINKED_INHERITANCE_LYONIZATION_AND_VARIANT_COMPARISON"
+  },
+  "outputs": ["EDUCATIONAL_PATHWAY_MAP", "ASSAY_INTERPRETATION_FRAMEWORK", "EVIDENCE_LEDGER", "UNCERTAINTY_FLAGS"],
+  "forbidden_outputs": [
+    "PATIENT_DIAGNOSIS",
+    "PATIENT_SPECIFIC_RISK_PREDICTION",
+    "DRUG_CLEARANCE_OR_SUBSTITUTION",
+    "TREATMENT_OR_DOSE_RECOMMENDATION",
+    "UNIVERSAL_ABSOLUTE_U_PER_G_HB_CUTOFF",
+    "VARIANT_CLASS_INFERENCE_FROM_SINGLE_PATIENT_ASSAY",
+    "CLINICALLY_VALIDATED_DECISION_SUPPORT"
+  ],
+  "validation": {
+    "clinical_validation": "NOT_ESTABLISHED",
+    "patient_data_connected": false,
+    "local_thai_reference_interval": "NOT_ESTABLISHED",
+    "wet_lab_protocol": false
+  }
+}
