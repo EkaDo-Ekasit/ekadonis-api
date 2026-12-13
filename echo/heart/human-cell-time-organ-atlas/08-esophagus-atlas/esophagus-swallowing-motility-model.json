@@ -1,0 +1,71 @@
+{
+  "schema": "N001_ESOPHAGUS_MOTILITY/1",
+  "mode": "SIMULATION_ONLY",
+  "species": "Homo sapiens",
+  "sequence": [
+    {
+      "id": "ESO-MOT-01",
+      "name": "Oral preparation and propulsion",
+      "event": "bolus_prepared_and_voluntarily_propulsed_to_oropharynx",
+      "control": "predominantly_voluntary"
+    },
+    {
+      "id": "ESO-MOT-02",
+      "name": "Pharyngeal swallow transfer",
+      "event": "coordinated_transfer_across_upper_esophageal_sphincter",
+      "control": "rapid_brainstem_coordinated_reflex"
+    },
+    {
+      "id": "ESO-MOT-03",
+      "name": "Primary peristalsis",
+      "event": "peristaltic_wave_follows_swallow_down_esophagus",
+      "control": "central_and_enteric_neural_coordination"
+    },
+    {
+      "id": "ESO-MOT-04",
+      "name": "Lower junction relaxation",
+      "event": "lower_esophageal_sphincter_high_pressure_zone_relaxes_for_bolus_entry",
+      "control": "neural_and_smooth_muscle_coordination"
+    },
+    {
+      "id": "ESO-MOT-05",
+      "name": "Gastric entry",
+      "event": "bolus_passes_into_stomach",
+      "control": "junctional_and_diaphragmatic_coordination"
+    }
+  ],
+  "secondary_peristalsis": {
+    "id": "ESO-MOT-SECONDARY",
+    "trigger": "esophageal_distension_or_retained_material",
+    "event": "clearance_wave_without_new_swallow",
+    "evidence": "PHYSIOLOGY_REVIEW_SUPPORTED"
+  },
+  "control_systems": [
+    {
+      "id": "ESO-CTRL-ENS",
+      "name": "Enteric nervous system",
+      "components": [
+        "myenteric_plexus",
+        "submucosal_plexus"
+      ],
+      "role": "local_neural_coordination"
+    },
+    {
+      "id": "ESO-CTRL-VAGAL",
+      "name": "Vagal and brainstem pathways",
+      "role": "swallowing_and_peristaltic_coordination"
+    },
+    {
+      "id": "ESO-CTRL-MUSCLE",
+      "name": "Regional muscle system",
+      "role": "proximal_striated_and_distal_smooth_muscle_execution"
+    }
+  ],
+  "functional_boundaries": [
+    "esophagus_is_primarily_a_transport_conduit",
+    "no_significant_nutrient_absorption_claim",
+    "no_intrinsic_food_storage_function_claim",
+    "no_quantitative_pressure_or_transit_time_without_dataset",
+    "no_patient_manometry_or_swallow_study_inference"
+  ]
+}

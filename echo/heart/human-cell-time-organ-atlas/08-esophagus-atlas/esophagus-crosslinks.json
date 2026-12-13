@@ -1,0 +1,69 @@
+{
+  "schema": "N001_ESOPHAGUS_CROSSLINKS/1",
+  "mode": "SIMULATION_ONLY",
+  "relationship_semantics": "NON_CAUSAL_TYPED_REFERENCES",
+  "links": [
+    {
+      "id": "ESO-X-GENOME",
+      "from": "08-esophagus-atlas",
+      "to": "01-genome-epigenome-atlas",
+      "type": "CELL_IDENTITY_AND_DIFFERENTIATION_CONTEXT",
+      "hypothesis": "Epithelial progenitor maintenance and differentiation are associated with cell-type-specific transcriptional programmes.",
+      "status": "HUMAN_ATLAS_SUPPORTED_GENERAL; exact gene claims require dataset-level source records"
+    },
+    {
+      "id": "ESO-X-MITO",
+      "from": "08-esophagus-atlas",
+      "to": "02-mitochondrial-peptide-atlas",
+      "type": "CELL_ENERGY_CONTEXT",
+      "hypothesis": "Epithelial renewal and neuromuscular activity require cellular energy metabolism.",
+      "status": "GENERAL_CELL_BIOLOGY_CONTEXT_ONLY; no esophagus-specific MDP effect inferred"
+    },
+    {
+      "id": "ESO-X-ENERGY",
+      "from": "08-esophagus-atlas",
+      "to": "03-energy-ion-homeostasis",
+      "type": "NEUROMUSCULAR_CONTEXT",
+      "hypothesis": "Muscle excitability and coordinated contraction depend on ion gradients and energy-dependent cellular processes.",
+      "status": "PHYSIOLOGY_CONTEXT; no numeric ion or ATP flux asserted"
+    },
+    {
+      "id": "ESO-X-ORGANELLE",
+      "from": "08-esophagus-atlas",
+      "to": "04-organelle-vesicle-network",
+      "type": "SECRETORY_AND_BARRIER_CONTEXT",
+      "hypothesis": "Submucosal gland secretion and epithelial barrier maintenance involve intracellular trafficking and organelle function.",
+      "status": "GENERAL_CONTEXT; pathway-specific mechanisms require primary evidence"
+    },
+    {
+      "id": "ESO-X-SIGNAL",
+      "from": "08-esophagus-atlas",
+      "to": "05-organ-signal-network",
+      "type": "NEUROIMMUNE_CONTEXT",
+      "hypothesis": "Swallowing, peristalsis and local mucosal immune responses involve coordinated neural and cellular signalling.",
+      "status": "REVIEW_SUPPORTED_GENERAL; specific causal edges remain unverified"
+    },
+    {
+      "id": "ESO-X-TIME",
+      "from": "08-esophagus-atlas",
+      "to": "06-cell-time-aging-atlas",
+      "type": "EPITHELIAL_RENEWAL_CONTEXT",
+      "hypothesis": "Epithelial renewal, injury response and motility vary with time and tissue state.",
+      "status": "RESEARCH_CONTEXT_ONLY; no universal turnover interval assigned"
+    },
+    {
+      "id": "ESO-X-LIVER",
+      "from": "08-esophagus-atlas",
+      "to": "07-liver-atlas",
+      "type": "DIGESTIVE_SYSTEM_ROUTE_CONTEXT",
+      "hypothesis": "After downstream intestinal absorption, nutrients enter portal circulation and reach the liver; the esophagus itself is not a major nutrient absorption site.",
+      "status": "ANATOMICAL_ROUTE_CONTEXT_ONLY; not a direct esophagus-to-liver vascular link"
+    }
+  ],
+  "governance": [
+    "ASSOCIATION != CAUSATION",
+    "HUMAN != RODENT",
+    "PRECLINICAL != CLINICAL",
+    "UNKNOWN_SOURCE = HOLD"
+  ]
+}
