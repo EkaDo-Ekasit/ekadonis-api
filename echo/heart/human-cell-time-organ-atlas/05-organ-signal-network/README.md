@@ -62,3 +62,34 @@ Record physical orientation and logical ingress/egress separately. Unknown viewi
 - [Research and screening note](../../../../research/access/N001_DOOR_SURFACE.md)
 
 Record surface substrate, texture, finish, tactile profile and evidence separately. This is an architecture/documentation reference only and does not change room permissions, biological evidence or runtime behavior. Unknown source or performance remains HOLD.
+
+
+## N001 Door Ring — additive access-hardware reference
+
+- [Machine-readable specification](../../../../research/access/N001_DOOR_RING_SYSTEM.json)
+- [Research and screening note](../../../../research/access/N001_DOOR_RING.md)
+
+This is a documentation-only reference. Ring fittings do not authorize cross-organ signal records or change room permissions, subject context or evidence status. Unknown hardware provenance remains HOLD.
+
+
+## N001 Door Roof — additive building-envelope reference
+
+- [Machine-readable specification](../../../../research/access/N001_DOOR_ROOF_SYSTEM.json)
+- [Research and screening note](../../../../research/access/N001_DOOR_ROOF.md)
+
+Documentation pointer only. This entrance-canopy record does not authorize cross-organ signal records or change room permissions, subject context or evidence status. No building work is authorized; unknown structural or site evidence remains HOLD.
+
+
+## N001 Door Test Values — additive cross-room reference
+
+- [Three-province test matrix](../../../../research/access/N001_DOOR_TEST_VALUES.json)
+- [Test-field guide](../../../../research/access/N001_DOOR_TEST_VALUES.md)
+
+Documentation pointer only. This register does not alter cross-organ signal evidence or room permissions. Door-test values are engineering measurements, not biological signals.
+
+
+## N001 Force Auto Door — external safety reference
+- [Safety research and workflow](../../../../research/automatic-door/N001_FORCE_AUTO_DOOR.md)
+- [Machine-readable specification](../../../../research/automatic-door/N001_FORCE_AUTO_DOOR_SYSTEM.json)
+
+Documentation pointer only. This room receives no door-control capability, no biological evidence and no biological data changes. Hardware actuation is explicitly disabled.

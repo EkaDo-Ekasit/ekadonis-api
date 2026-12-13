@@ -90,3 +90,34 @@ All six rooms may record declared direction metadata, but this is documentation 
 - [Research and screening note](../../../research/access/N001_DOOR_SURFACE.md)
 
 This is a shared material/tactile metadata reference only. It does not change room permissions or runtime behavior. Do not infer biological/material performance from appearance; unknown evidence remains HOLD.
+
+
+## N001 Door Ring — six-room routing reference
+
+- [Machine-readable specification](../../../research/access/N001_DOOR_RING_SYSTEM.json)
+- [Research and screening note](../../../research/access/N001_DOOR_RING.md)
+
+All six rooms share this hardware-reference pointer only. It does not change room permissions, biological evidence, runtime routing or physical door behavior. A ring fitting is not an authentication or authorization mechanism; unknown hardware evidence remains HOLD.
+
+
+## N001 Door Roof — six-room building-envelope reference
+
+- [Machine-readable specification](../../../research/access/N001_DOOR_ROOF_SYSTEM.json)
+- [Research and screening note](../../../research/access/N001_DOOR_ROOF.md)
+
+All six rooms share this entrance-canopy documentation pointer only. It does not change room permissions, biological evidence, runtime routing or physical building state. Structural, drainage, egress, glazing and local approval evidence remain HOLD until independently verified.
+
+
+## N001 Door Test Values — six-room engineering-data reference
+
+- [Three-province test matrix](../../../research/access/N001_DOOR_TEST_VALUES.json)
+- [Test-field guide](../../../research/access/N001_DOOR_TEST_VALUES.md)
+
+All six rooms share a pointer to the Nonthaburi/Bangkok/Nakhon Pathom door-test register. This does not create biological cross-links or alter room permissions. Province is not a substitute for site-specific exposure or acceptance criteria; all unmeasured results remain HOLD.
+
+
+## N001 Force Auto Door — six-room architecture reference
+- [Safety research and workflow](../../../research/automatic-door/N001_FORCE_AUTO_DOOR.md)
+- [Machine-readable specification](../../../research/automatic-door/N001_FORCE_AUTO_DOOR_SYSTEM.json)
+
+Documentation-only pointer. This is a powered pedestrian door safety record system, not a biological subsystem or actuator integration.
