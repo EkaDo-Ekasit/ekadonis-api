@@ -1,0 +1,90 @@
+{
+  "schema": "N001_CHEMICAL_SAFETY_REFERENCE",
+  "record_id": "N001-CN-SAFETY-001",
+  "status": "REFERENCE_ONLY",
+  "mode": "SIMULATION_ONLY",
+  "subject": {
+    "common_name": "cyanide",
+    "ion": "CN-",
+    "note": "CN⁻ denotes the cyanide anion. Cn is the element symbol for copernicium; do not conflate them.",
+    "scope": "high-level toxicology, hazard recognition, emergency response, monitoring governance"
+  },
+  "hazard_class": "highly toxic systemic chemical hazard",
+  "key_facts": [
+    {
+      "claim": "Cyanide interferes with the body's ability to use oxygen and can cause rapidly developing, life-threatening poisoning.",
+      "source": "CDC/NIOSH",
+      "ref": "https://www.cdc.gov/niosh/ershdb/emergencyresponsecard_29750038.html",
+      "status": "SOURCE_SUPPORTED"
+    },
+    {
+      "claim": "Exposure may occur by inhalation, ingestion, or skin/eye contact depending on the cyanide compound and incident.",
+      "source": "CDC/NIOSH",
+      "ref": "https://www.cdc.gov/niosh/ershdb/emergencyresponsecard_29750038.html",
+      "status": "SOURCE_SUPPORTED"
+    },
+    {
+      "claim": "Odor is not a reliable warning; not everyone can detect the commonly described odor.",
+      "source": "CDC/NIOSH",
+      "ref": "https://www.cdc.gov/niosh/ershdb/emergencyresponsecard_29750038.html",
+      "status": "SOURCE_SUPPORTED"
+    },
+    {
+      "claim": "Cyanide is addressed in WHO drinking-water chemical hazard guidance.",
+      "source": "WHO",
+      "ref": "https://www.who.int/publications/m/item/chemical-fact-sheets--cyanide",
+      "status": "SOURCE_SUPPORTED"
+    }
+  ],
+  "emergency_guidance": {
+    "public": "If exposure is suspected, move away from the suspected source to fresh air without entering a contaminated area; contact local emergency services and seek urgent medical care. Do not touch, collect, transport, or attempt to neutralize suspected cyanide.",
+    "rescuer": "Do not enter a potentially contaminated area or attempt an unprotected rescue. Follow hazardous-materials responders' instructions.",
+    "first_aid": "Do not induce vomiting. Do not perform mouth-to-mouth resuscitation. Medical assessment and treatment must be directed by qualified emergency clinicians.",
+    "source": "https://www.cdc.gov/niosh/ershdb/emergencyresponsecard_29750038.html"
+  },
+  "monitoring_governance": {
+    "permitted_scope": "Refer to accredited laboratories and official occupational/environmental monitoring methods; record method, matrix, sampling context, calibration/QA status, detection limits, chain of custody, and uncertainty.",
+    "excluded_scope": "No procedural extraction, synthesis, generation, concentration, chemical conversion, field manipulation, or operational assay instructions are included."
+  },
+  "synthetic_test_fixtures": [],
+  "safety_exclusions": [
+    "NO_SYNTHESIS_OR_PRODUCTION",
+    "NO_EXTRACTION_OR_CONCENTRATION",
+    "NO_PREPARATION_OR_PURIFICATION",
+    "NO_REACTION_PATHWAYS_OR_REAGENT_LISTS",
+    "NO_OPERATIONAL_DETECTION_PROTOCOLS",
+    "NO_PURCHASE_OR_SUPPLIER_ROUTING",
+    "NO_PHYSICAL_LAB_EXECUTION"
+  ],
+  "crosslink_policy": "Environmental/toxicology context only. No biological mechanism, peptide interaction, mitochondrial mechanism, or clinical conclusion is inferred.",
+  "provenance": [
+    {
+      "organization": "CDC/NIOSH",
+      "title": "Hydrogen Cyanide: Systemic Agent",
+      "url": "https://www.cdc.gov/niosh/ershdb/emergencyresponsecard_29750038.html"
+    },
+    {
+      "organization": "CDC/NIOSH",
+      "title": "Sodium Cyanide: Systemic Agent",
+      "url": "https://www.cdc.gov/niosh/ershdb/emergencyresponsecard_29750036.html"
+    },
+    {
+      "organization": "ATSDR",
+      "title": "Cyanide Medical Management Guidelines",
+      "url": "https://wwwn.cdc.gov/TSP/MMG/MMGDetails.aspx?mmgid=71&toxid=19"
+    },
+    {
+      "organization": "WHO",
+      "title": "Chemical Fact Sheets: Cyanide",
+      "url": "https://www.who.int/publications/m/item/chemical-fact-sheets--cyanide"
+    },
+    {
+      "organization": "OSHA",
+      "title": "Cyanides (as CN)",
+      "url": "https://www.osha.gov/chemicaldata/787"
+    }
+  ],
+  "verification": "Source-supported high-level reference only; not a substitute for local regulations, SDS, emergency services, accredited analysis, or clinician judgment.",
+  "version": "NO_VERSION",
+  "lineage": "ADD_MORE_NEVER_ERASE"
+}
