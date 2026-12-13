@@ -1,0 +1,113 @@
+{
+  "schema": "N001_DATA_CENTER_NODE_INTEGRATION_SCOPE_MATRIX",
+  "record_id": "N001-DATA-CENTER-NODE-INTEGRATIONS-20261209",
+  "date": "2026-12-09",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "policy": "USE_ONLY_WHEN_RELEVANT_AND_AUTHORIZED",
+  "integrations": [
+    {
+      "name": "GitHub",
+      "role": "Canonical source, append-only architecture records, branch, PR and validation",
+      "status": "USED",
+      "boundary": "Feature branch and draft PR only; no default-branch write or merge."
+    },
+    {
+      "name": "Slack",
+      "role": "Discussion evidence and project decision discovery",
+      "status": "USED_PUBLIC_ONLY",
+      "boundary": "Public-channel search only; no private channels or DMs."
+    },
+    {
+      "name": "Vercel",
+      "role": "Discussion board and review coordination",
+      "status": "USED_BOARD_ONLY",
+      "boundary": "General board thread; no deployment or production configuration change."
+    },
+    {
+      "name": "Data",
+      "role": "Dataset analysis, validation, reporting and dashboards",
+      "status": "NOT_USED_DATASET_ABSENT",
+      "boundary": "No approved dataset supplied; no fabricated telemetry or metrics."
+    },
+    {
+      "name": "Supabase",
+      "role": "Database, auth, storage and telemetry metadata backend",
+      "status": "DESIGN_CONTRACT_ONLY",
+      "boundary": "No connected project/schema confirmed for this change; no SQL, migration, Auth, Storage or production writes."
+    },
+    {
+      "name": "Gmail",
+      "role": "Scoped project-source retrieval",
+      "status": "NOT_USED",
+      "boundary": "No email content required; no mailbox export."
+    },
+    {
+      "name": "Outlook Email",
+      "role": "Scoped project-source retrieval",
+      "status": "NOT_USED",
+      "boundary": "No email content required; no mailbox export."
+    },
+    {
+      "name": "Google Calendar",
+      "role": "Maintenance windows and review scheduling",
+      "status": "NOT_USED",
+      "boundary": "No scheduling request; no event created or changed."
+    },
+    {
+      "name": "Spotify",
+      "role": "Media discovery",
+      "status": "NOT_USED",
+      "boundary": "No media workflow relevant to infrastructure design."
+    },
+    {
+      "name": "Apple Music",
+      "role": "Media discovery",
+      "status": "NOT_USED",
+      "boundary": "No media workflow relevant to infrastructure design."
+    },
+    {
+      "name": "Binance",
+      "role": "Public market data",
+      "status": "NOT_USED",
+      "boundary": "No market-data question; no trading or financial action."
+    },
+    {
+      "name": "Public Equity Investing",
+      "role": "Issuer and security research",
+      "status": "NOT_USED",
+      "boundary": "No listed-company investment analysis requested."
+    },
+    {
+      "name": "Skyscanner",
+      "role": "Flight discovery",
+      "status": "NOT_USED",
+      "boundary": "No travel request or travel-data ingestion."
+    },
+    {
+      "name": "Flight Network",
+      "role": "Flight discovery",
+      "status": "NOT_USED",
+      "boundary": "No travel request or travel-data ingestion."
+    },
+    {
+      "name": "Booking.com",
+      "role": "Accommodation discovery",
+      "status": "NOT_USED",
+      "boundary": "No stay request or reservation."
+    },
+    {
+      "name": "Trip.com",
+      "role": "Travel, rail and accommodation discovery",
+      "status": "NOT_USED",
+      "boundary": "No travel request or booking."
+    },
+    {
+      "name": "Product Design",
+      "role": "UX and prototype workflow",
+      "status": "NOT_USED",
+      "boundary": "No product brief or interface/prototype requested."
+    }
+  ],
+  "privacy": "No private email, calendar, finance, travel, health or media data copied into the repository."
+}

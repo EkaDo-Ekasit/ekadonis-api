@@ -1,0 +1,22 @@
+{
+  "schema": "N001_DATA_CENTER_NODE_ROOM_ADDENDUM",
+  "record_id": "N001-DATA-CENTER-NODE-M06-20261209",
+  "date": "2026-12-09",
+  "room_id": "M06",
+  "name": "COSMIC EXPLORATION",
+  "node": "N001-DATA-CENTER-NODE",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "status": "CONCEPTUAL_ROUTE_ONLY",
+  "role": "FEDERATED_AND_EDGE_SERVICES",
+  "focus": [
+    "multi_site_and_cloud_federation",
+    "edge_gateway_patterns",
+    "workload_portability",
+    "provider_adapter_governance"
+  ],
+  "boundary": "No external cloud account, provider federation, cross-region replication or public service is configured.",
+  "routing": "REFERENCE_ONLY_NO_AUTOMATIC_FANOUT",
+  "lineage": "Append-only room route. Existing room identity and prior content remain unchanged."
+}

@@ -1,0 +1,26 @@
+name: N001 Data Center Node Structural Validation
+on:
+  pull_request:
+    paths:
+      - "architecture/N001_DATA_CENTER_NODE_ARCHITECTURE_2026-12-09.*"
+      - "architecture/data-center-node/**"
+      - "scripts/validate_n001_data_center_node.py"
+      - "tests/test_n001_data_center_node.py"
+      - ".github/workflows/n001-data-center-node.yml"
+  push:
+    branches:
+      - "n001-data-center-node-20261209"
+permissions:
+  contents: read
+jobs:
+  structural-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate architecture, provider matrix and six room routes
+        run: python scripts/validate_n001_data_center_node.py
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -p "test_n001_data_center_node.py" -v

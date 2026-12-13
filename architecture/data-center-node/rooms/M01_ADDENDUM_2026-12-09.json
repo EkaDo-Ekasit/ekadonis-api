@@ -1,0 +1,22 @@
+{
+  "schema": "N001_DATA_CENTER_NODE_ROOM_ADDENDUM",
+  "record_id": "N001-DATA-CENTER-NODE-M01-20261209",
+  "date": "2026-12-09",
+  "room_id": "M01",
+  "name": "SPACE STATION SURVIVAL",
+  "node": "N001-DATA-CENTER-NODE",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "status": "CONCEPTUAL_ROUTE_ONLY",
+  "role": "FACILITY_RESILIENCE",
+  "focus": [
+    "power_and_ups_requirements",
+    "cooling_and_thermal_observability",
+    "fire_water_and_physical_safety",
+    "facility_failure_domains"
+  ],
+  "boundary": "No site, power train, cooling loop, generator or physical facility design is specified.",
+  "routing": "REFERENCE_ONLY_NO_AUTOMATIC_FANOUT",
+  "lineage": "Append-only room route. Existing room identity and prior content remain unchanged."
+}

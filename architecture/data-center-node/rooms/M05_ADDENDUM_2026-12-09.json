@@ -1,0 +1,22 @@
+{
+  "schema": "N001_DATA_CENTER_NODE_ROOM_ADDENDUM",
+  "record_id": "N001-DATA-CENTER-NODE-M05-20261209",
+  "date": "2026-12-09",
+  "room_id": "M05",
+  "name": "SCIENCE LAB",
+  "node": "N001-DATA-CENTER-NODE",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "status": "CONCEPTUAL_ROUTE_ONLY",
+  "role": "DATA_QUALITY_AND_OBSERVABILITY",
+  "focus": [
+    "schema_and_lineage_validation",
+    "metrics_logs_traces",
+    "synthetic_test_fixtures",
+    "capacity_and_energy_measurement"
+  ],
+  "boundary": "No production telemetry dataset, sensor calibration or measured KPI is available.",
+  "routing": "REFERENCE_ONLY_NO_AUTOMATIC_FANOUT",
+  "lineage": "Append-only room route. Existing room identity and prior content remain unchanged."
+}
