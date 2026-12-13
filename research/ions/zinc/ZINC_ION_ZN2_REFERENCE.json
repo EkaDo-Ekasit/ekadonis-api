@@ -1,0 +1,138 @@
+{
+  "schema": "N001_ION_REFERENCE",
+  "record_id": "N001-ZN2-REF-001",
+  "status": "REFERENCE_ONLY",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "subject": {
+    "element": "Zinc",
+    "element_symbol": "Zn",
+    "atomic_number": 30,
+    "ion": "Zn2+",
+    "ion_name": "zinc(II) cation",
+    "oxidation_state": "+2",
+    "charge": "2+",
+    "note": "Zn2+ is a positively charged zinc ion, not neutral elemental zinc metal."
+  },
+  "species_firewall": [
+    {
+      "formula": "Zn",
+      "name": "elemental zinc metal",
+      "distinction": "neutral element"
+    },
+    {
+      "formula": "Zn2+",
+      "name": "zinc(II) cation",
+      "distinction": "divalent cation; common oxidation state in biological and aqueous contexts"
+    },
+    {
+      "formula": "ZnO",
+      "name": "zinc oxide",
+      "distinction": "distinct chemical compound"
+    },
+    {
+      "formula": "ZnSO4",
+      "name": "zinc sulfate",
+      "distinction": "distinct salt; do not infer equivalence of bioavailability or hazards across compounds"
+    }
+  ],
+  "reference_properties": {
+    "common_oxidation_state": "+2",
+    "coordination": "Zn2+ commonly forms coordination complexes with biological ligands; coordination environment depends on ligand and context.",
+    "source": "https://www.atsdr.cdc.gov/toxprofiles/tp60.pdf"
+  },
+  "biological_roles": {
+    "summary": "Zinc is an essential trace element involved in the catalytic activity of hundreds of enzymes and in protein and DNA synthesis, immune function, wound healing, cell signaling, and cell division.",
+    "molecular_context": "Zn2+ can serve structural or catalytic roles in metalloproteins. The function depends on the specific protein, binding site, and cellular context.",
+    "homeostasis": "Zinc status is regulated through intestinal absorption, gastrointestinal secretion/reabsorption, and distribution among tissues.",
+    "evidence_boundary": "General biological roles do not establish a specific effect on any individual peptide, mitochondrial pathway, vesicle, organ, or disease. Any proposed N001 cross-link requires its own primary evidence."
+  },
+  "analytical_reference": {
+    "common_biomonitoring": "Serum or plasma zinc may be measured clinically, but concentrations are influenced by age, sex, time of day, infection, hormonal status, and catabolic state; interpret with clinical context.",
+    "quality_fields": [
+      "specimen_type",
+      "collection_time",
+      "method",
+      "units",
+      "reference_interval",
+      "calibration_QA_QC",
+      "hemolysis_or_contamination_flag",
+      "uncertainty",
+      "laboratory",
+      "collection_context"
+    ],
+    "note": "Do not interpret a single zinc result as a standalone diagnosis or infer intracellular Zn2+ concentration from serum/plasma concentration."
+  },
+  "safety": {
+    "deficiency": "Inadequate zinc can impair normal physiological functions.",
+    "excess": "Excess intake can cause gastrointestinal symptoms and, with sustained high intake, interfere with copper absorption and affect immune function and HDL cholesterol.",
+    "inhalation": "High exposure to zinc dust or fumes in occupational settings can cause metal fume fever.",
+    "official_guidance": "Use current clinician, occupational-health, and jurisdiction-specific guidance. This record is not an individual supplement prescription or treatment plan.",
+    "sources": [
+      "https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/",
+      "https://wwwn.cdc.gov/Tsp/ToxFAQs/ToxFAQsDetails.aspx?faqid=301&toxid=54"
+    ]
+  },
+  "evidence_governance": {
+    "source_priority": "Primary literature, official public-health agencies, validated reference methods, and accredited laboratory data.",
+    "measured_vs_synthetic": "Measured observations must remain separate from SYNTHETIC fixtures. Synthetic values are test-only and must never be presented as patient or laboratory observations.",
+    "provenance_fields": [
+      "source",
+      "retrieval_date",
+      "recorded_species",
+      "matrix",
+      "units",
+      "method",
+      "reference_conditions",
+      "uncertainty",
+      "lineage"
+    ],
+    "unknown_source": "HOLD"
+  },
+  "crosslink_policy": {
+    "permitted": "Create informational cross-references to N001 genome/protein, mitochondria, cell-time, vesicle, organ, and ion-homeostasis rooms when the target room has a verified relevant source.",
+    "prohibited": "Do not infer direct transport, peptide binding, signaling causality, mitochondrial uptake, therapeutic effect, or disease mechanism without specific evidence."
+  },
+  "safety_exclusions": [
+    "NO_CHEMICAL_SYNTHESIS_OR_PREPARATION_INSTRUCTIONS",
+    "NO_EXTRACTION_OR_PURIFICATION_PROCEDURES",
+    "NO_REAGENT_OR_REACTION_WORKFLOWS",
+    "NO_UNVERIFIED_SUPPLEMENT_DOSING_OR_TREATMENT_ADVICE",
+    "NO_CLINICAL_DIAGNOSIS_FROM_SINGLE_LAB_VALUE",
+    "NO_PHYSICAL_LAB_EXECUTION"
+  ],
+  "lineage": "ADD_MORE_NEVER_ERASE",
+  "provenance": [
+    {
+      "organization": "NIH Office of Dietary Supplements",
+      "title": "Zinc — Health Professional Fact Sheet",
+      "url": "https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/"
+    },
+    {
+      "organization": "ATSDR",
+      "title": "Toxicological Profile for Zinc",
+      "url": "https://www.atsdr.cdc.gov/toxprofiles/tp60.pdf"
+    },
+    {
+      "organization": "ATSDR",
+      "title": "Zinc ToxFAQs",
+      "url": "https://wwwn.cdc.gov/Tsp/ToxFAQs/ToxFAQsDetails.aspx?faqid=301&toxid=54"
+    },
+    {
+      "organization": "Royal Society of Chemistry",
+      "title": "Zinc element information",
+      "url": "https://periodic-table.rsc.org/element/30/zin"
+    }
+  ],
+  "validation": "Source-attributed general reference only. Clinical interpretation requires appropriate context and qualified professional judgment.",
+  "cross_links": [
+    {
+      "record": "N001-ION-MATRIX-001",
+      "path": "research/ion-matrix/ION_TRACE_MATRIX.json",
+      "pull_request": 34,
+      "url": "https://github.com/EkaDo-Ekasit/ekadonis-api/pull/34",
+      "relationship": "bidirectional_reference_index",
+      "status": "CROSS_LINK_PENDING_MERGE"
+    }
+  ]
+}
