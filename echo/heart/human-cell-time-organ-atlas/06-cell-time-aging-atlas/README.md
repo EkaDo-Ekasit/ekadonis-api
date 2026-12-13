@@ -16,3 +16,10 @@ Represent developmental, circadian, metabolic, immune, repair and aging clocks a
 Do not collapse six clocks into one age value. Record timezone, collection time, zeitgeber time or clock phase where available, feeding/fasting state, challenge/injury timing, tissue, cell type, species and assay. Chronological age is not biological age.
 
 [Six-room architecture](../SIX_ROOM_ARCHITECTURE.md)
+
+
+## RUN023 — Whole-organism Symphony
+
+- [Audit and map](../../ORGAN_SYSTEM_SYMPHONY_AUDIT_RUN023_2026-12-09.md)
+- Cell-time role: keep developmental, circadian, metabolic, immune, repair, injury, chronological and biological aging clocks distinct; attach collection time, timezone and phase metadata.
+- Unresolved or source-less edges remain PENDING/HOLD.
