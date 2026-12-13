@@ -1,0 +1,101 @@
+{
+  "record_id": "N001-FORCE-AUTO-DOOR-001",
+  "canonical_version": "NO_VERSION",
+  "mode": "SIMULATION_ONLY",
+  "state": "DESIGN_AND_RECORD_VALIDATION_ONLY",
+  "scope": "Powered pedestrian doorsets; documentation and record validation only",
+  "door_classes": [
+    "AUTO_SLIDING_PEDESTRIAN",
+    "AUTO_SWING_PEDESTRIAN",
+    "AUTO_FOLDING_PEDESTRIAN",
+    "AUTO_REVOLVING_PEDESTRIAN",
+    "POWER_ASSISTED_MANUAL_DOOR",
+    "FIRE_SMOKE_CONTROL_DOOR"
+  ],
+  "excluded_classes": [
+    "VEHICULAR_GATE_OR_GARAGE_DOOR"
+  ],
+  "abstract_states": [
+    "ISOLATED",
+    "INSPECTION_REQUIRED",
+    "READY_FOR_COMPETENT_TEST",
+    "NORMAL_OPERATION_RECORDED",
+    "SAFETY_FAULT_HOLD",
+    "SENSOR_FAULT_HOLD",
+    "OBSTRUCTION_EVENT_HOLD",
+    "POWER_INTERRUPTION_HOLD",
+    "EMERGENCY_MODE_HOLD",
+    "FIRE_INTERFACE_HOLD",
+    "MAINTENANCE_LOCKOUT",
+    "OUT_OF_SERVICE"
+  ],
+  "release_gates": [
+    "DOOR_CLASS_CONFIRMED",
+    "SITE_FIRE_EGRESS_REVIEWED",
+    "COMPETENT_RISK_ASSESSMENT",
+    "MANUFACTURER_INSTALLATION_DOCS_VERIFIED",
+    "PROTECTIVE_DEVICE_TESTS_PASSED",
+    "POWER_LOSS_MANUAL_RELEASE_FIRE_INTERFACES_VERIFIED",
+    "MAINTENANCE_PLAN_ASSIGNED",
+    "LEGAL_BUILDING_OWNER_ACCEPTANCE"
+  ],
+  "prohibited_actions": [
+    "FORCE_OPEN",
+    "FORCE_CLOSE",
+    "BYPASS_SENSOR",
+    "BYPASS_SAFETY_EDGE",
+    "BYPASS_INTERLOCK",
+    "OVERRIDE_PROTECTIVE_STOP",
+    "INCREASE_FORCE_TO_OVERCOME_DEFECT",
+    "AUTO_RESTART_AFTER_SAFETY_FAULT"
+  ],
+  "hazards": [
+    "CRUSHING",
+    "IMPACT",
+    "SHEARING",
+    "DRAWING_IN",
+    "TRAPPING",
+    "UNINTENDED_ACTIVATION",
+    "SENSOR_COVERAGE_GAP",
+    "UNSAFE_RESTART",
+    "POWER_FAILURE",
+    "EGRESS_FAILURE",
+    "FIRE_INTERFACE_FAILURE",
+    "ELECTRIC_SHOCK",
+    "GLASS_OR_STRUCTURE_FAILURE",
+    "ACCESSIBILITY_FAILURE",
+    "CYBERSECURITY_FAILURE"
+  ],
+  "inspection_evidence": [
+    "ASSET_IDENTITY",
+    "RISK_ASSESSMENT",
+    "MANUFACTURER_MANUAL",
+    "INSTALLATION_RECORD",
+    "SENSOR_COVERAGE_MAP",
+    "PROTECTIVE_DEVICE_TEST",
+    "MEASURED_SPEED_FORCE_ENERGY_WHERE_APPLICABLE",
+    "POWER_INTERRUPTION_TEST",
+    "MANUAL_RELEASE_TEST",
+    "FIRE_EGRESS_INTERFACE_TEST",
+    "ACCESSIBILITY_REVIEW",
+    "MAINTENANCE_RECORD",
+    "COMPETENT_PERSON_SIGNOFF"
+  ],
+  "governance": [
+    "ADD_MORE_NEVER_ERASE",
+    "VERIFY_BEFORE_INTEGRATION",
+    "UNKNOWN_SOURCE=HOLD",
+    "SIMULATION_ONLY",
+    "NO_VERSION"
+  ],
+  "operational_boundary": {
+    "motor_commands": false,
+    "relay_outputs": false,
+    "plc_control": false,
+    "live_sensor_connection": false,
+    "unlock_command": false,
+    "remote_open_close": false,
+    "automatic_restart": false,
+    "certification": false
+  }
+}
