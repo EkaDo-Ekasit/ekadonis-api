@@ -21,7 +21,7 @@ jobs:
     timeout-minutes: 480
     steps:
       - name: Checkout analysis branch
-        uses: actions/checkout@v4
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
           ref: n001-bridge-live
 
@@ -31,7 +31,7 @@ jobs:
           df -h
 
       - name: Install micromamba
-        uses: mamba-org/setup-micromamba@v2
+        uses: mamba-org/setup-micromamba@b09ef9b599704322748535812ca03efb2625677b # v2.0.5
         with:
           environment-file: echo/heart/isl1-epigenetic-regulatory-mechanism/reanalysis-run024/environment.yml
           environment-name: isl1-run024
@@ -44,7 +44,7 @@ jobs:
 
       - name: Upload raw-read provenance and peak coordinates
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: isl1-raw-peak-run024-results
           path: results/isl1_run024/
