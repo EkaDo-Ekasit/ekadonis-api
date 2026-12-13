@@ -1,0 +1,92 @@
+{
+  "master_board": "NS-TC-000001",
+  "cell_id": "NS-TC-000001",
+  "engine": "PULSAR",
+  "run": "RUN094",
+  "layout": "DISTRIBUTED_REPOSITORIES_WITH_SINGLE_MASTER_IDENTITY",
+  "scope": "PULL_REQUESTS_ONLY",
+  "base_branch": "main",
+  "storage": "APPEND_ONLY",
+  "version_control": "REPOSITORY_NATIVE_BRANCH_HISTORY",
+  "version_number": "NONE",
+  "bio_simulation_only": true,
+  "no_fabricated_data": true,
+  "governance": {
+    "default_mode": "READ_ONLY",
+    "merge_requires_human_approval": true,
+    "deployment_requires_human_approval": true,
+    "external_writes_disabled": true,
+    "provider_connectors_disabled_until_separately_configured": true,
+    "public_discussion_post_requires_human_approval": true
+  },
+  "safety": {
+    "biological_action": false,
+    "wet_lab_operation": false,
+    "biological_release": false,
+    "patient_identifiable_data": false,
+    "network_flooding": false,
+    "unauthorized_access": false
+  },
+  "control_plane": {
+    "repository": "ekadonis-api",
+    "role": "API_AND_MASTER_INDEX"
+  },
+  "orchestration": {
+    "repository": "Umbilical-Nexus-Control-Plane",
+    "role": "RESEARCH_ROUTING_AND_GOVERNANCE"
+  },
+  "integration": {
+    "repository": "Update-Hub",
+    "role": "CONNECTOR_POLICY_AND_ADAPTER_BOUNDARIES"
+  },
+  "rooms": [
+    {
+      "id": "R01",
+      "name": "Genome & Epigenome",
+      "repository": "Era-Cancer",
+      "path": "NEBULA/",
+      "status": "PROPOSED_ROUTING",
+      "evidence_policy": "public_or_authorized_data_only"
+    },
+    {
+      "id": "R02",
+      "name": "Mitochondrial Peptide Atlas",
+      "repository": "Era-mitrochondial",
+      "path": "NEBULA/",
+      "status": "PROPOSED_ROUTING",
+      "evidence_policy": "sequence_and_public_literature_review_only"
+    },
+    {
+      "id": "R03",
+      "name": "Energy & Ion Homeostasis",
+      "repository": "Era-mitrochondial",
+      "path": "NEBULA/",
+      "status": "PROPOSED_ROUTING",
+      "evidence_policy": "public_measurements_with_units_and_provenance"
+    },
+    {
+      "id": "R04",
+      "name": "Organelle & Vesicle Network",
+      "repository": "NS-TC-000001-Unified-Digital-Time-Cell",
+      "path": "ROOMS/",
+      "status": "PROPOSED_ROUTING",
+      "evidence_policy": "research_mapping_not_biological_control"
+    },
+    {
+      "id": "R05",
+      "name": "Organ–Signal Network",
+      "repository": "Cancer",
+      "path": "NEBULA/",
+      "status": "PROPOSED_ROUTING",
+      "evidence_policy": "public_literature_only_no_patient_identifiers"
+    },
+    {
+      "id": "R06",
+      "name": "Cell Time & Aging",
+      "repository": "NS-TC-000001-Unified-Digital-Time-Cell",
+      "path": "ROOMS/",
+      "status": "PROPOSED_ROUTING",
+      "evidence_policy": "digital_time_series_and_cited_public_research"
+    }
+  ]
+}
