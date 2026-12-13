@@ -1,0 +1,59 @@
+{
+  "record_type": "real_world_event_memory",
+  "record_id": "N001-REAL-WORKDAY-EU-WELLNESS-INTERCON-SEP25",
+  "status": "USER_PROVIDED_UNVERIFIED",
+  "mode": "REAL_WORLD_MEMORY_NOT_SIMULATION",
+  "source_statement_verbatim": "25 กันยายน ที่ผ่านมา คือวันที่เราทำงานที่ EU wellness Willa medica โรงแรมอินเตอร์คอน ในฐานะพนักงานวันสุดท้าย วันนั้นเรานัดเจอคุณมายด์แต่ไมีได้ไปเนื่องจากต้องรอให้พ้น 18.00น. ของวันที่ 25 ไปก่อน เพื่อความถูกต้อง",
+  "date": {
+    "month": 9,
+    "day": 25,
+    "year": null,
+    "year_status": "UNKNOWN",
+    "precision": "month_day_only",
+    "candidate_years_searched": [2025, 2026]
+  },
+  "workplace_label_verbatim": "EU wellness Willa medica",
+  "hotel_label_verbatim": "โรงแรมอินเตอร์คอน",
+  "employment": {
+    "relationship_as_reported": "employee",
+    "final_working_day_as_reported": true,
+    "independent_verification": false
+  },
+  "meeting": {
+    "person_label_verbatim": "คุณมายด์",
+    "planned_as_reported": true,
+    "attended_by_user_as_reported": false,
+    "identity_resolved": false
+  },
+  "time_boundary": {
+    "date_month": 9,
+    "date_day": 25,
+    "time": "18:00",
+    "relation": "after",
+    "user_stated_reason_verbatim": "เพื่อความถูกต้อง",
+    "underlying_rule_or_basis": null
+  },
+  "unknowns": [
+    "calendar year",
+    "exact employer/legal entity",
+    "exact hotel property and worksite",
+    "whether Willa Medica is a separate employer, department, service, or wording variant",
+    "identity of คุณมายด์",
+    "meeting purpose and whether it was rescheduled",
+    "what required waiting until after 18:00",
+    "employment document or other evidence"
+  ],
+  "evidence": {
+    "primary": "direct_user_statement_in_chat",
+    "corroborating_internal_records_found": false,
+    "public_web_sources_confirm_user_employment": false
+  },
+  "handling": {
+    "append_only": true,
+    "unknown_source_hold": true,
+    "no_legal_conclusion": true,
+    "no_identity_inference": true,
+    "no_external_contact": true,
+    "no_calendar_event_created": true
+  }
+}
