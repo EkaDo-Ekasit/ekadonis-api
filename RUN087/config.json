@@ -1,0 +1,28 @@
+{
+  "extract_id": "NEBULA-CC-EX-000001",
+  "parent_run": "RUN086",
+  "current_run": "RUN087",
+  "mode": "DIGITAL_SIMULATION_ONLY",
+  "initial_cells": 1,
+  "generations": 5,
+  "max_cells": 128,
+  "spatial_model": "ABSTRACT_GRID",
+  "growth_model": "SYNTHETIC_BINARY_DIVISION",
+  "death_model": "DISABLED_IN_BASELINE",
+  "containment": true,
+  "stop_on_limit": true,
+  "outputs": [
+    "JSON",
+    "GROWTH_CURVE_DATA",
+    "SYNTHETIC_SPREAD_MAP",
+    "APPEND_ONLY_EVENT_HISTORY"
+  ],
+  "safety": {
+    "biological_action": false,
+    "wet_lab_operation": false,
+    "biological_release": false,
+    "network_access": false,
+    "external_write": false,
+    "clinical_prediction": false
+  }
+}
