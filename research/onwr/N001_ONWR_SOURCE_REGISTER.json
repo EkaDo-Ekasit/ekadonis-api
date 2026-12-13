@@ -1,0 +1,61 @@
+{
+  "record_id": "N001-ONWR-SOURCE-REGISTER-001",
+  "sources": [
+    {
+      "id": "ONWR-HOME",
+      "url": "https://www.onwr.go.th/",
+      "publisher": "Office of the National Water Resources",
+      "scope": "institutional portal",
+      "state": "SOURCE_SEED"
+    },
+    {
+      "id": "NATIONAL-THAI-WATER",
+      "url": "https://nationalthaiwater.onwr.go.th/main",
+      "publisher": "ONWR",
+      "scope": "national water situation dashboard: rainfall, levels, reservoirs, quality, early warning, storm/drought indicators",
+      "state": "SOURCE_SEED"
+    },
+    {
+      "id": "ONWR-RISK-MAP",
+      "url": "https://waterrisk.onwr.go.th/sos/overview",
+      "publisher": "ONWR",
+      "scope": "risk map and disaster monitoring",
+      "state": "SOURCE_SEED"
+    },
+    {
+      "id": "BASIN-INFOGRAPHICS",
+      "url": "https://nationalthaiwater.onwr.go.th/infographic-basin-situation",
+      "publisher": "ONWR",
+      "scope": "basin situation summaries",
+      "state": "SOURCE_SEED"
+    },
+    {
+      "id": "WATER-USER-ORG",
+      "url": "https://twuo.onwr.go.th/",
+      "publisher": "ONWR",
+      "scope": "public water user organization information and registration",
+      "state": "SOURCE_SEED",
+      "privacy_note": "Use public aggregates and rules only; do not collect national IDs or applicant details."
+    },
+    {
+      "id": "THAI-WATER-PLAN-GUIDE",
+      "url": "https://onwr4.onwr.go.th/wp-content/uploads/2025/04/TWP-%E0%B8%84%E0%B8%B9%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%97%E0%B8%B3%E0%B9%81%E0%B8%ผนปฏิบัติการด้านทรัพยากรน้ำ-2.pdf",
+      "publisher": "ONWR",
+      "scope": "Thai Water Plan planning workflow and definitions",
+      "state": "SOURCE_SEED"
+    },
+    {
+      "id": "WATER-RESOURCES-ACT-PLANNING",
+      "url": "https://onwr1.onwr.go.th/wp-content/uploads/2025/03/WORKSHOP-TWP.pdf",
+      "publisher": "ONWR",
+      "scope": "Water Resources Act and planning/approval roles",
+      "state": "SOURCE_SEED"
+    }
+  ],
+  "limitations": [
+    "Source seed is not a license grant or API permission",
+    "Current dashboard values must be captured with timestamp and quality metadata",
+    "No model forecast is treated as observed data",
+    "No official alert is issued by this project"
+  ]
+}
