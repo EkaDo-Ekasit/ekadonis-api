@@ -136,3 +136,10 @@ All six rooms share a documentation pointer for road vehicles, freight container
 - [Machine-readable system](../../../research/forklift/N001_FORKLIFT_LOAD_HANDLING_SYSTEM.json)
 
 Documentation-only cross-room pointer; no biological cross-link, data change, room permission change or runtime installation is created.
+
+
+## N001 Wedding & Event Catering — six-room reference
+- [Service workflow and food-safety research](../../../research/catering/N001_WEDDING_EVENT_CATERING.md)
+- [Machine-readable system](../../../research/catering/N001_WEDDING_EVENT_CATERING_SYSTEM.json)
+
+Documentation-only pointer. Catering, supplier, guest and food-safety records are external operational records, not biological evidence or biological cross-links.
