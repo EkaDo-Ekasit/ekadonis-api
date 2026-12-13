@@ -1,0 +1,30 @@
+{
+  "schema": "N001_ROOM_CROSS_PLUGIN_RESEARCH_ADDENDUM",
+  "record_id": "N001-ROOM-04-CROSS-PLUGIN-ADDENDUM-20261209",
+  "date": "2026-12-09",
+  "room": "Organelle & Vesicle Network",
+  "room_path": "echo/heart/human-cell-time-organ-atlas/04-organelle-vesicle-network",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "source_ids": [
+    "SRC_MITO_LYSOSOME_CROSSTALK_2026",
+    "SRC_MITO_LYSOSOME_MLC_2026",
+    "SRC_MISEV2023",
+    "SRC_MAM_REVIEW_2025"
+  ],
+  "findings": [
+    "2026 review broadens mitochondria-lysosome communication beyond mitophagy to contacts, signaling and selective vesicular trafficking",
+    "MAM remains an ER-mitochondria contact domain, not a separate organelle",
+    "use EV/operational descriptors unless endosomal origin is demonstrated; exosome identity remains HOLD without biogenesis evidence"
+  ],
+  "status": "REVIEW_CONTEXT_APPENDED; EXOSOME_BIOGENESIS_HOLD_RETAINED",
+  "validation_limits": [
+    "Literature-level synthesis only",
+    "No patient-specific inference",
+    "No wet-lab or clinical validation",
+    "No biological execution",
+    "Do not promote U/HOLD claims without source-level verification"
+  ],
+  "lineage": "Append-only addendum; existing nodes, edges, room files and evidence grades are not replaced."
+}

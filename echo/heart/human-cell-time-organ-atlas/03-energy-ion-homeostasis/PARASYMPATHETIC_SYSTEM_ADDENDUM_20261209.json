@@ -1,0 +1,34 @@
+{
+  "schema": "N001_ROOM_CROSS_PLUGIN_RESEARCH_ADDENDUM",
+  "record_id": "N001-ROOM-03-PARASYMPATHETIC-20261209",
+  "date": "2026-12-09",
+  "room": "Energy & Ion Homeostasis",
+  "room_path": "echo/heart/human-cell-time-organ-atlas/03-energy-ion-homeostasis",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "source_ids": [
+    "SRC_ANS_ANATOMY_2025",
+    "SRC_ANS_PHYSIOLOGY_2023",
+    "SRC_GI_CONTROL_2026",
+    "SRC_GI_NEURAL_CONTROL",
+    "SRC_HRV_GUIDELINE_2026",
+    "SRC_RSA_EXPERT_2025",
+    "SRC_VNS_REVIEW_2025",
+    "SRC_TAVNS_REVIEW_2026"
+  ],
+  "findings": [
+    "Add cardiac vagal modulation, airway smooth-muscle modulation and enteric secretion/motility as organ-specific physiological outputs.",
+    "Model ACh/nicotinic ganglionic transmission and muscarinic effector signaling as distinct stages. Keep heart-rate/HRV proxies separate from ATP flux, ion flux and whole-body autonomic state."
+  ],
+  "status": "PARASYMPATHETIC_SYSTEM_CROSS_LINK_APPENDED; LITERATURE_LEVEL_ONLY",
+  "validation_limits": [
+    "Literature synthesis only",
+    "No patient-level inference",
+    "No wet-lab or clinical validation",
+    "No biological execution",
+    "Do not infer a whole-body parasympathetic state from HRV or a single biomarker"
+  ],
+  "lineage": "Append-only room addendum; existing nodes, edges, room files and evidence grades are not replaced.",
+  "module_path": "research/autonomic/N001_PARASYMPATHETIC_SYSTEM_2026-12-09.md"
+}

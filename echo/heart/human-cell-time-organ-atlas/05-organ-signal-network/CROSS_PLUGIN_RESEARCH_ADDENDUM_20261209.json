@@ -1,0 +1,29 @@
+{
+  "schema": "N001_ROOM_CROSS_PLUGIN_RESEARCH_ADDENDUM",
+  "record_id": "N001-ROOM-05-CROSS-PLUGIN-ADDENDUM-20261209",
+  "date": "2026-12-09",
+  "room": "Organ–Signal Network",
+  "room_path": "echo/heart/human-cell-time-organ-atlas/05-organ-signal-network",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "source_ids": [
+    "SRC_PANGEA_ATLAS_2026",
+    "SRC_MDP_LIVER_REVIEW_2026",
+    "SRC_MITO_QC_AGING_2026"
+  ],
+  "findings": [
+    "PANGEA supports discovery across human organs and disease contexts",
+    "MDP liver review is review-level context, not clinical validation",
+    "biomarkers, endocrine signals and organ function remain separate constructs"
+  ],
+  "status": "CROSS_ORGAN_DISCOVERY_CONTEXT_APPENDED; NO_PATIENT_LEVEL_INTERPRETATION",
+  "validation_limits": [
+    "Literature-level synthesis only",
+    "No patient-specific inference",
+    "No wet-lab or clinical validation",
+    "No biological execution",
+    "Do not promote U/HOLD claims without source-level verification"
+  ],
+  "lineage": "Append-only addendum; existing nodes, edges, room files and evidence grades are not replaced."
+}

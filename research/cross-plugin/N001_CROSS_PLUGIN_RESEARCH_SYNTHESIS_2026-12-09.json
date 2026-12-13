@@ -1,0 +1,329 @@
+{
+  "schema": "N001_CROSS_PLUGIN_RESEARCH_SYNTHESIS",
+  "record_id": "N001-CROSS-PLUGIN-RESEARCH-SYNTHESIS-20261209",
+  "date": "2026-12-09",
+  "project": "NEBULA N-001",
+  "root": "1co-TGPSC-Hold",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "branch": "n001-cross-plugin-research-20261209",
+  "purpose": "Append a source-cited, six-room research synthesis and a bounded provider-use receipt; this is not a live autonomous integration or biological execution.",
+  "pipeline": [
+    "DISCOVER",
+    "AUTHORIZE",
+    "FETCH_MINIMUM",
+    "NORMALIZE",
+    "CLASSIFY",
+    "DEDUPLICATE",
+    "VERIFY_EXTERNAL_AND_INTERNAL",
+    "SYNTHESIZE",
+    "HUMAN_REVIEW",
+    "APPEND_REFERENCE",
+    "VALIDATE_EXACT_HEAD",
+    "REPORT"
+  ],
+  "rooms": [
+    {
+      "room_code": "01",
+      "name": "Genome & Epigenome Atlas",
+      "path": "echo/heart/human-cell-time-organ-atlas/01-genome-epigenome-atlas",
+      "focus": [
+        "PANGEA as a cell-type/cross-organ discovery index",
+        "preserve MT-RNR1/MTRNR2 candidate locus map",
+        "hold contradictory secondary locus table pending primary sequence verification"
+      ],
+      "source_ids": [
+        "SRC_PANGEA_ATLAS_2026",
+        "SRC_MDP_2024_REVIEW",
+        "SRC_MDP_LUNG_TABLE_2025"
+      ],
+      "status": "SOURCE_DISCOVERY_APPENDED; GENOMIC_ORIGIN_AND_NUMT_SCREEN_STILL_HOLD"
+    },
+    {
+      "room_code": "02",
+      "name": "Mitochondrial Peptide Atlas",
+      "path": "echo/heart/human-cell-time-organ-atlas/02-mitochondrial-peptide-atlas",
+      "focus": [
+        "2026 exercise systematic review includes nine studies; most show an increase trend, but human evidence is limited and heterogeneous",
+        "2026 liver review adds review-level context for MDPs in hepatic metabolism and disease models",
+        "do not infer clinical benefit, endogenous translation or circulating levels from candidate ORF annotation"
+      ],
+      "source_ids": [
+        "SRC_MDP_EXERCISE_SR_2026",
+        "SRC_MDP_LIVER_REVIEW_2026",
+        "SRC_MDP_2024_REVIEW",
+        "SRC_MDP_LUNG_TABLE_2025"
+      ],
+      "status": "REVIEW_LEVEL_CONTEXT_APPENDED; PRIMARY_SEQUENCE_AND_SAMPLE_ORIGIN_GATES_UNCHANGED"
+    },
+    {
+      "room_code": "03",
+      "name": "Energy & Ion Homeostasis",
+      "path": "echo/heart/human-cell-time-organ-atlas/03-energy-ion-homeostasis",
+      "focus": [
+        "mitochondrial quality control review connects organelle integrity with metabolism and ageing",
+        "exercise-related MDP changes are not direct ATP-flux measurements",
+        "retain separate measured concentration, flux, compartment, assay and timepoint fields"
+      ],
+      "source_ids": [
+        "SRC_MITO_QC_AGING_2026",
+        "SRC_MDP_EXERCISE_SR_2026",
+        "SRC_MDP_LIVER_REVIEW_2026"
+      ],
+      "status": "SYSTEMS_CONTEXT_APPENDED; NO_DIRECT_ATP_FLUX_OR_CLINICAL_INFERENCE"
+    },
+    {
+      "room_code": "04",
+      "name": "Organelle & Vesicle Network",
+      "path": "echo/heart/human-cell-time-organ-atlas/04-organelle-vesicle-network",
+      "focus": [
+        "2026 review broadens mitochondria-lysosome communication beyond mitophagy to contacts, signaling and selective vesicular trafficking",
+        "MAM remains an ER-mitochondria contact domain, not a separate organelle",
+        "use EV/operational descriptors unless endosomal origin is demonstrated; exosome identity remains HOLD without biogenesis evidence"
+      ],
+      "source_ids": [
+        "SRC_MITO_LYSOSOME_CROSSTALK_2026",
+        "SRC_MITO_LYSOSOME_MLC_2026",
+        "SRC_MISEV2023",
+        "SRC_MAM_REVIEW_2025"
+      ],
+      "status": "REVIEW_CONTEXT_APPENDED; EXOSOME_BIOGENESIS_HOLD_RETAINED"
+    },
+    {
+      "room_code": "05",
+      "name": "Organ–Signal Network",
+      "path": "echo/heart/human-cell-time-organ-atlas/05-organ-signal-network",
+      "focus": [
+        "PANGEA supports discovery across human organs and disease contexts",
+        "MDP liver review is review-level context, not clinical validation",
+        "biomarkers, endocrine signals and organ function remain separate constructs"
+      ],
+      "source_ids": [
+        "SRC_PANGEA_ATLAS_2026",
+        "SRC_MDP_LIVER_REVIEW_2026",
+        "SRC_MITO_QC_AGING_2026"
+      ],
+      "status": "CROSS_ORGAN_DISCOVERY_CONTEXT_APPENDED; NO_PATIENT_LEVEL_INTERPRETATION"
+    },
+    {
+      "room_code": "06",
+      "name": "Cell Time & Aging Atlas",
+      "path": "echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas",
+      "focus": [
+        "2026 mitochondrial quality-control review adds ageing/longevity context",
+        "exercise-MDP systematic review is heterogeneous and does not establish circadian rhythm",
+        "circadian claims require repeated phase-aware longitudinal measurements"
+      ],
+      "source_ids": [
+        "SRC_MITO_QC_AGING_2026",
+        "SRC_MDP_EXERCISE_SR_2026",
+        "SRC_PANGEA_ATLAS_2026"
+      ],
+      "status": "AGEING_CONTEXT_APPENDED; CIRCADIAN_RHYTHMICITY_NOT_INFERRED"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "SRC_MDP_EXERCISE_SR_2026",
+      "title": "Mitochondrial-derived peptides (MDPs) activated by physical exercise as therapeutic targets for metabolic disorders: A systematic review",
+      "year": 2026,
+      "source_type": "systematic_review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42640735/",
+      "scope": "Nine included studies; most report an increase trend after exercise; study designs and protocols heterogeneous; human evidence limited."
+    },
+    {
+      "source_id": "SRC_MDP_LIVER_REVIEW_2026",
+      "title": "Mitochondria-derived peptides in liver disease: Emerging regulators of hepatic metabolism and therapeutic targets",
+      "year": 2026,
+      "source_type": "peer_reviewed_review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41543486/",
+      "scope": "Review of Humanin, MOTS-c and SHLPs in hepatic metabolism and disease models; not clinical efficacy proof."
+    },
+    {
+      "source_id": "SRC_MITO_LYSOSOME_CROSSTALK_2026",
+      "title": "Mitochondria-lysosome crosstalk in health and disease",
+      "year": 2026,
+      "source_type": "peer_reviewed_review",
+      "url": "https://link.springer.com/article/10.1038/s44321-026-00556-9",
+      "scope": "Contact sites, signaling, mitophagy and mitochondria-derived vesicles in organelle network communication."
+    },
+    {
+      "source_id": "SRC_MITO_LYSOSOME_MLC_2026",
+      "title": "Mitochondria-lysosome membrane contact sites: a bidirectional signaling and metabolic hub linking cellular homeostasis to disease",
+      "year": 2026,
+      "source_type": "peer_reviewed_early_review",
+      "url": "https://link.springer.com/article/10.1186/s12964-026-03407-9",
+      "scope": "Early peer-reviewed review of mitochondria-lysosome contact sites; version of record may update."
+    },
+    {
+      "source_id": "SRC_MISEV2023",
+      "title": "Minimal information for studies of extracellular vesicles (MISEV2023): From basic to advanced approaches",
+      "year": 2024,
+      "source_type": "consensus_guideline",
+      "url": "https://doi.org/10.1002/jev2.12404",
+      "scope": "EV definitions, operational nomenclature, characterization and evidence required to claim exosome biogenesis."
+    },
+    {
+      "source_id": "SRC_MAM_REVIEW_2025",
+      "title": "Mitochondria-associated membranes (MAMs): molecular organization, cellular functions, and their role in health and disease",
+      "year": 2025,
+      "source_type": "peer_reviewed_review",
+      "url": "https://doi.org/10.1002/2211-5463.70121",
+      "scope": "ER-mitochondria contact sites, calcium signaling, lipid transfer, metabolic regulation and quality control."
+    },
+    {
+      "source_id": "SRC_PANGEA_ATLAS_2026",
+      "title": "PANGEA: an integrated cell atlas across diverse biological contexts enables systematic profiling of multicellular responses in human diseases",
+      "year": 2026,
+      "source_type": "primary_research_resource",
+      "url": "https://www.nature.com/articles/s41592-026-03295-4",
+      "scope": "Human cell atlas resource spanning 48 organs and 160 diseases; supports cell-type and cross-tissue discovery, not sample-specific diagnosis."
+    },
+    {
+      "source_id": "SRC_MITO_QC_AGING_2026",
+      "title": "Mitochondrial quality control in human ageing and longevity",
+      "year": 2026,
+      "source_type": "peer_reviewed_review",
+      "url": "https://www.nature.com/articles/s42255-026-01563-3",
+      "scope": "Mitochondrial quality-control mechanisms in human ageing and longevity; review-level synthesis."
+    },
+    {
+      "source_id": "SRC_MDP_LUNG_TABLE_2025",
+      "title": "Mitochondrial-derived microproteins in lung disease: insights and implications",
+      "year": 2026,
+      "source_type": "peer_reviewed_review_conflict_flag",
+      "url": "https://doi.org/10.1152/ajplung.00369.2025",
+      "scope": "Published in 2026 (DOI suffix 2025); Table 1 appears to swap the locus labels: MOTS-c → MT-RNR2 and Humanin/SHLP1-6 → MT-RNR1, conflicting with the 2024 MDP review and 2022 mitochondrial ribosomal stress review."
+    },
+    {
+      "source_id": "SRC_MDP_2024_REVIEW",
+      "title": "Mitochondrial-derived peptides: Antidiabetic functions and evolutionary perspectives",
+      "year": 2024,
+      "source_type": "peer_reviewed_review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10838678/",
+      "scope": "MDP locus context: MOTS-c in MT-RNR1; Humanin and SHLP1-6 in MT-RNR2; peptide-specific evidence and mitochondrial genetic code."
+    },
+    {
+      "source_id": "SRC_MITO_RIBOSOMAL_STRESS_2022",
+      "title": "Mitochondrial ribosomal stress in lung diseases",
+      "year": 2022,
+      "source_type": "peer_reviewed_review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8957322/",
+      "scope": "Review table identifies MT-RNR1/12S rRNA with MOTS-c and MT-RNR2/16S rRNA with Humanin/SHLP1-6."
+    }
+  ],
+  "source_conflicts": [
+    {
+      "conflict_id": "MDP-LOCUS-TABLE-CONFLICT-001",
+      "source_ids": [
+        "SRC_MDP_LUNG_TABLE_2025",
+        "SRC_MDP_2024_REVIEW",
+        "SRC_MITO_RIBOSOMAL_STRESS_2022"
+      ],
+      "observed_conflict": "The 2026 lung-disease review (DOI suffix 2025) Table 1 appears to swap both locus assignments: it lists MOTS-c at MT-RNR2 (12S rRNA) and Humanin/SHLP1–6 at MT-RNR1, while the 2024 MDP review and 2022 mitochondrial ribosomal-stress review place MOTS-c at MT-RNR1 (12S rRNA) and Humanin/SHLP1–6 at MT-RNR2 (16S rRNA).",
+      "disposition": "HOLD_SECONDARY_TABLE_NOT_USED_TO_CHANGE_CANONICAL_LOCUS_MAP",
+      "next_gate": "Inspect the full article/table and verify against primary studies plus strand-aware extraction from NC_012920.1; retain NUMT/MTRNR2L screening as a separate gate."
+    }
+  ],
+  "provider_receipt": {
+    "registered_provider_count": 17,
+    "access_mode": "READ_ONLY_OR_SEARCH_ONLY_WHERE_AVAILABLE",
+    "accessed_this_pass": {
+      "github": "Read account inventory, PRs, issues, comments, room registries and current branch state; staged append-only research files on a feature branch.",
+      "slack": "Public-channel search only; private channels, DMs and group DMs not accessed.",
+      "vercel": "Read General board identity, channels and discussion threads.",
+      "gmail": "Narrow project-keyword search; one NEBULA Public Identity Watch task-update email reviewed; unrelated mailbox content not ingested.",
+      "outlook": "Narrow project-keyword search returned zero matches.",
+      "supabase": "One organization visible; zero projects; no database action.",
+      "external_web": "Research searches for MDP, EV/MISEV, MAM, mitochondria-lysosome crosstalk, mitochondrial quality control and human cell atlas."
+    },
+    "not_used_as_biology_evidence": {
+      "binance": "Public market data is unrelated to the six-room biological research scope; no symbol/task supplied.",
+      "public_equity_investing": "No issuer, ticker or investment decision supplied.",
+      "skyscanner": "No travel route or dates supplied.",
+      "flight_network": "No itinerary supplied.",
+      "booking_com": "No accommodation request supplied.",
+      "trip_com": "No travel destination or date supplied.",
+      "spotify": "No relevant connector action surfaced for this research task.",
+      "apple_music": "Catalog tools only; no music task or playlist action.",
+      "google_calendar": "No schedule or time-series dataset requested.",
+      "data": "No user dataset supplied; no Data warehouse or dataset evidence used.",
+      "product_design": "No UX/product-design brief supplied."
+    },
+    "access_boundary": "Provider mentions and adapter registration do not prove persistent server-side connections, OAuth scope expansion, webhook setup or autonomous execution."
+  },
+  "account_coverage": {
+    "repository_count": 176,
+    "private": 170,
+    "public": 6,
+    "archived": 0,
+    "inventory_pages": [
+      100,
+      76,
+      0
+    ],
+    "control_plane_pr": "https://github.com/EkaDo-Ekasit/Update-Hub/pull/25",
+    "room_bus_pr": "https://github.com/EkaDo-Ekasit/ekadonis-api/pull/102",
+    "repositories_with_room_bus_policy": 1,
+    "other_repositories_pending": 175,
+    "audit_state": "L1_METADATA_COMPLETE; L2_TREE_COVERAGE_AND_L3_CONTENT_REVIEW_SNAPSHOTS_REQUIRE_EXACT_ID_RECONCILIATION; L4_NOT_READY_FOR_ACCOUNT_WIDE_PROMOTION",
+    "audit_depth": {
+      "L1": {
+        "status": "COMPLETE_METADATA",
+        "repositories": 176,
+        "private": 170,
+        "public": 6,
+        "archived": 0
+      },
+      "L2": {
+        "status": "PRIOR_ROOT_TREE_SNAPSHOT_COMPLETE_CURRENT_REFRESH_REQUIRED",
+        "root_listings": 176,
+        "root_failures": 0,
+        "readme_only": 173,
+        "multiple_root_entries": 3,
+        "branch_count": 267,
+        "repositories_with_multiple_branches": 32,
+        "current_targeted_repositories": 30,
+        "current_generic_ai_studio_readmes": 26
+      },
+      "L3": {
+        "status": "PARTIAL_TARGETED",
+        "repositories_content_reviewed": 8,
+        "prior_findings": 15,
+        "prior_high": 11,
+        "prior_medium": 4,
+        "new_high_findings": [
+          "PHOSPHATE_DUPLICATE_UNREGISTERED_001_ROOM_DIRECTORIES",
+          "PHOSPHATE_WORKFLOW_NO_EXPLICIT_PERMISSIONS_AND_TAG_PINNING"
+        ]
+      },
+      "L4": {
+        "status": "NOT_READY_FOR_ACCOUNT_WIDE_PROMOTION",
+        "runtime_deployment": "HOLD",
+        "drive_apps": "HOLD",
+        "account_wide": "NOT_READY"
+      }
+    },
+    "identity_reconciliation": {
+      "batch_crosswalk_unique_ids": 172,
+      "separately_tracked_core_repositories": 4,
+      "total_reconciled": 176,
+      "batch_overlap_records": 7,
+      "unmatched_batch_names": 0
+    },
+    "note": "176 L1/L2 records do not mean 176 L3/L4 source-code audits. Only ekadonis-api currently has the Room Bus policy; 175 repositories remain pending policy adoption."
+  },
+  "boundaries": [
+    "USER-PROVIDED != VERIFIED",
+    "ASSOCIATION != CAUSATION",
+    "PRECLINICAL != CLINICAL",
+    "SIMULATION != BIOLOGICAL_EXECUTION",
+    "UNKNOWN_SOURCE = HOLD",
+    "PRESERVE_SPECIES_BOUNDARIES",
+    "NO_PRIVATE_PAYLOADS_IN_GITHUB",
+    "NO_DEFAULT_BRANCH_WRITES",
+    "NO_MERGE_OR_DEPLOY_WITHOUT_SEPARATE_APPROVAL"
+  ],
+  "status": "RESEARCH_SYNTHESIS_STAGED_FOR_REVIEW; SIX_ROOM_ADDENDA_CREATED; NOT_MERGED; NO_RUNTIME_ACTIVATION"
+}

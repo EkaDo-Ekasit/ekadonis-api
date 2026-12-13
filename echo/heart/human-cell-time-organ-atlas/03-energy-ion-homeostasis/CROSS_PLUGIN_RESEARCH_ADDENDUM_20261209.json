@@ -1,0 +1,29 @@
+{
+  "schema": "N001_ROOM_CROSS_PLUGIN_RESEARCH_ADDENDUM",
+  "record_id": "N001-ROOM-03-CROSS-PLUGIN-ADDENDUM-20261209",
+  "date": "2026-12-09",
+  "room": "Energy & Ion Homeostasis",
+  "room_path": "echo/heart/human-cell-time-organ-atlas/03-energy-ion-homeostasis",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "source_ids": [
+    "SRC_MITO_QC_AGING_2026",
+    "SRC_MDP_EXERCISE_SR_2026",
+    "SRC_MDP_LIVER_REVIEW_2026"
+  ],
+  "findings": [
+    "mitochondrial quality control review connects organelle integrity with metabolism and ageing",
+    "exercise-related MDP changes are not direct ATP-flux measurements",
+    "retain separate measured concentration, flux, compartment, assay and timepoint fields"
+  ],
+  "status": "SYSTEMS_CONTEXT_APPENDED; NO_DIRECT_ATP_FLUX_OR_CLINICAL_INFERENCE",
+  "validation_limits": [
+    "Literature-level synthesis only",
+    "No patient-specific inference",
+    "No wet-lab or clinical validation",
+    "No biological execution",
+    "Do not promote U/HOLD claims without source-level verification"
+  ],
+  "lineage": "Append-only addendum; existing nodes, edges, room files and evidence grades are not replaced."
+}
