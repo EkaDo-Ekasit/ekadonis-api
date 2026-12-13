@@ -121,3 +121,31 @@ All six rooms share a pointer to the Nonthaburi/Bangkok/Nakhon Pathom door-test 
 - [Machine-readable specification](../../../research/automatic-door/N001_FORCE_AUTO_DOOR_SYSTEM.json)
 
 Documentation-only pointer. This is a powered pedestrian door safety record system, not a biological subsystem or actuator integration.
+
+
+## N001 Dental Care — six-room architecture reference
+- [Dental care safety and quality architecture](../../../research/dental-care/N001_DENTAL_CARE_SYSTEM.md)
+- [Machine-readable specification](../../../research/dental-care/N001_DENTAL_CARE_SYSTEM.json)
+
+External healthcare workflow reference only; no biological data mutation or clinical integration.
+
+
+## N001 Cabinet Secretariat — six-room public-information reference
+- [Research and workflow architecture](../../../research/cabinet-secretariat/N001_CABINET_SECRETARIAT_SYSTEM.md)
+- [Machine-readable specification](../../../research/cabinet-secretariat/N001_CABINET_SECRETARIAT_SYSTEM.json)
+
+Shared documentation pointer only; no room permission, government access, political profiling or runtime behavior changes. Siri Wannari identity remains UNKNOWN_SOURCE/HOLD.
+
+
+## N001 Owner Identity Anchor — six-room provenance reference
+- [Identity and provenance record](../../../research/identity/N001_OWNER_IDENTITY_ANCHOR.md)
+- [Machine-readable identity record](../../../research/identity/N001_OWNER_IDENTITY_ANCHOR.json)
+
+Shared documentation pointer only; no room permissions or runtime identity services are changed. Distinguish owner-provided project identity from official-source name matches.
+
+
+## N001 ONWR — six-room shared reference
+- [System architecture](../../../research/onwr/N001_ONWR_WATER_SYSTEM.md)
+- [Machine-readable specification](../../../research/onwr/N001_ONWR_WATER_SYSTEM.json)
+
+Shared documentation pointer only. No room permission, live data connection, physical control, or official warning authority is created.

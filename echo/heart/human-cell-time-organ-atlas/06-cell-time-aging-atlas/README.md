@@ -91,3 +91,31 @@ Documentation pointer only. This register does not alter biological timing or ag
 - [Machine-readable specification](../../../../research/automatic-door/N001_FORCE_AUTO_DOOR_SYSTEM.json)
 
 Documentation pointer only. This room receives no door-control capability, no biological evidence and no biological data changes. Hardware actuation is explicitly disabled.
+
+
+## N001 Dental Care — external cross-domain reference
+- [Dental care safety and quality architecture](../../../../research/dental-care/N001_DENTAL_CARE_SYSTEM.md)
+- [Machine-readable specification](../../../../research/dental-care/N001_DENTAL_CARE_SYSTEM.json)
+
+Documentation pointer only. No dental patient data or clinical claims are imported into this biological atlas room; no cross-domain clinical inference is authorized.
+
+
+## N001 Cabinet Secretariat — external public-information reference
+- [Research and workflow architecture](../../../../research/cabinet-secretariat/N001_CABINET_SECRETARIAT_SYSTEM.md)
+- [Machine-readable specification](../../../../research/cabinet-secretariat/N001_CABINET_SECRETARIAT_SYSTEM.json)
+
+Cross-domain documentation pointer only. No biological inference, government access, political targeting or runtime capability is added. Siri Wannari identity remains UNKNOWN_SOURCE/HOLD.
+
+
+## N001 Owner Identity Anchor — provenance reference
+- [Identity and provenance record](../../../../research/identity/N001_OWNER_IDENTITY_ANCHOR.md)
+- [Machine-readable identity record](../../../../research/identity/N001_OWNER_IDENTITY_ANCHOR.json)
+
+Cross-room documentation pointer only. No biological inference, credential, permission or government authority is created. Same-name official-source matches are not identity resolution.
+
+
+## N001 ONWR — cross-room water information reference
+- [System architecture](../../../../research/onwr/N001_ONWR_WATER_SYSTEM.md)
+- [Machine-readable specification](../../../../research/onwr/N001_ONWR_WATER_SYSTEM.json)
+
+Cross-domain documentation pointer only. It does not modify Atlas scientific content, provide live hydrological feeds, or authorize operational water decisions.

@@ -1,0 +1,30 @@
+{
+  "record_id": "N001-DENTAL-SYNTHETIC-REGISTER-001",
+  "canonical_version": "NO_VERSION",
+  "mode": "SIMULATION_ONLY",
+  "state": "EMPTY_SYNTHETIC_TEMPLATE",
+  "patients": [],
+  "encounters": [],
+  "dental_charts": [],
+  "assessments": [],
+  "diagnoses": [],
+  "imaging_orders": [],
+  "consents": [],
+  "treatment_plans": [],
+  "procedures": [],
+  "medication_events": [],
+  "material_lots": [],
+  "sterilization_loads": [],
+  "referrals": [],
+  "followups": [],
+  "invoices": [],
+  "incidents": [],
+  "audit_events": [],
+  "rules": [
+    "No real patient data permitted.",
+    "Synthetic IDs only, e.g. SYN-PAT-0001.",
+    "Do not include real radiographs, photos, medical history, prescriptions, identifiers or appointments.",
+    "This register is not an EMR and cannot be used for patient care.",
+    "Provider authorization and all release gates remain HOLD."
+  ]
+}
