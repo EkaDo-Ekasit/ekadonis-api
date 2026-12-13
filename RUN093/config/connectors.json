@@ -1,0 +1,178 @@
+{
+  "policy": "disabled-by-default; configure one provider at a time",
+  "providers": [
+    {
+      "name": "GitHub",
+      "status": "DISABLED",
+      "credential_source": "environment_or_secret_manager_only",
+      "health_check": "NOT_RUN",
+      "read_scope": false,
+      "write_scope": false,
+      "notes": "Availability in ChatGPT does not establish backend connectivity."
+    },
+    {
+      "name": "Supabase",
+      "status": "DISABLED",
+      "credential_source": "environment_or_secret_manager_only",
+      "health_check": "NOT_RUN",
+      "read_scope": false,
+      "write_scope": false,
+      "notes": "Availability in ChatGPT does not establish backend connectivity."
+    },
+    {
+      "name": "Vercel",
+      "status": "DISABLED",
+      "credential_source": "environment_or_secret_manager_only",
+      "health_check": "NOT_RUN",
+      "read_scope": false,
+      "write_scope": false,
+      "notes": "Availability in ChatGPT does not establish backend connectivity."
+    },
+    {
+      "name": "Gmail",
+      "status": "DISABLED",
+      "credential_source": "environment_or_secret_manager_only",
+      "health_check": "NOT_RUN",
+      "read_scope": false,
+      "write_scope": false,
+      "notes": "Availability in ChatGPT does not establish backend connectivity."
+    },
+    {
+      "name": "Outlook Email",
+      "status": "DISABLED",
+      "credential_source": "environment_or_secret_manager_only",
+      "health_check": "NOT_RUN",
+      "read_scope": false,
+      "write_scope": false,
+      "notes": "Availability in ChatGPT does not establish backend connectivity."
+    },
+    {
+      "name": "Slack",
+      "status": "DISABLED",
+      "credential_source": "environment_or_secret_manager_only",
+      "health_check": "NOT_RUN",
+      "read_scope": false,
+      "write_scope": false,
+      "notes": "Availability in ChatGPT does not establish backend connectivity."
+    },
+    {
+      "name": "Google Calendar",
+      "status": "DISABLED",
+      "credential_source": "environment_or_secret_manager_only",
+      "health_check": "NOT_RUN",
+      "read_scope": false,
+      "write_scope": false,
+      "notes": "Availability in ChatGPT does not establish backend connectivity."
+    },
+    {
+      "name": "Spotify",
+      "status": "DISABLED",
+      "credential_source": "environment_or_secret_manager_only",
+      "health_check": "NOT_RUN",
+      "read_scope": false,
+      "write_scope": false,
+      "notes": "Availability in ChatGPT does not establish backend connectivity."
+    },
+    {
+      "name": "Apple Music",
+      "status": "DISABLED",
+      "credential_source": "environment_or_secret_manager_only",
+      "health_check": "NOT_RUN",
+      "read_scope": false,
+      "write_scope": false,
+      "notes": "Availability in ChatGPT does not establish backend connectivity."
+    },
+    {
+      "name": "Binance",
+      "status": "DISABLED",
+      "credential_source": "environment_or_secret_manager_only",
+      "health_check": "NOT_RUN",
+      "read_scope": false,
+      "write_scope": false,
+      "notes": "Availability in ChatGPT does not establish backend connectivity."
+    },
+    {
+      "name": "Public Equity Investing",
+      "status": "DISABLED",
+      "credential_source": "environment_or_secret_manager_only",
+      "health_check": "NOT_RUN",
+      "read_scope": false,
+      "write_scope": false,
+      "notes": "Availability in ChatGPT does not establish backend connectivity."
+    },
+    {
+      "name": "Skyscanner Flight Network",
+      "status": "DISABLED",
+      "credential_source": "environment_or_secret_manager_only",
+      "health_check": "NOT_RUN",
+      "read_scope": false,
+      "write_scope": false,
+      "notes": "Availability in ChatGPT does not establish backend connectivity."
+    },
+    {
+      "name": "Booking.com",
+      "status": "DISABLED",
+      "credential_source": "environment_or_secret_manager_only",
+      "health_check": "NOT_RUN",
+      "read_scope": false,
+      "write_scope": false,
+      "notes": "Availability in ChatGPT does not establish backend connectivity."
+    },
+    {
+      "name": "Trip.com",
+      "status": "DISABLED",
+      "credential_source": "environment_or_secret_manager_only",
+      "health_check": "NOT_RUN",
+      "read_scope": false,
+      "write_scope": false,
+      "notes": "Availability in ChatGPT does not establish backend connectivity."
+    },
+    {
+      "name": "Canva",
+      "status": "DISABLED",
+      "credential_source": "environment_or_secret_manager_only",
+      "health_check": "NOT_RUN",
+      "read_scope": false,
+      "write_scope": false,
+      "notes": "Availability in ChatGPT does not establish backend connectivity."
+    },
+    {
+      "name": "Product Design",
+      "status": "DISABLED",
+      "credential_source": "environment_or_secret_manager_only",
+      "health_check": "NOT_RUN",
+      "read_scope": false,
+      "write_scope": false,
+      "notes": "Availability in ChatGPT does not establish backend connectivity."
+    },
+    {
+      "name": "Data",
+      "status": "DISABLED",
+      "credential_source": "environment_or_secret_manager_only",
+      "health_check": "NOT_RUN",
+      "read_scope": false,
+      "write_scope": false,
+      "notes": "Availability in ChatGPT does not establish backend connectivity."
+    },
+    {
+      "name": "Health",
+      "status": "DISABLED",
+      "credential_source": "environment_or_secret_manager_only",
+      "health_check": "NOT_RUN",
+      "read_scope": false,
+      "write_scope": false,
+      "notes": "Availability in ChatGPT does not establish backend connectivity."
+    }
+  ],
+  "forbidden_implicit_actions": [
+    "send_email",
+    "post_message",
+    "trade",
+    "book",
+    "purchase",
+    "payment",
+    "calendar_mutation",
+    "deploy",
+    "cross_repository_write"
+  ]
+}

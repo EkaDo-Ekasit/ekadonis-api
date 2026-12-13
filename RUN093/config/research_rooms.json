@@ -1,0 +1,42 @@
+{
+  "master_board": "NS-TC-000001",
+  "run": "RUN093",
+  "policy": "append-only; preserve conflicts; no inferred biological edges",
+  "rooms": [
+    {
+      "id": "R01",
+      "name": "Genome & Epigenome",
+      "status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "R02",
+      "name": "Mitochondrial Peptide Atlas",
+      "status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "R03",
+      "name": "Energy & Ion Homeostasis",
+      "status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "R04",
+      "name": "Organelle & Vesicle Network",
+      "status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "R05",
+      "name": "Organ–Signal Network",
+      "status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "R06",
+      "name": "Cell Time & Aging",
+      "status": "RESEARCH_ONLY"
+    }
+  ],
+  "routing": {
+    "automatic_cross_room_write": false,
+    "review_required": true,
+    "unresolved_claims": "HOLD"
+  }
+}
