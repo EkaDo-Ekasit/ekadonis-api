@@ -70,5 +70,52 @@
     "biological_action",
     "wet_lab",
     "biological_release"
-  ]
+  ],
+  "continuity_memory_history": [
+    {
+      "memory_id": "NS-TC-000001-MEMORY-RUN096",
+      "master_board": "NS-TC-000001",
+      "cell_id": "NS-TC-000001",
+      "cell_count": 1,
+      "engine": "PULSAR",
+      "source_extract": "NEBULA-CC-EX-000001",
+      "source_run": "RUN087",
+      "source_parent_run": "RUN086",
+      "current_run": "RUN096",
+      "storage": "APPEND_ONLY",
+      "version_control": "DISABLED",
+      "original_preservation": "ENABLED",
+      "no_fabricated_data": true,
+      "update_mode": "ADD_WITHOUT_ERASE",
+      "biological_simulation_only": true,
+      "safety": {
+        "biological_action": "DISABLED",
+        "wet_lab_operation": "DISABLED",
+        "biological_release": "DISABLED",
+        "network_access_for_simulator": "DISABLED",
+        "external_write_from_simulator": "DISABLED",
+        "stop_on_limit": true
+      },
+      "provenance_and_status": {
+        "github_files_written_and_read_back": true,
+        "draft_prs_open_not_merged": true,
+        "ci_verified": false,
+        "unit_tests_executed": false,
+        "agent_deployed": false,
+        "account_wide_inventory_complete": false
+      },
+      "privacy_boundary": {
+        "include_project_memory_only": true,
+        "exclude_unrelated_personal_memory": true,
+        "exclude_credentials_and_secrets": true,
+        "exclude_private_data": true,
+        "public_person_data_minimized_and_source_attributed": true,
+        "agent_is_not_the_real_person": true
+      },
+      "canonical_memory_uri": "EkaDo-Ekasit/ekadonis-api:NEBULA/MEMORY/NS-TC-000001_CONTINUITY_MEMORY_RUN096.json",
+      "artifact_path": "NEBULA/RUN096_INTEGRATION_MAP.json",
+      "repository": "EkaDo-Ekasit/ekadonis-api"
+    }
+  ],
+  "canonical_continuity_memory": "EkaDo-Ekasit/ekadonis-api:NEBULA/MEMORY/NS-TC-000001_CONTINUITY_MEMORY_RUN096.json"
 }
