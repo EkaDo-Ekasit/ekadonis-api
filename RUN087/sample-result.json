@@ -1,0 +1,49 @@
+{
+  "extract_id": "NEBULA-CC-EX-000001",
+  "run": "RUN087",
+  "mode": "DIGITAL_SIMULATION_ONLY",
+  "model": "SYNTHETIC_BINARY_DIVISION_ABSTRACT_GRID",
+  "parameters": {
+    "initial_cells": 1,
+    "generations_requested": 5,
+    "max_cells": 128,
+    "containment": true
+  },
+  "population_by_generation": [
+    {
+      "generation": 0,
+      "population": 1
+    },
+    {
+      "generation": 1,
+      "population": 2
+    },
+    {
+      "generation": 2,
+      "population": 4
+    },
+    {
+      "generation": 3,
+      "population": 8
+    },
+    {
+      "generation": 4,
+      "population": 16
+    },
+    {
+      "generation": 5,
+      "population": 32
+    }
+  ],
+  "final_population": 32,
+  "synthetic_spread_map": "generation rows: g0=1; g1=2; g2=4; g3=8; g4=16; g5=32",
+  "safety": {
+    "biological_action": false,
+    "wet_lab": false,
+    "biological_release": false,
+    "network_access": false,
+    "external_write": false,
+    "clinical_prediction": false
+  },
+  "note": "Illustrative deterministic software output; not biological data."
+}
