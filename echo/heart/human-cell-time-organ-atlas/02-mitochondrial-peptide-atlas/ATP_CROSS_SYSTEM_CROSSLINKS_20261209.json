@@ -1,0 +1,47 @@
+{
+  "record_id": "N001-ATP-CROSS-SYSTEM-ROOM-02-20261209",
+  "module_id": "N001-ATP-CROSS-SYSTEM-INTEGRATION-001",
+  "room_code": "02",
+  "room_name": "Mitochondrial Peptide Atlas",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "link_semantics": "LITERATURE_CONTEXT_ONLY; NOT_AUTOMATIC_CAUSATION",
+  "links": [
+    {
+      "from": "N001-ATP-CROSS-SYSTEM-INTEGRATION-001",
+      "to": "ATP is a nucleotide/metabolite, not a mitochondrial-derived peptide; no EV/exosome cargo is inferred.",
+      "type": "IDENTITY_FIREWALL",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_CONTEXT; NOT_SAMPLE_SPECIFIC",
+      "validation_status": "NO_PATIENT_SPECIFIC_CAUSALITY",
+      "source_id": [
+        "SRC_NCBI_OXPHOS_NBK9885",
+        "SRC_ATP_SYNTHASE_FOF1_REVIEW_2022"
+      ]
+    },
+    {
+      "from": "N001-ATP-CROSS-SYSTEM-INTEGRATION-001",
+      "to": "Circadian clock and mitochondrial function interact; this is literature context, not proof of a sample-specific rhythm.",
+      "type": "MITOCHONDRIAL_TIME_CONTEXT",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_CONTEXT; NOT_SAMPLE_SPECIFIC",
+      "validation_status": "NO_PATIENT_SPECIFIC_CAUSALITY",
+      "source_id": [
+        "SRC_ATP_CROSS_CIRCADIAN_MITO_2024"
+      ]
+    }
+  ],
+  "constraints": [
+    "Append-only room addendum; do not overwrite original ATP, CRP, CK-MB, HOMA-IR or phosphate room files.",
+    "Cross-links are context routing, not evidence of patient-specific causality.",
+    "Do not treat CK-MB, CRP, HOMA-IR or serum phosphate as direct ATP flux measures.",
+    "Preserve MDP/EV identity firewall and sample-time metadata boundaries.",
+    "No clinical, wet-lab or biological validation is implied."
+  ],
+  "sources": [
+    "SRC_NCBI_OXPHOS_NBK9885",
+    "SRC_ATP_SYNTHASE_FOF1_REVIEW_2022",
+    "SRC_ATP_CROSS_CIRCADIAN_MITO_2024"
+  ],
+  "status": "CANONICAL_CROSS_SYSTEM_ROOM_ADDENDUM",
+  "canonical_path": "echo/heart/human-cell-time-organ-atlas/02-mitochondrial-peptide-atlas/ATP_CROSS_SYSTEM_CROSSLINKS_20261209.json"
+}

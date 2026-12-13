@@ -1,0 +1,49 @@
+{
+  "record_id": "N001-ATP-CROSS-SYSTEM-ROOM-01-20261209",
+  "module_id": "N001-ATP-CROSS-SYSTEM-INTEGRATION-001",
+  "room_code": "01",
+  "room_name": "Genome & Epigenome Atlas",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "link_semantics": "LITERATURE_CONTEXT_ONLY; NOT_AUTOMATIC_CAUSATION",
+  "links": [
+    {
+      "from": "N001-ATP-CROSS-SYSTEM-INTEGRATION-001",
+      "to": "SLC25A3 is a nuclear-encoded mitochondrial phosphate carrier; mitochondrial localization is not mitochondrial-genome origin.",
+      "type": "GENE_ORIGIN_CONTEXT",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_CONTEXT; NOT_SAMPLE_SPECIFIC",
+      "validation_status": "NO_PATIENT_SPECIFIC_CAUSALITY",
+      "source_id": [
+        "SRC_SLC25A3_NCBI_GENE_5250",
+        "SRC_MITO_PHOSPHATE_CARRIER_2015"
+      ]
+    },
+    {
+      "from": "N001-ATP-CROSS-SYSTEM-INTEGRATION-001",
+      "to": "CRP is encoded by the nuclear CRP gene and synthesized predominantly by hepatocytes; it is not an MDP.",
+      "type": "GENE_ORIGIN_CONTEXT",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_CONTEXT; NOT_SAMPLE_SPECIFIC",
+      "validation_status": "NO_PATIENT_SPECIFIC_CAUSALITY",
+      "source_id": [
+        "SRC_CRP_NCBI_GENE_1401",
+        "SRC_CRP_MAYO_LAB_9731"
+      ]
+    }
+  ],
+  "constraints": [
+    "Append-only room addendum; do not overwrite original ATP, CRP, CK-MB, HOMA-IR or phosphate room files.",
+    "Cross-links are context routing, not evidence of patient-specific causality.",
+    "Do not treat CK-MB, CRP, HOMA-IR or serum phosphate as direct ATP flux measures.",
+    "Preserve MDP/EV identity firewall and sample-time metadata boundaries.",
+    "No clinical, wet-lab or biological validation is implied."
+  ],
+  "sources": [
+    "SRC_SLC25A3_NCBI_GENE_5250",
+    "SRC_MITO_PHOSPHATE_CARRIER_2015",
+    "SRC_CRP_NCBI_GENE_1401",
+    "SRC_CRP_MAYO_LAB_9731"
+  ],
+  "status": "CANONICAL_CROSS_SYSTEM_ROOM_ADDENDUM",
+  "canonical_path": "echo/heart/human-cell-time-organ-atlas/01-genome-epigenome-atlas/ATP_CROSS_SYSTEM_CROSSLINKS_20261209.json"
+}

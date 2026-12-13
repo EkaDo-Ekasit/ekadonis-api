@@ -1,0 +1,64 @@
+{
+  "record_id": "N001-ATP-CROSS-SYSTEM-ROOM-05-20261209",
+  "module_id": "N001-ATP-CROSS-SYSTEM-INTEGRATION-001",
+  "room_code": "05",
+  "room_name": "Organ–Signal Network",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "link_semantics": "LITERATURE_CONTEXT_ONLY; NOT_AUTOMATIC_CAUSATION",
+  "links": [
+    {
+      "from": "N001-ATP-CROSS-SYSTEM-INTEGRATION-001",
+      "to": "CRP reports a systemic acute-phase response; it cannot identify the inflammatory source or quantify ATP flux.",
+      "type": "INFLAMMATION_BIOMARKER_BOUNDARY",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_CONTEXT; NOT_SAMPLE_SPECIFIC",
+      "validation_status": "NO_PATIENT_SPECIFIC_CAUSALITY",
+      "source_id": [
+        "SRC_CRP_MAYO_LAB_9731",
+        "SRC_CRP_NCBI_CLINICAL_2025"
+      ]
+    },
+    {
+      "from": "N001-ATP-CROSS-SYSTEM-INTEGRATION-001",
+      "to": "CK-MB is an injury-associated biomarker/creatine-kinase isoenzyme; high-sensitivity cardiac troponin is preferred for myocardial injury assessment when available.",
+      "type": "CARDIAC_BIOMARKER_BOUNDARY",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_CONTEXT; NOT_SAMPLE_SPECIFIC",
+      "validation_status": "NO_PATIENT_SPECIFIC_CAUSALITY",
+      "source_id": [
+        "SRC_CKMB_UDMI_2026",
+        "SRC_CKMB_CARDIAC_BIOMARKERS_2026"
+      ]
+    },
+    {
+      "from": "N001-ATP-CROSS-SYSTEM-INTEGRATION-001",
+      "to": "HOMA-IR is a model-derived basal insulin-resistance estimate and has no universal diagnostic cutoff.",
+      "type": "METABOLIC_SURROGATE_BOUNDARY",
+      "evidence_status": "SOURCE_ATTRIBUTED_LITERATURE_CONTEXT; NOT_SAMPLE_SPECIFIC",
+      "validation_status": "NO_PATIENT_SPECIFIC_CAUSALITY",
+      "source_id": [
+        "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+        "SRC_HOMA_LEVY_2004_USE_ABUSE",
+        "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+      ]
+    }
+  ],
+  "constraints": [
+    "Append-only room addendum; do not overwrite original ATP, CRP, CK-MB, HOMA-IR or phosphate room files.",
+    "Cross-links are context routing, not evidence of patient-specific causality.",
+    "Do not treat CK-MB, CRP, HOMA-IR or serum phosphate as direct ATP flux measures.",
+    "Preserve MDP/EV identity firewall and sample-time metadata boundaries.",
+    "No clinical, wet-lab or biological validation is implied."
+  ],
+  "sources": [
+    "SRC_CRP_MAYO_LAB_9731",
+    "SRC_CRP_NCBI_CLINICAL_2025",
+    "SRC_CKMB_UDMI_2026",
+    "SRC_CKMB_CARDIAC_BIOMARKERS_2026",
+    "SRC_HOMA_MATTHEWS_1985_PMID3899825",
+    "SRC_HOMA_LEVY_2004_USE_ABUSE",
+    "SRC_HOMA_IR_BIOMARKER_REVIEW_2024"
+  ],
+  "status": "CANONICAL_CROSS_SYSTEM_ROOM_ADDENDUM",
+  "canonical_path": "echo/heart/human-cell-time-organ-atlas/05-organ-signal-network/ATP_CROSS_SYSTEM_CROSSLINKS_20261209.json"
+}

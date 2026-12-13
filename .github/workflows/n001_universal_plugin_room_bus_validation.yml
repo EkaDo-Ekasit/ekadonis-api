@@ -1,0 +1,30 @@
+name: N001 Universal Plugin Room Bus Validation
+
+on:
+  push:
+    branches: [n001-universal-plugin-room-bus-20261209]
+    paths:
+      - "integrations/UNIVERSAL_PLUGIN_ROOM_BUS_20261209.json"
+      - "scripts/validate_universal_plugin_room_bus.py"
+      - "tests/test_universal_plugin_room_bus.py"
+      - ".github/workflows/n001_universal_plugin_room_bus_validation.yml"
+  pull_request:
+    paths:
+      - "integrations/UNIVERSAL_PLUGIN_ROOM_BUS_20261209.json"
+      - "scripts/validate_universal_plugin_room_bus.py"
+      - "tests/test_universal_plugin_room_bus.py"
+      - ".github/workflows/n001_universal_plugin_room_bus_validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate provider and room integration contracts
+        run: python -m unittest tests.test_universal_plugin_room_bus -v

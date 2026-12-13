@@ -1,0 +1,107 @@
+{
+  "schema": "N001_GITHUB_ACCOUNT_REPOSITORY_INVENTORY",
+  "snapshot_date": "2026-12-09",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "source": "Paginated GitHub repository search for user:EkaDo-Ekasit, reconciled with the account-wide L1-L4 audit inventory",
+  "inventory": {
+    "repositories_visible": 176,
+    "public_repositories": 6,
+    "private_repositories": 170,
+    "archived_repositories": 0,
+    "search_pages": [
+      100,
+      76,
+      0
+    ],
+    "unique_repository_ids": 176,
+    "code_search_indexed": 2,
+    "not_code_search_indexed": 174,
+    "code_search_status_note": "Index counts are from the metadata-enriched L1 inventory snapshot; do not treat unindexed repositories as empty or unaudited."
+  },
+  "rollout": {
+    "repositories_with_universal_plugin_room_bus_policy": 1,
+    "repositories_pending_individual_review_and_adoption": 175,
+    "status": "POLICY_DEFINED_NOT_YET_INSTALLED_ACCOUNT_WIDE",
+    "control_plane_pr": "https://github.com/EkaDo-Ekasit/Update-Hub/pull/25",
+    "room_bus_pr": "https://github.com/EkaDo-Ekasit/ekadonis-api/pull/102",
+    "next_step": "Reconcile exact repository IDs against prior audit batches, inspect actual room paths and permission boundaries, then adopt only applicable repositories with feature-branch validation."
+  },
+  "discrepancy_resolution": {
+    "list_repositories_endpoint_snapshot": 100,
+    "list_repositories_offset_100_result": 0,
+    "paginated_search_pages": [
+      100,
+      76,
+      0
+    ],
+    "resolved_total": 176,
+    "interpretation": "The earlier 100-only count was an endpoint pagination/visibility result, not the account total."
+  },
+  "privacy": {
+    "private_repository_names_embedded": false,
+    "private_repository_contents_bulk_read": false,
+    "private_data_copied": false,
+    "note": "This public governance record contains aggregate metadata only. Private repository names and contents are intentionally excluded."
+  },
+  "limitations": [
+    "Repository identity discovery is not a complete code/security audit.",
+    "The L1-L4 audit records 30 targeted repositories, 26 generic AI Studio README findings, and 8 partial content-review repositories; the 176-repository deep audit is incomplete.",
+    "The older 16/160 and 8/168 inspection counts are different snapshots/definitions and remain subject to exact-ID reconciliation.",
+    "Code-search non-indexing is not proof of absence.",
+    "No claim is made that all 176 repositories contain rooms or have been modified.",
+    "No default-branch changes, merges, OAuth scope changes, provider writes, production mutations, or deployments occurred."
+  ],
+  "governance": [
+    "VERIFY_BEFORE_INTEGRATION",
+    "USER-PROVIDED != VERIFIED",
+    "UNKNOWN_SOURCE=HOLD"
+  ],
+  "audit_depth": {
+    "L1": {
+      "status": "COMPLETE_METADATA",
+      "repositories": 176,
+      "private": 170,
+      "public": 6,
+      "archived": 0
+    },
+    "L2": {
+      "status": "PRIOR_ROOT_TREE_SNAPSHOT_COMPLETE_CURRENT_REFRESH_REQUIRED",
+      "root_listings": 176,
+      "root_failures": 0,
+      "readme_only": 173,
+      "multiple_root_entries": 3,
+      "branch_count": 267,
+      "repositories_with_multiple_branches": 32,
+      "current_targeted_repositories": 30,
+      "current_generic_ai_studio_readmes": 26
+    },
+    "L3": {
+      "status": "PARTIAL_TARGETED",
+      "repositories_content_reviewed": 8,
+      "prior_findings": 15,
+      "prior_high": 11,
+      "prior_medium": 4,
+      "new_high_findings": [
+        "PHOSPHATE_DUPLICATE_UNREGISTERED_001_ROOM_DIRECTORIES",
+        "PHOSPHATE_WORKFLOW_NO_EXPLICIT_PERMISSIONS_AND_TAG_PINNING"
+      ]
+    },
+    "L4": {
+      "status": "NOT_READY_FOR_ACCOUNT_WIDE_PROMOTION",
+      "runtime_deployment": "HOLD",
+      "drive_apps": "HOLD",
+      "account_wide": "NOT_READY"
+    }
+  },
+  "audit_identity_reconciliation": {
+    "batch_crosswalk_unique_ids": 172,
+    "separately_tracked_core_repositories": 4,
+    "total_reconciled": 176,
+    "batch_overlap_records": 7,
+    "unmatched_batch_names": 0,
+    "historical_counts_superseded": "128 batch records / 116 unique / 60 remaining are superseded by corrected 179 / 172 / 4 crosswalk accounting",
+    "note": "Four core repositories are tracked outside the numbered readme-only batches and have separate content review records; this does not mean all 176 received L3/L4 review."
+  }
+}
