@@ -1,0 +1,66 @@
+{
+  "master_board": "NS-TC-000001",
+  "run_id": "RUN096",
+  "record_id": "NEBULA-PERSON-REF-WORANUCH-000001",
+  "record_type": "PUBLIC_PERSON_REFERENCE",
+  "status": "REFERENCE_ONLY_UNVERIFIED_BY_SUBJECT",
+  "subject": {
+    "display_name": "Woranuch Bhirombhakdi",
+    "public_professional_name": "Nune Woranuch",
+    "public_name_variant": "Woranut Wongsawan",
+    "occupation": ["Thai actress"],
+    "selected_public_credits": [
+      {"title": "Midnight My Love (Cherm)", "year": 2005, "source": "IMDb"},
+      {"title": "The Haunted Drum", "year": 2007, "source": "IMDb"},
+      {"title": "Don't Come Home", "year": 2024, "source": "IMDb"},
+      {"title": "Tomb Watcher", "year": 2025, "source": "IMDb"}
+    ],
+    "public_brand_association": {
+      "name": "WORRA By Woranuch",
+      "relationship_wording": "Listed among the links associated with the public @nuneworanuch profile; historical press coverage also associates Woranuch with the brand.",
+      "verification_status": "PUBLIC_SOURCE_REFERENCE"
+    }
+  },
+  "privacy": {
+    "scope": "Professional/public-facing information only",
+    "excluded": ["private contact details", "home address", "family details", "private schedules", "non-public account data", "sensitive personal data"],
+    "no_face_voice_or_personality_replication": true,
+    "no_claim_of_subject_approval_or_affiliation": true
+  },
+  "provenance": [
+    {
+      "source": "IMDb public professional profile",
+      "url": "https://www.imdb.com/name/nm1932877/",
+      "supports": ["acting occupation", "selected film and television credits"],
+      "source_type": "third-party entertainment database"
+    },
+    {
+      "source": "Content Thailand public filmography",
+      "url": "https://contentthailand.com/person/woranuch-bhirombhakdi/",
+      "supports": ["public filmography cross-check"],
+      "source_type": "Thai film and audiovisual information resource"
+    },
+    {
+      "source": "Public Linktree associated with @nuneworanuch",
+      "url": "https://linktr.ee/nuneworanuch",
+      "supports": ["WORRA By Woranuch listed as a public link"],
+      "source_type": "public link directory"
+    },
+    {
+      "source": "MGR Online historical coverage",
+      "url": "https://mgronline.com/entertainment/detail/9600000007800",
+      "supports": ["historical public association with WORRA"],
+      "source_type": "news coverage"
+    }
+  ],
+  "usage_policy": {
+    "allowed": ["public-reference indexing", "source-attributed research", "entity disambiguation"],
+    "prohibited": ["impersonation", "endorsement claims", "targeted profiling", "sensitive inference", "private-data enrichment", "automated outreach"],
+    "refresh_policy": "Recheck sources before material updates; append new observations and retain prior records."
+  },
+  "notes": [
+    "This record is a compact public-facing reference, not a comprehensive biography.",
+    "Credits and brand links are attributed to the listed sources and are not independently endorsed by the subject.",
+    "The NEBULA Agent named Woranuch is an internal software codename and is not the person."
+  ]
+}
