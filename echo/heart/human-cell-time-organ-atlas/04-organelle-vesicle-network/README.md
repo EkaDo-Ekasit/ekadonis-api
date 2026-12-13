@@ -78,3 +78,18 @@ This is a documentation-only reference. Ring fittings do not grant access to org
 - [Research and screening note](../../../../research/access/N001_DOOR_ROOF.md)
 
 Documentation pointer only. This entrance-canopy record does not grant access to organelle or vesicle records and does not change room permissions or biological evidence. No building work is authorized; unknown structural or site evidence remains HOLD.
+
+
+## N001 Door Test Values — additive cross-room reference
+
+- [Three-province test matrix](../../../../research/access/N001_DOOR_TEST_VALUES.json)
+- [Test-field guide](../../../../research/access/N001_DOOR_TEST_VALUES.md)
+
+Documentation pointer only. This register does not alter organelle or vesicle records or room permissions. Door-test values are external engineering data, not cellular transport measurements.
+
+
+## N001 Force Auto Door — external safety reference
+- [Safety research and workflow](../../../../research/automatic-door/N001_FORCE_AUTO_DOOR.md)
+- [Machine-readable specification](../../../../research/automatic-door/N001_FORCE_AUTO_DOOR_SYSTEM.json)
+
+Documentation pointer only. This room receives no door-control capability, no biological evidence and no biological data changes. Hardware actuation is explicitly disabled.
