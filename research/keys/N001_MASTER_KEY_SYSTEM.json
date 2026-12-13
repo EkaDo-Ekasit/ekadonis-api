@@ -1,0 +1,95 @@
+{
+  "record_id": "N001-MASTER-KEY-SYSTEM-001",
+  "parent": "1co-TGPSC-Hold / NEBULA N-001",
+  "canon": "NO_VERSION",
+  "mode": "SIMULATION_ONLY",
+  "status": "DESIGN_AND_METADATA_VALIDATION_ONLY",
+  "paired_system": "N001_MASTER_LOCK",
+  "purpose": "Represent scoped digital key credentials and evaluate metadata before a separate cryptographic verifier is allowed to grant access.",
+  "security_invariants": [
+    "NO_SECRET_IN_REPOSITORY",
+    "NO_PRIVATE_KEY_MATERIAL_IN_REGISTRY",
+    "NO_RAW_TOKEN_OR_RECOVERY_CODE_IN_LOGS",
+    "LEAST_PRIVILEGE_SCOPE",
+    "EXPLICIT_REVOCATION",
+    "AUDIT_WITHOUT_SECRET_MATERIAL",
+    "DEFAULT_DENY",
+    "METADATA_CHECK_IS_NOT_AUTHENTICATION"
+  ],
+  "credential_model": {
+    "preferred_production_authenticator": "WebAuthn/FIDO2 passkey or hardware-backed public-key authenticator",
+    "stored_server_side_fields": [
+      "key_id",
+      "credential_type",
+      "public_key_or_credential_reference",
+      "public_key_fingerprint",
+      "subject_id",
+      "scopes",
+      "issued_at",
+      "not_before",
+      "expires_at",
+      "status",
+      "revoked_at",
+      "rotation_parent_key_id"
+    ],
+    "prohibited_fields": [
+      "private_key",
+      "password",
+      "otp_seed",
+      "recovery_code",
+      "bearer_token",
+      "raw_authenticator_secret"
+    ],
+    "note": "The production verifier must validate a cryptographic challenge response, relying-party/origin binding, signature, freshness and replay protection. This repository module does not implement WebAuthn or verify signatures."
+  },
+  "lifecycle": [
+    "PENDING_ENROLLMENT",
+    "ACTIVE",
+    "SUSPENDED",
+    "ROTATION_PENDING",
+    "REVOKED",
+    "EXPIRED"
+  ],
+  "decision_states": [
+    "HOLD_CRYPTOGRAPHIC_VERIFICATION_REQUIRED",
+    "DENY_UNKNOWN_KEY",
+    "DENY_REVOKED_OR_INACTIVE",
+    "DENY_NOT_YET_VALID",
+    "DENY_EXPIRED",
+    "DENY_SCOPE_MISMATCH",
+    "HOLD_INVALID_METADATA"
+  ],
+  "default_policy": {
+    "default": "DENY",
+    "metadata_success": "HOLD_CRYPTOGRAPHIC_VERIFICATION_REQUIRED",
+    "scope_matching": "EXACT_SCOPE_OR_EXPLICIT_WILDCARD_POLICY_ONLY",
+    "clock_source": "INJECTED_UTC_TIMESTAMP_FOR_TESTS_ONLY",
+    "production_clock_validation": "REQUIRES_TRUSTED_SERVER_TIME",
+    "recovery": "SEPARATE_APPROVED_RECOVERY_FLOW",
+    "rotation": "CREATE_NEW_CREDENTIAL_VERIFY_MIGRATION_THEN_REVOKE_OLD"
+  },
+  "room_routing": {
+    "atlas_rooms": [
+      "01-genome-epigenome-atlas",
+      "02-mitochondrial-peptide-atlas",
+      "03-energy-ion-homeostasis",
+      "04-organelle-vesicle-network",
+      "05-organ-signal-network",
+      "06-cell-time-aging-atlas"
+    ],
+    "other_rooms": "Reference-only until an actual repository path and owner are verified."
+  },
+  "external_references": [
+    "https://fidoalliance.org/passkeys/",
+    "https://pages.nist.gov/800-63-4/sp800-63b.html",
+    "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html",
+    "https://cheatsheetseries.owasp.org/cheatsheets/Key_Management_Cheat_Sheet.html"
+  ],
+  "governance": [
+    "ADD_MORE_NEVER_ERASE",
+    "VERIFY_BEFORE_INTEGRATION",
+    "UNKNOWN_SOURCE=HOLD",
+    "SIMULATION_ONLY",
+    "NO_VERSION"
+  ]
+}

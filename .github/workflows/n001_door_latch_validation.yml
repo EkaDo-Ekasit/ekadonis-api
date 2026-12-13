@@ -1,0 +1,33 @@
+name: N001 Door Latch Validation
+
+on:
+  pull_request:
+    paths:
+      - "research/access/**"
+      - "scripts/door_latch.py"
+      - "tests/test_door_latch.py"
+      - ".github/workflows/n001_door_latch_validation.yml"
+  push:
+    branches:
+      - "n001-door-latch-20261209"
+    paths:
+      - "research/access/**"
+      - "scripts/door_latch.py"
+      - "tests/test_door_latch.py"
+      - ".github/workflows/n001_door_latch_validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate-door-latch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run door latch simulation tests
+        run: python -m unittest discover -s tests -p "test_door_latch.py" -v
+      - name: Verify module compiles
+        run: python -m py_compile scripts/door_latch.py

@@ -31,3 +31,65 @@ This software test scalar is not an MDP sequence, mtDNA coordinate, ORF feature,
 - Room routing record: [N001_TIME_GATE_SIX_ROOM_ROUTING.json](../../../../research/time/N001_TIME_GATE_SIX_ROOM_ROUTING.json)
 
 This is an additive documentation pointer only. It creates no biological cross-link, causal claim, clinical inference or runtime room installation.
+
+## N001 Master Key — scoped-access reference
+
+- [N001 Master Key specification](../../../../research/keys/README.md)
+- [Machine-readable key policy](../../../../research/keys/N001_MASTER_KEY_SYSTEM.json)
+
+Peptide, mtDNA and ORF evidence access is scope-bound; a key record is not sequence validation or proof of genomic origin. This is a documentation pointer only; no credential is enrolled and no room access is activated.
+
+
+## N001 Door Latch — additive PEP reference
+
+- [N001 Door Latch specification](../../../../research/access/README.md)
+- [Machine-readable policy](../../../../research/access/N001_DOOR_LATCH_SYSTEM.json)
+
+Mitochondrial sequence, peptide and ORF resources require independent proof and exact scope authorization; the latch cannot treat key metadata as authentication. The current module is simulation-only and never actuates a real resource.
+
+
+## N001 Door Direction — additive reference
+
+- [Machine-readable specification](../../../../research/access/N001_DOOR_DIRECTION_SYSTEM.json)
+- [Research and simulation note](../../../../research/access/N001_DOOR_DIRECTION.md)
+
+Record physical orientation and logical ingress/egress separately. Unknown viewing side, swing or flow direction remains HOLD. This documentation does not change room permissions, biological evidence status or runtime behavior; physical orientation never grants data access.
+
+
+## N001 Door Surface — additive reference
+
+- [Machine-readable specification](../../../../research/access/N001_DOOR_SURFACE_SYSTEM.json)
+- [Research and screening note](../../../../research/access/N001_DOOR_SURFACE.md)
+
+Record surface substrate, texture, finish, tactile profile and evidence separately. This is an architecture/documentation reference only and does not change room permissions, biological evidence or runtime behavior. Unknown source or performance remains HOLD.
+
+
+## N001 Door Ring — additive access-hardware reference
+
+- [Machine-readable specification](../../../../research/access/N001_DOOR_RING_SYSTEM.json)
+- [Research and screening note](../../../../research/access/N001_DOOR_RING.md)
+
+This is a documentation-only reference. Ring fittings do not authorize peptide, mtDNA or ORF records and do not change sequence evidence status or room permissions. Unknown hardware provenance remains HOLD.
+
+
+## N001 Door Roof — additive building-envelope reference
+
+- [Machine-readable specification](../../../../research/access/N001_DOOR_ROOF_SYSTEM.json)
+- [Research and screening note](../../../../research/access/N001_DOOR_ROOF.md)
+
+Documentation pointer only. This entrance-canopy record does not authorize peptide, mtDNA or ORF access and does not change sequence evidence or room permissions. No building work is authorized; unknown structural or site evidence remains HOLD.
+
+
+## N001 Door Test Values — additive cross-room reference
+
+- [Three-province test matrix](../../../../research/access/N001_DOOR_TEST_VALUES.json)
+- [Test-field guide](../../../../research/access/N001_DOOR_TEST_VALUES.md)
+
+Documentation pointer only. This register does not alter peptide, mtDNA or ORF evidence or room permissions. Door-test values are external engineering records, not biological assay measurements.
+
+
+## N001 Force Auto Door — external safety reference
+- [Safety research and workflow](../../../../research/automatic-door/N001_FORCE_AUTO_DOOR.md)
+- [Machine-readable specification](../../../../research/automatic-door/N001_FORCE_AUTO_DOOR_SYSTEM.json)
+
+Documentation pointer only. This room receives no door-control capability, no biological evidence and no biological data changes. Hardware actuation is explicitly disabled.

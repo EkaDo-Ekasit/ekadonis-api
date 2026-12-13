@@ -59,3 +59,65 @@ Every claim must record source URL/DOI, publication year, primary/secondary stat
 - [Time Gate specification](../../../research/time/README.md)
 
 Each room README contains a room-specific distinction note. These links are documentation-only: no biological cross-link, causal claim, clinical interpretation or runtime installation is created. The scalar `t` remains unitless/UNKNOWN.
+
+## N001 Master Key — additive security reference
+
+- [N001 Master Key specification](../../../research/keys/README.md)
+- [Machine-readable key policy](../../../research/keys/N001_MASTER_KEY_SYSTEM.json)
+
+All six rooms share a least-privilege key reference contract; no global master key, implicit wildcard, or cross-room bypass is permitted. The current module validates metadata only and always stops at `HOLD_CRYPTOGRAPHIC_VERIFICATION_REQUIRED`; production cryptographic verification and runtime room enforcement are not implemented.
+
+
+## N001 Door Latch — additive PEP reference
+
+- [N001 Door Latch specification](../../../research/access/README.md)
+- [Machine-readable policy](../../../research/access/N001_DOOR_LATCH_SYSTEM.json)
+
+All six rooms share a reference PEP contract, but no runtime route or repository permission is changed by this documentation. The current module is simulation-only and never actuates a real resource.
+
+
+## N001 Door Direction — six-room routing reference
+
+- [Machine-readable specification](../../../research/access/N001_DOOR_DIRECTION_SYSTEM.json)
+- [Research and simulation note](../../../research/access/N001_DOOR_DIRECTION.md)
+
+All six rooms may record declared direction metadata, but this is documentation only. No runtime routing, room permission or physical door behavior is changed. Unknown direction remains HOLD; physical orientation never grants digital access.
+
+
+## N001 Door Surface — six-room routing reference
+
+- [Machine-readable specification](../../../research/access/N001_DOOR_SURFACE_SYSTEM.json)
+- [Research and screening note](../../../research/access/N001_DOOR_SURFACE.md)
+
+This is a shared material/tactile metadata reference only. It does not change room permissions or runtime behavior. Do not infer biological/material performance from appearance; unknown evidence remains HOLD.
+
+
+## N001 Door Ring — six-room routing reference
+
+- [Machine-readable specification](../../../research/access/N001_DOOR_RING_SYSTEM.json)
+- [Research and screening note](../../../research/access/N001_DOOR_RING.md)
+
+All six rooms share this hardware-reference pointer only. It does not change room permissions, biological evidence, runtime routing or physical door behavior. A ring fitting is not an authentication or authorization mechanism; unknown hardware evidence remains HOLD.
+
+
+## N001 Door Roof — six-room building-envelope reference
+
+- [Machine-readable specification](../../../research/access/N001_DOOR_ROOF_SYSTEM.json)
+- [Research and screening note](../../../research/access/N001_DOOR_ROOF.md)
+
+All six rooms share this entrance-canopy documentation pointer only. It does not change room permissions, biological evidence, runtime routing or physical building state. Structural, drainage, egress, glazing and local approval evidence remain HOLD until independently verified.
+
+
+## N001 Door Test Values — six-room engineering-data reference
+
+- [Three-province test matrix](../../../research/access/N001_DOOR_TEST_VALUES.json)
+- [Test-field guide](../../../research/access/N001_DOOR_TEST_VALUES.md)
+
+All six rooms share a pointer to the Nonthaburi/Bangkok/Nakhon Pathom door-test register. This does not create biological cross-links or alter room permissions. Province is not a substitute for site-specific exposure or acceptance criteria; all unmeasured results remain HOLD.
+
+
+## N001 Force Auto Door — six-room architecture reference
+- [Safety research and workflow](../../../research/automatic-door/N001_FORCE_AUTO_DOOR.md)
+- [Machine-readable specification](../../../research/automatic-door/N001_FORCE_AUTO_DOOR_SYSTEM.json)
+
+Documentation-only pointer. This is a powered pedestrian door safety record system, not a biological subsystem or actuator integration.
