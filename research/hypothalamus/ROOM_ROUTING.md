@@ -28,3 +28,19 @@ Shared viewer: `research/hypothalamus/interactive/index.html`. The viewer is a c
 | M06 | human/animal comparison and species-specific atlas limitations |
 
 This shared entry point is repository routing metadata. It does not claim that six independent room repositories, boards or data stores have been modified.
+
+
+## Linked Pituitary–Pineal–Melatonin routing
+
+Canonical module path: `research/hypothalamus/pituitary-pineal-melatonin/`.
+
+| Room | Added emphasis |
+|---|---|
+| M01 SPACE_STATION_SURVIVAL | sleep-wake homeostasis; no treatment or dosing outputs |
+| M02 STARLIGHT_ONE | retinal melanopsin input, SCN entrainment, biological night and light suppression |
+| M03 NEBULA_BRAIN | SCN → PVN → sympathetic relay; pinealocytes; pituitary MT1/MT2 interface |
+| M04 ERA_LOST_ARCHIVE | evidence classes, species caveats, source IDs and HOLD |
+| M05 SCIENCE_LAB | TPH/AADC/AANAT/ASMT pathway and CYP1A2/aMT6s metabolism concepts |
+| M06 COSMIC_EXPLORATION | comparative species, photoperiod and extra-pineal synthesis |
+
+This is routing metadata in one repository. It does not establish that separate room repositories, Slack channels, email, calendars or external applications have been updated.

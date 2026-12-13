@@ -82,3 +82,10 @@ A dependency-free browser viewer is available at [interactive/index.html](intera
 From the repository root, run `python -m http.server 8000` and open `http://localhost:8000/research/hypothalamus/interactive/`. The viewer reads the canonical `NETWORK_MODEL.json`, supports node inspection, pathway filtering, search, upstream/downstream highlighting and qualitative perturbation.
 
 A GitHub Actions workflow validates the viewer script and graph references. This source addition does not itself publish a GitHub Pages site or deploy a Vercel application.
+
+
+## Pituitary–Pineal–Melatonin extension
+
+The linked educational submodule is documented in [pituitary-pineal-melatonin/README.md](pituitary-pineal-melatonin/README.md). It distinguishes the pineal gland as the principal source of circulating melatonin from the pituitary as a melatonin-responsive neuroendocrine interface. The submodule records the four-step biosynthesis pathway, SCN–PVN–sympathetic relay, MT1/MT2 receptor caveats, metabolism concepts and six-room routing.
+
+Its model is qualitative only. It contains no wet-lab procedure, synthesis recipe, dose, patient data, hormone concentration predictor or clinical validation claim.
