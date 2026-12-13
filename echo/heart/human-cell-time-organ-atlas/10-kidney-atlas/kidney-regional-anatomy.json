@@ -1,0 +1,123 @@
+{
+  "schema": "N001_KIDNEY_REGIONAL_ANATOMY",
+  "species": "Homo sapiens",
+  "mode": "SIMULATION_ONLY",
+  "regions": [
+    {
+      "id": "KID-REG-CAPSULE",
+      "name": "Fibrous renal capsule",
+      "components": [
+        "dense_connective_tissue"
+      ],
+      "notes": "External covering; perirenal fat and renal fascia are outside the capsule."
+    },
+    {
+      "id": "KID-REG-CORTEX",
+      "name": "Renal cortex",
+      "components": [
+        "renal_corpuscles",
+        "proximal_convoluted_tubules",
+        "distal_convoluted_tubules",
+        "cortical_collecting_ducts",
+        "cortical_rays"
+      ],
+      "notes": "Contains glomeruli and most convoluted nephron segments."
+    },
+    {
+      "id": "KID-REG-OUTER-MEDULLA",
+      "name": "Outer medulla",
+      "components": [
+        "outer_stripe",
+        "inner_stripe",
+        "loops_of_Henle",
+        "outer_medullary_collecting_ducts",
+        "vasa_recta"
+      ],
+      "notes": "Oxygen and transport gradients are spatially heterogeneous."
+    },
+    {
+      "id": "KID-REG-INNER-MEDULLA",
+      "name": "Inner medulla",
+      "components": [
+        "thin_limb_segments",
+        "inner_medullary_collecting_ducts",
+        "vasa_recta",
+        "interstitium"
+      ],
+      "notes": "Contributes to concentrating mechanism; papillary gradients are state-dependent."
+    },
+    {
+      "id": "KID-REG-PAPILLA",
+      "name": "Renal papilla",
+      "components": [
+        "papillary_collecting_ducts",
+        "area_cribrosa"
+      ],
+      "notes": "Drains into minor calyx."
+    },
+    {
+      "id": "KID-REG-SINUS",
+      "name": "Renal sinus",
+      "components": [
+        "calyces",
+        "renal_pelvis",
+        "vessels",
+        "nerves",
+        "fat"
+      ],
+      "notes": "Collecting system and hilar structures occupy the sinus."
+    },
+    {
+      "id": "KID-REG-COLLECTING",
+      "name": "Pyelocalyceal collecting system",
+      "components": [
+        "minor_calyces",
+        "major_calyces",
+        "renal_pelvis",
+        "proximal_ureter"
+      ],
+      "notes": "Urine-conducting system; urothelial lining differs from nephron epithelium."
+    }
+  ],
+  "nephron_segments": [
+    "renal_corpuscle",
+    "proximal_tubule_S1_S2_S3",
+    "thin_descending_limb",
+    "thin_ascending_limb_where_present",
+    "thick_ascending_limb",
+    "macula_densa_transition",
+    "distal_convoluted_tubule",
+    "connecting_tubule",
+    "collecting_duct_cortical_outer_medullary_inner_medullary"
+  ],
+  "vascular_path": [
+    "renal_artery",
+    "segmental_arteries",
+    "interlobar_arteries",
+    "arcuate_arteries",
+    "cortical_radiate_arteries",
+    "afferent_arteriole",
+    "glomerular_capillaries",
+    "efferent_arteriole",
+    "peritubular_capillaries_or_vasa_recta",
+    "venous_return"
+  ],
+  "urine_path": [
+    "Bowman_space",
+    "proximal_tubule",
+    "loop_of_Henle",
+    "distal_tubule",
+    "connecting_tubule",
+    "collecting_duct",
+    "papillary_duct",
+    "minor_calyx",
+    "major_calyx",
+    "renal_pelvis",
+    "ureter"
+  ],
+  "caveats": [
+    "nephron_count_varies_between_individuals_and_methods",
+    "cortical_and_juxtamedullary_nephrons_differ",
+    "anatomic_variants_must_not_be_normalized_away"
+  ]
+}

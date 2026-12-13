@@ -1,0 +1,92 @@
+{
+  "schema": "N001_GLOMERULAR_BARRIER_NEPHRON_PHYSIOLOGY",
+  "species": "Homo sapiens",
+  "mode": "SIMULATION_ONLY",
+  "glomerular_filtration_barrier": [
+    {
+      "id": "KID-GBM-ENDO",
+      "layer": "fenestrated_glomerular_endothelium_and_glycocalyx",
+      "function": "vascular_interface_and_size_charge_selectivity_context"
+    },
+    {
+      "id": "KID-GBM",
+      "layer": "glomerular_basement_membrane",
+      "function": "specialized_shared_matrix_between_endothelium_and_podocytes"
+    },
+    {
+      "id": "KID-PODO",
+      "layer": "podocyte_foot_processes_and_slit_diaphragm",
+      "function": "final_epithelial_filtration_barrier_interface"
+    },
+    {
+      "id": "KID-MES",
+      "layer": "mesangial_support",
+      "function": "capillary_loop_support_matrix_and_signaling; not a filtration layer"
+    }
+  ],
+  "nephron_transport": [
+    {
+      "id": "KID-PT",
+      "segment": "proximal_tubule",
+      "processes": [
+        "bulk_reabsorption_of_filtered_sodium_water_bicarbonate_glucose_amino_acids_and_phosphate",
+        "organic_anion_and_cation_secretion",
+        "ammoniagenesis_context"
+      ],
+      "caveat": "Exact fractions vary by species, segment, diet and physiological state."
+    },
+    {
+      "id": "KID-TDL",
+      "segment": "thin_descending_limb",
+      "processes": [
+        "water_permeability_and_medullary_concentration_context"
+      ],
+      "caveat": "Subsegment permeability differs."
+    },
+    {
+      "id": "KID-TAL",
+      "segment": "thick_ascending_limb",
+      "processes": [
+        "NKCC2_mediated_Na_K_2Cl_reabsorption",
+        "lumen_positive_voltage_and_divalent_cation_reabsorption_context",
+        "water_impermeability_relative_to_descending_limb"
+      ],
+      "caveat": "Transport varies along medullary/cortical axis."
+    },
+    {
+      "id": "KID-DCT",
+      "segment": "distal_convoluted_tubule",
+      "processes": [
+        "NCC_mediated_NaCl_reabsorption",
+        "calcium_and_magnesium_handling"
+      ],
+      "caveat": "Early/late DCT differ."
+    },
+    {
+      "id": "KID-CD",
+      "segment": "collecting_duct",
+      "processes": [
+        "vasopressin_regulated_AQP2_water_transport",
+        "ENaC_sodium_reabsorption",
+        "potassium_secretion",
+        "intercalated_cell_acid_base_transport"
+      ],
+      "caveat": "Hormone and flow dependent; principal/intercalated cell roles differ."
+    }
+  ],
+  "integrated_processes": [
+    "glomerular_autoregulation",
+    "tubuloglomerular_feedback",
+    "renin_angiotensin_aldosterone_system",
+    "countercurrent_multiplication_and_vasa_recta_exchange",
+    "urinary_concentration_and_dilution",
+    "acid_base_homeostasis",
+    "erythropoietin_and_calcitriol_endocrine_roles"
+  ],
+  "guardrails": [
+    "GFR_is_not_inferred_from_histology_alone",
+    "transporter_expression_is_not_equal_transport_flux",
+    "urine_concentration_depends_on_hormonal_and_medullary_context",
+    "no_patient_lab_or_clinical_threshold_inference"
+  ]
+}
