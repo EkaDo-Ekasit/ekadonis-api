@@ -179,3 +179,20 @@ The current contribution is documentation and metadata-validation scaffolding. N
 - [Manual / pull-request validation workflow](.github/workflows/hippocampus-memory-audit.yml).
 
 This is a software knowledge-management analogy inspired by neuroscience, not a biological simulation or clinical system. Similarity-based retrieval is not proof; reconstructed details remain inferred until verified. No personal memory payloads or private account content were copied into this public repository.
+
+
+## HIPPOCAMPUS — Cross-Provider Connectors
+
+- [Cross-provider connector contract](connectors/hippocampus/CROSS_PROVIDER_CONNECTOR_CONTRACT.md) — privacy-first, provenance-first discovery and ingestion gates.
+- [Connector capability snapshot](research/hippocampus/HIPPOCAMPUS_CONNECTOR_CAPABILITY_REGISTER_2026-12-09.json) — observed ChatGPT connector scope and limitations; not a live sync claim.
+- [Ingest envelope schema](schemas/hippocampus-ingest-envelope.schema.json) — normalized, evidence-labelled source record contract.
+
+Default mode is DISCOVERY_ONLY. No persistent cross-provider synchronization, scheduled ingestion, private payload export, or account-wide update is enabled by these files.
+
+- [Connector protocol research](research/hippocampus/HIPPOCAMPUS_CONNECTOR_PROTOCOL_RESEARCH_2026-12-09.md) — official webhook and notification lifecycle/security references.
+
+- [HIPPOCAMPUS room routing](docs/HIPPOCAMPUS_ROOM_ROUTING_2026-12-09.json) — conceptual M01–M06 mapping.
+- [HIPPOCAMPUS account-wide integration scope](docs/HIPPOCAMPUS_ACCOUNT_WIDE_INTEGRATION_SCOPE_2026-12-09.md) — discovery status, limits and staged rollout.
+- [HIPPOCAMPUS connector capability refresh](research/hippocampus/HIPPOCAMPUS_CONNECTOR_CAPABILITY_REFRESH_2026-12-09.json) — corrected provider observations.
+
+- [HIPPOCAMPUS external research synthesis](research/hippocampus/HIPPOCAMPUS_EXTERNAL_RESEARCH_SYNTHESIS_2026-12-09.md) — neuroscience-informed memory design with W3C provenance requirements and explicit analogy boundaries.
