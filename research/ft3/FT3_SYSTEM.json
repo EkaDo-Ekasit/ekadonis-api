@@ -1,0 +1,537 @@
+{
+  "schema": "N001_FT3_SYSTEM",
+  "record_id": "N001-FT3-SYSTEM-001",
+  "date": "2026-12-09",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "status": "SOURCE_ATTRIBUTED_FT3_RESEARCH_MODULE_SIX_ROOM_INTEGRATION_NOT_CLINICALLY_VALIDATED",
+  "original_terms_preserved": [
+    "fT3",
+    "FT3",
+    "Free T3",
+    "T3",
+    "Triiodothyronine",
+    "Reverse T3",
+    "rT3"
+  ],
+  "normalized_terms": [
+    {
+      "original": "fT3",
+      "normalized": "FREE_TRIIODOTHYRONINE_UNBOUND_FRACTION",
+      "meaning": "Unbound fraction of circulating T3; distinct from total T3 and from intracellular T3 action."
+    },
+    {
+      "original": "T3",
+      "normalized": "TRIIODOTHYRONINE_HORMONE",
+      "meaning": "Biologically active thyroid hormone ligand with tissue-specific effects."
+    },
+    {
+      "original": "rT3",
+      "normalized": "REVERSE_T3_INACTIVE_METABOLITE",
+      "meaning": "An inactive metabolite formed from T4 by inner-ring deiodination; not interchangeable with T3."
+    }
+  ],
+  "identity_firewall": {
+    "fT3_is_mitochondrial_derived_peptide": false,
+    "genomic_origin": "THYROID_HORMONE_SYSTEM; T3 IS AN IODINATED AMINO-ACID-DERIVED HORMONE, NOT A PEPTIDE ENCODED BY MT_RNR1_OR_MT_RNR2",
+    "distinct_from": [
+      "FT4",
+      "TOTAL_T3",
+      "REVERSE_T3",
+      "IGF1",
+      "INSULIN",
+      "HUMANIN",
+      "SHLP1-6",
+      "MOTS-c"
+    ],
+    "no_MDP_origin_or_exosome_cargo_assumption": true
+  },
+  "core_axis": [
+    "HYPOTHALAMUS_TRH",
+    "ANTERIOR_PITUITARY_TSH",
+    "THYROID_GLAND_T4_AND_T3_SECRETION",
+    "T4_PERIPHERAL_CONVERSION_BY_DIO1_DIO2_TO_T3",
+    "DIO3_INACTIVATION_TO_REVERSE_T3",
+    "TBG_TTR_ALBUMIN_TRANSPORT",
+    "FREE_T3_UNBOUND_FRACTION",
+    "MCT8_MCT10_OATP1C1_CELLULAR_TRANSPORT",
+    "THRA_THRB_NUCLEAR_RECEPTOR_ACTION",
+    "HPT_NEGATIVE_FEEDBACK"
+  ],
+  "physiology": {
+    "synthesis": "The thyroid gland secretes predominantly T4 and a smaller amount of T3; pituitary TSH regulates thyroid hormone synthesis and secretion.",
+    "conversion": "A substantial majority (approximately 80% in Endotext summaries) of circulating T3 is generated outside the thyroid by peripheral T4 deiodination; the proportion varies by physiological context.",
+    "deiodinases": {
+      "DIO1": "Contributes to circulating T3 generation and iodothyronine metabolism, with major expression in liver and kidney.",
+      "DIO2": "Local intracellular T4-to-T3 activation; important in CNS, pituitary, brown adipose tissue and other tissues.",
+      "DIO3": "Inactivates T4 to reverse T3 and T3 to inactive downstream metabolites; important in fetal tissues and context-dependent adult tissues."
+    },
+    "transport": "T3/T4 circulate largely bound to TBG, transthyretin and albumin. The free fraction is unbound; membrane transporters including MCT8, MCT10 and OATP1C1 influence cellular entry/efflux.",
+    "receptor": "T3 binds nuclear thyroid hormone receptors THRA/TRα and THRB/TRβ, regulating tissue-specific transcription. Serum fT3 is not a direct measurement of intracellular receptor occupancy or tissue thyroid status."
+  },
+  "lab_interpretation": {
+    "testing_strategy": "TSH is generally the initial screening test when the hypothalamic-pituitary axis is intact, usually interpreted with FT4 as indicated. T3 testing is selective, not a universal screening panel.",
+    "ft3_limit": "Free T3 immunoassays can be less reliable and show inter-method variability; total T3 is often preferred in selected clinical situations, particularly when TSH is suppressed and FT4 is normal and T3 thyrotoxicosis is considered.",
+    "hypothyroidism": "T3/FT3 is often not helpful for diagnosing hypothyroidism because T3 may remain within range until later disease; interpret TSH and FT4 in clinical context.",
+    "interference": [
+      "biotin can interfere with some immunoassays",
+      "heterophile or analyte antibodies may cause discordant results",
+      "binding-protein changes and pregnancy can complicate free-hormone assay interpretation",
+      "acute/critical illness and medications can alter thyroid hormone physiology and test interpretation",
+      "different platforms and reference intervals may produce non-comparable values"
+    ],
+    "metadata_required": [
+      "assay_platform_and_method",
+      "specimen_type",
+      "collection_timestamp_and_timezone",
+      "units",
+      "laboratory_reference_interval",
+      "age_and_relevant_physiological_context",
+      "medication_and_supplement_interference_review"
+    ],
+    "caution": "Do not diagnose or infer tissue hormone action from an isolated fT3 value. Discordance between clinical presentation and laboratory values warrants laboratory/clinical review."
+  },
+  "nodes": [
+    {
+      "node_id": "N001:NODE:T3_HORMONE",
+      "canonical_label": "TRIIODOTHYRONINE_T3",
+      "room_codes": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_FT3_NCBI_PHYSIOLOGY_2022",
+        "SRC_FT3_ENDOTEXT_CELLULAR_UPTAKE"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_AUTHORITATIVE_REFERENCE; LITERATURE_LEVEL_ONLY"
+    },
+    {
+      "node_id": "N001:NODE:T4_HORMONE",
+      "canonical_label": "THYROXINE_T4_PROHORMONE",
+      "room_codes": [
+        "01",
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_FT3_NCBI_PHYSIOLOGY_2022",
+        "SRC_FT3_ENDOTEXT_METABOLISM"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_AUTHORITATIVE_REFERENCE"
+    },
+    {
+      "node_id": "N001:NODE:DIO1",
+      "canonical_label": "IODOTHYRONINE_DEIODINASE_TYPE_1",
+      "room_codes": [
+        "01",
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_FT3_ENDOTEXT_METABOLISM"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_ENDOTEXT"
+    },
+    {
+      "node_id": "N001:NODE:DIO2",
+      "canonical_label": "IODOTHYRONINE_DEIODINASE_TYPE_2",
+      "room_codes": [
+        "01",
+        "03",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_FT3_ENDOTEXT_CELLULAR_UPTAKE",
+        "SRC_FT3_ENDOTEXT_METABOLISM"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_ENDOTEXT"
+    },
+    {
+      "node_id": "N001:NODE:DIO3",
+      "canonical_label": "IODOTHYRONINE_DEIODINASE_TYPE_3",
+      "room_codes": [
+        "01",
+        "03",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_FT3_ENDOTEXT_CELLULAR_UPTAKE",
+        "SRC_FT3_ENDOTEXT_METABOLISM"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_ENDOTEXT"
+    },
+    {
+      "node_id": "N001:NODE:THYROID_HORMONE_BINDING_PROTEINS",
+      "canonical_label": "TBG_TRANSTHYRETIN_ALBUMIN",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_FT3_NCBI_PHYSIOLOGY_2022",
+        "SRC_FT3_ATA_TESTS"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_AUTHORITATIVE_REFERENCE"
+    },
+    {
+      "node_id": "N001:NODE:THYROID_HORMONE_TRANSPORTERS",
+      "canonical_label": "MCT8_MCT10_OATP1C1_TRANSPORT",
+      "room_codes": [
+        "03",
+        "04",
+        "05"
+      ],
+      "source_id": [
+        "SRC_FT3_ENDOTEXT_CELLULAR_UPTAKE"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_ENDOTEXT"
+    },
+    {
+      "node_id": "N001:NODE:THRA_THRB",
+      "canonical_label": "NUCLEAR_THYROID_HORMONE_RECEPTORS_THRA_THRB",
+      "room_codes": [
+        "01",
+        "03",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_FT3_NCBI_PHYSIOLOGY_2022"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_AUTHORITATIVE_REFERENCE"
+    },
+    {
+      "node_id": "N001:NODE:HPT_AXIS",
+      "canonical_label": "HYPOTHALAMIC_PITUITARY_THYROID_AXIS",
+      "room_codes": [
+        "01",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_FT3_ATA_TESTS",
+        "SRC_FT3_ARUP_TESTING_2025"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_PROFESSIONAL_AND_LABORATORY_REFERENCES"
+    },
+    {
+      "node_id": "N001:NODE:REVERSE_T3",
+      "canonical_label": "REVERSE_T3_INACTIVE_METABOLITE",
+      "room_codes": [
+        "03",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_FT3_ENDOTEXT_METABOLISM",
+        "SRC_FT3_ATA_TESTS"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_ENDOTEXT; ROUTINE_TESTING_UTILITY_LIMITED"
+    },
+    {
+      "node_id": "N001:NODE:FT3_ASSAY_LIMITATIONS",
+      "canonical_label": "FREE_T3_ASSAY_LIMITATIONS_AND_INTERFERENCE",
+      "room_codes": [
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_FT3_ATA_TESTS",
+        "SRC_FT3_ATA_LAB_REVIEW_2023",
+        "SRC_FT3_ASSAY_RELIABILITY_2016"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_LABORATORY_REVIEW"
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_id": "N001:REL:FT3:001",
+      "from": "T4",
+      "to": "T3",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FT3_ENDOTEXT_METABOLISM"
+      ],
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "from_node_id": "N001:NODE:T4_HORMONE",
+      "to_node_ids": [
+        "N001:NODE:T3_HORMONE"
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:FT3:002",
+      "from": "T4",
+      "to": "REVERSE_T3",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FT3_ENDOTEXT_METABOLISM"
+      ],
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "from_node_id": "N001:NODE:T4_HORMONE",
+      "to_node_ids": [
+        "N001:NODE:REVERSE_T3"
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:FT3:003",
+      "from": "DIO2",
+      "to": "T3",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FT3_ENDOTEXT_CELLULAR_UPTAKE"
+      ],
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "from_node_id": "N001:NODE:DIO2",
+      "to_node_ids": [
+        "N001:NODE:T3_HORMONE"
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:FT3:004",
+      "from": "DIO3",
+      "to": "T3",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FT3_ENDOTEXT_METABOLISM"
+      ],
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "from_node_id": "N001:NODE:DIO3",
+      "to_node_ids": [
+        "N001:NODE:T3_HORMONE"
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:FT3:005",
+      "from": "T3",
+      "to": "THYROID_HORMONE_BINDING_PROTEINS",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FT3_NCBI_PHYSIOLOGY_2022"
+      ],
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "from_node_id": "N001:NODE:T3_HORMONE",
+      "to_node_ids": [
+        "N001:NODE:THYROID_HORMONE_BINDING_PROTEINS"
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:FT3:006",
+      "from": "T3",
+      "to": "FT3",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FT3_ATA_TESTS",
+        "SRC_FT3_NCBI_PHYSIOLOGY_2022"
+      ],
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "from_node_id": "N001:NODE:T3_HORMONE",
+      "to_node_ids": [
+        "N001:NODE:FT3"
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:FT3:007",
+      "from": "THYROID_HORMONE_TRANSPORTERS",
+      "to": "T3",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FT3_ENDOTEXT_CELLULAR_UPTAKE"
+      ],
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "from_node_id": "N001:NODE:THYROID_HORMONE_TRANSPORTERS",
+      "to_node_ids": [
+        "N001:NODE:T3_HORMONE"
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:FT3:008",
+      "from": "T3",
+      "to": "THRA_THRB",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FT3_NCBI_PHYSIOLOGY_2022"
+      ],
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "from_node_id": "N001:NODE:T3_HORMONE",
+      "to_node_ids": [
+        "N001:NODE:THRA_THRB"
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:FT3:009",
+      "from": "HPT_AXIS",
+      "to": "T4",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FT3_ATA_TESTS",
+        "SRC_FT3_ARUP_TESTING_2025"
+      ],
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "from_node_id": "N001:NODE:HPT_AXIS",
+      "to_node_ids": [
+        "N001:NODE:T4_HORMONE"
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:FT3:010",
+      "from": "HPT_AXIS",
+      "to": "T3",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FT3_ATA_TESTS"
+      ],
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "from_node_id": "N001:NODE:HPT_AXIS",
+      "to_node_ids": [
+        "N001:NODE:T3_HORMONE"
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:FT3:011",
+      "from": "FT3_ASSAY_LIMITATIONS",
+      "to": "FT3",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FT3_ATA_LAB_REVIEW_2023",
+        "SRC_FT3_ASSAY_RELIABILITY_2016"
+      ],
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "from_node_id": "N001:NODE:FT3_ASSAY_LIMITATIONS",
+      "to_node_ids": [
+        "N001:NODE:FT3"
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:FT3:012",
+      "from": "DIO1",
+      "to": "T3",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FT3_ENDOTEXT_METABOLISM"
+      ],
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "from_node_id": "N001:NODE:DIO1",
+      "to_node_ids": [
+        "N001:NODE:T3_HORMONE"
+      ]
+    }
+  ],
+  "room_paths": [
+    {
+      "room_code": "01",
+      "path": "echo/heart/human-cell-time-organ-atlas/01-genome-epigenome-atlas/FT3_CROSSLINKS_20261209.json"
+    },
+    {
+      "room_code": "02",
+      "path": "echo/heart/human-cell-time-organ-atlas/02-mitochondrial-peptide-atlas/FT3_CROSSLINKS_20261209.json"
+    },
+    {
+      "room_code": "03",
+      "path": "echo/heart/human-cell-time-organ-atlas/03-energy-ion-homeostasis/FT3_CROSSLINKS_20261209.json"
+    },
+    {
+      "room_code": "04",
+      "path": "echo/heart/human-cell-time-organ-atlas/04-organelle-vesicle-network/FT3_CROSSLINKS_20261209.json"
+    },
+    {
+      "room_code": "05",
+      "path": "echo/heart/human-cell-time-organ-atlas/05-organ-signal-network/FT3_CROSSLINKS_20261209.json"
+    },
+    {
+      "room_code": "06",
+      "path": "echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas/FT3_CROSSLINKS_20261209.json"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "SRC_FT3_NCBI_PHYSIOLOGY_2022",
+      "title": "Physiology, Thyroid Hormone",
+      "year": 2022,
+      "source_type": "NCBI_Bookshelf_REFERENCE",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK500006/",
+      "scope": "Thyroid hormone transport proteins, deiodinases, nuclear receptors and hormone action."
+    },
+    {
+      "source_id": "SRC_FT3_ENDOTEXT_CELLULAR_UPTAKE",
+      "title": "Cellular Uptake of Thyroid Hormones",
+      "year": null,
+      "source_type": "ENDOTEXT_REFERENCE",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK285565/",
+      "scope": "DIO2/DIO3 regulation, membrane transporters MCT8/MCT10/OATP1C1, intracellular thyroid hormone availability; approximately 80% of circulating T3 is generated extrathyroidally."
+    },
+    {
+      "source_id": "SRC_FT3_ENDOTEXT_METABOLISM",
+      "title": "Metabolism of Thyroid Hormone",
+      "year": 2017,
+      "source_type": "ENDOTEXT_REFERENCE",
+      "url": "https://ncbi.nlm.nih.gov/books/NBK285545/",
+      "scope": "DIO1/DIO2 activation of T4 to T3 and DIO3 inactivation to reverse T3 and downstream metabolites."
+    },
+    {
+      "source_id": "SRC_FT3_ATA_TESTS",
+      "title": "Thyroid Function Tests",
+      "year": null,
+      "source_type": "PROFESSIONAL_SOCIETY_PATIENT_REFERENCE",
+      "url": "https://www.thyroid.org/thyroid-function-tests/",
+      "scope": "TSH-first testing context, limited utility and reliability caveats of free T3, T3 testing contexts and biotin interference."
+    },
+    {
+      "source_id": "SRC_FT3_ATA_LAB_REVIEW_2023",
+      "title": "Thyroid Stimulating Hormone and Thyroid Hormones: An American Thyroid Association-Commissioned Review of Current Clinical and Laboratory Status",
+      "year": 2023,
+      "source_type": "PEER_REVIEWED_LABORATORY_REVIEW",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10517335/",
+      "scope": "Analytical performance, assay interferences, method differences and clinical utility; total T3 generally preferred over free T3 in selected contexts."
+    },
+    {
+      "source_id": "SRC_FT3_ARUP_TESTING_2025",
+      "title": "Initial Evaluation of Thyroid Function",
+      "year": 2025,
+      "source_type": "CLINICAL_LABORATORY_GUIDANCE",
+      "url": "https://arupconsult.com/content/initial-evaluation-thyroid-function",
+      "scope": "TSH-first testing strategy and limited indications for T3/FT3 testing."
+    },
+    {
+      "source_id": "SRC_FT3_ASSAY_RELIABILITY_2016",
+      "title": "How reliable are free thyroid and total T3 hormone assays?",
+      "year": 2016,
+      "source_type": "PEER_REVIEWED_ASSAY_REVIEW",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5113291/",
+      "scope": "Inter-assay disagreement and free hormone immunoassay limitations."
+    }
+  ],
+  "safety_guardrails": [
+    "No patient-specific diagnosis or treatment recommendation.",
+    "No liothyronine/levothyroxine dosing, self-administration, enhancement protocol or target level.",
+    "No assumption that higher fT3 is healthier or better.",
+    "Do not equate serum fT3 with intracellular T3 action or receptor occupancy.",
+    "Do not infer MDP origin, mitochondrial encoding, EV/exosome cargo or causal cross-talk.",
+    "Software validation is not biological, analytical, clinical or diagnostic validation."
+  ],
+  "evidence_state": {
+    "thyroid_hormone_physiology": "SUPPORTED_BY_AUTHORITATIVE_REFERENCE",
+    "peripheral_conversion": "SUPPORTED_GENERAL_PHYSIOLOGY; PROPORTION_APPROXIMATE_AND_CONTEXT_DEPENDENT",
+    "FT3_ASSAY_RELIABILITY": "KNOWN_LIMITATION; METHOD_DEPENDENT",
+    "clinical_diagnosis": "NOT_ESTABLISHED_BY_THIS_MODULE",
+    "sample_specific_activity": "NOT_PROVIDED",
+    "wet_lab_validation": "NOT_PERFORMED"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "record_id": "N001-FT3-ROOM-02-20261209",
+  "module_id": "N001-FT3-SYSTEM-001",
+  "room_code": "02",
+  "room_name": "Mitochondrial Peptide Atlas",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "link_semantics": "LITERATURE_CONTEXT_OR_RESEARCH_HYPOTHESIS; NOT_AUTOMATIC_CAUSATION",
+  "links": [
+    {
+      "from": "FT3",
+      "to": "MDP_IDENTITY_FIREWALL",
+      "type": "NOT_MITOCHONDRIAL_DERIVED_PEPTIDE",
+      "evidence_status": "LITERATURE_LEVEL_ONLY",
+      "validation_status": "NOT_SAMPLE_SPECIFIC",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FT3_NCBI_PHYSIOLOGY_2022",
+        "SRC_FT3_ENDOTEXT_CELLULAR_UPTAKE",
+        "SRC_FT3_ENDOTEXT_METABOLISM",
+        "SRC_FT3_ATA_TESTS",
+        "SRC_FT3_ATA_LAB_REVIEW_2023",
+        "SRC_FT3_ARUP_TESTING_2025",
+        "SRC_FT3_ASSAY_RELIABILITY_2016"
+      ]
+    },
+    {
+      "from": "T3",
+      "to": "MT_RNR1_MT_RNR2",
+      "type": "NO_MITOCHONDRIAL_RRNA_ENCODING_ORIGIN",
+      "evidence_status": "LITERATURE_LEVEL_ONLY",
+      "validation_status": "NOT_SAMPLE_SPECIFIC",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FT3_NCBI_PHYSIOLOGY_2022",
+        "SRC_FT3_ENDOTEXT_CELLULAR_UPTAKE",
+        "SRC_FT3_ENDOTEXT_METABOLISM",
+        "SRC_FT3_ATA_TESTS",
+        "SRC_FT3_ATA_LAB_REVIEW_2023",
+        "SRC_FT3_ARUP_TESTING_2025",
+        "SRC_FT3_ASSAY_RELIABILITY_2016"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not assign T3/fT3 to Humanin, SHLPs or MOTS-c loci.",
+    "No patient-specific inference or treatment advice.",
+    "No mitochondrial-derived peptide, exosome cargo or causal cross-talk assumption."
+  ],
+  "sources": [
+    "SRC_FT3_NCBI_PHYSIOLOGY_2022",
+    "SRC_FT3_ENDOTEXT_CELLULAR_UPTAKE",
+    "SRC_FT3_ENDOTEXT_METABOLISM",
+    "SRC_FT3_ATA_TESTS",
+    "SRC_FT3_ATA_LAB_REVIEW_2023",
+    "SRC_FT3_ARUP_TESTING_2025",
+    "SRC_FT3_ASSAY_RELIABILITY_2016"
+  ]
+}

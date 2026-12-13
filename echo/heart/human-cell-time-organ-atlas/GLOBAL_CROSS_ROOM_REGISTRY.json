@@ -1230,6 +1230,62 @@
       "source_type": "NCBI_Bookshelf_reference",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK278971/",
       "scope": "IGF ligands, IGFBPs, ALS ternary complex, IGF1R structure and signaling."
+    },
+    {
+      "source_id": "SRC_FT3_NCBI_PHYSIOLOGY_2022",
+      "title": "Physiology, Thyroid Hormone",
+      "year": 2022,
+      "source_type": "NCBI_Bookshelf_REFERENCE",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK500006/",
+      "scope": "Thyroid hormone transport proteins, deiodinases, nuclear receptors and hormone action."
+    },
+    {
+      "source_id": "SRC_FT3_ENDOTEXT_CELLULAR_UPTAKE",
+      "title": "Cellular Uptake of Thyroid Hormones",
+      "year": null,
+      "source_type": "ENDOTEXT_REFERENCE",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK285565/",
+      "scope": "DIO2/DIO3 regulation, membrane transporters MCT8/MCT10/OATP1C1, intracellular thyroid hormone availability; approximately 80% of circulating T3 is generated extrathyroidally."
+    },
+    {
+      "source_id": "SRC_FT3_ENDOTEXT_METABOLISM",
+      "title": "Metabolism of Thyroid Hormone",
+      "year": 2017,
+      "source_type": "ENDOTEXT_REFERENCE",
+      "url": "https://ncbi.nlm.nih.gov/books/NBK285545/",
+      "scope": "DIO1/DIO2 activation of T4 to T3 and DIO3 inactivation to reverse T3 and downstream metabolites."
+    },
+    {
+      "source_id": "SRC_FT3_ATA_TESTS",
+      "title": "Thyroid Function Tests",
+      "year": null,
+      "source_type": "PROFESSIONAL_SOCIETY_PATIENT_REFERENCE",
+      "url": "https://www.thyroid.org/thyroid-function-tests/",
+      "scope": "TSH-first testing context, limited utility and reliability caveats of free T3, T3 testing contexts and biotin interference."
+    },
+    {
+      "source_id": "SRC_FT3_ATA_LAB_REVIEW_2023",
+      "title": "Thyroid Stimulating Hormone and Thyroid Hormones: An American Thyroid Association-Commissioned Review of Current Clinical and Laboratory Status",
+      "year": 2023,
+      "source_type": "PEER_REVIEWED_LABORATORY_REVIEW",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10517335/",
+      "scope": "Analytical performance, assay interferences, method differences and clinical utility; total T3 generally preferred over free T3 in selected contexts."
+    },
+    {
+      "source_id": "SRC_FT3_ARUP_TESTING_2025",
+      "title": "Initial Evaluation of Thyroid Function",
+      "year": 2025,
+      "source_type": "CLINICAL_LABORATORY_GUIDANCE",
+      "url": "https://arupconsult.com/content/initial-evaluation-thyroid-function",
+      "scope": "TSH-first testing strategy and limited indications for T3/FT3 testing."
+    },
+    {
+      "source_id": "SRC_FT3_ASSAY_RELIABILITY_2016",
+      "title": "How reliable are free thyroid and total T3 hormone assays?",
+      "year": 2016,
+      "source_type": "PEER_REVIEWED_ASSAY_REVIEW",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5113291/",
+      "scope": "Inter-assay disagreement and free hormone immunoassay limitations."
     }
   ],
   "nodes": [
@@ -3705,15 +3761,28 @@
     },
     {
       "node_id": "N001:NODE:FT3",
-      "canonical_label": "FT3",
+      "canonical_label": "FREE_TRIIODOTHYRONINE_UNBOUND_FRACTION",
       "legacy_local_id": "FT3",
       "room_codes": [
-        "05"
+        "05",
+        "01",
+        "02",
+        "03",
+        "04",
+        "06"
       ],
-      "source_id": [],
+      "source_id": [
+        "SRC_FT3_NCBI_PHYSIOLOGY_2022",
+        "SRC_FT3_ENDOTEXT_CELLULAR_UPTAKE",
+        "SRC_FT3_ENDOTEXT_METABOLISM",
+        "SRC_FT3_ATA_TESTS",
+        "SRC_FT3_ATA_LAB_REVIEW_2023",
+        "SRC_FT3_ARUP_TESTING_2025",
+        "SRC_FT3_ASSAY_RELIABILITY_2016"
+      ],
       "reference_genome": null,
-      "evidence_grade": "U",
-      "evidence_status": "PENDING_SOURCE_AUDIT",
+      "evidence_grade": "B",
+      "evidence_status": "SOURCE_ATTRIBUTED_PHYSIOLOGY_AND_ASSAY_LIMITATIONS; LITERATURE_LEVEL_ONLY",
       "tissue": [],
       "cell_type": [],
       "cell_time": {
@@ -3726,7 +3795,7 @@
         "chronological_age": null,
         "biological_age": null
       },
-      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "metadata_completeness": "PARTIAL_BY_DESIGN; NO_PATIENT_OR_SAMPLE_DATA",
       "species": "Homo sapiens"
     },
     {
@@ -9904,6 +9973,349 @@
       },
       "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
       "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:T3_HORMONE",
+      "canonical_label": "TRIIODOTHYRONINE_T3",
+      "room_codes": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_FT3_NCBI_PHYSIOLOGY_2022",
+        "SRC_FT3_ENDOTEXT_CELLULAR_UPTAKE"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_AUTHORITATIVE_REFERENCE; LITERATURE_LEVEL_ONLY",
+      "legacy_local_id": "TRIIODOTHYRONINE_T3",
+      "reference_genome": null,
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:T4_HORMONE",
+      "canonical_label": "THYROXINE_T4_PROHORMONE",
+      "room_codes": [
+        "01",
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_FT3_NCBI_PHYSIOLOGY_2022",
+        "SRC_FT3_ENDOTEXT_METABOLISM"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_AUTHORITATIVE_REFERENCE",
+      "legacy_local_id": "THYROXINE_T4_PROHORMONE",
+      "reference_genome": null,
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:DIO1",
+      "canonical_label": "IODOTHYRONINE_DEIODINASE_TYPE_1",
+      "room_codes": [
+        "01",
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_FT3_ENDOTEXT_METABOLISM"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_ENDOTEXT",
+      "legacy_local_id": "IODOTHYRONINE_DEIODINASE_TYPE_1",
+      "reference_genome": null,
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:DIO2",
+      "canonical_label": "IODOTHYRONINE_DEIODINASE_TYPE_2",
+      "room_codes": [
+        "01",
+        "03",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_FT3_ENDOTEXT_CELLULAR_UPTAKE",
+        "SRC_FT3_ENDOTEXT_METABOLISM"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_ENDOTEXT",
+      "legacy_local_id": "IODOTHYRONINE_DEIODINASE_TYPE_2",
+      "reference_genome": null,
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:DIO3",
+      "canonical_label": "IODOTHYRONINE_DEIODINASE_TYPE_3",
+      "room_codes": [
+        "01",
+        "03",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_FT3_ENDOTEXT_CELLULAR_UPTAKE",
+        "SRC_FT3_ENDOTEXT_METABOLISM"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_ENDOTEXT",
+      "legacy_local_id": "IODOTHYRONINE_DEIODINASE_TYPE_3",
+      "reference_genome": null,
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:THYROID_HORMONE_BINDING_PROTEINS",
+      "canonical_label": "TBG_TRANSTHYRETIN_ALBUMIN",
+      "room_codes": [
+        "03",
+        "05"
+      ],
+      "source_id": [
+        "SRC_FT3_NCBI_PHYSIOLOGY_2022",
+        "SRC_FT3_ATA_TESTS"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_AUTHORITATIVE_REFERENCE",
+      "legacy_local_id": "TBG_TRANSTHYRETIN_ALBUMIN",
+      "reference_genome": null,
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:THYROID_HORMONE_TRANSPORTERS",
+      "canonical_label": "MCT8_MCT10_OATP1C1_TRANSPORT",
+      "room_codes": [
+        "03",
+        "04",
+        "05"
+      ],
+      "source_id": [
+        "SRC_FT3_ENDOTEXT_CELLULAR_UPTAKE"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_ENDOTEXT",
+      "legacy_local_id": "MCT8_MCT10_OATP1C1_TRANSPORT",
+      "reference_genome": null,
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:THRA_THRB",
+      "canonical_label": "NUCLEAR_THYROID_HORMONE_RECEPTORS_THRA_THRB",
+      "room_codes": [
+        "01",
+        "03",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_FT3_NCBI_PHYSIOLOGY_2022"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_AUTHORITATIVE_REFERENCE",
+      "legacy_local_id": "NUCLEAR_THYROID_HORMONE_RECEPTORS_THRA_THRB",
+      "reference_genome": null,
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:HPT_AXIS",
+      "canonical_label": "HYPOTHALAMIC_PITUITARY_THYROID_AXIS",
+      "room_codes": [
+        "01",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_FT3_ATA_TESTS",
+        "SRC_FT3_ARUP_TESTING_2025"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_PROFESSIONAL_AND_LABORATORY_REFERENCES",
+      "legacy_local_id": "HYPOTHALAMIC_PITUITARY_THYROID_AXIS",
+      "reference_genome": null,
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:REVERSE_T3",
+      "canonical_label": "REVERSE_T3_INACTIVE_METABOLITE",
+      "room_codes": [
+        "03",
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_FT3_ENDOTEXT_METABOLISM",
+        "SRC_FT3_ATA_TESTS"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_ENDOTEXT; ROUTINE_TESTING_UTILITY_LIMITED",
+      "legacy_local_id": "REVERSE_T3_INACTIVE_METABOLITE",
+      "reference_genome": null,
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
+    },
+    {
+      "node_id": "N001:NODE:FT3_ASSAY_LIMITATIONS",
+      "canonical_label": "FREE_T3_ASSAY_LIMITATIONS_AND_INTERFERENCE",
+      "room_codes": [
+        "05",
+        "06"
+      ],
+      "source_id": [
+        "SRC_FT3_ATA_TESTS",
+        "SRC_FT3_ATA_LAB_REVIEW_2023",
+        "SRC_FT3_ASSAY_RELIABILITY_2016"
+      ],
+      "evidence_grade": "B",
+      "evidence_status": "SUPPORTED_BY_LABORATORY_REVIEW",
+      "legacy_local_id": "FREE_T3_ASSAY_LIMITATIONS_AND_INTERFERENCE",
+      "reference_genome": null,
+      "tissue": [],
+      "cell_type": [],
+      "cell_time": {
+        "sample_collection_time": null,
+        "timezone": null,
+        "zeitgeber_time": null,
+        "circadian_phase": null,
+        "feeding_state": null,
+        "time_since_injury": null,
+        "chronological_age": null,
+        "biological_age": null
+      },
+      "metadata_completeness": "PARTIAL_BY_DESIGN; EMPTY_ARRAY_OR_NULL_MEANS_NOT_REPORTED_NOT_NEGATIVE",
+      "species": "Homo sapiens"
     }
   ],
   "relationships": [
@@ -14426,6 +14838,321 @@
         "Source-attributed pathway context. This edge does not establish activity in a particular person, tissue sample, or experiment."
       ],
       "preserved_original": true
+    },
+    {
+      "relationship_id": "N001:REL:FT3:001",
+      "from": "T4",
+      "to": "T3",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FT3_ENDOTEXT_METABOLISM"
+      ],
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "source_room": "05",
+      "room_codes": [
+        "01",
+        "03",
+        "05",
+        "06"
+      ],
+      "validation_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level pathway relationship only; no sample-specific hormone concentration, enzyme activity or causal effect is inferred."
+      ],
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:T4_HORMONE",
+      "to_node_ids": [
+        "N001:NODE:T3_HORMONE"
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:FT3:002",
+      "from": "T4",
+      "to": "REVERSE_T3",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FT3_ENDOTEXT_METABOLISM"
+      ],
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "source_room": "05",
+      "room_codes": [
+        "01",
+        "03",
+        "05",
+        "06"
+      ],
+      "validation_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level pathway relationship only; no sample-specific hormone concentration, enzyme activity or causal effect is inferred."
+      ],
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:T4_HORMONE",
+      "to_node_ids": [
+        "N001:NODE:REVERSE_T3"
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:FT3:003",
+      "from": "DIO2",
+      "to": "T3",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FT3_ENDOTEXT_CELLULAR_UPTAKE"
+      ],
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "source_room": "05",
+      "room_codes": [
+        "01",
+        "03",
+        "05",
+        "06"
+      ],
+      "validation_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level pathway relationship only; no sample-specific hormone concentration, enzyme activity or causal effect is inferred."
+      ],
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:DIO2",
+      "to_node_ids": [
+        "N001:NODE:T3_HORMONE"
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:FT3:004",
+      "from": "DIO3",
+      "to": "T3",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FT3_ENDOTEXT_METABOLISM"
+      ],
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "source_room": "05",
+      "room_codes": [
+        "01",
+        "03",
+        "05",
+        "06"
+      ],
+      "validation_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level pathway relationship only; no sample-specific hormone concentration, enzyme activity or causal effect is inferred."
+      ],
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:DIO3",
+      "to_node_ids": [
+        "N001:NODE:T3_HORMONE"
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:FT3:005",
+      "from": "T3",
+      "to": "THYROID_HORMONE_BINDING_PROTEINS",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FT3_NCBI_PHYSIOLOGY_2022"
+      ],
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "source_room": "05",
+      "room_codes": [
+        "01",
+        "03",
+        "05",
+        "06"
+      ],
+      "validation_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level pathway relationship only; no sample-specific hormone concentration, enzyme activity or causal effect is inferred."
+      ],
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:T3_HORMONE",
+      "to_node_ids": [
+        "N001:NODE:THYROID_HORMONE_BINDING_PROTEINS"
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:FT3:006",
+      "from": "T3",
+      "to": "FT3",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FT3_ATA_TESTS",
+        "SRC_FT3_NCBI_PHYSIOLOGY_2022"
+      ],
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "source_room": "05",
+      "room_codes": [
+        "01",
+        "03",
+        "05",
+        "06"
+      ],
+      "validation_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level pathway relationship only; no sample-specific hormone concentration, enzyme activity or causal effect is inferred."
+      ],
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:T3_HORMONE",
+      "to_node_ids": [
+        "N001:NODE:FT3"
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:FT3:007",
+      "from": "THYROID_HORMONE_TRANSPORTERS",
+      "to": "T3",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FT3_ENDOTEXT_CELLULAR_UPTAKE"
+      ],
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "source_room": "05",
+      "room_codes": [
+        "01",
+        "03",
+        "05",
+        "06"
+      ],
+      "validation_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level pathway relationship only; no sample-specific hormone concentration, enzyme activity or causal effect is inferred."
+      ],
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:THYROID_HORMONE_TRANSPORTERS",
+      "to_node_ids": [
+        "N001:NODE:T3_HORMONE"
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:FT3:008",
+      "from": "T3",
+      "to": "THRA_THRB",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FT3_NCBI_PHYSIOLOGY_2022"
+      ],
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "source_room": "05",
+      "room_codes": [
+        "01",
+        "03",
+        "05",
+        "06"
+      ],
+      "validation_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level pathway relationship only; no sample-specific hormone concentration, enzyme activity or causal effect is inferred."
+      ],
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:T3_HORMONE",
+      "to_node_ids": [
+        "N001:NODE:THRA_THRB"
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:FT3:009",
+      "from": "HPT_AXIS",
+      "to": "T4",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FT3_ATA_TESTS",
+        "SRC_FT3_ARUP_TESTING_2025"
+      ],
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "source_room": "05",
+      "room_codes": [
+        "01",
+        "03",
+        "05",
+        "06"
+      ],
+      "validation_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level pathway relationship only; no sample-specific hormone concentration, enzyme activity or causal effect is inferred."
+      ],
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:HPT_AXIS",
+      "to_node_ids": [
+        "N001:NODE:T4_HORMONE"
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:FT3:010",
+      "from": "HPT_AXIS",
+      "to": "T3",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FT3_ATA_TESTS"
+      ],
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "source_room": "05",
+      "room_codes": [
+        "01",
+        "03",
+        "05",
+        "06"
+      ],
+      "validation_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level pathway relationship only; no sample-specific hormone concentration, enzyme activity or causal effect is inferred."
+      ],
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:HPT_AXIS",
+      "to_node_ids": [
+        "N001:NODE:T3_HORMONE"
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:FT3:011",
+      "from": "FT3_ASSAY_LIMITATIONS",
+      "to": "FT3",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FT3_ATA_LAB_REVIEW_2023",
+        "SRC_FT3_ASSAY_RELIABILITY_2016"
+      ],
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "source_room": "05",
+      "room_codes": [
+        "01",
+        "03",
+        "05",
+        "06"
+      ],
+      "validation_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level pathway relationship only; no sample-specific hormone concentration, enzyme activity or causal effect is inferred."
+      ],
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:FT3_ASSAY_LIMITATIONS",
+      "to_node_ids": [
+        "N001:NODE:FT3"
+      ]
+    },
+    {
+      "relationship_id": "N001:REL:FT3:012",
+      "from": "DIO1",
+      "to": "T3",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FT3_ENDOTEXT_METABOLISM"
+      ],
+      "evidence_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "source_room": "05",
+      "room_codes": [
+        "01",
+        "03",
+        "05",
+        "06"
+      ],
+      "validation_status": "LITERATURE_LEVEL_ONLY; NO_SAMPLE_SPECIFIC_CAUSALITY",
+      "validation_notes": [
+        "Literature-level pathway relationship only; no sample-specific hormone concentration, enzyme activity or causal effect is inferred."
+      ],
+      "preserved_original": true,
+      "from_node_id": "N001:NODE:DIO1",
+      "to_node_ids": [
+        "N001:NODE:T3_HORMONE"
+      ]
     }
   ],
   "audit_summary": {
@@ -14614,9 +15341,9 @@
     "rooms_updated": 6,
     "status": "CODE_AUTHORED; CI_NOT_YET_VERIFIED; NO_EXPERIMENTAL_DATA"
   },
-  "node_count": 273,
-  "relationship_count": 186,
-  "source_count": 140,
+  "node_count": 284,
+  "relationship_count": 198,
+  "source_count": 147,
   "argon_validation_module": {
     "cycle_id": "N001-ARGON-RESEARCH-2026-12-08",
     "engine": "research/mitochondria-vesicle-cell-time/n001_argon_data_validation.py",
@@ -15073,5 +15800,50 @@
         "path": "echo/heart/human-cell-time-organ-atlas/06-cell-time-aging-atlas/IGF1_CROSSLINKS_20261209.json"
       }
     ]
+  },
+  "ft3_system_module": {
+    "record_id": "N001-FT3-SYSTEM-001",
+    "status": "SOURCE_ATTRIBUTED_FT3_RESEARCH_MODULE_SIX_ROOM_INTEGRATION_NOT_CLINICALLY_VALIDATED",
+    "mode": "SIMULATION_ONLY",
+    "version": "NO_VERSION",
+    "rule": "ADD_MORE_NEVER_ERASE",
+    "paths": {
+      "readme": "research/ft3/README_FT3_SYSTEM.md",
+      "json": "research/ft3/FT3_SYSTEM.json",
+      "global_registry": "echo/heart/human-cell-time-organ-atlas/GLOBAL_CROSS_ROOM_REGISTRY.json"
+    },
+    "room_codes": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ],
+    "source_ids": [
+      "SRC_FT3_NCBI_PHYSIOLOGY_2022",
+      "SRC_FT3_ENDOTEXT_CELLULAR_UPTAKE",
+      "SRC_FT3_ENDOTEXT_METABOLISM",
+      "SRC_FT3_ATA_TESTS",
+      "SRC_FT3_ATA_LAB_REVIEW_2023",
+      "SRC_FT3_ARUP_TESTING_2025",
+      "SRC_FT3_ASSAY_RELIABILITY_2016"
+    ],
+    "identity_firewall": {
+      "fT3_is_mitochondrial_derived_peptide": false,
+      "genomic_origin": "THYROID_HORMONE_SYSTEM; T3 IS AN IODINATED AMINO-ACID-DERIVED HORMONE, NOT A PEPTIDE ENCODED BY MT_RNR1_OR_MT_RNR2",
+      "distinct_from": [
+        "FT4",
+        "TOTAL_T3",
+        "REVERSE_T3",
+        "IGF1",
+        "INSULIN",
+        "HUMANIN",
+        "SHLP1-6",
+        "MOTS-c"
+      ],
+      "no_MDP_origin_or_exosome_cargo_assumption": true
+    },
+    "evidence_status": "LITERATURE_LEVEL_ONLY; NO_PATIENT_DATA; NO_CLINICAL_VALIDATION"
   }
 }

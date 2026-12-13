@@ -1,0 +1,94 @@
+{
+  "record_id": "N001-FT3-ROOM-03-20261209",
+  "module_id": "N001-FT3-SYSTEM-001",
+  "room_code": "03",
+  "room_name": "Energy & Ion Homeostasis",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "link_semantics": "LITERATURE_CONTEXT_OR_RESEARCH_HYPOTHESIS; NOT_AUTOMATIC_CAUSATION",
+  "links": [
+    {
+      "from": "DIO2",
+      "to": "T4",
+      "type": "LOCAL_INTRACELLULAR_T3_GENERATION",
+      "evidence_status": "LITERATURE_LEVEL_ONLY",
+      "validation_status": "NOT_SAMPLE_SPECIFIC",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FT3_NCBI_PHYSIOLOGY_2022",
+        "SRC_FT3_ENDOTEXT_CELLULAR_UPTAKE",
+        "SRC_FT3_ENDOTEXT_METABOLISM",
+        "SRC_FT3_ATA_TESTS",
+        "SRC_FT3_ATA_LAB_REVIEW_2023",
+        "SRC_FT3_ARUP_TESTING_2025",
+        "SRC_FT3_ASSAY_RELIABILITY_2016"
+      ]
+    },
+    {
+      "from": "T3",
+      "to": "THRA_THRB",
+      "type": "TRANSCRIPTIONAL_METABOLIC_REGULATION",
+      "evidence_status": "LITERATURE_LEVEL_ONLY",
+      "validation_status": "NOT_SAMPLE_SPECIFIC",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FT3_NCBI_PHYSIOLOGY_2022",
+        "SRC_FT3_ENDOTEXT_CELLULAR_UPTAKE",
+        "SRC_FT3_ENDOTEXT_METABOLISM",
+        "SRC_FT3_ATA_TESTS",
+        "SRC_FT3_ATA_LAB_REVIEW_2023",
+        "SRC_FT3_ARUP_TESTING_2025",
+        "SRC_FT3_ASSAY_RELIABILITY_2016"
+      ]
+    },
+    {
+      "from": "DIO3",
+      "to": "T3",
+      "type": "HORMONE_INACTIVATION",
+      "evidence_status": "LITERATURE_LEVEL_ONLY",
+      "validation_status": "NOT_SAMPLE_SPECIFIC",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FT3_NCBI_PHYSIOLOGY_2022",
+        "SRC_FT3_ENDOTEXT_CELLULAR_UPTAKE",
+        "SRC_FT3_ENDOTEXT_METABOLISM",
+        "SRC_FT3_ATA_TESTS",
+        "SRC_FT3_ATA_LAB_REVIEW_2023",
+        "SRC_FT3_ARUP_TESTING_2025",
+        "SRC_FT3_ASSAY_RELIABILITY_2016"
+      ]
+    },
+    {
+      "from": "FT3",
+      "to": "ATP_FLUX",
+      "type": "NO_DIRECT_ATP_FLUX_INFERENCE",
+      "evidence_status": "LITERATURE_LEVEL_ONLY",
+      "validation_status": "NOT_SAMPLE_SPECIFIC",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FT3_NCBI_PHYSIOLOGY_2022",
+        "SRC_FT3_ENDOTEXT_CELLULAR_UPTAKE",
+        "SRC_FT3_ENDOTEXT_METABOLISM",
+        "SRC_FT3_ATA_TESTS",
+        "SRC_FT3_ATA_LAB_REVIEW_2023",
+        "SRC_FT3_ARUP_TESTING_2025",
+        "SRC_FT3_ASSAY_RELIABILITY_2016"
+      ]
+    }
+  ],
+  "constraints": [
+    "Metabolic pathway context is not a measurement of ATP production or mitochondrial flux.",
+    "No patient-specific inference or treatment advice.",
+    "No mitochondrial-derived peptide, exosome cargo or causal cross-talk assumption."
+  ],
+  "sources": [
+    "SRC_FT3_NCBI_PHYSIOLOGY_2022",
+    "SRC_FT3_ENDOTEXT_CELLULAR_UPTAKE",
+    "SRC_FT3_ENDOTEXT_METABOLISM",
+    "SRC_FT3_ATA_TESTS",
+    "SRC_FT3_ATA_LAB_REVIEW_2023",
+    "SRC_FT3_ARUP_TESTING_2025",
+    "SRC_FT3_ASSAY_RELIABILITY_2016"
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "record_id": "N001-FT3-ROOM-05-20261209",
+  "module_id": "N001-FT3-SYSTEM-001",
+  "room_code": "05",
+  "room_name": "Organ–Signal Network",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "link_semantics": "LITERATURE_CONTEXT_OR_RESEARCH_HYPOTHESIS; NOT_AUTOMATIC_CAUSATION",
+  "links": [
+    {
+      "from": "HPT_AXIS",
+      "to": "THYROID_GLAND",
+      "type": "TSH_REGULATED_HORMONE_OUTPUT",
+      "evidence_status": "LITERATURE_LEVEL_ONLY",
+      "validation_status": "NOT_SAMPLE_SPECIFIC",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FT3_NCBI_PHYSIOLOGY_2022",
+        "SRC_FT3_ENDOTEXT_CELLULAR_UPTAKE",
+        "SRC_FT3_ENDOTEXT_METABOLISM",
+        "SRC_FT3_ATA_TESTS",
+        "SRC_FT3_ATA_LAB_REVIEW_2023",
+        "SRC_FT3_ARUP_TESTING_2025",
+        "SRC_FT3_ASSAY_RELIABILITY_2016"
+      ]
+    },
+    {
+      "from": "T4",
+      "to": "T3",
+      "type": "PERIPHERAL_DEIODINATION",
+      "evidence_status": "LITERATURE_LEVEL_ONLY",
+      "validation_status": "NOT_SAMPLE_SPECIFIC",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FT3_NCBI_PHYSIOLOGY_2022",
+        "SRC_FT3_ENDOTEXT_CELLULAR_UPTAKE",
+        "SRC_FT3_ENDOTEXT_METABOLISM",
+        "SRC_FT3_ATA_TESTS",
+        "SRC_FT3_ATA_LAB_REVIEW_2023",
+        "SRC_FT3_ARUP_TESTING_2025",
+        "SRC_FT3_ASSAY_RELIABILITY_2016"
+      ]
+    },
+    {
+      "from": "T3",
+      "to": "TBG_TTR_ALBUMIN",
+      "type": "REVERSIBLE_PLASMA_BINDING",
+      "evidence_status": "LITERATURE_LEVEL_ONLY",
+      "validation_status": "NOT_SAMPLE_SPECIFIC",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FT3_NCBI_PHYSIOLOGY_2022",
+        "SRC_FT3_ENDOTEXT_CELLULAR_UPTAKE",
+        "SRC_FT3_ENDOTEXT_METABOLISM",
+        "SRC_FT3_ATA_TESTS",
+        "SRC_FT3_ATA_LAB_REVIEW_2023",
+        "SRC_FT3_ARUP_TESTING_2025",
+        "SRC_FT3_ASSAY_RELIABILITY_2016"
+      ]
+    },
+    {
+      "from": "FT3",
+      "to": "FT3_ASSAY_LIMITATIONS",
+      "type": "METHOD_DEPENDENT_MEASUREMENT",
+      "evidence_status": "LITERATURE_LEVEL_ONLY",
+      "validation_status": "NOT_SAMPLE_SPECIFIC",
+      "evidence_grade": "B",
+      "source_id": [
+        "SRC_FT3_NCBI_PHYSIOLOGY_2022",
+        "SRC_FT3_ENDOTEXT_CELLULAR_UPTAKE",
+        "SRC_FT3_ENDOTEXT_METABOLISM",
+        "SRC_FT3_ATA_TESTS",
+        "SRC_FT3_ATA_LAB_REVIEW_2023",
+        "SRC_FT3_ARUP_TESTING_2025",
+        "SRC_FT3_ASSAY_RELIABILITY_2016"
+      ]
+    }
+  ],
+  "constraints": [
+    "Interpret testing in assay, age and clinical context; fT3 is not a universal screening score.",
+    "No patient-specific inference or treatment advice.",
+    "No mitochondrial-derived peptide, exosome cargo or causal cross-talk assumption."
+  ],
+  "sources": [
+    "SRC_FT3_NCBI_PHYSIOLOGY_2022",
+    "SRC_FT3_ENDOTEXT_CELLULAR_UPTAKE",
+    "SRC_FT3_ENDOTEXT_METABOLISM",
+    "SRC_FT3_ATA_TESTS",
+    "SRC_FT3_ATA_LAB_REVIEW_2023",
+    "SRC_FT3_ARUP_TESTING_2025",
+    "SRC_FT3_ASSAY_RELIABILITY_2016"
+  ]
+}
