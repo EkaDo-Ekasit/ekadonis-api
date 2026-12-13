@@ -1,0 +1,166 @@
+{
+  "master_board": "NS-TC-000001",
+  "cell_id": "NS-TC-000001",
+  "cell_count": 1,
+  "engine": "PULSAR",
+  "project": "NEBULA",
+  "run_lineage": [
+    {
+      "run_id": "RUN087",
+      "parent_run": "RUN086",
+      "artifact": "NEBULA-CC-EX-000001",
+      "source_module": "CANCER_CELL_PROPAGATION",
+      "mode": "DIGITAL_SIMULATION_ONLY",
+      "parameters": {
+        "initial_cells": 1,
+        "generations": 5,
+        "max_cells": 128,
+        "spatial_model": "ABSTRACT_GRID",
+        "growth_model": "SYNTHETIC",
+        "death_model": "OPTIONAL",
+        "containment": "ENABLED"
+      },
+      "safety": {
+        "biological_action": "DISABLED",
+        "wet_lab_operation": "DISABLED",
+        "biological_release": "DISABLED",
+        "network_access": "DISABLED",
+        "external_write": "DISABLED",
+        "stop_on_limit": true
+      },
+      "provenance_status": "USER_SUPPLIED_EXTRACT"
+    },
+    {
+      "run_id": "RUN096",
+      "parent_context": "RUN087",
+      "purpose": "PUBLIC_REFERENCE + DIGITAL_SIMULATION + WORANUCH_AGENT + GITHUB_REVIEW_ARTIFACTS",
+      "status": "DRAFT_PULL_REQUESTS_OPEN",
+      "provenance_status": "GITHUB_FILES_WRITTEN_AND_READ_BACK; CI_AND_UNIT_TESTS_NOT_RUN"
+    }
+  ],
+  "continuity_contract": {
+    "storage": "APPEND_ONLY",
+    "version_control": "DISABLED",
+    "version_number": "NONE",
+    "original_preservation": true,
+    "duplicate_check": true,
+    "no_fabricated_data": true,
+    "update_mode": "ADD_WITHOUT_ERASE",
+    "one_unified_master_cell": true,
+    "master_cell_count_is_not_simulation_population": true
+  },
+  "architecture": {
+    "master_registry": {
+      "repository": "EkaDo-Ekasit/ekadonis-api",
+      "purpose": "central project memory, run lineage, integration map and public-reference registry"
+    },
+    "cancer_simulation": {
+      "repository": "EkaDo-Ekasit/Cancer",
+      "path": "simulation/cancer-cell-propagation/RUN096/",
+      "mode": "DIGITAL_SIMULATION_ONLY",
+      "biological_equivalence_claim": false
+    },
+    "simulation_reference": {
+      "repository": "EkaDo-Ekasit/Era-Cancer",
+      "distribution": "REFERENCE_ONLY"
+    },
+    "agent_control_plane": {
+      "repository": "EkaDo-Ekasit/Umbilical-Nexus-Control-Plane",
+      "agent_id": "NEBULA-AGENT-WORANUCH-000001",
+      "status": "PROPOSED_NOT_DEPLOYED"
+    }
+  },
+  "public_person_reference_policy": {
+    "record_id": "NEBULA-PERSON-REF-WORANUCH-000001",
+    "scope": "public professional facts only",
+    "identity_separation": "Woranuch Agent is an internal software agent and is not Woranuch Bhirombhakdi",
+    "no_impersonation": true,
+    "no_endorsement_claim": true,
+    "no_private_data_enrichment": true,
+    "no_sensitive_inference": true,
+    "no_automated_outreach": true,
+    "no_personal_profile_copy_to_simulation": true
+  },
+  "agent_policy": {
+    "agent_id": "NEBULA-AGENT-WORANUCH-000001",
+    "public_research": "READ_ONLY",
+    "github_read": "READ_ONLY",
+    "local_digital_simulation": "BOUNDED",
+    "review_branch_changes": "PROPOSE_ONLY",
+    "merge": "DISABLED",
+    "default_branch_write": "DISABLED",
+    "production_deploy": "DISABLED",
+    "secrets_access": "DISABLED",
+    "email_send": "DISABLED",
+    "slack_or_discussion_post": "DISABLED",
+    "calendar_write": "DISABLED",
+    "booking_purchase": "DISABLED",
+    "financial_trade": "DISABLED",
+    "private_data_ingest": "DISABLED",
+    "scheduler_or_24_7_runtime": "NOT_VERIFIED"
+  },
+  "integrations": {
+    "github": "REVIEW_BRANCH_AND_DRAFT_PR_ONLY",
+    "gmail": "NOT_CONFIGURED",
+    "outlook_email": "NOT_CONFIGURED",
+    "spotify": "NOT_CONFIGURED",
+    "slack": "NOT_CONFIGURED",
+    "data": "NOT_CONFIGURED",
+    "binance": "NOT_CONFIGURED",
+    "skyscanner": "NOT_CONFIGURED",
+    "supabase": "NOT_CONFIGURED_IN_RUN096",
+    "vercel": "NOT_CONFIGURED",
+    "google_calendar": "NOT_CONFIGURED",
+    "apple_music": "NOT_CONFIGURED",
+    "booking_com": "NOT_CONFIGURED",
+    "trip_com": "NOT_CONFIGURED",
+    "public_equity_investing": "NOT_CONFIGURED",
+    "product_design": "NOT_CONFIGURED"
+  },
+  "external_research_pipeline": [
+    "PUBLIC_SOURCE_DISCOVERY",
+    "SOURCE_PROVENANCE_CAPTURE",
+    "INTERNAL_RETRIEVAL",
+    "EVIDENCE_RECONCILIATION",
+    "ANALYSIS",
+    "SYNTHESIS",
+    "VALIDATION",
+    "REVIEW_BRANCH",
+    "HUMAN_APPROVAL"
+  ],
+  "privacy_and_memory_boundary": {
+    "included": [
+      "NEBULA project identifiers",
+      "RUN lineage",
+      "module descriptions",
+      "source provenance",
+      "verification and uncertainty status",
+      "repository mapping",
+      "safety and governance constraints"
+    ],
+    "excluded": [
+      "unrelated personal memories",
+      "private identity or contact details",
+      "credentials, tokens and secrets",
+      "private mailbox or calendar contents",
+      "health or financial personal data",
+      "private details about the public person"
+    ],
+    "note": "This is a project continuity memory, not a dump of the user's account memory."
+  },
+  "current_delivery": {
+    "draft_pull_requests": [
+      "https://github.com/EkaDo-Ekasit/ekadonis-api/pull/145",
+      "https://github.com/EkaDo-Ekasit/Cancer/pull/2",
+      "https://github.com/EkaDo-Ekasit/Era-Cancer/pull/2",
+      "https://github.com/EkaDo-Ekasit/Umbilical-Nexus-Control-Plane/pull/35"
+    ],
+    "all_account_repositories_audited": false,
+    "github_discussions_synced": false,
+    "external_connectors_activated": false,
+    "tests_executed": false,
+    "ci_verified": false,
+    "merged": false,
+    "deployed": false
+  }
+}
