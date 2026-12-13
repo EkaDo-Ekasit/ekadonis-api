@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/nebula/evidence-event.schema.json",
+  "title": "NEBULA Evidence Event",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "event_id",
+    "captured_at",
+    "source_url",
+    "claim",
+    "evidence_class",
+    "status"
+  ],
+  "properties": {
+    "event_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "captured_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "publisher": {
+      "type": "string"
+    },
+    "publication_date": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "claim": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evidence_class": {
+      "enum": [
+        "PRIMARY_STUDY",
+        "REVIEW",
+        "DATASET",
+        "DOCUMENTATION",
+        "PREPRINT",
+        "USER_NOTE",
+        "UNKNOWN"
+      ]
+    },
+    "room_ids": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "R01",
+          "R02",
+          "R03",
+          "R04",
+          "R05",
+          "R06"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "content_sha256": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-fA-F0-9]{64}$"
+    },
+    "status": {
+      "enum": [
+        "UNVERIFIED",
+        "VERIFIED",
+        "CONFLICT",
+        "HOLD",
+        "REJECTED"
+      ]
+    },
+    "reviewer_note": {
+      "type": "string"
+    }
+  }
+}
