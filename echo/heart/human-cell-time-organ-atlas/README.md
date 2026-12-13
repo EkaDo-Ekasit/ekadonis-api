@@ -53,3 +53,15 @@ Original owner payload is retained in the initial event record. Additions must b
 ## Scope of this GitHub update
 
 This commit creates a dedicated atlas room on `n001-bridge-live`. It does not rewrite every unrelated repository room, deploy a service, start a biological process, modify Supabase, send external messages, or change `main`.
+
+## Additional organ-domain module
+
+- [07 — Liver Knowledge Atlas](./07-liver-atlas/README.md): source-traceable human liver anatomy, cell ecosystem, zonation, blood/bile flow, metabolic functions and regeneration research. This is an additive module; the original six rooms retain their names and lineage.
+
+## Additional organ-domain module
+
+- [08 — Human Esophagus Knowledge Atlas](./08-esophagus-atlas/README.md): human esophageal wall histology, epithelial cell atlas, regional muscle composition, swallowing/peristalsis, sphincter physiology and mucosal immune interface. Additive; Liver Atlas and the six shared rooms remain preserved.
+
+## Additional organ-domain module
+
+- [09 — Human Large Intestine Knowledge Atlas](./09-large-intestine-atlas/README.md): cecum/colon/rectum/anal canal anatomy, crypt epithelial cells, two-layer mucus barrier, water/electrolyte and SCFA transport, microbiota and motility. Additive; earlier rooms and organ atlases remain preserved.

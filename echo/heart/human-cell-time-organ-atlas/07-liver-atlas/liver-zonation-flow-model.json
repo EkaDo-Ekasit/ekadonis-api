@@ -1,0 +1,113 @@
+{
+  "schema": "N001_LIVER_ZONATION_FLOW/1",
+  "mode": "SIMULATION_ONLY",
+  "species": "Homo sapiens",
+  "structures": [
+    {
+      "id": "LIV-STRUCT-PORTAL-TRACT",
+      "name": "Portal tract",
+      "components": [
+        "portal_venule",
+        "hepatic_arteriole",
+        "bile_ductule",
+        "connective_tissue"
+      ],
+      "evidence": "AASLD_NORMAL_HISTOLOGY"
+    },
+    {
+      "id": "LIV-STRUCT-SINUSOID",
+      "name": "Hepatic sinusoid",
+      "components": [
+        "fenestrated_liver_sinusoidal_endothelium",
+        "Kupffer_cells",
+        "space_of_Disse_with_HSCs",
+        "hepatocyte_plates"
+      ],
+      "evidence": "NCBI_ANATOMY; HUMAN_SPATIAL_ATLAS"
+    },
+    {
+      "id": "LIV-STRUCT-CENTRAL-VEIN",
+      "name": "Central vein",
+      "components": [
+        "central_venous_outflow"
+      ],
+      "evidence": "AASLD_NORMAL_HISTOLOGY"
+    },
+    {
+      "id": "LIV-STRUCT-BILE-CANALICULUS",
+      "name": "Bile canaliculus",
+      "components": [
+        "apical_hepatocyte_membranes",
+        "canalicular_lumen"
+      ],
+      "evidence": "AASLD_NORMAL_HISTOLOGY; NCBI_BILIARY_DUCTS"
+    }
+  ],
+  "flows": [
+    {
+      "id": "LIV-FLOW-BLOOD",
+      "from": "portal_tract",
+      "through": [
+        "sinusoid"
+      ],
+      "to": "central_vein",
+      "direction": "PORTAL_TO_CENTRAL",
+      "contains": [
+        "portal_venous_blood",
+        "hepatic_arterial_blood"
+      ],
+      "evidence": "AASLD_NORMAL_HISTOLOGY"
+    },
+    {
+      "id": "LIV-FLOW-BILE",
+      "from": "hepatocyte_bile_canaliculi",
+      "through": [
+        "canals_of_Hering",
+        "bile_ductules",
+        "interlobular_bile_ducts"
+      ],
+      "to": "right_and_left_hepatic_ducts",
+      "direction": "TOWARD_PORTAL_TRACT_DUCTS",
+      "relationship_to_blood": "OPPOSITE_DIRECTION_AT_LOBULAR_SCALE",
+      "evidence": "AASLD_NORMAL_HISTOLOGY; NCBI_BILIARY_DUCTS"
+    }
+  ],
+  "zones": [
+    {
+      "id": "LIV-ZONE-1",
+      "name": "Periportal",
+      "relative_environment": "relatively_high_oxygen_and_nutrient_inflow",
+      "canonical_examples": [
+        "gluconeogenesis",
+        "beta_oxidation"
+      ],
+      "caveat": "Functions and marker genes are species- and context-dependent."
+    },
+    {
+      "id": "LIV-ZONE-2",
+      "name": "Midzonal",
+      "relative_environment": "intermediate",
+      "canonical_examples": [
+        "mixed_or_transition_patterns"
+      ],
+      "caveat": "Not a universal fixed midpoint state."
+    },
+    {
+      "id": "LIV-ZONE-3",
+      "name": "Pericentral",
+      "relative_environment": "relatively_lower_oxygen",
+      "canonical_examples": [
+        "glycolysis",
+        "lipogenesis",
+        "many_xenobiotic_biotransformation_programmes"
+      ],
+      "caveat": "Do not assume identical human and mouse zonation. The 2026 live-donor human spatial atlas reports human-specific shifts."
+    }
+  ],
+  "modeling_rules": [
+    "do_not_merge_classic_lobule_portal_lobule_and_acinus_as_identical_units",
+    "flow_directions_are_structural_not_quantitative_hemodynamics",
+    "no oxygen_or_metabolite_flux_values_without_direct_dataset",
+    "zone_assignments_require_species_donor_assay_and_disease_context"
+  ]
+}

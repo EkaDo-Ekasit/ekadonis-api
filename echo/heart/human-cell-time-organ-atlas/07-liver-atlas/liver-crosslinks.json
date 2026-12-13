@@ -1,0 +1,61 @@
+{
+  "schema": "N001_LIVER_CROSSLINKS/1",
+  "mode": "SIMULATION_ONLY",
+  "relationship_semantics": "NON_CAUSAL_TYPED_REFERENCES",
+  "links": [
+    {
+      "id": "LIV-X-GENOME",
+      "from": "07-liver-atlas",
+      "to": "01-genome-epigenome-atlas",
+      "type": "RESEARCH_CONTEXT",
+      "hypothesis": "Hepatocyte and non-parenchymal cell states are associated with cell-type and spatially resolved gene-expression programmes.",
+      "status": "SOURCE_SUPPORTED_GENERAL; exact gene claims require dataset-level records"
+    },
+    {
+      "id": "LIV-X-MITO",
+      "from": "07-liver-atlas",
+      "to": "02-mitochondrial-peptide-atlas",
+      "type": "RESEARCH_CONTEXT",
+      "hypothesis": "Hepatocyte metabolic state and mitochondrial transcript/protein programmes are relevant to liver-cell energy research.",
+      "status": "RESEARCH_CONTEXT_ONLY; no mitochondrial-derived peptide liver function or therapeutic effect inferred"
+    },
+    {
+      "id": "LIV-X-ENERGY",
+      "from": "07-liver-atlas",
+      "to": "03-energy-ion-homeostasis",
+      "type": "PHYSIOLOGY_CONTEXT",
+      "hypothesis": "Lobular oxygen/nutrient gradients and hepatocyte metabolic zonation provide a tissue context for energy and ion-homeostasis research.",
+      "status": "SOURCE_SUPPORTED_GENERAL; no ATP flux or ion concentration inferred"
+    },
+    {
+      "id": "LIV-X-ORGANELLE",
+      "from": "07-liver-atlas",
+      "to": "04-organelle-vesicle-network",
+      "type": "CELL_BIOLOGY_CONTEXT",
+      "hypothesis": "Hepatocyte polarity, bile canaliculi, secretory traffic and organelle function are relevant shared topics.",
+      "status": "RESEARCH_CONTEXT_ONLY; exact trafficking mechanisms require primary-source verification"
+    },
+    {
+      "id": "LIV-X-SIGNAL",
+      "from": "07-liver-atlas",
+      "to": "05-organ-signal-network",
+      "type": "SIGNALING_CONTEXT",
+      "hypothesis": "Liver metabolism, bile-acid signalling, immune interactions and repair involve intercellular signalling.",
+      "status": "REVIEW_SUPPORTED; pathway-specific causal claims require separate evidence"
+    },
+    {
+      "id": "LIV-X-TIME",
+      "from": "07-liver-atlas",
+      "to": "06-cell-time-aging-atlas",
+      "type": "TEMPORAL_CONTEXT",
+      "hypothesis": "Liver metabolism, injury responses, regeneration and aging vary across time and biological context.",
+      "status": "RESEARCH_CONTEXT_ONLY; no unitless Time Gate variable is treated as biological time"
+    }
+  ],
+  "governance": [
+    "ASSOCIATION != CAUSATION",
+    "PRECLINICAL != CLINICAL",
+    "UNKNOWN_SOURCE = HOLD",
+    "species_and_assay_firewall_required"
+  ]
+}

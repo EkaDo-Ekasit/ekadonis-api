@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:n001:esophagus-atlas-record:1",
+  "title": "N001 Human Esophagus Atlas Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "record_type",
+    "label",
+    "species",
+    "evidence_status",
+    "source_ids",
+    "mode"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^ESO-[A-Z0-9-]+$"
+    },
+    "record_type": {
+      "enum": [
+        "cell",
+        "wall_layer",
+        "region",
+        "junction",
+        "motility_event",
+        "crosslink",
+        "claim",
+        "assay",
+        "source"
+      ]
+    },
+    "label": {
+      "type": "string",
+      "minLength": 1
+    },
+    "species": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tissue_context": {
+      "type": "string"
+    },
+    "cell_type": {
+      "type": "string"
+    },
+    "evidence_status": {
+      "enum": [
+        "SOURCE_VERIFIED",
+        "REVIEW_SUPPORTED",
+        "SOFTWARE_SYNTHESIS",
+        "USER_REPORTED",
+        "PENDING",
+        "UNKNOWN_HOLD"
+      ]
+    },
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "mode": {
+      "const": "SIMULATION_ONLY"
+    },
+    "inference": {
+      "type": "boolean"
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}

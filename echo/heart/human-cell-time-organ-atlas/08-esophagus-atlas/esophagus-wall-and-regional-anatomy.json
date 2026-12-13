@@ -1,0 +1,98 @@
+{
+  "schema": "N001_ESOPHAGUS_WALL_ANATOMY/1",
+  "species": "Homo sapiens",
+  "mode": "SIMULATION_ONLY",
+  "wall_layers": [
+    {
+      "id": "ESO-LAYER-MUCOSA",
+      "order": 1,
+      "components": [
+        "nonkeratinized_stratified_squamous_epithelium",
+        "lamina_propria",
+        "muscularis_mucosae"
+      ],
+      "primary_role": "barrier_and_local_protection"
+    },
+    {
+      "id": "ESO-LAYER-SUBMUCOSA",
+      "order": 2,
+      "components": [
+        "connective_tissue",
+        "blood_vessels",
+        "lymphatics",
+        "esophageal_glands",
+        "Meissner_submucosal_plexus"
+      ],
+      "primary_role": "support_lubrication_and_neurovascular_supply"
+    },
+    {
+      "id": "ESO-LAYER-MUSCULARIS-PROPRIA",
+      "order": 3,
+      "components": [
+        "inner_circular_muscle",
+        "myenteric_Auerbach_plexus",
+        "outer_longitudinal_muscle"
+      ],
+      "primary_role": "bolus_propulsion"
+    },
+    {
+      "id": "ESO-LAYER-OUTER",
+      "order": 4,
+      "components": [
+        "adventitia_most_of_length",
+        "serosa_on_short_abdominal_segment_where_present"
+      ],
+      "primary_role": "attachment_and_outer_boundary"
+    }
+  ],
+  "regional_muscle": [
+    {
+      "id": "ESO-REGION-UPPER",
+      "name": "Proximal third",
+      "dominant_muscle": "striated_skeletal",
+      "gradient_note": "Predominantly striated; boundary is not an exact universal fraction"
+    },
+    {
+      "id": "ESO-REGION-MIDDLE",
+      "name": "Middle region",
+      "dominant_muscle": "mixed_striated_and_smooth",
+      "gradient_note": "Transition region"
+    },
+    {
+      "id": "ESO-REGION-LOWER",
+      "name": "Distal third",
+      "dominant_muscle": "smooth",
+      "gradient_note": "Predominantly smooth muscle"
+    }
+  ],
+  "junctions": [
+    {
+      "id": "ESO-JUNCTION-UPPER",
+      "name": "Upper esophageal sphincter",
+      "type": "physiological_high_pressure_zone",
+      "components": [
+        "cricopharyngeus_and_adjacent_muscle"
+      ],
+      "role": "limits_air_entry_and_regurgitation_between_swallow_events"
+    },
+    {
+      "id": "ESO-JUNCTION-LOWER",
+      "name": "Lower esophageal sphincter / esophagogastric junction",
+      "type": "physiological_high_pressure_zone_and_anatomical_junction",
+      "components": [
+        "intrinsic_distal_esophageal_smooth_muscle",
+        "crural_diaphragm",
+        "intra_abdominal_esophageal_segment",
+        "junctional_geometry"
+      ],
+      "role": "composite_antireflux_barrier"
+    }
+  ],
+  "transition": "Esophageal non-keratinized stratified squamous epithelium transitions to gastric simple columnar epithelium at the esophagogastric junction; exact junctional anatomy varies.",
+  "modeling_rules": [
+    "do_not_call_entire_esophagus_serosa",
+    "do_not_assume_rodent_keratinized_epithelium_is_human_normal",
+    "muscle_regional_gradient_not_sharp_three_equal_segments",
+    "LES_is_composite_physiological_barrier_not_single_valve"
+  ]
+}
