@@ -1,0 +1,84 @@
+{
+  "master_board": "NS-TC-000001",
+  "run": "RUN094",
+  "status": "DISCOVERY_STAGE_ONLY",
+  "data_ingested": false,
+  "sources": [
+    {
+      "id": "SRC-R01-01",
+      "rooms": [
+        "R01",
+        "R05"
+      ],
+      "name": "NCI Genomic Data Commons API",
+      "url": "https://gdc.cancer.gov/developers/gdc-application-programming-interface-api",
+      "publisher": "National Cancer Institute",
+      "use": "Search, query, analyze, and retrieve cancer genomic data and metadata",
+      "access": "Mixed open and controlled; controlled requires dbGaP authorization",
+      "caveat": "Research resource; not definitive clinical outcome evidence."
+    },
+    {
+      "id": "SRC-R01-02",
+      "rooms": [
+        "R01",
+        "R06"
+      ],
+      "name": "NCBI Gene Expression Omnibus",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/",
+      "publisher": "NCBI",
+      "use": "Public functional genomics studies and expression datasets",
+      "access": "Public repository; dataset-specific terms and metadata still require review",
+      "caveat": "Study design and sample metadata must be evaluated before cross-study comparison."
+    },
+    {
+      "id": "SRC-R02-01",
+      "rooms": [
+        "R02",
+        "R03"
+      ],
+      "name": "MitoCarta 3.0",
+      "url": "https://www.broadinstitute.org/mitocarta/mitocarta30-inventory-mammalian-mitochondrial-proteins-and-pathways",
+      "publisher": "Broad Institute",
+      "use": "Curated mammalian mitochondrial protein inventory, sub-compartment and pathway annotations",
+      "access": "Public downloadable reference datasets",
+      "caveat": "Inventory is an evidence-curated reference, not a complete or functional proof for every protein/peptide."
+    },
+    {
+      "id": "SRC-R02-02",
+      "rooms": [
+        "R02"
+      ],
+      "name": "UniProt REST API documentation",
+      "url": "https://www.uniprot.org/help/api",
+      "publisher": "UniProt",
+      "use": "Programmatic protein-entry retrieval and identifier mapping",
+      "access": "Public API subject to service guidance and data licensing",
+      "caveat": "Annotation evidence and reviewed/unreviewed status must be retained."
+    },
+    {
+      "id": "SRC-R03-01",
+      "rooms": [
+        "R03",
+        "R05"
+      ],
+      "name": "Human Protein Atlas downloadable data",
+      "url": "https://www.proteinatlas.org/about/download",
+      "publisher": "Human Protein Atlas",
+      "use": "Programmatic tissue and cell protein-expression reference data",
+      "access": "Public downloads; check current release and terms",
+      "caveat": "Expression associations do not establish causal signaling or physiological effect."
+    },
+    {
+      "id": "SRC-R06-01",
+      "rooms": [
+        "R06"
+      ],
+      "name": "NIA AgingResearchBiobank",
+      "url": "https://www.nia.nih.gov/research/resource/agingresearchbiobank",
+      "publisher": "National Institute on Aging",
+      "use": "Aging-related cohort, imaging, biospecimen and data resource",
+      "access": "Controlled access; qualified investigator process; distributed materials are de-identified",
+      "caveat": "Do not scrape or ingest controlled data without approval."
+    }
+  ]
+}
