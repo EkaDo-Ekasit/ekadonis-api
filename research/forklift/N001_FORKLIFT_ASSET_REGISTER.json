@@ -1,0 +1,21 @@
+{
+  "record_id": "N001-FORKLIFT-ASSET-REGISTER-001",
+  "canonical_version": "NO_VERSION",
+  "mode": "SIMULATION_ONLY",
+  "state": "EMPTY_TEMPLATE_AWAITING_VERIFIED_INPUT",
+  "forklifts": [],
+  "loads": [],
+  "operators": [],
+  "sites": [],
+  "lift_jobs": [],
+  "maintenance_events": [],
+  "rules": [
+    "Keep one physical forklift per equipment_id and one physical load per load_id.",
+    "Record actual load mass separately from rated capacity.",
+    "Attach OEM load chart for exact truck, mast, attachment, load centre and lift height.",
+    "Operator training category must match the actual forklift type; employer authorization is a separate field.",
+    "Do not store unnecessary personal data; use operator reference IDs.",
+    "Unknown or missing evidence remains HOLD_MISSING_DATA.",
+    "No dispatch or lifting authorization is implied by a structurally valid record."
+  ]
+}

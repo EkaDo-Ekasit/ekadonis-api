@@ -1,0 +1,33 @@
+name: N001 Wedding Event Catering Validation
+
+on:
+  push:
+    branches:
+      - n001-wedding-event-catering-20261209
+    paths:
+      - "research/catering/**"
+      - "scripts/catering_event.py"
+      - "tests/test_catering_event.py"
+      - ".github/workflows/n001_catering_event_validation.yml"
+  pull_request:
+    paths:
+      - "research/catering/**"
+      - "scripts/catering_event.py"
+      - "tests/test_catering_event.py"
+      - ".github/workflows/n001_catering_event_validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run synthetic event tests
+        run: python -m unittest discover -s tests -p "test_catering_event.py" -v
+      - name: Compile validator
+        run: python -m py_compile scripts/catering_event.py
