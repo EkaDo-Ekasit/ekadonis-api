@@ -1,0 +1,282 @@
+{
+  "record_id": "N001-ELEMENT-SET-001",
+  "title": "N001 Atomic Number Element Set",
+  "mode": "REFERENCE_ONLY_SIMULATION_ONLY",
+  "status": "DRAFT_EVIDENCE_REGISTER",
+  "source_policy": "USER_PROVIDED_ATOMIC_NUMBERS_ARE_INPUTS_NOT_VERIFIED_CLAIMS",
+  "governance": [
+    "ADD_MORE_NEVER_ERASE",
+    "VERIFY_BEFORE_INTEGRATION",
+    "USER_PROVIDED_NOT_EQUAL_VERIFIED",
+    "UNKNOWN_SOURCE_HOLD",
+    "SIMULATION_ONLY",
+    "SYNTHETIC_DATA_SEPARATE_FROM_MEASURED_DATA"
+  ],
+  "atomic_numbers_requested": [
+    1,
+    3,
+    12,
+    34,
+    33,
+    42,
+    5,
+    7,
+    11
+  ],
+  "elements": [
+    {
+      "atomic_number": 1,
+      "symbol": "H",
+      "name": "Hydrogen",
+      "standard_atomic_weight": 1.008,
+      "category": "nonmetal",
+      "bio_context": "Hydrogen atoms occur in water and biomolecules; H+ gradients are central to proton-coupled energy transduction. Distinguish H atom, H2, and H+.",
+      "common_chemical_forms": [
+        "H",
+        "H2",
+        "H+"
+      ],
+      "nutritional_status": "not classified as a standalone mineral nutrient",
+      "safety_note": "Hydrogen gas is flammable; this record contains no generation or handling procedures."
+    },
+    {
+      "atomic_number": 3,
+      "symbol": "Li",
+      "name": "Lithium",
+      "standard_atomic_weight": 6.94,
+      "category": "alkali_metal",
+      "bio_context": "Lithium is not established as an essential human nutrient. Lithium-containing medicines are pharmacologically active and require clinical monitoring; do not infer nutritional use from the element record.",
+      "common_chemical_forms": [
+        "Li",
+        "Li+"
+      ],
+      "nutritional_status": "essentiality in humans not established",
+      "safety_note": "Lithium metal is reactive; lithium salts used as medicines have a narrow therapeutic index and toxicity risk. No dosing or preparation guidance."
+    },
+    {
+      "atomic_number": 12,
+      "symbol": "Mg",
+      "name": "Magnesium",
+      "standard_atomic_weight": 24.305,
+      "category": "alkaline_earth_metal",
+      "bio_context": "Mg2+ is a cofactor in hundreds of enzyme systems, supports ATP-dependent reactions, nucleic-acid biology, neuromuscular function and bone.",
+      "common_chemical_forms": [
+        "Mg",
+        "Mg2+"
+      ],
+      "nutritional_status": "essential nutrient",
+      "safety_note": "Excess magnesium, especially with impaired renal clearance or certain medicines, can cause harm; no supplement dosing guidance."
+    },
+    {
+      "atomic_number": 34,
+      "symbol": "Se",
+      "name": "Selenium",
+      "standard_atomic_weight": 78.971,
+      "category": "nonmetal",
+      "bio_context": "Selenium is incorporated as selenocysteine in selenoproteins, including glutathione peroxidases and thioredoxin reductases; both deficiency and excess matter.",
+      "common_chemical_forms": [
+        "Se",
+        "selenide",
+        "selenite",
+        "selenate",
+        "selenocysteine"
+      ],
+      "nutritional_status": "essential trace nutrient",
+      "safety_note": "Narrow margin between nutritional adequacy and excess; no supplementation or compound handling instructions."
+    },
+    {
+      "atomic_number": 33,
+      "symbol": "As",
+      "name": "Arsenic",
+      "standard_atomic_weight": 74.922,
+      "category": "metalloid",
+      "bio_context": "No established nutritional role in humans. Toxicity depends strongly on chemical species; inorganic arsenic is substantially more hazardous than many organic arsenic species found in seafood.",
+      "common_chemical_forms": [
+        "As(0)",
+        "As(III)",
+        "As(V)",
+        "organic_arsenic_species"
+      ],
+      "nutritional_status": "not an essential human nutrient",
+      "safety_note": "HIGH_HAZARD: inorganic arsenic is toxic and carcinogenic. Reference/toxicology only; no synthesis, exposure, dosing, or remediation procedures."
+    },
+    {
+      "atomic_number": 42,
+      "symbol": "Mo",
+      "name": "Molybdenum",
+      "standard_atomic_weight": 95.95,
+      "category": "transition_metal",
+      "bio_context": "Molybdenum is a component of molybdopterin cofactor used by sulfite oxidase, xanthine oxidoreductase, aldehyde oxidase and mARC enzymes.",
+      "common_chemical_forms": [
+        "Mo",
+        "molybdate",
+        "molybdopterin_cofactor"
+      ],
+      "nutritional_status": "essential trace nutrient",
+      "safety_note": "Excess exposure can be harmful; no supplement dosing or chemical handling guidance."
+    },
+    {
+      "atomic_number": 5,
+      "symbol": "B",
+      "name": "Boron",
+      "standard_atomic_weight": 10.81,
+      "category": "metalloid",
+      "bio_context": "Boron is important in plant cell walls, growth and reproduction. A clear essential biological function in humans has not been established.",
+      "common_chemical_forms": [
+        "B",
+        "boric_acid",
+        "borate"
+      ],
+      "nutritional_status": "not classified as essential for humans by NIH ODS",
+      "safety_note": "Toxicity depends on compound and exposure; no borate preparation or dosing guidance."
+    },
+    {
+      "atomic_number": 7,
+      "symbol": "N",
+      "name": "Nitrogen",
+      "standard_atomic_weight": 14.007,
+      "category": "nonmetal",
+      "bio_context": "Nitrogen is present in amino acids, proteins, nucleotides and many cofactors. Distinguish atmospheric N2 from biologically incorporated nitrogen and reactive nitrogen species.",
+      "common_chemical_forms": [
+        "N",
+        "N2",
+        "NH3",
+        "NH4+",
+        "NO2-",
+        "NO3-"
+      ],
+      "nutritional_status": "essential constituent of biological molecules; obtained through dietary nitrogen compounds",
+      "safety_note": "Nitrogen gas can displace oxygen and cause asphyxiation; nitrogen oxides and ammonia have distinct hazards. No generation or exposure procedures."
+    },
+    {
+      "atomic_number": 11,
+      "symbol": "Na",
+      "name": "Sodium",
+      "standard_atomic_weight": 22.99,
+      "category": "alkali_metal",
+      "bio_context": "Na+ is a major extracellular cation involved in fluid balance, membrane potentials, nerve signaling and secondary active transport. Elemental sodium metal is not physiologically interchangeable with Na+.",
+      "common_chemical_forms": [
+        "Na",
+        "Na+"
+      ],
+      "nutritional_status": "essential electrolyte; intake excess is a health concern",
+      "safety_note": "Elemental sodium metal reacts vigorously with water; no handling or reaction instructions."
+    }
+  ],
+  "cross_links": [
+    {
+      "target": "N001-ION-MATRIX-001",
+      "relation": "STRUCTURAL_ONLY",
+      "note": "Mg2+ and Na+ may connect to ion matrix; do not collapse elemental records into ion records."
+    },
+    {
+      "target": "N001-MN-REF-001",
+      "relation": "STRUCTURAL_ONLY",
+      "note": "Cross-reference trace-element cofactor architecture only; no direct substitution."
+    },
+    {
+      "target": "N001-MITOCHONDRIAL-REDOX",
+      "relation": "HOLD_FOR_EVIDENCE",
+      "note": "Selenium selenoproteins and Mg-dependent metabolism are context links, not proof of a specific causal pathway."
+    }
+  ],
+  "safety_exclusions": [
+    "no_element_or_compound_synthesis",
+    "no_reagent_or_reaction_recipes",
+    "no_dosing_or_supplementation_instructions",
+    "no_exposure_generation",
+    "no_clinical_treatment_recommendations",
+    "no_home_remediation_or_decontamination_protocols",
+    "no claims that arsenic is nutritional",
+    "no inference that lithium is an essential nutrient",
+    "no equivalence between elemental metals and physiological ions"
+  ],
+  "sources": [
+    {
+      "id": "SRC-NIST-PT-2024",
+      "organization": "NIST",
+      "title": "Periodic Table of the Elements",
+      "url": "https://www.nist.gov/system/files/documents/2024/06/25/NIST_periodictable_June24_iupac.pdf",
+      "supports": [
+        "atomic numbers",
+        "symbols",
+        "standard atomic weights"
+      ]
+    },
+    {
+      "id": "SRC-NIH-ODS-MG",
+      "organization": "NIH Office of Dietary Supplements",
+      "title": "Magnesium Fact Sheet for Health Professionals",
+      "url": "https://ods.od.nih.gov/factsheets/magnesium-HealthProfessional/",
+      "supports": [
+        "magnesium enzyme cofactors",
+        "ATP and physiology"
+      ]
+    },
+    {
+      "id": "SRC-NIH-ODS-SE",
+      "organization": "NIH Office of Dietary Supplements",
+      "title": "Selenium Fact Sheet for Health Professionals",
+      "url": "https://ods.od.nih.gov/factsheets/Selenium-HealthProfessional/",
+      "supports": [
+        "selenium nutrition"
+      ]
+    },
+    {
+      "id": "SRC-NIH-ODS-MO",
+      "organization": "NIH Office of Dietary Supplements",
+      "title": "Molybdenum Fact Sheet for Health Professionals",
+      "url": "https://ods.od.nih.gov/factsheets/molybdenum-healthprofessional/",
+      "supports": [
+        "molybdopterin and molybdoenzymes"
+      ]
+    },
+    {
+      "id": "SRC-NIH-ODS-B",
+      "organization": "NIH Office of Dietary Supplements",
+      "title": "Boron Fact Sheet",
+      "url": "https://ods.od.nih.gov/factsheets/Boron-HealthProfessional/",
+      "supports": [
+        "plant biology",
+        "human essentiality status"
+      ]
+    },
+    {
+      "id": "SRC-WHO-AS",
+      "organization": "World Health Organization",
+      "title": "Arsenic Fact Sheet",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/arsenic",
+      "supports": [
+        "inorganic arsenic toxicity",
+        "public health risk"
+      ]
+    },
+    {
+      "id": "SRC-ATSDR-AS",
+      "organization": "ATSDR",
+      "title": "Clinician Brief: Arsenic",
+      "url": "https://www.atsdr.cdc.gov/environmental-medicine/hcp/clinician-briefs/arsenic.html",
+      "supports": [
+        "arsenic species",
+        "exposure and health effects"
+      ]
+    }
+  ],
+  "validation": {
+    "schema": "n001-element-reference-v1",
+    "required_atomic_numbers": [
+      1,
+      3,
+      12,
+      34,
+      33,
+      42,
+      5,
+      7,
+      11
+    ],
+    "require_species_distinction": true,
+    "require_safety_exclusions": true,
+    "require_source_urls": true
+  }
+}
