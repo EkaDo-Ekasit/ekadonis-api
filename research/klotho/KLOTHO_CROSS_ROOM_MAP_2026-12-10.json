@@ -1,0 +1,215 @@
+{
+  "record_id": "N001-KLOTHO-CROSS-ROOM-MAP-2026-12-10",
+  "mode": "RESEARCH_INDEX_ONLY",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "status": "INITIAL_SYNTHESIS; SOURCE_REVIEW_REQUIRED; ACCOUNT_WIDE_DISCOVERY_PARTIAL",
+  "primary_subject": "ALPHA_KLOTHO",
+  "distinct_family_members": [
+    "ALPHA_KLOTHO_KL",
+    "BETA_KLOTHO_KLB",
+    "GAMMA_KLOTHO"
+  ],
+  "evidence_grade_rubric": {
+    "A": "Replicated direct primary evidence in relevant human context",
+    "B": "Direct primary experimental evidence; replication or human-context coverage incomplete",
+    "C": "Peer-reviewed secondary synthesis or indirect evidence",
+    "D": "Hypothesis or weak indirect support",
+    "U": "Not assessed"
+  },
+  "nodes": [
+    {
+      "id": "N001:NODE:ALPHA_KLOTHO",
+      "gene": "KL",
+      "form": [
+        "MEMBRANE_BOUND",
+        "SOLUBLE_SHED_ECTODOMAIN"
+      ],
+      "evidence_grade": "C",
+      "notes": "Specify isoform, tissue, assay and source for each claim."
+    },
+    {
+      "id": "N001:NODE:BETA_KLOTHO",
+      "gene": "KLB",
+      "evidence_grade": "C",
+      "notes": "Keep distinct from alpha-Klotho; FGF19/FGF21 context."
+    },
+    {
+      "id": "N001:NODE:FGF23",
+      "evidence_grade": "B",
+      "notes": "Endocrine phosphaturic hormone; annotate tissue and assay."
+    },
+    {
+      "id": "N001:NODE:FGFR_COMPLEX",
+      "evidence_grade": "B",
+      "notes": "Receptor isoform and tissue context required."
+    },
+    {
+      "id": "N001:NODE:PHOSPHATE_HOMEOSTASIS",
+      "evidence_grade": "B"
+    },
+    {
+      "id": "N001:NODE:VITAMIN_D_REGULATION",
+      "evidence_grade": "B"
+    },
+    {
+      "id": "N001:NODE:CALCIUM_MINERAL_BALANCE",
+      "evidence_grade": "C"
+    },
+    {
+      "id": "N001:NODE:SOLUBLE_KLOTHO",
+      "evidence_grade": "C",
+      "notes": "Biofluid measurement does not imply EV/exosome association."
+    },
+    {
+      "id": "N001:NODE:EV_ASSOCIATED_KLOTHO",
+      "evidence_grade": "U",
+      "validation_status": "OPEN_QUESTION"
+    },
+    {
+      "id": "N001:NODE:EXOSOME_KLOTHO_CARGO",
+      "evidence_grade": "U",
+      "validation_status": "NOT_ESTABLISHED"
+    }
+  ],
+  "room_links": [
+    {
+      "room": "01-genome-epigenome-atlas",
+      "from": "KL",
+      "to": "ALPHA_KLOTHO",
+      "relationship": "GENE_TO_PROTEIN",
+      "status": "SOURCE_AND_ASSEMBLY_VALIDATION_REQUIRED"
+    },
+    {
+      "room": "01-genome-epigenome-atlas",
+      "from": "KLB",
+      "to": "BETA_KLOTHO",
+      "relationship": "DISTINCT_GENE_FAMILY_MEMBER",
+      "status": "KEEP_SEPARATE"
+    },
+    {
+      "room": "02-mitochondrial-peptide-atlas",
+      "from": "KLOTHO",
+      "to": "HUMANIN;SHLP1-SHLP6;MOTS_C",
+      "relationship": "RESEARCH_CROSS_REFERENCE_ONLY",
+      "status": "NO_DIRECT_MECHANISM_ASSERTED"
+    },
+    {
+      "room": "03-energy-ion-homeostasis",
+      "from": "FGF23_ALPHA_KLOTHO_FGFR",
+      "to": "PHOSPHATE_HOMEOSTASIS",
+      "relationship": "ENDOCRINE_SIGNALING",
+      "status": "ESTABLISHED_GENERAL_AXIS; SOURCE_LEVEL_EXTRACTION_PENDING"
+    },
+    {
+      "room": "03-energy-ion-homeostasis",
+      "from": "ALPHA_KLOTHO",
+      "to": "MITOCHONDRIAL_FUNCTION;ROS;OXIDATIVE_STRESS",
+      "relationship": "PROPOSED_CROSS_TALK",
+      "status": "MODEL_AND_TISSUE_SPECIFIC_REVIEW_REQUIRED"
+    },
+    {
+      "room": "04-organelle-vesicle-network",
+      "from": "MEMBRANE_ALPHA_KLOTHO",
+      "to": "SOLUBLE_KLOTHO",
+      "relationship": "PROTEOLYTIC_ECTODOMAIN_SHEDDING",
+      "status": "SUPPORTED_GENERAL_MECHANISM"
+    },
+    {
+      "room": "04-organelle-vesicle-network",
+      "from": "SOLUBLE_KLOTHO",
+      "to": "EV_ASSOCIATED_KLOTHO",
+      "relationship": "BIOFLUID_TO_EV_ASSOCIATION",
+      "status": "OPEN_QUESTION"
+    },
+    {
+      "room": "04-organelle-vesicle-network",
+      "from": "EV_ASSOCIATED_KLOTHO",
+      "to": "EXOSOME_KLOTHO_CARGO",
+      "relationship": "BIOGENESIS_AND_CARGO_IDENTITY",
+      "status": "NOT_ESTABLISHED"
+    },
+    {
+      "room": "05-organ-signal-network",
+      "from": "FGF23_ALPHA_KLOTHO_FGFR",
+      "to": "KIDNEY_BONE_MINERAL_AXIS",
+      "relationship": "ENDOCRINE_RENAL_SIGNALING",
+      "status": "ESTABLISHED_GENERAL_AXIS"
+    },
+    {
+      "room": "05-organ-signal-network",
+      "from": "BETA_KLOTHO",
+      "to": "FGF19_FGF21",
+      "relationship": "DISTINCT_CO_RECEPTOR_AXIS",
+      "status": "KEEP_SEPARATE_FROM_ALPHA"
+    },
+    {
+      "room": "06-cell-time-aging-atlas",
+      "from": "ALPHA_KLOTHO",
+      "to": "AGING_FRAILTY_PHYSICAL_FUNCTION",
+      "relationship": "ASSOCIATION_AND_PRECLINICAL_RESEARCH",
+      "status": "HUMAN_CAUSALITY_NOT_ESTABLISHED"
+    }
+  ],
+  "sources": [
+    {
+      "doi": "10.1186/s43556-025-00253-y",
+      "year": 2025,
+      "type": "REVIEW",
+      "url": "https://doi.org/10.1186/s43556-025-00253-y",
+      "grade": "C"
+    },
+    {
+      "pmcid": "PMC11387019",
+      "year": 2024,
+      "type": "NEPHROLOGY_PERSPECTIVE",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11387019/",
+      "grade": "C"
+    },
+    {
+      "doi": "10.3390/ijms26051915",
+      "year": 2025,
+      "type": "SYSTEMATIC_REVIEW",
+      "url": "https://doi.org/10.3390/ijms26051915",
+      "grade": "C"
+    },
+    {
+      "doi": "10.1007/s00424-026-03197-6",
+      "year": 2026,
+      "type": "REVIEW",
+      "url": "https://doi.org/10.1007/s00424-026-03197-6",
+      "grade": "C"
+    },
+    {
+      "doi": "10.3390/cells15060507",
+      "year": 2026,
+      "type": "REVIEW",
+      "url": "https://doi.org/10.3390/cells15060507",
+      "grade": "C"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK279023/",
+      "type": "REFERENCE_CHAPTER",
+      "grade": "C"
+    },
+    {
+      "url": "https://www.isev.org/misev",
+      "type": "CONSENSUS_GUIDANCE",
+      "grade": "C"
+    }
+  ],
+  "holds": [
+    "NO_PATIENT_HEALTH_DATA_IMPORTED",
+    "NO_TREATMENT_OR_SUPPLEMENT_RECOMMENDATION",
+    "NO_EXOSOME_CARGO_CLAIM_WITHOUT_MISEV_ALIGNED_EVIDENCE",
+    "NO_KLOTHO_MDP_CAUSAL_LINK_ASSERTED",
+    "NO_ACCOUNT_WIDE_BULK_EDIT"
+  ],
+  "next_validation_steps": [
+    "Extract primary FGF23-KL-FGFR studies",
+    "Validate KL/KLB gene and protein accessions against a declared genome build",
+    "Review assay variability for soluble Klotho",
+    "Review human cohort and intervention evidence separately",
+    "Assess EV/exosome evidence using MISEV-aligned criteria",
+    "Map crosslinks to all six room registries without overwriting legacy records"
+  ]
+}
