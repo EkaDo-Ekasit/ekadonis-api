@@ -1,0 +1,38 @@
+{
+  "receipt_id": "N001-SHLP-ROOM-05-2026-12-10",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "room_code": "05",
+  "room_name": "Organ–Signal Network",
+  "parent_module": "research/mitochondria-derived-peptides/MDP_CROSS_ROOM_RESEARCH_MODULE_2026-12-10.md",
+  "supplement": "research/mitochondria-derived-peptides/SHLP1_6_DEEP_DIVE_2026-12-10.md",
+  "relationship_semantics": "SOURCE_BACKED_RESEARCH_CONTEXT; NOT_AUTOMATIC_CAUSATION",
+  "focus": [
+    "Mouse tissue immunoblot findings preserved as mouse-only; SHLP2 animal clamp model separate; no human organ-function inference"
+  ],
+  "related_node_ids": [
+    "N001:NODE:HEART",
+    "N001:NODE:KIDNEY",
+    "N001:NODE:SPLEEN",
+    "N001:NODE:LIVER",
+    "N001:NODE:SKELETAL_MUSCLE",
+    "N001:NODE:BRAIN",
+    "N001:NODE:PROSTATE"
+  ],
+  "evidence_status": "PRIMARY_STUDY_SYNTHESIS; PEPTIDE_SPECIFIC_VALIDATION_PENDING",
+  "open_gates": [
+    "primary_sequence_reconciliation",
+    "orthogonal_peptide_assay_validation",
+    "species_tissue_model_context",
+    "NC_012920.1_ORF_ALIGNMENT",
+    "NUMT_MTRNR2L_EXCLUSION"
+  ],
+  "constraints": [
+    "ASSOCIATION_NOT_CAUSATION",
+    "PRECLINICAL_NOT_CLINICAL",
+    "MOUSE_TISSUE_DATA_NOT_HUMAN",
+    "ADD_MORE_NEVER_ERASE",
+    "SIMULATION_ONLY"
+  ]
+}

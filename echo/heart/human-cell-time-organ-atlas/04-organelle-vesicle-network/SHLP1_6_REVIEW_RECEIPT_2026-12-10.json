@@ -1,0 +1,35 @@
+{
+  "receipt_id": "N001-SHLP-ROOM-04-2026-12-10",
+  "mode": "SIMULATION_ONLY",
+  "version": "NO_VERSION",
+  "rule": "ADD_MORE_NEVER_ERASE",
+  "room_code": "04",
+  "room_name": "Organelle & Vesicle Network",
+  "parent_module": "research/mitochondria-derived-peptides/MDP_CROSS_ROOM_RESEARCH_MODULE_2026-12-10.md",
+  "supplement": "research/mitochondria-derived-peptides/SHLP1_6_DEEP_DIVE_2026-12-10.md",
+  "relationship_semantics": "SOURCE_BACKED_RESEARCH_CONTEXT; NOT_AUTOMATIC_CAUSATION",
+  "focus": [
+    "Intracellular localization, secretion and EV cargo remain separate evidence edges",
+    "plasma detection does not establish exosome cargo"
+  ],
+  "related_node_ids": [
+    "N001:NODE:MITOCHONDRIAL_RETROGRADE_SIGNALING",
+    "N001:NODE:EXTRACELLULAR_VESICLE",
+    "N001:NODE:EXOSOME"
+  ],
+  "evidence_status": "PRIMARY_STUDY_SYNTHESIS; PEPTIDE_SPECIFIC_VALIDATION_PENDING",
+  "open_gates": [
+    "primary_sequence_reconciliation",
+    "orthogonal_peptide_assay_validation",
+    "species_tissue_model_context",
+    "NC_012920.1_ORF_ALIGNMENT",
+    "NUMT_MTRNR2L_EXCLUSION"
+  ],
+  "constraints": [
+    "ASSOCIATION_NOT_CAUSATION",
+    "PRECLINICAL_NOT_CLINICAL",
+    "MOUSE_TISSUE_DATA_NOT_HUMAN",
+    "ADD_MORE_NEVER_ERASE",
+    "SIMULATION_ONLY"
+  ]
+}
