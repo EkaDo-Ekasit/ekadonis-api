@@ -1,0 +1,54 @@
+name: NEBULA Merge Commit Hash Slots
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 2 * * 1"
+  push:
+    paths:
+      - "NEBULA_HASH_SLOTS/build_merge_commit_slots.py"
+      - ".github/workflows/nebula-merge-hash-slots.yml"
+permissions:
+  contents: write
+concurrency:
+  group: nebula-merge-hash-slots-${{ github.repository }}
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 0
+      - name: Prepare durable data branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          if git ls-remote --exit-code --heads origin nebula/merge-hash-slots >/dev/null 2>&1; then
+            git fetch origin nebula/merge-hash-slots
+            git checkout -B nebula/merge-hash-slots origin/nebula/merge-hash-slots
+          else
+            git checkout -b nebula/merge-hash-slots
+          fi
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build and verify every historical merge slot
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python NEBULA_HASH_SLOTS/build_merge_commit_slots.py --output-dir audit-output
+      - name: Persist append-only ledger on data branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add audit-output/merge_hash_slots.jsonl audit-output/merge_hash_slots.bin
+          if git diff --cached --quiet; then
+            echo "No new merge commits; existing slots reused."
+          else
+            git commit -m "Add append-only merge commit Hash Slots"
+            git push origin HEAD:nebula/merge-hash-slots
+          fi
