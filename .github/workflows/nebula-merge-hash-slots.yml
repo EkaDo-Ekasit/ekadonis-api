@@ -21,6 +21,11 @@ jobs:
         with:
           ref: ${{ github.event.repository.default_branch }}
           fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test merge-slot builder
+        run: python -m unittest discover -s NEBULA_HASH_SLOTS -p "test_build_merge_commit_slots.py"
       - name: Prepare durable data branch
         shell: bash
         run: |
@@ -31,14 +36,14 @@ jobs:
           else
             git checkout -b nebula/merge-hash-slots
           fi
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
+          git show "origin/${GITHUB_DEFAULT_BRANCH}:NEBULA_HASH_SLOTS/build_merge_commit_slots.py" > /tmp/build_merge_commit_slots.py
+        env:
+          GITHUB_DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
       - name: Build and verify every historical merge slot
         env:
           GITHUB_TOKEN: ${{ github.token }}
           GITHUB_REPOSITORY: ${{ github.repository }}
-        run: python NEBULA_HASH_SLOTS/build_merge_commit_slots.py --output-dir audit-output
+        run: python /tmp/build_merge_commit_slots.py --output-dir audit-output
       - name: Persist append-only ledger on data branch
         shell: bash
         run: |
