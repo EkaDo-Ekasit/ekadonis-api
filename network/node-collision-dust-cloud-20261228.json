@@ -1,0 +1,464 @@
+{
+  "schema": "nebula.node-collision-dust-cloud.v1",
+  "created_at": "2026-12-28",
+  "origin": {
+    "repository": "EkaDo-Ekasit/ekadonis-api",
+    "node_id": "repo-001"
+  },
+  "collision_field": {
+    "mode": "SIMULATED_ONLY",
+    "event": "NODE_COLLISION",
+    "collision_count": 12,
+    "description": "abstract collision events; no code or infrastructure is executed"
+  },
+  "dust_nodes": [
+    {
+      "id": "p001-01",
+      "parent_repo": "EkaDo-Ekasit/ekadonis-api",
+      "kind": "SIMULATED_DUST_NODE"
+    },
+    {
+      "id": "p001-02",
+      "parent_repo": "EkaDo-Ekasit/ekadonis-api",
+      "kind": "SIMULATED_DUST_NODE"
+    },
+    {
+      "id": "p001-03",
+      "parent_repo": "EkaDo-Ekasit/ekadonis-api",
+      "kind": "SIMULATED_DUST_NODE"
+    },
+    {
+      "id": "p001-04",
+      "parent_repo": "EkaDo-Ekasit/ekadonis-api",
+      "kind": "SIMULATED_DUST_NODE"
+    },
+    {
+      "id": "p001-05",
+      "parent_repo": "EkaDo-Ekasit/ekadonis-api",
+      "kind": "SIMULATED_DUST_NODE"
+    },
+    {
+      "id": "p001-06",
+      "parent_repo": "EkaDo-Ekasit/ekadonis-api",
+      "kind": "SIMULATED_DUST_NODE"
+    },
+    {
+      "id": "p001-07",
+      "parent_repo": "EkaDo-Ekasit/ekadonis-api",
+      "kind": "SIMULATED_DUST_NODE"
+    },
+    {
+      "id": "p001-08",
+      "parent_repo": "EkaDo-Ekasit/ekadonis-api",
+      "kind": "SIMULATED_DUST_NODE"
+    },
+    {
+      "id": "p001-09",
+      "parent_repo": "EkaDo-Ekasit/ekadonis-api",
+      "kind": "SIMULATED_DUST_NODE"
+    },
+    {
+      "id": "p001-10",
+      "parent_repo": "EkaDo-Ekasit/ekadonis-api",
+      "kind": "SIMULATED_DUST_NODE"
+    },
+    {
+      "id": "p001-11",
+      "parent_repo": "EkaDo-Ekasit/ekadonis-api",
+      "kind": "SIMULATED_DUST_NODE"
+    },
+    {
+      "id": "p001-12",
+      "parent_repo": "EkaDo-Ekasit/ekadonis-api",
+      "kind": "SIMULATED_DUST_NODE"
+    },
+    {
+      "id": "p001-13",
+      "parent_repo": "EkaDo-Ekasit/ekadonis-api",
+      "kind": "SIMULATED_DUST_NODE"
+    },
+    {
+      "id": "p001-14",
+      "parent_repo": "EkaDo-Ekasit/ekadonis-api",
+      "kind": "SIMULATED_DUST_NODE"
+    },
+    {
+      "id": "p001-15",
+      "parent_repo": "EkaDo-Ekasit/ekadonis-api",
+      "kind": "SIMULATED_DUST_NODE"
+    },
+    {
+      "id": "p001-16",
+      "parent_repo": "EkaDo-Ekasit/ekadonis-api",
+      "kind": "SIMULATED_DUST_NODE"
+    },
+    {
+      "id": "p001-17",
+      "parent_repo": "EkaDo-Ekasit/ekadonis-api",
+      "kind": "SIMULATED_DUST_NODE"
+    },
+    {
+      "id": "p001-18",
+      "parent_repo": "EkaDo-Ekasit/ekadonis-api",
+      "kind": "SIMULATED_DUST_NODE"
+    },
+    {
+      "id": "p001-19",
+      "parent_repo": "EkaDo-Ekasit/ekadonis-api",
+      "kind": "SIMULATED_DUST_NODE"
+    },
+    {
+      "id": "p001-20",
+      "parent_repo": "EkaDo-Ekasit/ekadonis-api",
+      "kind": "SIMULATED_DUST_NODE"
+    },
+    {
+      "id": "p001-21",
+      "parent_repo": "EkaDo-Ekasit/ekadonis-api",
+      "kind": "SIMULATED_DUST_NODE"
+    },
+    {
+      "id": "p001-22",
+      "parent_repo": "EkaDo-Ekasit/ekadonis-api",
+      "kind": "SIMULATED_DUST_NODE"
+    },
+    {
+      "id": "p001-23",
+      "parent_repo": "EkaDo-Ekasit/ekadonis-api",
+      "kind": "SIMULATED_DUST_NODE"
+    },
+    {
+      "id": "p001-24",
+      "parent_repo": "EkaDo-Ekasit/ekadonis-api",
+      "kind": "SIMULATED_DUST_NODE"
+    }
+  ],
+  "dust_edges": [
+    {
+      "from": "p001-01",
+      "to": "p001-12",
+      "type": "SIMULATED_DUST_LINK",
+      "executable": false
+    },
+    {
+      "from": "p001-01",
+      "to": "repo-024",
+      "type": "SIMULATED_CROSS_REPO_DUST_LINK",
+      "target_repository": "EkaDo-Ekasit/Hypervers-",
+      "executable": false
+    },
+    {
+      "from": "p001-02",
+      "to": "p001-19",
+      "type": "SIMULATED_DUST_LINK",
+      "executable": false
+    },
+    {
+      "from": "p001-02",
+      "to": "repo-037",
+      "type": "SIMULATED_CROSS_REPO_DUST_LINK",
+      "target_repository": "EkaDo-Ekasit/Phone-",
+      "executable": false
+    },
+    {
+      "from": "p001-03",
+      "to": "p001-02",
+      "type": "SIMULATED_DUST_LINK",
+      "executable": false
+    },
+    {
+      "from": "p001-03",
+      "to": "repo-050",
+      "type": "SIMULATED_CROSS_REPO_DUST_LINK",
+      "target_repository": "EkaDo-Ekasit/UN",
+      "executable": false
+    },
+    {
+      "from": "p001-04",
+      "to": "p001-09",
+      "type": "SIMULATED_DUST_LINK",
+      "executable": false
+    },
+    {
+      "from": "p001-04",
+      "to": "repo-063",
+      "type": "SIMULATED_CROSS_REPO_DUST_LINK",
+      "target_repository": "EkaDo-Ekasit/Cryptography-verify-",
+      "executable": false
+    },
+    {
+      "from": "p001-05",
+      "to": "p001-16",
+      "type": "SIMULATED_DUST_LINK",
+      "executable": false
+    },
+    {
+      "from": "p001-05",
+      "to": "repo-076",
+      "type": "SIMULATED_CROSS_REPO_DUST_LINK",
+      "target_repository": "EkaDo-Ekasit/Era",
+      "executable": false
+    },
+    {
+      "from": "p001-06",
+      "to": "p001-23",
+      "type": "SIMULATED_DUST_LINK",
+      "executable": false
+    },
+    {
+      "from": "p001-06",
+      "to": "repo-089",
+      "type": "SIMULATED_CROSS_REPO_DUST_LINK",
+      "target_repository": "EkaDo-Ekasit/Era-mind",
+      "executable": false
+    },
+    {
+      "from": "p001-07",
+      "to": "p001-06",
+      "type": "SIMULATED_DUST_LINK",
+      "executable": false
+    },
+    {
+      "from": "p001-07",
+      "to": "repo-002",
+      "type": "SIMULATED_CROSS_REPO_DUST_LINK",
+      "target_repository": "EkaDo-Ekasit/ForyouMyson",
+      "executable": false
+    },
+    {
+      "from": "p001-08",
+      "to": "p001-13",
+      "type": "SIMULATED_DUST_LINK",
+      "executable": false
+    },
+    {
+      "from": "p001-08",
+      "to": "repo-015",
+      "type": "SIMULATED_CROSS_REPO_DUST_LINK",
+      "target_repository": "EkaDo-Ekasit/1-umc",
+      "executable": false
+    },
+    {
+      "from": "p001-09",
+      "to": "p001-20",
+      "type": "SIMULATED_DUST_LINK",
+      "executable": false
+    },
+    {
+      "from": "p001-09",
+      "to": "repo-028",
+      "type": "SIMULATED_CROSS_REPO_DUST_LINK",
+      "target_repository": "EkaDo-Ekasit/D.BD.P.",
+      "executable": false
+    },
+    {
+      "from": "p001-10",
+      "to": "p001-03",
+      "type": "SIMULATED_DUST_LINK",
+      "executable": false
+    },
+    {
+      "from": "p001-10",
+      "to": "repo-041",
+      "type": "SIMULATED_CROSS_REPO_DUST_LINK",
+      "target_repository": "EkaDo-Ekasit/MF-",
+      "executable": false
+    },
+    {
+      "from": "p001-11",
+      "to": "p001-10",
+      "type": "SIMULATED_DUST_LINK",
+      "executable": false
+    },
+    {
+      "from": "p001-11",
+      "to": "repo-054",
+      "type": "SIMULATED_CROSS_REPO_DUST_LINK",
+      "target_repository": "EkaDo-Ekasit/Android-",
+      "executable": false
+    },
+    {
+      "from": "p001-12",
+      "to": "p001-17",
+      "type": "SIMULATED_DUST_LINK",
+      "executable": false
+    },
+    {
+      "from": "p001-12",
+      "to": "repo-067",
+      "type": "SIMULATED_CROSS_REPO_DUST_LINK",
+      "target_repository": "EkaDo-Ekasit/Stamp-",
+      "executable": false
+    },
+    {
+      "from": "p001-13",
+      "to": "p001-24",
+      "type": "SIMULATED_DUST_LINK",
+      "executable": false
+    },
+    {
+      "from": "p001-13",
+      "to": "repo-080",
+      "type": "SIMULATED_CROSS_REPO_DUST_LINK",
+      "target_repository": "EkaDo-Ekasit/TGPSC_HD_CC",
+      "executable": false
+    },
+    {
+      "from": "p001-14",
+      "to": "p001-07",
+      "type": "SIMULATED_DUST_LINK",
+      "executable": false
+    },
+    {
+      "from": "p001-14",
+      "to": "repo-093",
+      "type": "SIMULATED_CROSS_REPO_DUST_LINK",
+      "target_repository": "EkaDo-Ekasit/Ledger",
+      "executable": false
+    },
+    {
+      "from": "p001-15",
+      "to": "p001-14",
+      "type": "SIMULATED_DUST_LINK",
+      "executable": false
+    },
+    {
+      "from": "p001-15",
+      "to": "repo-006",
+      "type": "SIMULATED_CROSS_REPO_DUST_LINK",
+      "target_repository": "EkaDo-Ekasit/MyLOVE",
+      "executable": false
+    },
+    {
+      "from": "p001-16",
+      "to": "p001-21",
+      "type": "SIMULATED_DUST_LINK",
+      "executable": false
+    },
+    {
+      "from": "p001-16",
+      "to": "repo-019",
+      "type": "SIMULATED_CROSS_REPO_DUST_LINK",
+      "target_repository": "EkaDo-Ekasit/Emergency-log",
+      "executable": false
+    },
+    {
+      "from": "p001-17",
+      "to": "p001-04",
+      "type": "SIMULATED_DUST_LINK",
+      "executable": false
+    },
+    {
+      "from": "p001-17",
+      "to": "repo-032",
+      "type": "SIMULATED_CROSS_REPO_DUST_LINK",
+      "target_repository": "EkaDo-Ekasit/P-anya",
+      "executable": false
+    },
+    {
+      "from": "p001-18",
+      "to": "p001-11",
+      "type": "SIMULATED_DUST_LINK",
+      "executable": false
+    },
+    {
+      "from": "p001-18",
+      "to": "repo-045",
+      "type": "SIMULATED_CROSS_REPO_DUST_LINK",
+      "target_repository": "EkaDo-Ekasit/Radio-",
+      "executable": false
+    },
+    {
+      "from": "p001-19",
+      "to": "p001-18",
+      "type": "SIMULATED_DUST_LINK",
+      "executable": false
+    },
+    {
+      "from": "p001-19",
+      "to": "repo-058",
+      "type": "SIMULATED_CROSS_REPO_DUST_LINK",
+      "target_repository": "EkaDo-Ekasit/Box",
+      "executable": false
+    },
+    {
+      "from": "p001-20",
+      "to": "p001-01",
+      "type": "SIMULATED_DUST_LINK",
+      "executable": false
+    },
+    {
+      "from": "p001-20",
+      "to": "repo-071",
+      "type": "SIMULATED_CROSS_REPO_DUST_LINK",
+      "target_repository": "EkaDo-Ekasit/Glitchterm",
+      "executable": false
+    },
+    {
+      "from": "p001-21",
+      "to": "p001-08",
+      "type": "SIMULATED_DUST_LINK",
+      "executable": false
+    },
+    {
+      "from": "p001-21",
+      "to": "repo-084",
+      "type": "SIMULATED_CROSS_REPO_DUST_LINK",
+      "target_repository": "EkaDo-Ekasit/Trojan",
+      "executable": false
+    },
+    {
+      "from": "p001-22",
+      "to": "p001-15",
+      "type": "SIMULATED_DUST_LINK",
+      "executable": false
+    },
+    {
+      "from": "p001-22",
+      "to": "repo-097",
+      "type": "SIMULATED_CROSS_REPO_DUST_LINK",
+      "target_repository": "EkaDo-Ekasit/Nuclear-",
+      "executable": false
+    },
+    {
+      "from": "p001-23",
+      "to": "p001-22",
+      "type": "SIMULATED_DUST_LINK",
+      "executable": false
+    },
+    {
+      "from": "p001-23",
+      "to": "repo-010",
+      "type": "SIMULATED_CROSS_REPO_DUST_LINK",
+      "target_repository": "EkaDo-Ekasit/Remix-quntum",
+      "executable": false
+    },
+    {
+      "from": "p001-24",
+      "to": "p001-05",
+      "type": "SIMULATED_DUST_LINK",
+      "executable": false
+    },
+    {
+      "from": "p001-24",
+      "to": "repo-023",
+      "type": "SIMULATED_CROSS_REPO_DUST_LINK",
+      "target_repository": "EkaDo-Ekasit/Ekadonis-v7",
+      "executable": false
+    }
+  ],
+  "counts": {
+    "dust_nodes": 24,
+    "internal_dust_links": 24,
+    "cross_repository_links": 24
+  },
+  "safety": {
+    "executable": false,
+    "source_mutation": false,
+    "workflow_trigger": false,
+    "webhook": false,
+    "api_invocation": false,
+    "auto_merge": false,
+    "auto_deploy": false
+  }
+}
