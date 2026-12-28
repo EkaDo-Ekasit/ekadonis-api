@@ -1,0 +1,34 @@
+{
+  "system": "CELLULAR_TIME_CIRCUIT",
+  "canonical_core": "EkaDo-Ekasit/Room:CELLULAR_TIME_CIRCUIT",
+  "repository_role": "LINKED_REPOSITORY_PENDING_SOURCE_AUDIT",
+  "integration_contract": {
+    "input": "timestamped evidence with units or explicitly labeled simulation inputs",
+    "output": "typed adapter records with provenance",
+    "required_metadata": [
+      "source_uri",
+      "observed_at",
+      "retrieved_at",
+      "units",
+      "method",
+      "evidence_status",
+      "content_sha256"
+    ]
+  },
+  "evidence_status": [
+    "SOURCE_VERIFIED",
+    "SOURCE_UNVERIFIED",
+    "SYNTHETIC_FIXTURE",
+    "SIMULATION_ASSUMPTION",
+    "UNVALIDATED_SIMULATION",
+    "NOT_AVAILABLE"
+  ],
+  "guardrails": [
+    "preserve existing files",
+    "append-only evidence",
+    "no fabricated data",
+    "no automatic merge",
+    "no deployment"
+  ],
+  "implementation_state": "SCAFFOLD_ONLY"
+}
