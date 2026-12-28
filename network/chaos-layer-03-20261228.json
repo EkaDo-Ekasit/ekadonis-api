@@ -1,0 +1,113 @@
+{
+  "schema": "nebula.repository-chaos-layer.v2",
+  "generated_at": "2026-12-28",
+  "node": {
+    "id": "repo-001",
+    "repository": "EkaDo-Ekasit/ekadonis-api"
+  },
+  "topology": {
+    "mode": "DETERMINISTIC_SIMULATED",
+    "offsets": [
+      1,
+      7,
+      13,
+      29,
+      43,
+      61,
+      79,
+      97
+    ],
+    "rule": "bidirectional modular offsets; no source dependency inferred"
+  },
+  "references": [
+    {
+      "repository": "EkaDo-Ekasit/ForyouMyson",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/Co.-ltd",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/Mustang-",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/907",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/Biosync-",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/Lockpost-",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/TGPSC_HD_CC",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/Era-ward-cystal-miden",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/O",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/Era-Megargon",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/Land",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/Terminlput",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/Box",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/Era.peanya",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/Nod708",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/-",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    }
+  ],
+  "reference_count": 16,
+  "safety": {
+    "executable": false,
+    "creates_imports": false,
+    "creates_webhooks": false,
+    "creates_workflows": false,
+    "auto_merge": false,
+    "auto_deploy": false
+  }
+}
