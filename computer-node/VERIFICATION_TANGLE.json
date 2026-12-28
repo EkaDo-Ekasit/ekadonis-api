@@ -1,0 +1,207 @@
+{
+  "schema": "nebula.verification-tangle.node.v1",
+  "run_id": "VERIFY-TANGLE-20261228-01",
+  "repository": "EkaDo-Ekasit/ekadonis-api",
+  "network_size": 11,
+  "peer_candidate_count": 10,
+  "purpose": "Force systematic source-level revalidation of every pairwise repository hypothesis.",
+  "source_anchors": [],
+  "candidate_edges": [
+    {
+      "edge_id": "ekadonis-api::ForyouMyson::01",
+      "from": "EkaDo-Ekasit/ekadonis-api",
+      "to": "EkaDo-Ekasit/ForyouMyson",
+      "hypothesis": "POSSIBLE_IMPORT",
+      "verification_state": "MUST_VERIFY",
+      "evidence_required": [
+        "source_file_path",
+        "source_git_blob_sha",
+        "symbol_or_route",
+        "direction",
+        "runtime_or_build_trace"
+      ],
+      "current_finding": "UNVERIFIED",
+      "allowed_conclusion": "CANDIDATE_ONLY",
+      "note": "Deliberately tangled verification lead. This is not a factual dependency or executable edge."
+    },
+    {
+      "edge_id": "ekadonis-api::aellergy-mf-communications-system::02",
+      "from": "EkaDo-Ekasit/ekadonis-api",
+      "to": "EkaDo-Ekasit/aellergy-mf-communications-system",
+      "hypothesis": "POSSIBLE_API_CONTRACT",
+      "verification_state": "MUST_VERIFY",
+      "evidence_required": [
+        "source_file_path",
+        "source_git_blob_sha",
+        "symbol_or_route",
+        "direction",
+        "runtime_or_build_trace"
+      ],
+      "current_finding": "UNVERIFIED",
+      "allowed_conclusion": "CANDIDATE_ONLY",
+      "note": "Deliberately tangled verification lead. This is not a factual dependency or executable edge."
+    },
+    {
+      "edge_id": "ekadonis-api::Allergy-::03",
+      "from": "EkaDo-Ekasit/ekadonis-api",
+      "to": "EkaDo-Ekasit/Allergy-",
+      "hypothesis": "POSSIBLE_EVENT_FLOW",
+      "verification_state": "MUST_VERIFY",
+      "evidence_required": [
+        "source_file_path",
+        "source_git_blob_sha",
+        "symbol_or_route",
+        "direction",
+        "runtime_or_build_trace"
+      ],
+      "current_finding": "UNVERIFIED",
+      "allowed_conclusion": "CANDIDATE_ONLY",
+      "note": "Deliberately tangled verification lead. This is not a factual dependency or executable edge."
+    },
+    {
+      "edge_id": "ekadonis-api::MyLOVE::04",
+      "from": "EkaDo-Ekasit/ekadonis-api",
+      "to": "EkaDo-Ekasit/MyLOVE",
+      "hypothesis": "POSSIBLE_DATA_FORMAT",
+      "verification_state": "MUST_VERIFY",
+      "evidence_required": [
+        "source_file_path",
+        "source_git_blob_sha",
+        "symbol_or_route",
+        "direction",
+        "runtime_or_build_trace"
+      ],
+      "current_finding": "UNVERIFIED",
+      "allowed_conclusion": "CANDIDATE_ONLY",
+      "note": "Deliberately tangled verification lead. This is not a factual dependency or executable edge."
+    },
+    {
+      "edge_id": "ekadonis-api::Neurex::05",
+      "from": "EkaDo-Ekasit/ekadonis-api",
+      "to": "EkaDo-Ekasit/Neurex",
+      "hypothesis": "POSSIBLE_IDENTITY_OVERLAP",
+      "verification_state": "MUST_VERIFY",
+      "evidence_required": [
+        "source_file_path",
+        "source_git_blob_sha",
+        "symbol_or_route",
+        "direction",
+        "runtime_or_build_trace"
+      ],
+      "current_finding": "UNVERIFIED",
+      "allowed_conclusion": "CANDIDATE_ONLY",
+      "note": "Deliberately tangled verification lead. This is not a factual dependency or executable edge."
+    },
+    {
+      "edge_id": "ekadonis-api::Emergency-log::06",
+      "from": "EkaDo-Ekasit/ekadonis-api",
+      "to": "EkaDo-Ekasit/Emergency-log",
+      "hypothesis": "POSSIBLE_WORKFLOW_HANDOFF",
+      "verification_state": "MUST_VERIFY",
+      "evidence_required": [
+        "source_file_path",
+        "source_git_blob_sha",
+        "symbol_or_route",
+        "direction",
+        "runtime_or_build_trace"
+      ],
+      "current_finding": "UNVERIFIED",
+      "allowed_conclusion": "CANDIDATE_ONLY",
+      "note": "Deliberately tangled verification lead. This is not a factual dependency or executable edge."
+    },
+    {
+      "edge_id": "ekadonis-api::Omnistudio::07",
+      "from": "EkaDo-Ekasit/ekadonis-api",
+      "to": "EkaDo-Ekasit/Omnistudio",
+      "hypothesis": "POSSIBLE_HASH_LINEAGE",
+      "verification_state": "MUST_VERIFY",
+      "evidence_required": [
+        "source_file_path",
+        "source_git_blob_sha",
+        "symbol_or_route",
+        "direction",
+        "runtime_or_build_trace"
+      ],
+      "current_finding": "UNVERIFIED",
+      "allowed_conclusion": "CANDIDATE_ONLY",
+      "note": "Deliberately tangled verification lead. This is not a factual dependency or executable edge."
+    },
+    {
+      "edge_id": "ekadonis-api::HashAudit::08",
+      "from": "EkaDo-Ekasit/ekadonis-api",
+      "to": "EkaDo-Ekasit/HashAudit",
+      "hypothesis": "POSSIBLE_UI_TO_SERVICE",
+      "verification_state": "MUST_VERIFY",
+      "evidence_required": [
+        "source_file_path",
+        "source_git_blob_sha",
+        "symbol_or_route",
+        "direction",
+        "runtime_or_build_trace"
+      ],
+      "current_finding": "UNVERIFIED",
+      "allowed_conclusion": "CANDIDATE_ONLY",
+      "note": "Deliberately tangled verification lead. This is not a factual dependency or executable edge."
+    },
+    {
+      "edge_id": "ekadonis-api::EKAD-A2A::09",
+      "from": "EkaDo-Ekasit/ekadonis-api",
+      "to": "EkaDo-Ekasit/EKAD-A2A",
+      "hypothesis": "POSSIBLE_STORAGE_FLOW",
+      "verification_state": "MUST_VERIFY",
+      "evidence_required": [
+        "source_file_path",
+        "source_git_blob_sha",
+        "symbol_or_route",
+        "direction",
+        "runtime_or_build_trace"
+      ],
+      "current_finding": "UNVERIFIED",
+      "allowed_conclusion": "CANDIDATE_ONLY",
+      "note": "Deliberately tangled verification lead. This is not a factual dependency or executable edge."
+    },
+    {
+      "edge_id": "ekadonis-api::E.33::10",
+      "from": "EkaDo-Ekasit/ekadonis-api",
+      "to": "EkaDo-Ekasit/E.33",
+      "hypothesis": "POSSIBLE_SHARED_CONCEPT",
+      "verification_state": "MUST_VERIFY",
+      "evidence_required": [
+        "source_file_path",
+        "source_git_blob_sha",
+        "symbol_or_route",
+        "direction",
+        "runtime_or_build_trace"
+      ],
+      "current_finding": "UNVERIFIED",
+      "allowed_conclusion": "CANDIDATE_ONLY",
+      "note": "Deliberately tangled verification lead. This is not a factual dependency or executable edge."
+    }
+  ],
+  "mandatory_checks": [
+    "FETCH_CURRENT_DEFAULT_BRANCH_SOURCE",
+    "RECORD_GIT_BLOB_SHA",
+    "TRACE_IMPORTS_AND_EXPORTS",
+    "TRACE_API_ROUTES_AND_CALLERS",
+    "TRACE_WORKFLOW_TRIGGERS_AND_ARTIFACTS",
+    "CHECK_DATA_SCHEMA_AND_STORAGE",
+    "CHECK_BUILD_AND_RUNTIME_BOUNDARIES",
+    "RECORD_NEGATIVE_EVIDENCE"
+  ],
+  "adjudication": {
+    "verified_requires": "Direct source evidence plus a traceable call/build/runtime path.",
+    "rejected_requires": "Inspected relevant source and documented why the proposed link is absent.",
+    "unresolved_when": "Source unavailable, incomplete, ambiguous, or runtime not inspectable.",
+    "never_upgrade_from": "Name similarity, README wording, generated graph edges, or semantic resemblance alone."
+  },
+  "safety": {
+    "source_modified": false,
+    "code_executed": false,
+    "workflow_dispatch": false,
+    "webhooks_sent": false,
+    "api_calls_to_user_services": false,
+    "auto_merge": false,
+    "auto_deploy": false
+  },
+  "semantics": "ALL candidate edges are deliberately unverified hypotheses. No import, runtime connection, access grant, or dependency is created."
+}
