@@ -1,0 +1,608 @@
+{
+  "schema": "github-cross-repository-reference-map/1.0",
+  "generated_at": "2026-12-28",
+  "source_graph": "EkaDo-Ekasit/Room:experiments/autism-knowledge-chaos/repository-chaos-graph.json",
+  "source_graph_sha": "97792195f25fa6c386ae33b36ee1d0ffcf7fac49",
+  "local_repository": "EkaDo-Ekasit/ekadonis-api",
+  "node_id": "R001",
+  "outbound_reference_count": 99,
+  "total_nodes": 100,
+  "total_directed_references": 9900,
+  "semantics": "REFERENCE_ONLY_NOT_EXECUTABLE",
+  "peers": [
+    {
+      "repository": "EkaDo-Ekasit/ForyouMyson",
+      "url": "https://github.com/EkaDo-Ekasit/ForyouMyson",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/aellergy-mf-communications-system",
+      "url": "https://github.com/EkaDo-Ekasit/aellergy-mf-communications-system",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/-",
+      "url": "https://github.com/EkaDo-Ekasit/-",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Allergy-",
+      "url": "https://github.com/EkaDo-Ekasit/Allergy-",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/MyLOVE",
+      "url": "https://github.com/EkaDo-Ekasit/MyLOVE",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/E.33",
+      "url": "https://github.com/EkaDo-Ekasit/E.33",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Co.-ltd",
+      "url": "https://github.com/EkaDo-Ekasit/Co.-ltd",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Remix.ekad",
+      "url": "https://github.com/EkaDo-Ekasit/Remix.ekad",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Remix-quntum",
+      "url": "https://github.com/EkaDo-Ekasit/Remix-quntum",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Netconect",
+      "url": "https://github.com/EkaDo-Ekasit/Netconect",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Simsync",
+      "url": "https://github.com/EkaDo-Ekasit/Simsync",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/-os",
+      "url": "https://github.com/EkaDo-Ekasit/-os",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Mustang-",
+      "url": "https://github.com/EkaDo-Ekasit/Mustang-",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/1-umc",
+      "url": "https://github.com/EkaDo-Ekasit/1-umc",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Peanya.ekadonis",
+      "url": "https://github.com/EkaDo-Ekasit/Peanya.ekadonis",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Quantum-lege",
+      "url": "https://github.com/EkaDo-Ekasit/Quantum-lege",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Neurex",
+      "url": "https://github.com/EkaDo-Ekasit/Neurex",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Emergency-log",
+      "url": "https://github.com/EkaDo-Ekasit/Emergency-log",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Era-Luna",
+      "url": "https://github.com/EkaDo-Ekasit/Era-Luna",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Omnistudio",
+      "url": "https://github.com/EkaDo-Ekasit/Omnistudio",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Nod708",
+      "url": "https://github.com/EkaDo-Ekasit/Nod708",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Ekadonis-v7",
+      "url": "https://github.com/EkaDo-Ekasit/Ekadonis-v7",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Hypervers-",
+      "url": "https://github.com/EkaDo-Ekasit/Hypervers-",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/L.A.NA.E.D.P",
+      "url": "https://github.com/EkaDo-Ekasit/L.A.NA.E.D.P",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Master-nexus",
+      "url": "https://github.com/EkaDo-Ekasit/Master-nexus",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Hypervers-LIS",
+      "url": "https://github.com/EkaDo-Ekasit/Hypervers-LIS",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/D.BD.P.",
+      "url": "https://github.com/EkaDo-Ekasit/D.BD.P.",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Ekadonis-clinical-LIS",
+      "url": "https://github.com/EkaDo-Ekasit/Ekadonis-clinical-LIS",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/907",
+      "url": "https://github.com/EkaDo-Ekasit/907",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Node-907",
+      "url": "https://github.com/EkaDo-Ekasit/Node-907",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/P-anya",
+      "url": "https://github.com/EkaDo-Ekasit/P-anya",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Audit-Log-",
+      "url": "https://github.com/EkaDo-Ekasit/Audit-Log-",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Mustang-4D",
+      "url": "https://github.com/EkaDo-Ekasit/Mustang-4D",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Mustang-ex",
+      "url": "https://github.com/EkaDo-Ekasit/Mustang-ex",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Wizard-",
+      "url": "https://github.com/EkaDo-Ekasit/Wizard-",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Phone-",
+      "url": "https://github.com/EkaDo-Ekasit/Phone-",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Room",
+      "url": "https://github.com/EkaDo-Ekasit/Room",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/WHO",
+      "url": "https://github.com/EkaDo-Ekasit/WHO",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Era.peanya",
+      "url": "https://github.com/EkaDo-Ekasit/Era.peanya",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/MF-",
+      "url": "https://github.com/EkaDo-Ekasit/MF-",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/P.anay.Ekad",
+      "url": "https://github.com/EkaDo-Ekasit/P.anay.Ekad",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Vault-",
+      "url": "https://github.com/EkaDo-Ekasit/Vault-",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Biosync-",
+      "url": "https://github.com/EkaDo-Ekasit/Biosync-",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Radio-",
+      "url": "https://github.com/EkaDo-Ekasit/Radio-",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Meta-Jason-",
+      "url": "https://github.com/EkaDo-Ekasit/Meta-Jason-",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Firestone-",
+      "url": "https://github.com/EkaDo-Ekasit/Firestone-",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/U.app",
+      "url": "https://github.com/EkaDo-Ekasit/U.app",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/U.N.App",
+      "url": "https://github.com/EkaDo-Ekasit/U.N.App",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/UN",
+      "url": "https://github.com/EkaDo-Ekasit/UN",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Metro",
+      "url": "https://github.com/EkaDo-Ekasit/Metro",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Notebook-duo",
+      "url": "https://github.com/EkaDo-Ekasit/Notebook-duo",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/-.peanya",
+      "url": "https://github.com/EkaDo-Ekasit/-.peanya",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Android-",
+      "url": "https://github.com/EkaDo-Ekasit/Android-",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Soul-",
+      "url": "https://github.com/EkaDo-Ekasit/Soul-",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/UN.wHO.PEAnYa",
+      "url": "https://github.com/EkaDo-Ekasit/UN.wHO.PEAnYa",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Peanya.UN.WHO",
+      "url": "https://github.com/EkaDo-Ekasit/Peanya.UN.WHO",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Box",
+      "url": "https://github.com/EkaDo-Ekasit/Box",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Ekado",
+      "url": "https://github.com/EkaDo-Ekasit/Ekado",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Copy-Box",
+      "url": "https://github.com/EkaDo-Ekasit/Copy-Box",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/E2",
+      "url": "https://github.com/EkaDo-Ekasit/E2",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Lockpost-",
+      "url": "https://github.com/EkaDo-Ekasit/Lockpost-",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Cryptography-verify-",
+      "url": "https://github.com/EkaDo-Ekasit/Cryptography-verify-",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Track",
+      "url": "https://github.com/EkaDo-Ekasit/Track",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Apple-",
+      "url": "https://github.com/EkaDo-Ekasit/Apple-",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/E",
+      "url": "https://github.com/EkaDo-Ekasit/E",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Stamp-",
+      "url": "https://github.com/EkaDo-Ekasit/Stamp-",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/EKAD-A2A",
+      "url": "https://github.com/EkaDo-Ekasit/EKAD-A2A",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Update-Hub",
+      "url": "https://github.com/EkaDo-Ekasit/Update-Hub",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/HashAudit",
+      "url": "https://github.com/EkaDo-Ekasit/HashAudit",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Glitchterm",
+      "url": "https://github.com/EkaDo-Ekasit/Glitchterm",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Terminlput",
+      "url": "https://github.com/EkaDo-Ekasit/Terminlput",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Toy-Box",
+      "url": "https://github.com/EkaDo-Ekasit/Toy-Box",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Desk",
+      "url": "https://github.com/EkaDo-Ekasit/Desk",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Thai",
+      "url": "https://github.com/EkaDo-Ekasit/Thai",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Era",
+      "url": "https://github.com/EkaDo-Ekasit/Era",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Luna",
+      "url": "https://github.com/EkaDo-Ekasit/Luna",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Suit",
+      "url": "https://github.com/EkaDo-Ekasit/Suit",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/B3-Allergy-",
+      "url": "https://github.com/EkaDo-Ekasit/B3-Allergy-",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/TGPSC_HD_CC",
+      "url": "https://github.com/EkaDo-Ekasit/TGPSC_HD_CC",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/TGPSC_Era",
+      "url": "https://github.com/EkaDo-Ekasit/TGPSC_Era",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Calculus-Era",
+      "url": "https://github.com/EkaDo-Ekasit/Calculus-Era",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Era-L.U.N.A-E.D",
+      "url": "https://github.com/EkaDo-Ekasit/Era-L.U.N.A-E.D",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Trojan",
+      "url": "https://github.com/EkaDo-Ekasit/Trojan",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Cancer",
+      "url": "https://github.com/EkaDo-Ekasit/Cancer",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Era-Cancer",
+      "url": "https://github.com/EkaDo-Ekasit/Era-Cancer",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Era-tummachart----",
+      "url": "https://github.com/EkaDo-Ekasit/Era-tummachart----",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Land",
+      "url": "https://github.com/EkaDo-Ekasit/Land",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Era-mind",
+      "url": "https://github.com/EkaDo-Ekasit/Era-mind",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Era-Holistic-",
+      "url": "https://github.com/EkaDo-Ekasit/Era-Holistic-",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Era-Earth",
+      "url": "https://github.com/EkaDo-Ekasit/Era-Earth",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Era-Hold",
+      "url": "https://github.com/EkaDo-Ekasit/Era-Hold",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Ledger",
+      "url": "https://github.com/EkaDo-Ekasit/Ledger",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Era-Megargon",
+      "url": "https://github.com/EkaDo-Ekasit/Era-Megargon",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Era-Hervel",
+      "url": "https://github.com/EkaDo-Ekasit/Era-Hervel",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Era-mitrochondial",
+      "url": "https://github.com/EkaDo-Ekasit/Era-mitrochondial",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Nuclear-",
+      "url": "https://github.com/EkaDo-Ekasit/Nuclear-",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Era-ward-cystal-miden",
+      "url": "https://github.com/EkaDo-Ekasit/Era-ward-cystal-miden",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/Supernova-Era-Hold",
+      "url": "https://github.com/EkaDo-Ekasit/Supernova-Era-Hold",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    },
+    {
+      "repository": "EkaDo-Ekasit/O",
+      "url": "https://github.com/EkaDo-Ekasit/O",
+      "relation": "SIMULATED_CROSS_REPOSITORY_REFERENCE",
+      "direction": "OUTBOUND"
+    }
+  ]
+}
