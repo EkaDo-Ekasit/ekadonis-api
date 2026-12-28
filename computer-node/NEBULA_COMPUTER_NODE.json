@@ -1,0 +1,16 @@
+{
+  "schema": "nebula.computer-work.node.v1",
+  "node_id": "github:EkaDo-Ekasit/ekadonis-api",
+  "repository": "EkaDo-Ekasit/ekadonis-api",
+  "system": "NEBULA_COMPUTER_WORK_SYSTEM",
+  "control_plane": "EkaDo-Ekasit/Room",
+  "control_plane_entry": "computer/README.md",
+  "node_role": "UNASSESSED_REPOSITORY_NODE",
+  "relation_to_control_plane": "REFERENCE_ONLY",
+  "source_review": "NOT_PERFORMED_IN_THIS_CHANGE",
+  "runtime_connection": "NOT_ESTABLISHED",
+  "executable": false,
+  "auto_merge": false,
+  "auto_deploy": false,
+  "note": "This manifest registers a repository as a discoverable graph node only. It does not import, execute, call, or grant access to code in another repository."
+}
