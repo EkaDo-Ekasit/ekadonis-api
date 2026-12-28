@@ -1,0 +1,14 @@
+{
+  "system": "CELLULAR_TIME_CIRCUIT",
+  "canonical_repository": "EkaDo-Ekasit/Room",
+  "canonical_path": "CELLULAR_TIME_CIRCUIT/",
+  "integration_status": "PROPOSED_STAGED_LINK",
+  "repository_role": "Read-only API adapter candidate for the canonical Cellular Time Circuit specification in EkaDo-Ekasit/Room. No endpoint, credential, background execution or production behavior is enabled by this manifest.",
+  "constraints": [
+    "read-only integration reference",
+    "preserve existing files",
+    "no fabricated measurements",
+    "no automatic merge or deployment",
+    "all scientific parameters require provenance"
+  ]
+}
