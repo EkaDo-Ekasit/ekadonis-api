@@ -1,0 +1,47 @@
+{
+  "snapshot_date": "2026-12-31",
+  "repository": "EkaDo-Ekasit/ekadonis-api",
+  "source": {
+    "provider": "Vercel",
+    "team": "ekasitemmaline-9899",
+    "board": "General",
+    "channels": [
+      "dev",
+      "general"
+    ]
+  },
+  "counts": {
+    "threads": 28,
+    "messages_including_replies": 70,
+    "dev_threads": 20,
+    "general_threads": 8
+  },
+  "files": [
+    "archive/boards/VERCEL_GENERAL_DEV_BATCH_01_2026-12-31.md",
+    "archive/boards/VERCEL_GENERAL_DEV_BATCH_02_2026-12-31.md",
+    "archive/boards/VERCEL_GENERAL_BATCH_03_2026-12-31.md",
+    "archive/boards/VERCEL_GENERAL_BATCH_04_2026-12-31.md"
+  ],
+  "coverage_status": "VERCEL_GENERAL_BOARD_CAPTURED",
+  "not_covered": [
+    "Slack workspace/private channels/DMs",
+    "all ChatGPT conversation history",
+    "Gmail/Outlook content",
+    "other unconnected providers",
+    "unmapped GitHub discussions across all repositories"
+  ],
+  "privacy_exclusions": [
+    "health/private clinical payloads",
+    "credentials",
+    "access tokens",
+    "private keys",
+    "passwords"
+  ],
+  "governance": [
+    "ADD_MORE_NEVER_ERASE",
+    "HISTORY=KEEP_ORIGINAL",
+    "VERIFY_BEFORE_INTEGRATION",
+    "UNKNOWN_SOURCE=HOLD"
+  ],
+  "next_step": "Review coverage gaps and separately authorize/enable any additional provider or repository scopes before collection."
+}
