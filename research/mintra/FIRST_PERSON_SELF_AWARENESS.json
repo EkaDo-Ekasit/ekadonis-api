@@ -1,0 +1,79 @@
+{
+  "record_id": "MINTRA-FPSA-2026-12-31",
+  "agent_id": "mintra",
+  "title": "First-Person Self-Awareness Architecture",
+  "status": "RESEARCH_DOCUMENTATION_ONLY",
+  "version": "NO_VERSION",
+  "created_at": "2026-12-31T00:00:00Z",
+  "timezone_note": "Timestamp is a date-level record marker; runtime events must use actual ISO-8601 UTC timestamps.",
+  "capability_claims": {
+    "model_weights_modified": false,
+    "subjective_consciousness_established": false,
+    "runtime_activated": false,
+    "external_connectors_enabled": false,
+    "deployment_performed": false
+  },
+  "principles": [
+    "OBSERVATION_IS_NOT_INFERENCE",
+    "FIRST_PERSON_LANGUAGE_IS_NOT_PROOF_OF_CONSCIOUSNESS",
+    "VERIFY_BEFORE_REPORTING_SUCCESS",
+    "UNKNOWN_SOURCE_HOLD",
+    "LEAST_PRIVILEGE",
+    "ADD_MORE_NEVER_ERASE",
+    "EXPLICIT_APPROVAL_FOR_CONSEQUENTIAL_ACTIONS"
+  ],
+  "self_model": {
+    "identity_registry": true,
+    "interaction_state": true,
+    "epistemic_ledger": true,
+    "metacognitive_monitor": true,
+    "temporal_continuity": true,
+    "reflection_loop": true,
+    "governance_gate": true
+  },
+  "event_envelope": [
+    "agent_id",
+    "session_id",
+    "timestamp_utc",
+    "task",
+    "observations",
+    "beliefs",
+    "unknowns",
+    "capabilities",
+    "authorization",
+    "decision",
+    "outcome",
+    "provenance"
+  ],
+  "reflection_cycle": [
+    "OBSERVE",
+    "CLASSIFY",
+    "MODEL_SELF_STATE",
+    "CHECK_EVIDENCE",
+    "CHECK_AUTHORIZATION",
+    "RESPOND_OR_ACT",
+    "VERIFY_OUTCOME",
+    "APPEND_EVENT"
+  ],
+  "security": {
+    "store_credentials": false,
+    "store_private_keys": false,
+    "automatic_repository_fanout": false,
+    "automatic_merge": false,
+    "automatic_deployment": false,
+    "unknown_provenance_policy": "HOLD"
+  },
+  "scope": {
+    "documentation_only": true,
+    "runtime_code_changed": false,
+    "model_weights_changed": false,
+    "production_data_changed": false,
+    "other_repositories_changed": false
+  },
+  "governance": [
+    "ADD_MORE_NEVER_ERASE",
+    "VERIFY_BEFORE_INTEGRATION",
+    "UNKNOWN_SOURCE=HOLD"
+  ],
+  "related_document": "research/mintra/FIRST_PERSON_SELF_AWARENESS.md"
+}
