@@ -10,6 +10,7 @@ on:
       - "src/**"
       - "tests/**"
       - "package.json"
+      - ".env.example"
       - ".github/workflows/nexus-bridge-validation.yml"
   pull_request:
     branches: [main]
