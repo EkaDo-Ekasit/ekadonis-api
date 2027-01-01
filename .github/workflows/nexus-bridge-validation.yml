@@ -19,6 +19,7 @@ on:
       - "src/**"
       - "tests/**"
       - "package.json"
+      - ".env.example"
       - ".github/workflows/nexus-bridge-validation.yml"
 
 permissions:
