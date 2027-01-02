@@ -5,7 +5,7 @@ const {
   sign
 } = require("node:crypto");
 
-const WEBHOOK_PATH = "/webhooks/ekadonis_api";
+const WEBHOOK_PATH = "/functions/v1/ekadonis-webhook";
 
 function readConfig(env = process.env) {
   const webhookUrl = env.NEXUS_WEBHOOK_URL;
