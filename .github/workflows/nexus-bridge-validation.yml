@@ -1,0 +1,42 @@
+name: Ekadonis API to Umbilical Bridge Validation
+
+on:
+  push:
+    branches:
+      - main
+      - feature/umbilical-api-webhook-bridge-20270101
+    paths:
+      - "index.js"
+      - "src/**"
+      - "tests/**"
+      - "package.json"
+      - ".env.example"
+      - ".github/workflows/nexus-bridge-validation.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "index.js"
+      - "src/**"
+      - "tests/**"
+      - "package.json"
+      - ".env.example"
+      - ".github/workflows/nexus-bridge-validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  node-runtime-contract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install API dependencies
+        run: npm install --ignore-scripts --no-audit --no-fund
+      - name: Run API and Umbilical bridge contract tests
+        run: npm test
