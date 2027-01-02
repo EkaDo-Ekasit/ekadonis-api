@@ -66,7 +66,7 @@ test("authenticated API event is signed and accepted by a local Umbilical-compat
     const digest = createHash("sha256").update(rawBody).digest("hex");
     const signingInput = [timestamp, nonce, req.method, req.url, digest].join("\n");
     assert.equal(req.method, "POST");
-    assert.equal(req.url, "/webhooks/ekadonis_api");
+    assert.equal(req.url, "/functions/v1/ekadonis-webhook");
     assert.equal(keyId, "ekadonis-api-test");
     assert.match(nonce, /^[A-Za-z0-9._:-]{12,160}$/);
     assert.equal(verify("sha256", Buffer.from(signingInput), publicKey, Buffer.from(signature, "base64url")), true);
@@ -76,7 +76,7 @@ test("authenticated API event is signed and accepted by a local Umbilical-compat
   });
   const receiverPort = await listen(receiver);
   process.env.NEXUS_INTERNAL_API_TOKEN = token;
-  process.env.NEXUS_WEBHOOK_URL = `http://127.0.0.1:${receiverPort}/webhooks/ekadonis_api`;
+  process.env.NEXUS_WEBHOOK_URL = `http://127.0.0.1:${receiverPort}/functions/v1/ekadonis-webhook`;
   process.env.NEXUS_SIGNING_KEY_ID = "ekadonis-api-test";
   process.env.NEXUS_SIGNING_PRIVATE_KEY = privatePem;
   process.env.NEXUS_SOURCE_REF = "contract-test";
@@ -118,7 +118,7 @@ test("bridge rejects non-TLS remote destinations and unexpected webhook paths", 
   };
   assert.throws(() => readConfig({
     ...base,
-    NEXUS_WEBHOOK_URL: "http://example.com/webhooks/ekadonis_api"
+    NEXUS_WEBHOOK_URL: "http://example.com/functions/v1/ekadonis-webhook"
   }), /NEXUS_WEBHOOK_URL_NOT_ALLOWED/);
   assert.throws(() => readConfig({
     ...base,
